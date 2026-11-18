@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MOYAG 品牌标识「mg」(替换原「Z」);作站点 favicon,见 src/app/layout.tsx metadata.icons -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="mgGloss" cx="34%" cy="26%" r="82%">
+      <stop offset="0%" stop-color="#525252"/>
+      <stop offset="46%" stop-color="#161616"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#mgGloss)"/>
+  <text x="32" y="34" text-anchor="middle" dominant-baseline="central"
+        font-family="'Segoe UI','PingFang SC','Helvetica Neue',Arial,sans-serif"
+        font-weight="700" font-size="30" letter-spacing="-2.5" fill="#ffffff">mg</text>
+</svg>
