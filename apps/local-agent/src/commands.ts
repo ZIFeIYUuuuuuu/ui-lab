@@ -5,7 +5,8 @@ const help = `UI Lab Local Agent
 Usage
   pnpm agent --help    Show available commands
   pnpm agent doctor    Check Node.js, platform, and Codex on PATH
-  pnpm agent serve     Start the loopback agent and issue a pairing code
+  pnpm agent serve         Start the loopback agent and issue a pairing code
+  pnpm agent codex-check   Check Codex handshake and read-only policy (add --live for a synthetic turn)
 `;
 
 export function runCli(args: string[], io: Pick<Console, "log" | "error"> = console): number {

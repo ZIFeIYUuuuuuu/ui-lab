@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { parseArgs } from "node:util";
+import { inspectWithCodex } from "./codex/session-manager.ts";
 import { runCli } from "./commands.ts";
 import { serve } from "./server/serve.ts";
 
@@ -19,6 +20,18 @@ if (command === "serve") {
     await serve(values["web-origin"], port);
   } catch (error) {
     console.error(error instanceof Error ? error.message : "Local Agent failed to start.");
+    process.exitCode = 1;
+  }
+} else if (command === "codex-check") {
+  try {
+    const { values } = parseArgs({ args, options: { live: { type: "boolean" } } });
+    const evidence = values.live
+      ? { frameworks: ["React"], fileCount: 2, routeCount: 1, componentCount: 1, tokenCount: 2 }
+      : undefined;
+    const result = await inspectWithCodex(evidence);
+    console.log(JSON.stringify(result, null, 2));
+  } catch (error) {
+    console.error(error instanceof Error ? error.message : "Codex inspection failed.");
     process.exitCode = 1;
   }
 } else {

@@ -46,3 +46,7 @@ pnpm test:e2e
 在另一终端运行 `pnpm agent serve`，然后在 Web 的 Local Agent 页面输入终端生成的配对码。Agent 监听 `127.0.0.1:4318`。如果 Web 使用了其他端口，启动 Agent 时传入对应来源，例如 `pnpm agent serve --web-origin http://127.0.0.1:4196`。
 
 在 Agent 终端输入 `pair` 重新生成配对码，输入 `revoke` 撤销浏览器会话，输入 `stop` 或按 Ctrl+C 停止。配对码有效期为两分钟，使用后立即作废。刷新浏览器会清除内存中的会话凭证，这时可在终端撤销旧会话，再生成新配对码。
+
+## 验证 Codex App Server
+
+运行 `pnpm agent codex-check` 检查安装版本、实际握手及只读会话。已登录时可运行 `pnpm agent codex-check --live`，以固定的合成项目计数执行一次真实模型回合。当前验证基线为 Codex CLI 0.169.1 和 macOS。模型回合依赖本机 Codex 的文件式登录与服务可达性。

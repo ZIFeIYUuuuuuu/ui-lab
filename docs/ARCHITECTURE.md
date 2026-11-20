@@ -36,3 +36,11 @@ P0 不启动 Codex、不读取项目内容、不传输诊断信息。诊断只�
 ## Agent 配对传输
 
 浏览器直接请求固定的回环 Agent 端口，Next.js 服务端不参与凭证传输。Agent 检查 TCP 对端地址、精确 Host 和启动时配置的 Web Origin。浏览器使用自定义客户端头触发预检，Agent 对端点方法和请求头实施严格 CORS。发现接口只返回协议版本与配对可用性，项目会话接口要求显式 Bearer 且不接受 Cookie。凭证和会话仅驻留内存。浏览器轮询会话，网络暂时不可达时保留凭证等待重连。主动断开或撤销会立即使旧凭证失效。
+
+## Codex App Server
+
+Local Agent 通过专用子进程的 stdio 使用 App Server 协议。方法和事件根据本机 Codex CLI 0.169.1 的 `codex app-server generate-ts --experimental` 产物核对。每次检查使用独立临时工作目录和 Codex 配置目录。Codex 核心进程可在本机使用现有文件式登录，凭据通过本机路径引用，项目线程的读取范围不包含该目录。
+
+开始模型回合前，Agent 核验 App Server 返回的权限配置、只读沙盒、审批策略、工作区范围和线程持久化状态。项目分析采用静态扫描后的有限结构化证据，不把源码、文件名、绝对路径、配置值或凭据提供给模型。中断、超时和断开会终止子进程并清理临时目录，下一次分析重新建立会话。
+
+参考 [App Server 协议](https://learn.chatgpt.com/docs/app-server) 和 [权限配置](https://learn.chatgpt.com/docs/permissions)。
