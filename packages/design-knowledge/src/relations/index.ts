@@ -1,6 +1,6 @@
 import { getComponent } from "@ui-lab/component-registry";
 import { referencesOf } from "../extraction/compile.ts";
-import type { Article, Knowledge, KnowledgeRelation } from "../schemas/index.ts";
+import type { Article, Knowledge, KnowledgeRelation, SourceReference } from "../schemas/index.ts";
 
 const examples = [
   { knowledgeId: "principle/action-hierarchy", componentId: "shadcn-ui/button", category: "button",
@@ -47,12 +47,9 @@ export function validateReferences(articles: Article[], knowledge: Knowledge[]) 
   }
   for (const item of knowledge) {
     if (!item.sourceReferences.length) throw new Error(`缺少知识依据 ${item.id}`);
+    validateAttribution(item);
     for (const ref of item.sourceReferences) {
-      const article = indexed.get(ref.articleId);
-      const section = article?.sections.find(({ id }) => id === ref.sectionId);
-      if (article?.sourceId !== ref.sourceId || article.url !== ref.articleUrl || article.author !== ref.author
-        || section?.locator !== ref.locator || section.heading !== ref.section || section.contentHash !== ref.sectionHash
-        || section.verification !== ref.verification || ref.evidenceLevel !== item.evidenceLevel) {
+      if (!referenceMatches(indexed.get(ref.articleId), ref, item.evidenceLevel)) {
         throw new Error(`原文定位无效 ${item.id} → ${ref.articleId}#${ref.sectionId}`);
       }
     }
@@ -61,5 +58,22 @@ export function validateReferences(articles: Article[], knowledge: Knowledge[]) 
         || !item.accessibilityRules.length || !item.constraints.length
         || new Set(item.sourceReferences.map(({ articleId }) => articleId)).size < 2
     )) throw new Error(`设计配方不完整 ${item.id}`);
+  }
+}
+
+export function referenceMatches(article: Article | undefined, ref: SourceReference, level: Knowledge["evidenceLevel"]) {
+  const section = article?.sections.find(({ id }) => id === ref.sectionId);
+  return Boolean(article?.author && section && ref.articleId === article.id
+    && article.sourceId === ref.sourceId && article.url === ref.articleUrl && article.author === ref.author
+    && section.locator === ref.locator && section.heading === ref.section && section.contentHash === ref.sectionHash
+    && section.verification === ref.verification && ref.evidenceLevel === level);
+}
+
+export function validateAttribution(item: Knowledge) {
+  const isInference = (level: unknown) => level === "PRINCIPLE_DERIVED" || level === "AI_EXPLORATION";
+  if ((item.kind === "recipe" && !isInference(item.evidenceLevel))
+    || (item.analysis && !isInference(item.analysis.evidenceLevel))
+    || Object.entries(item.fieldEvidenceLevels ?? {}).some(([field, level]) => !Object.hasOwn(item, field) || !isInference(level))) {
+    throw new Error(`推导内容的证据归属无效 ${item.id}`);
   }
 }

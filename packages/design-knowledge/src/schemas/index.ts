@@ -1,3 +1,6 @@
+import type { DesignAnalysis, Inference } from "../quality/schema.ts";
+export type { DesignAnalysis, VerificationStatus } from "../quality/schema.ts";
+
 export type EvidenceLevel = "ORIGINAL_PRACTICE" | "PRINCIPLE_DERIVED" | "AI_EXPLORATION";
 export type ReviewStatus = "pending" | "approved" | "rejected";
 export type Verification = "article" | "public-index" | "publisher-demo";
@@ -68,6 +71,9 @@ export interface ExtractionRecord {
   componentTypes: string[];
   sourceReferences: SourceReference[];
   evidenceLevel: EvidenceLevel;
+  /** Older snapshots have no editorial analysis or per-field evidence overrides. */
+  analysis?: DesignAnalysis;
+  fieldEvidenceLevels?: Record<string, Inference>;
   version: number;
   contentHash: string;
   review: { status: ReviewStatus; reviewedAt: string | null; note: string | null };

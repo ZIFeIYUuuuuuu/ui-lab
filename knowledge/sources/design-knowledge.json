@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-11-20T09:39:43.859Z",
+  "collectedAt": "2026-11-20T12:13:08.800Z",
   "sources": [
     {
       "sourceId": "wxad",
@@ -17,7 +17,7 @@
       "licenseStatus": "NO_ARTICLE_REUSE_LICENSE_VERIFIED",
       "contentPolicy": "references-and-original-notes",
       "enabled": true,
-      "lastScannedAt": "2026-11-20T09:39:43.859Z"
+      "lastScannedAt": "2026-11-20T12:13:08.800Z"
     },
     {
       "sourceId": "emil",
@@ -34,7 +34,7 @@
       "licenseStatus": "NO_ARTICLE_REUSE_LICENSE_VERIFIED",
       "contentPolicy": "references-and-original-notes",
       "enabled": true,
-      "lastScannedAt": "2026-11-20T09:39:43.859Z"
+      "lastScannedAt": "2026-11-20T12:13:08.800Z"
     },
     {
       "sourceId": "refactoring-ui",
@@ -51,7 +51,7 @@
       "licenseStatus": "NO_ARTICLE_REUSE_LICENSE_VERIFIED",
       "contentPolicy": "references-and-original-notes",
       "enabled": true,
-      "lastScannedAt": "2026-11-20T09:39:43.859Z"
+      "lastScannedAt": "2026-11-20T12:13:08.800Z"
     },
     {
       "sourceId": "codrops",
@@ -68,7 +68,7 @@
       "licenseStatus": "NO_ARTICLE_REUSE_LICENSE_VERIFIED",
       "contentPolicy": "references-and-original-notes",
       "enabled": true,
-      "lastScannedAt": "2026-11-20T09:39:43.859Z"
+      "lastScannedAt": "2026-11-20T12:13:08.800Z"
     }
   ],
   "articles": [
@@ -8098,6 +8098,10 @@
       "unsuitableScenarios": [
         "各选项同等重要且无需推荐其中之一"
       ],
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "unsuitableScenarios": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "refactoring-ui",
@@ -8109,7 +8113,7 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         },
         {
@@ -8122,12 +8126,12 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "395887c60627a5a998b138f081efa7296d6b5fb4294d94d164a9132df50cb06d",
-      "version": 1,
+      "contentHash": "243d607dfda715a5c3ea4fa9715744b10cbbad85cf8973d759e9ef7d0586bea7",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8156,6 +8160,10 @@
       "unsuitableScenarios": [
         "重复操作中只增加等待的装饰动画"
       ],
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "unsuitableScenarios": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "wxad",
@@ -8167,12 +8175,12 @@
           "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
           "verification": "article",
           "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "57a81e7323f74710587add74ab3bb3f4008eca6ea00ab6a3700f5900ca7e5768",
-      "version": 1,
+      "contentHash": "3f12ad79449e62474cea6c6fd77592dee38980ed84182f8bbe79e63fd32cbe6d",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8201,6 +8209,10 @@
       "unsuitableScenarios": [
         "状态变化缺少其他明确提示的操作"
       ],
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "unsuitableScenarios": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "emil",
@@ -8212,12 +8224,12 @@
           "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
           "verification": "article",
           "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "677633f1be3634b05b1d647bc594d80649370d539f16fd6e084df0ce51127ceb",
-      "version": 1,
+      "contentHash": "d4a03988282e5ec03e39380232659fed317489b0fa27ed9f1cd488feaa0fda1b",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8240,6 +8252,10 @@
       "unsuitableScenarios": [
         "单个交互问题仍未定位，暂不需要全局配置"
       ],
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "unsuitableScenarios": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "wxad",
@@ -8251,12 +8267,12 @@
           "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E7%BB%B4%E6%8A%A4",
           "verification": "article",
           "sectionHash": "fa9f36573faa70702f367ce5f3c6bb20cee3170a519b185ccbbd4adb5231199b",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "7e0ddca7d19639260a382eec3c40b480f3d0b2d11089b37e1ff5dd81839b7dc2",
-      "version": 1,
+      "contentHash": "88c4b31d4b61d11a876ebdb299db60816fe2e21425eb5f2e899fbb444690b363",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8286,6 +8302,10 @@
       "constraints": [
         "临时反馈和简单操作优先衡量是否需要独立承载层"
       ],
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "constraints": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "wxad",
@@ -8297,12 +8317,12 @@
           "locator": "https://wxad.design/abc/drawer#%E6%A1%8C%E9%9D%A2%E7%AB%AF-drawer",
           "verification": "article",
           "sectionHash": "b1324033e9d4ea766a4647f1a801987d61d40f9d12b4eed7327f0ef958a13d7a",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "942cc9a946a9afb17175c0319f26468b1d3d13fe59d16fd6610ce372a8009430",
-      "version": 1,
+      "contentHash": "a5b171071e95b0c8a150f93561d00988c6d14670f37c7c828103de85ebda587c",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8323,7 +8343,9 @@
         "后方通知逐级缩小"
       ],
       "interactionCharacteristics": [
-        "最新反馈从同一通知区域进入"
+        "CSS transition 可以在位置变化时重定向",
+        "悬停展开时累加前序项高度与间隙",
+        "拖拽期间捕获指针，页面隐藏时暂停计时"
       ],
       "applicableScenarios": [
         "连续操作反馈",
@@ -8332,6 +8354,53 @@
       "constraints": [
         "需要丰富内容或阻止提交的错误应保留在原任务位置"
       ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "多个反馈快速到达时，旧项会被重排，用户也可能来不及阅读。",
+          "designReasoning": "堆叠压缩占用，展开保留阅读路径。过渡可重定向，隐藏标签页暂停计时。",
+          "expectedOutcome": "反馈可以连续到达和撤除，用户仍能识别、展开或关闭各项。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "有限屏幕内可显示连续反馈。"
+          ],
+          "disadvantages": [
+            "堆叠时部分正文暂不可见。"
+          ],
+          "implementationCost": "协调进入、展开、倒计时暂停、拖拽、离场与移除。",
+          "structuralConstraints": [
+            "按 ID 保持项的身份，展开时基于各项实际高度。"
+          ],
+          "performanceRisks": [
+            "同一帧中重复测量和写入会冲击快速入列。"
+          ],
+          "accessibilityRisks": [
+            "仅靠悬停展开会排除键盘与触屏。批量播报可能打断读屏。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "连续保存或提交反馈。"
+          ],
+          "unsuitableScenarios": [
+            "阻塞错误、必须读完或确认的信息。"
+          ],
+          "prerequisites": [
+            "可关闭或查看的重要消息有持续可达的路径。"
+          ],
+          "componentTypes": [
+            "toast"
+          ],
+          "projectConstraints": [
+            "测试快速连发、变高内容、切标签页和拖出元素后的释放。"
+          ]
+        }
+      },
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "constraints": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "emil",
@@ -8343,12 +8412,64 @@
           "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
           "verification": "article",
           "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-toast-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+          "author": "Emil Kowalski",
+          "section": "Animations",
+          "sectionId": "animations",
+          "locator": "https://emilkowal.ski/ui/building-a-toast-component#animations",
+          "verification": "article",
+          "sectionHash": "8b207ff917628eb40d30657036cae03a750ed440b5123120ce34ff3dc9ed76c1",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-toast-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+          "author": "Emil Kowalski",
+          "section": "Swiping",
+          "sectionId": "swiping",
+          "locator": "https://emilkowal.ski/ui/building-a-toast-component#swiping",
+          "verification": "article",
+          "sectionHash": "26dcd178d931482e2c12befa244c6eeae975243c356d258fbe5b4ac1c72b76a2",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-toast-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+          "author": "Emil Kowalski",
+          "section": "Expanding toasts",
+          "sectionId": "expanding-toasts",
+          "locator": "https://emilkowal.ski/ui/building-a-toast-component#expanding-toasts",
+          "verification": "article",
+          "sectionHash": "a15e68f427ea9e5a7fbdc8354e702ab5fd1b9ed8a952dec8ecf85f15527904df",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-toast-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+          "author": "Emil Kowalski",
+          "section": "The big little details",
+          "sectionId": "the-big-little-details",
+          "locator": "https://emilkowal.ski/ui/building-a-toast-component#the-big-little-details",
+          "verification": "article",
+          "sectionHash": "77e635528ab72443e742b6a52bca9c849ea2d019f52c1f74a2594c52494eb9d1",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "668f09bfcc29d7bfeb6933423f9b88764a77b929b77a3d857290a1ae6aebb45a",
-      "version": 1,
+      "contentHash": "433ca66f1cdb4a293cba17767e878478c7e8d6f7e1a39eb4e3e5d0a51f54ff7d",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8366,7 +8487,7 @@
         "input"
       ],
       "trigger": "指针进入可悬停条目，或在共享容器内移到相邻条目。",
-      "behavior": "显示底色，根据指针进入方向微调起始位置或比例。同一父元素内相邻条目可过渡同一层底色。",
+      "behavior": "指针进入时以轻微缩放和中心偏移回应方向。同一父元素内相邻条目移动共享底色。Tabs 案例移动的是选中指示器和文字裁切层。",
       "animation": "平移和缩放，较大的卡片需要更轻的幅度。",
       "timing": null,
       "easing": null,
@@ -8377,6 +8498,56 @@
       "performanceConstraints": [
         "把连续更新限制在背景层，避免重排内容。"
       ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "连续掠过一组同级控件时，各自显隐的底色割裂控件之间的关系。",
+          "designReasoning": "短距离移动共享背景，使反馈跟着指针从一个目标转至另一个目标。初次进入的轻微偏移交代方向。",
+          "expectedOutcome": "用户仍能识别当前目标，同时感到这些操作属于一组。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "一次只显示一层连续反馈。"
+          ],
+          "disadvantages": [
+            "隐式按 DOM 父级分组可能覆盖无关控件。"
+          ],
+          "implementationCost": "需要管理进入、跨项、出组、取消，并处理目标几何变化。",
+          "structuralConstraints": [
+            "同父级且语义同组，或另行设计显式分组。"
+          ],
+          "performanceRisks": [
+            "高频重新测量目标可能引发布局开销。"
+          ],
+          "accessibilityRisks": [
+            "背景层不可接管焦点、指针或触屏反馈。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "相邻同级按钮、等价卡片或轻量输入控件。"
+          ],
+          "unsuitableScenarios": [
+            "主次或危险操作混排、独立卡片、无悬停输入。"
+          ],
+          "prerequisites": [
+            "独立的焦点和选中状态。"
+          ],
+          "componentTypes": [
+            "button",
+            "card",
+            "input"
+          ],
+          "projectConstraints": [
+            "Tabs 可迁移共享几何的思路，选中指示器由激活状态驱动。"
+          ]
+        }
+      },
+      "fieldEvidenceLevels": {
+        "accessibility": "PRINCIPLE_DERIVED",
+        "performanceConstraints": "PRINCIPLE_DERIVED",
+        "implementationTechniques": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "wxad",
@@ -8388,7 +8559,7 @@
           "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
           "verification": "article",
           "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         },
         {
@@ -8401,7 +8572,7 @@
           "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
           "verification": "article",
           "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         },
         {
@@ -8414,12 +8585,38 @@
           "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
           "verification": "article",
           "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/springen",
+          "articleUrl": "https://wxad.design/abc/springen",
+          "author": "Aragakey.",
+          "section": "作为轻量输入框",
+          "sectionId": "作为轻量输入框",
+          "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+          "verification": "article",
+          "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/springen",
+          "articleUrl": "https://wxad.design/abc/springen",
+          "author": "Aragakey.",
+          "section": "标签页 Tabs",
+          "sectionId": "标签页-tabs",
+          "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+          "verification": "article",
+          "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "ef863a82a70ec40fe073a08a9a54caf1d99108f4ec95a525f36ccb18a4507295",
-      "version": 1,
+      "contentHash": "b4f6c5ad6cc1bf0d9b4f0983777e8e9f1a9541b28ee724f11061d2649b563cfa",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8435,7 +8632,7 @@
         "drawer"
       ],
       "trigger": "用户在可滚动抽屉中向下拖动。",
-      "behavior": "滚动区域先消费手势。滚动到顶部后，才允许把拖拽转给抽屉。",
+      "behavior": "Vaul 先让内容滚动，到顶后短暂阻止拖动，避免惯性意外关层。可选停靠点和快速甩动决定释放去向。设计垂点另外从越界和释放方向理解拖动分支。",
       "animation": null,
       "timing": null,
       "easing": null,
@@ -8448,6 +8645,54 @@
       "performanceConstraints": [
         "长列表与高速度滚动时复验拖拽交接。"
       ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "一条下拉手势可能意味着继续滚动，也可能意味着拖动面板。",
+          "designReasoning": "用滚动边界和短暂冷却交接手势；用距离及释放速度区分复位、停靠和关闭。",
+          "expectedOutcome": "避免惯性滚动到顶就误关，仍保留熟悉的甩动关闭路径。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "保留自然滚动和下拉退出。"
+          ],
+          "disadvantages": [
+            "冷却对极快的刻意下拉有延迟。"
+          ],
+          "implementationCost": "处理滚动祖先、阈值、速度、取消、输入键盘以及焦点。",
+          "structuralConstraints": [
+            "内容滚动与面板位移是独立层。"
+          ],
+          "performanceRisks": [
+            "在长内容上每帧修改继承性变量可能触发后代重算。"
+          ],
+          "accessibilityRisks": [
+            "保留明确关闭控件，拖动或动画不可成为唯一途径。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "移动端需要原生感的表单或分档浏览。"
+          ],
+          "unsuitableScenarios": [
+            "主要交互本身依赖纵向手势，或误关会丢数据。"
+          ],
+          "prerequisites": [
+            "按目标设备测量滚动与指针冲突。"
+          ],
+          "componentTypes": [
+            "drawer"
+          ],
+          "projectConstraints": [
+            "关闭阈值由项目实测；背景缩放可省略以满足动效和性能约束。"
+          ]
+        }
+      },
+      "fieldEvidenceLevels": {
+        "accessibility": "PRINCIPLE_DERIVED",
+        "performanceConstraints": "PRINCIPLE_DERIVED",
+        "implementationTechniques": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "emil",
@@ -8459,12 +8704,90 @@
           "locator": "https://emilkowal.ski/ui/building-a-drawer-component#scrolling",
           "verification": "article",
           "sectionHash": "53b503cd0a0d1dfdf7c2cf1d7c2b204ac5df3d92836bfa398181674a84790a43",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-drawer-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+          "author": "Emil Kowalski",
+          "section": "Snap points",
+          "sectionId": "snap-points",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+          "verification": "article",
+          "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-drawer-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+          "author": "Emil Kowalski",
+          "section": "Background animation",
+          "sectionId": "background-animation",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#background-animation",
+          "verification": "article",
+          "sectionHash": "289e9ae6401d6bd4fa943420976367c01b699d1d846b0a1180cbff4530f401d6",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-drawer-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+          "author": "Emil Kowalski",
+          "section": "Drag gesture",
+          "sectionId": "drag-gesture",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+          "verification": "article",
+          "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-drawer-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+          "author": "Emil Kowalski",
+          "section": "Inputs",
+          "sectionId": "inputs",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#inputs",
+          "verification": "article",
+          "sectionHash": "00444102fdb1879a348c8b3d53d2fe5f9ad9756fb62120b768385366490f868d",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/drawer",
+          "articleUrl": "https://wxad.design/abc/drawer",
+          "author": "Aragakey.",
+          "section": "滑动交互",
+          "sectionId": "滑动交互",
+          "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+          "verification": "article",
+          "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/drawer",
+          "articleUrl": "https://wxad.design/abc/drawer",
+          "author": "Aragakey.",
+          "section": "连接",
+          "sectionId": "连接",
+          "locator": "https://wxad.design/abc/drawer#%E8%BF%9E%E6%8E%A5",
+          "verification": "article",
+          "sectionHash": "15379975504a0f4502e4e1a17120130f9338105d5827b77d9a0c7348317d3ab7",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "b18f5e5792e4e01e882509d059afbf8e6684f689e96e5c100701b09cf7c0a26d",
-      "version": 1,
+      "contentHash": "6cc915cfa0cca6ba6fe6982f89237e94538072c5030033e968a0071f08f10174",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8491,6 +8814,11 @@
       "performanceConstraints": [
         "避免在每帧反复测量布局。"
       ],
+      "fieldEvidenceLevels": {
+        "accessibility": "PRINCIPLE_DERIVED",
+        "performanceConstraints": "PRINCIPLE_DERIVED",
+        "implementationTechniques": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "wxad",
@@ -8502,12 +8830,12 @@
           "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
           "verification": "article",
           "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "0fbf6ae8cf03e79ecb274c8c447e132d7dc2a55ae703f795b8ded94eade26aad",
-      "version": 1,
+      "contentHash": "a17400c42439866212659b2350b816eaa33189a4d298a329a1bcf496a4e09227",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8534,6 +8862,11 @@
       "performanceConstraints": [
         "限制动效在伪元素范围内。"
       ],
+      "fieldEvidenceLevels": {
+        "accessibility": "PRINCIPLE_DERIVED",
+        "performanceConstraints": "PRINCIPLE_DERIVED",
+        "implementationTechniques": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "codrops",
@@ -8545,12 +8878,12 @@
           "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L208-L230",
           "verification": "publisher-demo",
           "sectionHash": "35feea4a3c19e90c3973c0ff72259e533c3c80a843d36b2a8f33672ec05b60aa",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "2bab497d0c0bfcc9984a8bf327e5a7f57eff538e0cea0be586c3134ab63e739d",
-      "version": 1,
+      "contentHash": "13c458b5443c81b83bdcd08ec522a84970235b7bd5f38b14221e5d7a3eb59bbb",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8575,6 +8908,9 @@
       "limitations": [
         "抽屉专属的手势与滚动边界需要单独实现。"
       ],
+      "fieldEvidenceLevels": {
+        "limitations": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "emil",
@@ -8586,12 +8922,12 @@
           "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
           "verification": "article",
           "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "24844a76cc9bb417f18e708960a4e0fa391d82154c5b9fed5092f1e19641b591",
-      "version": 1,
+      "contentHash": "7102330f4c05b3c358abe2b8ad6542edde3642aff2db7c94a8118e9123e63897",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8613,6 +8949,9 @@
       "limitations": [
         "验证目标设备帧率，并在手势结束时清理内联样式。"
       ],
+      "fieldEvidenceLevels": {
+        "limitations": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "emil",
@@ -8624,12 +8963,12 @@
           "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
           "verification": "article",
           "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "1482200a8e207e34a67bd54d48f13fc0f3fb1c528f8e10116bd621ac2d63f9a1",
-      "version": 1,
+      "contentHash": "6948552ae9751234fad1eaee4b13771dc0e64049c4fda80698cfd348438bdcea",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8651,6 +8990,9 @@
       "limitations": [
         "先验证路径插值和目标浏览器。保持静态回退。"
       ],
+      "fieldEvidenceLevels": {
+        "limitations": "PRINCIPLE_DERIVED"
+      },
       "sourceReferences": [
         {
           "sourceId": "codrops",
@@ -8662,11 +9004,238 @@
           "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L423-L443",
           "verification": "publisher-demo",
           "sectionHash": "8bf3d8e87e4d7a3cf8a20420f02d5164915c33323bbdae47d351c35e189a0c2f",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "ORIGINAL_PRACTICE"
         }
       ],
-      "contentHash": "add4b8b63c9abbc21731cd355cbc8834b4221723375a0e3e2fb87bbaa0b8aad5",
+      "contentHash": "483d29cad880fde2c990e90b9d6fc0e37e11f40a676aeb48f2fb390575670033",
+      "version": 2,
+      "review": {
+        "status": "pending",
+        "reviewedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "pattern/adaptive-popover",
+      "kind": "pattern",
+      "name": "自适应锚定弹层",
+      "evidenceLevel": "ORIGINAL_PRACTICE",
+      "componentTypes": [
+        "popover"
+      ],
+      "description": "弹层挂到外层避开滚动裁切，监听滚动祖先并重算与锚点的关系。",
+      "visualCharacteristics": [
+        "主轴不足时翻转，同侧横向空间不足时偏移，箭头跟随。",
+        "按剩余空间动态调整高度。"
+      ],
+      "interactionCharacteristics": [
+        "滚动容器移动后重新定位与测高。"
+      ],
+      "applicableScenarios": [
+        "窄空间下的长名单与日期选择。"
+      ],
+      "constraints": [
+        "只在可见时注册位置更新。独立选择键盘与焦点语义。"
+      ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "弹层需要越过滚动裁切，又要在锚点移动时保留空间关系。",
+          "designReasoning": "把渲染层与坐标计算分开，再用翻转、侧移和尺寸限制处理不同方向的溢出。",
+          "expectedOutcome": "在嵌套滚动和窄视口下保持入口、箭头与可读内容的关系。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "减少裁切，长内容仍可访问。"
+          ],
+          "disadvantages": [
+            "翻转可能改变下一步视线路径。"
+          ],
+          "implementationCost": "处理祖先滚动、测量、碰撞、尺寸反馈和卸载清理。",
+          "structuralConstraints": [
+            "明确可用定位边界和最小可读尺寸。"
+          ],
+          "performanceRisks": [
+            "对所有关闭的弹层持续测量会增加开销。"
+          ],
+          "accessibilityRisks": [
+            "Portal 之后仍需正确的可访问关系、键盘入口和关闭后的焦点策略。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "日期选择器、长名单、可交互的辅助内容。"
+          ],
+          "unsuitableScenarios": [
+            "长任务流程、交互空间不足的窄视口。"
+          ],
+          "prerequisites": [
+            "可跟踪的锚点与经过测量的边界。"
+          ],
+          "componentTypes": [
+            "popover"
+          ],
+          "projectConstraints": [
+            "普通 Dropdown 可共用定位算法，菜单语义和方向键行为需独立设定。"
+          ]
+        }
+      },
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "constraints": "PRINCIPLE_DERIVED"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/spross",
+          "articleUrl": "https://wxad.design/abc/spross",
+          "author": "Aragakey.",
+          "section": "自动内滚动跟随",
+          "sectionId": "自动内滚动跟随",
+          "locator": "https://wxad.design/abc/spross#%E8%87%AA%E5%8A%A8%E5%86%85%E6%BB%9A%E5%8A%A8%E8%B7%9F%E9%9A%8F",
+          "verification": "article",
+          "sectionHash": "b47bf6a2ed71481636851ebd05e0555efd25f621eeb2d183f85c66e9f1089632",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/spross",
+          "articleUrl": "https://wxad.design/abc/spross",
+          "author": "Aragakey.",
+          "section": "自动翻转与偏移",
+          "sectionId": "自动翻转与偏移",
+          "locator": "https://wxad.design/abc/spross#%E8%87%AA%E5%8A%A8%E7%BF%BB%E8%BD%AC%E4%B8%8E%E5%81%8F%E7%A7%BB",
+          "verification": "article",
+          "sectionHash": "ed87c409e9f4379a624079801e7c916f63c97fde1efbba01832f377000d3a0f8",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/spross",
+          "articleUrl": "https://wxad.design/abc/spross",
+          "author": "Aragakey.",
+          "section": "自适应高度",
+          "sectionId": "自适应高度",
+          "locator": "https://wxad.design/abc/spross#%E8%87%AA%E9%80%82%E5%BA%94%E9%AB%98%E5%BA%A6",
+          "verification": "article",
+          "sectionHash": "03b910af28630b120fa7b5e974bc652406f8c2895a4ec295590c7fe8b3c7f953",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        }
+      ],
+      "contentHash": "59751d9c35471ae3145271e08a12eb33a433a6588b5f710bdaa11ca67c9f7dd6",
+      "version": 1,
+      "review": {
+        "status": "pending",
+        "reviewedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "principle/executable-design-judgment",
+      "kind": "principle",
+      "name": "把设计判断写成可执行规则",
+      "evidenceLevel": "ORIGINAL_PRACTICE",
+      "componentTypes": [],
+      "relatedComponents": [],
+      "description": "Emil 用意图到参数的规则与缓动决策树传递判断。设计垂点把词汇、真实案例和带元素定位的预览走查连起来。",
+      "rationale": "说明观感差异对应的具体原因，帮助设计师与 Agent 对同一交互作出可描述的选择。",
+      "applicableScenarios": [
+        "可重复观察的交互动效和产品用例。"
+      ],
+      "unsuitableScenarios": [
+        "没有真实任务、使用情境或反例可评审。"
+      ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "形容词和数值孤立出现时，Agent 难以判定在新情境中该用哪条规则。",
+          "designReasoning": "先写意图和状态变化，再给有边界的参数、反例及观察得到的验收标准。",
+          "expectedOutcome": "同一规则既能指导执行，也能解释何时应当走静态回退。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "可对同一交互做 A/B 走查，评审结论可以回写。"
+          ],
+          "disadvantages": [
+            "模板过细会把样例参数固化。"
+          ],
+          "implementationCost": "维护规则条件、正反例、预览和版本记录。",
+          "structuralConstraints": [
+            "把产品的决定与平台可移植规则分开。"
+          ],
+          "performanceRisks": [
+            "把 will-change 通用化会给渲染资源带来压力。"
+          ],
+          "accessibilityRisks": [
+            "动效规则需要相应的触屏、键盘和减弱动效验收。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "可以重复评估的交互与设计语言。"
+          ],
+          "unsuitableScenarios": [
+            "团队尚未形成判断，且缺少真实任务反馈。"
+          ],
+          "prerequisites": [
+            "说明项目目标、当前基线和评审人。"
+          ],
+          "componentTypes": [],
+          "projectConstraints": [
+            "高频和低频、进入和离开、展示和操作分别取样。"
+          ]
+        }
+      },
+      "fieldEvidenceLevels": {
+        "applicableScenarios": "PRINCIPLE_DERIVED",
+        "unsuitableScenarios": "PRINCIPLE_DERIVED"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "emil",
+          "articleId": "emil/agents-with-taste",
+          "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+          "author": "Emil Kowalski",
+          "section": "Transferring taste",
+          "sectionId": "transferring-taste",
+          "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+          "verification": "article",
+          "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/facing-agents-and-designers",
+          "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+          "author": "Aragakey.",
+          "section": "动画词汇表",
+          "sectionId": "动画词汇表",
+          "locator": "https://wxad.design/abc/facing-agents-and-designers#%E5%8A%A8%E7%94%BB%E8%AF%8D%E6%B1%87%E8%A1%A8",
+          "verification": "article",
+          "sectionHash": "afa9cf26073f386506a24baf1940e250b8a3e1e5eb9191960aca11ed92a11321",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/facing-agents-and-designers",
+          "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+          "author": "Aragakey.",
+          "section": "讨论与走查",
+          "sectionId": "讨论与走查",
+          "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+          "verification": "article",
+          "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "ORIGINAL_PRACTICE"
+        }
+      ],
+      "contentHash": "ec7d20618652364a8685a113ff740f7ab71cd80f8885332892caf580653bf9e5",
       "version": 1,
       "review": {
         "status": "pending",
@@ -8689,8 +9258,7 @@
       ],
       "patterns": [],
       "interactions": [
-        "interaction/hover-fill",
-        "interaction/css-hover-fill"
+        "interaction/hover-fill"
       ],
       "techniques": [],
       "confidence": "medium",
@@ -8701,8 +9269,51 @@
         "使用原生按钮语义，保持 :focus-visible 可见，确保名称和启用状态清晰。"
       ],
       "implementationHints": [
-        "先用按钮填充分出主次，然后在次要按钮组内部实现单个共享背景或独立伪元素。"
+        "先用静态填充分出主次。仅在语义连续的次要组内移动单一背景层；跨组、键盘或减弱动效使用各自独立的状态。"
       ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "同级次要按钮连续切换时需要反馈，同时主要命令需要持续可识别。",
+          "designReasoning": "先建立视觉优先级，再只给语义相邻的次要操作编组。",
+          "expectedOutcome": "主要命令在静态状态清楚可见，次要组内反馈连续。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "统一组内反馈，提高主次辨识。"
+          ],
+          "disadvantages": [
+            "跨组过渡会掩盖命令边界。"
+          ],
+          "implementationCost": "原生按钮变体加组内测量和中断式过渡。",
+          "structuralConstraints": [
+            "同级操作的背景层和主要、危险操作隔离。"
+          ],
+          "performanceRisks": [
+            "避免给每个按钮分别维护跟随层。"
+          ],
+          "accessibilityRisks": [
+            "键盘焦点样式独立于悬停。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "有明确主命令且多个等价次操作的工具栏。"
+          ],
+          "unsuitableScenarios": [
+            "大量离散命令或全部操作同等重要。"
+          ],
+          "prerequisites": [
+            "有明确的操作排序和风险语义。"
+          ],
+          "componentTypes": [
+            "button"
+          ],
+          "projectConstraints": [
+            "触屏、减弱动效、焦点移动和禁用态都可直接使用。"
+          ]
+        }
+      },
       "sourceReferences": [
         {
           "sourceId": "refactoring-ui",
@@ -8714,7 +9325,7 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8727,7 +9338,7 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8740,7 +9351,7 @@
           "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
           "verification": "article",
           "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8753,7 +9364,7 @@
           "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
           "verification": "article",
           "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8766,25 +9377,38 @@
           "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
           "verification": "article",
           "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
-          "sourceId": "codrops",
-          "articleId": "codrops/button-hover-animations",
-          "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
-          "author": "Manoela Ilic",
-          "section": "Pan 按钮的悬停填充",
-          "sectionId": "hover-fill-demo",
-          "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L208-L230",
-          "verification": "publisher-demo",
-          "sectionHash": "35feea4a3c19e90c3973c0ff72259e533c3c80a843d36b2a8f33672ec05b60aa",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "sourceId": "wxad",
+          "articleId": "wxad/springen",
+          "articleUrl": "https://wxad.design/abc/springen",
+          "author": "Aragakey.",
+          "section": "作为轻量输入框",
+          "sectionId": "作为轻量输入框",
+          "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+          "verification": "article",
+          "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/springen",
+          "articleUrl": "https://wxad.design/abc/springen",
+          "author": "Aragakey.",
+          "section": "标签页 Tabs",
+          "sectionId": "标签页-tabs",
+          "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+          "verification": "article",
+          "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         }
       ],
-      "contentHash": "69f36c920ec714fa9f58311e47ddf19c21416671cf1b7c72dcd0fe55cd156038",
-      "version": 1,
+      "contentHash": "b5bf6d12b777debe363ed1c34def99cffe935d9b76dc5c563a5ecde2ba40c866",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8811,14 +9435,57 @@
       "techniques": [],
       "confidence": "medium",
       "constraints": [
-        "同组卡片有一致的含义。指针离开组后清除共享背景。"
+        "同组卡片用途一致，具有清晰主入口。跨行或异高时先对照静态反馈，出组后清除背景。"
       ],
       "accessibilityRules": [
         "使用可聚焦的链接或按钮作为主入口。支持无指针与减弱动效。"
       ],
       "implementationHints": [
-        "先区分标题和辅助信息的层级。背景层的缩放幅度小于按钮示例，内容层保持稳定。"
+        "先区分标题和辅助信息，再从较小的缩放幅度试起；只改变装饰层，键盘可单独操作内嵌命令。"
       ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "密集列表里的卡片既要容易区分，又不能因悬停使标题和图像晃动。",
+          "designReasoning": "用内容层级表达信息，用更弱的共享背景表达指针目标。组合跨文章，需在卡片的实际尺寸下试验。",
+          "expectedOutcome": "组内反馈可见，内容的阅读位置稳定。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "保持内容稳定并提供组关系。"
+          ],
+          "disadvantages": [
+            "大间距、跨行或异高时过渡容易跳跃。"
+          ],
+          "implementationCost": "为卡片几何、换行和失焦建立回退。",
+          "structuralConstraints": [
+            "只有同一用途和明确主入口的相邻卡片可共用背景。"
+          ],
+          "performanceRisks": [
+            "图片加载后需要更新几何，避免反复在绘制间读取。"
+          ],
+          "accessibilityRisks": [
+            "嵌套操作不能被整卡链接盖住；保留独立焦点。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "用途一致的紧凑列表卡片。"
+          ],
+          "unsuitableScenarios": [
+            "独立内容卡、跨行密集网格、含复杂嵌套操作。"
+          ],
+          "prerequisites": [
+            "静态层级可读，确认主入口和二级操作。"
+          ],
+          "componentTypes": [
+            "card"
+          ],
+          "projectConstraints": [
+            "大卡片从更接近原尺寸的背景比例试起；越组即回到静态。"
+          ]
+        }
+      },
       "sourceReferences": [
         {
           "sourceId": "refactoring-ui",
@@ -8830,7 +9497,7 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8843,7 +9510,7 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8856,7 +9523,7 @@
           "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
           "verification": "article",
           "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8869,7 +9536,7 @@
           "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
           "verification": "article",
           "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8882,12 +9549,38 @@
           "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
           "verification": "article",
           "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/springen",
+          "articleUrl": "https://wxad.design/abc/springen",
+          "author": "Aragakey.",
+          "section": "作为轻量输入框",
+          "sectionId": "作为轻量输入框",
+          "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+          "verification": "article",
+          "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/springen",
+          "articleUrl": "https://wxad.design/abc/springen",
+          "author": "Aragakey.",
+          "section": "标签页 Tabs",
+          "sectionId": "标签页-tabs",
+          "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+          "verification": "article",
+          "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         }
       ],
-      "contentHash": "04be5b41670491a4dfbc488b72c01dc5050ee67d390ca2ebb2c54bda85d84415",
-      "version": 1,
+      "contentHash": "9136e360bf3087c22bb94c831a7952c8d21e5eaca4e7c4b803cae9caee868d23",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -8925,8 +9618,51 @@
         "提供标题与关闭控件，打开时进入面板，关闭后把焦点还给触发器。"
       ],
       "implementationHints": [
-        "以 Dialog primitive 管理焦点，面板使用独立滚动容器。只有滚动到顶才向抽屉让出下拉手势。"
+        "以 Dialog primitive 管理焦点；移动端先滚动，到顶且冷却结束后才交接手势。释放后按距离、方向、速度和未保存状态选择关闭或复位；多步内容用内层位移交代方向。"
       ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "完成多步筛选时需要保留原列表和步骤关系，也要避免滚动误关。",
+          "designReasoning": "采用状态清晰的内页过渡。将 Vaul 的手势仲裁用于移动承载层，桌面悬浮是独立选择。",
+          "expectedOutcome": "切换筛选步骤时方向清楚，未提交内容在异常手势下仍受到保护。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "保留列表与表单的空间关系。"
+          ],
+          "disadvantages": [
+            "键盘、滚动和惯性边界提高实现复杂度。"
+          ],
+          "implementationCost": "独立处理桌面尺寸、移动输入、滚动仲裁、关闭和状态保护。",
+          "structuralConstraints": [
+            "页面、外层尺寸、内层步骤和滚动容器分层。"
+          ],
+          "performanceRisks": [
+            "长列表拖动优先验证 transform 的帧时间。"
+          ],
+          "accessibilityRisks": [
+            "手势与 Escape、按钮应走同一退出策略。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "有第二步筛选且要维持列表上下文。"
+          ],
+          "unsuitableScenarios": [
+            "单步简单选项或需要独立路由的长流程。"
+          ],
+          "prerequisites": [
+            "明确提交、返回、取消和未保存策略。"
+          ],
+          "componentTypes": [
+            "drawer"
+          ],
+          "projectConstraints": [
+            "用实际手机测试软键盘和惯性，测出项目自己的距离和速度阈值。"
+          ]
+        }
+      },
       "sourceReferences": [
         {
           "sourceId": "wxad",
@@ -8938,7 +9674,7 @@
           "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
           "verification": "article",
           "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8951,7 +9687,7 @@
           "locator": "https://wxad.design/abc/drawer#%E6%A1%8C%E9%9D%A2%E7%AB%AF-drawer",
           "verification": "article",
           "sectionHash": "b1324033e9d4ea766a4647f1a801987d61d40f9d12b4eed7327f0ef958a13d7a",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8964,7 +9700,7 @@
           "locator": "https://emilkowal.ski/ui/building-a-drawer-component#scrolling",
           "verification": "article",
           "sectionHash": "53b503cd0a0d1dfdf7c2cf1d7c2b204ac5df3d92836bfa398181674a84790a43",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8972,12 +9708,25 @@
           "articleId": "emil/building-a-drawer-component",
           "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
           "author": "Emil Kowalski",
-          "section": "Anatomy",
-          "sectionId": "anatomy",
-          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+          "section": "Snap points",
+          "sectionId": "snap-points",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
           "verification": "article",
-          "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-drawer-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+          "author": "Emil Kowalski",
+          "section": "Background animation",
+          "sectionId": "background-animation",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#background-animation",
+          "verification": "article",
+          "sectionHash": "289e9ae6401d6bd4fa943420976367c01b699d1d846b0a1180cbff4530f401d6",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -8990,12 +9739,64 @@
           "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
           "verification": "article",
           "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-drawer-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+          "author": "Emil Kowalski",
+          "section": "Inputs",
+          "sectionId": "inputs",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#inputs",
+          "verification": "article",
+          "sectionHash": "00444102fdb1879a348c8b3d53d2fe5f9ad9756fb62120b768385366490f868d",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/drawer",
+          "articleUrl": "https://wxad.design/abc/drawer",
+          "author": "Aragakey.",
+          "section": "滑动交互",
+          "sectionId": "滑动交互",
+          "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+          "verification": "article",
+          "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "wxad",
+          "articleId": "wxad/drawer",
+          "articleUrl": "https://wxad.design/abc/drawer",
+          "author": "Aragakey.",
+          "section": "连接",
+          "sectionId": "连接",
+          "locator": "https://wxad.design/abc/drawer#%E8%BF%9E%E6%8E%A5",
+          "verification": "article",
+          "sectionHash": "15379975504a0f4502e4e1a17120130f9338105d5827b77d9a0c7348317d3ab7",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
+          "evidenceLevel": "PRINCIPLE_DERIVED"
+        },
+        {
+          "sourceId": "emil",
+          "articleId": "emil/building-a-drawer-component",
+          "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+          "author": "Emil Kowalski",
+          "section": "Anatomy",
+          "sectionId": "anatomy",
+          "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+          "verification": "article",
+          "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         }
       ],
-      "contentHash": "e23449e964b06b9904739f892321f9ffd1a4a5f867ce66dd0a7169ebf40c1789",
-      "version": 1,
+      "contentHash": "43d0fa007cd869f96c41e4ceed08bb084853e4c4b89658ddb15a0dfc843b360f",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -9032,8 +9833,51 @@
         "保留 Dialog 标题、Escape 和焦点回归。危险操作的默认焦点落在安全选项。"
       ],
       "implementationHints": [
-        "用触发器边界计算变换原点，只在外观层使用缩放。对话框打开逻辑保持独立。"
+        "指针从可见触发位置展开；键盘可用触发器中心，无稳定锚点或减弱动效则即时出现。外观动画与焦点进入、返回独立。"
       ],
+      "analysis": {
+        "evidenceLevel": "PRINCIPLE_DERIVED",
+        "designRationale": {
+          "problemBeingSolved": "低频确认时用户应理解从哪个操作进入，又不能让重复操作变慢。",
+          "designReasoning": "为明确可见的触发点使用克制的变换原点，高频或减弱动效场景即时呈现。",
+          "expectedOutcome": "对话框语义和注意力移动明确，并保留安全的操作路径。"
+        },
+        "tradeOffs": {
+          "advantages": [
+            "保留触发来源的线索。"
+          ],
+          "disadvantages": [
+            "反复播放或错位的原点会分散注意。"
+          ],
+          "implementationCost": "处理键盘激活、触发点移除与焦点回退。",
+          "structuralConstraints": [
+            "语义层、焦点管理与外观层分开。"
+          ],
+          "performanceRisks": [
+            "一次读取开始时的几何，避免逐帧读取。"
+          ],
+          "accessibilityRisks": [
+            "依赖动画传递关键信息会遗漏减弱动效用户。"
+          ]
+        },
+        "applicability": {
+          "suitableScenarios": [
+            "可见触发控件发起的低频确认。"
+          ],
+          "unsuitableScenarios": [
+            "快捷搜索、后台触发、无稳定触发点。"
+          ],
+          "prerequisites": [
+            "标题、描述、关闭和焦点回归都能独立运行。"
+          ],
+          "componentTypes": [
+            "dialog"
+          ],
+          "projectConstraints": [
+            "0.8 是发芽案例参数，采用前需用实际尺寸与频率对照静态版本。"
+          ]
+        }
+      },
       "sourceReferences": [
         {
           "sourceId": "refactoring-ui",
@@ -9045,7 +9889,7 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -9058,7 +9902,7 @@
           "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
           "verification": "public-index",
           "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -9071,7 +9915,7 @@
           "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
           "verification": "article",
           "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -9084,7 +9928,7 @@
           "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
           "verification": "article",
           "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -9097,7 +9941,7 @@
           "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
           "verification": "article",
           "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         },
         {
@@ -9110,12 +9954,12 @@
           "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
           "verification": "article",
           "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
-          "extractedAt": "2026-11-20T09:37:38.360Z",
+          "extractedAt": "2026-11-20T12:13:08.800Z",
           "evidenceLevel": "PRINCIPLE_DERIVED"
         }
       ],
-      "contentHash": "0567f043e318b2998d502e0df26101e7184c0673a38476b45878fc5bda1ebbfa",
-      "version": 1,
+      "contentHash": "6478e5a7aa64b6f1d466bbb4dc093e12886e5f928ffb1cb97a1ed9ef9a95be37",
+      "version": 2,
       "review": {
         "status": "pending",
         "reviewedAt": null,
@@ -9251,6 +10095,13 @@
       "reason": "适用的通用组件类型。"
     },
     {
+      "from": "pattern/adaptive-popover",
+      "to": "component-type:popover",
+      "kind": "component-type",
+      "evidenceLevel": "ORIGINAL_PRACTICE",
+      "reason": "适用的通用组件类型。"
+    },
+    {
       "from": "recipe/toolbar-button",
       "to": "component-type:button",
       "kind": "component-type",
@@ -9267,13 +10118,6 @@
     {
       "from": "recipe/toolbar-button",
       "to": "interaction/hover-fill",
-      "kind": "references",
-      "evidenceLevel": "PRINCIPLE_DERIVED",
-      "reason": "配方组合了这条经过校验的知识。"
-    },
-    {
-      "from": "recipe/toolbar-button",
-      "to": "interaction/css-hover-fill",
       "kind": "references",
       "evidenceLevel": "PRINCIPLE_DERIVED",
       "reason": "配方组合了这条经过校验的知识。"

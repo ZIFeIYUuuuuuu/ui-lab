@@ -10,11 +10,15 @@ export const emptySnapshot = (): KnowledgeSnapshot => ({
   skippedKnowledgeIds: [], coverage: [],
 });
 
+export function decodeSnapshot(text: string) {
+  const snapshot = JSON.parse(text) as KnowledgeSnapshot;
+  if (snapshot.schemaVersion !== 1) throw new Error("设计知识快照版本不受支持");
+  return snapshot;
+}
+
 export async function readSnapshot() {
   try {
-    const snapshot = JSON.parse(await readFile(file, "utf8")) as KnowledgeSnapshot;
-    if (snapshot.schemaVersion !== 1) throw new Error("设计知识快照版本不受支持");
-    return snapshot;
+    return decodeSnapshot(await readFile(file, "utf8"));
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return emptySnapshot();
     throw error;

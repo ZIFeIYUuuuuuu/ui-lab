@@ -1,3 +1,4 @@
+import { verificationStatus } from "../extraction/review.ts";
 import { getComponent } from "@ui-lab/component-registry";
 import { referencesOf } from "../extraction/compile.ts";
 import type { Knowledge, KnowledgeRelation, KnowledgeSnapshot, ReviewStatus } from "../schemas/index.ts";
@@ -21,7 +22,7 @@ export function findKnowledge(snapshot: KnowledgeSnapshot, filter: KnowledgeFilt
   const records = new Map(snapshot.knowledge.map((item) => [item.id, item]));
   const reviewPathIsUsable = (item: Knowledge): boolean => {
     return item.review.status !== "rejected"
-      && (filter.review !== "approved" || item.review.status === "approved")
+      && (filter.review !== "approved" || verificationStatus(snapshot.articles, item) === "VERIFIED")
       && referencesOf(item).every(({ id }) => {
         const dependency = records.get(id);
         return dependency !== undefined && reviewPathIsUsable(dependency);
