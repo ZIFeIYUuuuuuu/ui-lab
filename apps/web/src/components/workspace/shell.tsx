@@ -34,7 +34,7 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
             </Link>
           ))}
         </nav>
-        <Link href="/connect" className="sidebar-agent" aria-current={pathname === "/connect" ? "page" : undefined}>
+        <Link href="/connect" className="sidebar-agent" data-status={state.status} aria-current={pathname === "/connect" ? "page" : undefined}>
           <Plug size={17} aria-hidden="true" />
           <span>Local Agent</span>
           <span className="status-dot" aria-hidden="true" />
@@ -45,7 +45,7 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
         <header className="workspace-header">
           <span className="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span>{title}</span>
           <div className="header-controls">
-            <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> {agentLabel}</Link>
+            <Link href="/connect" className="agent-status" data-status={state.status}><span className="status-dot" aria-hidden="true" /> {agentLabel}</Link>
             <WorkspaceControls />
           </div>
         </header>

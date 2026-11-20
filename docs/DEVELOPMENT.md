@@ -35,7 +35,7 @@ pnpm test:e2e
 - `pnpm typecheck` 校验各 workspace、测试和测试配置。
 - `pnpm test` 运行 Vitest，包括 CLI、通用工具和基础 React 组件。
 - `pnpm build` 构建 Web 与 Local Agent。
-- `pnpm test:e2e` 启动构建好的 Web，在 Chromium 测试首页与模块导航、窄屏、主题、搜索和基础组件交互。E2E 使用端口 4317，可通过 `UI_LAB_E2E_PORT` 覆盖。
+- `pnpm test:e2e` 启动构建好的 Web，在 Chromium 测试首页与模块导航、窄屏、主题、搜索、基础组件交互及临时项目扫描流程。E2E 使用端口 4317，可通过 `UI_LAB_E2E_PORT` 覆盖。
 
 ## UI 组件
 
@@ -50,3 +50,17 @@ pnpm test:e2e
 ## 验证 Codex App Server
 
 运行 `pnpm agent codex-check` 检查安装版本、实际握手及只读会话。已登录时可运行 `pnpm agent codex-check --live`，以固定的合成项目计数执行一次真实模型回合。当前验证基线为 Codex CLI 0.169.1 和 macOS。模型回合依赖本机 Codex 的文件式登录与服务可达性。
+
+
+## 验证项目扫描
+
+配对后进入 Projects，输入含有 `package.json` 的绝对目录，授权后选择 Scan project。报告在当前标签页的配对会话中可用。断开连接、撤销授权或停止 Agent 会取消本次授权。绝对路径仅由浏览器提交给回环 Agent，项目列表使用目录末段展示。
+
+正常测试使用自动创建的临时 Next.js 项目。验证真实模型回合时，使用有文件式登录的本机 Codex 执行：
+
+```sh
+UI_LAB_LIVE_CODEX=1 pnpm test tests/unit/project-live.test.ts
+UI_LAB_LIVE_CODEX=1 pnpm test:e2e --grep 'inspects a real temporary project'
+```
+
+验收比较扫描前后的 Git 状态、提交历史、文件清单及 SHA-256。浏览器测试还验证撤销后旧会话访问返回 401。Codex 不可用时，Projects 会显示静态报告和独立的 Codex 错误状态。

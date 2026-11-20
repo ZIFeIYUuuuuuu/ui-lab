@@ -1,6 +1,6 @@
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { AGENT_CLIENT_HEADER, AGENT_PORT, AGENT_PROTOCOL } from "@ui-lab/contracts";
-import type { AgentError, AgentErrorCode, AgentHealth, AgentIdentity, AgentPairingRequest, AgentPairingResponse, ProjectAuthorizationRequest, ProjectInspection, ProjectScanRequest, ScanError } from "@ui-lab/contracts";
+import type { AgentError, AgentErrorCode, AgentHealth, AgentSessionSnapshot, AgentPairingRequest, AgentPairingResponse, ProjectAuthorizationRequest, ProjectInspection, ProjectScanRequest, ScanError } from "@ui-lab/contracts";
 import { ScanFailure } from "../scanner/files.ts";
 import { createProjects } from "./projects.ts";
 import { createSessions } from "./session.ts";
@@ -21,7 +21,7 @@ const methods: Record<string, string> = {
 
 const allowedHeaders = new Set([AGENT_CLIENT_HEADER, "authorization", "content-type"]);
 
-function reply(response: ServerResponse, status: number, payload: AgentHealth | AgentIdentity | AgentPairingResponse | AgentError | ProjectInspection | ProjectInspection[] | ScanError) {
+function reply(response: ServerResponse, status: number, payload: AgentHealth | AgentSessionSnapshot | AgentPairingResponse | AgentError | ProjectInspection | ProjectInspection[] | ScanError) {
   response.writeHead(status, { "Content-Type": "application/json; charset=utf-8" });
   response.end(JSON.stringify(payload));
 }
@@ -117,7 +117,10 @@ export async function startAgent({
 
     const session = sessions.authenticate(request.headers.authorization);
     if (typeof session === "string") return fail(response, 401, session);
-    if (path === "/v1/session") return reply(response, 200, session.identity);
+    if (path === "/v1/session") {
+      const snapshot: AgentSessionSnapshot = { ...session.identity, ...projects.activity(session.signal) };
+      return reply(response, 200, snapshot);
+    }
     if (path === "/v1/disconnect" || path === "/v1/revoke") {
       sessions.clear(path === "/v1/revoke" ? "revoked" : "disconnected");
       return response.writeHead(204).end();

@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { createFixtureProject } from "../fixtures/project";
 import { startAgent } from "../../apps/local-agent/src/server/http";
 
 test("homepage leads to all five modules and the real connection status", async ({ page }) => {
@@ -101,10 +102,12 @@ test("component previews expose real actions and keyboard interaction", async ({
 
   await page.getByRole("button", { name: "Density · Comfortable" }).press("ArrowDown");
   await page.getByRole("menuitemradio", { name: "Compact" }).press("Enter");
-  await expect(page.getByRole("button", { name: "Density · Compact" })).toBeVisible();
+  await expect(page.getByRole("menu")).toBeHidden();
+  await expect(page.getByRole("button", { name: "Density · Compact" })).toBeFocused();
 
   const help = page.getByRole("button", { name: "Preview help" });
   await help.focus();
+  await expect(help).toBeFocused();
   await expect(page.getByRole("tooltip", { name: "Open contextual help" })).toBeVisible();
   await help.press("Enter");
   await expect(page.getByText("Popovers can hold short contextual content.")).toBeVisible();
@@ -134,5 +137,96 @@ test("browser discovers, pairs, disconnects and revokes a real loopback Agent", 
     }
   } finally {
     await agent.stop();
+  }
+});
+
+test("inspects a real temporary project in the browser and revokes access without changing it", async ({ page, baseURL }) => {
+  test.setTimeout(115_000);
+  const fixture = await createFixtureProject();
+  const agent = await startAgent({ webOrigin: baseURL });
+  const requireCodex = process.env.UI_LAB_LIVE_CODEX === "1";
+
+  try {
+    fixture.git("init", "-q");
+    const before = await fixture.snapshot();
+    const pairing = agent.issueCode();
+    if (!pairing) throw new Error("Could not issue a pairing code.");
+
+    await page.goto("/connect");
+    await page.getByLabel("Pairing code").fill(pairing.code);
+    const paired = page.waitForResponse((response) => response.url() === agent.url + "/v1/pair" && response.status() === 200);
+    await page.getByRole("button", { name: "Pair Agent" }).click();
+    const { token } = await (await paired).json();
+    await expect(page.getByRole("heading", { name: "Connected", exact: true })).toBeVisible();
+
+    const projects = page.getByRole("navigation", { name: "Workspace" }).getByRole("link", { name: "Projects", exact: true });
+    await projects.click();
+    await page.getByLabel("Absolute project path").fill(fixture.path);
+    await page.getByRole("button", { name: "Authorize directory" }).click();
+    await expect(page.getByRole("heading", { name: "ui-lab-fixture", exact: true })).toBeVisible();
+    await expect(page.getByText("…/project", { exact: true })).toBeVisible();
+    await expect(page.getByText(fixture.path, { exact: true })).toHaveCount(0);
+
+    const scanRequest = page.waitForResponse((response) => response.url() === agent.url + "/v1/projects/scan" && response.status() === 202);
+    await page.getByRole("button", { name: "Scan project" }).click();
+    const { project } = await (await scanRequest).json();
+    await expect(page.getByText("Scanning project", { exact: true })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Project inspection" })).toBeVisible();
+    await expect(page.getByText("Next.js, React", { exact: true })).toBeVisible();
+    if (requireCodex) {
+      await expect(page.getByText("Codex complete", { exact: true })).toBeVisible({ timeout: 95_000 });
+      await expect(page.getByText(/Codex .* · (macos|linux|windows) · ui-lab-readonly/)).toBeVisible();
+      await expect(page.getByText("Scan complete", { exact: true })).toBeVisible();
+    }
+
+    await page.getByRole("tab", { name: "Routes" }).click();
+    await expect(page.getByRole("region", { name: "Detected routes" }).getByText("/products/[id]", { exact: true })).toBeVisible();
+
+    await page.getByRole("tab", { name: "Components" }).click();
+    await page.getByLabel("Search component names").fill("Button");
+    const button = page.getByRole("button", { name: "Button", exact: true });
+    await button.click();
+    const details = page.getByRole("dialog", { name: "Button" });
+    await expect(details).toContainText("src/components/Button.tsx");
+    await expect(details).toContainText("label · required");
+    await expect(details).toContainText("sm, lg");
+    await expect(details).toContainText("/products/[id]");
+    await expect(details.getByText("2 JSX uses")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(button).toBeFocused();
+
+    await page.getByLabel("Search component names").fill("Box");
+    await page.getByRole("combobox", { name: "Component type" }).click();
+    await page.getByRole("option", { name: "Third-party", exact: true }).click();
+    await expect(page.getByRole("button", { name: "Box", exact: true })).toBeVisible();
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.getByRole("tab", { name: "Design Tokens" }).click({ timeout: 5000 });
+    await expect(page.getByRole("region", { name: "Detected design tokens" }).getByText("spacing.inset", { exact: true })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    const tabBounds = await page.getByRole("tablist", { name: "Inspection sections" }).boundingBox();
+    const tokenBounds = await page.getByRole("region", { name: "Detected design tokens" }).boundingBox();
+    expect(tabBounds!.y + tabBounds!.height).toBeLessThan(tokenBounds!.y);
+
+    await page.getByRole("link", { name: "Manage connection" }).click();
+    await page.getByRole("button", { name: "Revoke authorization" }).click();
+    await expect(page.getByRole("heading", { name: "Authorization revoked", exact: true })).toBeVisible();
+    await projects.click();
+    await expect(page.getByRole("heading", { name: "Connect the Local Agent" })).toBeVisible();
+    await expect(page.getByText("ui-lab-fixture", { exact: true })).toHaveCount(0);
+
+    const revoked = await fetch(agent.url + "/v1/projects/scan", {
+      method: "POST",
+      headers: {
+        Origin: baseURL!, Authorization: `Bearer ${token}`,
+        "X-UI-Lab-Client": "1", "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ projectId: project.id }),
+    });
+    expect(revoked.status).toBe(401);
+    expect(await fixture.snapshot()).toEqual(before);
+  } finally {
+    await agent.stop();
+    await fixture.cleanup();
   }
 });

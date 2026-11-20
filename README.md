@@ -2,7 +2,7 @@
 
 UI Lab 是面向前端项目的设计工作台。产品方向是通过本地 Codex 分析项目，结合设计知识与开源组件参考生成多个候选方案，让用户预览、比较，并批准要应用的改动。
 
-P0 提供五个工作区入口、可交互的设计系统预览和 Local Agent 诊断 CLI。Web 当前显示 Local Agent 未连接，Codex App Server 与项目访问将在 P1 开始接入。
+P1 已打通 Web、Local Agent 和 Codex App Server。配对后可授权一个项目目录，在 Projects 里只读查看项目画像、路由、组件和 Design Tokens。Component Lab 继续提供可交互的设计系统预览。
 
 ## 本地运行
 
@@ -18,9 +18,10 @@ pnpm dev
 ```sh
 pnpm agent --help
 pnpm agent doctor
+pnpm agent serve
 ```
 
-`doctor` 检查本机 Node.js、平台和 PATH 中的 Codex 可执行文件。
+保持 Agent 终端运行，在 Web 的 Local Agent 页面输入一次性配对码。进入 Projects，授权包含 `package.json` 的绝对目录并选择 Scan project。真实 Codex 分析依赖本机安装和文件式登录，静态扫描报告保留在本机会话中。
 
 ## 工程文档
 

@@ -11,6 +11,11 @@ export interface AgentIdentity {
   connectedAt: string;
 }
 
+export interface AgentSessionSnapshot extends AgentIdentity {
+  projectRevision: number;
+  scanning: boolean;
+}
+
 export interface AgentPairingResponse {
   token: string;
   session: AgentIdentity;

@@ -2,13 +2,16 @@
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { AGENT_PROTOCOL } from "@ui-lab/contracts";
-import type { AgentConnectionState, AgentHealth, AgentPairingRequest, AgentPairingResponse } from "@ui-lab/contracts";
+import type { AgentConnectionState, AgentHealth, AgentPairingRequest, AgentPairingResponse, AgentSessionSnapshot, ProjectAuthorizationRequest, ProjectInspection, ProjectScanRequest } from "@ui-lab/contracts";
 import { errorCode, isAgentIdentity, requestAgent } from "./client";
 
 type AgentContextValue = {
   state: AgentConnectionState;
   canPair: boolean;
   hasSession: boolean;
+  projects: ProjectInspection[];
+  authorize: (directory: string) => Promise<string | undefined>;
+  scan: (projectId: string) => Promise<string | undefined>;
   markNotInstalled: () => void;
   pair: (code: string) => Promise<string | undefined>;
   endSession: (reason: "disconnect" | "revoke") => Promise<string | undefined>;
@@ -38,6 +41,9 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<AgentConnectionState>({ status: "disconnected" });
   const [canPair, setCanPair] = useState(false);
   const [hasSession, setHasSession] = useState(false);
+  const [projects, setProjects] = useState<ProjectInspection[]>([]);
+  const lastRevision = useRef<number | undefined>(undefined);
+  const mutationEpoch = useRef(0);
   const token = useRef<string | undefined>(undefined);
   const offlineChoice = useRef(false);
   const endReason = useRef<"revoked" | "disconnected" | undefined>(undefined);
@@ -47,7 +53,8 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
     let timer: ReturnType<typeof setTimeout>;
     async function poll() {
       const sessionToken = token.current;
-      const stale = () => disposed || sessionToken !== token.current;
+      const epoch = mutationEpoch.current;
+      const stale = () => disposed || sessionToken !== token.current || epoch !== mutationEpoch.current;
       try {
         if (sessionToken) {
           const response = await requestAgent("/v1/session", { token: sessionToken });
@@ -56,11 +63,30 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
           if (response.status === 401) {
             token.current = undefined;
             setHasSession(false);
+            setProjects([]);
+            lastRevision.current = undefined;
             endReason.current = typeof data === "object" && data && "code" in data && data.code === "revoked"
               ? "revoked" : "disconnected";
             setState({ status: endReason.current });
-          } else if (response.ok && isAgentIdentity(data)) {
-            setState({ status: "connected", session: data });
+          } else if (response.ok && isAgentIdentity(data) && "projectRevision" in data && typeof data.projectRevision === "number"
+            && "scanning" in data && typeof data.scanning === "boolean") {
+            const snapshot: AgentSessionSnapshot = { ...data, projectRevision: data.projectRevision, scanning: data.scanning };
+            if (snapshot.projectRevision !== lastRevision.current) {
+              if (snapshot.projectRevision === 0) {
+                setProjects([]);
+              } else {
+                const inventory = await requestAgent("/v1/projects", { token: sessionToken });
+                if (!inventory.ok) throw new Error("Project inventory is unavailable.");
+                const records: ProjectInspection[] = await inventory.json();
+                if (!Array.isArray(records) || records.some((entry) => entry.report && entry.report.schemaVersion !== 1)) {
+                  throw new Error("Unrecognized project inventory.");
+                }
+                if (stale()) return;
+                setProjects(records);
+              }
+              lastRevision.current = snapshot.projectRevision;
+            }
+            setState({ status: snapshot.scanning ? "scanning" : "connected", session: snapshot });
           } else {
             setState({ status: "error", message: "The Local Agent returned an unexpected session response." });
           }
@@ -79,6 +105,8 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
       } catch {
         if (stale()) return;
         setCanPair(false);
+        setProjects([]);
+        lastRevision.current = undefined;
         setState({
           status: sessionToken || endReason.current ? endReason.current ?? "disconnected"
             : offlineChoice.current ? "not-installed" : "not-running",
@@ -106,6 +134,8 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
         return "The Local Agent returned an invalid pairing response.";
       }
       token.current = data.token;
+      lastRevision.current = undefined;
+      setProjects([]);
       endReason.current = undefined;
       offlineChoice.current = false;
       setCanPair(false);
@@ -124,7 +154,10 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
       const response = await requestAgent(`/v1/${reason}`, { method: "POST", token: sessionToken });
       if (!response.ok && response.status !== 401) return "The Local Agent could not end this session.";
       const code = response.status === 401 ? await errorCode(response) : undefined;
+      if (token.current !== sessionToken && token.current !== undefined) return undefined;
       token.current = undefined;
+      setProjects([]);
+      lastRevision.current = undefined;
       setHasSession(false);
       setCanPair(false);
       endReason.current = code === "revoked" || (response.ok && reason === "revoke") ? "revoked" : "disconnected";
@@ -135,9 +168,41 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
     }
   }
 
+  async function changeProject(
+    endpoint: "/v1/projects/authorize" | "/v1/projects/scan",
+    body: ProjectAuthorizationRequest | ProjectScanRequest,
+  ) {
+    const sessionToken = token.current;
+    if (!sessionToken) return "Pair the Local Agent before accessing projects.";
+    mutationEpoch.current++;
+
+    try {
+      const response = await requestAgent(endpoint, { token: sessionToken, method: "POST", body });
+      if (!response.ok) {
+        const error = await response.json().catch(() => undefined);
+        return typeof error?.message === "string" ? error.message.slice(0, 240) : "The Agent could not complete the project request.";
+      }
+      const record: ProjectInspection = await response.json();
+      if (sessionToken !== token.current) return "This Agent session has ended.";
+      setProjects([record]);
+      if (record.project.status === "scanning") {
+        setState((current) => current.status === "connected" ? { ...current, status: "scanning" } : current);
+      }
+      return undefined;
+    } catch {
+      return "The Local Agent could not be reached.";
+    } finally {
+      // A heartbeat might have started while the mutation was in flight.
+      mutationEpoch.current++;
+      lastRevision.current = undefined;
+    }
+  }
+
   return (
     <AgentContext.Provider value={{
-      state, canPair, hasSession, pair, endSession,
+      state, canPair, hasSession, projects, pair, endSession,
+      authorize: (directory) => changeProject("/v1/projects/authorize", { directory }),
+      scan: (projectId) => changeProject("/v1/projects/scan", { projectId }),
       markNotInstalled() {
         offlineChoice.current = true;
         setState({ status: "not-installed" });

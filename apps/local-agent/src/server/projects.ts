@@ -5,7 +5,7 @@ import { grantRoot, ScanFailure, type AuthorizedRoot } from "../scanner/files.ts
 import { detectProject, readProjectPackage } from "../scanner/project-detector.ts";
 import { scanProject } from "../scanner/scanner.ts";
 
-type ProjectRecord = ProjectInspection & { root: AuthorizedRoot };
+type ProjectRecord = ProjectInspection & { root: AuthorizedRoot; revision: number };
 
 function scanError(error: unknown): ScanError {
   return error instanceof ScanFailure ? error.detail : { code: "scan-failed", message: "The directory could not be scanned." };
@@ -17,6 +17,11 @@ export function createProjects() {
   function list(signal: AbortSignal): ProjectInspection[] {
     const record = grants.get(signal);
     return record && !signal.aborted ? [{ project: record.project, report: record.report }] : [];
+  }
+
+  function activity(signal: AbortSignal) {
+    const record = grants.get(signal);
+    return { projectRevision: record?.revision ?? 0, scanning: record?.project.status === "scanning" };
   }
 
   async function authorize(directory: string, signal: AbortSignal): Promise<ProjectInspection> {
@@ -37,7 +42,7 @@ export function createProjects() {
       frameworks: manifest.frameworks, stack: [...manifest.languages, ...manifest.styling, ...manifest.buildTools],
       authorizedAt: new Date().toISOString(), status: "ready",
     };
-    grants.set(signal, { root, project });
+    grants.set(signal, { root, project, revision: 1 });
     signal.addEventListener("abort", () => grants.delete(signal), { once: true });
     return { project };
   }
@@ -48,12 +53,14 @@ export function createProjects() {
     if (record.project.status === "scanning") return { project: record.project, report: record.report };
     record.project = { ...record.project, status: "scanning", error: undefined };
     record.report = undefined;
+    record.revision++;
 
     void (async () => {
       try {
         const local = await scanProject(record.root, projectId, AbortSignal.any([session, AbortSignal.timeout(30_000)]));
         session.throwIfAborted();
         record.report = local;
+        record.revision++;
         const { manifest } = local;
         record.project = {
           ...record.project, name: manifest.name, frameworks: manifest.frameworks,
@@ -78,12 +85,16 @@ export function createProjects() {
           } };
         }
         record.project = { ...record.project, status: "completed" };
+        record.revision++;
       } catch (error) {
-        if (!session.aborted) record.project = { ...record.project, status: "failed", error: scanError(error) };
+        if (!session.aborted) {
+          record.project = { ...record.project, status: "failed", error: scanError(error) };
+          record.revision++;
+        }
       }
     })();
     return { project: record.project };
   }
 
-  return { list, authorize, startScan };
+  return { list, activity, authorize, startScan };
 }

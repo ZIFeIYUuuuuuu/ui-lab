@@ -38,6 +38,7 @@ export function Connection() {
           description={
             state.status === "error" ? state.message
               : state.status === "connected" ? "This tab has a live session with the Local Agent."
+              : state.status === "scanning" ? "The Local Agent is inspecting an authorized project."
               : state.status === "awaiting-pairing" ? "Paste the one-time code shown in the Agent terminal."
               : offline ? "This browser could not reach the Local Agent at its loopback address."
               : state.status === "revoked" ? "The previous session and its grants are invalid."

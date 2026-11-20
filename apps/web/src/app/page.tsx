@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { Folder, Plug } from "lucide-react";
+import { Plug } from "lucide-react";
 import { Button } from "@ui-lab/ui/button";
 import { ConnectionDiagram } from "@/components/workspace/connection-diagram";
-import { EmptyState, PageHeading } from "@/components/workspace/page-content";
+import { RecentProjects } from "@/components/workspace/recent-projects";
+import { PageHeading } from "@/components/workspace/page-content";
 import { sections } from "@/components/workspace/sections";
 
 export default function Home() {
@@ -26,7 +27,7 @@ export default function Home() {
           <h2 id="recent-heading">Recent projects</h2>
           <Link href="/projects">View all projects</Link>
         </div>
-        <EmptyState icon={<Folder size={19} aria-hidden="true" />} title="No recent projects" description="Projects you open will appear here." />
+        <RecentProjects />
       </section>
       <section className="workspace-section" aria-labelledby="tools-heading">
         <div className="section-heading"><h2 id="tools-heading">Explore the workspace</h2></div>
