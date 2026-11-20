@@ -1,0 +1,20 @@
+{
+  "name": "@ui-lab/component-registry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "ingest": "node src/ingest.ts",
+    "registry": "node src/cli.ts"
+  },
+  "dependencies": {
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.2"
+  }
+}

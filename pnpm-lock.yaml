@@ -104,6 +104,16 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
 
+  packages/component-registry:
+    dependencies:
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+    devDependencies:
+      '@types/node':
+        specifier: 26.1.2
+        version: 26.1.2
+
   packages/contracts:
     devDependencies:
       typescript:

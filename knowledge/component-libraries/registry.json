@@ -1,0 +1,5197 @@
+{
+  "schemaVersion": 1,
+  "libraries": [
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "description": "可将组件源码引入项目的 React 组件库。本批采集 Radix 版本。",
+      "website": "https://ui.shadcn.com",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "defaultBranch": "main",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+          }
+        ]
+      },
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "documentation": "https://ui.shadcn.com/docs/components/radix",
+      "version": "4.23.0",
+      "sourceCommit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "radix-ui",
+      "name": "Radix UI",
+      "description": "以无障碍和可组合性为重点的 React 界面原语。",
+      "website": "https://www.radix-ui.com/primitives",
+      "repository": "https://github.com/radix-ui/primitives",
+      "defaultBranch": "main",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+          }
+        ]
+      },
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "documentation": "https://www.radix-ui.com/primitives/docs/components",
+      "version": null,
+      "sourceCommit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "base-ui",
+      "name": "Base UI",
+      "description": "提供无样式 React 原语，视觉样式由项目定义。",
+      "website": "https://base-ui.com",
+      "repository": "https://github.com/mui/base-ui",
+      "defaultBranch": "master",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+          }
+        ]
+      },
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "documentation": "https://base-ui.com/react/components",
+      "version": "1.9.0",
+      "sourceCommit": "35fb3007e948750601045d5b88404f5f49646b61",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "magic-ui",
+      "name": "Magic UI",
+      "description": "公开的 React 动效组件与独立的 Pro 扩展。本批选取公开 Registry 项。",
+      "website": "https://magicui.design",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "defaultBranch": "main",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_CORE_PAID_EXTENSIONS",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba"
+          },
+          {
+            "kind": "public-terms",
+            "url": "https://pro.magicui.design/docs/installation",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "note": "Pro 使用独立授权。本次采集范围为公开 Registry。"
+          }
+        ]
+      },
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "documentation": "https://magicui.design/docs/components",
+      "version": null,
+      "sourceCommit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion Primitives",
+      "description": "基于 React 与 Motion 的可组合动效组件。",
+      "website": "https://motion-primitives.com",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "defaultBranch": "main",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+            "path": "LICENCE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "f668f5ef3635eb906f10b1eea9a32e449eb6e1a183ab6879ef6d56c0980dd2f3"
+          }
+        ]
+      },
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "documentation": "https://github.com/ibelick/motion-primitives#readme",
+      "version": null,
+      "sourceCommit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "cult-ui",
+      "name": "Cult UI",
+      "description": "面向 React 和 Tailwind CSS 的公开组件 Registry。",
+      "website": "https://www.cult-ui.com",
+      "repository": "https://github.com/nolly-studio/cult-ui",
+      "defaultBranch": "main",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7"
+          }
+        ]
+      },
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "documentation": "https://www.cult-ui.com/docs/components",
+      "version": null,
+      "sourceCommit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    }
+  ],
+  "components": [
+    {
+      "id": "shadcn-ui/button",
+      "name": "Button",
+      "libraryId": "shadcn-ui",
+      "category": "button",
+      "description": "带有视觉层级和尺寸选项的操作按钮。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "hover",
+        "focus"
+      ],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "class-variance-authority",
+          "kind": "npm",
+          "evidenceVersion": "0.7.1",
+          "license": {
+            "id": "Apache-2.0",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/class-variance-authority/0.7.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cn",
+          "kind": "npm",
+          "evidenceVersion": "0.5.2",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/cn/0.5.2",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "radix-ui",
+          "kind": "npm",
+          "evidenceVersion": "1.8.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/radix-ui/1.8.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "props": [
+        {
+          "name": "asChild",
+          "declaredIn": "Button",
+          "required": false,
+          "type": "boolean"
+        }
+      ],
+      "variants": [
+        {
+          "name": "variant",
+          "declaredIn": "buttonVariants",
+          "options": [
+            "default",
+            "outline",
+            "secondary",
+            "ghost",
+            "destructive",
+            "link"
+          ]
+        },
+        {
+          "name": "size",
+          "declaredIn": "buttonVariants",
+          "options": [
+            "default",
+            "xs",
+            "sm",
+            "lg",
+            "icon",
+            "icon-xs",
+            "icon-sm",
+            "icon-lg"
+          ]
+        }
+      ],
+      "sourceFiles": [
+        {
+          "path": "apps/v4/registry/bases/radix/ui/button.tsx",
+          "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/button.tsx",
+          "sha256": "76c6abdf94fae4085fd6c50c97c7a99ec21240af187c63ea4b2e71551d33495f"
+        }
+      ],
+      "documentationUrl": "https://ui.shadcn.com/docs/components/radix/button",
+      "demoUrl": "https://ui.shadcn.com/docs/components/radix/button",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/button.tsx",
+            "path": "apps/v4/registry/bases/radix/ui/button.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "76c6abdf94fae4085fd6c50c97c7a99ec21240af187c63ea4b2e71551d33495f",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "4.23.0",
+      "sourceCommit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "shadcn-ui/card",
+      "name": "Card",
+      "libraryId": "shadcn-ui",
+      "category": "card",
+      "description": "将标题、内容和操作归入同一个内容容器。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "cn",
+          "kind": "npm",
+          "evidenceVersion": "0.5.2",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/cn/0.5.2",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Card",
+        "CardAction",
+        "CardContent",
+        "CardDescription",
+        "CardFooter",
+        "CardHeader",
+        "CardTitle"
+      ],
+      "props": [
+        {
+          "name": "size",
+          "declaredIn": "Card",
+          "required": false,
+          "type": "\"default\" | \"sm\""
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/v4/registry/bases/radix/ui/card.tsx",
+          "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/card.tsx",
+          "sha256": "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0"
+        }
+      ],
+      "documentationUrl": "https://ui.shadcn.com/docs/components/radix/card",
+      "demoUrl": "https://ui.shadcn.com/docs/components/radix/card",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/card.tsx",
+            "path": "apps/v4/registry/bases/radix/ui/card.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "4.23.0",
+      "sourceCommit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "shadcn-ui/dialog",
+      "name": "Dialog",
+      "libraryId": "shadcn-ui",
+      "category": "dialog",
+      "description": "使用模态层展示需要独立焦点的任务和说明。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "focus-trap",
+        "escape-dismiss"
+      ],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "@/app/(create)/components/icon-placeholder",
+          "kind": "local",
+          "license": {
+            "id": "Unknown",
+            "status": "UNKNOWN",
+            "evidence": [
+              {
+                "kind": "source-review",
+                "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/dialog.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "源码引用未能在该提交中解析。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "apps/v4/registry/bases/radix/ui/button.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/LICENSE.md",
+                "path": "LICENSE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/button.tsx",
+                "path": "apps/v4/registry/bases/radix/ui/button.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "76c6abdf94fae4085fd6c50c97c7a99ec21240af187c63ea4b2e71551d33495f",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cn",
+          "kind": "npm",
+          "evidenceVersion": "0.5.2",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/cn/0.5.2",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "radix-ui",
+          "kind": "npm",
+          "evidenceVersion": "1.8.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/radix-ui/1.8.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Dialog",
+        "DialogClose",
+        "DialogContent",
+        "DialogDescription",
+        "DialogFooter",
+        "DialogHeader",
+        "DialogOverlay",
+        "DialogPortal",
+        "DialogTitle",
+        "DialogTrigger"
+      ],
+      "props": [
+        {
+          "name": "showCloseButton",
+          "declaredIn": "DialogContent",
+          "required": false,
+          "type": "boolean"
+        },
+        {
+          "name": "showCloseButton",
+          "declaredIn": "DialogFooter",
+          "required": false,
+          "type": "boolean"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/v4/registry/bases/radix/ui/dialog.tsx",
+          "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/dialog.tsx",
+          "sha256": "71fb4e64866fa41cd770866c433342b3c469a1576d6cc7afe0b3b6cb3b06ae04"
+        }
+      ],
+      "documentationUrl": "https://ui.shadcn.com/docs/components/radix/dialog",
+      "demoUrl": "https://ui.shadcn.com/docs/components/radix/dialog",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/dialog.tsx",
+            "path": "apps/v4/registry/bases/radix/ui/dialog.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "71fb4e64866fa41cd770866c433342b3c469a1576d6cc7afe0b3b6cb3b06ae04",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "metadata-only",
+      "sourceAccessReason": "存在需要进一步核验的直接依赖。",
+      "upstreamVersion": "4.23.0",
+      "sourceCommit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "shadcn-ui/input",
+      "name": "Input",
+      "libraryId": "shadcn-ui",
+      "category": "input",
+      "description": "用于表单录入的单行文本框。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "cn",
+          "kind": "npm",
+          "evidenceVersion": "0.5.2",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/cn/0.5.2",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Input"
+      ],
+      "props": null,
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/v4/registry/bases/radix/ui/input.tsx",
+          "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/input.tsx",
+          "sha256": "df7e02c82048862d719d69c7b101de130e47f2448d3933f76317c3c853b8a01e"
+        }
+      ],
+      "documentationUrl": "https://ui.shadcn.com/docs/components/radix/input",
+      "demoUrl": "https://ui.shadcn.com/docs/components/radix/input",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/apps/v4/registry/bases/radix/ui/input.tsx",
+            "path": "apps/v4/registry/bases/radix/ui/input.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "df7e02c82048862d719d69c7b101de130e47f2448d3933f76317c3c853b8a01e",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "4.23.0",
+      "sourceCommit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "radix-ui/dialog",
+      "name": "Dialog",
+      "libraryId": "radix-ui",
+      "category": "dialog",
+      "description": "支持焦点管理、Escape 关闭和模态语义的对话框原语。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "focus-trap",
+        "escape-dismiss"
+      ],
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "dependencies": [
+        {
+          "name": "@radix-ui/env-check",
+          "kind": "npm",
+          "evidenceVersion": "0.0.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Fenv-check/0.0.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/primitive",
+          "kind": "npm",
+          "evidenceVersion": "1.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Fprimitive/1.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-compose-refs",
+          "kind": "npm",
+          "evidenceVersion": "1.1.5",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-compose-refs/1.1.5",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-context",
+          "kind": "npm",
+          "evidenceVersion": "1.3.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-context/1.3.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-dismissable-layer",
+          "kind": "npm",
+          "evidenceVersion": "1.2.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-dismissable-layer/1.2.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-focus-guards",
+          "kind": "npm",
+          "evidenceVersion": "1.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-focus-guards/1.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-focus-scope",
+          "kind": "npm",
+          "evidenceVersion": "1.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-focus-scope/1.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-id",
+          "kind": "npm",
+          "evidenceVersion": "1.1.4",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-id/1.1.4",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-portal",
+          "kind": "npm",
+          "evidenceVersion": "1.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-portal/1.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-presence",
+          "kind": "npm",
+          "evidenceVersion": "1.1.11",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-presence/1.1.11",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-primitive",
+          "kind": "npm",
+          "evidenceVersion": "2.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-primitive/2.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-slot",
+          "kind": "npm",
+          "evidenceVersion": "1.5.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-slot/1.5.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-use-controllable-state",
+          "kind": "npm",
+          "evidenceVersion": "1.3.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-controllable-state/1.3.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-use-layout-effect",
+          "kind": "npm",
+          "evidenceVersion": "1.1.4",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-layout-effect/1.1.4",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react-remove-scroll",
+          "kind": "npm",
+          "evidenceVersion": "2.7.2",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react-remove-scroll/2.7.2",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Close",
+        "Content",
+        "Description",
+        "Dialog",
+        "DialogClose",
+        "DialogCloseProps",
+        "DialogContent",
+        "DialogContentProps",
+        "DialogDescription",
+        "DialogDescriptionProps",
+        "DialogOverlay",
+        "DialogOverlayProps",
+        "DialogPortal",
+        "DialogPortalProps",
+        "DialogProps",
+        "DialogTitle",
+        "DialogTitleProps",
+        "DialogTrigger",
+        "DialogTriggerProps",
+        "Overlay",
+        "Portal",
+        "Root",
+        "Title",
+        "Trigger",
+        "WarningProvider",
+        "createDialogScope"
+      ],
+      "props": [
+        {
+          "name": "__scopeDialog",
+          "declaredIn": "ScopedProps",
+          "required": false,
+          "type": "Scope | undefined"
+        },
+        {
+          "name": "children",
+          "declaredIn": "DialogProps",
+          "required": false,
+          "type": "React.ReactNode | undefined"
+        },
+        {
+          "name": "open",
+          "declaredIn": "DialogProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "defaultOpen",
+          "declaredIn": "DialogProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "onOpenChange",
+          "declaredIn": "DialogProps",
+          "required": false,
+          "type": "{ bivarianceHack(open: boolean): void }['bivarianceHack'] | undefined"
+        },
+        {
+          "name": "modal",
+          "declaredIn": "DialogProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "children",
+          "declaredIn": "DialogPortalProps",
+          "required": false,
+          "type": "React.ReactNode | undefined"
+        },
+        {
+          "name": "container",
+          "declaredIn": "DialogPortalProps",
+          "required": false,
+          "type": "PortalProps['container'] | undefined"
+        },
+        {
+          "name": "forceMount",
+          "declaredIn": "DialogPortalProps",
+          "required": false,
+          "type": "true | undefined"
+        },
+        {
+          "name": "forceMount",
+          "declaredIn": "DialogOverlayProps",
+          "required": false,
+          "type": "true | undefined"
+        },
+        {
+          "name": "forceMount",
+          "declaredIn": "DialogContentProps",
+          "required": false,
+          "type": "true | undefined"
+        },
+        {
+          "name": "trapFocus",
+          "declaredIn": "DialogContentImplProps",
+          "required": false,
+          "type": "FocusScopeProps['trapped'] | undefined"
+        },
+        {
+          "name": "onOpenAutoFocus",
+          "declaredIn": "DialogContentImplProps",
+          "required": false,
+          "type": "FocusScopeProps['onMountAutoFocus'] | undefined"
+        },
+        {
+          "name": "onCloseAutoFocus",
+          "declaredIn": "DialogContentImplProps",
+          "required": false,
+          "type": "FocusScopeProps['onUnmountAutoFocus'] | undefined"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "packages/react/dialog/src/dialog.tsx",
+          "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/dialog/src/dialog.tsx",
+          "sha256": "f12123db9af35afdc341d71f2759027ae172762cc6693d5c08e3bb059e7ee1d1"
+        }
+      ],
+      "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "demoUrl": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/dialog/src/dialog.tsx",
+            "path": "packages/react/dialog/src/dialog.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "f12123db9af35afdc341d71f2759027ae172762cc6693d5c08e3bb059e7ee1d1",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          },
+          {
+            "kind": "package-metadata",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/dialog/package.json",
+            "path": "packages/react/dialog/package.json",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "note": "包清单声明 MIT。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "1.3.1",
+      "sourceCommit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "radix-ui/tooltip",
+      "name": "Tooltip",
+      "libraryId": "radix-ui",
+      "category": "tooltip",
+      "description": "通过悬停或聚焦显示简短上下文的提示原语。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "hover",
+        "focus"
+      ],
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "dependencies": [
+        {
+          "name": "@radix-ui/primitive",
+          "kind": "npm",
+          "evidenceVersion": "1.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Fprimitive/1.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-compose-refs",
+          "kind": "npm",
+          "evidenceVersion": "1.1.5",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-compose-refs/1.1.5",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-context",
+          "kind": "npm",
+          "evidenceVersion": "1.3.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-context/1.3.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-dismissable-layer",
+          "kind": "npm",
+          "evidenceVersion": "1.2.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-dismissable-layer/1.2.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-focus-scope",
+          "kind": "npm",
+          "evidenceVersion": "1.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-focus-scope/1.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-id",
+          "kind": "npm",
+          "evidenceVersion": "1.1.4",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-id/1.1.4",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-popper",
+          "kind": "npm",
+          "evidenceVersion": "1.4.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-popper/1.4.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-portal",
+          "kind": "npm",
+          "evidenceVersion": "1.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-portal/1.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-presence",
+          "kind": "npm",
+          "evidenceVersion": "1.1.11",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-presence/1.1.11",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-primitive",
+          "kind": "npm",
+          "evidenceVersion": "2.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-primitive/2.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-slot",
+          "kind": "npm",
+          "evidenceVersion": "1.5.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-slot/1.5.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-use-controllable-state",
+          "kind": "npm",
+          "evidenceVersion": "1.3.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-controllable-state/1.3.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-use-layout-effect",
+          "kind": "npm",
+          "evidenceVersion": "1.1.4",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-layout-effect/1.1.4",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-visually-hidden",
+          "kind": "npm",
+          "evidenceVersion": "1.2.13",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-visually-hidden/1.2.13",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Arrow",
+        "Content",
+        "Portal",
+        "Provider",
+        "Root",
+        "Tooltip",
+        "TooltipArrow",
+        "TooltipArrowProps",
+        "TooltipContent",
+        "TooltipContentProps",
+        "TooltipPortal",
+        "TooltipPortalProps",
+        "TooltipProps",
+        "TooltipProvider",
+        "TooltipProviderProps",
+        "TooltipTrigger",
+        "TooltipTriggerProps",
+        "Trigger",
+        "createTooltipScope"
+      ],
+      "props": [
+        {
+          "name": "__scopeTooltip",
+          "declaredIn": "ScopedProps",
+          "required": false,
+          "type": "Scope | undefined"
+        },
+        {
+          "name": "children",
+          "declaredIn": "TooltipProviderProps",
+          "required": true,
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "delayDuration",
+          "declaredIn": "TooltipProviderProps",
+          "required": false,
+          "type": "number | undefined"
+        },
+        {
+          "name": "skipDelayDuration",
+          "declaredIn": "TooltipProviderProps",
+          "required": false,
+          "type": "number | undefined"
+        },
+        {
+          "name": "disableHoverableContent",
+          "declaredIn": "TooltipProviderProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "children",
+          "declaredIn": "TooltipProps",
+          "required": false,
+          "type": "React.ReactNode | undefined"
+        },
+        {
+          "name": "open",
+          "declaredIn": "TooltipProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "defaultOpen",
+          "declaredIn": "TooltipProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "onOpenChange",
+          "declaredIn": "TooltipProps",
+          "required": false,
+          "type": "{ bivarianceHack(open: boolean): void }['bivarianceHack'] | undefined"
+        },
+        {
+          "name": "delayDuration",
+          "declaredIn": "TooltipProps",
+          "required": false,
+          "type": "number | undefined"
+        },
+        {
+          "name": "disableHoverableContent",
+          "declaredIn": "TooltipProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "children",
+          "declaredIn": "TooltipPortalProps",
+          "required": false,
+          "type": "React.ReactNode | undefined"
+        },
+        {
+          "name": "container",
+          "declaredIn": "TooltipPortalProps",
+          "required": false,
+          "type": "PortalProps['container'] | undefined"
+        },
+        {
+          "name": "forceMount",
+          "declaredIn": "TooltipPortalProps",
+          "required": false,
+          "type": "true | undefined"
+        },
+        {
+          "name": "forceMount",
+          "declaredIn": "TooltipContentProps",
+          "required": false,
+          "type": "true | undefined"
+        },
+        {
+          "name": "aria-label",
+          "declaredIn": "TooltipContentImplProps",
+          "required": false,
+          "type": "string | undefined"
+        },
+        {
+          "name": "onEscapeKeyDown",
+          "declaredIn": "TooltipContentImplProps",
+          "required": false,
+          "type": "DismissableLayerProps['onEscapeKeyDown'] | undefined"
+        },
+        {
+          "name": "onPointerDownOutside",
+          "declaredIn": "TooltipContentImplProps",
+          "required": false,
+          "type": "DismissableLayerProps['onPointerDownOutside'] | undefined"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "packages/react/tooltip/src/tooltip.tsx",
+          "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/tooltip/src/tooltip.tsx",
+          "sha256": "9767a44c8f89ce3ab89fd55dfbdda0b9775282a28b3786ed03855f1128ff3267"
+        }
+      ],
+      "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/tooltip",
+      "demoUrl": "https://www.radix-ui.com/primitives/docs/components/tooltip",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/tooltip/src/tooltip.tsx",
+            "path": "packages/react/tooltip/src/tooltip.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "9767a44c8f89ce3ab89fd55dfbdda0b9775282a28b3786ed03855f1128ff3267",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          },
+          {
+            "kind": "package-metadata",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/tooltip/package.json",
+            "path": "packages/react/tooltip/package.json",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "note": "包清单声明 MIT。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "1.4.1",
+      "sourceCommit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "radix-ui/tabs",
+      "name": "Tabs",
+      "libraryId": "radix-ui",
+      "category": "tabs",
+      "description": "用标签组织平级内容，并支持键盘导航。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "keyboard-navigation"
+      ],
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "dependencies": [
+        {
+          "name": "@radix-ui/primitive",
+          "kind": "npm",
+          "evidenceVersion": "1.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Fprimitive/1.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-context",
+          "kind": "npm",
+          "evidenceVersion": "1.3.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-context/1.3.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-direction",
+          "kind": "npm",
+          "evidenceVersion": "1.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-direction/1.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-id",
+          "kind": "npm",
+          "evidenceVersion": "1.1.4",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-id/1.1.4",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-presence",
+          "kind": "npm",
+          "evidenceVersion": "1.1.11",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-presence/1.1.11",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-primitive",
+          "kind": "npm",
+          "evidenceVersion": "2.2.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-primitive/2.2.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-roving-focus",
+          "kind": "npm",
+          "evidenceVersion": "1.2.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-roving-focus/1.2.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "@radix-ui/react-use-controllable-state",
+          "kind": "npm",
+          "evidenceVersion": "1.3.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-controllable-state/1.3.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Content",
+        "List",
+        "Root",
+        "Tabs",
+        "TabsContent",
+        "TabsContentProps",
+        "TabsList",
+        "TabsListProps",
+        "TabsProps",
+        "TabsTrigger",
+        "TabsTriggerProps",
+        "Trigger",
+        "createTabsScope"
+      ],
+      "props": [
+        {
+          "name": "__scopeTabs",
+          "declaredIn": "ScopedProps",
+          "required": false,
+          "type": "Scope | undefined"
+        },
+        {
+          "name": "value",
+          "declaredIn": "TabsProps",
+          "required": false,
+          "type": "string | undefined"
+        },
+        {
+          "name": "defaultValue",
+          "declaredIn": "TabsProps",
+          "required": false,
+          "type": "string | undefined"
+        },
+        {
+          "name": "onValueChange",
+          "declaredIn": "TabsProps",
+          "required": false,
+          "type": "{ bivarianceHack(value: string): void }['bivarianceHack'] | undefined"
+        },
+        {
+          "name": "orientation",
+          "declaredIn": "TabsProps",
+          "required": false,
+          "type": "RovingFocusGroupProps['orientation'] | undefined"
+        },
+        {
+          "name": "dir",
+          "declaredIn": "TabsProps",
+          "required": false,
+          "type": "RovingFocusGroupProps['dir'] | undefined"
+        },
+        {
+          "name": "activationMode",
+          "declaredIn": "TabsProps",
+          "required": false,
+          "type": "ActivationMode | undefined"
+        },
+        {
+          "name": "loop",
+          "declaredIn": "TabsListProps",
+          "required": false,
+          "type": "RovingFocusGroupProps['loop'] | undefined"
+        },
+        {
+          "name": "value",
+          "declaredIn": "TabsTriggerProps",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "value",
+          "declaredIn": "TabsContentProps",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "forceMount",
+          "declaredIn": "TabsContentProps",
+          "required": false,
+          "type": "true | undefined"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "packages/react/tabs/src/tabs.tsx",
+          "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/tabs/src/tabs.tsx",
+          "sha256": "16398e474abfd040ed77ede5e0630c199da2082bf57207e2feae4234d165c617"
+        }
+      ],
+      "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/tabs",
+      "demoUrl": "https://www.radix-ui.com/primitives/docs/components/tabs",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/tabs/src/tabs.tsx",
+            "path": "packages/react/tabs/src/tabs.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "16398e474abfd040ed77ede5e0630c199da2082bf57207e2feae4234d165c617",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          },
+          {
+            "kind": "package-metadata",
+            "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/tabs/package.json",
+            "path": "packages/react/tabs/package.json",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "note": "包清单声明 MIT。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "1.2.1",
+      "sourceCommit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "base-ui/button",
+      "name": "Button",
+      "libraryId": "base-ui",
+      "category": "button",
+      "description": "处理按钮交互语义的无样式组件。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "focus",
+        "keyboard-navigation"
+      ],
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "dependencies": [
+        {
+          "name": "packages/react/src/button/Button.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/button/Button.tsx",
+                "path": "packages/react/src/button/Button.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "fd4dc1814b342609badd55ca9cb60ed54162dd61bc5bfc5faa1d4c5bb39c4c1f",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/button/ButtonDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/button/ButtonDataAttributes.ts",
+                "path": "packages/react/src/button/ButtonDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "88414bb5082a186c8431990c18116f9f467b7b535f43d07e8a4ecacc456835a4",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/internals/types.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/internals/types.ts",
+                "path": "packages/react/src/internals/types.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "ed0c29125011488378a038fe179287809ef624d9d84389d83d7207b25e3d416a",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/internals/use-button/useButton.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/internals/use-button/useButton.ts",
+                "path": "packages/react/src/internals/use-button/useButton.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "485189b134bbd6862815e368f32c5e71616b4152ea5f59b788d8d8a63d2c5dc7",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/internals/useRenderElement.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/internals/useRenderElement.tsx",
+                "path": "packages/react/src/internals/useRenderElement.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "ce4a7452d695745276ebff8041f97039b582e69fa602c42ca8d1376ab9704afb",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Button",
+        "ButtonDataAttributes",
+        "ButtonProps",
+        "ButtonState"
+      ],
+      "props": [
+        {
+          "name": "focusableWhenDisabled",
+          "declaredIn": "ButtonProps",
+          "required": false,
+          "type": "boolean | undefined"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "packages/react/src/button/index.ts",
+          "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/button/index.ts",
+          "sha256": "0aec5d3142dc4cd8e15541db6e142cd521985f4dbc4c2d645653bbab73b0ee70"
+        },
+        {
+          "path": "packages/react/src/button/Button.tsx",
+          "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/button/Button.tsx",
+          "sha256": "fd4dc1814b342609badd55ca9cb60ed54162dd61bc5bfc5faa1d4c5bb39c4c1f"
+        }
+      ],
+      "documentationUrl": "https://base-ui.com/react/components/button",
+      "demoUrl": "https://base-ui.com/react/components/button",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/button/index.ts",
+            "path": "packages/react/src/button/index.ts",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0aec5d3142dc4cd8e15541db6e142cd521985f4dbc4c2d645653bbab73b0ee70",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/button/Button.tsx",
+            "path": "packages/react/src/button/Button.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "fd4dc1814b342609badd55ca9cb60ed54162dd61bc5bfc5faa1d4c5bb39c4c1f",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "1.9.0",
+      "sourceCommit": "35fb3007e948750601045d5b88404f5f49646b61",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "base-ui/dialog",
+      "name": "Dialog",
+      "libraryId": "base-ui",
+      "category": "dialog",
+      "description": "模态对话框组件，包含打开状态、焦点与关闭交互。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "focus-trap",
+        "escape-dismiss"
+      ],
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "dependencies": [
+        {
+          "name": "@base-ui/utils",
+          "kind": "npm",
+          "evidenceVersion": "0.5.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40base-ui%2Futils/0.5.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/backdrop/DialogBackdrop.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/backdrop/DialogBackdrop.tsx",
+                "path": "packages/react/src/dialog/backdrop/DialogBackdrop.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "bf80e1b85d76581de26ad3e389e1b29d5c276f4d220a151ad4082d67e8e07bd1",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/backdrop/DialogBackdropDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/backdrop/DialogBackdropDataAttributes.ts",
+                "path": "packages/react/src/dialog/backdrop/DialogBackdropDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "e2238099b5b52d3f02dd21673b26d1b83e9bad29a4a8b02978b26c00265b2af7",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/close/DialogClose.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/close/DialogClose.tsx",
+                "path": "packages/react/src/dialog/close/DialogClose.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "d6f7b655e3b7eea04b5c40e9c28e1f724148500de8dc57cad7c9af2fdd616bcf",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/close/DialogCloseDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/close/DialogCloseDataAttributes.ts",
+                "path": "packages/react/src/dialog/close/DialogCloseDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "88414bb5082a186c8431990c18116f9f467b7b535f43d07e8a4ecacc456835a4",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/description/DialogDescription.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/description/DialogDescription.tsx",
+                "path": "packages/react/src/dialog/description/DialogDescription.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "a31e359d619711bf1be7fb6be3fab7dc4b47b8463e9e5fc6351e9ee66da74fd9",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/index.parts.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/index.parts.ts",
+                "path": "packages/react/src/dialog/index.parts.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "f31483416fcc3e74563dcdd113c83baa6bc0f8eb3715826dfa522af15173e9ee",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/popup/DialogPopup.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/popup/DialogPopup.tsx",
+                "path": "packages/react/src/dialog/popup/DialogPopup.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "8478a2da9f4587eb79ec0a4b2392acc66189961f70a8c771b6877da2d81fd3d3",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/popup/DialogPopupCssVars.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/popup/DialogPopupCssVars.ts",
+                "path": "packages/react/src/dialog/popup/DialogPopupCssVars.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "013e4fb9491762259f31aea2d99350a10f03d315809b69d86f88ef00152543f5",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/popup/DialogPopupDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/popup/DialogPopupDataAttributes.ts",
+                "path": "packages/react/src/dialog/popup/DialogPopupDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "d905aa8d94a236dcfb0074a081740c5497e418e7a8d29ce8dfe28a8b0d0094b1",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/portal/DialogPortal.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/portal/DialogPortal.tsx",
+                "path": "packages/react/src/dialog/portal/DialogPortal.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "bc717bd9ca81ce88ddabdebab5f9e9139a3ac7c8c51efd5a8d07f87e24530418",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/root/DialogRoot.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/root/DialogRoot.tsx",
+                "path": "packages/react/src/dialog/root/DialogRoot.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "8e7438e3e022401083f619d8efde3fbfc4275f63b236b2e72ac270e51aea4d00",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/root/useRenderDialogRoot.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/root/useRenderDialogRoot.tsx",
+                "path": "packages/react/src/dialog/root/useRenderDialogRoot.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "1cfb0008efc4865c2eaa244c8f7501ac72e6612ca70fb82ea34be1096aba1c65",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/store/DialogHandle.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/store/DialogHandle.ts",
+                "path": "packages/react/src/dialog/store/DialogHandle.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "b9b6c343a007278504bf35e0600abc377447a336ac68e7b7a40a6dbc4deb7f6a",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/title/DialogTitle.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/title/DialogTitle.tsx",
+                "path": "packages/react/src/dialog/title/DialogTitle.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "0994e941ca82ade7495c441f154076cd11484ebfd3507d39724c2801c7bbc613",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/trigger/DialogTrigger.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/trigger/DialogTrigger.tsx",
+                "path": "packages/react/src/dialog/trigger/DialogTrigger.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "e02dad4d7cf6fe3d2440a618cd19022a449bcceed575f6280f27964c57a7dfd1",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/trigger/DialogTriggerDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/trigger/DialogTriggerDataAttributes.ts",
+                "path": "packages/react/src/dialog/trigger/DialogTriggerDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "35856407f19c66131429185bdfac9a29e7402ebb7b01cc118c83b3a7ab545805",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/viewport/DialogViewport.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/viewport/DialogViewport.tsx",
+                "path": "packages/react/src/dialog/viewport/DialogViewport.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "a642d8a5637c76576f278f923b8d34840c681be323cb45b1ff3d46dee92c7a15",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/dialog/viewport/DialogViewportDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/viewport/DialogViewportDataAttributes.ts",
+                "path": "packages/react/src/dialog/viewport/DialogViewportDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "d905aa8d94a236dcfb0074a081740c5497e418e7a8d29ce8dfe28a8b0d0094b1",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/internals/createBaseUIEventDetails.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/internals/createBaseUIEventDetails.ts",
+                "path": "packages/react/src/internals/createBaseUIEventDetails.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "792081df19ad89f3af82fc7cdbaa42bc57da8bb30029d42173d23f225c2df871",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/internals/reasons.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/internals/reasons.ts",
+                "path": "packages/react/src/internals/reasons.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "694b1512f2dd9c999e97899e1fe9ea0f189fbe8476fcbc0f957cd786806c4abf",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/utils/popups/popupRoot.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/utils/popups/popupRoot.tsx",
+                "path": "packages/react/src/utils/popups/popupRoot.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "724a5b0bd581a161b0fdd379a21ecbbfe3a5bea5ed373829319455bcda8b5207",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Dialog",
+        "DialogBackdropDataAttributes",
+        "DialogCloseDataAttributes",
+        "DialogPopupCssVariables",
+        "DialogPopupDataAttributes",
+        "DialogRoot",
+        "DialogRootActions",
+        "DialogRootChangeEventDetails",
+        "DialogRootChangeEventReason",
+        "DialogRootProps",
+        "DialogRootState",
+        "DialogTriggerDataAttributes",
+        "DialogViewportDataAttributes"
+      ],
+      "props": [
+        {
+          "name": "open",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "defaultOpen",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "modal",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "boolean | 'trap-focus' | undefined"
+        },
+        {
+          "name": "onOpenChange",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "((open: boolean, eventDetails: DialogRoot.ChangeEventDetails) => void) | undefined"
+        },
+        {
+          "name": "onOpenChangeComplete",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "((open: boolean) => void) | undefined"
+        },
+        {
+          "name": "disablePointerDismissal",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "actionsRef",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "React.RefObject<DialogRoot.Actions | null> | undefined"
+        },
+        {
+          "name": "handle",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "DialogHandle<Payload> | undefined"
+        },
+        {
+          "name": "children",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "React.ReactNode | PayloadChildRenderFunction<Payload>"
+        },
+        {
+          "name": "triggerId",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "string | null | undefined"
+        },
+        {
+          "name": "defaultTriggerId",
+          "declaredIn": "DialogRootProps",
+          "required": false,
+          "type": "string | null | undefined"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "packages/react/src/dialog/index.ts",
+          "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/index.ts",
+          "sha256": "09ef5110aa050432d14da76835750593c4db00732ef507e534676c774722c723"
+        },
+        {
+          "path": "packages/react/src/dialog/root/DialogRoot.tsx",
+          "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/root/DialogRoot.tsx",
+          "sha256": "8e7438e3e022401083f619d8efde3fbfc4275f63b236b2e72ac270e51aea4d00"
+        }
+      ],
+      "documentationUrl": "https://base-ui.com/react/components/dialog",
+      "demoUrl": "https://base-ui.com/react/components/dialog",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/index.ts",
+            "path": "packages/react/src/dialog/index.ts",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "09ef5110aa050432d14da76835750593c4db00732ef507e534676c774722c723",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/dialog/root/DialogRoot.tsx",
+            "path": "packages/react/src/dialog/root/DialogRoot.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "8e7438e3e022401083f619d8efde3fbfc4275f63b236b2e72ac270e51aea4d00",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "1.9.0",
+      "sourceCommit": "35fb3007e948750601045d5b88404f5f49646b61",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "base-ui/tooltip",
+      "name": "Tooltip",
+      "libraryId": "base-ui",
+      "category": "tooltip",
+      "description": "用于短提示的浮层组件，可在悬停或聚焦时显示。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "hover",
+        "focus"
+      ],
+      "framework": "React",
+      "styling": [
+        "Unstyled"
+      ],
+      "dependencies": [
+        {
+          "name": "@base-ui/utils",
+          "kind": "npm",
+          "evidenceVersion": "0.5.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40base-ui%2Futils/0.5.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/internals/createBaseUIEventDetails.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/internals/createBaseUIEventDetails.ts",
+                "path": "packages/react/src/internals/createBaseUIEventDetails.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "792081df19ad89f3af82fc7cdbaa42bc57da8bb30029d42173d23f225c2df871",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/internals/reasons.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/internals/reasons.ts",
+                "path": "packages/react/src/internals/reasons.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "694b1512f2dd9c999e97899e1fe9ea0f189fbe8476fcbc0f957cd786806c4abf",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/merge-props/index.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/merge-props/index.ts",
+                "path": "packages/react/src/merge-props/index.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "4881819e46f8b81cc6e90add34bc5a87cf924596e007785da31eed500414222f",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/arrow/TooltipArrow.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/arrow/TooltipArrow.tsx",
+                "path": "packages/react/src/tooltip/arrow/TooltipArrow.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "d2c12a6ec3137c1299115359506cea3d4ded2f9407ffef90efe25021287ae586",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/arrow/TooltipArrowDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/arrow/TooltipArrowDataAttributes.ts",
+                "path": "packages/react/src/tooltip/arrow/TooltipArrowDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "752ea5f8b5add4c9b717b723937aee7a28a8f50c6b04e31ba3dbc5c5d286b0a1",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/index.parts.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/index.parts.ts",
+                "path": "packages/react/src/tooltip/index.parts.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "1acc93db080b60e1d4ec51956f353f47f44742a61e9d970e0d50f363f14f22da",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/popup/TooltipPopup.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/popup/TooltipPopup.tsx",
+                "path": "packages/react/src/tooltip/popup/TooltipPopup.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "1211bf69fde3b82149ca21e5d2f55c068f7c827e1286ecc19724252981123ddc",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/popup/TooltipPopupDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/popup/TooltipPopupDataAttributes.ts",
+                "path": "packages/react/src/tooltip/popup/TooltipPopupDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "a13ce7b0005a88d945e764e2cfe371c543961c779b8d53f24e5ad3e398673c95",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/portal/TooltipPortal.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/portal/TooltipPortal.tsx",
+                "path": "packages/react/src/tooltip/portal/TooltipPortal.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "e8e3c243e963e425b9d7b2c42faacbac259688f94b4dbe30552c3bc9a73cba63",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/positioner/TooltipPositioner.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/positioner/TooltipPositioner.tsx",
+                "path": "packages/react/src/tooltip/positioner/TooltipPositioner.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "7d6744f3ad72ec1c376e627b4db4f4ef1fdfc8808ce2429bc1dffc2e7f9f69d0",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/positioner/TooltipPositionerCssVars.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/positioner/TooltipPositionerCssVars.ts",
+                "path": "packages/react/src/tooltip/positioner/TooltipPositionerCssVars.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "fedfef5e629de03b7760327952b1632b7fcc0c13c10343dc577294bd2b11b542",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/positioner/TooltipPositionerDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/positioner/TooltipPositionerDataAttributes.ts",
+                "path": "packages/react/src/tooltip/positioner/TooltipPositionerDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "f1dc28a9e09f785a3874235af1a09ade1ce57fc528007c6a3076ee4724b6200c",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/provider/TooltipProvider.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/provider/TooltipProvider.tsx",
+                "path": "packages/react/src/tooltip/provider/TooltipProvider.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "d24998f77594658616cd685cfe65f7f65c06575868aa0cc95aaf832e84f11ee5",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/root/TooltipRoot.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/root/TooltipRoot.tsx",
+                "path": "packages/react/src/tooltip/root/TooltipRoot.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "4565ed0796682120584e125554c63d068852756c6ba93f0d61be97dda43e4474",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/root/TooltipRootContext.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/root/TooltipRootContext.ts",
+                "path": "packages/react/src/tooltip/root/TooltipRootContext.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "051358e511413311e82e62294f4fd8cd592a39682cc2139e5e9da2653a590b81",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/store/TooltipHandle.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/store/TooltipHandle.ts",
+                "path": "packages/react/src/tooltip/store/TooltipHandle.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "d9fa6d1174e11879d0e28fef1ad72873f529c21ab6f0578ed99ce6d62b79b28a",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/store/TooltipStore.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/store/TooltipStore.ts",
+                "path": "packages/react/src/tooltip/store/TooltipStore.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "3953ae08b262ceef3d4c7d459842aba1b998284676c166839d87c7afb4791ee9",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/trigger/TooltipTrigger.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/trigger/TooltipTrigger.tsx",
+                "path": "packages/react/src/tooltip/trigger/TooltipTrigger.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "a55c60e049a9337f3779e0449fab5ac9047ba9c0bbb34736c6a93ca09f51bdc4",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/trigger/TooltipTriggerDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/trigger/TooltipTriggerDataAttributes.ts",
+                "path": "packages/react/src/tooltip/trigger/TooltipTriggerDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "51621e9ec46f54fc5b4ddde2bf7dbc4e732e080cf43a8e9cdff5cc4c49dfe8bf",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/viewport/TooltipViewport.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/viewport/TooltipViewport.tsx",
+                "path": "packages/react/src/tooltip/viewport/TooltipViewport.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "bd5dd6a0c62c72f44e3cb619cad5c323f9d2f606f2d9df4ff9f38f6e786b18d5",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/viewport/TooltipViewportCssVars.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/viewport/TooltipViewportCssVars.ts",
+                "path": "packages/react/src/tooltip/viewport/TooltipViewportCssVars.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "f9dddda047401345f05809796e771f5a204664ff6c828c82e0eb314198a1c57a",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/tooltip/viewport/TooltipViewportDataAttributes.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/viewport/TooltipViewportDataAttributes.ts",
+                "path": "packages/react/src/tooltip/viewport/TooltipViewportDataAttributes.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "f088bdb34bb9dd284a03d40c6ace17e4180f222945a6a589eb54fa3693764379",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/utils/popups/interactions/useClientPoint.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/utils/popups/interactions/useClientPoint.ts",
+                "path": "packages/react/src/utils/popups/interactions/useClientPoint.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "08b6415e8a45b17676c4376170fac01fef5c9a0233cfae48c4e99d6c70a54810",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/utils/popups/interactions/useDismiss.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/utils/popups/interactions/useDismiss.ts",
+                "path": "packages/react/src/utils/popups/interactions/useDismiss.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "c8715b2d298741ee2152e9b77ba9606617177d7b950e7a34e73f9df42d3e3486",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/utils/popups/popupRoot.tsx",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/utils/popups/popupRoot.tsx",
+                "path": "packages/react/src/utils/popups/popupRoot.tsx",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "724a5b0bd581a161b0fdd379a21ecbbfe3a5bea5ed373829319455bcda8b5207",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "packages/react/src/utils/popups/popupStoreUtils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+                "path": "LICENSE",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/utils/popups/popupStoreUtils.ts",
+                "path": "packages/react/src/utils/popups/popupStoreUtils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "0dab3d926d18a1c9a19dcb3ea005fdbf4b55b7e9bda84d6ecb7aea09bfb40a8f",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Tooltip",
+        "TooltipArrowDataAttributes",
+        "TooltipPopupDataAttributes",
+        "TooltipPositionerCssVariables",
+        "TooltipPositionerDataAttributes",
+        "TooltipRoot",
+        "TooltipRootActions",
+        "TooltipRootChangeEventDetails",
+        "TooltipRootChangeEventReason",
+        "TooltipRootProps",
+        "TooltipRootState",
+        "TooltipTriggerDataAttributes",
+        "TooltipViewportCssVariables",
+        "TooltipViewportDataAttributes"
+      ],
+      "props": [
+        {
+          "name": "defaultOpen",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "open",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "onOpenChange",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "((open: boolean, eventDetails: TooltipRoot.ChangeEventDetails) => void) | undefined"
+        },
+        {
+          "name": "onOpenChangeComplete",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "((open: boolean) => void) | undefined"
+        },
+        {
+          "name": "disableHoverablePopup",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "trackCursorAxis",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "'none' | 'x' | 'y' | 'both' | undefined"
+        },
+        {
+          "name": "actionsRef",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "React.RefObject<TooltipRoot.Actions | null> | undefined"
+        },
+        {
+          "name": "disabled",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "handle",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "TooltipHandle<Payload> | undefined"
+        },
+        {
+          "name": "children",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "React.ReactNode | PayloadChildRenderFunction<Payload>"
+        },
+        {
+          "name": "triggerId",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "string | null | undefined"
+        },
+        {
+          "name": "defaultTriggerId",
+          "declaredIn": "TooltipRootProps",
+          "required": false,
+          "type": "string | null | undefined"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "packages/react/src/tooltip/index.ts",
+          "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/index.ts",
+          "sha256": "f5d8a8de0550640fec5e375ef3a47fcfc86a492f99a4e0315014eec20bd72a64"
+        },
+        {
+          "path": "packages/react/src/tooltip/root/TooltipRoot.tsx",
+          "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/root/TooltipRoot.tsx",
+          "sha256": "4565ed0796682120584e125554c63d068852756c6ba93f0d61be97dda43e4474"
+        }
+      ],
+      "documentationUrl": "https://base-ui.com/react/components/tooltip",
+      "demoUrl": "https://base-ui.com/react/components/tooltip",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+            "path": "LICENSE",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/index.ts",
+            "path": "packages/react/src/tooltip/index.ts",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "f5d8a8de0550640fec5e375ef3a47fcfc86a492f99a4e0315014eec20bd72a64",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/packages/react/src/tooltip/root/TooltipRoot.tsx",
+            "path": "packages/react/src/tooltip/root/TooltipRoot.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "4565ed0796682120584e125554c63d068852756c6ba93f0d61be97dda43e4474",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": "1.9.0",
+      "sourceCommit": "35fb3007e948750601045d5b88404f5f49646b61",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "magic-ui/magic-card",
+      "name": "Magic Card",
+      "libraryId": "magic-ui",
+      "category": "card",
+      "description": "跟随指针位置显示径向渐变高亮的卡片。",
+      "capabilities": [
+        "mouse-tracking",
+        "radial-gradient"
+      ],
+      "visualTags": [
+        "spotlight",
+        "gradient"
+      ],
+      "interactionTags": [
+        "cursor-follow",
+        "hover"
+      ],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "apps/www/lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+                "path": "LICENSE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/lib/utils.ts",
+                "path": "apps/www/lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "e7c07dc285a0a7ad16ca4c94204ca97cb94face47004827fc6bece0d28a9394c",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "motion",
+          "kind": "npm",
+          "evidenceVersion": "14.14.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/motion/14.14.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "MagicCard"
+      ],
+      "props": [
+        {
+          "name": "children",
+          "declaredIn": "MagicCardBaseProps",
+          "required": false,
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "className",
+          "declaredIn": "MagicCardBaseProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "gradientSize",
+          "declaredIn": "MagicCardBaseProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "gradientFrom",
+          "declaredIn": "MagicCardBaseProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "gradientTo",
+          "declaredIn": "MagicCardBaseProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "mode",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "\"gradient\""
+        },
+        {
+          "name": "gradientColor",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "gradientOpacity",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "glowFrom",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "never"
+        },
+        {
+          "name": "glowTo",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "never"
+        },
+        {
+          "name": "glowAngle",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "never"
+        },
+        {
+          "name": "glowSize",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "never"
+        },
+        {
+          "name": "glowBlur",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "never"
+        },
+        {
+          "name": "glowOpacity",
+          "declaredIn": "MagicCardGradientProps",
+          "required": false,
+          "type": "never"
+        },
+        {
+          "name": "mode",
+          "declaredIn": "MagicCardOrbProps",
+          "required": true,
+          "type": "\"orb\""
+        },
+        {
+          "name": "glowFrom",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "glowTo",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "glowAngle",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "glowSize",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "glowBlur",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "glowOpacity",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "gradientColor",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "never"
+        },
+        {
+          "name": "gradientOpacity",
+          "declaredIn": "MagicCardOrbProps",
+          "required": false,
+          "type": "never"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/www/registry/magicui/magic-card.tsx",
+          "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/registry/magicui/magic-card.tsx",
+          "sha256": "b6ed8ac1dda703f9d7b1b89bbca0162d5ae17c8144c947d663cdac35c29b47a2"
+        }
+      ],
+      "documentationUrl": "https://magicui.design/docs/components/magic-card",
+      "demoUrl": "https://magicui.design/docs/components/magic-card",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/registry/magicui/magic-card.tsx",
+            "path": "apps/www/registry/magicui/magic-card.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "b6ed8ac1dda703f9d7b1b89bbca0162d5ae17c8144c947d663cdac35c29b47a2",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "magic-ui/border-beam",
+      "name": "Border Beam",
+      "libraryId": "magic-ui",
+      "category": "decoration",
+      "description": "沿容器边缘移动的渐变光束。",
+      "capabilities": [],
+      "visualTags": [
+        "border-animation",
+        "glow",
+        "gradient"
+      ],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "apps/www/lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+                "path": "LICENSE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/lib/utils.ts",
+                "path": "apps/www/lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "e7c07dc285a0a7ad16ca4c94204ca97cb94face47004827fc6bece0d28a9394c",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "motion",
+          "kind": "npm",
+          "evidenceVersion": "14.14.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/motion/14.14.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "BorderBeam"
+      ],
+      "props": [
+        {
+          "name": "size",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "duration",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "delay",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "colorFrom",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "colorTo",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "transition",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "Transition"
+        },
+        {
+          "name": "className",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "style",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "React.CSSProperties"
+        },
+        {
+          "name": "reverse",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "boolean"
+        },
+        {
+          "name": "initialOffset",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "borderWidth",
+          "declaredIn": "BorderBeamProps",
+          "required": false,
+          "type": "number"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/www/registry/magicui/border-beam.tsx",
+          "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/registry/magicui/border-beam.tsx",
+          "sha256": "ccdfb52cb8f2089e7823a9edfe9c3a52e52ab6759ed5b91d184b1e2bb80cf414"
+        }
+      ],
+      "documentationUrl": "https://magicui.design/docs/components/border-beam",
+      "demoUrl": "https://magicui.design/docs/components/border-beam",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/registry/magicui/border-beam.tsx",
+            "path": "apps/www/registry/magicui/border-beam.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "ccdfb52cb8f2089e7823a9edfe9c3a52e52ab6759ed5b91d184b1e2bb80cf414",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "magic-ui/animated-gradient-text",
+      "name": "Animated Gradient Text",
+      "libraryId": "magic-ui",
+      "category": "text",
+      "description": "用动画改变文字的渐变显示。",
+      "capabilities": [],
+      "visualTags": [
+        "gradient"
+      ],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "apps/www/lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+                "path": "LICENSE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/lib/utils.ts",
+                "path": "apps/www/lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "e7c07dc285a0a7ad16ca4c94204ca97cb94face47004827fc6bece0d28a9394c",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "AnimatedGradientText",
+        "AnimatedGradientTextProps"
+      ],
+      "props": [
+        {
+          "name": "speed",
+          "declaredIn": "AnimatedGradientTextProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "colorFrom",
+          "declaredIn": "AnimatedGradientTextProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "colorTo",
+          "declaredIn": "AnimatedGradientTextProps",
+          "required": false,
+          "type": "string"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/www/registry/magicui/animated-gradient-text.tsx",
+          "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/registry/magicui/animated-gradient-text.tsx",
+          "sha256": "e5f0b81be1a9dc707199c2fd10c588bde872c72a02e2eb6d195d080112a34692"
+        }
+      ],
+      "documentationUrl": "https://magicui.design/docs/components/animated-gradient-text",
+      "demoUrl": "https://magicui.design/docs/components/animated-gradient-text",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/apps/www/registry/magicui/animated-gradient-text.tsx",
+            "path": "apps/www/registry/magicui/animated-gradient-text.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "e5f0b81be1a9dc707199c2fd10c588bde872c72a02e2eb6d195d080112a34692",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "motion-primitives/spotlight",
+      "name": "Spotlight",
+      "libraryId": "motion-primitives",
+      "category": "decoration",
+      "description": "在容器中用径向渐变追踪鼠标位置。",
+      "capabilities": [
+        "mouse-tracking",
+        "radial-gradient"
+      ],
+      "visualTags": [
+        "spotlight",
+        "gradient"
+      ],
+      "interactionTags": [
+        "cursor-follow",
+        "spring"
+      ],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+                "path": "LICENCE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "f668f5ef3635eb906f10b1eea9a32e449eb6e1a183ab6879ef6d56c0980dd2f3"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/lib/utils.ts",
+                "path": "lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "9304a861c8673bee09e0f12de31773abbde503b02e59dfd74763ddec2e37cf05",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "motion",
+          "kind": "npm",
+          "evidenceVersion": "14.14.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/motion/14.14.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "Spotlight",
+        "SpotlightProps"
+      ],
+      "props": [
+        {
+          "name": "className",
+          "declaredIn": "SpotlightProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "size",
+          "declaredIn": "SpotlightProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "springOptions",
+          "declaredIn": "SpotlightProps",
+          "required": false,
+          "type": "SpringOptions"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "components/core/spotlight.tsx",
+          "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/spotlight.tsx",
+          "sha256": "04419912db5ebe72a03199a39265a3db33398b3c48c0e854e9fb5be604700041"
+        }
+      ],
+      "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spotlight/page.mdx",
+      "demoUrl": null,
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+            "path": "LICENCE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "f668f5ef3635eb906f10b1eea9a32e449eb6e1a183ab6879ef6d56c0980dd2f3"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/spotlight.tsx",
+            "path": "components/core/spotlight.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "04419912db5ebe72a03199a39265a3db33398b3c48c0e854e9fb5be604700041",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "motion-primitives/animated-group",
+      "name": "Animated Group",
+      "libraryId": "motion-primitives",
+      "category": "layout",
+      "description": "为同组的子元素安排进入动画和错峰播放。",
+      "capabilities": [
+        "stagger",
+        "fade",
+        "scale"
+      ],
+      "visualTags": [],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "motion",
+          "kind": "npm",
+          "evidenceVersion": "14.14.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/motion/14.14.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "AnimatedGroup",
+        "AnimatedGroupProps",
+        "PresetType"
+      ],
+      "props": [
+        {
+          "name": "children",
+          "declaredIn": "AnimatedGroupProps",
+          "required": true,
+          "type": "ReactNode"
+        },
+        {
+          "name": "className",
+          "declaredIn": "AnimatedGroupProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "variants",
+          "declaredIn": "AnimatedGroupProps",
+          "required": false,
+          "type": "{ container?: Variants; item?: Variants; }"
+        },
+        {
+          "name": "preset",
+          "declaredIn": "AnimatedGroupProps",
+          "required": false,
+          "type": "PresetType"
+        },
+        {
+          "name": "as",
+          "declaredIn": "AnimatedGroupProps",
+          "required": false,
+          "type": "React.ElementType"
+        },
+        {
+          "name": "asChild",
+          "declaredIn": "AnimatedGroupProps",
+          "required": false,
+          "type": "React.ElementType"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "components/core/animated-group.tsx",
+          "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/animated-group.tsx",
+          "sha256": "0c162bbdd3c332e7aa113cd7ddfa7ac36de3184866cb82ad9140525561e08c35"
+        }
+      ],
+      "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-group/page.mdx",
+      "demoUrl": null,
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+            "path": "LICENCE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "f668f5ef3635eb906f10b1eea9a32e449eb6e1a183ab6879ef6d56c0980dd2f3"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/animated-group.tsx",
+            "path": "components/core/animated-group.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "0c162bbdd3c332e7aa113cd7ddfa7ac36de3184866cb82ad9140525561e08c35",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "motion-primitives/text-effect",
+      "name": "Text Effect",
+      "libraryId": "motion-primitives",
+      "category": "text",
+      "description": "按字符、词或行编排文本过渡。",
+      "capabilities": [
+        "stagger",
+        "fade",
+        "slide"
+      ],
+      "visualTags": [],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+                "path": "LICENCE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "f668f5ef3635eb906f10b1eea9a32e449eb6e1a183ab6879ef6d56c0980dd2f3"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/lib/utils.ts",
+                "path": "lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "9304a861c8673bee09e0f12de31773abbde503b02e59dfd74763ddec2e37cf05",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "motion",
+          "kind": "npm",
+          "evidenceVersion": "14.14.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/motion/14.14.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "PerType",
+        "PresetType",
+        "TextEffect",
+        "TextEffectProps"
+      ],
+      "props": [
+        {
+          "name": "children",
+          "declaredIn": "TextEffectProps",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "name": "per",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "PerType"
+        },
+        {
+          "name": "as",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "keyof React.JSX.IntrinsicElements"
+        },
+        {
+          "name": "variants",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "{ container?: Variants; item?: Variants; }"
+        },
+        {
+          "name": "className",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "preset",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "PresetType"
+        },
+        {
+          "name": "delay",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "speedReveal",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "speedSegment",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "number"
+        },
+        {
+          "name": "trigger",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "boolean"
+        },
+        {
+          "name": "onAnimationComplete",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "() => void"
+        },
+        {
+          "name": "onAnimationStart",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "() => void"
+        },
+        {
+          "name": "segmentWrapperClassName",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "containerTransition",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "Transition"
+        },
+        {
+          "name": "segmentTransition",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "Transition"
+        },
+        {
+          "name": "style",
+          "declaredIn": "TextEffectProps",
+          "required": false,
+          "type": "React.CSSProperties"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "components/core/text-effect.tsx",
+          "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-effect.tsx",
+          "sha256": "4b93c0ea6b9d747d69b7a244d5279f790a11a784e73713f3fe17a636abf53484"
+        }
+      ],
+      "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/page.mdx",
+      "demoUrl": null,
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+            "path": "LICENCE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "f668f5ef3635eb906f10b1eea9a32e449eb6e1a183ab6879ef6d56c0980dd2f3"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-effect.tsx",
+            "path": "components/core/text-effect.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "4b93c0ea6b9d747d69b7a244d5279f790a11a784e73713f3fe17a636abf53484",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "cult-ui/shift-card",
+      "name": "Shift Card",
+      "libraryId": "cult-ui",
+      "category": "card",
+      "description": "在悬停时以位移组织卡片内容的动效组件。",
+      "capabilities": [],
+      "visualTags": [],
+      "interactionTags": [
+        "hover",
+        "slide"
+      ],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "apps/www/lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+                "path": "LICENSE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/lib/utils.ts",
+                "path": "apps/www/lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "7cf92ac6e9a70c0c68a993becf674ec7c373653bc5dc3379e366c352e5ee1a41",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "motion",
+          "kind": "npm",
+          "evidenceVersion": "14.14.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/motion/14.14.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "ShiftCard",
+        "ShiftCardContent",
+        "ShiftCardHeader",
+        "default"
+      ],
+      "props": [
+        {
+          "name": "className",
+          "declaredIn": "ShiftCardProps",
+          "required": false,
+          "type": "string"
+        },
+        {
+          "name": "topContent",
+          "declaredIn": "ShiftCardProps",
+          "required": false,
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "middleContent",
+          "declaredIn": "ShiftCardProps",
+          "required": false,
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "topAnimateContent",
+          "declaredIn": "ShiftCardProps",
+          "required": false,
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "bottomContent",
+          "declaredIn": "ShiftCardProps",
+          "required": false,
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "isHovered",
+          "declaredIn": "ShiftCardContentProps",
+          "required": true,
+          "type": "boolean"
+        }
+      ],
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/www/registry/default/ui/shift-card.tsx",
+          "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/shift-card.tsx",
+          "sha256": "69baa5dd8c6350ff08ca08c5f8e8cd3c90e21b313245786a933aa5860fc4a43b"
+        }
+      ],
+      "documentationUrl": "https://www.cult-ui.com/docs/components/shift-card",
+      "demoUrl": "https://www.cult-ui.com/docs/components/shift-card",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/shift-card.tsx",
+            "path": "apps/www/registry/default/ui/shift-card.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "69baa5dd8c6350ff08ca08c5f8e8cd3c90e21b313245786a933aa5860fc4a43b",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "cult-ui/gradient-heading",
+      "name": "Gradient Heading",
+      "libraryId": "cult-ui",
+      "category": "text",
+      "description": "为标题设置渐变、尺寸和重量等样式。",
+      "capabilities": [],
+      "visualTags": [
+        "gradient"
+      ],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "@radix-ui/react-slot",
+          "kind": "npm",
+          "evidenceVersion": "1.5.0",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/%40radix-ui%2Freact-slot/1.5.0",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "apps/www/lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+                "path": "LICENSE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/lib/utils.ts",
+                "path": "apps/www/lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "7cf92ac6e9a70c0c68a993becf674ec7c373653bc5dc3379e366c352e5ee1a41",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "class-variance-authority",
+          "kind": "npm",
+          "evidenceVersion": "0.7.1",
+          "license": {
+            "id": "Apache-2.0",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/class-variance-authority/0.7.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "GradientHeading",
+        "HeadingProps",
+        "Size",
+        "Variant",
+        "Weight",
+        "headingVariants"
+      ],
+      "props": [
+        {
+          "name": "asChild",
+          "declaredIn": "HeadingProps",
+          "required": false,
+          "type": "boolean"
+        },
+        {
+          "name": "children",
+          "declaredIn": "HeadingProps",
+          "required": true,
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "className",
+          "declaredIn": "HeadingProps",
+          "required": false,
+          "type": "string"
+        }
+      ],
+      "variants": [
+        {
+          "name": "variant",
+          "declaredIn": "headingVariants",
+          "options": [
+            "default",
+            "pink",
+            "light",
+            "secondary"
+          ]
+        },
+        {
+          "name": "size",
+          "declaredIn": "headingVariants",
+          "options": [
+            "default",
+            "xxs",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "xll",
+            "xxl",
+            "xxxl"
+          ]
+        },
+        {
+          "name": "weight",
+          "declaredIn": "headingVariants",
+          "options": [
+            "default",
+            "thin",
+            "base",
+            "semi",
+            "bold",
+            "black"
+          ]
+        }
+      ],
+      "sourceFiles": [
+        {
+          "path": "apps/www/registry/default/ui/gradient-heading.tsx",
+          "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/gradient-heading.tsx",
+          "sha256": "59854e1929eef78748ed00806478c832cd00feb9bf55c7afa1d9283991848e25"
+        }
+      ],
+      "documentationUrl": "https://www.cult-ui.com/docs/components/gradient-heading",
+      "demoUrl": "https://www.cult-ui.com/docs/components/gradient-heading",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/gradient-heading.tsx",
+            "path": "apps/www/registry/default/ui/gradient-heading.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "59854e1929eef78748ed00806478c832cd00feb9bf55c7afa1d9283991848e25",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    },
+    {
+      "id": "cult-ui/texture-card",
+      "name": "Texture Card",
+      "libraryId": "cult-ui",
+      "category": "card",
+      "description": "使用渐变纹理与分层边框的卡片。",
+      "capabilities": [],
+      "visualTags": [
+        "gradient",
+        "border"
+      ],
+      "interactionTags": [],
+      "framework": "React",
+      "styling": [
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        {
+          "name": "apps/www/lib/utils.ts",
+          "kind": "local",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "license-file",
+                "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+                "path": "LICENSE.md",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7"
+              },
+              {
+                "kind": "source-review",
+                "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/lib/utils.ts",
+                "path": "apps/www/lib/utils.ts",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "sha256": "7cf92ac6e9a70c0c68a993becf674ec7c373653bc5dc3379e366c352e5ee1a41",
+                "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+              }
+            ]
+          }
+        },
+        {
+          "name": "react",
+          "kind": "npm",
+          "evidenceVersion": "19.3.1",
+          "license": {
+            "id": "MIT",
+            "status": "OPEN_SOURCE",
+            "evidence": [
+              {
+                "kind": "package-metadata",
+                "url": "https://registry.npmjs.org/react/19.3.1",
+                "checkedAt": "2026-11-20T09:02:03.902Z",
+                "note": "核对了公开 npm 元数据。此证据仅对应列出的 npm 版本，Registry 不附带该依赖的源码。"
+              }
+            ]
+          }
+        }
+      ],
+      "exports": [
+        "TextureCard",
+        "TextureCardContent",
+        "TextureCardDescription",
+        "TextureCardFooter",
+        "TextureCardHeader",
+        "TextureCardStyled",
+        "TextureCardTitle",
+        "TextureSeparator",
+        "default"
+      ],
+      "props": null,
+      "variants": null,
+      "sourceFiles": [
+        {
+          "path": "apps/www/registry/default/ui/texture-card.tsx",
+          "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/texture-card.tsx",
+          "sha256": "5a1084d98795fdd84b9802d545835604920f7550cbbb06afa809f3c246f8a33a"
+        }
+      ],
+      "documentationUrl": "https://www.cult-ui.com/docs/components/texture-card",
+      "demoUrl": "https://www.cult-ui.com/docs/components/texture-card",
+      "licenseStatus": "OPEN_SOURCE",
+      "license": {
+        "id": "MIT",
+        "status": "OPEN_SOURCE",
+        "evidence": [
+          {
+            "kind": "license-file",
+            "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+            "path": "LICENSE.md",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7"
+          },
+          {
+            "kind": "source-review",
+            "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/texture-card.tsx",
+            "path": "apps/www/registry/default/ui/texture-card.tsx",
+            "checkedAt": "2026-11-20T09:02:03.902Z",
+            "sha256": "5a1084d98795fdd84b9802d545835604920f7550cbbb06afa809f3c246f8a33a",
+            "note": "已检查固定版本中的文件级 SPDX 声明和祖先目录的许可证与告示。"
+          }
+        ]
+      },
+      "sourceAccess": "allowed",
+      "upstreamVersion": null,
+      "sourceCommit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "lastScannedAt": "2026-11-20T09:02:03.902Z"
+    }
+  ]
+}
