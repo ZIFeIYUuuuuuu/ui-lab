@@ -1,5 +1,6 @@
 import { request } from "node:http";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { createFixtureProject } from "../fixtures/project";
 import { startAgent } from "../../apps/local-agent/src/server/http";
 
 const origin = "http://127.0.0.1:3000";
@@ -15,14 +16,15 @@ afterEach(async () => {
   await agent.stop();
 });
 
-function call(path: string, options?: { method?: string; code?: string; token?: string; origin?: string }) {
+function call(path: string, options?: { method?: string; code?: string; body?: object; token?: string; origin?: string }) {
   const headers: Record<string, string> = { Origin: options?.origin ?? origin, "X-UI-Lab-Client": "1" };
   if (options?.token) headers.Authorization = `Bearer ${options.token}`;
-  if (options?.code) headers["Content-Type"] = "application/json";
+  const data = options?.code ? { code: options.code } : options?.body;
+  if (data) headers["Content-Type"] = "application/json";
   return fetch(agent.url + path, {
     method: options?.method ?? "GET",
     headers,
-    body: options?.code && JSON.stringify({ code: options.code }),
+    body: data && JSON.stringify(data),
   });
 }
 
@@ -97,6 +99,35 @@ describe("loopback pairing", () => {
     expect(revoked.status).toBe(401);
     expect(await revoked.json()).toEqual({ code: "revoked" });
     expect((await call("/v1/session", { token: newSession.token })).status).toBe(200);
+  });
+
+
+  it("scopes the authorized directory and rejects foreign project IDs and revoked access", async () => {
+    const fixture = await createFixtureProject();
+    try {
+      expect((await call("/v1/projects")).status).toBe(401);
+      const { token } = await pair();
+      const authorize = (directory: string) => call("/v1/projects/authorize", { method: "POST", token, body: { directory } });
+      const scan = (projectId: string, credential = token) => call("/v1/projects/scan", { method: "POST", token: credential, body: { projectId } });
+      expect((await authorize(fixture.path + "/../outside")).status).toBe(400);
+      expect((await authorize(fixture.outside)).status).toBe(400);
+      expect((await scan("other-project")).status).toBe(404);
+      const grant = await authorize(fixture.path);
+      expect(grant.status).toBe(201);
+      const { project } = await grant.json();
+      expect(project).toMatchObject({ name: "ui-lab-fixture", rootLabel: "…/project", status: "ready" });
+      const list = await (await call("/v1/projects", { token })).json();
+      expect(list).toHaveLength(1);
+      expect(JSON.stringify(list)).not.toContain(fixture.path);
+
+      expect((await call("/v1/revoke", { method: "POST", token })).status).toBe(204);
+      expect((await scan(project.id)).status).toBe(401);
+      const fresh = await pair();
+      expect((await scan(project.id, fresh.token)).status).toBe(404);
+      expect(await (await call("/v1/projects", { token: fresh.token })).json()).toEqual([]);
+    } finally {
+      await fixture.cleanup();
+    }
   });
 
   it("ends idle sessions and stops serving requests on shutdown", async () => {

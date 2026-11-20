@@ -1,6 +1,8 @@
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { AGENT_CLIENT_HEADER, AGENT_PORT, AGENT_PROTOCOL } from "@ui-lab/contracts";
-import type { AgentError, AgentErrorCode, AgentHealth, AgentIdentity, AgentPairingRequest, AgentPairingResponse } from "@ui-lab/contracts";
+import type { AgentError, AgentErrorCode, AgentHealth, AgentIdentity, AgentPairingRequest, AgentPairingResponse, ProjectAuthorizationRequest, ProjectInspection, ProjectScanRequest, ScanError } from "@ui-lab/contracts";
+import { ScanFailure } from "../scanner/files.ts";
+import { createProjects } from "./projects.ts";
 import { createSessions } from "./session.ts";
 
 const loopback = "127.0.0.1";
@@ -12,11 +14,14 @@ const methods: Record<string, string> = {
   "/v1/session": "GET",
   "/v1/disconnect": "POST",
   "/v1/revoke": "POST",
+  "/v1/projects": "GET",
+  "/v1/projects/authorize": "POST",
+  "/v1/projects/scan": "POST",
 };
 
 const allowedHeaders = new Set([AGENT_CLIENT_HEADER, "authorization", "content-type"]);
 
-function reply(response: ServerResponse, status: number, payload: AgentHealth | AgentIdentity | AgentPairingResponse | AgentError) {
+function reply(response: ServerResponse, status: number, payload: AgentHealth | AgentIdentity | AgentPairingResponse | AgentError | ProjectInspection | ProjectInspection[] | ScanError) {
   response.writeHead(status, { "Content-Type": "application/json; charset=utf-8" });
   response.end(JSON.stringify(payload));
 }
@@ -42,9 +47,9 @@ async function readJson(request: IncomingMessage): Promise<unknown> {
   }
 }
 
-function isPairingRequest(data: unknown): data is AgentPairingRequest {
-  return typeof data === "object" && data !== null && "code" in data && typeof data.code === "string"
-    && Object.keys(data).length === 1;
+function isStringField<K extends string>(data: unknown, field: K): data is Record<K, string> {
+  return typeof data === "object" && data !== null && Object.hasOwn(data, field)
+    && typeof (data as Record<K, unknown>)[field] === "string" && Object.keys(data).length === 1;
 }
 
 export async function startAgent({
@@ -58,6 +63,7 @@ export async function startAgent({
   }
 
   const sessions = createSessions(now);
+  const projects = createProjects();
   let host: string;
   let stopped = false;
 
@@ -102,8 +108,9 @@ export async function startAgent({
     }
     if (path === "/v1/pair") {
       const data = await readJson(request);
-      if (!isPairingRequest(data)) return fail(response, 400, "invalid-request");
-      const pairing = sessions.pair(data.code);
+      if (!isStringField(data, "code")) return fail(response, 400, "invalid-request");
+      const credentials: AgentPairingRequest = data;
+      const pairing = sessions.pair(credentials.code);
       if (typeof pairing === "string") return fail(response, pairing === "already-paired" ? 409 : 401, pairing);
       return reply(response, 200, pairing);
     }
@@ -111,8 +118,32 @@ export async function startAgent({
     const session = sessions.authenticate(request.headers.authorization);
     if (typeof session === "string") return fail(response, 401, session);
     if (path === "/v1/session") return reply(response, 200, session.identity);
-    sessions.clear(path === "/v1/revoke" ? "revoked" : "disconnected");
-    response.writeHead(204).end();
+    if (path === "/v1/disconnect" || path === "/v1/revoke") {
+      sessions.clear(path === "/v1/revoke" ? "revoked" : "disconnected");
+      return response.writeHead(204).end();
+    }
+    if (path === "/v1/projects") return reply(response, 200, projects.list(session.signal));
+
+    const data = await readJson(request);
+    if (session.signal.aborted) return fail(response, 401, "unauthorized");
+    if (path === "/v1/projects/authorize" && isStringField(data, "directory")) {
+      const authorization: ProjectAuthorizationRequest = data;
+      try {
+        const project = await projects.authorize(authorization.directory, session.signal);
+        if (session.signal.aborted) return fail(response, 401, "unauthorized");
+        return reply(response, 201, project);
+      } catch (error) {
+        if (session.signal.aborted) return fail(response, 401, "unauthorized");
+        if (error instanceof ScanFailure) return reply(response, 400, error.detail);
+        return fail(response, 500, "internal-error");
+      }
+    }
+    if (path === "/v1/projects/scan" && isStringField(data, "projectId")) {
+      const scan: ProjectScanRequest = data;
+      const project = projects.startScan(scan.projectId, session.signal);
+      return project ? reply(response, 202, project) : fail(response, 404, "not-found");
+    }
+    return fail(response, 400, "invalid-request");
   }
 
   const server = createServer({ requestTimeout: 10_000, headersTimeout: 5_000, connectionsCheckingInterval: 1_000 }, (request, response) => {

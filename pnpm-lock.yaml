@@ -47,13 +47,16 @@ importers:
       '@ui-lab/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
+      postcss:
+        specifier: 8.5.15
+        version: 8.5.15
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
     devDependencies:
       '@types/node':
         specifier: 26.1.2
         version: 26.1.2
-      typescript:
-        specifier: 5.9.3
-        version: 5.9.3
 
   apps/web:
     dependencies:

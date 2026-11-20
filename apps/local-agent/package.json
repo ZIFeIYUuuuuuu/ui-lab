@@ -13,10 +13,11 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@ui-lab/contracts": "workspace:*"
+    "@ui-lab/contracts": "workspace:*",
+    "postcss": "8.5.15",
+    "typescript": "5.9.3"
   },
   "devDependencies": {
-    "@types/node": "26.1.2",
-    "typescript": "5.9.3"
+    "@types/node": "26.1.2"
   }
 }

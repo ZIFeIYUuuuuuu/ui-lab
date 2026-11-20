@@ -45,3 +45,4 @@ export type AgentSession =
   | { status: "connected"; id: string; connectedAt: string };
 
 export * from "./agent.ts";
+export * from "./project-scan.ts";
