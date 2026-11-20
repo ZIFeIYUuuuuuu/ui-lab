@@ -1,0 +1,48 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Box, House, Plug } from "lucide-react";
+import type { ReactNode } from "react";
+import { sections } from "./sections";
+
+export function WorkspaceShell({ children }: { children: ReactNode }) {
+  const pathname = usePathname();
+  const current = sections.find((section) => pathname === `/${section.slug}`);
+  const title = current?.title ?? (pathname === "/connect" ? "Local Agent" : "Overview");
+
+  return (
+    <div className="workspace">
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <aside className="workspace-sidebar">
+        <Link href="/" className="brand">
+          <span className="brand-mark"><Box size={19} aria-hidden="true" /></span>
+          <span>UI Lab</span>
+        </Link>
+        <nav className="workspace-nav" aria-label="Workspace">
+          <Link href="/" aria-current={pathname === "/" ? "page" : undefined}>
+            <House size={17} aria-hidden="true" /> Overview
+          </Link>
+          {sections.map(({ slug, title, icon: Icon }) => (
+            <Link key={slug} href={`/${slug}`} aria-current={current?.slug === slug ? "page" : undefined}>
+              <Icon size={17} aria-hidden="true" /> {title}
+            </Link>
+          ))}
+        </nav>
+        <Link href="/connect" className="sidebar-agent" aria-current={pathname === "/connect" ? "page" : undefined}>
+          <Plug size={17} aria-hidden="true" />
+          <span>Local Agent</span>
+          <span className="status-dot" aria-hidden="true" />
+          <span className="sr-only">Disconnected</span>
+        </Link>
+      </aside>
+      <div className="workspace-main">
+        <header className="workspace-header">
+          <span className="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span>{title}</span>
+          <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> Local Agent disconnected</Link>
+        </header>
+        <main className="workspace-content" id="main-content" tabIndex={-1}>{children}</main>
+      </div>
+    </div>
+  );
+}
