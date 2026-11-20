@@ -10,7 +10,22 @@
     "dev": "pnpm --filter @ui-lab/web dev",
     "build": "pnpm -r run build",
     "start": "pnpm --filter @ui-lab/web start",
-    "typecheck": "pnpm -r run typecheck",
-    "agent": "pnpm --filter @ui-lab/local-agent dev"
+    "typecheck": "tsc --noEmit && pnpm -r run typecheck",
+    "agent": "pnpm --filter @ui-lab/local-agent dev",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.1.2",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.7",
+    "jsdom": "28.1.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "typescript": "5.9.3",
+    "vitest": "4.1.9"
   }
 }

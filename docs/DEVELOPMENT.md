@@ -1,0 +1,42 @@
+# 开发与测试
+
+## 环境与运行
+
+使用 Node.js 24.9+、pnpm 10.34.9。从仓库根目录执行：
+
+```sh
+pnpm install
+pnpm dev
+pnpm agent doctor
+```
+
+Web 默认绑定 `127.0.0.1:3000`。端口冲突时可传入 `--port`。Web 和 CLI 也可以分别运行：
+
+```sh
+pnpm --filter @ui-lab/web dev --port 4196
+pnpm --filter @ui-lab/local-agent dev doctor
+pnpm --filter @ui-lab/local-agent build
+pnpm --filter @ui-lab/local-agent start doctor
+```
+
+`doctor` 报告 Codex 是否在 PATH 中。Node.js 版本满足要求时，Codex 缺失作为诊断结果显示，CLI 仍正常退出。Web 的生产启动命令是 `pnpm start`，需要先运行 `pnpm build`。
+
+## 验收顺序
+
+```sh
+pnpm install
+pnpm typecheck
+pnpm test
+pnpm build
+pnpm exec playwright install chromium --only-shell
+pnpm test:e2e
+```
+
+- `pnpm typecheck` 校验各 workspace、测试和测试配置。
+- `pnpm test` 运行 Vitest，包括 CLI、通用工具和基础 React 组件。
+- `pnpm build` 构建 Web 与 Local Agent。
+- `pnpm test:e2e` 启动构建好的 Web，在 Chromium 测试首页与模块导航、窄屏、主题、搜索和基础组件交互。E2E 使用端口 4317，可通过 `UI_LAB_E2E_PORT` 覆盖。
+
+## UI 组件
+
+从 `@ui-lab/ui/button` 等子路径导入组件。将 `@ui-lab/ui/styles.css` 导入 Tailwind CSS 入口，含浮层的组件与主题 token 保持在同一个文档中。在布局提供 `TooltipProvider`。在 Component Lab 中验证亮暗主题、焦点、禁用与错误状态，以及系统减少动态效果的偏好。
