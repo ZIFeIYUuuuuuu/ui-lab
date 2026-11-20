@@ -1,0 +1,150 @@
+import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
+import { AGENT_CLIENT_HEADER, AGENT_PORT, AGENT_PROTOCOL } from "@ui-lab/contracts";
+import type { AgentError, AgentErrorCode, AgentHealth, AgentIdentity, AgentPairingRequest, AgentPairingResponse } from "@ui-lab/contracts";
+import { createSessions } from "./session.ts";
+
+const loopback = "127.0.0.1";
+const bodyLimit = 4096;
+
+const methods: Record<string, string> = {
+  "/v1/health": "GET",
+  "/v1/pair": "POST",
+  "/v1/session": "GET",
+  "/v1/disconnect": "POST",
+  "/v1/revoke": "POST",
+};
+
+const allowedHeaders = new Set([AGENT_CLIENT_HEADER, "authorization", "content-type"]);
+
+function reply(response: ServerResponse, status: number, payload: AgentHealth | AgentIdentity | AgentPairingResponse | AgentError) {
+  response.writeHead(status, { "Content-Type": "application/json; charset=utf-8" });
+  response.end(JSON.stringify(payload));
+}
+
+function fail(response: ServerResponse, status: number, code: AgentErrorCode) {
+  reply(response, status, { code });
+}
+
+async function readJson(request: IncomingMessage): Promise<unknown> {
+  if (request.headers["content-type"] !== "application/json") return undefined;
+  let length = 0;
+  const chunks: Buffer[] = [];
+  for await (const chunk of request.iterator({ destroyOnReturn: false })) {
+    const buffer = Buffer.from(chunk);
+    length += buffer.length;
+    if (length > bodyLimit) return undefined;
+    chunks.push(buffer);
+  }
+  try {
+    return JSON.parse(Buffer.concat(chunks).toString("utf8"));
+  } catch {
+    return undefined;
+  }
+}
+
+function isPairingRequest(data: unknown): data is AgentPairingRequest {
+  return typeof data === "object" && data !== null && "code" in data && typeof data.code === "string"
+    && Object.keys(data).length === 1;
+}
+
+export async function startAgent({
+  port = AGENT_PORT,
+  webOrigin = "http://127.0.0.1:3000",
+  now = Date.now,
+}: { port?: number; webOrigin?: string; now?: () => number } = {}) {
+  const origin = new URL(webOrigin);
+  if (origin.hostname !== loopback || origin.protocol !== "http:" || origin.origin !== webOrigin) {
+    throw new Error("Use a Web origin such as http://127.0.0.1:3000.");
+  }
+
+  const sessions = createSessions(now);
+  let host: string;
+  let stopped = false;
+
+  async function handle(request: IncomingMessage, response: ServerResponse) {
+    response.setHeader("Cache-Control", "no-store");
+    response.setHeader("X-Content-Type-Options", "nosniff");
+    response.setHeader("Vary", "Origin, Access-Control-Request-Method, Access-Control-Request-Headers");
+
+    if (stopped || request.socket.remoteAddress !== loopback || request.headers.host !== host
+      || request.headersDistinct.host?.length !== 1 || request.headersDistinct.origin?.length !== 1
+      || request.headers.origin !== webOrigin) {
+      return fail(response, 403, "forbidden");
+    }
+
+    const path = request.url ?? "";
+    const method = Object.hasOwn(methods, path) ? methods[path] : undefined;
+    if (!method) return fail(response, 404, "not-found");
+    response.setHeader("Access-Control-Allow-Origin", webOrigin);
+
+    if (request.method === "OPTIONS") {
+      const headers = request.headers["access-control-request-headers"]?.toLowerCase().split(",").map((name) => name.trim()) ?? [];
+      if (request.headers["access-control-request-method"] !== method
+        || !headers.includes(AGENT_CLIENT_HEADER) || headers.some((name) => !allowedHeaders.has(name))) {
+        return fail(response, 403, "forbidden");
+      }
+      response.setHeader("Access-Control-Allow-Methods", method);
+      response.setHeader("Access-Control-Allow-Headers", [...allowedHeaders].join(", "));
+      // Older Chromium local-network preflights still require an explicit opt-in.
+      if (request.headers["access-control-request-private-network"] === "true") {
+        response.setHeader("Access-Control-Allow-Private-Network", "true");
+      }
+      response.writeHead(204).end();
+      return;
+    }
+
+    if (request.method !== method || request.headers[AGENT_CLIENT_HEADER] !== AGENT_PROTOCOL) {
+      return fail(response, 403, "forbidden");
+    }
+
+    if (path === "/v1/health") {
+      return reply(response, 200, { protocol: AGENT_PROTOCOL, pairingAvailable: sessions.pairingAvailable() });
+    }
+    if (path === "/v1/pair") {
+      const data = await readJson(request);
+      if (!isPairingRequest(data)) return fail(response, 400, "invalid-request");
+      const pairing = sessions.pair(data.code);
+      if (typeof pairing === "string") return fail(response, pairing === "already-paired" ? 409 : 401, pairing);
+      return reply(response, 200, pairing);
+    }
+
+    const session = sessions.authenticate(request.headers.authorization);
+    if (typeof session === "string") return fail(response, 401, session);
+    if (path === "/v1/session") return reply(response, 200, session.identity);
+    sessions.clear(path === "/v1/revoke" ? "revoked" : "disconnected");
+    response.writeHead(204).end();
+  }
+
+  const server = createServer({ requestTimeout: 10_000, headersTimeout: 5_000, connectionsCheckingInterval: 1_000 }, (request, response) => {
+    void handle(request, response).catch(() => {
+      if (!response.headersSent) fail(response, 500, "internal-error");
+      else response.destroy();
+    });
+  });
+
+  await new Promise<void>((resolve, reject) => {
+    server.once("error", reject);
+    server.listen({ host: loopback, port, exclusive: true }, () => {
+      server.off("error", reject);
+      const address = server.address();
+      if (!address || typeof address === "string") return reject(new Error("Agent could not bind to loopback."));
+      host = `${loopback}:${address.port}`;
+      resolve();
+    });
+  });
+
+  return {
+    url: `http://${host!}`,
+    issueCode: sessions.issueCode,
+    revoke: () => sessions.clear("revoked"),
+    async stop() {
+      if (stopped) return;
+      stopped = true;
+      sessions.clear("revoked");
+      await new Promise<void>((resolve) => {
+        server.close(() => resolve());
+        server.closeAllConnections();
+      });
+    },
+  };
+}

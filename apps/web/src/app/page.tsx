@@ -16,7 +16,7 @@ export default function Home() {
         <div className="connect-copy">
           <span className="tile-icon connect-icon"><Plug size={19} aria-hidden="true" /></span>
           <h2 id="connect-heading">Connect your development environment</h2>
-          <p>Use the Local Agent to work with Codex and your frontend projects on this machine. The Web workspace is currently disconnected.</p>
+          <p>Use the Local Agent to work with Codex and your frontend projects on this machine.</p>
           <Button className="mt-5" size="lg" asChild><Link href="/connect">View connection setup</Link></Button>
         </div>
         <ConnectionDiagram />

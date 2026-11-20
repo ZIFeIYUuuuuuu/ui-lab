@@ -40,3 +40,9 @@ pnpm test:e2e
 ## UI 组件
 
 从 `@ui-lab/ui/button` 等子路径导入组件。将 `@ui-lab/ui/styles.css` 导入 Tailwind CSS 入口，含浮层的组件与主题 token 保持在同一个文档中。在布局提供 `TooltipProvider`。在 Component Lab 中验证亮暗主题、焦点、禁用与错误状态，以及系统减少动态效果的偏好。
+
+## 本机配对
+
+在另一终端运行 `pnpm agent serve`，然后在 Web 的 Local Agent 页面输入终端生成的配对码。Agent 监听 `127.0.0.1:4318`。如果 Web 使用了其他端口，启动 Agent 时传入对应来源，例如 `pnpm agent serve --web-origin http://127.0.0.1:4196`。
+
+在 Agent 终端输入 `pair` 重新生成配对码，输入 `revoke` 撤销浏览器会话，输入 `stop` 或按 Ctrl+C 停止。配对码有效期为两分钟，使用后立即作废。刷新浏览器会清除内存中的会话凭证，这时可在终端撤销旧会话，再生成新配对码。

@@ -5,6 +5,7 @@ const help = `UI Lab Local Agent
 Usage
   pnpm agent --help    Show available commands
   pnpm agent doctor    Check Node.js, platform, and Codex on PATH
+  pnpm agent serve     Start the loopback agent and issue a pairing code
 `;
 
 export function runCli(args: string[], io: Pick<Console, "log" | "error"> = console): number {
@@ -23,7 +24,7 @@ export function runCli(args: string[], io: Pick<Console, "log" | "error"> = cons
       `Node.js: ${diagnostics.node} (${diagnostics.nodeSupported ? "supported" : "requires 24.9 or newer"})`,
       `Platform: ${diagnostics.platform}`,
       `Codex on PATH: ${diagnostics.codexOnPath ? "found" : "not found"}`,
-      `Session: ${diagnostics.session.status} (connection unavailable in P0)`,
+      `Session: ${diagnostics.session.status} (doctor is a standalone check)`,
     ].join("\n"));
 
     return diagnostics.nodeSupported ? 0 : 1;

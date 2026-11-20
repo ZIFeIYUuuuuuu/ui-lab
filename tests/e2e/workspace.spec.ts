@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { startAgent } from "../../apps/local-agent/src/server/http";
 
 test("homepage leads to all five modules and the real connection status", async ({ page }) => {
   const errors: string[] = [];
@@ -8,7 +9,7 @@ test("homepage leads to all five modules and the real connection status", async 
   await expect(page.getByRole("heading", { name: "Recent projects", level: 2, exact: true })).toBeVisible();
   await expect(page.getByText("No recent projects")).toBeVisible();
   const header = page.getByRole("banner");
-  await expect(header.getByRole("link", { name: "Local Agent disconnected", exact: true })).toBeVisible();
+  await expect(header.getByRole("link", { name: "Agent not running", exact: true })).toBeVisible();
 
   const navigation = page.getByRole("navigation", { name: "Workspace" });
   for (const name of ["Projects", "Component Lab", "Design Knowledge", "Component Libraries", "Experiments"]) {
@@ -21,7 +22,7 @@ test("homepage leads to all five modules and the real connection status", async 
   await navigation.getByRole("link", { name: "Overview" }).click();
   await page.getByRole("link", { name: "View connection setup" }).click();
   await expect(page).toHaveURL(/\/connect$/);
-  await expect(page.getByRole("heading", { name: "Disconnected", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Agent not running", exact: true })).toBeVisible();
   await expect(page.getByText("pnpm agent doctor", { exact: true })).toBeVisible();
   expect(errors).toEqual([]);
 });
@@ -107,4 +108,31 @@ test("component previews expose real actions and keyboard interaction", async ({
   await expect(page.getByRole("tooltip", { name: "Open contextual help" })).toBeVisible();
   await help.press("Enter");
   await expect(page.getByText("Popovers can hold short contextual content.")).toBeVisible();
+});
+
+
+test("browser discovers, pairs, disconnects and revokes a real loopback Agent", async ({ page, baseURL }) => {
+  const agent = await startAgent({ webOrigin: baseURL });
+  try {
+    await page.goto("/connect");
+    await expect(page.getByRole("heading", { name: "Agent running", exact: true })).toBeVisible();
+    for (const action of ["Disconnect", "Revoke authorization"]) {
+      const pairing = agent.issueCode();
+      if (!pairing) throw new Error("Unable to issue a pairing code.");
+      await expect(page.getByRole("heading", { name: "Awaiting pairing" })).toBeVisible();
+      await page.getByLabel("Pairing code").fill(pairing.code);
+      await page.getByRole("button", { name: "Pair Agent" }).click();
+      await expect(page.getByRole("heading", { name: "Connected", exact: true })).toBeVisible();
+      if (action === "Disconnect") {
+        await page.context().setOffline(true);
+        await expect(page.getByRole("heading", { name: "Disconnected", exact: true })).toBeVisible();
+        await page.context().setOffline(false);
+        await expect(page.getByRole("heading", { name: "Connected", exact: true })).toBeVisible();
+      }
+      await page.getByRole("button", { name: action, exact: true }).click();
+      await expect(page.getByRole("heading", { name: action === "Disconnect" ? "Disconnected" : "Authorization revoked", exact: true })).toBeVisible();
+    }
+  } finally {
+    await agent.stop();
+  }
 });

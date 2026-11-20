@@ -43,3 +43,5 @@ export type AgentSession =
   | { status: "disconnected" }
   | { status: "connecting" }
   | { status: "connected"; id: string; connectedAt: string };
+
+export * from "./agent.ts";

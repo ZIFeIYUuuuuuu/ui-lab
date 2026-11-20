@@ -5,12 +5,14 @@ import { usePathname } from "next/navigation";
 import { Box, House, Plug } from "lucide-react";
 import type { ReactNode } from "react";
 import { Sidebar } from "@ui-lab/ui/sidebar";
-import { agentSession } from "./agent-session";
+import { connectionLabels, useAgent } from "@/components/agent/provider";
 import { WorkspaceControls } from "./controls";
 import { sections } from "./sections";
 
 export function WorkspaceShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
+  const { state } = useAgent();
+  const agentLabel = connectionLabels[state.status];
   const current = sections.find((section) => pathname === `/${section.slug}`);
   const title = current?.title ?? (pathname === "/connect" ? "Local Agent" : "Overview");
 
@@ -36,14 +38,14 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
           <Plug size={17} aria-hidden="true" />
           <span>Local Agent</span>
           <span className="status-dot" aria-hidden="true" />
-          <span className="sr-only">{agentSession.status}</span>
+          <span className="sr-only">{agentLabel}</span>
         </Link>
       </Sidebar>
       <div className="workspace-main">
         <header className="workspace-header">
           <span className="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span>{title}</span>
           <div className="header-controls">
-            <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> Local Agent {agentSession.status}</Link>
+            <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> {agentLabel}</Link>
             <WorkspaceControls />
           </div>
         </header>
