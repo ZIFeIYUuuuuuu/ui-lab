@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Folder, Plug } from "lucide-react";
+import { Button } from "@ui-lab/ui/button";
+import { ConnectionDiagram } from "@/components/workspace/connection-diagram";
 import { EmptyState, PageHeading } from "@/components/workspace/page-content";
 import { sections } from "@/components/workspace/sections";
 
@@ -15,13 +17,9 @@ export default function Home() {
           <span className="tile-icon connect-icon"><Plug size={19} aria-hidden="true" /></span>
           <h2 id="connect-heading">Connect your development environment</h2>
           <p>Use the Local Agent to work with Codex and your frontend projects on this machine. The Web workspace is currently disconnected.</p>
-          <Link className="action-link" href="/connect">View connection setup</Link>
+          <Button className="mt-5" size="lg" asChild><Link href="/connect">View connection setup</Link></Button>
         </div>
-        <div className="connect-diagram" aria-hidden="true">
-          <div className="diagram-frame diagram-frame-back"></div>
-          <div className="diagram-frame diagram-frame-middle"></div>
-          <div className="diagram-frame diagram-frame-front"><Plug size={33} strokeWidth={1.35} /></div>
-        </div>
+        <ConnectionDiagram />
       </section>
       <section className="workspace-section" aria-labelledby="recent-heading">
         <div className="section-heading">

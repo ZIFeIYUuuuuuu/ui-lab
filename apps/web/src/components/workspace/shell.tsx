@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Box, House, Plug } from "lucide-react";
 import type { ReactNode } from "react";
+import { Sidebar } from "@ui-lab/ui/sidebar";
+import { WorkspaceControls } from "./controls";
 import { sections } from "./sections";
 
 export function WorkspaceShell({ children }: { children: ReactNode }) {
@@ -14,7 +16,7 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
   return (
     <div className="workspace">
       <a className="skip-link" href="#main-content">Skip to content</a>
-      <aside className="workspace-sidebar">
+      <Sidebar className="workspace-sidebar">
         <Link href="/" className="brand">
           <span className="brand-mark"><Box size={19} aria-hidden="true" /></span>
           <span>UI Lab</span>
@@ -35,11 +37,14 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
           <span className="status-dot" aria-hidden="true" />
           <span className="sr-only">Disconnected</span>
         </Link>
-      </aside>
+      </Sidebar>
       <div className="workspace-main">
         <header className="workspace-header">
           <span className="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span>{title}</span>
-          <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> Local Agent disconnected</Link>
+          <div className="header-controls">
+            <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> Local Agent disconnected</Link>
+            <WorkspaceControls />
+          </div>
         </header>
         <main className="workspace-content" id="main-content" tabIndex={-1}>{children}</main>
       </div>

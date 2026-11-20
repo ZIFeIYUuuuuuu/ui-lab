@@ -10,6 +10,6 @@
     "dev": "pnpm --filter @ui-lab/web dev",
     "build": "pnpm --filter @ui-lab/web build",
     "start": "pnpm --filter @ui-lab/web start",
-    "typecheck": "pnpm --filter @ui-lab/web typecheck"
+    "typecheck": "pnpm -r run typecheck"
   }
 }

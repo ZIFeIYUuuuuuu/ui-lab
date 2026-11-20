@@ -1,0 +1,122 @@
+@import "tw-animate-css";
+@source "./";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: dark;
+  --background: #101213;
+  --sidebar: #141617;
+  --card: #171a1b;
+  --popover: #202425;
+  --muted: #1e2223;
+  --foreground: #f0f2f0;
+  --muted-foreground: #a2aba9;
+  --border: #2b3030;
+  --input: #505b59;
+  --primary: #d6f88f;
+  --primary-hover: #e4ffb1;
+  --primary-foreground: #1d2512;
+  --accent: #303734;
+  --accent-foreground: #f0f2f0;
+  --ring: #c9eb89;
+  --destructive: #a63549;
+  --switch-track: #596562;
+  --scrim: rgb(0 0 0 / .62);
+  --status-offline: #a09a8e;
+  --ui-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ui-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --space-unit: .25rem;
+  --control-sm: 2rem;
+  --control: 2.25rem;
+  --control-lg: 2.5rem;
+  --radius-control: .45rem;
+  --radius-card: .7rem;
+  --radius-panel: .9rem;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / .08);
+  --shadow-menu: 0 8px 28px rgb(0 0 0 / .22);
+  --shadow-dialog: 0 14px 48px rgb(0 0 0 / .3);
+  --border-width: 1px;
+  --motion-fast: 120ms;
+  --motion-standard: 180ms;
+  --motion-ease: cubic-bezier(.2, .75, .25, 1);
+  --z-popover: 50;
+  --z-dialog: 40;
+  --z-tooltip: 60;
+  --z-skip-link: 70;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #f8f9f6;
+  --sidebar: #f0f2ed;
+  --card: #fff;
+  --popover: #fff;
+  --muted: #edf0e9;
+  --foreground: #1e2521;
+  --muted-foreground: #58625a;
+  --border: #d4dbd1;
+  --input: #8b988d;
+  --primary: #d1ee96;
+  --primary-hover: #c2e581;
+  --primary-foreground: #25350b;
+  --accent: #e0e7da;
+  --accent-foreground: #1e2521;
+  --ring: #507422;
+  --destructive: #a53246;
+  --switch-track: #758477;
+  --scrim: rgb(22 31 22 / .46);
+  --status-offline: #746b5d;
+  --shadow-menu: 0 8px 28px rgb(28 36 26 / .14);
+  --shadow-dialog: 0 14px 48px rgb(28 36 26 / .2);
+}
+
+@theme inline {
+  --font-sans: var(--ui-sans);
+  --font-mono: var(--ui-mono);
+  --spacing: var(--space-unit);
+  --spacing-control-sm: var(--control-sm);
+  --spacing-control: var(--control);
+  --spacing-control-lg: var(--control-lg);
+  --radius-md: var(--radius-control);
+  --radius-lg: var(--radius-card);
+  --radius-xl: var(--radius-panel);
+  --shadow-sm: var(--shadow-card);
+  --shadow-md: var(--shadow-menu);
+  --shadow-lg: var(--shadow-dialog);
+  --default-transition-duration: var(--motion-fast);
+  --default-transition-timing-function: var(--motion-ease);
+  --color-background: var(--background);
+  --color-sidebar: var(--sidebar);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--muted);
+  --color-secondary-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-switch-track: var(--switch-track);
+  --color-scrim: var(--scrim);
+}
+
+@layer base {
+  * { border-color: var(--border); }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-standard: 0ms;
+  }
+}
