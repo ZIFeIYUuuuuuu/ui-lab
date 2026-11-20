@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Box, House, Plug } from "lucide-react";
 import type { ReactNode } from "react";
 import { Sidebar } from "@ui-lab/ui/sidebar";
+import { agentSession } from "./agent-session";
 import { WorkspaceControls } from "./controls";
 import { sections } from "./sections";
 
@@ -35,14 +36,14 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
           <Plug size={17} aria-hidden="true" />
           <span>Local Agent</span>
           <span className="status-dot" aria-hidden="true" />
-          <span className="sr-only">Disconnected</span>
+          <span className="sr-only">{agentSession.status}</span>
         </Link>
       </Sidebar>
       <div className="workspace-main">
         <header className="workspace-header">
           <span className="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span>{title}</span>
           <div className="header-controls">
-            <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> Local Agent disconnected</Link>
+            <Link href="/connect" className="agent-status"><span className="status-dot" aria-hidden="true" /> Local Agent {agentSession.status}</Link>
             <WorkspaceControls />
           </div>
         </header>

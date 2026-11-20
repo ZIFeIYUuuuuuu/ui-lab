@@ -12,13 +12,14 @@
     "node": ">=24.9.0"
   },
   "dependencies": {
+    "@ui-lab/contracts": "workspace:*",
+    "@ui-lab/ui": "workspace:*",
     "lucide-react": "0.525.0",
+    "motion": "12.42.0",
     "next": "16.1.3",
     "next-themes": "0.4.6",
     "react": "19.2.7",
-    "react-dom": "19.2.7",
-    "@ui-lab/ui": "workspace:*",
-    "motion": "12.42.0"
+    "react-dom": "19.2.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.1",

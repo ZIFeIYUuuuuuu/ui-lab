@@ -8,8 +8,24 @@ importers:
 
   .: {}
 
+  apps/local-agent:
+    dependencies:
+      '@ui-lab/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+    devDependencies:
+      '@types/node':
+        specifier: 26.1.2
+        version: 26.1.2
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
   apps/web:
     dependencies:
+      '@ui-lab/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
       '@ui-lab/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -47,6 +63,12 @@ importers:
       tailwindcss:
         specifier: 4.3.1
         version: 4.3.1
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/contracts:
+    devDependencies:
       typescript:
         specifier: 5.9.3
         version: 5.9.3

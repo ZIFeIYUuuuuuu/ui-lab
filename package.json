@@ -8,8 +8,9 @@
   "packageManager": "pnpm@10.34.9",
   "scripts": {
     "dev": "pnpm --filter @ui-lab/web dev",
-    "build": "pnpm --filter @ui-lab/web build",
+    "build": "pnpm -r run build",
     "start": "pnpm --filter @ui-lab/web start",
-    "typecheck": "pnpm -r run typecheck"
+    "typecheck": "pnpm -r run typecheck",
+    "agent": "pnpm --filter @ui-lab/local-agent dev"
   }
 }
