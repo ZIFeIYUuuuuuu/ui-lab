@@ -8,9 +8,12 @@ export function buildSnapshot(previous: KnowledgeSnapshot, collectedAt: string, 
   const index = new Map(previous.articles.map((article) => [article.id, article]));
   const articles = [...batch.drafts.map((row) => indexArticle(row, index.get(row.id))), ...batch.retained].sort((a, b) => a.id.localeCompare(b.id));
   const { knowledge, skipped } = compileKnowledge(articles, batch.drafts, previous.knowledge, collectedAt);
-  validateReferences(articles, knowledge);
+  const retainedBookKnowledge = previous.knowledge.filter((item) => item.sourceReferences.some((ref) => ref.sourceType === "BOOK"));
+  const combined = [...knowledge, ...retainedBookKnowledge];
+  validateReferences(articles, combined, previous.books);
   return {
-    schemaVersion: 1, collectedAt, sources: batch.sources, articles, knowledge, relations: buildRelations(knowledge),
+    schemaVersion: 1, collectedAt, sources: batch.sources, articles, ...(previous.books ? { books: previous.books } : {}),
+    knowledge: combined, relations: buildRelations(combined),
     failures: batch.failures, skippedKnowledgeIds: skipped, coverage: batch.coverage,
   };
 }

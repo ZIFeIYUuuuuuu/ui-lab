@@ -263,6 +263,7 @@ const derivedFields = {
   pattern: ["applicableScenarios", "constraints"],
   interaction: ["accessibility", "performanceConstraints", "implementationTechniques"],
   technique: ["limitations"],
+  "quality-rule": ["limitations"],
 } satisfies Record<Exclude<Knowledge["kind"], "recipe">, string[]>;
 
 export const rules = coreRules.map(({ entry, evidence }) => ({

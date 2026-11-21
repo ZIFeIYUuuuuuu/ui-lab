@@ -1,4 +1,4 @@
-import type { Article, EvidenceLevel, Knowledge, SourceReference } from "../schemas/index.ts";
+import type { Article, ArticleReference, EvidenceLevel, Knowledge } from "../schemas/index.ts";
 import { hash, type ArticleDraft } from "../ingestion/model.ts";
 import { rules, recipes, type KnowledgeEntry } from "./rules.ts";
 
@@ -11,6 +11,7 @@ export function referencesOf(entry: KnowledgeEntry | Knowledge) {
       ...entry.patterns.map((id) => ({ id, kind: "pattern" as const })),
       ...entry.interactions.map((id) => ({ id, kind: "interaction" as const })),
       ...entry.techniques.map((id) => ({ id, kind: "technique" as const })),
+      ...(entry.qualityRules ?? []).map((id) => ({ id, kind: "quality-rule" as const })),
     ];
   }
   return entry.kind === "interaction" ? entry.implementationTechniques.map((id) => ({ id, kind: "technique" as const })) : [];
@@ -23,7 +24,7 @@ export function compileKnowledge(articles: Article[], drafts: ArticleDraft[], pr
   const entries = new Map<string, Knowledge>();
   const skipped: string[] = [];
 
-  function evidence(article: Article, sectionId: string, evidenceLevel: EvidenceLevel): SourceReference | undefined {
+  function evidence(article: Article, sectionId: string, evidenceLevel: EvidenceLevel): ArticleReference | undefined {
     const section = article.sections.find(({ id }) => id === sectionId);
     if (!article.author || !section) return;
     return {
@@ -33,7 +34,7 @@ export function compileKnowledge(articles: Article[], drafts: ArticleDraft[], pr
     };
   }
 
-  function put(entry: KnowledgeEntry, verified: SourceReference[], inputHash: string) {
+  function put(entry: KnowledgeEntry, verified: ArticleReference[], inputHash: string) {
     const existing = old.get(entry.id);
     const sourceReferences = [...new Map(verified.map((reference) => [JSON.stringify([reference.articleId, reference.sectionId]), reference])).values()];
     const contentHash = hash([entry, inputHash, sourceReferences.map(({ extractedAt, ...reference }) => reference)]);
@@ -45,7 +46,7 @@ export function compileKnowledge(articles: Article[], drafts: ArticleDraft[], pr
   }
 
   for (const { evidence: checks, entry } of rules) {
-    const candidates: SourceReference[] = [];
+    const candidates: ArticleReference[] = [];
     const inputHash = hash(checks.map(({ contains, ...check }) => [check, contains.map((pattern) => pattern.toString())]));
     const existing = old.get(entry.id);
     const sameRule = existing && existing.contentHash === hash([
@@ -81,9 +82,8 @@ export function compileKnowledge(articles: Article[], drafts: ArticleDraft[], pr
       skipped.push(recipe.id);
       continue;
     }
-    const refs = sources.flatMap((item) => item.sourceReferences.map((reference) => ({
-      ...reference, evidenceLevel: recipe.evidenceLevel, extractedAt: now,
-    })));
+    const refs = sources.flatMap((item) => item.sourceReferences.flatMap((reference) => reference.sourceType === "BOOK"
+      ? [] : [{ ...reference, evidenceLevel: recipe.evidenceLevel, extractedAt: now }]));
     if (new Set(refs.map(({ articleId }) => articleId)).size < 2) {
       skipped.push(recipe.id);
       continue;

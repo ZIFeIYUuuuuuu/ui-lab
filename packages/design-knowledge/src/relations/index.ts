@@ -1,6 +1,8 @@
 import { getComponent } from "@ui-lab/component-registry";
 import { referencesOf } from "../extraction/compile.ts";
-import type { Article, Knowledge, KnowledgeRelation, SourceReference } from "../schemas/index.ts";
+import { bookReferenceMatches } from "../book/provenance.ts";
+import { bookRegistryExamples } from "../book/registry.ts";
+import type { Article, ArticleReference, BookSource, Knowledge, KnowledgeRelation, SourceReference } from "../schemas/index.ts";
 
 const examples = [
   { knowledgeId: "principle/action-hierarchy", componentId: "shadcn-ui/button", category: "button",
@@ -22,8 +24,10 @@ export function buildRelations(knowledge: Knowledge[]): KnowledgeRelation[] {
   const edges: KnowledgeRelation[] = [];
   for (const item of knowledge) {
     for (const type of new Set(item.componentTypes)) {
+      const fromBook = item.sourceReferences.some((ref) => ref.sourceType === "BOOK");
       edges.push({ from: item.id, to: `component-type:${type}`, kind: "component-type",
-        evidenceLevel: item.evidenceLevel, reason: "适用的通用组件类型。" });
+        evidenceLevel: fromBook && !item.sourceComponentTypes?.includes(type) ? "PRINCIPLE_DERIVED" : item.evidenceLevel,
+        reason: item.sourceComponentTypes?.includes(type) ? "原书直接展示或讨论此通用组件。" : "适用的通用组件类型。" });
     }
     for (const ref of referencesOf(item)) {
       if (records.get(ref.id)?.kind !== ref.kind) throw new Error(`无效知识引用 ${item.id} → ${ref.id}`);
@@ -37,10 +41,16 @@ export function buildRelations(knowledge: Knowledge[]): KnowledgeRelation[] {
     edges.push({ from: knowledgeId, to: componentId, kind: "registry-example",
       evidenceLevel: knowledgeId === "technique/dialog-primitive-focus" ? "ORIGINAL_PRACTICE" : "PRINCIPLE_DERIVED", reason });
   }
+  for (const { from, to, category } of bookRegistryExamples) {
+    if (!records.has(from)) continue;
+    if (getComponent(to)?.category !== category) throw new Error(`书籍示例的 Registry ID 无效 ${to}`);
+    edges.push({ from, to, kind: "registry-example", evidenceLevel: "PRINCIPLE_DERIVED",
+      reason: "将书籍设计原则迁移到 Registry 中的实际原语。" });
+  }
   return [...new Map(edges.map((edge) => [JSON.stringify([edge.from, edge.kind, edge.to]), edge])).values()];
 }
 
-export function validateReferences(articles: Article[], knowledge: Knowledge[]) {
+export function validateReferences(articles: Article[], knowledge: Knowledge[], books: BookSource[] = []) {
   const indexed = new Map(articles.map((item) => [item.id, item]));
   if (indexed.size !== articles.length || new Set(knowledge.map((item) => item.id)).size !== knowledge.length) {
     throw new Error("存在重复的文章或知识 ID");
@@ -49,19 +59,22 @@ export function validateReferences(articles: Article[], knowledge: Knowledge[]) 
     if (!item.sourceReferences.length) throw new Error(`缺少知识依据 ${item.id}`);
     validateAttribution(item);
     for (const ref of item.sourceReferences) {
-      if (!referenceMatches(indexed.get(ref.articleId), ref, item.evidenceLevel)) {
-        throw new Error(`原文定位无效 ${item.id} → ${ref.articleId}#${ref.sectionId}`);
+      if (!evidenceMatches(indexed, books, ref, item.evidenceLevel)) {
+        throw new Error(`原文定位无效 ${item.id} → ${ref.locator}`);
       }
     }
+    const bookReferences = item.sourceReferences.filter((ref) => ref.sourceType === "BOOK");
     if (item.kind === "recipe" && (
       !item.targetScenario || !item.targetComponent || !item.principles.length || !item.implementationHints.length
         || !item.accessibilityRules.length || !item.constraints.length
-        || new Set(item.sourceReferences.map(({ articleId }) => articleId)).size < 2
+        || (bookReferences.length
+          ? !item.analysis || !item.qualityRules?.length || !item.patterns.length || new Set(bookReferences.map((ref) => ref.pdfPage)).size < 2
+          : new Set(item.sourceReferences.map(({ articleId }) => articleId)).size < 2)
     )) throw new Error(`设计配方不完整 ${item.id}`);
   }
 }
 
-export function referenceMatches(article: Article | undefined, ref: SourceReference, level: Knowledge["evidenceLevel"]) {
+function referenceMatches(article: Article | undefined, ref: ArticleReference, level: Knowledge["evidenceLevel"]) {
   const section = article?.sections.find(({ id }) => id === ref.sectionId);
   return Boolean(article?.author && section && ref.articleId === article.id
     && article.sourceId === ref.sourceId && article.url === ref.articleUrl && article.author === ref.author
@@ -72,8 +85,16 @@ export function referenceMatches(article: Article | undefined, ref: SourceRefere
 export function validateAttribution(item: Knowledge) {
   const isInference = (level: unknown) => level === "PRINCIPLE_DERIVED" || level === "AI_EXPLORATION";
   if ((item.kind === "recipe" && !isInference(item.evidenceLevel))
+    || (item.sourceComponentTypes?.length && (item.evidenceLevel !== "ORIGINAL_PRACTICE"
+      || item.sourceComponentTypes.some((type) => !item.componentTypes.includes(type))))
     || (item.analysis && !isInference(item.analysis.evidenceLevel))
     || Object.entries(item.fieldEvidenceLevels ?? {}).some(([field, level]) => !Object.hasOwn(item, field) || !isInference(level))) {
     throw new Error(`推导内容的证据归属无效 ${item.id}`);
   }
+}
+
+export function evidenceMatches(indexed: Map<string, Article>, books: BookSource[], ref: SourceReference, level: Knowledge["evidenceLevel"]) {
+  return ref.evidenceLevel === level && (ref.sourceType === "BOOK"
+    ? bookReferenceMatches(books.find(({ sourceId }) => sourceId === ref.sourceId), ref)
+    : referenceMatches(indexed.get(ref.articleId), ref, level));
 }

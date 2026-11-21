@@ -14,7 +14,7 @@ const recipe = snapshot.knowledge.find(({ id }) => id === "recipe/filter-drawer"
 describe("design knowledge quality audit", () => {
   it("binds each of the nine analyses to attributed sections and retains existing recipes", async () => {
     const api = await loadDesignKnowledge();
-    const annotated = api.search().filter((item) => item.analysis);
+    const annotated = api.search().filter((item) => item.analysis && item.sourceReferences.every((ref) => ref.sourceType !== "BOOK"));
     expect(annotated).toHaveLength(9);
     for (const item of annotated) {
       expect(item.analysis?.evidenceLevel).toBe("PRINCIPLE_DERIVED");
@@ -24,7 +24,7 @@ describe("design knowledge quality audit", () => {
       expect(item.sourceReferences.length).toBeGreaterThan(0);
       expect(item.verificationStatus).toBe("PENDING_REVIEW");
     }
-    expect(api.search({ kind: "recipe" })).toHaveLength(4);
+    expect(api.search({ kind: "recipe" }).filter((item) => item.sourceReferences.every((ref) => ref.sourceType !== "BOOK"))).toHaveLength(4);
     const hover = api.get("interaction/hover-fill");
     expect(hover?.fieldEvidenceLevels?.accessibility).toBe("PRINCIPLE_DERIVED");
     expect(hover?.sourceReferences.some((ref) => ref.sectionId === "标签页-tabs")).toBe(true);
@@ -55,12 +55,14 @@ describe("design knowledge quality audit", () => {
     expect(verificationStatus(snapshot.articles, unsupported)).toBe("PENDING_REVIEW");
     expect(() => reviewEntry({ ...snapshot, knowledge: [unsupported] },
       unsupported.id, unsupported.contentHash, "approved", "尝试错误审批", now)).toThrow("缺少有效原文依据");
-    const stale = { ...item, sourceReferences: item.sourceReferences.map((ref) => ({ ...ref, sectionHash: "changed" })) };
+    const stale = { ...item, sourceReferences: item.sourceReferences.map((ref) => ref.sourceType === "BOOK" ? ref : { ...ref, sectionHash: "changed" }) };
     expect(verificationStatus(snapshot.articles, stale)).toBe("PENDING_REVIEW");
   });
 
   it("decodes the v1 shape with the old recipe and provenance fields intact", () => {
     const legacy = structuredClone(snapshot);
+    delete legacy.books;
+    legacy.knowledge = legacy.knowledge.filter((item) => item.sourceReferences.every((ref) => ref.sourceType !== "BOOK"));
     for (const entry of legacy.knowledge) {
       delete entry.analysis;
       delete entry.fieldEvidenceLevels;

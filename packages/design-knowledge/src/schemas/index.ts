@@ -1,3 +1,5 @@
+import type { BookReference, BookSource } from "../book/schema.ts";
+export type { BookSource, BookEvidence, BookReference } from "../book/schema.ts";
 import type { DesignAnalysis, Inference } from "../quality/schema.ts";
 export type { DesignAnalysis, VerificationStatus } from "../quality/schema.ts";
 
@@ -51,7 +53,8 @@ export interface Article {
   sections: ArticleSection[];
 }
 
-export interface SourceReference {
+export interface ArticleReference {
+  sourceType?: "ARTICLE";
   sourceId: string;
   articleId: string;
   articleUrl: string;
@@ -65,10 +68,13 @@ export interface SourceReference {
   evidenceLevel: EvidenceLevel;
 }
 
+export type SourceReference = ArticleReference | BookReference;
+
 export interface ExtractionRecord {
   id: string;
   name: string;
   componentTypes: string[];
+  sourceComponentTypes?: string[];
   sourceReferences: SourceReference[];
   evidenceLevel: EvidenceLevel;
   /** Older snapshots have no editorial analysis or per-field evidence overrides. */
@@ -91,6 +97,7 @@ export interface Principle extends ExtractionRecord {
 export interface Pattern extends ExtractionRecord {
   kind: "pattern";
   description: string;
+  patternDomain?: "visual";
   visualCharacteristics: string[];
   interactionCharacteristics: string[];
   applicableScenarios: string[];
@@ -130,9 +137,17 @@ export interface DesignRecipe extends ExtractionRecord {
   accessibilityRules: string[];
   implementationHints: string[];
   confidence: "high" | "medium" | "low";
+  qualityRules?: string[];
 }
 
-export type Knowledge = Principle | Pattern | Interaction | Technique | DesignRecipe;
+export interface QualityRule extends ExtractionRecord {
+  kind: "quality-rule";
+  check: string;
+  mode: "measurement" | "inspection";
+  limitations: string[];
+}
+
+export type Knowledge = Principle | Pattern | Interaction | Technique | DesignRecipe | QualityRule;
 
 export interface KnowledgeRelation {
   from: string;
@@ -163,6 +178,7 @@ export interface KnowledgeSnapshot {
   collectedAt: string | null;
   sources: Source[];
   articles: Article[];
+  books?: BookSource[];
   knowledge: Knowledge[];
   relations: KnowledgeRelation[];
   failures: CollectionFailure[];

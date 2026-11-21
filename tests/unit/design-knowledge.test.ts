@@ -61,11 +61,12 @@ describe("P2-2 public design evidence", () => {
   });
 
   it("validates source locations and preserves disagreements in a derived recipe", () => {
-    expect(() => validateReferences(snapshot.articles, snapshot.knowledge)).not.toThrow();
+    expect(() => validateReferences(snapshot.articles, snapshot.knowledge, snapshot.books)).not.toThrow();
     const forged = structuredClone(snapshot.knowledge);
     forged[0].sourceReferences[0].locator += "#nonexistent";
-    expect(() => validateReferences(snapshot.articles, forged)).toThrow("原文定位无效");
-    const recipes = snapshot.knowledge.filter((record) => record.kind === "recipe");
+    expect(() => validateReferences(snapshot.articles, forged, snapshot.books)).toThrow("原文定位无效");
+    const recipes = snapshot.knowledge.filter((record) => record.kind === "recipe")
+      .filter((record) => record.sourceReferences.every((ref) => ref.sourceType !== "BOOK"));
     expect(recipes.map((item) => item.targetComponent).sort()).toEqual(["button", "card", "dialog", "drawer"]);
     for (const recipe of recipes) {
       expect(recipe.evidenceLevel).toBe("PRINCIPLE_DERIVED");

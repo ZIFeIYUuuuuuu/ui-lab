@@ -7,6 +7,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "ingest": "node src/ingestion/cli.ts",
+    "ingest-book": "node src/book/cli.ts",
     "knowledge": "node src/cli.ts"
   },
   "dependencies": {

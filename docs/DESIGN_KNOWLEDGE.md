@@ -42,3 +42,5 @@ UI_LAB_LIVE_KNOWLEDGE=1 pnpm test tests/unit/design-knowledge.test.ts
 人工复核查看 `get` 返回的证据和 `contentHash`，再执行 `knowledge review <id> <contentHash> approved|rejected|pending <说明>`。`search --review approved` 可查询复核通过且依赖也已复核的结果。当前快照中的知识均处于待复核状态。
 
 P2-2.6 的来源覆盖率、正文理解测试、评分和配方修订见 [设计知识质量审计](DESIGN_KNOWLEDGE_QUALITY.md)。配方查询提供可选的 `analysis` 与面向人工复核的 `verificationStatus`。
+
+P2-2.7 的本地中文书版使用独立的 `BOOK` 来源类型，与公开文章共享知识查询、关联和人工复核。参见 [Refactoring UI 书籍接入与验收](REFACTORING_UI_BOOK.md)。

@@ -22,7 +22,7 @@ export function findKnowledge(snapshot: KnowledgeSnapshot, filter: KnowledgeFilt
   const records = new Map(snapshot.knowledge.map((item) => [item.id, item]));
   const reviewPathIsUsable = (item: Knowledge): boolean => {
     return item.review.status !== "rejected"
-      && (filter.review !== "approved" || verificationStatus(snapshot.articles, item) === "VERIFIED")
+      && (filter.review !== "approved" || verificationStatus(snapshot.articles, item, snapshot.books) === "VERIFIED")
       && referencesOf(item).every(({ id }) => {
         const dependency = records.get(id);
         return dependency !== undefined && reviewPathIsUsable(dependency);
@@ -36,6 +36,7 @@ export function findKnowledge(snapshot: KnowledgeSnapshot, filter: KnowledgeFilt
     if (component && !direct.has(item.id) && !item.componentTypes.includes(component.category)) return false;
     if (filter.sourceId && !item.sourceReferences.some((reference) => reference.sourceId === filter.sourceId)) return false;
     const text = [item.name, item.id, ...item.componentTypes,
+      ...(item.analysis ? Object.values(item.analysis.designRationale) : []),
       ...Object.values(item).flatMap((value) => typeof value === "string" ? [value]
         : Array.isArray(value) ? value.filter((part): part is string => typeof part === "string") : [])].join(" ").toLowerCase();
     return terms.every((term) => text.includes(term));
