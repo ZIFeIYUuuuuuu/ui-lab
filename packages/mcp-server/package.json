@@ -1,0 +1,13 @@
+{
+  "name": "@ui-lab/mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/server.ts", "./stdio": "./src/stdio.ts" },
+  "scripts": { "typecheck": "tsc --noEmit", "mcp": "node src/stdio.ts" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.4.3"
+  },
+  "devDependencies": { "@types/node": "26.1.2", "typescript": "5.9.3" }
+}
