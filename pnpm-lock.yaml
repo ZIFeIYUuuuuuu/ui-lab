@@ -136,6 +136,22 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
 
+  packages/knowledge-search:
+    dependencies:
+      '@ui-lab/component-registry':
+        specifier: workspace:*
+        version: link:../component-registry
+      '@ui-lab/design-knowledge':
+        specifier: workspace:*
+        version: link:../design-knowledge
+    devDependencies:
+      '@types/node':
+        specifier: 26.1.2
+        version: 26.1.2
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
   packages/ui:
     dependencies:
       '@radix-ui/react-dialog':

@@ -1,0 +1,13 @@
+{
+  "name": "@ui-lab/knowledge-search",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc --noEmit", "knowledge-search": "node src/cli.ts" },
+  "dependencies": {
+    "@ui-lab/component-registry": "workspace:*",
+    "@ui-lab/design-knowledge": "workspace:*"
+  },
+  "devDependencies": { "@types/node": "26.1.2", "typescript": "5.9.3" }
+}

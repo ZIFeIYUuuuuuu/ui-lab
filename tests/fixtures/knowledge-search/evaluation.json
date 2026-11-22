@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "cases": [
+    {"id":"exact-card","group":"exact","query":{"text":"shadcn-ui/card","kinds":["component"]},"expected":["shadcn-ui/card"],"minRank":1},
+    {"id":"exact-library","group":"exact","query":{"text":"Radix UI","kinds":["library"]},"expected":["radix-ui"],"minRank":1},
+    {"id":"spotlight-zh","group":"synonym","query":{"text":"聚光卡片","kinds":["component"],"componentType":"card","framework":"React","styling":"Tailwind CSS"},"expected":["magic-ui/magic-card"],"forbidden":["motion-primitives/spotlight"],"minRank":5},
+    {"id":"spotlight-en","group":"synonym","query":{"text":"spotlight card","kinds":["component"],"componentType":"card"},"expected":["magic-ui/magic-card"],"minRank":5},
+    {"id":"mouse-tracking","group":"capability","query":{"text":"光效跟着鼠标走","kinds":["component"],"capabilities":["mouse-tracking","radial-gradient"]},"expected":["magic-ui/magic-card","motion-primitives/spotlight"],"minRank":5},
+    {"id":"hover-group","group":"semantic","query":{"text":"若干同级控件掠过时让反馈连续地移到另一项","kinds":["interaction"],"sourceIds":["wxad"]},"expected":["interaction/hover-fill"],"minRank":5},
+    {"id":"drawer-performance","group":"semantic","query":{"text":"滑动浮层时子树重算使交互掉帧","kinds":["technique"],"sourceIds":["emil"]},"expected":["technique/direct-drawer-transform"],"minRank":5},
+    {"id":"toast-piling","group":"semantic","query":{"text":"多个短时通知进入时可以叠在一起","kinds":["pattern"],"sourceIds":["emil"]},"expected":["pattern/stacked-toast"],"minRank":5},
+    {"id":"card-book","group":"provenance","query":{"text":"Card 间距与深度","kinds":["recipe"],"componentType":"card","sourceIds":["refactoring-ui-book"],"reviewStatus":"PENDING_REVIEW"},"expected":["recipe/book-card-spacing-depth"],"minRank":5,"bookPage":true},
+    {"id":"button-book","group":"provenance","query":{"text":"按钮主次","kinds":["recipe"],"componentType":"button","sourceIds":["refactoring-ui-book"]},"expected":["recipe/book-button-hierarchy"],"minRank":5,"bookPage":true},
+    {"id":"dialog-license","group":"eligibility","query":{"text":"dialog","kinds":["component"],"componentType":"dialog","licenses":["MIT"],"requireSource":true},"expected":["radix-ui/dialog","base-ui/dialog"],"forbidden":["shadcn-ui/dialog"],"minRank":5},
+    {"id":"impossible-stack","group":"eligibility","query":{"text":"Card","kinds":["component"],"framework":"Vue","styling":"Tailwind CSS"},"expected":[],"mustBeEmpty":true},
+    {"id":"impossible-license","group":"eligibility","query":{"text":"Card","kinds":["component"],"licenses":["Commercial"],"requireSource":true},"expected":[],"mustBeEmpty":true},
+    {"id":"verified-book","group":"eligibility","query":{"text":"Card","sourceIds":["refactoring-ui-book"],"reviewStatus":"VERIFIED"},"expected":[],"mustBeEmpty":true},
+    {"id":"drawer-generic","group":"provenance","query":{"text":"drawer","kinds":["recipe"],"componentType":"drawer"},"expected":["recipe/filter-drawer","recipe/book-drawer-layering"],"minRank":5},
+    {"id":"no-drawer-implementation","group":"eligibility","query":{"text":"drawer","kinds":["component"],"componentType":"drawer"},"expected":[],"mustBeEmpty":true},
+    {"id":"book-title","group":"exact","query":{"text":"Refactoring UI","kinds":["book"]},"expected":["refactoring-ui-book"],"minRank":1},
+    {"id":"emil-frequency","group":"semantic","query":{"text":"每天重复开启的快捷搜索需要迅速加载","kinds":["principle"],"sourceIds":["emil"]},"expected":["principle/frequent-actions"],"minRank":5}
+  ]
+}
