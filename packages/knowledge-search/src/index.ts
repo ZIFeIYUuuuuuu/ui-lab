@@ -2,9 +2,11 @@ import { readComponentSource } from "@ui-lab/component-registry";
 import { loadCatalog } from "./catalog.ts";
 import { normalize } from "./text.ts";
 import { retrieve } from "./retrieval.ts";
+import { checkProjectCompatibility, type ProjectContext } from "./project.ts";
 import { createSemantic } from "./semantic.ts";
 import type { Hit, Query, SearchRecord } from "./schema.ts";
 export * from "./schema.ts";
+export * from "./project.ts";
 
 function resultLimit(limit: number | undefined) {
   return Number.isFinite(limit) ? Math.max(1, Math.min(100, Math.floor(limit!))) : 30;
@@ -31,16 +33,28 @@ export async function loadKnowledgeSearch() {
     get: (id: string) => structuredClone(catalog.get(id)),
     readComponentSource,
     relations: (id: string) => catalog.relations(id),
-    async searchHybrid(filter: Query = {}, options: { semantic?: boolean } = {}) {
+    assess: (id: string, context: ProjectContext) => checkProjectCompatibility(catalog.get(id), context),
+    async searchHybrid(filter: Query = {}, options: { semantic?: boolean; context?: ProjectContext } = {}) {
       const text = filter.text ?? "";
       const { state, similarities } = await embedding(text, options.semantic ?? true);
-      const hits = retrieve(catalog.records.filter((record) => qualifies(record, filter)), text, similarities)
-        .slice(0, resultLimit(filter.limit)).map((candidate) => ({
-          ...candidate,
-          compatibility: { status: candidate.record.kind === "component" ? "unknown" as const : "not-applicable" as const,
-            reasons: candidate.record.kind === "component" ? ["尚无项目画像"] : [] },
-        }));
-      return { semantic: state, hits: structuredClone(hits) };
+      const excluded: Array<{ id: string; reasons: string[] }> = [];
+      const scored = retrieve(catalog.records.filter((record) => qualifies(record, filter)), text, similarities).flatMap((candidate) => {
+        const compatibility = checkProjectCompatibility(catalog.get(candidate.record.id), options.context);
+        if (compatibility.status === "conflict") {
+          excluded.push({ id: candidate.record.id, reasons: compatibility.reasons });
+          return [];
+        }
+        const sameType = options.context?.componentType && candidate.record.componentTypes.includes(options.context.componentType);
+        const reviewed = candidate.record.reviewStatus === "VERIFIED";
+        const score = candidate.score + (sameType ? 0.04 : 0) + (reviewed ? 0.02 : 0)
+          + (compatibility.status === "met" ? 0.06 : compatibility.status === "adaptation" ? -0.015 : 0);
+        return [{ ...candidate, score, compatibility, reasons: [
+          ...candidate.reasons, ...(sameType ? ["组件类型符合选中场景"] : []),
+          ...(reviewed ? ["人工复核通过"] : []), ...compatibility.reasons,
+        ] }];
+      });
+      const hits = scored.sort((a, b) => b.score - a.score || a.record.id.localeCompare(b.record.id)).slice(0, resultLimit(filter.limit));
+      return { semantic: state, hits: structuredClone(hits), excluded };
     },
     search(filter: Query = {}): Hit[] {
       const text = normalize(filter.text ?? "");

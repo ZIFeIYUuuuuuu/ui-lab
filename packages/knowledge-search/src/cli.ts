@@ -1,5 +1,7 @@
+import { readFile } from "node:fs/promises";
+import type { ScanResult } from "@ui-lab/contracts";
 import { parseArgs } from "node:util";
-import { kinds, loadKnowledgeSearch, type Kind, type Query } from "./index.ts";
+import { kinds, loadKnowledgeSearch, projectContext, type Kind, type Purpose, type Query } from "./index.ts";
 
 try {
   const [command, ...args] = process.argv.slice(2);
@@ -13,7 +15,8 @@ try {
       framework: { type: "string" }, styling: { type: "string" }, license: { type: "string", multiple: true },
       "license-status": { type: "string", multiple: true }, source: { type: "string", multiple: true },
       evidence: { type: "string", multiple: true }, review: { type: "string" }, limit: { type: "string" },
-      "require-source": { type: "boolean" }, "no-semantic": { type: "boolean" }, lexical: { type: "boolean" },
+      "require-source": { type: "boolean" },
+      report: { type: "string" }, selected: { type: "string" }, purpose: { type: "string" }, business: { type: "string" }, "no-semantic": { type: "boolean" }, lexical: { type: "boolean" },
     } });
     if (values.kind?.some((kind) => !kinds.includes(kind as Kind))) throw new Error("未知知识类型");
     const limit = values.limit === undefined ? undefined : Number(values.limit);
@@ -25,7 +28,13 @@ try {
       sourceIds: values.source, evidenceLevels: values.evidence as Query["evidenceLevels"],
       reviewStatus: values.review as Query["reviewStatus"], limit, requireSource: values["require-source"],
     };
-    output = values.lexical ? engine.search(query) : await engine.searchHybrid(query, { semantic: !values["no-semantic"] });
+    if (!!values.report !== !!values.selected) throw new Error("report 和 selected 必须同时提供");
+    if (values.lexical && values.report) throw new Error("关键词基线与项目排序请分别运行");
+    const context = values.report ? projectContext(JSON.parse(await readFile(values.report, "utf8")) as ScanResult, {
+      componentId: values.selected!, componentType: values["component-type"], purpose: values.purpose as Purpose | undefined,
+      businessDescription: values.business,
+    }) : undefined;
+    output = values.lexical ? engine.search(query) : await engine.searchHybrid(query, { semantic: !values["no-semantic"], context });
   } else throw new Error("用法：knowledge-search search|get|source");
   console.log(JSON.stringify(output ?? null, null, 2));
 } catch (error) {
