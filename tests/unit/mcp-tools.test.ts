@@ -23,6 +23,9 @@ test("restricted source and paths outside the Registry never expose text", async
   const restricted = await tools.get_component_source({ componentId: "shadcn-ui/dialog", includeDependencies: true }, signal);
   expect(restricted).toMatchObject({ status: "metadata-only", officialDocumentationUrl: expect.stringMatching(/^https:/) });
   expect(restricted).not.toHaveProperty("files");
+  const meta = tools.get_component({ componentId: "shadcn-ui/dialog" });
+  expect(meta.sourceFiles).toEqual([]);
+  expect(meta.license.evidence.every(({ kind }) => kind !== "source-review")).toBe(true);
   await expect(tools.get_component_source({ componentId: "shadcn-ui/card", filePath: "../.env", includeDependencies: false }, signal))
     .rejects.toMatchObject({ code: "FORBIDDEN" });
   const missing = tools.get_component_source({ componentId: "shadcn-ui/does-not-exist", includeDependencies: false }, signal);

@@ -1,4 +1,4 @@
-import { getComponent, getLibrary, readComponentSource, type LicenseId } from "@ui-lab/component-registry";
+import { getComponent, getLibrary, readComponentSource, type Component, type LicenseId } from "@ui-lab/component-registry";
 import type { ScanResult } from "@ui-lab/contracts";
 import { loadDesignKnowledge, type Knowledge } from "@ui-lab/design-knowledge";
 import { analyzeDirections, loadKnowledgeSearch, projectContext, type ProjectContext } from "@ui-lab/knowledge-search";
@@ -14,6 +14,11 @@ function componentById(id: string) {
   const component = getComponent(id);
   if (!component) throw new ToolError("NOT_FOUND", "Registry component ID not found.");
   return component;
+}
+
+function publicLicense(component: Component) {
+  if (component.sourceAccess === "allowed") return component.license;
+  return { ...component.license, evidence: component.license.evidence.filter(({ kind }) => kind !== "source-review") };
 }
 
 function declaredContext(manifest: Extract<ToolInputs["check_component_compatibility"], { projectManifest: unknown }>["projectManifest"]): ProjectContext {
@@ -72,7 +77,7 @@ export function createHandlers(report?: ScanResult, selectedId?: string) {
     },
     get_component({ componentId }) {
       const component = componentById(componentId);
-      return { ...component, sourceFiles: component.sourceAccess === "allowed" ? component.sourceFiles : [],
+      return { ...component, license: publicLicense(component), sourceFiles: component.sourceAccess === "allowed" ? component.sourceFiles : [],
         library: getLibrary(component.libraryId) };
     },
     async get_component_source({ componentId, filePath, includeDependencies }, signal) {
@@ -165,7 +170,7 @@ export function createHandlers(report?: ScanResult, selectedId?: string) {
         compatibilityScore: ({ met: 1, adaptation: 0.5, conflict: 0, unknown: null, "not-applicable": null })[compatibility.status],
         ...compatibility, existingDependencies, missingDependencies, recommendedIntegrationMode,
         requiredAdaptations: compatibility.status === "adaptation" ? compatibility.reasons : [],
-        licenseRestrictions: { license: component.license, sourceAccess: component.sourceAccess, reason: component.sourceAccessReason },
+        licenseRestrictions: { license: publicLicense(component), sourceAccess: component.sourceAccess, reason: component.sourceAccessReason },
         versions: ["react", "next", "tailwindcss"].map((name) => ({
           name, declaredRange: context.declaredDependencies.find((item) => item.name === name)?.version ?? null,
           installedVersion: null, requiredUpstreamRange: null,

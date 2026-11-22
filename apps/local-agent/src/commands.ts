@@ -7,6 +7,7 @@ Usage
   pnpm agent doctor    Check Node.js, platform, and Codex on PATH
   pnpm agent serve         Start the loopback agent and issue a pairing code
   pnpm agent codex-check   Check Codex handshake and read-only policy (add --live for a synthetic turn)
+  pnpm agent design --project <directory> --selected <path#component> --goal <goal>
 `;
 
 export function runCli(args: string[], io: Pick<Console, "log" | "error"> = console): number {

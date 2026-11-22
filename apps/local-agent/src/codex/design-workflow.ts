@@ -13,6 +13,7 @@ const object = (properties: object) => ({ type: "object", properties, required: 
 const array = (items: object) => ({ type: "array", items });
 const schema = object({
   assessment: text,
+  motionRecommendation: { type: "string", enum: ["static", "conditional", "motion"] },
   options: array(object({
     title: text, attribution: { type: "string", enum: attribution.slice(1) }, recommendation: text,
     rationale: text, applicability: text, tradeOffs: text, validation: text,
@@ -87,8 +88,9 @@ export async function runDesignAnalysis(root: AuthorizedRoot, report: ScanResult
     const { turn } = await client.request("turn/start", {
       threadId, input: [{ type: "text", text: JSON.stringify(context), text_elements: [] }], outputSchema: schema,
     }, signal);
-    const output = JSON.parse(await watcher.result(turn.id, connection.exited, signal)) as Pick<DesignAnalysisResult, "assessment" | "options" | "rejected" | "unknowns">;
-    if (typeof output.assessment !== "string" || !Array.isArray(output.options) || !Array.isArray(output.rejected)
+    const output = JSON.parse(await watcher.result(turn.id, connection.exited, signal)) as Pick<DesignAnalysisResult, "assessment" | "motionRecommendation" | "options" | "rejected" | "unknowns">;
+    if (typeof output.assessment !== "string" || !["static", "conditional", "motion"].includes(output.motionRecommendation)
+      || !Array.isArray(output.options) || !Array.isArray(output.rejected)
       || !Array.isArray(output.unknowns) || !calls.some(({ status }) => status === "completed")) {
       throw new Error("Codex 没有返回可验证的 MCP 设计分析。");
     }
@@ -105,7 +107,7 @@ export async function runDesignAnalysis(root: AuthorizedRoot, report: ScanResult
       return [{ ...option, citations }];
     });
     const result: DesignAnalysisResult = {
-      assessment: output.assessment, options, rejected: output.rejected, unknowns, version, calls,
+      assessment: output.assessment, motionRecommendation: output.motionRecommendation, options, rejected: output.rejected, unknowns, version, calls,
       component: { name: source.name, relativePath: source.relativePath, line: source.line, contentHash: source.contentHash },
       evidence: [...evidence.values()].filter(({ id }) => options.some(({ citations }) => citations.some((citation) => citation.id === id))),
     };

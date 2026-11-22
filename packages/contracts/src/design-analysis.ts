@@ -23,6 +23,7 @@ export interface DesignAnalysisResult {
   version: string;
   component: { name: string; relativePath: string; line?: number; contentHash: string };
   assessment: string;
+  motionRecommendation: "static" | "conditional" | "motion";
   options: Array<{
     title: string;
     attribution: Exclude<DesignCitation["attribution"], "ORIGINAL_PRACTICE">;
