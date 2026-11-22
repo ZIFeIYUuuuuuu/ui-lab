@@ -23,7 +23,7 @@ try {
     const url = `https://huggingface.co/${model.id}/resolve/${model.revision}/${file}?download=true`;
     try {
       await mkdir(dirname(destination), { recursive: true });
-      const response = await fetch(url, { signal: AbortSignal.timeout(180_000) });
+      const response = await fetch(url, { signal: AbortSignal.timeout(600_000) });
       if (!response.ok || !response.body) throw new Error(`下载 ${file} 失败（HTTP ${response.status}）`);
       await pipeline(response.body, createWriteStream(temporary, { flags: "wx" }));
       if (!await matches(temporary, checksum)) throw new Error(`${file} 的 SHA-256 不匹配`);

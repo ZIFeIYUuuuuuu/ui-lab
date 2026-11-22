@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "cases": [
+    {"id":"cross-lingual-inset","group":"holdout","query":{"text":"make editable wells look sunk into the surrounding panel","kinds":["principle"],"componentType":"input","sourceIds":["refactoring-ui-book"]},"expected":["principle/book-light-direction"],"bookPage":true},
+    {"id":"cross-lingual-dark-surface","group":"holdout","query":{"text":"keep flourishes behind the copy so reading remains easy","kinds":["principle"],"componentType":"hero","sourceIds":["refactoring-ui-book"]},"expected":["principle/book-background-treatment"],"bookPage":true},
+    {"id":"cross-lingual-visibility","group":"holdout","query":{"text":"window becomes inactive, freeze the remaining time so the message is still visible later","kinds":["pattern"],"sourceIds":["emil"]},"expected":["pattern/stacked-toast"]},
+    {"id":"cross-lingual-neutrals","group":"holdout","query":{"text":"colour palette warmed up across neutrals to share aesthetics","kinds":["principle"],"componentType":"color-system","sourceIds":["refactoring-ui-book"]},"expected":["principle/book-neutral-temperature"],"bookPage":true},
+    {"id":"cross-lingual-product-voice","group":"holdout","query":{"text":"writing voice and corner shapes communicate a product's character","kinds":["principle"],"componentType":"design-system","sourceIds":["refactoring-ui-book"]},"expected":["principle/book-personality"],"bookPage":true},
+    {"id":"cross-lingual-gesture","group":"holdout","query":{"text":"quick flick after the scrolled pane arrives at the upper boundary","kinds":["interaction"],"sourceIds":["emil"]},"expected":["interaction/drawer-dismiss"]},
+    {"id":"dialog-alternatives","group":"holdout","query":{"text":"UI 对话框焦点处理","kinds":["component"],"componentType":"dialog","framework":"React","licenses":["MIT"],"requireSource":true},"expected":[],"alternatives":[["radix-ui/dialog","base-ui/dialog"]],"forbidden":["shadcn-ui/dialog"]}
+  ]
+}

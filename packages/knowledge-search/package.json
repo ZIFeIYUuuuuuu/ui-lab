@@ -8,7 +8,9 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "knowledge-search": "node src/cli.ts", "prepare-model": "node src/prepare-model.ts"
+    "knowledge-search": "node src/cli.ts", "prepare-model": "node src/prepare-model.ts",
+    "evaluate": "node ../../tests/evaluation/knowledge-search.mts",
+    "acceptance": "node ../../tests/evaluation/knowledge-search-card.mts"
   },
   "dependencies": {
     "@huggingface/transformers": "3.8.1",

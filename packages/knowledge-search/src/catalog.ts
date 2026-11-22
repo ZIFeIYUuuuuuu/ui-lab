@@ -69,12 +69,24 @@ function entry(original: OriginalRecord): SearchRecord {
 
 export async function loadCatalog() {
   const knowledge = await loadDesignKnowledge();
+  const available = knowledge.search();
+  const usable = new Map(available.filter(knowledge.checkEvidence).map((item) => [item.id, item]));
+  const valid = new Map<string, boolean>();
+  function validKnowledge(id: string): boolean {
+    if (valid.has(id)) return valid.get(id)!;
+    if (!usable.has(id)) return false;
+    valid.set(id, false); // A cycle cannot satisfy the provenance check.
+    const passed = knowledge.relations(id).filter((edge) => edge.kind === "references" && edge.from === id)
+      .every(({ to }) => validKnowledge(to));
+    valid.set(id, passed);
+    return passed;
+  }
   const originals: OriginalRecord[] = [
     ...searchComponents({ limit: 100 }).map((value) => ({ kind: "component" as const, value })),
     ...listLibraries().map((value) => ({ kind: "library" as const, value })),
     ...knowledge.articles().map((value) => ({ kind: "article" as const, value })),
     ...knowledge.books().map((value) => ({ kind: "book" as const, value })),
-    ...knowledge.search().map((value) => ({ kind: value.kind, value })),
+    ...available.filter(({ id }) => validKnowledge(id)).map((value) => ({ kind: value.kind, value })),
   ];
   const byId = new Map(originals.map((item) => ["id" in item.value ? item.value.id : item.value.sourceId, item]));
   if (byId.size !== originals.length) throw new Error("统一知识目录出现重复 ID");
