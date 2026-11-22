@@ -7,10 +7,11 @@ const port = Number.isInteger(configuredPort) && configuredPort > 0 && configure
 
 export const agentUrl = `http://127.0.0.1:${port}`;
 
-export function requestAgent(path: string, options: { token?: string; method?: "POST"; body?: object } = {}) {
+export function requestAgent(path: string, options: { token?: string; method?: "POST"; body?: object; signal?: AbortSignal; timeoutMs?: number } = {}) {
   const headers: Record<string, string> = { [AGENT_CLIENT_HEADER]: AGENT_PROTOCOL };
   if (options.token) headers.Authorization = `Bearer ${options.token}`;
   if (options.body) headers["Content-Type"] = "application/json";
+  const deadline = AbortSignal.timeout(options.timeoutMs ?? 3000);
   return fetch(agentUrl + path, {
     method: options.method ?? "GET",
     headers,
@@ -18,7 +19,7 @@ export function requestAgent(path: string, options: { token?: string; method?: "
     credentials: "omit",
     cache: "no-store",
     redirect: "error",
-    signal: AbortSignal.timeout(3000),
+    signal: options.signal ? AbortSignal.any([deadline, options.signal]) : deadline,
   });
 }
 

@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { AGENT_PROTOCOL } from "@ui-lab/contracts";
 import type { AgentConnectionState, AgentHealth, AgentPairingRequest, AgentPairingResponse, AgentSessionSnapshot, ProjectAuthorizationRequest, ProjectInspection, ProjectScanRequest } from "@ui-lab/contracts";
+import type { DesignAnalysisRequest, DesignAnalysisResult } from "@ui-lab/contracts";
 import { errorCode, isAgentIdentity, requestAgent } from "./client";
 
 type AgentContextValue = {
@@ -12,6 +13,7 @@ type AgentContextValue = {
   projects: ProjectInspection[];
   authorize: (directory: string) => Promise<string | undefined>;
   scan: (projectId: string) => Promise<string | undefined>;
+  analyzeDesign: (request: DesignAnalysisRequest, signal: AbortSignal) => Promise<DesignAnalysisResult>;
   markNotInstalled: () => void;
   pair: (code: string) => Promise<string | undefined>;
   endSession: (reason: "disconnect" | "revoke") => Promise<string | undefined>;
@@ -198,9 +200,22 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
     }
   }
 
+  async function analyzeDesign(request: DesignAnalysisRequest, signal: AbortSignal): Promise<DesignAnalysisResult> {
+    const sessionToken = token.current;
+    if (!sessionToken) throw new Error("请先与本地代理配对。");
+    const response = await requestAgent("/v1/projects/design", {
+      token: sessionToken, method: "POST", body: request, signal, timeoutMs: 230_000,
+    });
+    if (sessionToken !== token.current || response.status === 401) throw new Error("本地代理会话已结束。");
+    if (response.status === 404) throw new Error("已授权扫描中找不到此组件，请重新扫描。");
+    if (response.status === 409) throw new Error("本地代理正在分析另一个组件。");
+    if (!response.ok) throw new Error("Codex 未能完成设计分析，请检查本机 Codex 登录状态和扫描报告。");
+    return response.json();
+  }
+
   return (
     <AgentContext.Provider value={{
-      state, canPair, hasSession, projects, pair, endSession,
+      state, canPair, hasSession, projects, pair, endSession, analyzeDesign,
       authorize: (directory) => changeProject("/v1/projects/authorize", { directory }),
       scan: (projectId) => changeProject("/v1/projects/scan", { projectId }),
       markNotInstalled() {

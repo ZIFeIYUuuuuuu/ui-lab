@@ -1,6 +1,9 @@
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { AGENT_CLIENT_HEADER, AGENT_PORT, AGENT_PROTOCOL } from "@ui-lab/contracts";
 import type { AgentError, AgentErrorCode, AgentHealth, AgentSessionSnapshot, AgentPairingRequest, AgentPairingResponse, ProjectAuthorizationRequest, ProjectInspection, ProjectScanRequest, ScanError } from "@ui-lab/contracts";
+import type { DesignAnalysisRequest, DesignAnalysisResult } from "@ui-lab/contracts";
+import { runDesignAnalysis } from "../codex/design-workflow.ts";
+import { asRecord } from "../codex/protocol.ts";
 import { ScanFailure } from "../scanner/files.ts";
 import { createProjects } from "./projects.ts";
 import { createSessions } from "./session.ts";
@@ -17,11 +20,12 @@ const methods: Record<string, string> = {
   "/v1/projects": "GET",
   "/v1/projects/authorize": "POST",
   "/v1/projects/scan": "POST",
+  "/v1/projects/design": "POST",
 };
 
 const allowedHeaders = new Set([AGENT_CLIENT_HEADER, "authorization", "content-type"]);
 
-function reply(response: ServerResponse, status: number, payload: AgentHealth | AgentSessionSnapshot | AgentPairingResponse | AgentError | ProjectInspection | ProjectInspection[] | ScanError) {
+function reply(response: ServerResponse, status: number, payload: AgentHealth | AgentSessionSnapshot | AgentPairingResponse | AgentError | ProjectInspection | ProjectInspection[] | ScanError | DesignAnalysisResult) {
   response.writeHead(status, { "Content-Type": "application/json; charset=utf-8" });
   response.end(JSON.stringify(payload));
 }
@@ -64,6 +68,7 @@ export async function startAgent({
 
   const sessions = createSessions(now);
   const projects = createProjects();
+  const analyzing = new WeakSet<AbortSignal>();
   let host: string;
   let stopped = false;
 
@@ -139,6 +144,38 @@ export async function startAgent({
         if (session.signal.aborted) return fail(response, 401, "unauthorized");
         if (error instanceof ScanFailure) return reply(response, 400, error.detail);
         return fail(response, 500, "internal-error");
+      }
+    }
+    if (path === "/v1/projects/design") {
+      const input = asRecord(data);
+      if (!input || Object.keys(input).length !== 3 || typeof input.projectId !== "string"
+        || typeof input.componentId !== "string" || input.componentId.length > 700
+        || typeof input.goal !== "string" || !input.goal.trim() || input.goal.length > 1200) {
+        return fail(response, 400, "invalid-request");
+      }
+      const selection: DesignAnalysisRequest = { projectId: input.projectId, componentId: input.componentId, goal: input.goal };
+      const scope = projects.designSelection(selection.projectId, session.signal);
+      if (!scope || !scope.report.components.some(({ id, kind }) => id === selection.componentId && ["custom", "page"].includes(kind))) {
+        return fail(response, 404, "not-found");
+      }
+      if (analyzing.has(session.signal)) return fail(response, 409, "invalid-request");
+      const disconnected = new AbortController();
+      const cancel = () => disconnected.abort();
+      response.once("close", cancel);
+      analyzing.add(session.signal);
+      try {
+        const signal = AbortSignal.any([disconnected.signal, session.signal]);
+        const analysis = await runDesignAnalysis(scope.root, scope.report, selection, signal);
+        if (!signal.aborted) return reply(response, 200, analysis);
+        if (!response.destroyed) return fail(response, 401, "unauthorized");
+        return;
+      } catch {
+        if (!response.destroyed) return fail(response, session.signal.aborted ? 401 : 500,
+          session.signal.aborted ? "unauthorized" : "internal-error");
+        return;
+      } finally {
+        analyzing.delete(session.signal);
+        response.off("close", cancel);
       }
     }
     if (path === "/v1/projects/scan" && isStringField(data, "projectId")) {

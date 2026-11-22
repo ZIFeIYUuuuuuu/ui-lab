@@ -96,5 +96,11 @@ export function createProjects() {
     return { project: record.project };
   }
 
-  return { list, activity, authorize, startScan };
+  function designSelection(projectId: string, session: AbortSignal) {
+    const record = grants.get(session);
+    if (!record?.report || session.aborted || record.project.id !== projectId) return undefined;
+    return { root: record.root, report: record.report };
+  }
+
+  return { list, activity, authorize, startScan, designSelection };
 }

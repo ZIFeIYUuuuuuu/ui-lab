@@ -22,6 +22,14 @@ if (command === "serve") {
     console.error(error instanceof Error ? error.message : "Local Agent failed to start.");
     process.exitCode = 1;
   }
+} else if (command === "design") {
+  try {
+    const { designCommand } = await import("./codex/design-cli.ts");
+    await designCommand(args);
+  } catch (error) {
+    console.error(error instanceof Error ? error.message : "Codex 设计分析失败。");
+    process.exitCode = 1;
+  }
 } else if (command === "codex-check") {
   try {
     const { values } = parseArgs({ args, options: { live: { type: "boolean" } } });

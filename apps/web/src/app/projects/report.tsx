@@ -118,7 +118,7 @@ export function ProjectReport({ report }: { report: ScanResult }) {
             </InventoryTable>
           ) : <p className="text-sm text-muted-foreground">No static routes were identified.</p>}
         </TabsContent>
-        <TabsContent value="components"><ComponentInventory components={report.components} /></TabsContent>
+        <TabsContent value="components"><ComponentInventory components={report.components} projectId={report.projectId} /></TabsContent>
         <TabsContent value="tokens">
           {report.tokens.length ? (
             <InventoryTable label="Detected design tokens" columns={["Token", "Value", "Group", "Theme", "Source"]}>

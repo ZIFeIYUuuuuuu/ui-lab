@@ -46,3 +46,4 @@ export type AgentSession =
 
 export * from "./agent.ts";
 export * from "./project-scan.ts";
+export * from "./design-analysis.ts";

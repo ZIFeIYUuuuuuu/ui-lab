@@ -7,6 +7,7 @@ import { Button } from "@ui-lab/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@ui-lab/ui/dialog";
 import { Input } from "@ui-lab/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ui-lab/ui/select";
+import { ComponentDesignAnalysis } from "./design-analysis";
 import { InventoryTable } from "./inventory-table";
 
 const kindLabels: Record<ComponentKind, string> = {
@@ -23,10 +24,10 @@ const filters = [
   ...Object.entries(kindLabels),
 ];
 
-function ComponentDetails({ component }: { component: ComponentRecord }) {
+function ComponentDetails({ component, projectId }: { component: ComponentRecord; projectId: string }) {
   const related = [...new Set(component.usages.flatMap(({ routes }) => routes))].sort();
   return (
-    <DialogContent className="sm:max-w-2xl">
+    <DialogContent className="max-h-[85vh] overflow-y-auto sm:max-w-2xl">
       <DialogHeader>
         <DialogTitle>{component.name}</DialogTitle>
         <DialogDescription className="break-all" title={component.relativePath}>
@@ -93,11 +94,13 @@ function ComponentDetails({ component }: { component: ComponentRecord }) {
         ) : <p className="text-muted-foreground">No JSX usages identified.</p>}
         {component.usageCount > component.usages.length && <p className="mt-2 text-muted-foreground">Showing the first {component.usages.length} locations.</p>}
       </section>
+      {(component.kind === "custom" || component.kind === "page")
+        && <ComponentDesignAnalysis projectId={projectId} componentId={component.id} />}
     </DialogContent>
   );
 }
 
-export function ComponentInventory({ components }: { components: ComponentRecord[] }) {
+export function ComponentInventory({ components, projectId }: { components: ComponentRecord[]; projectId: string }) {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("project");
   const [limit, setLimit] = useState(60);
@@ -139,7 +142,7 @@ export function ComponentInventory({ components }: { components: ComponentRecord
                   <DialogTrigger asChild>
                     <button type="button" className="component-detail-trigger">{component.name}</button>
                   </DialogTrigger>
-                  <ComponentDetails component={component} />
+                  <ComponentDetails component={component} projectId={projectId} />
                 </Dialog>
                 <code className="block break-all text-xs text-muted-foreground">{component.relativePath}</code>
               </td>
