@@ -3,11 +3,24 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": { ".": "./src/server.ts", "./stdio": "./src/stdio.ts" },
-  "scripts": { "typecheck": "tsc --noEmit", "mcp": "node src/stdio.ts" },
+  "exports": {
+    ".": "./src/server.ts",
+    "./stdio": "./src/stdio.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "mcp": "node src/stdio.ts"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
+    "@ui-lab/component-registry": "workspace:*",
+    "@ui-lab/contracts": "workspace:*",
+    "@ui-lab/design-knowledge": "workspace:*",
+    "@ui-lab/knowledge-search": "workspace:*",
     "zod": "4.4.3"
   },
-  "devDependencies": { "@types/node": "26.1.2", "typescript": "5.9.3" }
+  "devDependencies": {
+    "@types/node": "26.1.2",
+    "typescript": "5.9.3"
+  }
 }

@@ -34,7 +34,7 @@ export const toolContracts = {
     schema: z.strictObject({
       query: prose, componentType: label.optional(),
       knowledgeKinds: z.array(z.enum(["article", "book", "principle", "pattern", "interaction", "technique", "recipe", "quality-rule"])).max(8).optional(),
-      sourceIds: list.optional(), evidenceLevels: list.optional(), limit,
+      sourceIds: list.optional(), evidenceLevels: z.array(z.enum(["ORIGINAL_PRACTICE", "PRINCIPLE_DERIVED", "AI_EXPLORATION"])).max(3).optional(), limit,
     }),
   },
   get_design_recipe: {
@@ -52,7 +52,7 @@ export const toolContracts = {
     description: "Combine project scan observations, components and design guidance into supported options.",
     schema: z.strictObject({
       projectId: label, componentName: label, componentType: label, componentSource: label.optional(),
-      componentUsage: prose.optional(), componentPurpose: z.enum(["navigation", "information", "unknown"]).optional(),
+      componentUsage: prose.optional(), componentPurpose: z.enum(["navigation", "information", "controls", "unknown"]).optional(),
       currentDesign: prose.optional(), userGoal: prose, projectConstraints: list.optional(), limit,
     }),
   },

@@ -166,6 +166,18 @@ importers:
       '@modelcontextprotocol/sdk':
         specifier: 1.32.2
         version: 1.32.2(zod@4.4.3)
+      '@ui-lab/component-registry':
+        specifier: workspace:*
+        version: link:../component-registry
+      '@ui-lab/contracts':
+        specifier: workspace:*
+        version: link:../contracts
+      '@ui-lab/design-knowledge':
+        specifier: workspace:*
+        version: link:../design-knowledge
+      '@ui-lab/knowledge-search':
+        specifier: workspace:*
+        version: link:../knowledge-search
       zod:
         specifier: 4.4.3
         version: 4.4.3
