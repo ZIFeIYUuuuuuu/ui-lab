@@ -1,9 +1,14 @@
 import { readComponentSource } from "@ui-lab/component-registry";
 import { loadCatalog } from "./catalog.ts";
+import { normalize } from "./text.ts";
+import { retrieve } from "./retrieval.ts";
+import { createSemantic } from "./semantic.ts";
 import type { Hit, Query, SearchRecord } from "./schema.ts";
 export * from "./schema.ts";
 
-export const normalize = (text: string) => text.normalize("NFKC").trim().toLowerCase();
+function resultLimit(limit: number | undefined) {
+  return Number.isFinite(limit) ? Math.max(1, Math.min(100, Math.floor(limit!))) : 30;
+}
 
 export function qualifies(record: SearchRecord, filter: Query) {
   return (!filter.kinds?.length || filter.kinds.includes(record.kind))
@@ -21,10 +26,22 @@ export function qualifies(record: SearchRecord, filter: Query) {
 
 export async function loadKnowledgeSearch() {
   const catalog = await loadCatalog();
+  const embedding = createSemantic(catalog.records);
   return {
     get: (id: string) => structuredClone(catalog.get(id)),
     readComponentSource,
     relations: (id: string) => catalog.relations(id),
+    async searchHybrid(filter: Query = {}, options: { semantic?: boolean } = {}) {
+      const text = filter.text ?? "";
+      const { state, similarities } = await embedding(text, options.semantic ?? true);
+      const hits = retrieve(catalog.records.filter((record) => qualifies(record, filter)), text, similarities)
+        .slice(0, resultLimit(filter.limit)).map((candidate) => ({
+          ...candidate,
+          compatibility: { status: candidate.record.kind === "component" ? "unknown" as const : "not-applicable" as const,
+            reasons: candidate.record.kind === "component" ? ["尚无项目画像"] : [] },
+        }));
+      return { semantic: state, hits: structuredClone(hits) };
+    },
     search(filter: Query = {}): Hit[] {
       const text = normalize(filter.text ?? "");
       const tokens = text.split(/\s+/u).filter(Boolean);
@@ -38,7 +55,7 @@ export async function loadKnowledgeSearch() {
           compatibility: { status: record.kind === "component" ? "unknown" : "not-applicable",
             reasons: record.kind === "component" ? ["尚无项目画像"] : [] } }];
       });
-      const limit = Number.isFinite(filter.limit) ? Math.max(1, Math.min(100, Math.floor(filter.limit!))) : 30;
+      const limit = resultLimit(filter.limit);
       return structuredClone(results.sort((a, b) => b.score - a.score || a.record.id.localeCompare(b.record.id)).slice(0, limit));
     },
   };

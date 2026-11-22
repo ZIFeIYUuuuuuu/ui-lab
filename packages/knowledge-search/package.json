@@ -3,11 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": { ".": "./src/index.ts" },
-  "scripts": { "typecheck": "tsc --noEmit", "knowledge-search": "node src/cli.ts" },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "knowledge-search": "node src/cli.ts", "prepare-model": "node src/prepare-model.ts"
+  },
   "dependencies": {
+    "@huggingface/transformers": "3.8.1",
     "@ui-lab/component-registry": "workspace:*",
     "@ui-lab/design-knowledge": "workspace:*"
   },
-  "devDependencies": { "@types/node": "26.1.2", "typescript": "5.9.3" }
+  "devDependencies": {
+    "@types/node": "26.1.2",
+    "typescript": "5.9.3"
+  }
 }

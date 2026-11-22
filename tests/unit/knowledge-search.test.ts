@@ -28,3 +28,39 @@ describe("unified knowledge search", () => {
       .not.toContain("shadcn-ui/dialog");
   });
 });
+
+it("combines multilingual keywords, aliases and explicit capability matches without converting decorations into cards", async () => {
+  const engine = await loadKnowledgeSearch();
+  const query = { text: "聚光卡片", kinds: ["component" as const], componentType: "card",
+    framework: "React", styling: "Tailwind CSS" };
+  const result = await engine.searchHybrid(query, { semantic: false });
+  expect(result.semantic.status).toBe("disabled");
+  expect(result.hits[0].record.id).toBe("magic-ui/magic-card");
+  expect(result.hits[0].channels.map(({ channel }) => channel)).toEqual(expect.arrayContaining(["tag", "synonym"]));
+  expect(result.hits.some(({ record }) => record.id === "motion-primitives/spotlight")).toBe(false);
+});
+
+it("reports a missing local model and preserves non-semantic results", async () => {
+  vi.stubEnv("UI_LAB_KNOWLEDGE_CACHE", "/dev/null/ui-lab-unavailable");
+  try {
+    const engine = await loadKnowledgeSearch();
+    const query = { text: "spotlight card", componentType: "card" };
+    const result = await engine.searchHybrid(query);
+    expect(result.semantic).toEqual({ status: "degraded", reason: "MODEL_NOT_INSTALLED" });
+    expect(result.hits).toEqual((await engine.searchHybrid(query, { semantic: false })).hits);
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});
+
+it.skipIf(process.env.UI_LAB_LIVE_SEMANTIC !== "1")("runs real multilingual E5 inference and reuses its index", async () => {
+  const engine = await loadKnowledgeSearch();
+  const query = { text: "多个短时通知进入时可以叠在一起", kinds: ["pattern" as const], sourceIds: ["emil"] };
+  const result = await engine.searchHybrid(query);
+  expect(result.semantic).toMatchObject({ status: "ready", model: { dimensions: 384 } });
+  const toast = result.hits.find(({ record }) => record.id === "pattern/stacked-toast");
+  expect(toast?.channels).toEqual(expect.arrayContaining([expect.objectContaining({ channel: "semantic", value: expect.any(Number) })]));
+  const second = await engine.searchHybrid(query);
+  expect(second.semantic).toMatchObject({ status: "ready", cache: expect.stringMatching(/disk|memory/u) });
+  expect(second.hits).toEqual(result.hits);
+}, 120_000);
