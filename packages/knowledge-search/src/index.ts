@@ -7,6 +7,7 @@ import { createSemantic } from "./semantic.ts";
 import type { Hit, Query, SearchRecord } from "./schema.ts";
 export * from "./schema.ts";
 export * from "./project.ts";
+export { analyzeDirections, type DirectionRequest, type Direction } from "./directions.ts";
 
 function resultLimit(limit: number | undefined) {
   return Number.isFinite(limit) ? Math.max(1, Math.min(100, Math.floor(limit!))) : 30;

@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import type { ScanResult } from "@ui-lab/contracts";
 import { parseArgs } from "node:util";
-import { kinds, loadKnowledgeSearch, projectContext, type Kind, type Purpose, type Query } from "./index.ts";
+import { analyzeDirections, kinds, loadKnowledgeSearch, projectContext, type Kind, type Purpose, type Query } from "./index.ts";
 
 try {
   const [command, ...args] = process.argv.slice(2);
@@ -9,7 +9,21 @@ try {
   let output: unknown;
   if (command === "get") output = engine.get(args[0]);
   else if (command === "source") output = await engine.readComponentSource(args[0]);
-  else if (command === "search") {
+  else if (command === "analyze") {
+    const { values, positionals } = parseArgs({ args, allowPositionals: true, options: {
+      report: { type: "string" }, selected: { type: "string" }, "component-type": { type: "string" },
+      purpose: { type: "string" }, business: { type: "string" }, "no-semantic": { type: "boolean" },
+      "no-motion": { type: "boolean" }, license: { type: "string", multiple: true },
+    } });
+    if (!values.report || !values.selected) throw new Error("analyze 需要 report 和 selected");
+    output = await analyzeDirections(engine, {
+      report: JSON.parse(await readFile(values.report, "utf8")) as ScanResult,
+      selection: { componentId: values.selected, componentType: values["component-type"],
+        purpose: values.purpose as Purpose | undefined, businessDescription: values.business },
+      goal: positionals.join(" "), licenses: values.license as Query["licenses"],
+      allowMotion: !values["no-motion"], semantic: !values["no-semantic"],
+    });
+  } else if (command === "search") {
     const { values, positionals } = parseArgs({ args, allowPositionals: true, options: {
       kind: { type: "string", multiple: true }, "component-type": { type: "string" }, capability: { type: "string", multiple: true },
       framework: { type: "string" }, styling: { type: "string" }, license: { type: "string", multiple: true },
@@ -35,7 +49,7 @@ try {
       businessDescription: values.business,
     }) : undefined;
     output = values.lexical ? engine.search(query) : await engine.searchHybrid(query, { semantic: !values["no-semantic"], context });
-  } else throw new Error("用法：knowledge-search search|get|source");
+  } else throw new Error("用法：knowledge-search search|get|source|analyze");
   console.log(JSON.stringify(output ?? null, null, 2));
 } catch (error) {
   console.error(error instanceof Error ? error.message : error);
