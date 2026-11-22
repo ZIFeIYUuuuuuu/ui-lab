@@ -50,6 +50,9 @@ importers:
       '@ui-lab/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
+      '@ui-lab/mcp-server':
+        specifier: workspace:*
+        version: link:../../packages/mcp-server
       postcss:
         specifier: 8.5.15
         version: 8.5.15

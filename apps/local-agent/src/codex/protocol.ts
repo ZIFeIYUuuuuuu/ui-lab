@@ -16,6 +16,7 @@ export type CodexMethod = {
       approvalPolicy: "never";
       permissions: string;
       ephemeral: true;
+      developerInstructions?: string;
     };
     result: {
       thread: { id: string; ephemeral: boolean };
@@ -27,6 +28,14 @@ export type CodexMethod = {
       activePermissionProfile: { id: string } | null;
       modelProvider: string;
     };
+  };
+  "mcpServerStatus/list": {
+    params: { threadId: string; serverName: string };
+    result: { data: Array<{ name: string; tools: Record<string, unknown>; toolsError: string | null }>; nextCursor: string | null };
+  };
+  "mcpServer/tool/call": {
+    params: { threadId: string; server: string; tool: string; arguments?: object };
+    result: { content: unknown[]; structuredContent?: unknown; isError?: boolean };
   };
   "turn/start": {
     params: {
