@@ -4,7 +4,7 @@ const previews = {
   "base-ui/button": "执行操作", "base-ui/dialog": "打开设置", "base-ui/tooltip": "同步状态",
   "cult-ui/gradient-heading": "色彩层级", "cult-ui/shift-card": "发布检查", "cult-ui/texture-card": "纹理卡片",
   "magic-ui/animated-gradient-text": "色彩流动", "magic-ui/border-beam": "边缘光带", "magic-ui/magic-card": "指针聚光预览",
-  "motion-primitives/animated-group": "重播入场", "motion-primitives/spotlight": "聚光装饰", "motion-primitives/text-effect": "重播文字",
+  "motion-primitives/animated-group": "重播", "motion-primitives/spotlight": "聚光装饰", "motion-primitives/text-effect": "重播",
   "radix-ui/dialog": "打开确认对话框", "radix-ui/tabs": "项目就绪", "radix-ui/tooltip": "快捷键",
   "shadcn-ui/button": "确认", "shadcn-ui/card": "项目概览", "shadcn-ui/dialog": "打开资料对话框", "shadcn-ui/input": "项目名称",
 };

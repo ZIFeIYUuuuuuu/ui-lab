@@ -27,6 +27,11 @@ export function Preview({ entry }: { entry: Entry }) {
       if (event.source !== frame.current?.contentWindow || event.origin !== "null"
         || event.data?.componentId !== entry.id) return;
       if (event.data.type === "ui-lab-preview-close") { setOpen(false); return; }
+      if (event.data.type === "ui-lab-preview-error") {
+        window.clearTimeout(timer);
+        setStatus("failed");
+        return;
+      }
       if (event.data.type !== "ui-lab-preview-ready") return;
       window.clearTimeout(timer);
       setStatus("ready");

@@ -7,11 +7,13 @@ import { Badge } from "@ui-lab/ui/badge";
 import { Button } from "@ui-lab/ui/button";
 import { Input } from "@ui-lab/ui/input";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@ui-lab/ui/dialog";
+import { motionLabels, motionPolicy } from "../component-preview/motion-policy";
 import { drawerPreview, sourceLabels } from "../component-preview/definitions";
 import { Comparison } from "./comparison";
 import { InlinePreview } from "../component-preview/inline-preview";
-import { componentPath, facets, queryString, type Entry, type ExplorerQuery, type Facet, type FacetOptions, type Result } from "./model";
+import { componentPath, facets, queryString, type Entry, type ExplorerQuery, type Facet, type FacetOptions, type GallerySummary, type Result } from "./model";
 
+const galleryColumns = "grid-cols-1 min-[780px]:grid-cols-2 min-[1320px]:grid-cols-3 min-[1780px]:grid-cols-4";
 const keys = Object.keys(facets) as Facet[];
 const selectClass = "h-control min-w-0 rounded-md border border-input bg-background px-2 text-sm";
 
@@ -29,7 +31,7 @@ function FiltersPanel({ options, query, update, scope }: {
   ))}</div>;
 }
 
-export function Explorer({ initial, initialResult, options }: { initial: ExplorerQuery; initialResult?: Result; options: FacetOptions }) {
+export function Explorer({ initial, initialResult, options, gallery }: { initial: ExplorerQuery; initialResult?: Result; options: FacetOptions; gallery: GallerySummary }) {
   const [query, setQuery] = useState(initial);
   const [draft, setDraft] = useState(initial.q);
   const [results, setResults] = useState(initialResult);
@@ -90,22 +92,45 @@ export function Explorer({ initial, initialResult, options }: { initial: Explore
   }
 
   return (
-    <>
+    <div data-component-gallery>
+      <nav aria-label="主要分类导航" className="mb-4 flex flex-wrap gap-2">
+        <Button size="sm" variant={!query.group ? "secondary" : "outline"} aria-pressed={!query.group} onClick={() => filter("group", "")}>全部分类</Button>
+        {options.group.map(({ value, label }) => <Button key={value} size="sm" variant={query.group === value ? "secondary" : "outline"}
+          aria-pressed={query.group === value} onClick={() => filter("group", value)}>{label}</Button>)}
+      </nav>
+      <p aria-label="展厅统计" className="mb-5 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
+        <span>全部 {gallery.total}</span><span>站内预览 {gallery.available}</span>
+        <span>自动播放 {gallery.policies.AUTO}</span><span>悬停互动 {gallery.policies.HOVER}</span>
+        <span>入场一次 {gallery.policies.ONCE}</span><span>直接交互 {gallery.policies.INTERACTIVE}</span>
+        <span>暂不可用 {gallery.unavailable}</span>
+      </p>
       <form className="mb-5 flex flex-wrap gap-2" role="search" onSubmit={submit}>
         <Input type="search" aria-label="搜索组件" value={draft} onChange={(event) => setDraft(event.target.value)}
           maxLength={200} placeholder="例如：鼠标跟随光效的 Card" className="min-w-[12rem] flex-1" />
         {draft && <Button variant="ghost" onClick={clearSearch} aria-label="清除搜索"><X aria-hidden="true" /></Button>}
         <Button type="submit"><Search aria-hidden="true" /> 搜索</Button>
       </form>
-      <div className="grid items-start gap-5 lg:grid-cols-[12rem_minmax(0,1fr)]">
-        <aside className="hidden rounded-xl border border-border bg-card p-4 lg:block" aria-label="组件筛选">
+      {!query.q && active.length === 0 && query.view === "grid" && gallery.featured.length > 0 && <section className="mb-8" aria-labelledby="featured-motion">
+        <h2 id="featured-motion" className="mb-3 text-lg font-semibold">动效精选</h2>
+        <ul className={`grid gap-3 ${galleryColumns}`}>
+          {gallery.featured.map((entry) => <li key={entry.id} className="min-w-0 overflow-hidden rounded-xl border border-border bg-card">
+            <InlinePreview name={entry.name} definition={entry.preview} />
+            <div className="flex flex-wrap items-center gap-2 p-3">
+              <Link className="mr-auto text-sm font-semibold underline-offset-4 hover:underline" href={componentPath(entry.id)}>{entry.name}</Link>
+              <span className="text-xs text-muted-foreground">{motionLabels[motionPolicy(entry.id)]}</span>
+            </div>
+          </li>)}
+        </ul>
+      </section>}
+      <div className="grid items-start gap-5 xl:grid-cols-[10.5rem_minmax(0,1fr)]">
+        <aside className="hidden rounded-xl border border-border bg-card p-4 xl:block" aria-label="组件筛选">
           <h2 className="mb-3 font-semibold">筛选组件</h2>
           <FiltersPanel options={options} query={query} update={filter} scope="desktop" />
         </aside>
         <section className="min-w-0" aria-label="组件结果">
           <div className="flex flex-wrap items-center gap-2">
             <Dialog>
-              <DialogTrigger asChild><Button variant="outline" className="lg:hidden"><SlidersHorizontal aria-hidden="true" /> 筛选组件</Button></DialogTrigger>
+              <DialogTrigger asChild><Button variant="outline" className="xl:hidden"><SlidersHorizontal aria-hidden="true" /> 筛选组件</Button></DialogTrigger>
               <DialogContent className="bottom-0 top-auto max-h-[90dvh] translate-y-0 rounded-b-none">
                 <DialogTitle>筛选组件</DialogTitle><DialogDescription>组合筛选条件以缩小搜索范围。</DialogDescription>
                 <FiltersPanel options={options} query={query} update={filter} scope="mobile" />
@@ -136,14 +161,14 @@ export function Explorer({ initial, initialResult, options }: { initial: Explore
             <p className="mb-3">暂时无法检索组件。</p><Button onClick={() => retry((value) => value + 1)}>重试</Button>
           </div> : status === "done" && !results?.total ? <div className="mt-4 rounded-xl border border-border p-5">
             <h2 className="font-semibold">没有匹配的组件</h2><p className="mt-1 text-sm text-muted-foreground">试试缩短搜索词，或移除一个筛选条件。</p>
-          </div> : <ul aria-label="搜索结果" aria-busy={status === "loading"} className={`mt-4 grid gap-3 ${query.view === "grid" ? "md:grid-cols-2" : ""}`}>
+          </div> : <ul aria-label="搜索结果" aria-busy={status === "loading"} className={`mt-4 grid gap-3 ${query.view === "grid" ? galleryColumns : ""}`}>
             {results?.hits.map(({ entry, reasons }) => {
               const isSelected = selected.some(({ id }) => id === entry.id);
               return <li key={entry.id} data-component-id={entry.id} className="grid min-w-0 content-start overflow-hidden rounded-xl border border-border bg-card">
                 <InlinePreview name={entry.name} definition={entry.preview} />
                 <div className="relative isolate grid min-w-0 gap-3 p-4">
                 <div className="flex flex-wrap items-start justify-between gap-2">
-                  <div><p className="text-xs text-muted-foreground">{entry.library} · {entry.category === "decoration" ? "装饰原语" : entry.category}</p>
+                  <div><p className="text-xs text-muted-foreground">{entry.library} · {options.group.find(({ value }) => value === entry.group)?.label}{entry.category === "decoration" && " · 装饰原语"}</p>
                     <h2 className="text-lg font-semibold"><Link className="underline-offset-4 hover:underline after:absolute after:inset-0" href={componentPath(entry.id) + detailSuffix}>{entry.name}</Link></h2>
                   </div>
                   <Badge variant="outline">{entry.license} · {entry.licenseStatus}</Badge>
@@ -153,7 +178,7 @@ export function Explorer({ initial, initialResult, options }: { initial: Explore
                   {[...new Set([entry.framework, ...entry.styling, ...entry.capabilities, ...entry.visual, ...entry.interaction])].map((tag) =>
                     <Badge key={tag} variant="secondary">{tag}</Badge>)}
                 </div>
-                <p className="text-xs text-muted-foreground">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"} · {sourceLabels[entry.preview.sourceKind]}</p>
+                <p className="text-xs text-muted-foreground">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"} · {sourceLabels[entry.preview.sourceKind]}{entry.preview.sourceKind !== "UNAVAILABLE" && ` · ${motionLabels[motionPolicy(entry.id)]}`}</p>
                 <details className="relative z-10 text-xs text-muted-foreground">
                   <summary className="cursor-pointer">匹配依据与来源</summary><ul className="mt-1 list-disc pl-4">{[...new Set(reasons)].map((reason) => <li key={reason}>{reason}</li>)}</ul>
                   <p className="mt-1 flex flex-wrap gap-3"><a className="underline" href={entry.docs}>官方文档</a>
@@ -187,6 +212,6 @@ export function Explorer({ initial, initialResult, options }: { initial: Explore
           </div>
         </section>
       </div>
-    </>
+    </div>
   );
 }

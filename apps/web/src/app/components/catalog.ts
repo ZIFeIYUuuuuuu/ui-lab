@@ -1,10 +1,11 @@
-import { getComponent, listLibraries, listComponents, type Component } from "@ui-lab/component-registry";
+import { componentGroup, componentGroups, getComponent, listLibraries, listComponents, type Component } from "@ui-lab/component-registry";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
+import { featuredMotion, motionPolicy } from "../component-preview/motion-policy";
 import { previewDefinition } from "../component-preview/definitions";
 import { licenseLabels } from "../libraries/catalog";
-import type { Entry, ExplorerQuery, FacetOptions, Result } from "./model";
+import type { Entry, ExplorerQuery, FacetOptions, GallerySummary, Result } from "./model";
 
 const libraries = new Map(listLibraries().map((library) => [library.id, library]));
 let searchEngine: ReturnType<typeof KnowledgeSearch.loadKnowledgeSearch> | undefined;
@@ -13,7 +14,7 @@ function present(component: Component): Entry {
   const library = libraries.get(component.libraryId)!;
   return {
     id: component.id, name: component.name, description: component.description, library: library.name, libraryId: library.id,
-    category: component.category, capabilities: component.capabilities, visual: component.visualTags,
+    group: componentGroup(component), category: component.category, capabilities: component.capabilities, visual: component.visualTags,
     interaction: component.interactionTags, framework: component.framework, styling: component.styling,
     dependencies: component.dependencies.map(({ name }) => name), props: component.props?.map(({ name }) => name) ?? null,
     license: component.license.id, licenseStatus: licenseLabels[component.licenseStatus],
@@ -27,6 +28,7 @@ export function exploreFacets(): FacetOptions {
   const entries = listComponents();
   const options = (values: string[]) => [...new Set(values)].sort().map((value) => ({ value, label: value }));
   return {
+    group: Object.entries(componentGroups).map(([value, label]) => ({ value, label })),
     category: options(entries.map(({ category }) => category)),
     library: [...libraries.values()].map(({ id, name }) => ({ value: id, label: name })),
     stack: options(entries.flatMap(({ framework, styling }) => [framework, ...styling])),
@@ -38,6 +40,16 @@ export function exploreFacets(): FacetOptions {
     visual: options(entries.flatMap(({ visualTags }) => visualTags)),
     interaction: options(entries.flatMap(({ interactionTags }) => interactionTags)),
   };
+}
+
+export function gallerySummary(): GallerySummary {
+  const entries = listComponents().map(present);
+  const available = entries.filter(({ preview }) => preview.sourceKind !== "UNAVAILABLE");
+  const byId = new Map(available.map((entry) => [entry.id, entry]));
+  const policies: GallerySummary["policies"] = { AUTO: 0, HOVER: 0, INTERACTIVE: 0, ONCE: 0, STATIC: 0 };
+  for (const { id } of available) policies[motionPolicy(id)]++;
+  return { total: entries.length, available: available.length, unavailable: entries.length - available.length, policies,
+    featured: featuredMotion.flatMap((id) => { const entry = byId.get(id); return entry ? [entry] : []; }) };
 }
 
 export function explorerComponent(id: string) {
@@ -77,7 +89,7 @@ export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
   } : undefined;
   const results = hits.flatMap(({ record, score, reasons }) => {
     const entry = explorerComponent(record.id);
-    if (!entry || (query.stack && ![entry.framework, ...entry.styling].includes(query.stack))
+    if (!entry || (query.group && entry.group !== query.group) || (query.stack && ![entry.framework, ...entry.styling].includes(query.stack))
       || (query.visual && !entry.visual.includes(query.visual))
       || (query.interaction && !entry.interaction.includes(query.interaction))
       || (query.license && !license && (query.license !== "restricted" || entry.sourceAccess !== "metadata-only"))) return [];
@@ -85,7 +97,7 @@ export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
     const compatibilityOrder = compatibility?.status === "met" ? 2 : compatibility?.status === "conflict" ? 0 : 1;
     return [{ entry, score, compatibilityOrder, reasons: [
       ...reasons,
-      ...(query.category ? [`分类：${entry.category}`] : []),
+      ...(query.category ? [`细分类：${entry.category}`] : []),
       ...(query.capability ? [`能力：${query.capability}`] : []),
       ...(query.visual ? [`视觉：${query.visual}`] : []),
       ...(query.interaction ? [`交互：${query.interaction}`] : []),

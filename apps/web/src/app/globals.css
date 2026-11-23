@@ -96,6 +96,7 @@ body {
 }
 .agent-status:hover { color: var(--foreground); background: var(--muted); }
 
+.workspace-content:has([data-component-gallery]) { width:min(100%, 110rem); }
 .workspace-content { width: min(100%, 77rem); margin-inline: auto; padding: 2.65rem 2rem 3rem; }
 .page-heading { margin-bottom: 1.7rem; }
 .page-heading h1 { font-size: clamp(2.2rem, 5vw, 3rem); line-height: 1.1; font-weight: 650; letter-spacing: -.06em; }

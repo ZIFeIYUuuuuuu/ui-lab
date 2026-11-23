@@ -22,7 +22,7 @@ import { baseExamples } from "./base-examples";
 import { additionalExamples } from "./additional-effects";
 import styles from "../frame.module.css";
 
-type Props = { pointerMotion: boolean; motionEnabled: boolean; inline: boolean };
+type Props = { pointerMotion: boolean; motionEnabled: boolean; animationActive: boolean; inline: boolean };
 
 function ButtonExample({ inline }: Props) {
   const [state, setState] = useState("Default");
@@ -50,49 +50,57 @@ function CardExample() {
 }
 
 function MagicExample({ pointerMotion }: Props) {
+  const [lit, setLit] = useState(false);
   const content = <div className={styles.magicBody}><h2>指针聚光预览</h2>
-    <p>{pointerMotion ? "移过卡面，观察聚光的位置变化。" : "触控或减少动态效果环境使用静态样式。"}</p></div>;
-  return <MotionConfig reducedMotion="user">{pointerMotion ? <MagicCard className={styles.magic}>{content}</MagicCard>
-    : <div className={styles.magicFallback}>{content}</div>}</MotionConfig>;
+    <p>{pointerMotion ? "移过卡面，观察聚光的位置变化。" : "轻触或按键切换光效。"}</p></div>;
+  return <MotionConfig reducedMotion="user">{pointerMotion
+    ? <MagicCard className={styles.magic}>{content}</MagicCard>
+    : <button className={styles.magicFallback} aria-pressed={lit} onClick={() => setLit(!lit)}>{content}</button>}</MotionConfig>;
 }
 
 function SpotlightExample({ pointerMotion }: Props) {
-  return <div className={styles.spotlightStage} data-spotlight-host>
-    {pointerMotion && <Spotlight size={170} className="bg-primary/55 blur-2xl" />}
-    <div className="relative"><h2>聚光装饰</h2><p>{pointerMotion ? "移动鼠标观察容器内光斑。" : "当前环境保留静态容器。"}</p></div>
+  const [lit, setLit] = useState(false);
+  return <div className={styles.spotlightStage} data-spotlight-host data-lit={lit}>
+    {pointerMotion && <Spotlight size={230} className="bg-primary/65 blur-2xl" />}
+    <div className="relative"><h2>聚光装饰</h2><p>{pointerMotion ? "移动鼠标观察容器内光斑。" : "轻触或按键切换光效。"}</p>
+      {!pointerMotion && <button className={styles.smallAction} aria-pressed={lit} onClick={() => setLit(!lit)}>聚光</button>}</div>
   </div>;
 }
 
-function GradientExample({ motionEnabled }: Props) {
-  const [playing, setPlaying] = useState(false);
-  return <div className={styles.controls}>
-    <div className={playing && motionEnabled ? styles.gradientPlaying : styles.gradientPaused}><AnimatedGradientText>色彩流动</AnimatedGradientText></div>
-    <button className={styles.action} disabled={!motionEnabled} onClick={() => setPlaying(!playing)}>{playing ? "暂停" : "播放"}</button>
+function ShiftExample({ motionEnabled }: Props) {
+  const [checked, setChecked] = useState(false);
+  return <div className={styles.shiftSample}>
+    <MotionConfig reducedMotion={motionEnabled ? "user" : "always"} transition={motionEnabled ? undefined : { duration: 0 }}>
+      <ShiftCard className={styles.shift} {...(!motionEnabled ? { initial: false, whileHover: undefined } : {})}
+        topContent={<strong>发布检查</strong>} topAnimateContent={<strong>检查通过</strong>}
+        middleContent={<p>{checked ? "检查通过 · 可以发布" : "预览与文档已更新"}</p>}
+        bottomContent={<p>最近同步 · 今天</p>} />
+    </MotionConfig>
+    <button className={styles.smallAction} aria-pressed={checked} onClick={() => setChecked(!checked)}>切换检查状态</button>
   </div>;
 }
 
-function BeamExample({ motionEnabled }: Props) {
-  const [playing, setPlaying] = useState(false);
-  return <div className={styles.beam}>
-    {playing && motionEnabled && <BorderBeam duration={4} size={58} />}
-    <p>边缘光带</p><button className={styles.action} disabled={!motionEnabled} onClick={() => setPlaying(!playing)}>{playing ? "停止" : "播放"}</button>
+function GradientExample({ animationActive }: Props) {
+  return <div className={styles.gradientSample} data-playing={animationActive}><AnimatedGradientText>色彩流动</AnimatedGradientText></div>;
+}
+
+function BeamExample({ animationActive }: Props) {
+  return <div className={styles.beam} data-playing={animationActive}>
+    <BorderBeam transition={{ duration: 0, repeat: 0 }} className={styles.beamLight} size={70} borderWidth={2} />
+    <p>沿边缘流动的光带</p>
   </div>;
 }
 
-function GroupExample({ motionEnabled }: Props) {
-  const [key, setKey] = useState(0);
+function GroupExample({ animationActive }: Props) {
   const children = ["结构", "间距", "色彩"].map((label) => <span className={styles.chip} key={label}>{label}</span>);
   return <div className={styles.controls}>
-    {!!key && motionEnabled ? <AnimatedGroup key={key} className={styles.buttonRow} preset="scale">{children}</AnimatedGroup> : <div className={styles.buttonRow}>{children}</div>}
-    <button className={styles.action} disabled={!motionEnabled} onClick={() => setKey(key + 1)}>重播入场</button>
+    {animationActive ? <AnimatedGroup className={styles.buttonRow} preset="scale">{children}</AnimatedGroup> : <div className={styles.buttonRow}>{children}</div>}
   </div>;
 }
 
-function TextExample({ motionEnabled }: Props) {
-  const [key, setKey] = useState(0);
+function TextExample({ animationActive }: Props) {
   return <div className={styles.controls}>
-    {!!key && motionEnabled ? <TextEffect key={key} per="char" preset="fade-in-blur">让文字逐步出现</TextEffect> : <p>让文字逐步出现</p>}
-    <button className={styles.action} disabled={!motionEnabled} onClick={() => setKey(key + 1)}>重播文字</button>
+    {animationActive ? <TextEffect per="char" preset="fade-in-blur">让文字逐步出现</TextEffect> : <p>让文字逐步出现</p>}
   </div>;
 }
 
@@ -105,9 +113,7 @@ export const showcases: Partial<Record<string, ComponentType<Props>>> = {
   "magic-ui/magic-card": MagicExample, "magic-ui/animated-gradient-text": GradientExample, "magic-ui/border-beam": BeamExample,
   "motion-primitives/spotlight": SpotlightExample, "motion-primitives/animated-group": GroupExample, "motion-primitives/text-effect": TextExample,
   "cult-ui/gradient-heading": () => <GradientHeading>色彩层级</GradientHeading>,
-  "cult-ui/shift-card": ({ motionEnabled }) => <MotionConfig reducedMotion={motionEnabled ? "user" : "always"}><ShiftCard className={styles.shift}
-    topContent={<strong>发布检查</strong>} topAnimateContent={<strong>检查通过</strong>}
-    middleContent={<p>预览与文档已更新</p>} bottomContent={<p>最近同步 · 今天</p>} /></MotionConfig>,
+  "cult-ui/shift-card": ShiftExample,
   "cult-ui/texture-card": () => <TextureCard className={styles.texture}><h2>纹理卡片</h2><p>浅层边框与背景纹理</p></TextureCard>,
   "ui-lab/drawer": DrawerExample,
 };

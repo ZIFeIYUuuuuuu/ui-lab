@@ -46,11 +46,10 @@
 .drawer section { padding:1rem; display:grid; gap:.6rem; }
 .drawer::backdrop { background:rgb(0 0 0 / .36); }
 .drawer[open] { animation:drawer-in .18s ease-out; }
-.gradientPlaying :global(.animate-gradient) { animation:gradient-loop 2s linear infinite; }
-.gradientPaused :global(.animate-gradient) { animation:none; }
+
 @keyframes drawer-in { from { transform:translateY(100%); } }
 @keyframes gradient-loop { to { background-position:200% 0; } }
-@media (prefers-reduced-motion: reduce) { .drawer[open], .gradientPlaying :global(.animate-gradient) { animation:none; } }
+@media (prefers-reduced-motion: reduce) { .drawer[open] { animation:none; } }
 
 .sample { width:min(100%, 16rem); display:grid; gap:.5rem; }
 .samplePanel { padding:.35rem .2rem; color:var(--muted-foreground); }
@@ -81,3 +80,28 @@
 @keyframes preview-marquee { to { transform:translateX(calc(-100% - var(--gap))); } }
 @keyframes preview-aurora { from { background-position:0 50%; } to { background-position:100% 50%; } }
 @keyframes preview-shine { from { background-position:-110px 0; } to { background-position:calc(100% + 110px) 0; } }
+
+.stage { position:relative; }
+.stage:is([data-motion-policy="AUTO"], [data-motion-policy="ONCE"]) { padding-bottom:48px; }
+.motionControls { position:absolute; inset:auto 12px 10px auto; display:flex; gap:.55rem; color:var(--muted-foreground); font-size:.78rem; }
+.motionControls button { border-radius:.35rem; padding:.2rem .48rem; cursor:pointer; }
+.motionControls button:hover, .motionControls button:focus-visible { background:var(--muted); color:var(--foreground); }
+.motionControls button:disabled { opacity:.6; cursor:default; }
+.gradientSample { font-size:1.8rem; font-weight:750; }
+.gradientSample :global(.animate-gradient) { animation:gradient-loop 4.8s linear infinite; }
+.beam { min-height:8rem; }
+.beamLight { animation:preview-beam 5.5s linear infinite; }
+@keyframes preview-beam { from { offset-distance:0%; } to { offset-distance:100%; } }
+.gradientSample[data-playing="false"] :global(.animate-gradient), .beam[data-playing="false"] .beamLight {
+  animation-play-state:paused;
+}
+.spotlightStage { width:min(100%,29rem); min-height:10rem; }
+.spotlightStage[data-lit="true"], .magicFallback[aria-pressed="true"] {
+  background:radial-gradient(ellipse at 50% 40%, color-mix(in srgb,var(--primary) 48%,transparent), transparent 70%), var(--card);
+}
+.shiftSample { max-width:100%; display:grid; justify-items:center; gap:.5rem; }
+.shift :is(strong,p) { color:var(--foreground); }
+@media (prefers-reduced-motion: reduce) {
+  .gradientSample :global(.animate-gradient), .beamLight, .marqueeStage :global(.animate-marquee),
+  .typographyEffect :global(.animate-aurora), .typographyEffect :global(.animate-shiny-text) { animation:none; }
+}

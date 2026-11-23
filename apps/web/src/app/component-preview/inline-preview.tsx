@@ -2,6 +2,8 @@
 
 import { useTheme } from "next-themes";
 import { useEffect, useRef, useState } from "react";
+import { motionPolicy } from "./motion-policy";
+import { requestAutomaticPreview } from "./motion-budget";
 import type { PreviewDefinition } from "./definitions";
 
 export function InlinePreview({ name, definition }: { name: string; definition: PreviewDefinition }) {
@@ -9,6 +11,9 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
   const theme = resolvedTheme === "light" ? "light" : "dark";
   const stage = useRef<HTMLDivElement>(null);
   const frame = useRef<HTMLIFrameElement>(null);
+  const onceDone = useRef(false);
+  const [visible, setVisible] = useState(false);
+  const [allowed, setAllowed] = useState(false);
   const [near, setNear] = useState(false);
   const [attempt, retry] = useState(0);
   const [readyKey, setReadyKey] = useState("");
@@ -16,6 +21,7 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
   const key = `${theme}:${attempt}`;
   const ready = readyKey === key;
   const failed = failure?.key === key;
+  const policy = motionPolicy(definition.componentId);
   const available = definition.sourceKind !== "UNAVAILABLE";
 
   useEffect(() => {
@@ -25,7 +31,9 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
       if (!entry.isIntersecting) { setReadyKey(""); setFailure(undefined); }
     }, { rootMargin: "160px 0px" });
     observer.observe(stage.current);
-    return () => observer.disconnect();
+    const viewport = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting && entry.intersectionRatio >= .45), { threshold: [.45] });
+    viewport.observe(stage.current);
+    return () => { observer.disconnect(); viewport.disconnect(); };
   }, [available]);
 
   useEffect(() => {
@@ -39,6 +47,10 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
         setFailure({ key, reason: "组件在预览运行时出错。" });
         return;
       }
+      if (["ui-lab-preview-once-complete", "ui-lab-preview-once-reset"].includes(event.data.type)) {
+        onceDone.current = event.data.type === "ui-lab-preview-once-complete";
+        return;
+      }
       if (event.data.type !== "ui-lab-preview-ready") return;
       window.clearTimeout(timer);
       setReadyKey(key);
@@ -47,7 +59,27 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
     return () => { window.clearTimeout(timer); window.removeEventListener("message", onMessage); };
   }, [near, available, key, definition.componentId]);
 
-  return <div ref={stage} className="relative isolate h-56 min-w-0 overflow-hidden bg-muted/65" aria-label={`${name} 实时预览`}>
+  useEffect(() => {
+    if (policy !== "AUTO" || !visible || !ready || !near || failed) return;
+    return requestAutomaticPreview(setAllowed);
+  }, [policy, visible, ready, near, failed]);
+
+  useEffect(() => {
+    if (!near || !ready || failed) return;
+    function send() {
+      frame.current?.contentWindow?.postMessage({
+        type: "ui-lab-preview-visibility", componentId: definition.componentId,
+        visible: visible && !document.hidden && (policy !== "AUTO" || allowed),
+        onceDone: onceDone.current,
+      }, "*");
+    }
+    send();
+    document.addEventListener("visibilitychange", send);
+    return () => document.removeEventListener("visibilitychange", send);
+  }, [near, ready, failed, visible, policy, allowed, definition.componentId]);
+
+  const tall = policy === "HOVER" || definition.componentId === "magic-ui/border-beam";
+  return <div ref={stage} className={`relative isolate min-w-0 overflow-hidden bg-muted/65 ${tall ? "h-64" : "h-56"}`} aria-label={`${name} 实时预览`}>
     {!available || failed || !near || !ready ? <div className="absolute inset-0 grid content-center justify-items-center gap-2 px-4 text-center text-sm text-muted-foreground">
       {!available ? <p>{definition.knownDifferences[0]}</p>
         : failed ? <><p role="alert">预览加载失败。{failure?.reason}</p>

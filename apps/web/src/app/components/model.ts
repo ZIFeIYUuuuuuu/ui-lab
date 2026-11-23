@@ -1,7 +1,8 @@
+import type { MotionPolicy } from "../component-preview/motion-policy";
 import type { PreviewDefinition } from "../component-preview/definitions";
 
 export const facets = {
-  category: "分类", library: "组件库", stack: "技术栈", license: "许可证",
+  group: "主要分类", category: "分类", library: "组件库", stack: "技术栈", license: "许可证",
   capability: "能力", visual: "视觉", interaction: "交互",
 } as const;
 export type Facet = keyof typeof facets;
@@ -41,7 +42,7 @@ export function parseComponentId(segments: string[]) {
 }
 
 export type Entry = {
-  id: string; name: string; description: string; library: string; libraryId: string; category: string;
+  id: string; name: string; description: string; library: string; libraryId: string; group: string; category: string;
   capabilities: string[]; visual: string[]; interaction: string[];
   framework: string; styling: string[]; dependencies: string[]; props: string[] | null;
   license: string; licenseStatus: string; libraryLicenseStatus: string;
@@ -51,3 +52,5 @@ export type Entry = {
 
 export type SearchHit = { entry: Entry; score: number; reasons: string[] };
 export type Result = { hits: SearchHit[]; total: number; semantic: string };
+
+export type GallerySummary = { total: number; available: number; unavailable: number; policies: Record<MotionPolicy, number>; featured: Entry[] };

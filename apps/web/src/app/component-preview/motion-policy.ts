@@ -1,0 +1,35 @@
+export type MotionPolicy = "AUTO" | "HOVER" | "INTERACTIVE" | "ONCE" | "STATIC";
+
+const policies: Partial<Record<string, MotionPolicy>> = {
+  "magic-ui/animated-gradient-text": "AUTO", "magic-ui/border-beam": "AUTO", "magic-ui/marquee": "AUTO",
+  "magic-ui/animated-shiny-text": "AUTO", "magic-ui/aurora-text": "AUTO",
+  "magic-ui/magic-card": "HOVER", "motion-primitives/spotlight": "HOVER", "cult-ui/shift-card": "HOVER",
+  "motion-primitives/animated-group": "ONCE", "motion-primitives/text-effect": "ONCE", "magic-ui/number-ticker": "ONCE",
+  "base-ui/button": "INTERACTIVE", "base-ui/dialog": "INTERACTIVE", "base-ui/tooltip": "INTERACTIVE",
+  "base-ui/accordion": "INTERACTIVE", "base-ui/checkbox": "INTERACTIVE", "base-ui/collapsible": "INTERACTIVE",
+  "base-ui/popover": "INTERACTIVE", "base-ui/progress": "INTERACTIVE", "base-ui/slider": "INTERACTIVE",
+  "base-ui/switch": "INTERACTIVE", "base-ui/tabs": "INTERACTIVE", "base-ui/toggle": "INTERACTIVE",
+  "radix-ui/dialog": "INTERACTIVE", "radix-ui/tabs": "INTERACTIVE", "radix-ui/tooltip": "INTERACTIVE",
+  "shadcn-ui/dialog": "INTERACTIVE", "shadcn-ui/sheet": "INTERACTIVE", "ui-lab/drawer": "INTERACTIVE",
+};
+
+export const motionLabels: Record<MotionPolicy, string> = {
+  AUTO: "自动播放", HOVER: "悬停互动", INTERACTIVE: "直接交互", ONCE: "入场一次", STATIC: "基础展示",
+};
+
+export function motionPolicy(id: string): MotionPolicy {
+  return policies[id] ?? "STATIC";
+}
+
+export const onceIntervals: Record<string, number> = {
+  "motion-primitives/animated-group": 1400,
+  "motion-primitives/text-effect": 1700,
+  "magic-ui/number-ticker": 3200,
+};
+
+export const featuredMotion = [
+  "magic-ui/magic-card", "magic-ui/border-beam", "motion-primitives/spotlight",
+  "cult-ui/shift-card", "magic-ui/animated-gradient-text", "motion-primitives/text-effect",
+] as const;
+
+export const maxAutomaticPreviews = 4;
