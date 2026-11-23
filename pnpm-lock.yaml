@@ -66,6 +66,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@ui-lab/component-registry':
+        specifier: workspace:*
+        version: link:../../packages/component-registry
       '@ui-lab/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts

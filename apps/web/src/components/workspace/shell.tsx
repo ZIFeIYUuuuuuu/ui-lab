@@ -13,7 +13,10 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const { state } = useAgent();
   const agentLabel = connectionLabels[state.status];
-  const current = sections.find((section) => pathname === `/${section.slug}`);
+  const current = sections.find((section) => {
+    const path = section.slug === "component-libraries" ? "/libraries" : `/${section.slug}`;
+    return pathname === path || pathname.startsWith(path + "/");
+  });
   const title = current?.title ?? (pathname === "/connect" ? "Local Agent" : "Overview");
 
   return (
@@ -29,7 +32,7 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
             <House size={17} aria-hidden="true" /> Overview
           </Link>
           {sections.map(({ slug, title, icon: Icon }) => (
-            <Link key={slug} href={`/${slug}`} aria-current={current?.slug === slug ? "page" : undefined}>
+            <Link key={slug} href={slug === "component-libraries" ? "/libraries" : `/${slug}`} aria-current={current?.slug === slug ? "page" : undefined}>
               <Icon size={17} aria-hidden="true" /> {title}
             </Link>
           ))}
