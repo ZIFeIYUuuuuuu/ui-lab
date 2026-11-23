@@ -1,4 +1,14 @@
 export const adaptedIntegrations = {
+  "magic-ui/dock": {
+    commit: "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    hashes: ["c12d578d4a273036fa435b67d8374d6fe9c7bcb962665cefc7b851aa86d12441"],
+    implementationFiles: [
+      "apps/web/src/app/component-preview/upstream/magic-ui--dock.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt",
+      "apps/web/src/app/component-preview/implementations/dock.tsx",
+    ],
+    difference: "声音工作区工具、选择反馈和触屏静态大小由 UI Lab 提供。",
+  },
   "base-ui/button": {
     "commit": "35fb3007e948750601045d5b88404f5f49646b61",
     "hashes": [

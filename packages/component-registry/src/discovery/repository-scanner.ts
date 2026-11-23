@@ -49,10 +49,24 @@ export async function scanSource(adapter: Adapter, cachedTree?: string): Promise
   const publicIndex = id === "react-bits" && paths.has("src/constants/Components.js")
     ? await fetchText(rawFile(repository, commit, "src/constants/Components.js"), { maxBytes: 1024 * 1024 }) : undefined;
   const { scope, candidates, roots } = catalogueCandidates(adapter, paths, publicIndex);
+  const dependencyIndexPath = "public/r/registry.json";
+  const dependencyIndex = id === "react-bits" && paths.has(dependencyIndexPath)
+    ? JSON.parse(await fetchText(rawFile(repository, commit, dependencyIndexPath), { maxBytes: 1024 * 1024 })) as {
+      items: { name: string; dependencies: string[]; registryDependencies: string[] }[];
+    } : undefined;
+  const declaredByName = new Map(dependencyIndex?.items.map((item) => [item.name, item]));
+  const dependencyEvidenceUrl = blobUrl(repository, commit, dependencyIndexPath);
   const items = await mapConcurrent(candidates, async (candidate): Promise<DiscoveryItem> => {
     if (candidate.reason) return { ...candidate, status: "excluded" };
     if (!candidate.sourcePath) return { ...candidate, status: "pending", reason: "固定树中的文档项尚未匹配同名独立实现。" };
-    if (adapter.metadataOnly) return { ...candidate, status: "verified" };
+    if (adapter.metadataOnly) {
+      const [, , , folder] = candidate.sourcePath.split("/");
+      const flavor = candidate.sourcePath.startsWith("src/ts-tailwind/") ? "TW" : "CSS";
+      const declaration = declaredByName.get(`${folder}-TS-${flavor}`);
+      return { ...candidate, status: "verified", ...(declaration && {
+        declaredDependencies: { npm: declaration.dependencies, registry: declaration.registryDependencies, evidenceUrl: dependencyEvidenceUrl },
+      }) };
+    }
     try {
       const text = await fetchText(rawFile(repository, commit, candidate.sourcePath), { maxBytes: 1024 * 1024 });
       return hasReactImplementation(candidate.sourcePath, text)

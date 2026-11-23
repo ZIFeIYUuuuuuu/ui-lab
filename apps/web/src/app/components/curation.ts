@@ -31,6 +31,8 @@ const reviewed: Readonly<Record<string, Profile>> = {
   "motion-primitives/morphing-dialog": { category: "overlay", reason: "通过共享布局把卡片扩展成详情，保留进入前后的空间关系。", merit: [24, 24, 19, 15] },
   "cult-ui/shift-card": { category: "cards", reason: "悬停时重新分配信息层级，移出后恢复原始摘要。", merit: [23, 23, 17, 13] },
   "magic-ui/dock": { category: "navigation", reason: "邻近图标按指针距离连续放大，突出当前工具及其上下文。", merit: [23, 22, 19, 14] },
+  "aceternity-ui/3d-card-effect": { category: "cards", reason: "双轴响应和分层内容带来景深，适合展示型卡片。", merit: [24, 23, 18, 13] },
+  "aceternity-ui/spotlight": { category: "background", reason: "入场光束把视线引向内容，适合短时强调首屏标题。", merit: [25, 14, 20, 13] },
   "react-bits/blur-text": { category: "typography", reason: "按词依次从模糊到清晰，引导短标题阅读。", merit: [22, 17, 20, 13] },
   "react-bits/threads": { category: "background", reason: "成组曲线随时间和指针偏移，用于低密度的背景层。", merit: [25, 18, 19, 12] },
 };
@@ -69,7 +71,8 @@ export function curate(component: Component, library: Library, preview: PreviewD
   const isAdvanced = advanced.has(component.id);
   const isBasic = basics.has(slug);
   const sourceVerified = item?.status === "verified" && component.sourceCommit === library.sourceCommit;
-  const licensedPreview = component.license.evidence.length > 0 && (
+  const knownLicense = component.licenseStatus === "OPEN_SOURCE" || component.licenseStatus === "FREE_RESTRICTED";
+  const licensedPreview = knownLicense && component.license.evidence.length > 0 && (
     preview.sourceKind === "UI_LAB_RECREATED"
       ? preview.validationStatus === "VERIFIED" && Boolean(preview.referenceDemoUrl && preview.implementationSkillName)
       : Boolean(preview.upstream) && component.sourceAccess === "allowed" && component.licenseStatus === "OPEN_SOURCE"
@@ -98,5 +101,21 @@ export function curate(component: Component, library: Library, preview: PreviewD
       ...(item?.evidencePath ? [`${library.repository}/blob/${library.sourceCommit}/${item.evidencePath}`] : []),
       ...component.license.evidence.map(({ url }) => url), ...preview.qualityEvidence,
     ].filter((value, index, values) => values.indexOf(value) === index),
+  };
+}
+
+export function curatePublicReference(id: string, preview: PreviewDefinition, terms: string): Curation {
+  const profile = reviewed[id];
+  const provenance = [terms, preview.referenceDocumentationUrl, ...preview.qualityEvidence];
+  const [visualUniqueness, interactionInnovation, motionQuality, practicalValue] = profile.merit;
+  const verified = preview.sourceKind === "UI_LAB_RECREATED" && preview.validationStatus === "VERIFIED"
+    && Boolean(preview.referenceDemoUrl && preview.implementationSkillName) && preview.qualityLevel >= 2;
+  const previewFeasibility = verified ? 10 : 6;
+  const sourceReliability = 5;
+  const curationScore = visualUniqueness + interactionInnovation + motionQuality + practicalValue + previewFeasibility + sourceReliability;
+  return {
+    visualUniqueness, interactionInnovation, motionQuality, practicalValue, previewFeasibility, sourceReliability,
+    curationScore, curationReason: profile.reason, curationStatus: verified && curationScore >= 85 ? "FEATURED_SHOWCASE" : "RESEARCH_CANDIDATE",
+    category: profile.category, reviewMethod: "editorial", reviewEvidence: provenance,
   };
 }

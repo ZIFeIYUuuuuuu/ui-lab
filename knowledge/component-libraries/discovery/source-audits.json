@@ -3938,7 +3938,7 @@
   {
     "id": "react-bits",
     "commit": "701a8acc34f718b305d1ff0cc7d4700df0e1f1c9",
-    "checkedAt": "2026-11-23T07:42:14.836Z",
+    "checkedAt": "2026-11-23T08:54:01.291Z",
     "scope": "React 公开导航与 Demo 源路径。TS/CSS 和 TS/Tailwind 等实现变体去重，Pro、工具和声音库范围外。",
     "directoryEvidence": [
       "src/constants/Components.js",
@@ -3970,7 +3970,14 @@
         "evidencePath": "src/demo/Components/AccordionGalleryDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/accordion-gallery",
         "sourcePath": "src/ts-tailwind/Components/AccordionGallery/AccordionGallery.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "acid-squares",
@@ -3978,7 +3985,12 @@
         "evidencePath": "src/demo/Backgrounds/AcidSquaresDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/acid-squares",
         "sourcePath": "src/ts-tailwind/Backgrounds/AcidSquares/AcidSquares.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "aero-shards",
@@ -3986,7 +3998,14 @@
         "evidencePath": "src/demo/Backgrounds/AeroShardsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/aero-shards",
         "sourcePath": "src/ts-tailwind/Backgrounds/AeroShards/AeroShards.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "vgpu@^0.3.1"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "animated-content",
@@ -3994,7 +4013,14 @@
         "evidencePath": "src/demo/Animations/AnimatedContentDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/animated-content",
         "sourcePath": "src/ts-tailwind/Animations/AnimatedContent/AnimatedContent.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "animated-list",
@@ -4002,7 +4028,15 @@
         "evidencePath": "src/demo/Components/AnimatedListDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/animated-list",
         "sourcePath": "src/ts-tailwind/Components/AnimatedList/AnimatedList.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "antigravity",
@@ -4010,7 +4044,12 @@
         "evidencePath": "src/demo/Backgrounds/AntigravityDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/antigravity",
         "sourcePath": "src/ts-tailwind/Backgrounds/Antigravity/Antigravity.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ascii-text",
@@ -4018,7 +4057,12 @@
         "evidencePath": "src/demo/TextAnimations/ASCIITextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/ascii-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/ASCIIText/ASCIIText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "aurora",
@@ -4026,7 +4070,12 @@
         "evidencePath": "src/demo/Backgrounds/AuroraDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/aurora",
         "sourcePath": "src/ts-tailwind/Backgrounds/Aurora/Aurora.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "balatro",
@@ -4034,7 +4083,12 @@
         "evidencePath": "src/demo/Backgrounds/BalatroDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/balatro",
         "sourcePath": "src/ts-tailwind/Backgrounds/Balatro/Balatro.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ballpit",
@@ -4042,7 +4096,12 @@
         "evidencePath": "src/demo/Backgrounds/BallpitDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/ballpit",
         "sourcePath": "src/ts-tailwind/Backgrounds/Ballpit/Ballpit.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "beams",
@@ -4050,7 +4109,12 @@
         "evidencePath": "src/demo/Backgrounds/BeamsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/beams",
         "sourcePath": "src/ts-tailwind/Backgrounds/Beams/Beams.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "bell-toggle",
@@ -4058,7 +4122,16 @@
         "evidencePath": "src/demo/Micro/BellToggleDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/bell-toggle",
         "sourcePath": "src/ts-tailwind/Micro/BellToggle/BellToggle.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "blob-cursor",
@@ -4066,7 +4139,14 @@
         "evidencePath": "src/demo/Animations/BlobCursorDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/blob-cursor",
         "sourcePath": "src/ts-tailwind/Animations/BlobCursor/BlobCursor.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "three@^0.180.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "blur-text",
@@ -4074,7 +4154,14 @@
         "evidencePath": "src/demo/TextAnimations/BlurTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/blur-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/BlurText/BlurText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "border-glow",
@@ -4082,7 +4169,12 @@
         "evidencePath": "src/demo/Components/BorderGlowDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/border-glow",
         "sourcePath": "src/ts-tailwind/Components/BorderGlow/BorderGlow.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "bounce-cards",
@@ -4090,7 +4182,12 @@
         "evidencePath": "src/demo/Components/BounceCardsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/bounce-cards",
         "sourcePath": "src/ts-tailwind/Components/BounceCards/BounceCards.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "branched-menu",
@@ -4098,7 +4195,15 @@
         "evidencePath": "src/demo/Micro/BranchedMenuDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/branched-menu",
         "sourcePath": "src/ts-tailwind/Micro/BranchedMenu/BranchedMenu.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "bubble-menu",
@@ -4106,7 +4211,14 @@
         "evidencePath": "src/demo/Components/BubbleMenuDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/bubble-menu",
         "sourcePath": "src/ts-tailwind/Components/BubbleMenu/BubbleMenu.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "call-chip",
@@ -4114,7 +4226,15 @@
         "evidencePath": "src/demo/Micro/CallChipDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/call-chip",
         "sourcePath": "src/ts-tailwind/Micro/CallChip/CallChip.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "card-nav",
@@ -4122,7 +4242,15 @@
         "evidencePath": "src/demo/Components/CardNavDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/card-nav",
         "sourcePath": "src/ts-tailwind/Components/CardNav/CardNav.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "card-swap",
@@ -4130,7 +4258,15 @@
         "evidencePath": "src/demo/Components/CardSwapDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/card-swap",
         "sourcePath": "src/ts-tailwind/Components/CardSwap/CardSwap.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "carousel",
@@ -4138,7 +4274,15 @@
         "evidencePath": "src/demo/Components/CarouselDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/carousel",
         "sourcePath": "src/ts-tailwind/Components/Carousel/Carousel.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "chroma-grid",
@@ -4146,7 +4290,12 @@
         "evidencePath": "src/demo/Components/ChromaGridDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/chroma-grid",
         "sourcePath": "src/ts-tailwind/Components/ChromaGrid/ChromaGrid.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "circular-carousel",
@@ -4154,7 +4303,12 @@
         "evidencePath": "src/demo/Components/CircularCarouselDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/circular-carousel",
         "sourcePath": "src/ts-tailwind/Components/CircularCarousel/CircularCarousel.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "circular-gallery",
@@ -4162,7 +4316,12 @@
         "evidencePath": "src/demo/Components/CircularGalleryDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/circular-gallery",
         "sourcePath": "src/ts-tailwind/Components/CircularGallery/CircularGallery.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "circular-text",
@@ -4170,7 +4329,14 @@
         "evidencePath": "src/demo/TextAnimations/CircularTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/circular-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/CircularText/CircularText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "click-spark",
@@ -4178,7 +4344,12 @@
         "evidencePath": "src/demo/Animations/ClickSparkDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/click-spark",
         "sourcePath": "src/ts-tailwind/Animations/ClickSpark/ClickSpark.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "code-slots",
@@ -4186,7 +4357,16 @@
         "evidencePath": "src/demo/Micro/CodeSlotsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/code-slots",
         "sourcePath": "src/ts-tailwind/Micro/CodeSlots/CodeSlots.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "color-bends",
@@ -4194,7 +4374,14 @@
         "evidencePath": "src/demo/Backgrounds/ColorBendsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/color-bends",
         "sourcePath": "src/ts-tailwind/Backgrounds/ColorBends/ColorBends.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "three@^0.180.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "comet-dial",
@@ -4202,7 +4389,14 @@
         "evidencePath": "src/demo/Micro/CometDialDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/comet-dial",
         "sourcePath": "src/ts-tailwind/Micro/CometDial/CometDial.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "count-up",
@@ -4210,7 +4404,14 @@
         "evidencePath": "src/demo/TextAnimations/CountUpDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/count-up",
         "sourcePath": "src/ts-tailwind/TextAnimations/CountUp/CountUp.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "counter",
@@ -4218,7 +4419,12 @@
         "evidencePath": "src/demo/Components/CounterDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/counter",
         "sourcePath": "src/ts-tailwind/Components/Counter/Counter.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "crosshair",
@@ -4226,7 +4432,12 @@
         "evidencePath": "src/demo/Animations/CrosshairDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/crosshair",
         "sourcePath": "src/ts-tailwind/Animations/Crosshair/Crosshair.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "crt-warp",
@@ -4234,7 +4445,12 @@
         "evidencePath": "src/demo/Backgrounds/CRTWarpDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/crt-warp",
         "sourcePath": "src/ts-tailwind/Backgrounds/CRTWarp/CRTWarp.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "crystalized-ball",
@@ -4242,7 +4458,14 @@
         "evidencePath": "src/demo/Animations/CrystalizedBallDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/crystalized-ball",
         "sourcePath": "src/ts-tailwind/Animations/CrystalizedBall/CrystalizedBall.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "cubes",
@@ -4250,7 +4473,12 @@
         "evidencePath": "src/demo/Animations/CubesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/cubes",
         "sourcePath": "src/ts-tailwind/Animations/Cubes/Cubes.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "cursor-grid",
@@ -4258,7 +4486,12 @@
         "evidencePath": "src/demo/Animations/CursorGridDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/cursor-grid",
         "sourcePath": "src/ts-tailwind/Animations/CursorGrid/CursorGrid.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "curved-input",
@@ -4266,7 +4499,12 @@
         "evidencePath": "src/demo/Components/CurvedInputDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/curved-input",
         "sourcePath": "src/ts-tailwind/Components/CurvedInput/CurvedInput.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "curved-loop",
@@ -4274,7 +4512,12 @@
         "evidencePath": "src/demo/TextAnimations/CurvedLoopDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/curved-loop",
         "sourcePath": "src/ts-tailwind/TextAnimations/CurvedLoop/CurvedLoop.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dark-veil",
@@ -4282,7 +4525,12 @@
         "evidencePath": "src/demo/Backgrounds/DarkVeilDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/dark-veil",
         "sourcePath": "src/ts-tailwind/Backgrounds/DarkVeil/DarkVeil.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "decay-card",
@@ -4290,7 +4538,12 @@
         "evidencePath": "src/demo/Components/DecayCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/decay-card",
         "sourcePath": "src/ts-tailwind/Components/DecayCard/DecayCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "decrypted-text",
@@ -4298,7 +4551,14 @@
         "evidencePath": "src/demo/TextAnimations/DecryptedTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/decrypted-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/DecryptedText/DecryptedText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "depth-carousel",
@@ -4306,7 +4566,14 @@
         "evidencePath": "src/demo/Components/DepthCarouselDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/depth-carousel",
         "sourcePath": "src/ts-tailwind/Components/DepthCarousel/DepthCarousel.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "depth-text",
@@ -4314,7 +4581,12 @@
         "evidencePath": "src/demo/TextAnimations/DepthTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/depth-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/DepthText/DepthText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dither",
@@ -4322,7 +4594,12 @@
         "evidencePath": "src/demo/Backgrounds/DitherDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/dither",
         "sourcePath": "src/ts-tailwind/Backgrounds/Dither/Dither.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dither-veil",
@@ -4330,7 +4607,14 @@
         "evidencePath": "src/demo/Animations/DitherVeilDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/dither-veil",
         "sourcePath": "src/ts-tailwind/Animations/DitherVeil/DitherVeil.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dock",
@@ -4338,7 +4622,14 @@
         "evidencePath": "src/demo/Components/DockDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/dock",
         "sourcePath": "src/ts-tailwind/Components/Dock/Dock.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "react-dom@^19.0.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dodge-field",
@@ -4346,7 +4637,14 @@
         "evidencePath": "src/demo/Micro/DodgeFieldDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/dodge-field",
         "sourcePath": "src/ts-tailwind/Micro/DodgeField/DodgeField.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dome-gallery",
@@ -4354,7 +4652,14 @@
         "evidencePath": "src/demo/Components/DomeGalleryDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/dome-gallery",
         "sourcePath": "src/ts-tailwind/Components/DomeGallery/DomeGallery.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@use-gesture/react@^10.2.27"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dot-field",
@@ -4362,7 +4667,12 @@
         "evidencePath": "src/demo/Backgrounds/DotFieldDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/dot-field",
         "sourcePath": "src/ts-tailwind/Backgrounds/DotField/DotField.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "dot-grid",
@@ -4370,7 +4680,12 @@
         "evidencePath": "src/demo/Backgrounds/DotGridDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/dot-grid",
         "sourcePath": "src/ts-tailwind/Backgrounds/DotGrid/DotGrid.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "drift-wall",
@@ -4378,7 +4693,12 @@
         "evidencePath": "src/demo/Components/DriftWallDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/drift-wall",
         "sourcePath": "src/ts-tailwind/Components/DriftWall/DriftWall.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "echo-text",
@@ -4386,7 +4706,12 @@
         "evidencePath": "src/demo/TextAnimations/EchoTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/echo-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/EchoText/EchoText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "elastic-mesh",
@@ -4394,7 +4719,12 @@
         "evidencePath": "src/demo/Animations/ElasticMeshDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/elastic-mesh",
         "sourcePath": "src/ts-tailwind/Animations/ElasticMesh/ElasticMesh.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "elastic-slider",
@@ -4402,7 +4732,15 @@
         "evidencePath": "src/demo/Components/ElasticSliderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/elastic-slider",
         "sourcePath": "src/ts-tailwind/Components/ElasticSlider/ElasticSlider.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "electric-border",
@@ -4410,7 +4748,12 @@
         "evidencePath": "src/demo/Animations/ElectricBorderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/electric-border",
         "sourcePath": "src/ts-tailwind/Animations/ElectricBorder/ElectricBorder.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "electric-logo",
@@ -4418,7 +4761,14 @@
         "evidencePath": "src/demo/Animations/ElectricLogoDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/electric-logo",
         "sourcePath": "src/ts-tailwind/Animations/ElectricLogo/ElectricLogo.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "evil-eye",
@@ -4426,7 +4776,14 @@
         "evidencePath": "src/demo/Backgrounds/EvilEyeDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/evil-eye",
         "sourcePath": "src/ts-tailwind/Backgrounds/EvilEye/EvilEye.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "fade-content",
@@ -4434,7 +4791,14 @@
         "evidencePath": "src/demo/Animations/FadeContentDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/fade-content",
         "sourcePath": "src/ts-tailwind/Animations/FadeContent/FadeContent.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "falling-text",
@@ -4442,7 +4806,14 @@
         "evidencePath": "src/demo/TextAnimations/FallingTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/falling-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/FallingText/FallingText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "matter-js@^0.20.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "faulty-terminal",
@@ -4450,7 +4821,12 @@
         "evidencePath": "src/demo/Backgrounds/FaultyTerminalDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/faulty-terminal",
         "sourcePath": "src/ts-tailwind/Backgrounds/FaultyTerminal/FaultyTerminal.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ferrofluid",
@@ -4458,7 +4834,12 @@
         "evidencePath": "src/demo/Backgrounds/FerrofluidDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/ferrofluid",
         "sourcePath": "src/ts-tailwind/Backgrounds/Ferrofluid/Ferrofluid.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "flex-carousel",
@@ -4466,7 +4847,14 @@
         "evidencePath": "src/demo/Components/FlexCarouselDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/flex-carousel",
         "sourcePath": "src/ts-tailwind/Components/FlexCarousel/FlexCarousel.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "flip-card",
@@ -4474,7 +4862,14 @@
         "evidencePath": "src/demo/Micro/FlipCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/flip-card",
         "sourcePath": "src/ts-tailwind/Micro/FlipCard/FlipCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "floating-lines",
@@ -4482,7 +4877,12 @@
         "evidencePath": "src/demo/Backgrounds/FloatingLinesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/floating-lines",
         "sourcePath": "src/ts-tailwind/Backgrounds/FloatingLines/FloatingLines.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "flowing-menu",
@@ -4490,7 +4890,15 @@
         "evidencePath": "src/demo/Components/FlowingMenuDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/flowing-menu",
         "sourcePath": "src/ts-tailwind/Components/FlowingMenu/FlowingMenu.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "fluid-glass",
@@ -4498,7 +4906,12 @@
         "evidencePath": "src/demo/Components/FluidGlassDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/fluid-glass",
         "sourcePath": "src/ts-tailwind/Components/FluidGlass/FluidGlass.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "flux-lines",
@@ -4506,7 +4919,12 @@
         "evidencePath": "src/demo/Backgrounds/FluxLinesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/flux-lines",
         "sourcePath": "src/ts-tailwind/Backgrounds/FluxLines/FluxLines.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "flying-button",
@@ -4514,7 +4932,12 @@
         "evidencePath": "src/demo/Micro/FlyingButtonDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/flying-button",
         "sourcePath": "src/ts-tailwind/Micro/FlyingButton/FlyingButton.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "flying-posters",
@@ -4522,7 +4945,12 @@
         "evidencePath": "src/demo/Components/FlyingPostersDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/flying-posters",
         "sourcePath": "src/ts-tailwind/Components/FlyingPosters/FlyingPosters.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "fold-text",
@@ -4530,7 +4958,14 @@
         "evidencePath": "src/demo/TextAnimations/FoldTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/fold-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/FoldText/FoldText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "folder",
@@ -4538,7 +4973,12 @@
         "evidencePath": "src/demo/Components/FolderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/folder",
         "sourcePath": "src/ts-tailwind/Components/Folder/Folder.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "folder-float",
@@ -4546,7 +4986,14 @@
         "evidencePath": "src/demo/Micro/FolderFloatDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/folder-float",
         "sourcePath": "src/ts-tailwind/Micro/FolderFloat/FolderFloat.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "matter-js@^0.20.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "fuse-button",
@@ -4554,7 +5001,15 @@
         "evidencePath": "src/demo/Micro/FuseButtonDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/fuse-button",
         "sourcePath": "src/ts-tailwind/Micro/FuseButton/FuseButton.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "fuzzy-text",
@@ -4562,7 +5017,12 @@
         "evidencePath": "src/demo/TextAnimations/FuzzyTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/fuzzy-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/FuzzyText/FuzzyText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "galaxy",
@@ -4570,7 +5030,12 @@
         "evidencePath": "src/demo/Backgrounds/GalaxyDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/galaxy",
         "sourcePath": "src/ts-tailwind/Backgrounds/Galaxy/Galaxy.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ghost-cursor",
@@ -4578,7 +5043,12 @@
         "evidencePath": "src/demo/Animations/GhostCursorDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/ghost-cursor",
         "sourcePath": "src/ts-tailwind/Animations/GhostCursor/GhostCursor.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ghost-fibers",
@@ -4586,7 +5056,12 @@
         "evidencePath": "src/demo/Backgrounds/GhostFibersDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/ghost-fibers",
         "sourcePath": "src/ts-tailwind/Backgrounds/GhostFibers/GhostFibers.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "glare-hover",
@@ -4594,7 +5069,12 @@
         "evidencePath": "src/demo/Animations/GlareHoverDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/glare-hover",
         "sourcePath": "src/ts-tailwind/Animations/GlareHover/GlareHover.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "glass-icons",
@@ -4602,7 +5082,12 @@
         "evidencePath": "src/demo/Components/GlassIconsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/glass-icons",
         "sourcePath": "src/ts-tailwind/Components/GlassIcons/GlassIcons.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "glass-surface",
@@ -4610,7 +5095,12 @@
         "evidencePath": "src/demo/Components/GlassSurfaceDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/glass-surface",
         "sourcePath": "src/ts-tailwind/Components/GlassSurface/GlassSurface.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "glide-select",
@@ -4618,7 +5108,15 @@
         "evidencePath": "src/demo/Micro/GlideSelectDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/glide-select",
         "sourcePath": "src/ts-tailwind/Micro/GlideSelect/GlideSelect.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "glitch-text",
@@ -4626,7 +5124,12 @@
         "evidencePath": "src/demo/TextAnimations/GlitchTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/glitch-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/GlitchText/GlitchText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "glow-cursor",
@@ -4634,7 +5137,12 @@
         "evidencePath": "src/demo/Animations/GlowCursorDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/glow-cursor",
         "sourcePath": "src/ts-tailwind/Animations/GlowCursor/GlowCursor.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "gooey-nav",
@@ -4642,7 +5150,12 @@
         "evidencePath": "src/demo/Components/GooeyNavDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/gooey-nav",
         "sourcePath": "src/ts-tailwind/Components/GooeyNav/GooeyNav.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "gradient-ascii",
@@ -4650,7 +5163,12 @@
         "evidencePath": "src/demo/Backgrounds/GradientASCIIDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/gradient-ascii",
         "sourcePath": "src/ts-tailwind/Backgrounds/GradientASCII/GradientASCII.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "gradient-blinds",
@@ -4658,7 +5176,12 @@
         "evidencePath": "src/demo/Backgrounds/GradientBlindsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/gradient-blinds",
         "sourcePath": "src/ts-tailwind/Backgrounds/GradientBlinds/GradientBlinds.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "gradient-text",
@@ -4666,7 +5189,12 @@
         "evidencePath": "src/demo/TextAnimations/GradientTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/gradient-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/GradientText/GradientText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "gradient-waves",
@@ -4674,7 +5202,12 @@
         "evidencePath": "src/demo/Backgrounds/GradientWavesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/gradient-waves",
         "sourcePath": "src/ts-tailwind/Backgrounds/GradientWaves/GradientWaves.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "gradual-blur",
@@ -4682,7 +5215,12 @@
         "evidencePath": "src/demo/Animations/GradualBlurDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/gradual-blur",
         "sourcePath": "src/ts-tailwind/Animations/GradualBlur/GradualBlur.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "grainient",
@@ -4690,7 +5228,12 @@
         "evidencePath": "src/demo/Backgrounds/GrainientDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/grainient",
         "sourcePath": "src/ts-tailwind/Backgrounds/Grainient/Grainient.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "grid-distortion",
@@ -4698,7 +5241,12 @@
         "evidencePath": "src/demo/Backgrounds/GridDistortionDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/grid-distortion",
         "sourcePath": "src/ts-tailwind/Backgrounds/GridDistortion/GridDistortion.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "grid-motion",
@@ -4706,7 +5254,12 @@
         "evidencePath": "src/demo/Backgrounds/GridMotionDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/grid-motion",
         "sourcePath": "src/ts-tailwind/Backgrounds/GridMotion/GridMotion.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "grid-scan",
@@ -4714,7 +5267,12 @@
         "evidencePath": "src/demo/Backgrounds/GridScanDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/grid-scan",
         "sourcePath": "src/ts-tailwind/Backgrounds/GridScan/GridScan.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "halftone-reveal",
@@ -4722,7 +5280,12 @@
         "evidencePath": "src/demo/Animations/HalftoneRevealDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/halftone-reveal",
         "sourcePath": "src/ts-tailwind/Animations/HalftoneReveal/HalftoneReveal.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "hold-button",
@@ -4730,7 +5293,12 @@
         "evidencePath": "src/demo/Micro/HoldButtonDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/hold-button",
         "sourcePath": "src/ts-tailwind/Micro/HoldButton/HoldButton.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "holo-card",
@@ -4738,7 +5306,12 @@
         "evidencePath": "src/demo/Components/HoloCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/holo-card",
         "sourcePath": "src/ts-tailwind/Components/HoloCard/HoloCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "holo-mosaic",
@@ -4746,7 +5319,12 @@
         "evidencePath": "src/demo/Backgrounds/HoloMosaicDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/holo-mosaic",
         "sourcePath": "src/ts-tailwind/Backgrounds/HoloMosaic/HoloMosaic.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "hyperspeed",
@@ -4754,7 +5332,14 @@
         "evidencePath": "src/demo/Backgrounds/HyperspeedDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/hyperspeed",
         "sourcePath": "src/ts-tailwind/Backgrounds/Hyperspeed/Hyperspeed.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "three@^0.180.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "image-trail",
@@ -4762,7 +5347,14 @@
         "evidencePath": "src/demo/Animations/ImageTrailDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/image-trail",
         "sourcePath": "src/ts-tailwind/Animations/ImageTrail/ImageTrail.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "infinite-menu",
@@ -4770,7 +5362,12 @@
         "evidencePath": "src/demo/Components/InfiniteMenuDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/infinite-menu",
         "sourcePath": "src/ts-tailwind/Components/InfiniteMenu/InfiniteMenu.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "infinite-spiral",
@@ -4778,7 +5375,12 @@
         "evidencePath": "src/demo/Components/InfiniteSpiralDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/infinite-spiral",
         "sourcePath": "src/ts-tailwind/Components/InfiniteSpiral/InfiniteSpiral.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "iridescence",
@@ -4786,7 +5388,12 @@
         "evidencePath": "src/demo/Backgrounds/IridescenceDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/iridescence",
         "sourcePath": "src/ts-tailwind/Backgrounds/Iridescence/Iridescence.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "jelly-radio",
@@ -4794,7 +5401,14 @@
         "evidencePath": "src/demo/Micro/JellyRadioDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/jelly-radio",
         "sourcePath": "src/ts-tailwind/Micro/JellyRadio/JellyRadio.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "lanyard",
@@ -4802,7 +5416,14 @@
         "evidencePath": "src/demo/Components/LanyardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/lanyard",
         "sourcePath": "src/ts-tailwind/Components/Lanyard/Lanyard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "three@^0.180.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "laser-flow",
@@ -4810,7 +5431,12 @@
         "evidencePath": "src/demo/Animations/LaserFlowDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/laser-flow",
         "sourcePath": "src/ts-tailwind/Animations/LaserFlow/LaserFlow.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "lattice-loader",
@@ -4818,7 +5444,12 @@
         "evidencePath": "src/demo/Micro/LatticeLoaderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/lattice-loader",
         "sourcePath": "src/ts-tailwind/Micro/LatticeLoader/LatticeLoader.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "letter-glitch",
@@ -4826,7 +5457,12 @@
         "evidencePath": "src/demo/Backgrounds/LetterGlitchDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/letter-glitch",
         "sourcePath": "src/ts-tailwind/Backgrounds/LetterGlitch/LetterGlitch.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "light-pillar",
@@ -4834,7 +5470,12 @@
         "evidencePath": "src/demo/Backgrounds/LightPillarDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/light-pillar",
         "sourcePath": "src/ts-tailwind/Backgrounds/LightPillar/LightPillar.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "light-rays",
@@ -4842,7 +5483,12 @@
         "evidencePath": "src/demo/Backgrounds/LightRaysDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/light-rays",
         "sourcePath": "src/ts-tailwind/Backgrounds/LightRays/LightRays.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "light-tunnel",
@@ -4850,7 +5496,12 @@
         "evidencePath": "src/demo/Backgrounds/LightTunnelDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/light-tunnel",
         "sourcePath": "src/ts-tailwind/Backgrounds/LightTunnel/LightTunnel.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "lightfall",
@@ -4858,7 +5509,12 @@
         "evidencePath": "src/demo/Backgrounds/LightfallDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/lightfall",
         "sourcePath": "src/ts-tailwind/Backgrounds/Lightfall/Lightfall.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "lightning",
@@ -4866,7 +5522,12 @@
         "evidencePath": "src/demo/Backgrounds/LightningDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/lightning",
         "sourcePath": "src/ts-tailwind/Backgrounds/Lightning/Lightning.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "line-sidebar",
@@ -4874,7 +5535,12 @@
         "evidencePath": "src/demo/Components/LineSidebarDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/line-sidebar",
         "sourcePath": "src/ts-tailwind/Components/LineSidebar/LineSidebar.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "line-waves",
@@ -4882,7 +5548,12 @@
         "evidencePath": "src/demo/Backgrounds/LineWavesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/line-waves",
         "sourcePath": "src/ts-tailwind/Backgrounds/LineWaves/LineWaves.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "liquid-chrome",
@@ -4890,7 +5561,12 @@
         "evidencePath": "src/demo/Backgrounds/LiquidChromeDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/liquid-chrome",
         "sourcePath": "src/ts-tailwind/Backgrounds/LiquidChrome/LiquidChrome.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "liquid-ether",
@@ -4898,7 +5574,12 @@
         "evidencePath": "src/demo/Backgrounds/LiquidEtherDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/liquid-ether",
         "sourcePath": "src/ts-tailwind/Backgrounds/LiquidEther/LiquidEther.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "logo-loop",
@@ -4906,7 +5587,12 @@
         "evidencePath": "src/demo/Animations/LogoLoopDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/logo-loop",
         "sourcePath": "src/ts-tailwind/Animations/LogoLoop/LogoLoop.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "magic-bento",
@@ -4914,7 +5600,15 @@
         "evidencePath": "src/demo/Components/MagicBentoDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/magic-bento",
         "sourcePath": "src/ts-tailwind/Components/MagicBento/MagicBento.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "magic-rings",
@@ -4922,7 +5616,12 @@
         "evidencePath": "src/demo/Backgrounds/MagicRingsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/magic-rings",
         "sourcePath": "src/ts-tailwind/Backgrounds/MagicRings/MagicRings.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "magnet",
@@ -4930,7 +5629,12 @@
         "evidencePath": "src/demo/Animations/MagnetDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/magnet",
         "sourcePath": "src/ts-tailwind/Animations/Magnet/Magnet.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "magnet-lines",
@@ -4938,7 +5642,12 @@
         "evidencePath": "src/demo/Backgrounds/MagnetLinesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/magnet-lines",
         "sourcePath": "src/ts-tailwind/Backgrounds/MagnetLines/MagnetLines.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "masked-heading",
@@ -4946,7 +5655,14 @@
         "evidencePath": "src/demo/TextAnimations/MaskedHeadingDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/masked-heading",
         "sourcePath": "src/ts-tailwind/TextAnimations/MaskedHeading/MaskedHeading.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "masonry",
@@ -4954,7 +5670,16 @@
         "evidencePath": "src/demo/Components/MasonryDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/masonry",
         "sourcePath": "src/ts-tailwind/Components/Masonry/Masonry.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "react-dom@^19.0.0",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "meta-balls",
@@ -4962,7 +5687,12 @@
         "evidencePath": "src/demo/Animations/MetaBallsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/meta-balls",
         "sourcePath": "src/ts-tailwind/Animations/MetaBalls/MetaBalls.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "metallic-paint",
@@ -4970,7 +5700,12 @@
         "evidencePath": "src/demo/Animations/MetallicPaintDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/metallic-paint",
         "sourcePath": "src/ts-tailwind/Animations/MetallicPaint/MetallicPaint.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "micro-slats",
@@ -4978,7 +5713,14 @@
         "evidencePath": "src/demo/Backgrounds/MicroSlatsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/micro-slats",
         "sourcePath": "src/ts-tailwind/Backgrounds/MicroSlats/MicroSlats.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "model-viewer",
@@ -4986,7 +5728,16 @@
         "evidencePath": "src/demo/Components/ModelViewerDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/model-viewer",
         "sourcePath": "src/ts-tailwind/Components/ModelViewer/ModelViewer.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@react-three/fiber@^9.3.0",
+            "@react-three/drei@^10.7.4",
+            "three@^0.180.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "molten-metal",
@@ -4994,7 +5745,12 @@
         "evidencePath": "src/demo/Backgrounds/MoltenMetalDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/molten-metal",
         "sourcePath": "src/ts-tailwind/Backgrounds/MoltenMetal/MoltenMetal.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "morph-slider",
@@ -5002,7 +5758,15 @@
         "evidencePath": "src/demo/Components/MorphSliderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/morph-slider",
         "sourcePath": "src/ts-tailwind/Components/MorphSlider/MorphSlider.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11",
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "noise",
@@ -5010,7 +5774,12 @@
         "evidencePath": "src/demo/Animations/NoiseDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/noise",
         "sourcePath": "src/ts-tailwind/Animations/Noise/Noise.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "option-wheel",
@@ -5018,7 +5787,12 @@
         "evidencePath": "src/demo/Components/OptionWheelDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/option-wheel",
         "sourcePath": "src/ts-tailwind/Components/OptionWheel/OptionWheel.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "orb",
@@ -5026,7 +5800,12 @@
         "evidencePath": "src/demo/Backgrounds/OrbDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/orb",
         "sourcePath": "src/ts-tailwind/Backgrounds/Orb/Orb.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "orbit-images",
@@ -5034,7 +5813,12 @@
         "evidencePath": "src/demo/Animations/OrbitImagesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/orbit-images",
         "sourcePath": "src/ts-tailwind/Animations/OrbitImages/OrbitImages.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "paper-crumple",
@@ -5042,7 +5826,14 @@
         "evidencePath": "src/demo/Micro/PaperCrumpleDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/paper-crumple",
         "sourcePath": "src/ts-tailwind/Micro/PaperCrumple/PaperCrumple.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "three@^0.180.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "particle-text",
@@ -5050,7 +5841,12 @@
         "evidencePath": "src/demo/TextAnimations/ParticleTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/particle-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/ParticleText/ParticleText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "particles",
@@ -5058,7 +5854,12 @@
         "evidencePath": "src/demo/Backgrounds/ParticlesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/particles",
         "sourcePath": "src/ts-tailwind/Backgrounds/Particles/Particles.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pattern-waves",
@@ -5066,7 +5867,14 @@
         "evidencePath": "src/demo/Backgrounds/PatternWavesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/pattern-waves",
         "sourcePath": "src/ts-tailwind/Backgrounds/PatternWaves/PatternWaves.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "peek-rating",
@@ -5074,7 +5882,15 @@
         "evidencePath": "src/demo/Micro/PeekRatingDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/peek-rating",
         "sourcePath": "src/ts-tailwind/Micro/PeekRating/PeekRating.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pill-nav",
@@ -5082,7 +5898,12 @@
         "evidencePath": "src/demo/Components/PillNavDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/pill-nav",
         "sourcePath": "src/ts-tailwind/Components/PillNav/PillNav.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pixel-blast",
@@ -5090,7 +5911,12 @@
         "evidencePath": "src/demo/Backgrounds/PixelBlastDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/pixel-blast",
         "sourcePath": "src/ts-tailwind/Backgrounds/PixelBlast/PixelBlast.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pixel-card",
@@ -5098,7 +5924,12 @@
         "evidencePath": "src/demo/Components/PixelCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/pixel-card",
         "sourcePath": "src/ts-tailwind/Components/PixelCard/PixelCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pixel-snow",
@@ -5106,7 +5937,12 @@
         "evidencePath": "src/demo/Backgrounds/PixelSnowDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/pixel-snow",
         "sourcePath": "src/ts-tailwind/Backgrounds/PixelSnow/PixelSnow.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pixel-swap",
@@ -5114,7 +5950,12 @@
         "evidencePath": "src/demo/Animations/PixelSwapDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/pixel-swap",
         "sourcePath": "src/ts-tailwind/Animations/PixelSwap/PixelSwap.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pixel-trail",
@@ -5122,7 +5963,12 @@
         "evidencePath": "src/demo/Animations/PixelTrailDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/pixel-trail",
         "sourcePath": "src/ts-tailwind/Animations/PixelTrail/PixelTrail.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pixel-transition",
@@ -5130,7 +5976,12 @@
         "evidencePath": "src/demo/Animations/PixelTransitionDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/pixel-transition",
         "sourcePath": "src/ts-tailwind/Animations/PixelTransition/PixelTransition.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "plasma",
@@ -5138,7 +5989,12 @@
         "evidencePath": "src/demo/Backgrounds/PlasmaDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/plasma",
         "sourcePath": "src/ts-tailwind/Backgrounds/Plasma/Plasma.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "plasma-wave",
@@ -5146,7 +6002,12 @@
         "evidencePath": "src/demo/Backgrounds/PlasmaWaveDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/plasma-wave",
         "sourcePath": "src/ts-tailwind/Backgrounds/PlasmaWave/PlasmaWave.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "prism",
@@ -5154,7 +6015,12 @@
         "evidencePath": "src/demo/Backgrounds/PrismDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/prism",
         "sourcePath": "src/ts-tailwind/Backgrounds/Prism/Prism.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "prismatic-burst",
@@ -5162,7 +6028,12 @@
         "evidencePath": "src/demo/Backgrounds/PrismaticBurstDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/prismatic-burst",
         "sourcePath": "src/ts-tailwind/Backgrounds/PrismaticBurst/PrismaticBurst.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "profile-card",
@@ -5170,7 +6041,15 @@
         "evidencePath": "src/demo/Components/ProfileCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/profile-card",
         "sourcePath": "src/ts-tailwind/Components/ProfileCard/ProfileCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "prompt-bar",
@@ -5178,7 +6057,16 @@
         "evidencePath": "src/demo/Micro/PromptBarDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/prompt-bar",
         "sourcePath": "src/ts-tailwind/Micro/PromptBar/PromptBar.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "pulse-heart",
@@ -5186,7 +6074,14 @@
         "evidencePath": "src/demo/Micro/PulseHeartDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/pulse-heart",
         "sourcePath": "src/ts-tailwind/Micro/PulseHeart/PulseHeart.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "radar",
@@ -5194,7 +6089,12 @@
         "evidencePath": "src/demo/Backgrounds/RadarDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/radar",
         "sourcePath": "src/ts-tailwind/Backgrounds/Radar/Radar.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "refine-frame",
@@ -5202,7 +6102,15 @@
         "evidencePath": "src/demo/Micro/RefineFrameDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/refine-frame",
         "sourcePath": "src/ts-tailwind/Micro/RefineFrame/RefineFrame.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "reflective-card",
@@ -5210,7 +6118,15 @@
         "evidencePath": "src/demo/Components/ReflectiveCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/reflective-card",
         "sourcePath": "src/ts-tailwind/Components/ReflectiveCard/ReflectiveCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ribbons",
@@ -5218,7 +6134,12 @@
         "evidencePath": "src/demo/Animations/RibbonsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/ribbons",
         "sourcePath": "src/ts-tailwind/Animations/Ribbons/Ribbons.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ripple-distortion",
@@ -5226,7 +6147,14 @@
         "evidencePath": "src/demo/Animations/RippleDistortionDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/ripple-distortion",
         "sourcePath": "src/ts-tailwind/Animations/RippleDistortion/RippleDistortion.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "ripple-grid",
@@ -5234,7 +6162,12 @@
         "evidencePath": "src/demo/Backgrounds/RippleGridDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/ripple-grid",
         "sourcePath": "src/ts-tailwind/Backgrounds/RippleGrid/RippleGrid.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "rotating-text",
@@ -5242,7 +6175,14 @@
         "evidencePath": "src/demo/TextAnimations/RotatingTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/rotating-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/RotatingText/RotatingText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "rubber-segment",
@@ -5250,7 +6190,14 @@
         "evidencePath": "src/demo/Micro/RubberSegmentDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/rubber-segment",
         "sourcePath": "src/ts-tailwind/Micro/RubberSegment/RubberSegment.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scanner",
@@ -5258,7 +6205,12 @@
         "evidencePath": "src/demo/Backgrounds/ScannerDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/scanner",
         "sourcePath": "src/ts-tailwind/Backgrounds/Scanner/Scanner.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scrambled-text",
@@ -5266,7 +6218,14 @@
         "evidencePath": "src/demo/TextAnimations/ScrambledTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/scrambled-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/ScrambledText/ScrambledText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scroll-expand",
@@ -5274,7 +6233,12 @@
         "evidencePath": "src/demo/Animations/ScrollExpandDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/scroll-expand",
         "sourcePath": "src/ts-tailwind/Animations/ScrollExpand/ScrollExpand.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scroll-float",
@@ -5282,7 +6246,14 @@
         "evidencePath": "src/demo/TextAnimations/ScrollFloatDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/scroll-float",
         "sourcePath": "src/ts-tailwind/TextAnimations/ScrollFloat/ScrollFloat.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scroll-reveal",
@@ -5290,7 +6261,14 @@
         "evidencePath": "src/demo/TextAnimations/ScrollRevealDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/scroll-reveal",
         "sourcePath": "src/ts-tailwind/TextAnimations/ScrollReveal/ScrollReveal.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scroll-stack",
@@ -5298,7 +6276,12 @@
         "evidencePath": "src/demo/Components/ScrollStackDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/scroll-stack",
         "sourcePath": "src/ts-tailwind/Components/ScrollStack/ScrollStack.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scroll-velocity",
@@ -5306,7 +6289,14 @@
         "evidencePath": "src/demo/TextAnimations/ScrollVelocityDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/scroll-velocity",
         "sourcePath": "src/ts-tailwind/TextAnimations/ScrollVelocity/ScrollVelocity.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "scrub-field",
@@ -5314,7 +6304,14 @@
         "evidencePath": "src/demo/Micro/ScrubFieldDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/scrub-field",
         "sourcePath": "src/ts-tailwind/Micro/ScrubField/ScrubField.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "shape-blur",
@@ -5322,7 +6319,12 @@
         "evidencePath": "src/demo/Animations/ShapeBlurDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/shape-blur",
         "sourcePath": "src/ts-tailwind/Animations/ShapeBlur/ShapeBlur.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "shape-grid",
@@ -5330,7 +6332,12 @@
         "evidencePath": "src/demo/Backgrounds/ShapeGridDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/shape-grid",
         "sourcePath": "src/ts-tailwind/Backgrounds/ShapeGrid/ShapeGrid.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "shape-waves",
@@ -5338,7 +6345,14 @@
         "evidencePath": "src/demo/Backgrounds/ShapeWavesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/shape-waves",
         "sourcePath": "src/ts-tailwind/Backgrounds/ShapeWaves/ShapeWaves.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "vgpu@^0.3.1"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "shiny-text",
@@ -5346,7 +6360,12 @@
         "evidencePath": "src/demo/TextAnimations/ShinyTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/shiny-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/ShinyText/ShinyText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "shredder",
@@ -5354,7 +6373,14 @@
         "evidencePath": "src/demo/Micro/ShredderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/shredder",
         "sourcePath": "src/ts-tailwind/Micro/Shredder/Shredder.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "react-dom@^19.0.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "shuffle",
@@ -5362,7 +6388,15 @@
         "evidencePath": "src/demo/TextAnimations/ShuffleDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/shuffle",
         "sourcePath": "src/ts-tailwind/TextAnimations/Shuffle/Shuffle.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0",
+            "@gsap/react@^2.1.2"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "side-rays",
@@ -5370,7 +6404,12 @@
         "evidencePath": "src/demo/Backgrounds/SideRaysDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/side-rays",
         "sourcePath": "src/ts-tailwind/Backgrounds/SideRays/SideRays.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "silk",
@@ -5378,7 +6417,12 @@
         "evidencePath": "src/demo/Backgrounds/SilkDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/silk",
         "sourcePath": "src/ts-tailwind/Backgrounds/Silk/Silk.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "sliced-waves",
@@ -5386,7 +6430,12 @@
         "evidencePath": "src/demo/Backgrounds/SlicedWavesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/sliced-waves",
         "sourcePath": "src/ts-tailwind/Backgrounds/SlicedWaves/SlicedWaves.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "slide-commit",
@@ -5394,7 +6443,16 @@
         "evidencePath": "src/demo/Micro/SlideCommitDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/slide-commit",
         "sourcePath": "src/ts-tailwind/Micro/SlideCommit/SlideCommit.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "sling-button",
@@ -5402,7 +6460,16 @@
         "evidencePath": "src/demo/Micro/SlingButtonDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/sling-button",
         "sourcePath": "src/ts-tailwind/Micro/SlingButton/SlingButton.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "slosh-gauge",
@@ -5410,7 +6477,12 @@
         "evidencePath": "src/demo/Micro/SloshGaugeDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/slosh-gauge",
         "sourcePath": "src/ts-tailwind/Micro/SloshGauge/SloshGauge.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "soft-aurora",
@@ -5418,7 +6490,12 @@
         "evidencePath": "src/demo/Backgrounds/SoftAuroraDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/soft-aurora",
         "sourcePath": "src/ts-tailwind/Backgrounds/SoftAurora/SoftAurora.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "specular-button",
@@ -5426,7 +6503,12 @@
         "evidencePath": "src/demo/Components/SpecularButtonDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/specular-button",
         "sourcePath": "src/ts-tailwind/Components/SpecularButton/SpecularButton.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "splash-cursor",
@@ -5434,7 +6516,12 @@
         "evidencePath": "src/demo/Animations/SplashCursorDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/splash-cursor",
         "sourcePath": "src/ts-tailwind/Animations/SplashCursor/SplashCursor.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "split-flap-text",
@@ -5442,7 +6529,12 @@
         "evidencePath": "src/demo/TextAnimations/SplitFlapTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/split-flap-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/SplitFlapText/SplitFlapText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "split-text",
@@ -5450,7 +6542,15 @@
         "evidencePath": "src/demo/TextAnimations/SplitTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/split-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/SplitText/SplitText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0",
+            "@gsap/react@^2.1.2"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "spotlight-card",
@@ -5458,7 +6558,12 @@
         "evidencePath": "src/demo/Components/SpotlightCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/spotlight-card",
         "sourcePath": "src/ts-tailwind/Components/SpotlightCard/SpotlightCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "spring-check",
@@ -5466,7 +6571,15 @@
         "evidencePath": "src/demo/Micro/SpringCheckDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/spring-check",
         "sourcePath": "src/ts-tailwind/Micro/SpringCheck/SpringCheck.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "squish-switch",
@@ -5474,7 +6587,14 @@
         "evidencePath": "src/demo/Micro/SquishSwitchDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/squish-switch",
         "sourcePath": "src/ts-tailwind/Micro/SquishSwitch/SquishSwitch.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "stack",
@@ -5482,7 +6602,14 @@
         "evidencePath": "src/demo/Components/StackDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/stack",
         "sourcePath": "src/ts-tailwind/Components/Stack/Stack.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "staggered-menu",
@@ -5490,7 +6617,14 @@
         "evidencePath": "src/demo/Components/StaggeredMenuDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/staggered-menu",
         "sourcePath": "src/ts-tailwind/Components/StaggeredMenu/StaggeredMenu.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "star-border",
@@ -5498,7 +6632,12 @@
         "evidencePath": "src/demo/Animations/StarBorderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/star-border",
         "sourcePath": "src/ts-tailwind/Animations/StarBorder/StarBorder.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "status-mark",
@@ -5506,7 +6645,14 @@
         "evidencePath": "src/demo/Micro/StatusMarkDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/status-mark",
         "sourcePath": "src/ts-tailwind/Micro/StatusMark/StatusMark.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "stepper",
@@ -5514,7 +6660,15 @@
         "evidencePath": "src/demo/Components/StepperDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/stepper",
         "sourcePath": "src/ts-tailwind/Components/Stepper/Stepper.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "sticker-peel",
@@ -5522,7 +6676,12 @@
         "evidencePath": "src/demo/Animations/StickerPeelDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/sticker-peel",
         "sourcePath": "src/ts-tailwind/Animations/StickerPeel/StickerPeel.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "strands",
@@ -5530,7 +6689,12 @@
         "evidencePath": "src/demo/Animations/StrandsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/strands",
         "sourcePath": "src/ts-tailwind/Animations/Strands/Strands.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "stroke-text",
@@ -5538,7 +6702,14 @@
         "evidencePath": "src/demo/TextAnimations/StrokeTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/stroke-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/StrokeText/StrokeText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "swarm-cursor",
@@ -5546,7 +6717,12 @@
         "evidencePath": "src/demo/Animations/SwarmCursorDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/swarm-cursor",
         "sourcePath": "src/ts-tailwind/Animations/SwarmCursor/SwarmCursor.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "swipe-row",
@@ -5554,7 +6730,16 @@
         "evidencePath": "src/demo/Micro/SwipeRowDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/swipe-row",
         "sourcePath": "src/ts-tailwind/Micro/SwipeRow/SwipeRow.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "swipe-toast",
@@ -5562,7 +6747,16 @@
         "evidencePath": "src/demo/Micro/SwipeToastDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/swipe-toast",
         "sourcePath": "src/ts-tailwind/Micro/SwipeToast/SwipeToast.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "target-cursor",
@@ -5570,7 +6764,14 @@
         "evidencePath": "src/demo/Animations/TargetCursorDemo.jsx",
         "documentationUrl": "https://reactbits.dev/animations/target-cursor",
         "sourcePath": "src/ts-tailwind/Animations/TargetCursor/TargetCursor.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "react-dom@^19.0.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "tear-ticket",
@@ -5578,7 +6779,14 @@
         "evidencePath": "src/demo/Micro/TearTicketDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/tear-ticket",
         "sourcePath": "src/ts-tailwind/Micro/TearTicket/TearTicket.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "tech-text",
@@ -5586,7 +6794,12 @@
         "evidencePath": "src/demo/TextAnimations/TechTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/tech-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/TechText/TechText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "text-cursor",
@@ -5594,7 +6807,12 @@
         "evidencePath": "src/demo/TextAnimations/TextCursorDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/text-cursor",
         "sourcePath": "src/ts-tailwind/TextAnimations/TextCursor/TextCursor.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "text-loop",
@@ -5602,7 +6820,14 @@
         "evidencePath": "src/demo/TextAnimations/TextLoopDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/text-loop",
         "sourcePath": "src/ts-tailwind/TextAnimations/TextLoop/TextLoop.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "text-pressure",
@@ -5610,7 +6835,12 @@
         "evidencePath": "src/demo/TextAnimations/TextPressureDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/text-pressure",
         "sourcePath": "src/ts-tailwind/TextAnimations/TextPressure/TextPressure.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "text-type",
@@ -5618,7 +6848,14 @@
         "evidencePath": "src/demo/TextAnimations/TextTypeDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/text-type",
         "sourcePath": "src/ts-tailwind/TextAnimations/TextType/TextType.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "gsap@^3.13.0"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "thought-line",
@@ -5626,7 +6863,16 @@
         "evidencePath": "src/demo/Micro/ThoughtLineDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/thought-line",
         "sourcePath": "src/ts-tailwind/Micro/ThoughtLine/ThoughtLine.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12",
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "threads",
@@ -5634,7 +6880,12 @@
         "evidencePath": "src/demo/Backgrounds/ThreadsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/threads",
         "sourcePath": "src/ts-tailwind/Backgrounds/Threads/Threads.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "tilted-card",
@@ -5642,7 +6893,12 @@
         "evidencePath": "src/demo/Components/TiltedCardDemo.jsx",
         "documentationUrl": "https://reactbits.dev/components/tilted-card",
         "sourcePath": "src/ts-tailwind/Components/TiltedCard/TiltedCard.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "topography",
@@ -5650,7 +6906,12 @@
         "evidencePath": "src/demo/Backgrounds/TopographyDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/topography",
         "sourcePath": "src/ts-tailwind/Backgrounds/Topography/Topography.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "true-focus",
@@ -5658,7 +6919,14 @@
         "evidencePath": "src/demo/TextAnimations/TrueFocusDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/true-focus",
         "sourcePath": "src/ts-tailwind/TextAnimations/TrueFocus/TrueFocus.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "variable-proximity",
@@ -5666,7 +6934,12 @@
         "evidencePath": "src/demo/TextAnimations/VariableProximityDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/variable-proximity",
         "sourcePath": "src/ts-tailwind/TextAnimations/VariableProximity/VariableProximity.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "voice-pill",
@@ -5674,7 +6947,15 @@
         "evidencePath": "src/demo/Micro/VoicePillDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/voice-pill",
         "sourcePath": "src/ts-tailwind/Micro/VoicePill/VoicePill.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "@hugeicons/react@^1.1.10",
+            "@hugeicons/core-free-icons@^4.3.3"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "wake-slider",
@@ -5682,7 +6963,14 @@
         "evidencePath": "src/demo/Micro/WakeSliderDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/wake-slider",
         "sourcePath": "src/ts-tailwind/Micro/WakeSlider/WakeSlider.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "warm-tooltip",
@@ -5690,7 +6978,15 @@
         "evidencePath": "src/demo/Micro/WarmTooltipDemo.jsx",
         "documentationUrl": "https://reactbits.dev/micro/warm-tooltip",
         "sourcePath": "src/ts-tailwind/Micro/WarmTooltip/WarmTooltip.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "react-dom@^19.0.0",
+            "motion@^12.23.12"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "warp-text",
@@ -5698,7 +6994,14 @@
         "evidencePath": "src/demo/TextAnimations/WarpTextDemo.jsx",
         "documentationUrl": "https://reactbits.dev/text-animations/warp-text",
         "sourcePath": "src/ts-tailwind/TextAnimations/WarpText/WarpText.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [
+            "ogl@^1.0.11"
+          ],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "waves",
@@ -5706,7 +7009,12 @@
         "evidencePath": "src/demo/Backgrounds/WavesDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/waves",
         "sourcePath": "src/ts-tailwind/Backgrounds/Waves/Waves.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       },
       {
         "slug": "web-threads",
@@ -5714,7 +7022,12 @@
         "evidencePath": "src/demo/Backgrounds/WebThreadsDemo.jsx",
         "documentationUrl": "https://reactbits.dev/backgrounds/web-threads",
         "sourcePath": "src/ts-tailwind/Backgrounds/WebThreads/WebThreads.tsx",
-        "status": "verified"
+        "status": "verified",
+        "declaredDependencies": {
+          "npm": [],
+          "registry": [],
+          "evidenceUrl": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json"
+        }
       }
     ]
   },

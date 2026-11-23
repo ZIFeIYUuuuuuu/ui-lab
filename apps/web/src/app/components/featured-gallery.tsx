@@ -50,7 +50,7 @@ export function FeaturedGallery({ entries, active, summary }: { entries: Entry[]
     <section aria-label="动效精选">
       {cards.length === 0 ? <p className="rounded-xl border border-border p-6 text-muted-foreground">此分类目前没有通过验收的站内预览。</p>
         : <ul className="grid grid-cols-1 gap-4 min-[780px]:grid-cols-2 min-[1320px]:grid-cols-3 min-[1780px]:grid-cols-4">
-          {cards.map(({ id, name, library, preview, license, curation }) => <li key={id} data-component-id={id}
+          {cards.map(({ id, name, library, preview, license, curation, category }) => <li key={id} data-component-id={id}
             className="grid content-start overflow-hidden rounded-xl border border-border bg-card">
             <InlinePreview name={name} definition={preview} featured />
             <div className="grid gap-2 p-4">
@@ -59,7 +59,7 @@ export function FeaturedGallery({ entries, active, summary }: { entries: Entry[]
                   className="underline-offset-4 hover:underline">{name}</Link></h2>
                 <Badge variant="outline">Level {preview.qualityLevel}</Badge>
               </div>
-              <p className="text-xs text-muted-foreground">{library} · {showcaseCategories[curation.category!]} · {motionLabels[motionPolicy(id)]}</p>
+              <p className="text-xs text-muted-foreground">{library} · {showcaseCategories[curation.category!]}{category === "decoration" && " · 装饰原语"} · {motionLabels[motionPolicy(id)]}</p>
               <p className="text-sm">{curation.curationReason}</p>
               <p className="text-xs text-muted-foreground">{sourceLabels[preview.sourceKind]} · {license}</p>
             </div>

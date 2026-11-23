@@ -10,6 +10,7 @@ export type DiscoveryItem = {
   sourcePath?: string;
   sourceSha256?: string;
   packageManifest?: string;
+  declaredDependencies?: { npm: string[]; registry: string[]; evidenceUrl: string };
   status: "verified" | "excluded" | "pending";
   reason?: string;
 };

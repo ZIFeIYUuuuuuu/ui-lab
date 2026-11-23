@@ -1,7 +1,29 @@
 {
   "browser": "Chromium",
-  "checkedAt": "2026-11-23T08:38:16.994Z",
+  "checkedAt": "2026-11-23T08:51:11.341Z",
   "results": {
+    "aceternity-ui/3d-card-effect": {
+      "level": 3,
+      "behaviors": [
+        "指针改变 3D 矩阵、移出复位、键盘、375 px 触屏及减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · 3D Card tilts with desktop input and exposes a tactile static toggle"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "aceternity-ui/spotlight": {
+      "level": 3,
+      "behaviors": [
+        "入场中的计算样式变化、键盘重播、静态可读终态、375 px 减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Blur Text and Spotlight move from distinct entry frames to a static accessible state"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
     "animate-ui/accordion": {
       "level": 2,
       "behaviors": [
@@ -206,6 +228,28 @@
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },
+    "magic-ui/dock": {
+      "level": 3,
+      "behaviors": [
+        "距离放大、离开归位、键盘选择、375 px 触屏及减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Dock magnifies nearest tools and preserves keyboard and touch actions"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/magic-card": {
+      "level": 2,
+      "behaviors": [
+        "指针驱动真实渐变、减少动态效果的键盘替代"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Spotlight and Magic Card follow the pointer and have non-hover controls"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
     "magic-ui/marquee": {
       "level": 3,
       "behaviors": [
@@ -250,6 +294,28 @@
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },
+    "motion-primitives/morphing-dialog": {
+      "level": 3,
+      "behaviors": [
+        "几何变形、终态、Escape、焦点归还、375 px 减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Morphing Dialog visibly expands and returns focus after closing"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "motion-primitives/spotlight": {
+      "level": 2,
+      "behaviors": [
+        "两点指针坐标变化、减少动态效果、键盘切换"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Spotlight and Magic Card follow the pointer and have non-hover controls"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
     "motion-primitives/text-effect": {
       "level": 3,
       "behaviors": [
@@ -269,6 +335,28 @@
       "accessibility": true,
       "tests": [
         "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "react-bits/blur-text": {
+      "level": 3,
+      "behaviors": [
+        "入场中的计算样式变化、键盘重播、静态可读终态、375 px 减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Blur Text and Spotlight move from distinct entry frames to a static accessible state"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "react-bits/threads": {
+      "level": 3,
+      "behaviors": [
+        "像素变化、独立指针偏移、键盘暂停、减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Threads animates actual pixels and responds to pointer without moving visible content"
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },

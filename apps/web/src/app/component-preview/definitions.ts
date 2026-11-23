@@ -1,5 +1,6 @@
 import { initialPreviewQuality, previewQuality, type PreviewQuality } from "./quality";
 import { adaptedIntegrations } from "./adapted-integrations";
+import { publicReferences, registryRecreations, type Recreation } from "./public-reference";
 import type { Component } from "@ui-lab/component-registry";
 
 export type PreviewDefinition = PreviewQuality & {
@@ -67,19 +68,51 @@ const recreatedControls: Record<string, { url: string; observed: string[]; imple
   },
 };
 
-export function previewDefinition(component: Component): PreviewDefinition {
-  const definition = sourceDefinition(component);
-  return { ...definition, ...previewQuality(component.id, definition.sourceKind !== "UNAVAILABLE") };
-}
-
-function sourceDefinition(component: Component): Omit<PreviewDefinition, keyof PreviewQuality> {
-  const base = {
-    previewId: `preview:${component.id}`, componentId: component.id,
-    referenceDemoUrl: component.demoUrl, referenceDocumentationUrl: component.documentationUrl,
+function definitionBase(id: string, documentationUrl: string, demoUrl: string | null) {
+  return {
+    previewId: `preview:${id}`, componentId: id,
+    referenceDemoUrl: demoUrl, referenceDocumentationUrl: documentationUrl,
     implementationSkillName: null, implementationSkillPath: null, implementationFiles: [],
     observedStates: [], reproducedBehaviors: [], knownDifferences: [],
     validationStatus: "PENDING" as const, lastVerifiedAt: null,
   };
+}
+
+function recreated(id: string, documentationUrl: string, item: Recreation): PreviewDefinition {
+  const quality = previewQuality(id, true);
+  return {
+    ...definitionBase(id, documentationUrl, item.url), ...quality, sourceKind: "UI_LAB_RECREATED",
+    implementationSkillName: "frontend-recreation", implementationSkillPath: "~/.codex/skills/frontend-recreation/SKILL.md",
+    implementationFiles: [
+      `apps/web/src/app/component-preview/implementations/${item.file}.tsx`,
+      "apps/web/src/app/component-preview/implementations/curated-motion.module.css",
+    ],
+    observedStates: item.observed, reproducedBehaviors: item.behaviors, knownDifferences: item.differences,
+    validationStatus: quality.qualityLevel >= 2 ? "VERIFIED" : "PENDING", lastVerifiedAt: quality.lastQualityAudit,
+  };
+}
+
+export function publicPreviewDefinition(id: string) {
+  const reference = publicReferences.get(id);
+  return reference && recreated(id, reference.url, reference);
+}
+
+export function previewDefinition(component: Component): PreviewDefinition {
+  const item = registryRecreations[component.id];
+  if (item && component.license.evidence.length && component.sourceAccess === "metadata-only"
+    && (component.id === "motion-primitives/morphing-dialog" || component.demoUrl === item.url)) {
+    return recreated(component.id, component.documentationUrl, item);
+  }
+  const definition = sourceDefinition(component);
+  const quality = previewQuality(component.id, definition.sourceKind !== "UNAVAILABLE");
+  return {
+    ...definition, ...quality, validationStatus: quality.qualityLevel >= 2 ? "VERIFIED" : "PENDING",
+    lastVerifiedAt: quality.lastQualityAudit,
+  };
+}
+
+function sourceDefinition(component: Component): Omit<PreviewDefinition, keyof PreviewQuality> {
+  const base = definitionBase(component.id, component.documentationUrl, component.demoUrl);
   const integration = upstreamIntegrations.get(component.id);
   if (integration && component.sourceAccess === "allowed" && component.sourceCommit === integration.commit
     && component.license.id === "MIT" && component.license.status === "OPEN_SOURCE" && component.licenseStatus === "OPEN_SOURCE"

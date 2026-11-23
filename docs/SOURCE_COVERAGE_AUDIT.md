@@ -71,3 +71,31 @@ pnpm --filter @ui-lab/component-registry discover --source=cult-ui
 ## 扩充后的覆盖入口
 
 在 `/libraries` 查看登记、源码、预览和质量。官方分母逐项以固定目录证据为准。每个库的详情提供登记清单、未登记及待预览入口、排除证据和独立复扫。复扫固定已登记提交，返回当前比较结果。更新持久 Registry 需单独运行增量采集。
+
+## P2-5.2.5 目录和授权复扫
+
+下表是固定版本的目录范围。站内预览、质量和收录状态由 [组件审计 API](http://127.0.0.1:3000/api/component-curation) 与组件库页面动态提供。
+
+| 来源 | 范围和许可 |
+| --- | --- |
+| shadcn/ui、Radix UI、Base UI | 固定目录的 MIT，保留组件级依赖与源码审阅结果。普通输入、选项和导航归入基础参考。 |
+| React Bits | 固定公开导航 219 项，皆能对应 Demo 与实现路径。逐项补录公开安装清单中的 npm 及 Registry 依赖声明。MIT + Commons Clause，站内保持源码仅元数据。Blur Text 和 Threads 演示采用独立作品。 [固定目录和依赖声明](https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/public/r/registry.json) [固定许可](https://github.com/DavidHDev/react-bits/tree/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9) |
+| Animate UI | 固定目录 85 个入口，84 个公开组件身份已核验，已登记条目采用 Commons Clause。普通交互封装留在索引。 [官方仓库](https://github.com/imskyleen/animate-ui/tree/9873c628afdcdb030e74dc2930774a2aa473bd39) |
+| Magic UI | 固定公开目录 75 项通过核验，公开组件适用 MIT。付费区块和模板使用独立 Pro 授权。Dock 保留固定哈希与 MIT 告示。 [公开组件](https://magicui.design/docs/components/dock) [Pro](https://pro.magicui.design/docs/installation) |
+| Motion Primitives | 固定目录 33 项通过核验，MIT。Morphing Dialog 的上游依赖仍受读取门槛约束。 [固定仓库](https://github.com/ibelick/motion-primitives/tree/120f64f6ca60348e251f929e9c81f11ccbe45eda) |
+| Cult UI | 固定目录 134 个入口，129 项通过核验，5 个品牌外观和素材入口继续待授权复核。官网当前标注更多公开组件，变化尚未进入固定快照。 [公开目录](https://www.cult-ui.com/docs/components) |
+| Aceternity UI | 官方目录分别列出免费组件、Pro 组件和区块。3D Card Effect 与 Spotlight 作为可验证的公开演示引用接入。条款限制素材和源码再分发。Wobble Card、Background Beams、Infinite Moving Cards 和导航效果留作研究，付费区块排除。 [官方目录](https://ui.aceternity.com/ai-recommendations) [许可](https://ui.aceternity.com/licence) |
+
+本次使用固定提交树重新运行 React Bits、Animate UI、Magic UI、Motion Primitives 与 Cult UI 的扫描。已有条目的核验状态与许可摘要一致。仓库口径按固定版本计算。官网新增条目需要按新版本重新核验。
+
+| 候选 | 审查决定 |
+| --- | --- |
+| Hover.dev | 公开页有导航、3D、卡片等类别。免费与商业区样本的分发授权待细查，保留外部研究。 [官方目录](https://www.hover.dev/components) |
+| Animata | 官方公开动效目录，仓库候选许可 MIT。留待组件级选择，优先有别于已收录库的动画。 [官网](https://animata.design/) |
+| Eldora UI | 动画与区块目录，部分展示模式和 Magic UI 接近，包级授权及唯一实现待确认。 [官网](https://www.eldoraui.site/) |
+| Origin UI | 官网现转至 coss ui，采用 Base UI。原 Origin 路径和当前产品需要分别核对许可，现阶段保留为参考。 [官网](https://originui.com/) |
+| Kibo UI | Color Picker、Dropzone、Gantt 和 Kanban 具备独立输入或工作流价值，留作高级组件候选。 [官网](https://www.kibo-ui.com/) |
+| React Aria | 仓库 Apache-2.0，交互语义和无障碍优先。表格、日期与复杂选择值得单测。 [官网](https://react-aria.adobe.com/) |
+| Mantine | 仓库 MIT，通用组件多，复杂输入和组合模式可作参考。 [官网](https://mantine.dev/) |
+| HeroUI | 免费与 Pro 分离，仓库许可 Apache-2.0，组件级授权与成熟场景待核验。 [官网](https://heroui.com/) |
+| Park UI | 仓库 MIT，当前官网主推 Ark UI、Panda CSS，对照基础设计系统。 [官网](https://park-ui.com/) |

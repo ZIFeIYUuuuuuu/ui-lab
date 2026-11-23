@@ -24,6 +24,12 @@ import { libraryExamples } from "./library-examples";
 import { RecreatedBreadcrumb, RecreatedCheckbox } from "./recreated-controls";
 import { ecosystemExamples } from "./ecosystem-examples";
 import { additionalExamples } from "./additional-effects";
+import { DockExample } from "./dock";
+import { MorphingDialogExample } from "./morphing-dialog";
+import { BlurTextExample } from "./blur-text";
+import { ThreadsExample } from "./threads";
+import { TiltCardExample } from "./tilt-card";
+import { SpotlightEntryExample } from "./spotlight-entry";
 import styles from "../frame.module.css";
 
 type Props = { pointerMotion: boolean; motionEnabled: boolean; animationActive: boolean; inline: boolean };
@@ -120,6 +126,12 @@ function TextExample({ animationActive }: Props) {
 }
 
 export const showcases: Partial<Record<string, ComponentType<Props>>> = {
+  "magic-ui/dock": DockExample,
+  "motion-primitives/morphing-dialog": MorphingDialogExample,
+  "react-bits/blur-text": BlurTextExample,
+  "react-bits/threads": ThreadsExample,
+  "aceternity-ui/3d-card-effect": TiltCardExample,
+  "aceternity-ui/spotlight": SpotlightEntryExample,
   ...baseExamples, ...additionalExamples, ...libraryExamples, ...ecosystemExamples,
   "shadcn-ui/checkbox": RecreatedCheckbox, "shadcn-ui/breadcrumb": RecreatedBreadcrumb,
   "base-ui/button": BaseButtonExample, "base-ui/dialog": BaseDialogExample, "base-ui/tooltip": BaseTooltipExample,

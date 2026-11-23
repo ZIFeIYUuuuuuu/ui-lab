@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { componentRelationships, getComponent, getComponentLicenseReview } from "@ui-lab/component-registry";
 import { Badge } from "@ui-lab/ui/badge";
 import { PageHeading } from "@/components/workspace/page-content";
-import { explorerComponent } from "../catalog";
+import { aceternityTerms } from "../../component-preview/public-reference";
+import { explorerComponent, publicReferenceEntries } from "../catalog";
 import { parseComponentId, queryString, readQuery } from "../model";
 import { Preview } from "../preview";
 
@@ -12,7 +13,8 @@ export default async function ExplorerDetail({ params, searchParams }: {
   searchParams: Promise<{ return?: string | string[] }>;
 }) {
   const id = parseComponentId((await params).componentId);
-  const entry = id && explorerComponent(id);
+  const publicReference = id ? publicReferenceEntries().find((record) => record.id === id) : undefined;
+  const entry = id && (explorerComponent(id) ?? publicReference);
   if (!entry) notFound();
   const related = componentRelationships(entry.id);
   const rights = getComponentLicenseReview(entry.id);
@@ -35,7 +37,8 @@ export default async function ExplorerDetail({ params, searchParams }: {
       {entry.restriction && <p className="text-sm text-muted-foreground">{entry.restriction}</p>}
       <div className="flex flex-wrap items-center gap-4 text-sm">
         <Preview entry={entry} />
-        <Link className="underline" href={`/libraries/${entry.libraryId}`}>{entry.library}</Link>
+        {publicReference ? <a className="underline" href={aceternityTerms}>上游授权说明</a>
+          : <Link className="underline" href={`/libraries/${entry.libraryId}`}>{entry.library}</Link>}
         <a className="underline" href={entry.docs}>官方文档</a>
         {!!related?.relatedComponents.length && <Link className="underline" href={`/components?type=${encodeURIComponent(related.componentType)}`}>查看同类实现</Link>}
       </div>

@@ -1,0 +1,137 @@
+.dockStage, .morphStage, .blurStage, .threadsStage, .tiltStage, .spotlightEntry {
+  display: grid;
+  place-items: center;
+  inline-size: min(100%, 420px);
+  min-block-size: 10rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.dockStage { background: #252331; color: #ebe8f6; text-align: center; }
+.dockStage .dock { margin: .7rem auto 0; gap: 4px; border-color: #5d586d; }
+.dockStage .dockIcon { padding: 0 !important; }
+.dockIcon > div { inline-size: 100%; block-size: 100%; }
+.dockIcon button, .morphDialog button, .tiltCard button {
+  border: 1px solid #a09aad88;
+  border-radius: .7rem;
+  background: #29273b;
+  color: #f5f2ff;
+  padding: .3rem .65rem;
+}
+.dockIcon button {
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.dockIcon button[aria-pressed="true"] { background: #d8c9ff; color: #251744; }
+.dockIcon button:focus-visible, .morphCard:focus-visible, .morphDialog button:focus-visible, .tiltCard button:focus-visible {
+  outline: 2px solid #f0cf91;
+  outline-offset: 2px;
+}
+
+.morphStage { background: #172d31; }
+.morphCard, .morphDialog {
+  padding: .65rem;
+  border: 1px solid #49767b;
+  border-radius: .85rem;
+  color: #edfff5;
+  background: #183b3d;
+}
+.morphCard {
+  display: grid;
+  inline-size: min(100%, 12rem);
+  gap: .3rem;
+  text-align: start;
+  cursor: pointer;
+}
+.morphCard > span:last-child { font-size: .75rem; }
+.morphArt {
+  display: block;
+  block-size: 3rem;
+  border-radius: .55rem;
+  background: repeating-radial-gradient(ellipse at 15% 105%, #ddf8ac 0 2px, #237575 4px 10px, #123c47 13px 18px);
+}
+.morphDialog {
+  inline-size: min(calc(100vw - 1.75rem), 25rem);
+  max-block-size: calc(100% - 1.5rem);
+  margin: auto;
+  inset: 0;
+  transform-origin: top left;
+}
+.morphDialog::backdrop { background: rgb(4 13 18 / 76%); }
+.morphContent { display: grid; gap: .55rem; }
+.morphContent h2 { font-size: 1.25rem; font-weight: 650; }
+.morphContent p { font-size: .875rem; }
+.morphContent button { justify-self: start; }
+.morphDialog .morphArt { block-size: 4rem; }
+
+.blurStage { align-content: center; gap: .65rem; background: #322331; color: #ffe5d8; }
+.blurStage p { font-size: .8rem; color: #edc1ab; }
+.blurStage h2 { text-align: center; font-size: clamp(1.4rem, 7vw, 2.4rem); font-weight: 650; }
+.blurStage h2 span { display: inline-block; }
+.blurStage[data-playing="true"] h2 span {
+  animation: word-focus 460ms ease-out both;
+  animation-delay: calc(var(--word) * 100ms);
+}
+@keyframes word-focus {
+  from { filter: blur(7px); opacity: .14; transform: translateY(6px); }
+  to { filter: blur(0); opacity: 1; transform: none; }
+}
+.threadsStage { isolation: isolate; position: relative; color: #f0ffe3; background: #172a26; }
+.threadsStage svg {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  transform: translateY(var(--current, 0px));
+  stroke: #84bf9f;
+  stroke-width: 1.4;
+  fill: none;
+  pointer-events: none;
+}
+.threadsStage svg > g { animation: current 4s ease-in-out infinite alternate paused; }
+.threadsStage[data-playing="true"] svg > g { animation-play-state: running; }
+.threadsStage h2 { padding: .35rem .75rem; border-radius: .4rem; background: #172a26; font-size: 1.4rem; }
+@keyframes current { to { transform: translateY(16px) scaleX(1.1); } }
+
+.tiltStage { perspective: 600px; overflow: visible; background: #232336; }
+.tiltCard {
+  transform: rotateX(var(--pitch, 0deg)) rotateY(var(--yaw, 0deg));
+  transform-style: preserve-3d;
+  transition: transform 140ms ease-out;
+  display: grid;
+  gap: .4rem;
+  inline-size: min(100%, 13rem);
+  padding: .75rem;
+  border: 1px solid #b0a7ed;
+  border-radius: .85rem;
+  background: #383353;
+  color: #fef4dc;
+}
+.tiltGraphic {
+  min-block-size: 3.4rem;
+  border-radius: .5rem;
+  background: radial-gradient(ellipse at center, #a69cea 0 12%, #352f5b 14% 22%, #efc896 25% 28%, #41345f 30% 49%, #c3b9fa 51% 53%, #2a2746 55%);
+  transform: translateZ(1rem);
+}
+.tiltCard[data-layers="true"] .tiltGraphic { outline: 2px dashed #f4d487; outline-offset: 2px; }
+.tiltCard button { justify-self: start; font-size: .8rem; }
+.spotlightEntry { isolation: isolate; position: relative; text-align: center; background: #18131f; color: #f5e2ba; }
+.spotlightEntry h2 { font-size: 1.75rem; font-weight: 650; }
+.spotlightEntry p { letter-spacing: .18em; font-size: .75rem; }
+.lightCone {
+  position: absolute;
+  z-index: -1;
+  inset: -30%;
+  background: radial-gradient(ellipse 18% 58% at 45% 45%, #e8b07475, transparent 95%);
+  transform: rotate(36deg);
+}
+.spotlightEntry[data-playing="true"] .lightCone { animation: arrive 940ms ease-out both; }
+@keyframes arrive { from { opacity: 0; transform: translate(-22%, -14%) rotate(57deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .blurStage[data-playing="true"] h2 span, .threadsStage svg > g,
+  .spotlightEntry[data-playing="true"] .lightCone { animation: none; }
+  .tiltCard { transition: none; }
+}

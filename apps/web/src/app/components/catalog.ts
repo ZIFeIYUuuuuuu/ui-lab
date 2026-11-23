@@ -3,8 +3,9 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
 import { motionLabels, motionPolicy } from "../component-preview/motion-policy";
-import { previewDefinition } from "../component-preview/definitions";
-import { curate } from "./curation";
+import { previewDefinition, publicPreviewDefinition } from "../component-preview/definitions";
+import { aceternityTerms, publicReferences } from "../component-preview/public-reference";
+import { curate, curatePublicReference } from "./curation";
 import { curationLabels } from "./curation-types";
 import { licenseLabels } from "../libraries/catalog";
 import type { Entry, ExplorerQuery, FacetOptions, GallerySummary, Result } from "./model";
@@ -53,10 +54,25 @@ export function curatedEntries() {
   return listComponents().map(present);
 }
 
-export function gallerySummary(entries: Entry[]): GallerySummary {
+export function publicReferenceEntries(): Entry[] {
+  return Array.from(publicReferences, ([id, reference]) => {
+    const preview = publicPreviewDefinition(id)!;
+    const curation = curatePublicReference(id, preview, aceternityTerms);
+    return {
+      id, name: reference.name, description: curation.curationReason, library: "Aceternity UI", libraryId: "aceternity-ui",
+      componentType: curation.category === "cards" ? "card" : "decoration",
+      group: curation.category!, category: curation.category === "cards" ? "card" : "decoration",
+      capabilities: [], visual: [], interaction: [], framework: "React", styling: ["CSS Modules"], dependencies: [], props: null,
+      license: "Aceternity License", licenseStatus: "参考演示 · 独立实现", libraryLicenseStatus: "上游源码仅元数据",
+      sourceAccess: "metadata-only", docs: reference.url, preview, curation,
+    };
+  });
+}
+
+export function gallerySummary(entries: Entry[], registryTotal: number): GallerySummary {
   const featured = entries.filter(({ curation }) => curation.curationStatus === "FEATURED_SHOWCASE");
   return {
-    total: entries.length, available: entries.filter(({ preview }) => preview.qualityLevel > 0).length,
+    total: registryTotal, available: entries.filter(({ preview }) => preview.qualityLevel > 0).length,
     featured: featured.length, sources: libraries.size,
     motion: featured.filter(({ id }) => ["AUTO", "ONCE", "HOVER"].includes(motionPolicy(id))).length,
     interactions: featured.filter(({ id, curation }) => motionPolicy(id) === "INTERACTIVE" || curation.interactionInnovation >= 20).length,
