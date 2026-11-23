@@ -2,17 +2,16 @@ import { getComponent, listLibraries, searchComponents, type Component } from "@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
+import { previewDefinition } from "../component-preview/definitions";
 import { licenseLabels } from "../libraries/catalog";
 import type { Entry, ExplorerQuery, FacetOptions, Result } from "./model";
 
 const libraries = new Map(listLibraries().map((library) => [library.id, library]));
-const adapted = new Set(["shadcn-ui/card", "shadcn-ui/button"]);
 const pageSize = 9;
 let searchEngine: ReturnType<typeof KnowledgeSearch.loadKnowledgeSearch> | undefined;
 
 function present(component: Component): Entry {
   const library = libraries.get(component.libraryId)!;
-  const readable = component.sourceAccess === "allowed";
   return {
     id: component.id, name: component.name, description: component.description, library: library.name, libraryId: library.id,
     category: component.category, capabilities: component.capabilities, visual: component.visualTags,
@@ -21,7 +20,7 @@ function present(component: Component): Entry {
     license: component.license.id, licenseStatus: licenseLabels[component.licenseStatus],
     libraryLicenseStatus: licenseLabels[library.license.status], sourceAccess: component.sourceAccess,
     restriction: component.sourceAccessReason, docs: component.documentationUrl,
-    demo: readable ? component.demoUrl : null, adapted: readable && adapted.has(component.id),
+    preview: previewDefinition(component),
   };
 }
 

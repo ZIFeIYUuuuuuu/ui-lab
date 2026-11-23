@@ -11,6 +11,10 @@ import { sections } from "./sections";
 
 export function WorkspaceShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
+  return pathname.startsWith("/component-preview/frame/") ? children : <WorkspaceChrome pathname={pathname}>{children}</WorkspaceChrome>;
+}
+
+function WorkspaceChrome({ children, pathname }: { children: ReactNode; pathname: string }) {
   const { state } = useAgent();
   const agentLabel = connectionLabels[state.status];
   const current = sections.find((section) => {

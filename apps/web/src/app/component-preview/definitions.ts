@@ -1,0 +1,76 @@
+import type { Component } from "@ui-lab/component-registry";
+
+export type PreviewDefinition = {
+  previewId: string;
+  componentId: string;
+  sourceKind: "UPSTREAM_SOURCE" | "UI_LAB_RECREATED" | "UNAVAILABLE";
+  referenceDemoUrl: string | null;
+  referenceDocumentationUrl: string;
+  implementationSkillName: string | null;
+  implementationSkillPath: string | null;
+  implementationFiles: string[];
+  observedStates: string[];
+  reproducedBehaviors: string[];
+  knownDifferences: string[];
+  validationStatus: "VERIFIED" | "PENDING";
+  lastVerifiedAt: string | null;
+  upstream?: { commit: string; license: string; files: { path: string; sha256: string; url: string }[]; notices: string[] };
+};
+
+export const sourceLabels = {
+  UPSTREAM_SOURCE: "官方源码预览",
+  UI_LAB_RECREATED: "UI Lab 独立复刻",
+  UNAVAILABLE: "站内预览不可用",
+} as const;
+
+const shadcnCommit = "f50887ae68d0fdcbfbe86b57be08af94a4c88a68";
+const upstreamIntegrations = new Map([
+  ["shadcn-ui/card", { commit: shadcnCommit, file: "shadcn-card",
+    sha256: "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0", notice: "shadcn", states: ["Default"] }],
+  ["shadcn-ui/button", { commit: shadcnCommit, file: "shadcn-button",
+    sha256: "76c6abdf94fae4085fd6c50c97c7a99ec21240af187c63ea4b2e71551d33495f", notice: "shadcn", states: ["Default", "Hover", "Focus", "Active", "Disabled"] }],
+  ["magic-ui/magic-card", { commit: "b0b2e4974b1b68cd5278277c6837a27736e20c3a", file: "magic-card",
+    sha256: "b6ed8ac1dda703f9d7b1b89bbca0162d5ae17c8144c947d663cdac35c29b47a2", notice: "magic-ui", states: ["Default", "Hover", "Pointer move"] }],
+]);
+
+export function previewDefinition(component: Component): PreviewDefinition {
+  const base = {
+    previewId: `preview:${component.id}`, componentId: component.id,
+    referenceDemoUrl: component.demoUrl, referenceDocumentationUrl: component.documentationUrl,
+    implementationSkillName: null, implementationSkillPath: null, implementationFiles: [],
+    observedStates: [], reproducedBehaviors: [], knownDifferences: [],
+    validationStatus: "PENDING" as const, lastVerifiedAt: null,
+  };
+  const integration = upstreamIntegrations.get(component.id);
+  if (integration && component.sourceAccess === "allowed" && component.sourceCommit === integration.commit
+    && component.license.id === "MIT" && component.license.status === "OPEN_SOURCE" && component.licenseStatus === "OPEN_SOURCE"
+    && component.sourceFiles.length === 1 && component.sourceFiles[0].sha256 === integration.sha256) {
+    return { ...base, sourceKind: "UPSTREAM_SOURCE",
+      implementationFiles: [`apps/web/src/app/component-preview/upstream/${integration.file}.tsx`,
+        `apps/web/src/app/component-preview/upstream/${integration.notice}.LICENSE.txt`],
+      validationStatus: "VERIFIED", lastVerifiedAt: "2026-11-23",
+      observedStates: integration.states,
+      knownDifferences: ["演示内容和主题取自 UI Lab。辅助类名工具和兼容依赖接入本地技术栈。"],
+      upstream: { commit: integration.commit, license: component.license.id, files: component.sourceFiles,
+        notices: component.license.evidence.filter(({ kind }) => kind === "license-file").map(({ url }) => url) },
+    };
+  }
+  if (component.id === "shadcn-ui/dialog" && component.demoUrl === "https://ui.shadcn.com/docs/components/radix/dialog") {
+    return { ...base, sourceKind: "UI_LAB_RECREATED",
+      implementationSkillName: "frontend-recreation", implementationSkillPath: "~/.codex/skills/frontend-recreation/SKILL.md",
+      implementationFiles: ["apps/web/src/app/component-preview/implementations/dialog.tsx", "apps/web/src/app/component-preview/implementations/dialog.module.css"],
+      observedStates: ["Default", "Hover", "Focus", "Open", "Editing", "Escape", "Close", "Repeat", "Narrow viewport"],
+      reproducedBehaviors: ["居中模态面板、背景模糊及短促淡入缩放", "输入框初始聚焦、键盘循环、关闭后归还焦点", "可编辑表单与本地保存反馈"],
+      knownDifferences: ["文案、配色与字段内容由 UI Lab 提供。模态语义由浏览器原生 dialog 实现。",
+        "进入动画观测约 100 ms。退出时长和缓动为 UI Lab 的设计选择。其余官方演示变体未纳入。",
+        "公开对照使用 Chromium 桌面及窄屏触摸模拟。真机与其他浏览器暂待验证。"],
+      validationStatus: "VERIFIED", lastVerifiedAt: "2026-11-23",
+    };
+  }
+  return { ...base, sourceKind: "UNAVAILABLE", knownDifferences: [
+    component.sourceAccess === "allowed"
+      ? integration ? "Registry 的固定版本、哈希或授权证据已变化，需要重新审核及导入。" : "已找到可读上游源码，尚未完成组件和依赖的本地预览接入。"
+      : component.sourceAccessReason ?? "Registry 当前仅授权元数据。需要核对公开演示。",
+    component.demoUrl ? "Registry 已记录公开演示。站内验收和输入状态证据待补充。" : "Registry 未记录独立官方 Demo。可从官方文档补充交互证据。",
+  ] };
+}

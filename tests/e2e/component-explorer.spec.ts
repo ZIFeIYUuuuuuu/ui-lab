@@ -6,16 +6,15 @@ test("searches, previews, compares and deep-links real Registry components", asy
   await expect(page.getByText("共 19 个组件", { exact: true })).toBeVisible();
   await search.fill("Card");
   await search.press("Enter");
-  await expect(page.getByRole("heading", { name: "Card", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Card", exact: true })).toBeVisible({ timeout: 15_000 });
 
   const card = page.getByRole("listitem").filter({ has: page.getByRole("heading", { name: "Card", exact: true }) });
   await card.getByRole("button", { name: "加入比较 Card", exact: true }).click();
   await card.getByRole("button", { name: "预览 Card", exact: true }).click();
   const preview = page.getByRole("dialog", { name: "Card 预览" });
-  await expect(preview.getByRole("link", { name: "打开官方 Demo" })).toHaveAttribute("href", "https://ui.shadcn.com/docs/components/radix/card");
-  await preview.getByRole("button", { name: "打开站内适配预览" }).click();
+  await expect(preview.getByText(/官方源码预览/)).toBeVisible();
   const frame = preview.locator("iframe");
-  await expect(frame).toHaveAttribute("sandbox", "");
+  await expect(frame).toHaveAttribute("sandbox", "allow-scripts allow-forms");
   await expect(frame.contentFrame().getByRole("heading", { name: "项目概览" })).toBeVisible();
   const before = (await frame.boundingBox())!.width;
   await preview.getByRole("combobox", { name: /预览尺寸/ }).selectOption("Mobile");

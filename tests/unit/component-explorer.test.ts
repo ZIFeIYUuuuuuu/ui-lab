@@ -42,9 +42,9 @@ describe("Component Explorer", () => {
     expect(parseComponentId(["shadcn-ui", "card"])).toBe("shadcn-ui/card");
     expect(parseComponentId(["..", "card"])).toBeUndefined();
     expect(explorerComponent("fake/card")).toBeUndefined();
-    expect(explorerComponent("shadcn-ui/dialog")).toMatchObject({ sourceAccess: "metadata-only", adapted: false, demo: null });
+    expect(explorerComponent("shadcn-ui/dialog")).toMatchObject({ sourceAccess: "metadata-only", preview: { sourceKind: "UI_LAB_RECREATED", implementationSkillName: "frontend-recreation" } });
     const spotlight = explorerComponent("motion-primitives/spotlight");
-    expect(spotlight).toMatchObject({ category: "decoration", demo: null, adapted: false });
+    expect(spotlight).toMatchObject({ category: "decoration", preview: { sourceKind: "UNAVAILABLE", referenceDemoUrl: null } });
     expect(spotlight?.dependencies).toContain("motion");
     expect(spotlight).not.toHaveProperty("sourceFiles");
   });

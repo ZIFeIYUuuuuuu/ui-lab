@@ -66,6 +66,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@radix-ui/react-slot':
+        specifier: 1.3.0
+        version: 1.3.0(@types/react@19.2.17)(react@19.2.7)
       '@ui-lab/component-registry':
         specifier: workspace:*
         version: link:../../packages/component-registry
@@ -78,6 +81,9 @@ importers:
       '@ui-lab/ui':
         specifier: workspace:*
         version: link:../../packages/ui
+      class-variance-authority:
+        specifier: 0.7.1
+        version: 0.7.1
       lucide-react:
         specifier: 0.525.0
         version: 0.525.0(react@19.2.7)

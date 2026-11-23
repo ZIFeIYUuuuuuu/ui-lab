@@ -7,6 +7,7 @@ import { Badge } from "@ui-lab/ui/badge";
 import { Button } from "@ui-lab/ui/button";
 import { Input } from "@ui-lab/ui/input";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@ui-lab/ui/dialog";
+import { sourceLabels } from "../component-preview/definitions";
 import { Comparison } from "./comparison";
 import { Preview } from "./preview";
 import { componentPath, facets, queryString, type Entry, type ExplorerQuery, type Facet, type FacetOptions, type Result } from "./model";
@@ -149,7 +150,7 @@ export function Explorer({ initial, options }: { initial: ExplorerQuery; options
                   {[...new Set([entry.framework, ...entry.styling, ...entry.capabilities, ...entry.visual, ...entry.interaction])].map((tag) =>
                     <Badge key={tag} variant="secondary">{tag}</Badge>)}
                 </div>
-                <p className="text-xs text-muted-foreground">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"} · {entry.adapted ? "可站内预览" : entry.demo ? "有官方 Demo" : "无可用 Demo"}</p>
+                <p className="text-xs text-muted-foreground">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"} · {sourceLabels[entry.preview.sourceKind]}</p>
                 <details className="text-xs text-muted-foreground">
                   <summary className="cursor-pointer">匹配依据</summary><ul className="mt-1 list-disc pl-4">{[...new Set(reasons)].map((reason) => <li key={reason}>{reason}</li>)}</ul>
                 </details>

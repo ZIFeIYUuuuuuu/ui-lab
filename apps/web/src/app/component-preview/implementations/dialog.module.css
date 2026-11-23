@@ -1,0 +1,28 @@
+.example { display:grid; justify-items:center; gap:12px; }
+.status { min-height:1.25rem; color:var(--muted-foreground); font-size:.8rem; }
+.dialog {
+  position:fixed; margin:auto; inset:0; width:min(calc(100% - 2rem), 24rem); max-height:calc(100dvh - 2rem);
+  padding:0; overflow:auto; border:1px solid var(--border); border-radius:16px;
+  background:var(--card); color:var(--foreground);
+  opacity:0; transform:scale(.985);
+  transition:opacity 100ms ease, transform 100ms ease, display 100ms allow-discrete, overlay 100ms allow-discrete;
+}
+.dialog[open] { opacity:1; transform:scale(1); }
+.dialog::backdrop { background:rgb(0 0 0 / .18); backdrop-filter:blur(3px); }
+@starting-style { .dialog[open] { opacity:0; transform:scale(.985); } }
+.form { display:grid; }
+.header { position:relative; padding:18px 48px 12px 18px; }
+.header h1 { font-size:1rem; font-weight:650; }
+.header p { font-size:.875rem; color:var(--muted-foreground); }
+.fields { display:grid; gap:12px; padding:0 18px 18px; }
+.fields label { display:grid; gap:4px; font-size:.875rem; font-weight:550; }
+.fields input { width:100%; padding:7px 10px; border-radius:8px; border:1px solid var(--border); background:var(--background); }
+.footer { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px; padding:12px 18px; background:var(--muted); border-top:1px solid var(--border); }
+.button, .close { color:var(--foreground); background:var(--background); cursor:pointer; }
+.button { font-size:.875rem; border:1px solid var(--border); border-radius:8px; padding:6px 12px; }
+.primary { background:var(--primary); color:var(--primary-foreground); }
+.close { position:absolute; right:12px; top:10px; width:28px; height:28px; border-radius:6px; font-size:18px; }
+.button:hover, .close:hover { filter:brightness(.92); }
+.button:active, .close:active { filter:brightness(.82); }
+.button:focus-visible, .close:focus-visible, .fields input:focus-visible { outline:2px solid var(--ring); outline-offset:2px; }
+@media (prefers-reduced-motion: reduce) { .dialog { transition:none; } }

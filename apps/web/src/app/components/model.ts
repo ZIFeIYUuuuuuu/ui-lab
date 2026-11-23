@@ -1,3 +1,5 @@
+import type { PreviewDefinition } from "../component-preview/definitions";
+
 export const facets = {
   category: "分类", library: "组件库", stack: "技术栈", license: "许可证",
   capability: "能力", visual: "视觉", interaction: "交互",
@@ -47,7 +49,7 @@ export type Entry = {
   framework: string; styling: string[]; dependencies: string[]; props: string[] | null;
   license: string; licenseStatus: string; libraryLicenseStatus: string;
   sourceAccess: "allowed" | "metadata-only"; restriction?: string;
-  docs: string; demo: string | null; adapted: boolean;
+  docs: string; preview: PreviewDefinition;
 };
 
 export type SearchHit = { entry: Entry; score: number; reasons: string[] };

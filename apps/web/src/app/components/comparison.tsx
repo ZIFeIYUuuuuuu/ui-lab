@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { Button } from "@ui-lab/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@ui-lab/ui/dialog";
+import { sourceLabels } from "../component-preview/definitions";
 import { componentPath, type Entry } from "./model";
 
 const values = (items: string[]) => items.length ? items.join(" · ") : "未标注";
@@ -27,8 +28,7 @@ export function Comparison({ entries, stack, pathSuffix }: { entries: Entry[]; s
     ["适配依据", (entry) => stack ? ([entry.framework, ...entry.styling].includes(stack) ? `包含 ${stack}` : `未声明 ${stack}`) : "项目技术栈尚未知"],
     ["许可证", (entry) => <>{entry.license} · {entry.licenseStatus}{entry.libraryLicenseStatus !== entry.licenseStatus && <p className="mt-1 text-xs">库级：{entry.libraryLicenseStatus}</p>}{entry.restriction && <p className="mt-1 text-xs">{entry.restriction}</p>}</>],
     ["源码", (entry) => entry.sourceAccess === "allowed" ? "可读取" : "仅元数据"],
-    ["预览", (entry) => entry.adapted ? "官方 Demo · 站内适配预览" : entry.demo
-      ? <a className="underline" href={entry.demo} target="_blank" rel="noreferrer">打开官方 Demo</a> : "预览不可用"],
+    ["预览", (entry) => sourceLabels[entry.preview.sourceKind]],
   ];
   return (
     <Dialog>
