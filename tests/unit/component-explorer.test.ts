@@ -5,12 +5,11 @@ import { componentPath, parseComponentId, queryString, readQuery } from "../../a
 const query = (value: string) => readQuery(new URLSearchParams(value));
 
 describe("Component Explorer", () => {
-  it("reads all 19 items across deterministic pages and preserves a shareable query", async () => {
+  it("reads all 19 items on one page and preserves a shareable query", async () => {
     const first = await searchExplorer(query("sort=name"));
-    const last = await searchExplorer(query("sort=name&page=3"));
-    expect([first.total, first.hits.length, last.hits.length, last.pages]).toEqual([19, 9, 1, 3]);
-    expect(first.hits[0].entry.name.localeCompare(last.hits[0].entry.name)).toBeLessThan(0);
-    expect(queryString(query("view=list&category=card&page=2&sort=name"))).toBe("category=card&sort=name&view=list&page=2");
+    expect([first.total, first.hits.length]).toEqual([19, 19]);
+    expect(first.hits[0].entry.name.localeCompare(first.hits.at(-1)!.entry.name)).toBeLessThan(0);
+    expect(queryString(query("view=list&category=card&page=2&sort=name"))).toBe("category=card&sort=name&view=list");
     const facets = exploreFacets();
     expect(facets.library).toHaveLength(6);
     expect(facets.category.map(({ value }) => value)).not.toContain("drawer");
@@ -44,7 +43,7 @@ describe("Component Explorer", () => {
     expect(explorerComponent("fake/card")).toBeUndefined();
     expect(explorerComponent("shadcn-ui/dialog")).toMatchObject({ sourceAccess: "metadata-only", preview: { sourceKind: "UI_LAB_RECREATED", implementationSkillName: "frontend-recreation" } });
     const spotlight = explorerComponent("motion-primitives/spotlight");
-    expect(spotlight).toMatchObject({ category: "decoration", preview: { sourceKind: "UNAVAILABLE", referenceDemoUrl: null } });
+    expect(spotlight).toMatchObject({ category: "decoration", preview: { sourceKind: "UI_LAB_ADAPTED", referenceDemoUrl: null } });
     expect(spotlight?.dependencies).toContain("motion");
     expect(spotlight).not.toHaveProperty("sourceFiles");
   });

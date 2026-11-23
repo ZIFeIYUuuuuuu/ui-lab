@@ -52,12 +52,8 @@ test("touch viewport and reduced motion retain the dialog behavior", async ({ br
   }
 });
 
-test("an unavailable preview has reasons and a failed local frame can be retried", async ({ page }) => {
-  await page.goto("/components/motion-primitives/spotlight");
-  await page.getByRole("button", { name: "预览状态 Spotlight" }).click();
-  const unavailable = page.getByRole("dialog", { name: "Spotlight 预览" });
-  await expect(unavailable.getByText(/尚未完成组件和依赖/)).toBeVisible();
-  await expect(unavailable.locator("iframe")).toHaveCount(0);
+test("a failed local preview in component details can be retried", async ({ page }) => {
+  await page.goto("/components/shadcn-ui/card");
   await page.route(/\/component-preview\/frame\/shadcn-ui\/card\?/, (route) => route.abort(), { times: 1 });
   await page.goto("/components/shadcn-ui/card");
   await page.getByRole("button", { name: "预览 Card", exact: true }).click();

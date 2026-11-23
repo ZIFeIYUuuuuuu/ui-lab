@@ -10,16 +10,9 @@ test("searches, previews, compares and deep-links real Registry components", asy
 
   const card = page.getByRole("listitem").filter({ has: page.getByRole("heading", { name: "Card", exact: true }) });
   await card.getByRole("button", { name: "加入比较 Card", exact: true }).click();
-  await card.getByRole("button", { name: "预览 Card", exact: true }).click();
-  const preview = page.getByRole("dialog", { name: "Card 预览" });
-  await expect(preview.getByText(/官方源码预览/)).toBeVisible();
-  const frame = preview.locator("iframe");
+  const frame = card.locator("iframe");
   await expect(frame).toHaveAttribute("sandbox", "allow-scripts allow-forms");
   await expect(frame.contentFrame().getByRole("heading", { name: "项目概览" })).toBeVisible();
-  const before = (await frame.boundingBox())!.width;
-  await preview.getByRole("combobox", { name: /预览尺寸/ }).selectOption("Mobile");
-  expect((await frame.boundingBox())!.width).toBeLessThan(before);
-  await page.keyboard.press("Escape");
 
   await search.fill("鼠标移动时有一个光效跟着走的卡片");
   await expect(page).toHaveURL(/q=%E9/);
@@ -48,9 +41,11 @@ test("opens mobile filters and retries a failed search before showing a real emp
   await page.setViewportSize({ width: 375, height: 720 });
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.route("**/api/component-explorer?*", (route) => route.fulfill({ status: 503 }), { times: 1 });
-  await page.goto("/components");
+  await page.goto("/components?q=Card");
   await expect(page.getByRole("region", { name: "组件结果" }).getByRole("alert")).toContainText("暂时无法检索组件");
   await page.getByRole("button", { name: "重试", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Card", exact: true })).toBeVisible({ timeout: 15_000 });
+  await page.getByRole("button", { name: "清除搜索" }).click();
   await expect(page.getByText("共 19 个组件")).toBeVisible();
   await page.getByRole("button", { name: "筛选组件" }).click();
   const drawer = page.getByRole("dialog", { name: "筛选组件" });

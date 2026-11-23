@@ -6,7 +6,7 @@ export const facets = {
 } as const;
 export type Facet = keyof typeof facets;
 export type Filters = Partial<Record<Facet, string>>;
-export type ExplorerQuery = Filters & { q: string; sort: "relevance" | "name" | "dependencies"; view: "grid" | "list"; page: number };
+export type ExplorerQuery = Filters & { q: string; sort: "relevance" | "name" | "dependencies"; view: "grid" | "list" };
 export type FacetOptions = Record<Facet, { value: string; label: string }[]>;
 
 export function readQuery(params: Pick<URLSearchParams, "get">): ExplorerQuery {
@@ -16,11 +16,9 @@ export function readQuery(params: Pick<URLSearchParams, "get">): ExplorerQuery {
     if (value) filters[key] = value;
   }
   const sort = params.get("sort");
-  const page = Number(params.get("page"));
   return { ...filters, q: params.get("q")?.trim().slice(0, 200) ?? "",
     sort: sort === "name" || sort === "dependencies" ? sort : "relevance",
-    view: params.get("view") === "list" ? "list" : "grid",
-    page: Number.isSafeInteger(page) && page > 0 ? Math.min(1000, page) : 1 };
+    view: params.get("view") === "list" ? "list" : "grid" };
 }
 
 export function queryString(query: ExplorerQuery) {
@@ -31,7 +29,6 @@ export function queryString(query: ExplorerQuery) {
   if (query.q) params.set("q", query.q);
   if (query.sort !== "relevance") params.set("sort", query.sort);
   if (query.view !== "grid") params.set("view", query.view);
-  if (query.page > 1) params.set("page", String(query.page));
   return params.toString();
 }
 
@@ -53,4 +50,4 @@ export type Entry = {
 };
 
 export type SearchHit = { entry: Entry; score: number; reasons: string[] };
-export type Result = { hits: SearchHit[]; total: number; page: number; pages: number; semantic: string };
+export type Result = { hits: SearchHit[]; total: number; semantic: string };

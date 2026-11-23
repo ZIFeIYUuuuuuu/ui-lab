@@ -8,7 +8,7 @@ test("evaluates all 19 Registry entries and preserves restricted source metadata
   const previews = searchComponents().map(previewDefinition);
   expect(previews).toHaveLength(19);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UPSTREAM_SOURCE")).toHaveLength(3);
-  expect(previews.filter(({ sourceKind }) => sourceKind === "UNAVAILABLE")).toHaveLength(15);
+  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(15);
   const dialog = previews.find(({ componentId }) => componentId === "shadcn-ui/dialog");
   expect(dialog).toMatchObject({ sourceKind: "UI_LAB_RECREATED", implementationSkillName: "frontend-recreation" });
   expect(dialog?.upstream).toBeUndefined();
@@ -35,5 +35,22 @@ test("vendored source differs only by declared import adapters and retains origi
       .replace('import * as Slot from "@radix-ui/react-slot"', 'import { Slot } from "radix-ui"');
     expect(createHash("sha256").update(original).digest("hex")).toBe(definition.upstream?.files[0].sha256);
     expect(await readFile(new URL(notice, root), "utf8")).toMatch(/MIT License[\s\S]*Copyright/u);
+  }
+});
+
+test("verifies every newly vendored source and blocks unauthorized adapted previews", async () => {
+  const base = new URL("../../", import.meta.url);
+  const entries = searchComponents().filter((entry) => previewDefinition(entry).sourceKind === "UI_LAB_ADAPTED");
+  for (const entry of entries) {
+    const definition = previewDefinition(entry);
+    expect(previewDefinition({ ...entry, sourceAccess: "metadata-only" }).sourceKind).toBe("UNAVAILABLE");
+    const [source, notice] = definition.implementationFiles;
+    expect(await readFile(new URL(notice, base), "utf8")).toMatch(/MIT License[\s\S]*Copyright/u);
+    if (!source.includes("/upstream/")) continue;
+    const vendored = await readFile(new URL(source, base), "utf8");
+    const original = vendored.split("\n").slice(2).join("\n")
+      .replace(/from (["'])\.\/classes\1/u, (_, quote: string) => `from ${quote}${entry.libraryId === "shadcn-ui" ? "cn" : "@/lib/utils"}${quote}`)
+      .replaceAll("keyof React.JSX.IntrinsicElements", entry.id === "motion-primitives/animated-group" ? "keyof JSX.IntrinsicElements" : "keyof React.JSX.IntrinsicElements");
+    expect(createHash("sha256").update(original).digest("hex")).toBe(entry.sourceFiles[0].sha256);
   }
 });

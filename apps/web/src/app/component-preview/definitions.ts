@@ -1,9 +1,10 @@
+import { adaptedIntegrations } from "./adapted-integrations";
 import type { Component } from "@ui-lab/component-registry";
 
 export type PreviewDefinition = {
   previewId: string;
   componentId: string;
-  sourceKind: "UPSTREAM_SOURCE" | "UI_LAB_RECREATED" | "UNAVAILABLE";
+  sourceKind: "UPSTREAM_SOURCE" | "UI_LAB_ADAPTED" | "UI_LAB_ORIGINAL" | "UI_LAB_RECREATED" | "UNAVAILABLE";
   referenceDemoUrl: string | null;
   referenceDocumentationUrl: string;
   implementationSkillName: string | null;
@@ -19,9 +20,19 @@ export type PreviewDefinition = {
 
 export const sourceLabels = {
   UPSTREAM_SOURCE: "官方源码预览",
+  UI_LAB_ADAPTED: "上游源码适配",
+  UI_LAB_ORIGINAL: "UI Lab 原创",
   UI_LAB_RECREATED: "UI Lab 独立复刻",
   UNAVAILABLE: "站内预览不可用",
 } as const;
+
+export const drawerPreview = {
+  previewId: "preview:ui-lab/drawer", componentId: "ui-lab/drawer", sourceKind: "UI_LAB_ORIGINAL",
+  referenceDemoUrl: null, referenceDocumentationUrl: "", implementationSkillName: null, implementationSkillPath: null,
+  implementationFiles: ["apps/web/src/app/component-preview/implementations/drawer.tsx"],
+  observedStates: ["Open", "Close", "Escape"], reproducedBehaviors: ["底部进入、原生模态、开关和关闭"],
+  knownDifferences: ["UI Lab 原创示例，单独展示。"], validationStatus: "VERIFIED", lastVerifiedAt: null,
+} satisfies PreviewDefinition;
 
 const shadcnCommit = "f50887ae68d0fdcbfbe86b57be08af94a4c88a68";
 const upstreamIntegrations = new Map([
@@ -52,6 +63,17 @@ export function previewDefinition(component: Component): PreviewDefinition {
       observedStates: integration.states,
       knownDifferences: ["演示内容和主题取自 UI Lab。辅助类名工具和兼容依赖接入本地技术栈。"],
       upstream: { commit: integration.commit, license: component.license.id, files: component.sourceFiles,
+        notices: component.license.evidence.filter(({ kind }) => kind === "license-file").map(({ url }) => url) },
+    };
+  }
+  const adapted = adaptedIntegrations[component.id as keyof typeof adaptedIntegrations];
+  if (adapted && component.sourceAccess === "allowed" && component.sourceCommit === adapted.commit
+    && component.license.id === "MIT" && component.license.status === "OPEN_SOURCE" && component.licenseStatus === "OPEN_SOURCE"
+    && component.sourceFiles.length === adapted.hashes.length
+    && component.sourceFiles.every(({ sha256 }, index) => sha256 === adapted.hashes[index])) {
+    return { ...base, sourceKind: "UI_LAB_ADAPTED", implementationFiles: [...adapted.implementationFiles],
+      knownDifferences: [adapted.difference], validationStatus: "VERIFIED",
+      upstream: { commit: adapted.commit, license: "MIT", files: component.sourceFiles,
         notices: component.license.evidence.filter(({ kind }) => kind === "license-file").map(({ url }) => url) },
     };
   }

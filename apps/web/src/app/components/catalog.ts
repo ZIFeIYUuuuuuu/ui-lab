@@ -7,7 +7,6 @@ import { licenseLabels } from "../libraries/catalog";
 import type { Entry, ExplorerQuery, FacetOptions, Result } from "./model";
 
 const libraries = new Map(listLibraries().map((library) => [library.id, library]));
-const pageSize = 9;
 let searchEngine: ReturnType<typeof KnowledgeSearch.loadKnowledgeSearch> | undefined;
 
 function present(component: Component): Entry {
@@ -99,8 +98,6 @@ export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
         || Number(b.entry.sourceAccess === "allowed") - Number(a.entry.sourceAccess === "allowed")
         || Number(b.entry.props !== null) - Number(a.entry.props !== null))
     || compareText(a.entry.id, b.entry.id));
-  const pages = Math.max(1, Math.ceil(results.length / pageSize));
-  const page = Math.min(query.page, pages);
-  return { total: results.length, page, pages, semantic: semantic.status,
-    hits: results.slice((page - 1) * pageSize, page * pageSize).map(({ entry, score, reasons }) => ({ entry, score, reasons })) };
+  return { total: results.length, semantic: semantic.status,
+    hits: results.map(({ entry, score, reasons }) => ({ entry, score, reasons })) };
 }

@@ -2,14 +2,14 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, LayoutGrid, List, Search, SlidersHorizontal, X } from "lucide-react";
+import { LayoutGrid, List, Search, SlidersHorizontal, X } from "lucide-react";
 import { Badge } from "@ui-lab/ui/badge";
 import { Button } from "@ui-lab/ui/button";
 import { Input } from "@ui-lab/ui/input";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@ui-lab/ui/dialog";
-import { sourceLabels } from "../component-preview/definitions";
+import { drawerPreview, sourceLabels } from "../component-preview/definitions";
 import { Comparison } from "./comparison";
-import { Preview } from "./preview";
+import { InlinePreview } from "../component-preview/inline-preview";
 import { componentPath, facets, queryString, type Entry, type ExplorerQuery, type Facet, type FacetOptions, type Result } from "./model";
 
 const keys = Object.keys(facets) as Facet[];
@@ -29,11 +29,11 @@ function FiltersPanel({ options, query, update, scope }: {
   ))}</div>;
 }
 
-export function Explorer({ initial, options }: { initial: ExplorerQuery; options: FacetOptions }) {
+export function Explorer({ initial, initialResult, options }: { initial: ExplorerQuery; initialResult?: Result; options: FacetOptions }) {
   const [query, setQuery] = useState(initial);
   const [draft, setDraft] = useState(initial.q);
-  const [results, setResults] = useState<Result>();
-  const [status, setStatus] = useState<"loading" | "done" | "error">("loading");
+  const [results, setResults] = useState(initialResult);
+  const [status, setStatus] = useState<"loading" | "done" | "error">(initialResult ? "done" : "loading");
   const [revision, retry] = useState(0);
   const [selected, setSelected] = useState<Entry[]>([]);
   const params = queryString(query);
@@ -43,7 +43,7 @@ export function Explorer({ initial, options }: { initial: ExplorerQuery; options
   useEffect(() => {
     const timer = setTimeout(() => {
       const q = draft.trim();
-      setQuery((current) => current.q === q ? current : { ...current, q, page: 1 });
+      setQuery((current) => current.q === q ? current : { ...current, q });
     }, 320);
     return () => clearTimeout(timer);
   }, [draft]);
@@ -54,6 +54,7 @@ export function Explorer({ initial, options }: { initial: ExplorerQuery; options
   }, [params]);
 
   useEffect(() => {
+    if (initialResult && params === queryString(initial) && revision === 0) { setResults(initialResult); setStatus("done"); return; }
     const controller = new AbortController();
     setStatus("loading");
     void fetch(`/api/component-explorer?${params}`, { signal: controller.signal }).then(async (response) => {
@@ -62,25 +63,25 @@ export function Explorer({ initial, options }: { initial: ExplorerQuery; options
       if (!controller.signal.aborted) { setResults(data); setStatus("done"); }
     }).catch(() => { if (!controller.signal.aborted) setStatus("error"); });
     return () => controller.abort();
-  }, [params, revision]);
+  }, [params, revision, initial, initialResult]);
 
   function submit(event: FormEvent) {
     event.preventDefault();
-    setQuery((current) => ({ ...current, q: draft.trim(), page: 1 }));
+    setQuery((current) => ({ ...current, q: draft.trim() }));
   }
 
   function clearSearch() {
     setDraft("");
-    setQuery((current) => ({ ...current, q: "", page: 1 }));
+    setQuery((current) => ({ ...current, q: "" }));
   }
 
   function clear() {
     setDraft("");
-    setQuery({ q: "", page: 1, view: query.view, sort: "relevance" });
+    setQuery({ q: "", view: query.view, sort: "relevance" });
   }
 
   function filter(key: Facet, value: string) {
-    setQuery((current) => ({ ...current, [key]: value || undefined, page: 1 }));
+    setQuery((current) => ({ ...current, [key]: value || undefined }));
   }
 
   function toggle(entry: Entry) {
@@ -115,7 +116,7 @@ export function Explorer({ initial, options }: { initial: ExplorerQuery; options
               {status === "loading" ? "正在检索…" : status === "done" && results ? `共 ${results.total} 个组件` : ""}
             </p>
             <select aria-label="排序" className={`${selectClass} w-auto`} value={query.sort} onChange={(event) =>
-              setQuery((current) => ({ ...current, sort: event.target.value as ExplorerQuery["sort"], page: 1 }))}>
+              setQuery((current) => ({ ...current, sort: event.target.value as ExplorerQuery["sort"] }))}>
               <option value="relevance">相关度</option><option value="name">名称</option><option value="dependencies">依赖较少</option>
             </select>
             <Button variant="outline" size="icon" aria-label="网格视图" aria-pressed={query.view === "grid"}
@@ -138,10 +139,12 @@ export function Explorer({ initial, options }: { initial: ExplorerQuery; options
           </div> : <ul aria-label="搜索结果" aria-busy={status === "loading"} className={`mt-4 grid gap-3 ${query.view === "grid" ? "md:grid-cols-2" : ""}`}>
             {results?.hits.map(({ entry, reasons }) => {
               const isSelected = selected.some(({ id }) => id === entry.id);
-              return <li key={entry.id} className="grid min-w-0 content-start gap-3 rounded-xl border border-border bg-card p-4">
+              return <li key={entry.id} data-component-id={entry.id} className="grid min-w-0 content-start overflow-hidden rounded-xl border border-border bg-card">
+                <InlinePreview name={entry.name} definition={entry.preview} />
+                <div className="relative isolate grid min-w-0 gap-3 p-4">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div><p className="text-xs text-muted-foreground">{entry.library} · {entry.category === "decoration" ? "装饰原语" : entry.category}</p>
-                    <h2 className="text-lg font-semibold"><Link className="underline-offset-4 hover:underline" href={componentPath(entry.id) + detailSuffix}>{entry.name}</Link></h2>
+                    <h2 className="text-lg font-semibold"><Link className="underline-offset-4 hover:underline after:absolute after:inset-0" href={componentPath(entry.id) + detailSuffix}>{entry.name}</Link></h2>
                   </div>
                   <Badge variant="outline">{entry.license} · {entry.licenseStatus}</Badge>
                 </div>
@@ -151,24 +154,28 @@ export function Explorer({ initial, options }: { initial: ExplorerQuery; options
                     <Badge key={tag} variant="secondary">{tag}</Badge>)}
                 </div>
                 <p className="text-xs text-muted-foreground">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"} · {sourceLabels[entry.preview.sourceKind]}</p>
-                <details className="text-xs text-muted-foreground">
-                  <summary className="cursor-pointer">匹配依据</summary><ul className="mt-1 list-disc pl-4">{[...new Set(reasons)].map((reason) => <li key={reason}>{reason}</li>)}</ul>
+                <details className="relative z-10 text-xs text-muted-foreground">
+                  <summary className="cursor-pointer">匹配依据与来源</summary><ul className="mt-1 list-disc pl-4">{[...new Set(reasons)].map((reason) => <li key={reason}>{reason}</li>)}</ul>
+                  <p className="mt-1 flex flex-wrap gap-3"><a className="underline" href={entry.docs}>官方文档</a>
+                    {entry.preview.referenceDemoUrl && <a className="underline" href={entry.preview.referenceDemoUrl}>参考演示</a>}
+                    {entry.preview.upstream?.files[0] && <a className="underline" href={entry.preview.upstream.files[0].url}>GitHub 源码</a>}
+                    {entry.preview.upstream?.notices[0] && <a className="underline" href={entry.preview.upstream.notices[0]}>许可证</a>}</p>
                 </details>
                 <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-2">
-                  <Preview entry={entry} />
-                  <Button size="sm" variant={isSelected ? "secondary" : "ghost"} aria-pressed={isSelected}
+                  <Link className="relative z-10 text-sm underline-offset-4 hover:underline" aria-label={`打开 ${entry.name} 组件详情`} href={componentPath(entry.id) + detailSuffix}>组件详情</Link>
+                  <Button className="relative z-10" size="sm" variant={isSelected ? "secondary" : "ghost"} aria-pressed={isSelected}
                     disabled={!isSelected && selected.length === 4} onClick={() => toggle(entry)}>
                     {isSelected ? "移出比较" : "加入比较"} <span className="sr-only">{entry.name}</span>
                   </Button>
                 </div>
+                </div>
               </li>;
             })}
           </ul>}
-          {!!results && results.pages > 1 && status === "done" && <nav className="mt-4 flex items-center justify-between gap-2" aria-label="组件结果分页">
-            <Button variant="outline" size="sm" disabled={results.page <= 1} onClick={() => setQuery({ ...query, page: results.page - 1 })}><ChevronLeft /> 上一页</Button>
-            <p className="text-sm">第 {results.page} / {results.pages} 页</p>
-            <Button variant="outline" size="sm" disabled={results.page >= results.pages} onClick={() => setQuery({ ...query, page: results.page + 1 })}>下一页 <ChevronRight /></Button>
-          </nav>}
+          {!query.q && active.length === 0 && status === "done" && <section className="mt-5 overflow-hidden rounded-xl border border-border bg-card" aria-label="UI Lab 原创示例">
+            <InlinePreview name="Drawer" definition={drawerPreview} />
+            <div className="p-4"><h2 className="font-semibold">Drawer</h2><p className="text-sm text-muted-foreground">UI Lab 原创 · 附加示例</p></div>
+          </section>}
           <div className="sticky bottom-2 mt-5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border bg-card p-3">
             <div>
               <p className="text-sm font-semibold">已选 {selected.length} / 4 个组件</p>
