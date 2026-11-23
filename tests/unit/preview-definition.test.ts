@@ -8,7 +8,8 @@ test("evaluates all 127 Registry entries and preserves restricted source metadat
   const previews = listComponents().map(previewDefinition);
   expect(previews).toHaveLength(127);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UPSTREAM_SOURCE")).toHaveLength(3);
-  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(15);
+  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(33);
+  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_RECREATED")).toHaveLength(2);
   const dialog = previews.find(({ componentId }) => componentId === "shadcn-ui/dialog");
   expect(dialog).toMatchObject({ sourceKind: "UI_LAB_RECREATED", implementationSkillName: "frontend-recreation" });
   expect(dialog?.upstream).toBeUndefined();
@@ -50,6 +51,7 @@ test("verifies every newly vendored source and blocks unauthorized adapted previ
     const vendored = await readFile(new URL(source, base), "utf8");
     const original = vendored.split("\n").slice(2).join("\n")
       .replace(/from (["'])\.\/classes\1/u, (_, quote: string) => `from ${quote}${entry.libraryId === "shadcn-ui" ? "cn" : "@/lib/utils"}${quote}`)
+      .replace('import * as Slot from "@radix-ui/react-slot"', entry.id === "shadcn-ui/badge" ? 'import { Slot } from "radix-ui"' : 'import * as Slot from "@radix-ui/react-slot"')
       .replaceAll("keyof React.JSX.IntrinsicElements", entry.id === "motion-primitives/animated-group" ? "keyof JSX.IntrinsicElements" : "keyof React.JSX.IntrinsicElements");
     expect(createHash("sha256").update(original).digest("hex")).toBe(entry.sourceFiles[0].sha256);
   }

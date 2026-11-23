@@ -61,3 +61,36 @@ Drawer 是单独的 UI_LAB_ORIGINAL 示例，使用原生模态和底部过渡�
 ## 性能采样
 
 本机 Chromium，1440 × 960，生产构建，保留站内主题和隔离边界。多轮自动测试中，19 张卡片约在 193–284 ms 出现在 DOM，首个实时预览约在 475–560 ms 可见。按脚本依次滚动访问 19 个实时 DOM 用时约 2.34–4.39 s。首屏挂载 4 个 iframe，滚动挂载峰值 6 个。最后一张卡的空闲采样中同时运行的动画为 0，父页面记录 0–1 个长任务，离开组件探索器后 iframe 数量为 0。上述时间是本机采样结果。
+
+## P2-5.2.2 站内接入增量
+
+当前 127 条记录中有 38 个站内预览。3 个保留官方源码标签，33 个使用上游适配，2 个为 UI Lab 独立复刻。此外保留一份独立的 UI Lab 原创 Drawer。其余 89 个记录包括 74 个尚待接入的许可允许组件，以及 15 个尚待公开交互证据或独立实现的仅元数据组件。组件详情提供逐项来源、预览状态和缺口。
+
+| Registry ID | 运行机制 | 预览行为 |
+| --- | --- | --- |
+| base-ui/accordion | Base UI 1.9.0 | 展开和收起条目 |
+| base-ui/avatar | Base UI 1.9.0 | 首字回退头像 |
+| base-ui/checkbox | Base UI 1.9.0 | 切换选中 |
+| base-ui/collapsible | Base UI 1.9.0 | 单区域展开 |
+| base-ui/popover | Base UI 1.9.0 | 锚定弹层 |
+| base-ui/progress | Base UI 1.9.0 | 更新进度 |
+| base-ui/slider | Base UI 1.9.0 | 调节音量 |
+| base-ui/switch | Base UI 1.9.0 | 切换通知 |
+| base-ui/tabs | Base UI 1.9.0 | 切换面板 |
+| base-ui/toggle | Base UI 1.9.0 | 切换收藏 |
+| magic-ui/marquee | 固定 MIT 源码和局部关键帧 | 水平循环滚动，悬停暂停 |
+| magic-ui/animated-shiny-text | 固定 MIT 源码和局部关键帧 | 文字高光扫过 |
+| magic-ui/aurora-text | 固定 MIT 源码和局部关键帧 | 彩色文字背景流动 |
+| magic-ui/number-ticker | 固定 MIT 源码 | 数字弹簧变化 |
+| shadcn-ui/alert | 固定 MIT 源码 | 同步完成通知 |
+| shadcn-ui/badge | 固定 MIT 源码 | 状态标记 |
+| shadcn-ui/skeleton | 固定 MIT 源码 | 骨架形状 |
+| shadcn-ui/table | 固定 MIT 源码 | 发布记录表 |
+| shadcn-ui/sheet | 原生 dialog，UI Lab 独立复刻 | 右侧进入、关闭和焦点归还 |
+
+### Chromium 官方对照
+
+使用 `~/.codex/skills/frontend-recreation/SKILL.md` 及其 `references/frame-analysis.md` 观察实现前的状态与运动。
+
+- Sheet 在 1280 px 和 375 px 触摸模拟中从右侧进入。桌面面板宽度 384 px，窄屏为视口宽度的 75%。Chromium 报告进入时长 200 ms，缓动为 `cubic-bezier(0.4, 0, 0.2, 1)`。桌面 Escape 关闭后焦点回到触发按钮。站内采用原生模态、220 ms 自定义缓动和独立发布检查内容，保留同方向与可关闭性。退出曲线、其他方向、真机和浏览器差异待复核。 [shadcn/ui Sheet](https://ui.shadcn.com/docs/components/radix/sheet)
+- Marquee 的首个官方轨道实测 20 秒一轮，约 450 ms 内横向移动 18 px。站内使用许可允许的固定源码和局部关键帧，演示内容、密度及速度为 UI Lab 的局部选择。 [Magic UI Marquee](https://magicui.design/docs/components/marquee)

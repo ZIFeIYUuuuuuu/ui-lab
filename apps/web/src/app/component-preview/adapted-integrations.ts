@@ -166,5 +166,213 @@ export const adaptedIntegrations = {
       "apps/web/src/app/component-preview/upstream/shadcn.LICENSE.txt"
     ],
     "difference": "使用固定源码及相同交互，局部主题、依赖路径及演示内容由 UI Lab 提供。"
+  },
+  "magic-ui/marquee": {
+    "commit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    "hashes": [
+      "779f360a107409bfa35cda13bcef7d54cd620a15ab4a0ee50412442a4dd6b9c7"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/magic-ui--marquee.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "magic-ui/animated-shiny-text": {
+    "commit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    "hashes": [
+      "3743a0a0b4894840a96bacd839e493872bac484a940684f91fd23a1784c00fbb"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/magic-ui--animated-shiny-text.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "magic-ui/aurora-text": {
+    "commit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    "hashes": [
+      "c7bd0b72a093084a881416975249c507ddd715249ac5832a9161538eeef29927"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/magic-ui--aurora-text.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "magic-ui/number-ticker": {
+    "commit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    "hashes": [
+      "0f7dcbc6a1962615a877590304e846f33d390002a51f2226f544938577c220f4"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/magic-ui--number-ticker.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "shadcn-ui/alert": {
+    "commit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+    "hashes": [
+      "639c846b57885d8af4dbdf7ddab7b15fd4d392c051f7496c67e811154e7861d9"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/shadcn-ui--alert.tsx",
+      "apps/web/src/app/component-preview/upstream/shadcn.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "shadcn-ui/badge": {
+    "commit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+    "hashes": [
+      "7e3d99527690ba61aaa540c8305d5e148285907690c6c8e6caec589ad11bb3c8"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/shadcn-ui--badge.tsx",
+      "apps/web/src/app/component-preview/upstream/shadcn.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "shadcn-ui/skeleton": {
+    "commit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+    "hashes": [
+      "8fcbad84e494a75484a0975221fb40f54c4a7d68f79cfc305cb158d1feb1badf"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/shadcn-ui--skeleton.tsx",
+      "apps/web/src/app/component-preview/upstream/shadcn.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "shadcn-ui/table": {
+    "commit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+    "hashes": [
+      "77d15e11fcf1fb2f5e1b814aa64868e7644bb59c5e1498ecb93bcbdca1c7a070"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/shadcn-ui--table.tsx",
+      "apps/web/src/app/component-preview/upstream/shadcn.LICENSE.txt"
+    ],
+    "difference": "沿用许可允许的固定上游源码，适配本地工具、样式和演示内容。"
+  },
+  "base-ui/accordion": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "c4635dadd33c3027690ed8dd88aaa3025eafd9e7e4bec19651b26cd525e8dac9",
+      "b91b6567c44f24b17fd04f319aef818549297b6f2702fd4fc74a35caa86cd0b8"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/avatar": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "585b74a8988c141469df38b29098ca3a87ace1cadcaf58a9fc9e56fddc25adad",
+      "40cb8a0d6bc316568cba0aff538c373357b42081ea8d99f03dea229ba48764b6"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/checkbox": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "373176cb3d1747fe29ec758d5efa700d299e058ed272149fe65d2f7119eee299",
+      "e4ec2e5c8681836f7b1c0a50f87d136c2ea350e28f4b9f819574c44db68a8687"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/collapsible": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "63a83730b4f8ab244c2eff03d1ef0355aa3888534ac7627b9c54bd8902cc6b51",
+      "044f9ad8a80d537c78c897837d413fd92976aa1c0c18d1b923fd806209ff68b0"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/popover": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "c3e1c90175af93fe6f2e61613252f642d631853395cfc5189276d688f7ae1831",
+      "c0e49c4df6d6db138d816b0ad82a444aaf101849e1ff8abb7b009553b047e3d7"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/progress": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "bec738916563696739fc75c09dc6efae4ae87027d845667b708b36da1e65a746",
+      "bb47191378bb8eabc8fdd11fe9d3f2022075e78b0b40bca0d1235ef236eeb083"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/slider": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "10b174053dd8b944458cf90c8942740619553ec5941d84cdd0c512f6155eb91a",
+      "580453c95afed2ae49aa8091d49f958579b28f10c650cb13b10a245963ec93d3"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/switch": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "bf31892c56a3272f77e302b8213ee38fab3df4e9109f21b2456ac215866b16d0",
+      "72dc684eff23c82f8a6906b814c4934d64868aa28ecc17da7010e40df1422d83"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/tabs": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "ae28059637e322ccf1e842f219a198c95f9534890568a0955bca0b2f66ae58d2",
+      "b9839f11ad438078f959585f9a23c33ac07016c5035210152c506774749ee9e0"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "base-ui/toggle": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "05574e8acce9a7663461804646c6545cf99f030dc8620d095ad3011313ee88dd",
+      "05b481bd2cd64d3165d0b3dac2ce34496fbd9d9a4ebdf7e049b97f3ce059de54"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
   }
 } as const;

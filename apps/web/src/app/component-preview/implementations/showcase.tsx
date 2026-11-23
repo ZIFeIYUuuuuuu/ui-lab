@@ -16,7 +16,10 @@ import { AnimatedGroup } from "../upstream/motion-primitives--animated-group";
 import { TextEffect } from "../upstream/motion-primitives--text-effect";
 import { BaseButtonExample, BaseDialogExample, BaseTooltipExample, RadixDialogExample, RadixTooltipExample, TabsExample } from "./primitives";
 import { RecreatedDialog } from "./dialog";
+import { RecreatedSheet } from "./sheet";
 import { DrawerExample } from "./drawer";
+import { baseExamples } from "./base-examples";
+import { additionalExamples } from "./additional-effects";
 import styles from "../frame.module.css";
 
 type Props = { pointerMotion: boolean; motionEnabled: boolean; inline: boolean };
@@ -94,9 +97,10 @@ function TextExample({ motionEnabled }: Props) {
 }
 
 export const showcases: Partial<Record<string, ComponentType<Props>>> = {
+  ...baseExamples, ...additionalExamples,
   "base-ui/button": BaseButtonExample, "base-ui/dialog": BaseDialogExample, "base-ui/tooltip": BaseTooltipExample,
   "radix-ui/dialog": RadixDialogExample, "radix-ui/tabs": TabsExample, "radix-ui/tooltip": RadixTooltipExample,
-  "shadcn-ui/button": ButtonExample, "shadcn-ui/card": CardExample, "shadcn-ui/dialog": RecreatedDialog,
+  "shadcn-ui/button": ButtonExample, "shadcn-ui/card": CardExample, "shadcn-ui/dialog": RecreatedDialog, "shadcn-ui/sheet": RecreatedSheet,
   "shadcn-ui/input": () => <label className={styles.controls}>项目名称<Input className={styles.input} placeholder="输入项目名称" /></label>,
   "magic-ui/magic-card": MagicExample, "magic-ui/animated-gradient-text": GradientExample, "magic-ui/border-beam": BeamExample,
   "motion-primitives/spotlight": SpotlightExample, "motion-primitives/animated-group": GroupExample, "motion-primitives/text-effect": TextExample,

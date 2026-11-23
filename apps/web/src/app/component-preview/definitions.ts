@@ -89,6 +89,18 @@ export function previewDefinition(component: Component): PreviewDefinition {
       validationStatus: "VERIFIED", lastVerifiedAt: "2026-11-23",
     };
   }
+  if (component.id === "shadcn-ui/sheet" && component.documentationUrl === "https://ui.shadcn.com/docs/components/radix/sheet") {
+    return { ...base, sourceKind: "UI_LAB_RECREATED", referenceDemoUrl: component.documentationUrl,
+      implementationSkillName: "frontend-recreation", implementationSkillPath: "~/.codex/skills/frontend-recreation/SKILL.md",
+      implementationFiles: ["apps/web/src/app/component-preview/implementations/sheet.tsx", "apps/web/src/app/component-preview/implementations/sheet.module.css"],
+      observedStates: ["Default", "Click", "Slide in", "Escape", "Focus return", "375px touch"],
+      reproducedBehaviors: ["右侧进入的模态面板", "窄屏下按比例留出背景区", "键盘关闭并归还焦点"],
+      knownDifferences: ["发布检查内容、样式和初始焦点由 UI Lab 设计。面板使用原生 dialog。",
+        "官方演示 Chromium 实测进入动画约 200 ms。站内重新选择 220 ms 和缓动。其他方向及嵌套示例未复刻。",
+        "退出参数及真机表现待独立复核。"],
+      validationStatus: "PENDING",
+    };
+  }
   return { ...base, sourceKind: "UNAVAILABLE", knownDifferences: [
     component.sourceAccess === "allowed"
       ? integration ? "Registry 的固定版本、哈希或授权证据已变化，需要重新审核及导入。" : "已找到可读上游源码，尚未完成组件和依赖的本地预览接入。"

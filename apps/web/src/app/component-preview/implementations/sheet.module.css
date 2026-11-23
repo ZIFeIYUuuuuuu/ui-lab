@@ -1,0 +1,22 @@
+.sheet {
+  inset:0 0 0 auto;
+  margin:0;
+  max-width:none;
+  max-height:none;
+  width:min(75%, 24rem);
+  height:100%;
+  border-inline-start:1px solid var(--border);
+  background:var(--card);
+  color:var(--foreground);
+  overflow:auto;
+  translate:100%;
+  transition:translate 220ms cubic-bezier(.2, .7, .25, 1), display 220ms allow-discrete, overlay 220ms allow-discrete;
+}
+.sheet[open] { translate:0; }
+.sheet::backdrop { background:rgb(0 0 0 / .36); }
+.sheet section { display:grid; gap:.65rem; align-content:start; padding:1rem; }
+.sheet h2 { font-size:1.15rem; font-weight:650; }
+.sheet ul { padding-inline-start:1.15rem; list-style:disc; }
+.sheet button { justify-self:start; }
+@starting-style { .sheet[open] { translate:100%; } }
+@media (prefers-reduced-motion: reduce) { .sheet { transition:none; } }
