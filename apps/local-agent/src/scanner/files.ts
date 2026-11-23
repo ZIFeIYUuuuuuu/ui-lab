@@ -43,11 +43,11 @@ export function sourceOf(file: SourceFile, source: SourceLocation["source"], con
 export function allowedProjectPath(input: string) {
   if (!isAbsolute(input) || input.length > 4096 || /[\u0000-\u001f]/.test(input)
     || input.split(/[\\/]/).includes("..")) {
-    throw new ScanFailure({ code: "invalid-path", message: "Enter an absolute project directory without parent traversal." });
+    throw new ScanFailure({ code: "invalid-path", message: "请输入项目目录的绝对路径，路径中不能包含 ..。" });
   }
   const path = resolve(input);
   if (path === parse(path).root) {
-    throw new ScanFailure({ code: "invalid-path", message: "Choose a specific project directory." });
+    throw new ScanFailure({ code: "invalid-path", message: "请选择一个具体的项目目录。" });
   }
   return path;
 }
@@ -65,7 +65,7 @@ export async function grantRoot(input: string, signal: AbortSignal): Promise<Aut
   const stats = path && await lstat(path).catch(() => undefined);
   signal.throwIfAborted();
   if (!stats || !stats.isDirectory() || path === parse(path).root) {
-    throw new ScanFailure({ code: "access-denied", message: "The project directory could not be opened." });
+    throw new ScanFailure({ code: "access-denied", message: "无法打开项目目录。" });
   }
   return { path, label: `…/${basename(path)}`, dev: stats.dev, ino: stats.ino };
 }
@@ -73,7 +73,7 @@ export async function grantRoot(input: string, signal: AbortSignal): Promise<Aut
 function relativeParts(relativePath: string) {
   const parts = relativePath === "." ? [] : relativePath.split("/");
   if (parts.some((part) => !part || part === "." || part === ".." || part.includes("\\") || isAbsolute(part))) {
-    throw new ScanFailure({ code: "invalid-path", message: "Invalid source path." });
+    throw new ScanFailure({ code: "invalid-path", message: "源码路径无效。" });
   }
   return parts;
 }
@@ -84,20 +84,20 @@ async function checkedPath(root: AuthorizedRoot, relativePath: string, signal: A
   let path = root.path;
   let info = await lstat(path);
   if (!info.isDirectory() || info.dev !== root.dev || info.ino !== root.ino || await realpath(path) !== root.path) {
-    throw new ScanFailure({ code: "access-denied", message: "The authorized directory changed. Authorize it again." });
+    throw new ScanFailure({ code: "access-denied", message: "已授权目录发生变化，请重新授权。" });
   }
   for (const [index, part] of parts.entries()) {
     signal.throwIfAborted();
     path = join(path, part);
     info = await lstat(path);
     if (info.isSymbolicLink() || (index < parts.length - 1 && !info.isDirectory())) {
-      throw new ScanFailure({ code: "access-denied", message: "Symbolic links and non-directories are outside the scan scope." });
+      throw new ScanFailure({ code: "access-denied", message: "扫描范围不包含符号链接或非目录节点。" });
     }
   }
 
   const actual = await realpath(path);
   if (actual !== path || !inside(root.path, actual)) {
-    throw new ScanFailure({ code: "access-denied", message: "Source path is outside the authorized directory." });
+    throw new ScanFailure({ code: "access-denied", message: "源码路径超出已授权的目录。" });
   }
   return { path, info };
 }
@@ -197,7 +197,7 @@ export async function inventoryFiles(root: AuthorizedRoot, signal: AbortSignal) 
   if (limited || skipped) {
     warnings.push({
       code: "partial-scan",
-      message: `Some sources were omitted. ${skipped} unreadable, binary, or oversized files; ${limited ? "scan budget reached." : "scan budget not reached."}`,
+      message: `部分文件已跳过。无法读取、二进制或超大文件共 ${skipped} 个。${limited ? "已达到扫描上限。" : ""}`,
     });
   }
   return { files, lockfiles: foundLockfiles.sort(), warnings };

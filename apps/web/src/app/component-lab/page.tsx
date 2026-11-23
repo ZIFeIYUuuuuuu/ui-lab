@@ -2,14 +2,14 @@ import { PageHeading } from "@/components/workspace/page-content";
 import { ComponentPreview } from "./preview";
 
 export const metadata = {
-  title: "Component Lab",
-  description: "Preview the UI Lab design system.",
+  title: "组件实验室",
+  description: "预览 UI Lab 的设计系统。",
 };
 
 export default function ComponentLab() {
   return (
     <>
-      <PageHeading title="Component Lab" description="Try the shared components and their interactive states." />
+      <PageHeading title="组件实验室" description="体验共享组件及其交互状态。" />
       <ComponentPreview />
     </>
   );

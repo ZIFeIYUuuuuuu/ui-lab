@@ -21,7 +21,7 @@ pnpm agent doctor
 pnpm agent serve
 ```
 
-保持 Agent 终端运行，在 Web 的 Local Agent 页面输入一次性配对码。进入 Projects，授权包含 `package.json` 的绝对目录并选择 Scan project。真实 Codex 分析依赖本机安装和文件式登录，静态扫描报告保留在本机会话中。
+保持 Agent 终端运行，在 Web 的 Local Agent 页面输入一次性配对码。进入「项目」，授权包含 `package.json` 的绝对目录，再点击「扫描项目」。真实 Codex 分析依赖本机安装和文件式登录，静态扫描报告保留在本机会话中。
 
 ## 工程文档
 

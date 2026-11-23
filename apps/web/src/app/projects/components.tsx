@@ -7,20 +7,21 @@ import { Button } from "@ui-lab/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@ui-lab/ui/dialog";
 import { Input } from "@ui-lab/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ui-lab/ui/select";
+import { confidenceLabels } from "./labels";
 import { ComponentDesignAnalysis } from "./design-analysis";
 import { InventoryTable } from "./inventory-table";
 
 const kindLabels: Record<ComponentKind, string> = {
-  custom: "Project component",
-  page: "Page component",
-  "third-party": "Third-party",
-  native: "Native element",
-  unknown: "Unresolved",
+  custom: "项目组件",
+  page: "页面组件",
+  "third-party": "第三方组件",
+  native: "原生元素",
+  unknown: "未识别",
 };
 
 const filters = [
-  ["project", "Project and page components"],
-  ["all", "All types"],
+  ["project", "项目与页面组件"],
+  ["all", "全部类型"],
   ...Object.entries(kindLabels),
 ];
 
@@ -35,25 +36,25 @@ function ComponentDetails({ component, projectId }: { component: ComponentRecord
         </DialogDescription>
       </DialogHeader>
       <div className="flex flex-wrap items-center gap-2">
-        <Badge variant="outline">{component.confidence} confidence</Badge>
-        <Badge variant="secondary">{component.usageCount} JSX {component.usageCount === 1 ? "use" : "uses"}</Badge>
+        <Badge variant="outline">置信度：{confidenceLabels[component.confidence]}</Badge>
+        <Badge variant="secondary">JSX 使用 {component.usageCount} 次</Badge>
       </div>
       <div className="grid gap-5 border-t border-border pt-4 text-sm sm:grid-cols-2">
         <section>
-          <h3 className="mb-2 font-semibold">Props</h3>
+          <h3 className="mb-2 font-semibold">属性（Props）</h3>
           {component.props.length ? (
             <dl className="grid gap-2">
               {component.props.map((prop) => (
                 <div className="grid gap-0.5 rounded-md bg-muted px-3 py-2" key={prop.name}>
-                  <dt><code>{prop.name}</code>{prop.required ? " · required" : ""}</dt>
+                  <dt><code>{prop.name}</code>{prop.required ? " · 必填" : ""}</dt>
                   <dd className="break-all text-muted-foreground">{prop.type}</dd>
                 </div>
               ))}
             </dl>
-          ) : <p className="text-muted-foreground">No static props identified.</p>}
+          ) : <p className="text-muted-foreground">未识别到静态属性。</p>}
         </section>
         <section>
-          <h3 className="mb-2 font-semibold">Variants</h3>
+          <h3 className="mb-2 font-semibold">变体</h3>
           {component.variants.length ? (
             <dl className="grid gap-2">
               {component.variants.map((variant, index) => (
@@ -63,36 +64,36 @@ function ComponentDetails({ component, projectId }: { component: ComponentRecord
                 </div>
               ))}
             </dl>
-          ) : <p className="text-muted-foreground">No static variants identified.</p>}
-          <h3 className="mt-4 mb-2 font-semibold">Style summary</h3>
-          <p className="text-muted-foreground">{component.styleSummary.join(", ") || "No static styling signals identified."}</p>
+          ) : <p className="text-muted-foreground">未识别到静态变体。</p>}
+          <h3 className="mt-4 mb-2 font-semibold">样式摘要</h3>
+          <p className="text-muted-foreground">{component.styleSummary.join(", ") || "未识别到静态样式信息。"}</p>
         </section>
         <section>
-          <h3 className="mb-2 font-semibold">Dependencies</h3>
-          <p className="break-all text-muted-foreground">{component.dependencies.join(", ") || "No direct imports identified."}</p>
+          <h3 className="mb-2 font-semibold">依赖</h3>
+          <p className="break-all text-muted-foreground">{component.dependencies.join(", ") || "未识别到直接导入。"}</p>
         </section>
         <section>
-          <h3 className="mb-2 font-semibold">Related pages</h3>
+          <h3 className="mb-2 font-semibold">相关页面</h3>
           {related.length ? (
             <ul className="flex flex-wrap gap-1.5">
               {related.map((route) => <li key={route}><Badge className="break-all" variant="secondary">{route}</Badge></li>)}
             </ul>
-          ) : <p className="text-muted-foreground">No static route association found.</p>}
+          ) : <p className="text-muted-foreground">未识别到关联路由。</p>}
         </section>
       </div>
       <section className="border-t border-border pt-4 text-sm">
-        <h3 className="mb-2 font-semibold">Usage locations</h3>
+        <h3 className="mb-2 font-semibold">使用位置</h3>
         {component.usages.length ? (
           <ul className="grid max-h-48 gap-1 overflow-y-auto">
             {component.usages.map((usage, index) => (
               <li className="break-all text-muted-foreground" key={`${usage.relativePath}:${usage.line}:${index}`}>
                 <code>{usage.relativePath}{usage.line && `:${usage.line}`}</code>
-                {usage.routes.length > 0 && <span> · {usage.routes.join(", ")} ({usage.confidence} confidence)</span>}
+                {usage.routes.length > 0 && <span> · {usage.routes.join(", ")} （置信度：{confidenceLabels[usage.confidence]}）</span>}
               </li>
             ))}
           </ul>
-        ) : <p className="text-muted-foreground">No JSX usages identified.</p>}
-        {component.usageCount > component.usages.length && <p className="mt-2 text-muted-foreground">Showing the first {component.usages.length} locations.</p>}
+        ) : <p className="text-muted-foreground">未识别到 JSX 使用位置。</p>}
+        {component.usageCount > component.usages.length && <p className="mt-2 text-muted-foreground">显示前 {component.usages.length} 处使用位置。</p>}
       </section>
       {(component.kind === "custom" || component.kind === "page")
         && <ComponentDesignAnalysis projectId={projectId} componentId={component.id} />}
@@ -116,12 +117,12 @@ export function ComponentInventory({ components, projectId }: { components: Comp
     <div className="grid min-w-0 gap-3">
       <div className="flex flex-wrap items-end gap-3">
         <label className="grid min-w-0 flex-1 gap-1.5 text-sm sm:max-w-sm">
-          Search component names
-          <Input type="search" value={query} placeholder="Search components"
+          按组件名称搜索
+          <Input type="search" value={query} placeholder="搜索组件"
             onChange={(event) => { setQuery(event.target.value); setLimit(60); }} />
         </label>
         <div className="grid gap-1.5 text-sm">
-          <label htmlFor="component-type">Component type</label>
+          <label htmlFor="component-type">组件类型</label>
           <Select value={filter} onValueChange={(value) => { setFilter(value); setLimit(60); }}>
             <SelectTrigger id="component-type" className="max-w-[calc(100vw-2rem)]"><SelectValue /></SelectTrigger>
             <SelectContent>
@@ -131,10 +132,10 @@ export function ComponentInventory({ components, projectId }: { components: Comp
         </div>
       </div>
       <p aria-live="polite" className="text-sm text-muted-foreground">
-        {filtered.length === 1 ? "1 component" : `${filtered.length} components`}
+        共 {filtered.length} 个组件
       </p>
       {filtered.length > 0 ? (
-        <InventoryTable label="Component directory" columns={["Component", "Type", "JSX uses", "Confidence"]}>
+        <InventoryTable label="组件目录" columns={["组件", "类型", "JSX 使用次数", "置信度"]}>
           {filtered.slice(0, limit).map((component) => (
             <tr key={component.id}>
               <td>
@@ -148,15 +149,15 @@ export function ComponentInventory({ components, projectId }: { components: Comp
               </td>
               <td>{kindLabels[component.kind]}</td>
               <td className="tabular-nums">{component.usageCount}</td>
-              <td><Badge variant="outline">{component.confidence}</Badge></td>
+              <td><Badge variant="outline">{confidenceLabels[component.confidence]}</Badge></td>
             </tr>
           ))}
         </InventoryTable>
       ) : (
-        <p className="rounded-md border bg-card p-4 text-sm text-muted-foreground">No components match this search and type.</p>
+        <p className="rounded-md border bg-card p-4 text-sm text-muted-foreground">没有符合当前搜索和筛选条件的组件。</p>
       )}
       {filtered.length > limit && (
-        <Button className="w-fit" variant="outline" onClick={() => setLimit((current) => current + 60)}>Show more components</Button>
+        <Button className="w-fit" variant="outline" onClick={() => setLimit((current) => current + 60)}>显示更多组件</Button>
       )}
     </div>
   );

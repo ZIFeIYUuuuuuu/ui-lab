@@ -22,19 +22,19 @@ function WorkspaceChrome({ children, pathname }: { children: ReactNode; pathname
     return pathname === path || pathname.startsWith(path + "/");
   });
   const explorer = pathname === "/components" || pathname.startsWith("/components/");
-  const title = explorer ? "组件探索器" : current?.title ?? (pathname === "/connect" ? "Local Agent" : "Overview");
+  const title = explorer ? "组件探索器" : current?.title ?? (pathname === "/connect" ? "本地代理" : "概览");
 
   return (
     <div className="workspace">
-      <a className="skip-link" href="#main-content">Skip to content</a>
+      <a className="skip-link" href="#main-content">跳到主要内容</a>
       <Sidebar className="workspace-sidebar">
         <Link href="/" className="brand">
           <span className="brand-mark"><Box size={19} aria-hidden="true" /></span>
           <span>UI Lab</span>
         </Link>
-        <nav className="workspace-nav" aria-label="Workspace">
+        <nav className="workspace-nav" aria-label="工作台">
           <Link href="/" aria-current={pathname === "/" ? "page" : undefined}>
-            <House size={17} aria-hidden="true" /> Overview
+            <House size={17} aria-hidden="true" /> 概览
           </Link>
           {sections.map(({ slug, title, icon: Icon }) => (
             <Link key={slug} href={slug === "component-libraries" ? "/libraries" : `/${slug}`} aria-current={current?.slug === slug ? "page" : undefined}>
@@ -47,14 +47,14 @@ function WorkspaceChrome({ children, pathname }: { children: ReactNode; pathname
         </nav>
         <Link href="/connect" className="sidebar-agent" data-status={state.status} aria-current={pathname === "/connect" ? "page" : undefined}>
           <Plug size={17} aria-hidden="true" />
-          <span>Local Agent</span>
+          <span>本地代理</span>
           <span className="status-dot" aria-hidden="true" />
           <span className="sr-only">{agentLabel}</span>
         </Link>
       </Sidebar>
       <div className="workspace-main">
         <header className="workspace-header">
-          <span className="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span>{title}</span>
+          <span className="breadcrumb"><span>工作台</span><span aria-hidden="true">/</span>{title}</span>
           <div className="header-controls">
             <Link href="/connect" className="agent-status" data-status={state.status}><span className="status-dot" aria-hidden="true" /> {agentLabel}</Link>
             <WorkspaceControls />

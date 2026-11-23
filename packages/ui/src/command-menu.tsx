@@ -13,7 +13,7 @@ export type CommandItem = {
   onSelect: () => void;
 };
 
-export function CommandMenu({ items, open, onOpenChange, trigger, title = "Go to page" }: {
+export function CommandMenu({ items, open, onOpenChange, trigger, title = "跳转到页面" }: {
   items: CommandItem[];
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -31,21 +31,21 @@ export function CommandMenu({ items, open, onOpenChange, trigger, title = "Go to
         }}
       >
         <DialogTitle className="sr-only">{title}</DialogTitle>
-        <DialogDescription className="sr-only">Search commands and select a result to run it.</DialogDescription>
+        <DialogDescription className="sr-only">搜索页面并选择一项跳转。</DialogDescription>
         <Command label={title}>
           <div className="flex items-center gap-3 border-b border-border px-4">
             <Search className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
             <Command.Input
               autoFocus
-              placeholder="Search pages…"
+              placeholder="搜索页面…"
               className="h-control-lg min-w-0 flex-1 bg-transparent px-1 text-sm outline-none placeholder:text-muted-foreground focus-visible:outline-none"
             />
             <DialogClose asChild>
-              <Button size="icon" variant="ghost" aria-label="Close command menu"><X aria-hidden="true" /></Button>
+              <Button size="icon" variant="ghost" aria-label="关闭命令菜单"><X aria-hidden="true" /></Button>
             </DialogClose>
           </div>
           <Command.List className="max-h-[min(40dvh,18rem)] overflow-auto p-1.5">
-            <Command.Empty className="px-3 py-5 text-center text-sm text-muted-foreground">No matching commands.</Command.Empty>
+            <Command.Empty className="px-3 py-5 text-center text-sm text-muted-foreground">没有匹配的页面。</Command.Empty>
             {items.map(({ label, keywords, onSelect }) => (
               <Command.Item
                 key={label}

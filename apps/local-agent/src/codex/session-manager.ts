@@ -66,7 +66,7 @@ export async function inspectWithCodex(
         threadId,
         input: [{
           type: "text",
-          text: "Summarize this frontend inventory in two short sentences. Use only the supplied counts and known framework names. Do not use tools or infer missing facts. Inventory: " + JSON.stringify(evidence),
+          text: "请用两句简短的简体中文概述这份前端扫描报告。只使用提供的计数和框架名称，并保留技术名称原文。不要使用工具，也不要推测缺失的信息。扫描数据：" + JSON.stringify(evidence),
           text_elements: [],
         }],
         outputSchema: {

@@ -21,8 +21,8 @@ describe("read-only project inventory", () => {
     const grant = await grantRoot(fixture.path + "/", signal);
     expect(grant.label).toBe("…/project");
     expect(allowedProjectPath(fixture.path + "/")).toBe(fixture.path);
-    expect(() => allowedProjectPath("relative/project")).toThrow("absolute");
-    expect(() => allowedProjectPath(fixture.path + "/../outside")).toThrow("parent traversal");
+    expect(() => allowedProjectPath("relative/project")).toThrow("绝对路径");
+    expect(() => allowedProjectPath(fixture.path + "/../outside")).toThrow("不能包含 ..");
   });
 
   it("blocks symlink and hardlink escapes and ignores credentials and binary or large sources", async () => {
@@ -34,9 +34,9 @@ describe("read-only project inventory", () => {
     await fixture.write("src/binary.ts", Buffer.from([0, 1, 2]));
     await fixture.write("src/large.ts", Buffer.alloc(600_000, "a"));
     const root = await grantRoot(fixture.path, signal);
-    await expect(grantRoot(join(fixture.path, "symlink"), signal)).rejects.toThrow("could not be opened");
-    await expect(readSource(root, "symlink/outside.ts", signal)).rejects.toThrow("Symbolic links");
-    await expect(readSource(root, "../outside/outside.ts", signal)).rejects.toThrow("Invalid source path");
+    await expect(grantRoot(join(fixture.path, "symlink"), signal)).rejects.toThrow("无法打开项目目录");
+    await expect(readSource(root, "symlink/outside.ts", signal)).rejects.toThrow("符号链接");
+    await expect(readSource(root, "../outside/outside.ts", signal)).rejects.toThrow("源码路径无效");
     const inventory = await inventoryFiles(root, signal);
     for (const name of [".env.local", "tokens.json", "symlink/outside.ts", "src/symlink.ts", "src/hardlink.ts", "src/binary.ts", "src/large.ts"]) {
       expect(inventory.files.has(name), name).toBe(false);

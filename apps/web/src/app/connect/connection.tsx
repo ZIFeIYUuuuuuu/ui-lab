@@ -31,51 +31,51 @@ export function Connection() {
 
   return (
     <>
-      <section aria-label="Connection status" aria-live="polite">
+      <section aria-label="连接状态" aria-live="polite">
         <EmptyState
           icon={<Plug size={19} aria-hidden="true" />}
           title={connectionLabels[state.status]}
           description={
             state.status === "error" ? state.message
-              : state.status === "connected" ? "This tab has a live session with the Local Agent."
-              : state.status === "scanning" ? "The Local Agent is inspecting an authorized project."
-              : state.status === "awaiting-pairing" ? "Paste the one-time code shown in the Agent terminal."
-              : offline ? "This browser could not reach the Local Agent at its loopback address."
-              : state.status === "revoked" ? "The previous session and its grants are invalid."
-              : "To connect, generate a fresh code in the Agent terminal."
+              : state.status === "connected" ? "当前标签页已连接到本地代理。"
+              : state.status === "scanning" ? "本地代理正在扫描已授权的项目。"
+              : state.status === "awaiting-pairing" ? "粘贴代理终端显示的一次性配对码。"
+              : offline ? "浏览器未能连接本机的代理端口。"
+              : state.status === "revoked" ? "原会话及其目录授权已失效。"
+              : "请在代理终端生成新的配对码。"
           }
         />
       </section>
-      <section className="workspace-section" aria-label="Manage connection">
+      <section className="workspace-section" aria-label="管理连接">
         {canPair && !hasSession && (
           <form className="flex max-w-lg flex-wrap items-end gap-3" onSubmit={submit}>
             <label className="grid flex-1 gap-2 text-sm">
-              Pairing code
+              配对码
               <Input value={code} onChange={(event) => setCode(event.target.value)} type="password"
                 autoComplete="off" spellCheck={false} maxLength={64} required />
             </label>
-            <Button type="submit" disabled={busy || code.trim().length !== 32}>Pair Agent</Button>
+            <Button type="submit" disabled={busy || code.trim().length !== 32}>配对</Button>
           </form>
         )}
         {hasSession && (
           <div className="flex flex-wrap gap-2">
-            <Button variant="outline" disabled={busy} onClick={() => void close("disconnect")}>Disconnect</Button>
-            <Button variant="destructive" disabled={busy} onClick={() => void close("revoke")}>Revoke authorization</Button>
+            <Button variant="outline" disabled={busy} onClick={() => void close("disconnect")}>断开连接</Button>
+            <Button variant="destructive" disabled={busy} onClick={() => void close("revoke")}>撤销授权</Button>
           </div>
         )}
         {feedback && <p role="alert" className="mt-3 text-sm text-muted-foreground">{feedback}</p>}
         {state.status === "not-running" && (
-          <Button variant="link" onClick={markNotInstalled}>I haven’t installed the Agent</Button>
+          <Button variant="link" onClick={markNotInstalled}>我还未安装本地代理</Button>
         )}
       </section>
       <section className="workspace-section" aria-labelledby="agent-start-heading">
-        <div className="section-heading"><h2 id="agent-start-heading">Start the Local Agent</h2></div>
+        <div className="section-heading"><h2 id="agent-start-heading">启动本地代理</h2></div>
         <p className="mb-3 text-muted-foreground">
-          {state.status === "not-installed" ? "In the UI Lab checkout, run pnpm install first. Then start the Agent." :
-            "Run this in the UI Lab checkout. Leave the terminal open and type pair for a fresh code."}
+          {state.status === "not-installed" ? "在 UI Lab 项目目录先运行 pnpm install，再启动本地代理。" :
+            "在 UI Lab 项目目录运行下方命令。保持终端打开，输入 pair 可获取新的配对码。"}
         </p>
         <pre className="w-fit rounded-md border bg-card px-4 py-3 text-sm"><code>pnpm agent serve</code></pre>
-        <p className="mt-3 text-sm text-muted-foreground">Use <code>pnpm agent doctor</code> to check your environment.</p>
+        <p className="mt-3 text-sm text-muted-foreground">运行 <code>pnpm agent doctor</code> 检查本地环境。</p>
       </section>
     </>
   );

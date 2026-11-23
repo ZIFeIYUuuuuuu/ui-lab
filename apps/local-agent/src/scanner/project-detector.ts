@@ -27,7 +27,7 @@ export async function readProjectPackage(root: AuthorizedRoot, signal: AbortSign
   const file = await readSource(root, "package.json", signal).catch(() => undefined);
   signal.throwIfAborted();
   if (!file) throw new ScanFailure({
-    code: "not-a-project", message: "Choose a project directory containing a readable package.json.", relativePath: "package.json",
+    code: "not-a-project", message: "请选择包含可读取的 package.json 的项目目录。", relativePath: "package.json",
   });
   return file;
 }
@@ -38,7 +38,7 @@ export function detectProject(root: AuthorizedRoot, file: SourceFile, files: Map
     pkg = plain(JSON.parse(file.text));
     if (Object.keys(pkg).length === 0) throw new Error();
   } catch {
-    throw new ScanFailure({ code: "not-a-project", message: "package.json could not be parsed.", relativePath: "package.json" });
+    throw new ScanFailure({ code: "not-a-project", message: "无法解析 package.json。", relativePath: "package.json" });
   }
 
   const runtime = plain(pkg.dependencies);

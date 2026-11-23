@@ -10,9 +10,9 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@ui-lab/ui/tooltip";
 import { sections } from "./sections";
 
 const destinations = [
-  { label: "Overview", href: "/" },
+  { label: "概览", href: "/" },
   ...sections.map(({ title, slug }) => ({ label: title, href: `/${slug}` })),
-  { label: "Local Agent", href: "/connect" },
+  { label: "本地代理", href: "/connect" },
 ];
 
 export function WorkspaceControls() {
@@ -39,7 +39,7 @@ export function WorkspaceControls() {
         onOpenChange={setCommandOpen}
         items={destinations.map(({ label, href }) => ({ label, onSelect: () => router.push(href) }))}
         trigger={
-          <Button variant="ghost" size="icon" aria-label="Open command menu" aria-keyshortcuts="Control+K Meta+K">
+          <Button variant="ghost" size="icon" aria-label="打开命令菜单" aria-keyshortcuts="Control+K Meta+K">
             <Search aria-hidden="true" />
           </Button>
         }
@@ -49,14 +49,14 @@ export function WorkspaceControls() {
           <Button
             variant="ghost"
             size="icon"
-            aria-label="Toggle color theme"
+            aria-label="切换明暗主题"
             onClick={() => setTheme(resolvedTheme === "light" ? "dark" : "light")}
           >
             <Sun className="hidden dark:block" aria-hidden="true" />
             <Moon className="dark:hidden" aria-hidden="true" />
           </Button>
         </TooltipTrigger>
-        <TooltipContent>Toggle color theme</TooltipContent>
+        <TooltipContent>切换明暗主题</TooltipContent>
       </Tooltip>
     </>
   );

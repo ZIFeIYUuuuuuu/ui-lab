@@ -147,8 +147,8 @@ export function scanComponents(syntax: Map<string, SyntaxFile>, routes: ProjectR
         if (ts.isCallExpression(child) && /(?:^|\.)createElement$/.test(child.expression.getText(ast))) renders = true;
         if (ts.isJsxAttribute(child)) {
           const name = child.name.getText(ast);
-          if (name === "className") style.add("Class names");
-          else if (name === "style") style.add("Inline styles");
+          if (name === "className") style.add("类名");
+          else if (name === "style") style.add("内联样式");
         }
       });
       const annotated = ts.isCallExpression(original) && wrapper.test(original.expression.getText(ast));
@@ -170,7 +170,7 @@ export function scanComponents(syntax: Map<string, SyntaxFile>, routes: ProjectR
         styleSummary: [...style],
       };
       if (record.dependencies.some((value) => /\.module\.(?:css|scss|sass|less)$/.test(value))) record.styleSummary.push("CSS Modules");
-      if (record.variants.length) record.styleSummary.push("Class variants");
+      if (record.variants.length) record.styleSummary.push("类名变体");
       records.set(id, record);
       declarations.set(name, record);
       if (exportAs) available.set(exportAs, record);

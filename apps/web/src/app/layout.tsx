@@ -6,12 +6,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "UI Lab", template: "%s · UI Lab" },
-  description: "A design workspace for frontend projects.",
+  description: "面向前端项目的设计工作台。",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="zh-CN" suppressHydrationWarning>
       <body>
         <WorkspaceProviders>
           <WorkspaceShell>{children}</WorkspaceShell>

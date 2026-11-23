@@ -13,10 +13,10 @@ import { EmptyState } from "@/components/workspace/page-content";
 import { ProjectReport } from "./report";
 
 export const statusLabels: Record<ProjectSummary["status"], string> = {
-  ready: "Ready to scan",
-  scanning: "Scanning project",
-  completed: "Scan complete",
-  failed: "Scan failed",
+  ready: "待扫描",
+  scanning: "正在扫描项目",
+  completed: "扫描完成",
+  failed: "扫描失败",
 };
 
 export function ProjectWorkspace() {
@@ -47,10 +47,10 @@ export function ProjectWorkspace() {
     return (
       <EmptyState
         icon={<Folder size={19} aria-hidden="true" />}
-        title="Connect the Local Agent"
-        description="An active local session is required to authorize and inspect a directory."
+        title="连接本地代理"
+        description="连接本地代理后即可授权并扫描目录。"
       >
-        <Button asChild variant="outline"><Link href="/connect">View connection setup</Link></Button>
+        <Button asChild variant="outline"><Link href="/connect">前往连接</Link></Button>
       </EmptyState>
     );
   }
@@ -61,19 +61,19 @@ export function ProjectWorkspace() {
         <CardContent className="grid gap-4">
           <div className="grid gap-1.5">
             <Folder size={22} className="mb-1 text-muted-foreground" aria-hidden="true" />
-            <h2 className="text-lg font-semibold">Authorize a project</h2>
+            <h2 className="text-lg font-semibold">授权项目</h2>
             <p className="text-sm text-muted-foreground">
-              Enter the absolute path to a directory containing package.json. The Agent grants read-only access for this session.
+              请输入包含 package.json 的项目目录绝对路径。本次会话仅获得只读权限。
             </p>
           </div>
           <form className="grid gap-3" onSubmit={authorizeDirectory}>
             <label className="grid gap-2 text-sm">
-              Absolute project path
+              项目绝对路径
               <Input value={directory} onChange={(event) => setDirectory(event.target.value)}
                 placeholder="/Users/you/projects/frontend" autoComplete="off" spellCheck={false} required maxLength={4096} />
             </label>
             <Button className="w-fit" type="submit" disabled={busy || !directory.trim()}>
-              {busy ? "Authorizing…" : "Authorize directory"}
+              {busy ? "正在授权…" : "授权目录"}
             </Button>
           </form>
           {feedback && <p role="alert" className="text-sm text-muted-foreground">{feedback}</p>}
@@ -89,8 +89,8 @@ export function ProjectWorkspace() {
     <div className="grid min-w-0 gap-7">
       <section aria-labelledby="projects-heading">
         <div className="section-heading">
-          <h2 id="projects-heading">Authorized project</h2>
-          <Link href="/connect">Manage connection</Link>
+          <h2 id="projects-heading">已授权项目</h2>
+          <Link href="/connect">管理连接</Link>
         </div>
         <Card className="py-4">
           <CardContent className="flex flex-wrap items-start justify-between gap-5 px-4 sm:px-6">
@@ -109,13 +109,13 @@ export function ProjectWorkspace() {
                 <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                   <Badge variant="outline" role="status">{statusLabels[project.status]}</Badge>
                   {project.scannedAt
-                    ? <time dateTime={project.scannedAt}>Last scan {new Date(project.scannedAt).toLocaleString()}</time>
-                    : <span>No scan recorded</span>}
+                    ? <time dateTime={project.scannedAt}>上次扫描 {new Date(project.scannedAt).toLocaleString("zh-CN")}</time>
+                    : <span>暂无扫描记录</span>}
                 </div>
               </div>
             </div>
             <Button disabled={busy || scanning} onClick={() => void scanProject(project.id)}>
-              <ScanLine aria-hidden="true" /> {scanning ? "Scanning…" : "Scan project"}
+              <ScanLine aria-hidden="true" /> {scanning ? "正在扫描…" : "扫描项目"}
             </Button>
           </CardContent>
         </Card>
@@ -124,7 +124,7 @@ export function ProjectWorkspace() {
       </section>
       {report ? <ProjectReport key={report.scanVersion} report={report} /> : (
         <p aria-live="polite" className="text-sm text-muted-foreground">
-          {scanning ? "Reading the authorized project directory…" : "Scan the project to load its local inventory. Codex receives only framework names and inventory counts."}
+          {scanning ? "正在读取已授权的项目目录…" : "扫描后可查看本地报告。Codex 仅接收框架名称和统计数量。"}
         </p>
       )}
     </div>

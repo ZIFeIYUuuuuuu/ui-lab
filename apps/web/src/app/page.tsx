@@ -11,26 +11,26 @@ export default function Home() {
     <>
       <PageHeading
         title="UI Lab"
-        description="A design workspace for improving frontend projects with Codex."
+        description="用 Codex 改进前端项目的设计工作台。"
       />
       <section className="connect-panel" aria-labelledby="connect-heading">
         <div className="connect-copy">
           <span className="tile-icon connect-icon"><Plug size={19} aria-hidden="true" /></span>
-          <h2 id="connect-heading">Connect your development environment</h2>
-          <p>Use the Local Agent to work with Codex and your frontend projects on this machine.</p>
-          <Button className="mt-5" size="lg" asChild><Link href="/connect">View connection setup</Link></Button>
+          <h2 id="connect-heading">连接开发环境</h2>
+          <p>通过本地代理，在这台电脑上使用 Codex 分析前端项目。</p>
+          <Button className="mt-5" size="lg" asChild><Link href="/connect">前往连接</Link></Button>
         </div>
         <ConnectionDiagram />
       </section>
       <section className="workspace-section" aria-labelledby="recent-heading">
         <div className="section-heading">
-          <h2 id="recent-heading">Recent projects</h2>
-          <Link href="/projects">View all projects</Link>
+          <h2 id="recent-heading">最近项目</h2>
+          <Link href="/projects">查看所有项目</Link>
         </div>
         <RecentProjects />
       </section>
       <section className="workspace-section" aria-labelledby="tools-heading">
-        <div className="section-heading"><h2 id="tools-heading">Explore the workspace</h2></div>
+        <div className="section-heading"><h2 id="tools-heading">探索工作台</h2></div>
         <div className="module-grid">
           {sections.slice(1).map(({ slug, icon: Icon, title, description }) => (
             <Link className="module-card" key={slug} href={`/${slug}`}>

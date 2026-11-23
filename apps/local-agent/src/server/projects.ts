@@ -8,7 +8,7 @@ import { scanProject } from "../scanner/scanner.ts";
 type ProjectRecord = ProjectInspection & { root: AuthorizedRoot; revision: number };
 
 function scanError(error: unknown): ScanError {
-  return error instanceof ScanFailure ? error.detail : { code: "scan-failed", message: "The directory could not be scanned." };
+  return error instanceof ScanFailure ? error.detail : { code: "scan-failed", message: "无法扫描此目录。" };
 }
 
 export function createProjects() {
@@ -27,14 +27,14 @@ export function createProjects() {
   async function authorize(directory: string, signal: AbortSignal): Promise<ProjectInspection> {
     signal.throwIfAborted();
     if (grants.has(signal)) {
-      throw new ScanFailure({ code: "access-denied", message: "Revoke this session before authorizing a different directory." });
+      throw new ScanFailure({ code: "access-denied", message: "请撤销当前会话的授权，再授权其他目录。" });
     }
     const root = await grantRoot(directory, signal);
     const pkg = await readProjectPackage(root, signal);
     const manifest = detectProject(root, pkg, new Map(), []);
     signal.throwIfAborted();
     if (grants.has(signal)) {
-      throw new ScanFailure({ code: "access-denied", message: "A directory is already authorized for this session." });
+      throw new ScanFailure({ code: "access-denied", message: "当前会话已授权一个目录。" });
     }
 
     const project: ProjectSummary = {
@@ -81,7 +81,7 @@ export function createProjects() {
         } catch {
           session.throwIfAborted();
           record.report = { ...local, codex: {
-            status: "failed", error: { code: "codex-failed", message: "Codex could not complete its read-only analysis. Check the local Codex installation and sign-in." },
+            status: "failed", error: { code: "codex-failed", message: "Codex 未能完成只读分析。请检查本机 Codex 是否已安装并登录。" },
           } };
         }
         record.project = { ...record.project, status: "completed" };

@@ -28,15 +28,15 @@ export function useAgent() {
 }
 
 export const connectionLabels: Record<AgentConnectionState["status"], string> = {
-  "not-installed": "Agent not installed",
-  "not-running": "Agent not running",
-  running: "Agent running",
-  "awaiting-pairing": "Awaiting pairing",
-  connected: "Connected",
-  scanning: "Scanning",
-  disconnected: "Disconnected",
-  revoked: "Authorization revoked",
-  error: "Connection error",
+  "not-installed": "本地代理未安装",
+  "not-running": "本地代理未运行",
+  running: "本地代理运行中",
+  "awaiting-pairing": "等待配对",
+  connected: "已连接",
+  scanning: "扫描中",
+  disconnected: "已断开",
+  revoked: "已撤销授权",
+  error: "连接出错",
 };
 
 export function LocalAgentProvider({ children }: { children: ReactNode }) {
@@ -90,7 +90,7 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
             }
             setState({ status: snapshot.scanning ? "scanning" : "connected", session: snapshot });
           } else {
-            setState({ status: "error", message: "The Local Agent returned an unexpected session response." });
+            setState({ status: "error", message: "本地代理返回了无法识别的会话状态。" });
           }
         } else {
           const response = await requestAgent("/v1/health");
@@ -98,7 +98,7 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
           if (stale()) return;
           if (!response.ok || data.protocol !== AGENT_PROTOCOL || typeof data.pairingAvailable !== "boolean") {
             setCanPair(false);
-            setState({ status: "error", message: "The service on the Agent port is incompatible." });
+            setState({ status: "error", message: "本地代理端口上的服务与当前版本不兼容。" });
             return;
           }
           setCanPair(data.pairingAvailable);
@@ -129,11 +129,11 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
       const body: AgentPairingRequest = { code };
       const response = await requestAgent("/v1/pair", { method: "POST", body });
       if (!response.ok) return (await errorCode(response)) === "already-paired"
-        ? "An Agent session is already active. Disconnect it or type revoke in the Agent terminal."
-        : "The code was invalid or expired. Type pair in the Agent terminal for a fresh code.";
+        ? "已有活跃会话。请先断开，或者在代理终端输入 revoke。"
+        : "配对码无效或已过期。请在代理终端输入 pair 获取新码。";
       const data: Partial<AgentPairingResponse> = await response.json();
       if (typeof data.token !== "string" || !/^[A-Za-z0-9_-]{43}$/.test(data.token) || !isAgentIdentity(data.session)) {
-        return "The Local Agent returned an invalid pairing response.";
+        return "本地代理返回了无效的配对结果。";
       }
       token.current = data.token;
       lastRevision.current = undefined;
@@ -145,7 +145,7 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
       setState({ status: "connected", session: data.session });
       return undefined;
     } catch {
-      return "The Local Agent could not be reached. Check that it is running.";
+      return "无法连接本地代理。请确认代理已启动。";
     }
   }
 
@@ -154,7 +154,7 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
     if (!sessionToken) return undefined;
     try {
       const response = await requestAgent(`/v1/${reason}`, { method: "POST", token: sessionToken });
-      if (!response.ok && response.status !== 401) return "The Local Agent could not end this session.";
+      if (!response.ok && response.status !== 401) return "本地代理未能结束会话。";
       const code = response.status === 401 ? await errorCode(response) : undefined;
       if (token.current !== sessionToken && token.current !== undefined) return undefined;
       token.current = undefined;
@@ -166,7 +166,7 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
       setState({ status: endReason.current });
       return undefined;
     } catch {
-      return "The Agent could not be reached. To revoke immediately, type revoke in its terminal or stop the Agent.";
+      return "无法连接本地代理。若需立即撤销，请在代理终端输入 revoke 或停止代理。";
     }
   }
 
@@ -175,24 +175,24 @@ export function LocalAgentProvider({ children }: { children: ReactNode }) {
     body: ProjectAuthorizationRequest | ProjectScanRequest,
   ) {
     const sessionToken = token.current;
-    if (!sessionToken) return "Pair the Local Agent before accessing projects.";
+    if (!sessionToken) return "请先与本地代理配对。";
     mutationEpoch.current++;
 
     try {
       const response = await requestAgent(endpoint, { token: sessionToken, method: "POST", body });
       if (!response.ok) {
         const error = await response.json().catch(() => undefined);
-        return typeof error?.message === "string" ? error.message.slice(0, 240) : "The Agent could not complete the project request.";
+        return typeof error?.message === "string" ? error.message.slice(0, 240) : "本地代理未能完成项目请求。";
       }
       const record: ProjectInspection = await response.json();
-      if (sessionToken !== token.current) return "This Agent session has ended.";
+      if (sessionToken !== token.current) return "本地代理会话已结束。";
       setProjects([record]);
       if (record.project.status === "scanning") {
         setState((current) => current.status === "connected" ? { ...current, status: "scanning" } : current);
       }
       return undefined;
     } catch {
-      return "The Local Agent could not be reached.";
+      return "无法连接本地代理。";
     } finally {
       // A heartbeat might have started while the mutation was in flight.
       mutationEpoch.current++;

@@ -56,7 +56,7 @@ export function scanDesign(files: Map<string, SourceFile>, syntax: Map<string, S
       });
     } catch {
       if (warnings.length < 30) warnings.push({
-        code: "partial-scan", relativePath: file.relativePath, message: "CSS could not be parsed.",
+        code: "partial-scan", relativePath: file.relativePath, message: "无法解析此 CSS 文件。",
       });
     }
   }

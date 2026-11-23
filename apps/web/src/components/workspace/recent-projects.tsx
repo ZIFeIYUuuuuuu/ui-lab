@@ -8,7 +8,7 @@ import { EmptyState } from "./page-content";
 export function RecentProjects() {
   const { projects } = useAgent();
   if (!projects.length) {
-    return <EmptyState icon={<Folder size={19} aria-hidden="true" />} title="No recent projects" description="Projects you authorize will appear here while connected." />;
+    return <EmptyState icon={<Folder size={19} aria-hidden="true" />} title="暂无最近项目" description="连接期间，已授权的项目会显示在这里。" />;
   }
 
   return (
