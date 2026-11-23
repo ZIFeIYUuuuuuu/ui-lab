@@ -23,7 +23,8 @@ test("curated gallery and public index agree with evidence-derived audit", async
   expect(audit.summary.available).toBe(audit.entries.filter(({ preview }) => preview.sourceKind !== "UNAVAILABLE").length);
   expect(featured).toHaveLength(audit.summary.featured);
   for (const { id, curation, preview, sourceAccess } of featured) {
-    expect(curation.curationScore, id).toBeGreaterThanOrEqual(85);
+    expect(curation.reviewMethod, id).toBe("FULL_INTERACTION_REVIEW");
+    expect(Object.values(curation.showcaseChecks).every(Boolean), id).toBe(true);
     expect(preview.qualityLevel, id).toBeGreaterThanOrEqual(2);
     expect(preview.qualityEvidence.length, id).toBeGreaterThan(0);
     expect(preview.implementationFiles.length, id).toBeGreaterThan(0);

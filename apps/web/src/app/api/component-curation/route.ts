@@ -20,15 +20,18 @@ export function GET() {
       ...gallerySummary(entries, registry.length),
       curated: Object.fromEntries(Object.keys(curationLabels).map((status) =>
         [status, entries.filter(({ curation }) => curation.curationStatus === status).length])),
+      registryCurated: countBy(registry.map(({ curation }) => curation.curationStatus)),
+      featuredQuality: countBy(entries.filter(({ curation }) => curation.curationStatus === "FEATURED_SHOWCASE")
+        .map(({ preview }) => String(preview.qualityLevel))),
       quality: countBy(entries.map(({ preview }) => String(preview.qualityLevel))),
       license: countBy(registry.map(({ licenseStatus }) => licenseStatus)),
       publicReferenceCount: references.length,
     },
-    entries: entries.map(({ id, name, docs, curation, preview, sourceAccess, license, library, dependencies }) => {
+    entries: entries.map(({ id, name, docs, curation, preview, sourceAccess, license, library, libraryId, componentType, dependencies }) => {
       const component = components.get(id);
       const source = component && audits.get(component.libraryId)?.items.find(({ slug }) => id.split("/")[1] === slug);
       return {
-        id, name, docs, library, provenance: component ? "registry" : "public-demo", curation, preview, sourceAccess, license,
+        id, name, docs, library, componentId: id, componentName: name, sourceLibrary: libraryId, componentType, provenance: component ? "registry" : "public-demo", curation, preview, sourceAccess, license,
         dependencies, declaredDependencies: source?.declaredDependencies ?? null,
         pinnedCommit: component?.sourceCommit ?? null, catalogueStatus: source?.status ?? null,
         licenseEvidence: component?.license.evidence ?? [],

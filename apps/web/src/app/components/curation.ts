@@ -1,15 +1,15 @@
-import type { Component, Library } from "@ui-lab/component-registry";
+import { normalizeComponentType, type Component, type Library } from "@ui-lab/component-registry";
 import { getSourceAudit } from "@ui-lab/component-registry/coverage";
 import type { PreviewDefinition } from "../component-preview/definitions";
 import type { CurationStatus, ShowcaseCategory } from "./curation-types";
 
 type Dimensions = {
-  visualUniqueness: number;
-  interactionInnovation: number;
-  motionQuality: number;
-  practicalValue: number;
-  previewFeasibility: number;
-  sourceReliability: number;
+  visualUniqueness: number | null;
+  interactionInnovation: number | null;
+  motionQuality: number | null;
+  practicalValue: number | null;
+  previewQuality: PreviewDefinition["qualityLevel"];
+  sourceReliability: "PINNED_CATALOG" | "PUBLIC_DEMO" | "UNVERIFIED";
 };
 
 type Profile = {
@@ -37,85 +37,133 @@ const reviewed: Readonly<Record<string, Profile>> = {
   "react-bits/threads": { category: "background", reason: "成组曲线随时间和指针偏移，用于低密度的背景层。", merit: [25, 18, 19, 12] },
 };
 
-const advanced = new Set([
-  "shadcn-ui/command", "shadcn-ui/combobox", "shadcn-ui/calendar", "shadcn-ui/resizable", "shadcn-ui/input-otp",
-  "base-ui/autocomplete", "base-ui/combobox", "base-ui/otp-field", "cult-ui/kanban-board", "cult-ui/halo-dropzone",
-  "react-bits/infinite-menu", "react-bits/card-nav", "react-bits/elastic-slider", "animate-ui/combobox",
-]);
-const basics = new Set([
+// Catalog triage records the role of standard primitives and multi-state patterns.
+const advancedPatterns: Readonly<Record<string, string>> = {
+  autocomplete: "建议列表与文本输入联动",
+  combobox: "组合文本输入、候选筛选和选择状态",
+  calendar: "跨日期的选择与导航",
+  command: "检索并执行动作",
+  "command-menu": "检索并执行动作",
+  resizable: "面板之间连续分配空间",
+  "input-otp": "多位验证码的输入与焦点管理",
+  "otp-field": "多位验证码的输入与焦点管理",
+  "kanban-board": "跨列组织任务状态",
+  "halo-dropzone": "文件拖放与上传反馈",
+  "infinite-menu": "连续浏览和选择菜单项",
+  "card-nav": "以可展开卡片呈现导航层级",
+  "elastic-slider": "连续值调整与弹性反馈",
+};
+const primitives = new Set([
   "accordion", "alert", "alert-dialog", "avatar", "badge", "breadcrumb", "button", "card", "checkbox", "checkbox-group",
   "collapsible", "context-menu", "dialog", "dropdown-menu", "field", "fieldset", "form", "hover-card", "input", "kbd",
   "label", "menu", "menubar", "meter", "native-select", "navigation-menu", "number-field", "pagination", "popover",
-  "preview-card", "progress", "radio-group", "scroll-area", "select", "separator", "sheet", "skeleton", "slider", "spinner",
+  "preview-card", "progress", "radio", "radio-group", "scroll-area", "select", "separator", "sheet", "skeleton", "slider", "spinner",
   "switch", "tabs", "textarea", "toggle", "toggle-group", "tooltip",
 ]);
+const primitiveProviders = new Set(["base-ui", "radix-ui", "shadcn-ui", "animate-ui", "cult-ui"]);
 const redundant: Readonly<Record<string, string>> = {
   "animate-ui/github-stars-button": "animate-ui/github-stars",
   "animate-ui/theme-toggler-button": "animate-ui/theme-toggler",
 };
 
 export type Curation = Dimensions & {
-  curationScore: number;
   curationReason: string;
   curationStatus: CurationStatus;
   category: ShowcaseCategory | null;
-  reviewMethod: "editorial" | "catalog-triage";
+  reviewMethod: "FULL_INTERACTION_REVIEW" | "BROWSER_VISUAL_REVIEW" | "CATALOG_TRIAGE";
   reviewEvidence: string[];
+  showcaseChecks: {
+    traceableSource: boolean;
+    licenseCleared: boolean;
+    internalPreview: boolean;
+    chromiumBehavior: boolean;
+    designRationale: boolean;
+    noBlockingDefects: boolean;
+  };
 };
 
-export function curate(component: Component, library: Library, preview: PreviewDefinition): Curation {
-  const profile = reviewed[component.id];
-  const slug = component.id.split("/")[1];
-  const item = getSourceAudit(library.id, library.sourceCommit)?.items.find((candidate) => candidate.slug === slug);
-  const duplicate = redundant[component.id];
-  const isAdvanced = advanced.has(component.id);
-  const isBasic = basics.has(slug);
-  const sourceVerified = item?.status === "verified" && component.sourceCommit === library.sourceCommit;
-  const knownLicense = component.licenseStatus === "OPEN_SOURCE" || component.licenseStatus === "FREE_RESTRICTED";
-  const licensedPreview = knownLicense && component.license.evidence.length > 0 && (
-    preview.sourceKind === "UI_LAB_RECREATED"
-      ? preview.validationStatus === "VERIFIED" && Boolean(preview.referenceDemoUrl && preview.implementationSkillName)
-      : Boolean(preview.upstream) && component.sourceAccess === "allowed" && component.licenseStatus === "OPEN_SOURCE"
-  );
-  const proven = preview.qualityLevel >= 2 && preview.qualityEvidence.length > 0;
-  const [visualUniqueness, interactionInnovation, motionQuality, practicalValue] = profile?.merit
-    ?? (duplicate ? [8, 8, 8, 8] : isAdvanced ? [17, 24, 15, 15] : isBasic ? [12, 13, 9, 15] : [18, 14, 14, 10]);
-  const previewFeasibility = proven ? 10 : preview.qualityLevel === 1 ? 6 : component.demoUrl || component.sourceAccess === "allowed" ? 4 : 1;
-  const sourceReliability = sourceVerified ? 5 : 0;
-  const curationScore = visualUniqueness + interactionInnovation + motionQuality + practicalValue + previewFeasibility + sourceReliability;
-  const curationStatus: CurationStatus = duplicate ? "EXCLUDED"
-    : profile && curationScore >= 85 && licensedPreview && sourceVerified && proven ? "FEATURED_SHOWCASE"
-      : isAdvanced && sourceVerified ? "ADVANCED_COMPONENT" : isBasic ? "FOUNDATION_REFERENCE" : "RESEARCH_CANDIDATE";
-  const curationReason = duplicate ? `同一动效的按钮封装，索引保留；展厅以 ${duplicate} 为研究入口。`
-    : profile ? profile.reason
-      : isAdvanced ? "具有多状态工作流、复杂输入或导航，保留在高级组件索引。"
-        : isBasic ? "通用界面原语，保留源码、实现参考及下游关联。"
-          : "已按目录与元数据初筛。独立价值、许可或浏览器行为仍需逐项复核。";
+type ShowcaseInput = {
+  profile?: Profile;
+  preview: PreviewDefinition;
+  sourceReliability: Curation["sourceReliability"];
+  licenseCleared: boolean;
+  evidence: string[];
+};
+
+function review({ profile, preview, sourceReliability, licenseCleared, evidence }: ShowcaseInput) {
+  const [visualUniqueness, interactionInnovation, motionQuality, practicalValue] = profile?.merit ?? [null, null, null, null];
+  const chromiumBehavior = preview.qualityLevel >= 2 && preview.verifiedBehaviors.length > 0
+    && preview.qualityEvidence.length > 0 && preview.lastQualityAudit !== null;
+  const showcaseChecks: Curation["showcaseChecks"] = {
+    traceableSource: sourceReliability !== "UNVERIFIED",
+    licenseCleared,
+    internalPreview: preview.sourceKind !== "UNAVAILABLE" && preview.implementationFiles.length > 0,
+    chromiumBehavior,
+    designRationale: Boolean(profile?.reason.trim()),
+    noBlockingDefects: chromiumBehavior && !blockingDefects.has(preview.componentId),
+  };
   return {
-    visualUniqueness, interactionInnovation, motionQuality, practicalValue, previewFeasibility, sourceReliability,
-    curationScore, curationReason, curationStatus, category: profile?.category ?? null,
-    reviewMethod: profile || duplicate ? "editorial" : "catalog-triage",
-    reviewEvidence: [
-      library.repository, component.documentationUrl,
-      ...(component.demoUrl ? [component.demoUrl] : []),
-      ...(item?.evidencePath ? [`${library.repository}/blob/${library.sourceCommit}/${item.evidencePath}`] : []),
-      ...component.license.evidence.map(({ url }) => url), ...preview.qualityEvidence,
-    ].filter((value, index, values) => values.indexOf(value) === index),
+    visualUniqueness, interactionInnovation, motionQuality, practicalValue, sourceReliability,
+    previewQuality: preview.qualityLevel, category: profile?.category ?? null, showcaseChecks,
+    reviewMethod: chromiumBehavior ? "FULL_INTERACTION_REVIEW" as const : "CATALOG_TRIAGE" as const,
+    reviewEvidence: [...new Set([...evidence, ...preview.qualityEvidence])],
   };
 }
 
+// Track known defects that prevent a preview from being shown, even when it has passed a prior review.
+const blockingDefects = new Set<string>();
+
+function independentPreview(preview: PreviewDefinition) {
+  return preview.sourceKind === "UI_LAB_RECREATED" && Boolean(preview.referenceDemoUrl)
+    && preview.implementationSkillName === "frontend-recreation" && !preview.upstream;
+}
+
+export function curate(component: Component, library: Library, preview: PreviewDefinition): Curation {
+  const profile: Profile | undefined = reviewed[component.id];
+  const slug = component.id.split("/")[1];
+  const item = getSourceAudit(library.id, library.sourceCommit)?.items.find((candidate) => candidate.slug === slug);
+  const duplicate = redundant[component.id];
+  const type = normalizeComponentType(slug, component.category);
+  const advanced = advancedPatterns[type] ?? advancedPatterns[slug];
+  const basic = primitiveProviders.has(library.id) && primitives.has(slug);
+  const traceable = item?.status === "verified" && component.sourceCommit === library.sourceCommit;
+  const hasLicense = component.license.evidence.length > 0;
+  const licenseCleared = hasLicense && (independentPreview(preview)
+    ? ["OPEN_SOURCE", "FREE_RESTRICTED"].includes(component.licenseStatus)
+    : component.sourceAccess === "allowed" && component.licenseStatus === "OPEN_SOURCE"
+      && preview.upstream?.commit === component.sourceCommit && Boolean(preview.upstream.notices.length));
+  const assessment = review({
+    profile, preview, licenseCleared, sourceReliability: traceable ? "PINNED_CATALOG" : "UNVERIFIED",
+    evidence: [
+      library.repository, component.documentationUrl,
+      ...(component.demoUrl ? [component.demoUrl] : []),
+      ...(item?.evidencePath ? [`${library.repository}/blob/${library.sourceCommit}/${item.evidencePath}`] : []),
+      ...component.license.evidence.map(({ url }) => url),
+    ],
+  });
+  const featured = !duplicate && Object.values(assessment.showcaseChecks).every(Boolean);
+  const curationStatus: CurationStatus = duplicate ? "EXCLUDED" : featured ? "FEATURED_SHOWCASE"
+    : profile ? "RESEARCH_CANDIDATE" : advanced && traceable ? "ADVANCED_COMPONENT"
+      : basic && traceable ? "FOUNDATION_REFERENCE" : "RESEARCH_CANDIDATE";
+  const curationReason = duplicate ? `同一动效的按钮封装。保留索引，研究入口为 ${duplicate}。`
+    : profile ? profile.reason : advanced && traceable ? `目录记录的开发用途为${advanced}。`
+      : basic && traceable ? `通用 ${type} 原语，供实现参考和下游引用。`
+        : component.demoUrl ? "官方目录列有公开演示，设计价值、授权和交互需逐项核查。"
+          : "保留目录记录，待定位可观察的公开演示及接入证据。";
+  return { ...assessment, curationReason, curationStatus };
+}
+
 export function curatePublicReference(id: string, preview: PreviewDefinition, terms: string): Curation {
-  const profile = reviewed[id];
-  const provenance = [terms, preview.referenceDocumentationUrl, ...preview.qualityEvidence];
-  const [visualUniqueness, interactionInnovation, motionQuality, practicalValue] = profile.merit;
-  const verified = preview.sourceKind === "UI_LAB_RECREATED" && preview.validationStatus === "VERIFIED"
-    && Boolean(preview.referenceDemoUrl && preview.implementationSkillName) && preview.qualityLevel >= 2;
-  const previewFeasibility = verified ? 10 : 6;
-  const sourceReliability = 5;
-  const curationScore = visualUniqueness + interactionInnovation + motionQuality + practicalValue + previewFeasibility + sourceReliability;
+  const profile: Profile | undefined = reviewed[id];
+  const hasPublicDemo = preview.referenceDemoUrl === preview.referenceDocumentationUrl
+    && preview.observedStates.length > 0 && Boolean(preview.referenceDemoUrl);
+  const assessment = review({
+    profile, preview, licenseCleared: Boolean(terms) && hasPublicDemo && independentPreview(preview),
+    sourceReliability: hasPublicDemo ? "PUBLIC_DEMO" : "UNVERIFIED",
+    evidence: [terms, preview.referenceDocumentationUrl].filter(Boolean),
+  });
   return {
-    visualUniqueness, interactionInnovation, motionQuality, practicalValue, previewFeasibility, sourceReliability,
-    curationScore, curationReason: profile.reason, curationStatus: verified && curationScore >= 85 ? "FEATURED_SHOWCASE" : "RESEARCH_CANDIDATE",
-    category: profile.category, reviewMethod: "editorial", reviewEvidence: provenance,
+    ...assessment, curationReason: profile?.reason ?? "公开演示待完成独立设计审阅。",
+    curationStatus: Object.values(assessment.showcaseChecks).every(Boolean) ? "FEATURED_SHOWCASE" : "RESEARCH_CANDIDATE",
   };
 }

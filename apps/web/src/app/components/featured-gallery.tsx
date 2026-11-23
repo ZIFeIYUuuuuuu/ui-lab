@@ -12,7 +12,7 @@ export function FeaturedGallery({ entries, active, summary }: { entries: Entry[]
   const order = Object.keys(showcaseCategories);
   // Start with one example from each available category, then show related examples.
   const byCategory = order.map((category) => visible.filter(({ curation }) => curation.category === category)
-    .sort((a, b) => b.curation.curationScore - a.curation.curationScore));
+    .sort((a, b) => a.name.localeCompare(b.name)));
   const cards = [...byCategory.flatMap((group) => group.slice(0, 1)), ...byCategory.flatMap((group) => group.slice(1))];
 
   return <div data-component-gallery>
