@@ -374,5 +374,16 @@ export const adaptedIntegrations = {
       "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
     ],
     "difference": "使用已安装的 @base-ui/react 1.9.0 发布包，预览主题和示例由 UI Lab 提供。"
+  },
+  "motion-primitives/magnetic": {
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "hashes": [
+      "3fd95392d2c7929336a25e513130c26ae4b57af695fceb01378800cd10522762"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/motion-primitives--magnetic.tsx",
+      "apps/web/src/app/component-preview/upstream/motion-primitives.LICENSE.txt"
+    ],
+    "difference": "使用固定 MIT 源码。UI Lab 演示按钮内容和跟随范围，触屏与减少动态效果下保留可操作按钮。"
   }
 } as const;

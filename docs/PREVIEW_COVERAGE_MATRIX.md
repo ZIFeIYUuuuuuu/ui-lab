@@ -64,7 +64,7 @@ Drawer 是单独的 UI_LAB_ORIGINAL 示例，使用原生模态和底部过渡�
 
 ## P2-5.2.2 站内接入增量
 
-当前 127 条记录中有 38 个站内预览。3 个保留官方源码标签，33 个使用上游适配，2 个为 UI Lab 独立复刻。此外保留一份独立的 UI Lab 原创 Drawer。其余 89 个记录包括 74 个尚待接入的许可允许组件，以及 15 个尚待公开交互证据或独立实现的仅元数据组件。组件详情提供逐项来源、预览状态和缺口。
+当前 127 条记录中有 39 个站内预览。3 个保留官方源码标签，34 个使用上游适配，2 个为 UI Lab 独立复刻。此外保留一份独立的 UI Lab 原创 Drawer。其余 88 个记录包括 73 个尚待接入的许可允许组件，以及 15 个尚待公开交互证据或独立实现的仅元数据组件。组件详情提供逐项来源、预览状态和缺口。
 
 | Registry ID | 运行机制 | 预览行为 |
 | --- | --- | --- |
@@ -82,6 +82,7 @@ Drawer 是单独的 UI_LAB_ORIGINAL 示例，使用原生模态和底部过渡�
 | magic-ui/animated-shiny-text | 固定 MIT 源码和局部关键帧 | 文字高光扫过 |
 | magic-ui/aurora-text | 固定 MIT 源码和局部关键帧 | 彩色文字背景流动 |
 | magic-ui/number-ticker | 固定 MIT 源码 | 数字弹簧变化 |
+| motion-primitives/magnetic | 固定 MIT 源码 | 指针带动按钮，移开后弹回，触屏可直接操作 |
 | shadcn-ui/alert | 固定 MIT 源码 | 同步完成通知 |
 | shadcn-ui/badge | 固定 MIT 源码 | 状态标记 |
 | shadcn-ui/skeleton | 固定 MIT 源码 | 骨架形状 |

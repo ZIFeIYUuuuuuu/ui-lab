@@ -85,5 +85,5 @@ test("plays licensed Button and Magic Card implementations in local isolated fra
   await card.hover({ position: { x: 80, y: 40 } });
   await expect.poll(() => card.evaluate((node) => (node as HTMLElement).style.background)).not.toBe(original);
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect(magicFrame.getByText(/使用静态样式/)).toBeVisible();
+  await expect(magicFrame.getByRole("button", { name: /指针聚光预览/ })).toBeVisible();
 });

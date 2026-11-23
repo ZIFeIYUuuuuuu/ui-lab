@@ -19,6 +19,7 @@ test("searches, previews, compares and deep-links real Registry components", asy
   const filters = page.getByRole("complementary", { name: "组件筛选" });
   await filters.getByRole("combobox", { name: "能力", exact: true }).selectOption("mouse-tracking");
   await filters.getByRole("combobox", { name: "许可证", exact: true }).selectOption("MIT");
+  await expect(page.getByRole("list", { name: "搜索结果" })).toHaveAttribute("aria-busy", "false", { timeout: 20_000 });
   await expect(page.getByRole("heading", { name: "Magic Card", exact: true })).toBeVisible();
   await page.getByRole("button", { name: "加入比较 Magic Card" }).click();
   await page.getByRole("button", { name: "比较组件", exact: true }).click();

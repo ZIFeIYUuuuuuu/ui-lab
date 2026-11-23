@@ -99,9 +99,13 @@
 .spotlightStage[data-lit="true"], .magicFallback[aria-pressed="true"] {
   background:radial-gradient(ellipse at 50% 40%, color-mix(in srgb,var(--primary) 48%,transparent), transparent 70%), var(--card);
 }
-.shiftSample { max-width:100%; display:grid; justify-items:center; gap:.5rem; }
+.shiftSample { width:min(19rem,100%); display:grid; justify-items:center; gap:.5rem; }
 .shift :is(strong,p) { color:var(--foreground); }
 @media (prefers-reduced-motion: reduce) {
   .gradientSample :global(.animate-gradient), .beamLight, .marqueeStage :global(.animate-marquee),
   .typographyEffect :global(.animate-aurora), .typographyEffect :global(.animate-shiny-text) { animation:none; }
 }
+
+.magneticStage { width:min(18rem,100%); min-height:8.5rem; display:grid; place-items:center; }
+
+.magneticTarget { padding:1.25rem 3.25rem; }

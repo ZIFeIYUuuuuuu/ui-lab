@@ -1,11 +1,12 @@
 import { expect, test } from "@playwright/test";
 
 const previews = {
-  "base-ui/button": "执行操作", "base-ui/dialog": "打开设置", "base-ui/tooltip": "同步状态",
+  "base-ui/accordion": "发布要求", "base-ui/button": "执行操作", "base-ui/dialog": "打开设置", "base-ui/tooltip": "同步状态",
   "cult-ui/gradient-heading": "色彩层级", "cult-ui/shift-card": "发布检查", "cult-ui/texture-card": "纹理卡片",
-  "magic-ui/animated-gradient-text": "色彩流动", "magic-ui/border-beam": "边缘光带", "magic-ui/magic-card": "指针聚光预览",
+  "magic-ui/animated-gradient-text": "色彩流动", "magic-ui/border-beam": "沿边缘流动的光带", "magic-ui/magic-card": "指针聚光预览",
   "motion-primitives/animated-group": "重播", "motion-primitives/spotlight": "聚光装饰", "motion-primitives/text-effect": "重播",
   "radix-ui/dialog": "打开确认对话框", "radix-ui/tabs": "项目就绪", "radix-ui/tooltip": "快捷键",
+  "magic-ui/marquee": "结构",
   "shadcn-ui/button": "确认", "shadcn-ui/card": "项目概览", "shadcn-ui/dialog": "打开资料对话框", "shadcn-ui/input": "项目名称",
 };
 
@@ -22,11 +23,15 @@ test("127 Registry entries show live DOM, mount near the viewport and release fr
   const items = page.locator("[data-component-id]");
   await expect(items).toHaveCount(127);
   const listed = Math.round(performance.now() - start);
-  const first = items.first().locator("iframe");
+  const first = page.getByRole("region", { name: "动效精选" }).locator("iframe").first();
   await expect(first).toBeVisible();
   const firstReady = Math.round(performance.now() - start);
   const initialFrames = await page.locator("iframe").count();
   let peak = initialFrames;
+  const initialAutomatic = (await Promise.all(page.frames().map((frame) =>
+    frame.locator('[data-motion-policy="AUTO"][data-motion-running="true"]').count().catch(() => 0))))
+    .reduce((sum, count) => sum + count, 0);
+  expect(initialAutomatic).toBeLessThanOrEqual(4);
   for (const [id, text] of Object.entries(previews)) {
     const item = page.locator(`[data-component-id="${id}"]`);
     await item.locator("[aria-label$='实时预览']").scrollIntoViewIfNeeded();
@@ -34,7 +39,7 @@ test("127 Registry entries show live DOM, mount near the viewport and release fr
     peak = Math.max(peak, await page.locator("iframe").count());
   }
   const allVisited = Math.round(performance.now() - start);
-  expect(peak).toBeLessThan(19);
+  expect(peak).toBeLessThanOrEqual(12);
   await expect(first).toHaveCount(0);
   const running = (await Promise.all(page.frames().map(async (frame) =>
     frame.evaluate(() => document.getAnimations().filter(({ playState }) => playState === "running").length).catch(() => 0))))
@@ -42,7 +47,7 @@ test("127 Registry entries show live DOM, mount near the viewport and release fr
   const longTasks = await page.evaluate(() => (window as unknown as { previewPerformance: { longTasks: number } }).previewPerformance.longTasks);
   await page.getByRole("link", { name: "浏览组件库" }).click();
   await expect(page.locator("iframe")).toHaveCount(0);
-  console.log(JSON.stringify({ listed, firstReady, allVisited, initialFrames, peak, running, longTasks, framesAfterExit: 0 }));
+  console.log(JSON.stringify({ listed, firstReady, allVisited, initialFrames, peak, running, initialAutomatic, longTasks, framesAfterExit: 0 }));
 });
 
 test("uses Base UI, Tabs, Tooltip, Dialog and original Drawer inline", async ({ page }) => {

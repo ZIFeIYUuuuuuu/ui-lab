@@ -11,6 +11,7 @@ import { ShiftCard } from "../upstream/cult-ui--shift-card";
 import TextureCard from "../upstream/cult-ui--texture-card";
 import { AnimatedGradientText } from "../upstream/magic-ui--animated-gradient-text";
 import { BorderBeam } from "../upstream/magic-ui--border-beam";
+import { Magnetic } from "../upstream/motion-primitives--magnetic";
 import { Spotlight } from "../upstream/motion-primitives--spotlight";
 import { AnimatedGroup } from "../upstream/motion-primitives--animated-group";
 import { TextEffect } from "../upstream/motion-primitives--text-effect";
@@ -80,6 +81,14 @@ function ShiftExample({ motionEnabled }: Props) {
   </div>;
 }
 
+function MagneticExample({ pointerMotion }: Props) {
+  const [saved, setSaved] = useState(false);
+  const button = <button className={styles.action} aria-pressed={saved} onClick={() => setSaved(!saved)}>{saved ? "已收藏" : "收藏组件"}</button>;
+  return <div className={styles.magneticStage} data-magnetic-host>
+    {pointerMotion ? <Magnetic range={90} intensity={.9}><div className={styles.magneticTarget}>{button}</div></Magnetic> : button}
+  </div>;
+}
+
 function GradientExample({ animationActive }: Props) {
   return <div className={styles.gradientSample} data-playing={animationActive}><AnimatedGradientText>色彩流动</AnimatedGradientText></div>;
 }
@@ -111,7 +120,7 @@ export const showcases: Partial<Record<string, ComponentType<Props>>> = {
   "shadcn-ui/button": ButtonExample, "shadcn-ui/card": CardExample, "shadcn-ui/dialog": RecreatedDialog, "shadcn-ui/sheet": RecreatedSheet,
   "shadcn-ui/input": () => <label className={styles.controls}>项目名称<Input className={styles.input} placeholder="输入项目名称" /></label>,
   "magic-ui/magic-card": MagicExample, "magic-ui/animated-gradient-text": GradientExample, "magic-ui/border-beam": BeamExample,
-  "motion-primitives/spotlight": SpotlightExample, "motion-primitives/animated-group": GroupExample, "motion-primitives/text-effect": TextExample,
+  "motion-primitives/magnetic": MagneticExample, "motion-primitives/spotlight": SpotlightExample, "motion-primitives/animated-group": GroupExample, "motion-primitives/text-effect": TextExample,
   "cult-ui/gradient-heading": () => <GradientHeading>色彩层级</GradientHeading>,
   "cult-ui/shift-card": ShiftExample,
   "cult-ui/texture-card": () => <TextureCard className={styles.texture}><h2>纹理卡片</h2><p>浅层边框与背景纹理</p></TextureCard>,

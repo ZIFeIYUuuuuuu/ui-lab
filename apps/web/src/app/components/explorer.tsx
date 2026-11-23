@@ -52,7 +52,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
 
   useEffect(() => {
     const url = "/components" + (params ? `?${params}` : "");
-    if (location.pathname + location.search !== url) history.replaceState(history.state, "", url);
+    if (location.pathname === "/components" && location.pathname + location.search !== url) history.replaceState(null, "", url);
   }, [params]);
 
   useEffect(() => {
@@ -116,7 +116,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
           {gallery.featured.map((entry) => <li key={entry.id} className="min-w-0 overflow-hidden rounded-xl border border-border bg-card">
             <InlinePreview name={entry.name} definition={entry.preview} />
             <div className="flex flex-wrap items-center gap-2 p-3">
-              <Link className="mr-auto text-sm font-semibold underline-offset-4 hover:underline" href={componentPath(entry.id)}>{entry.name}</Link>
+              <Link className="mr-auto text-sm font-semibold underline-offset-4 hover:underline" prefetch={false} href={componentPath(entry.id)}>{entry.name}</Link>
               <span className="text-xs text-muted-foreground">{motionLabels[motionPolicy(entry.id)]}</span>
             </div>
           </li>)}
@@ -169,7 +169,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
                 <div className="relative isolate grid min-w-0 gap-3 p-4">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div><p className="text-xs text-muted-foreground">{entry.library} · {options.group.find(({ value }) => value === entry.group)?.label}{entry.category === "decoration" && " · 装饰原语"}</p>
-                    <h2 className="text-lg font-semibold"><Link className="underline-offset-4 hover:underline after:absolute after:inset-0" href={componentPath(entry.id) + detailSuffix}>{entry.name}</Link></h2>
+                    <h2 className="text-lg font-semibold"><Link className="underline-offset-4 hover:underline after:absolute after:inset-0" prefetch={false} href={componentPath(entry.id) + detailSuffix}>{entry.name}</Link></h2>
                   </div>
                   <Badge variant="outline">{entry.license} · {entry.licenseStatus}</Badge>
                 </div>
@@ -187,7 +187,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
                     {entry.preview.upstream?.notices[0] && <a className="underline" href={entry.preview.upstream.notices[0]}>许可证</a>}</p>
                 </details>
                 <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-2">
-                  <Link className="relative z-10 text-sm underline-offset-4 hover:underline" aria-label={`打开 ${entry.name} 组件详情`} href={componentPath(entry.id) + detailSuffix}>组件详情</Link>
+                  <Link className="relative z-10 text-sm underline-offset-4 hover:underline" aria-label={`打开 ${entry.name} 组件详情`} prefetch={false} href={componentPath(entry.id) + detailSuffix}>组件详情</Link>
                   <Button className="relative z-10" size="sm" variant={isSelected ? "secondary" : "ghost"} aria-pressed={isSelected}
                     disabled={!isSelected && selected.length === 4} onClick={() => toggle(entry)}>
                     {isSelected ? "移出比较" : "加入比较"} <span className="sr-only">{entry.name}</span>

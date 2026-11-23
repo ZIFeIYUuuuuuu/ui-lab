@@ -41,7 +41,7 @@ export function Comparison({ entries, stack, pathSuffix }: { entries: Entry[]; s
             <thead className="bg-muted">
               <tr><th scope="col" className="w-28 p-3">维度</th>{entries.map((entry) => (
                 <th scope="col" className="break-words p-3" key={entry.id}>
-                  <Link className="underline" href={componentPath(entry.id) + pathSuffix}>{entry.name}</Link>
+                  <Link className="underline" prefetch={false} href={componentPath(entry.id) + pathSuffix}>{entry.name}</Link>
                   <p className="mt-1 font-normal text-muted-foreground">{entry.library}</p>
                 </th>
               ))}</tr>

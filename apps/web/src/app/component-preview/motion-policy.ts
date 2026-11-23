@@ -3,7 +3,7 @@ export type MotionPolicy = "AUTO" | "HOVER" | "INTERACTIVE" | "ONCE" | "STATIC";
 const policies: Partial<Record<string, MotionPolicy>> = {
   "magic-ui/animated-gradient-text": "AUTO", "magic-ui/border-beam": "AUTO", "magic-ui/marquee": "AUTO",
   "magic-ui/animated-shiny-text": "AUTO", "magic-ui/aurora-text": "AUTO",
-  "magic-ui/magic-card": "HOVER", "motion-primitives/spotlight": "HOVER", "cult-ui/shift-card": "HOVER",
+  "motion-primitives/magnetic": "HOVER", "magic-ui/magic-card": "HOVER", "motion-primitives/spotlight": "HOVER", "cult-ui/shift-card": "HOVER",
   "motion-primitives/animated-group": "ONCE", "motion-primitives/text-effect": "ONCE", "magic-ui/number-ticker": "ONCE",
   "base-ui/button": "INTERACTIVE", "base-ui/dialog": "INTERACTIVE", "base-ui/tooltip": "INTERACTIVE",
   "base-ui/accordion": "INTERACTIVE", "base-ui/checkbox": "INTERACTIVE", "base-ui/collapsible": "INTERACTIVE",
