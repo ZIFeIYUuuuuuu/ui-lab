@@ -9,8 +9,8 @@ const sampleIds = ["shadcn-ui/button", "radix-ui/dialog", "base-ui/button", "mag
 describe("component registry", () => {
   it("indexes real components and records their pinned license and source evidence", () => {
     const libraries = listLibraries();
-    expect(libraries.map(({ id }) => id)).toEqual(["shadcn-ui", "radix-ui", "base-ui", "magic-ui", "motion-primitives", "cult-ui"]);
-    expect(listComponents()).toHaveLength(127);
+    expect(libraries.map(({ id }) => id)).toEqual(["shadcn-ui", "radix-ui", "base-ui", "magic-ui", "motion-primitives", "cult-ui", "react-bits", "animate-ui"]);
+    expect(listComponents()).toHaveLength(670);
     expect(getLibrary("magic-ui")?.license.status).toBe("OPEN_CORE_PAID_EXTENSIONS");
 
     for (const component of listComponents()) {

@@ -5,9 +5,9 @@ import { getComponent, listComponents } from "../../packages/component-registry/
 import { requestAutomaticPreview } from "../../apps/web/src/app/component-preview/motion-budget.ts";
 import { previewDefinition } from "../../apps/web/src/app/component-preview/definitions.ts";
 
-test("evaluates all 127 Registry entries and preserves restricted source metadata", () => {
+test("evaluates all 670 Registry entries and preserves restricted source metadata", () => {
   const previews = listComponents().map(previewDefinition);
-  expect(previews).toHaveLength(127);
+  expect(previews).toHaveLength(670);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UPSTREAM_SOURCE")).toHaveLength(3);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(46);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_RECREATED")).toHaveLength(4);
@@ -60,7 +60,7 @@ test("verifies every newly vendored source and blocks unauthorized adapted previ
 
 test("quality is measured independently of provenance and drops when the source is invalidated", () => {
   const previews = listComponents().map(previewDefinition);
-  expect([0, 1, 2, 3].map((level) => previews.filter(({ qualityLevel }) => qualityLevel === level).length)).toEqual([74, 29, 16, 8]);
+  expect([0, 1, 2, 3].map((level) => previews.filter(({ qualityLevel }) => qualityLevel === level).length)).toEqual([617, 29, 16, 8]);
   const checkbox = previewDefinition(getComponent("shadcn-ui/checkbox")!);
   expect(checkbox).toMatchObject({ sourceKind: "UI_LAB_RECREATED", qualityLevel: 2 });
   expect(checkbox.upstream).toBeUndefined();

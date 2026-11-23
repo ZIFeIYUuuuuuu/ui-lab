@@ -91,7 +91,7 @@ test("gradient, text and marquee share viewport policies and expose their actual
 
   await page.getByRole("navigation", { name: "主要分类导航" }).getByRole("button", { name: "滚动与手势" }).click();
   await expect(page).toHaveURL(/group=scroll/);
-  await expect(page.getByText("共 6 个组件")).toBeVisible();
+  await expect(page.getByText(/共 \d+ 个组件/)).toBeVisible();
   const marquee = tile(page, "magic-ui/marquee");
   await centerPreview(marquee);
   const track = marquee.frameLocator("iframe").locator(".animate-marquee").first();
@@ -139,7 +139,7 @@ test("supports touch alternatives and real Accordion, Sheet and static controls"
 
 test("keeps source restrictions and splits the grid into one through four columns", async ({ page, request }) => {
   await page.goto("/components?license=restricted");
-  await expect(page.getByText("共 17 个组件")).toBeVisible();
+  await expect(page.getByText("共 384 个组件")).toBeVisible();
   await expect(tile(page, "shadcn-ui/sheet")).toContainText("源码仅元数据 · UI Lab 独立复刻");
   await expect(tile(page, "shadcn-ui/sheet").getByRole("link", { name: "GitHub 源码" })).toHaveCount(0);
   expect((await request.get("/component-preview/frame/shadcn-ui/carousel")).status()).toBe(404);

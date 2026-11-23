@@ -10,7 +10,7 @@ export * from "./project.ts";
 export { analyzeDirections, type DirectionRequest, type Direction } from "./directions.ts";
 
 function resultLimit(limit: number | undefined) {
-  return Number.isFinite(limit) ? Math.max(1, Math.min(500, Math.floor(limit!))) : 30;
+  return Number.isFinite(limit) ? Math.max(1, Math.min(2_000, Math.floor(limit!))) : 30;
 }
 
 export function qualifies(record: SearchRecord, filter: Query) {

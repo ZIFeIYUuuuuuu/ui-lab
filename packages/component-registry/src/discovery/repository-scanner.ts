@@ -46,10 +46,13 @@ export async function scanSource(adapter: Adapter, cachedTree?: string): Promise
   const licensePath = adapter.licenseFile;
   if (!licensePath || !paths.has(licensePath)) throw new Error(`Missing pinned license for ${id}.`);
   const licence = await fetchText(rawFile(repository, commit, licensePath));
-  const { scope, candidates, roots } = catalogueCandidates(adapter, paths);
+  const publicIndex = id === "react-bits" && paths.has("src/constants/Components.js")
+    ? await fetchText(rawFile(repository, commit, "src/constants/Components.js"), { maxBytes: 1024 * 1024 }) : undefined;
+  const { scope, candidates, roots } = catalogueCandidates(adapter, paths, publicIndex);
   const items = await mapConcurrent(candidates, async (candidate): Promise<DiscoveryItem> => {
     if (candidate.reason) return { ...candidate, status: "excluded" };
     if (!candidate.sourcePath) return { ...candidate, status: "pending", reason: "固定树中的文档项尚未匹配同名独立实现。" };
+    if (adapter.metadataOnly) return { ...candidate, status: "verified" };
     try {
       const text = await fetchText(rawFile(repository, commit, candidate.sourcePath), { maxBytes: 1024 * 1024 });
       return hasReactImplementation(candidate.sourcePath, text)

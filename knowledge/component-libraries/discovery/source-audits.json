@@ -3934,5 +3934,2508 @@
         "sourceSha256": "9e767f1b488227ffa1599e9da76dddca7795f7f72d79a0a08f9769166ea72ce1"
       }
     ]
+  },
+  {
+    "id": "react-bits",
+    "commit": "701a8acc34f718b305d1ff0cc7d4700df0e1f1c9",
+    "checkedAt": "2026-11-23T07:42:14.836Z",
+    "scope": "React 公开导航与 Demo 源路径。TS/CSS 和 TS/Tailwind 等实现变体去重，Pro、工具和声音库范围外。",
+    "directoryEvidence": [
+      "src/constants/Components.js",
+      "src/demo",
+      "src/ts-tailwind"
+    ],
+    "workspaces": [
+      "package.json"
+    ],
+    "additionalNotices": [
+      "LICENSE.md"
+    ],
+    "presentations": {
+      "registryFiles": 1,
+      "demoFiles": 313,
+      "storybook": false
+    },
+    "license": {
+      "id": "Commons Clause",
+      "url": "https://github.com/DavidHDev/react-bits/blob/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9/LICENSE.md",
+      "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02",
+      "copyrightNotice": "Copyright (c) 2026 David Haz"
+    },
+    "paid": null,
+    "items": [
+      {
+        "slug": "accordion-gallery",
+        "name": "Accordion Gallery",
+        "evidencePath": "src/demo/Components/AccordionGalleryDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/accordion-gallery",
+        "sourcePath": "src/ts-tailwind/Components/AccordionGallery/AccordionGallery.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "acid-squares",
+        "name": "Acid Squares",
+        "evidencePath": "src/demo/Backgrounds/AcidSquaresDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/acid-squares",
+        "sourcePath": "src/ts-tailwind/Backgrounds/AcidSquares/AcidSquares.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "aero-shards",
+        "name": "Aero Shards",
+        "evidencePath": "src/demo/Backgrounds/AeroShardsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/aero-shards",
+        "sourcePath": "src/ts-tailwind/Backgrounds/AeroShards/AeroShards.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "animated-content",
+        "name": "Animated Content",
+        "evidencePath": "src/demo/Animations/AnimatedContentDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/animated-content",
+        "sourcePath": "src/ts-tailwind/Animations/AnimatedContent/AnimatedContent.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "animated-list",
+        "name": "Animated List",
+        "evidencePath": "src/demo/Components/AnimatedListDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/animated-list",
+        "sourcePath": "src/ts-tailwind/Components/AnimatedList/AnimatedList.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "antigravity",
+        "name": "Antigravity",
+        "evidencePath": "src/demo/Backgrounds/AntigravityDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/antigravity",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Antigravity/Antigravity.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ascii-text",
+        "name": "Ascii Text",
+        "evidencePath": "src/demo/TextAnimations/ASCIITextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/ascii-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/ASCIIText/ASCIIText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "aurora",
+        "name": "Aurora",
+        "evidencePath": "src/demo/Backgrounds/AuroraDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/aurora",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Aurora/Aurora.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "balatro",
+        "name": "Balatro",
+        "evidencePath": "src/demo/Backgrounds/BalatroDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/balatro",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Balatro/Balatro.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ballpit",
+        "name": "Ballpit",
+        "evidencePath": "src/demo/Backgrounds/BallpitDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/ballpit",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Ballpit/Ballpit.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "beams",
+        "name": "Beams",
+        "evidencePath": "src/demo/Backgrounds/BeamsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/beams",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Beams/Beams.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "bell-toggle",
+        "name": "Bell Toggle",
+        "evidencePath": "src/demo/Micro/BellToggleDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/bell-toggle",
+        "sourcePath": "src/ts-tailwind/Micro/BellToggle/BellToggle.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "blob-cursor",
+        "name": "Blob Cursor",
+        "evidencePath": "src/demo/Animations/BlobCursorDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/blob-cursor",
+        "sourcePath": "src/ts-tailwind/Animations/BlobCursor/BlobCursor.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "blur-text",
+        "name": "Blur Text",
+        "evidencePath": "src/demo/TextAnimations/BlurTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/blur-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/BlurText/BlurText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "border-glow",
+        "name": "Border Glow",
+        "evidencePath": "src/demo/Components/BorderGlowDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/border-glow",
+        "sourcePath": "src/ts-tailwind/Components/BorderGlow/BorderGlow.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "bounce-cards",
+        "name": "Bounce Cards",
+        "evidencePath": "src/demo/Components/BounceCardsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/bounce-cards",
+        "sourcePath": "src/ts-tailwind/Components/BounceCards/BounceCards.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "branched-menu",
+        "name": "Branched Menu",
+        "evidencePath": "src/demo/Micro/BranchedMenuDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/branched-menu",
+        "sourcePath": "src/ts-tailwind/Micro/BranchedMenu/BranchedMenu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "bubble-menu",
+        "name": "Bubble Menu",
+        "evidencePath": "src/demo/Components/BubbleMenuDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/bubble-menu",
+        "sourcePath": "src/ts-tailwind/Components/BubbleMenu/BubbleMenu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "call-chip",
+        "name": "Call Chip",
+        "evidencePath": "src/demo/Micro/CallChipDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/call-chip",
+        "sourcePath": "src/ts-tailwind/Micro/CallChip/CallChip.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "card-nav",
+        "name": "Card Nav",
+        "evidencePath": "src/demo/Components/CardNavDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/card-nav",
+        "sourcePath": "src/ts-tailwind/Components/CardNav/CardNav.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "card-swap",
+        "name": "Card Swap",
+        "evidencePath": "src/demo/Components/CardSwapDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/card-swap",
+        "sourcePath": "src/ts-tailwind/Components/CardSwap/CardSwap.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "carousel",
+        "name": "Carousel",
+        "evidencePath": "src/demo/Components/CarouselDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/carousel",
+        "sourcePath": "src/ts-tailwind/Components/Carousel/Carousel.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "chroma-grid",
+        "name": "Chroma Grid",
+        "evidencePath": "src/demo/Components/ChromaGridDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/chroma-grid",
+        "sourcePath": "src/ts-tailwind/Components/ChromaGrid/ChromaGrid.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "circular-carousel",
+        "name": "Circular Carousel",
+        "evidencePath": "src/demo/Components/CircularCarouselDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/circular-carousel",
+        "sourcePath": "src/ts-tailwind/Components/CircularCarousel/CircularCarousel.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "circular-gallery",
+        "name": "Circular Gallery",
+        "evidencePath": "src/demo/Components/CircularGalleryDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/circular-gallery",
+        "sourcePath": "src/ts-tailwind/Components/CircularGallery/CircularGallery.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "circular-text",
+        "name": "Circular Text",
+        "evidencePath": "src/demo/TextAnimations/CircularTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/circular-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/CircularText/CircularText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "click-spark",
+        "name": "Click Spark",
+        "evidencePath": "src/demo/Animations/ClickSparkDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/click-spark",
+        "sourcePath": "src/ts-tailwind/Animations/ClickSpark/ClickSpark.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "code-slots",
+        "name": "Code Slots",
+        "evidencePath": "src/demo/Micro/CodeSlotsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/code-slots",
+        "sourcePath": "src/ts-tailwind/Micro/CodeSlots/CodeSlots.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "color-bends",
+        "name": "Color Bends",
+        "evidencePath": "src/demo/Backgrounds/ColorBendsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/color-bends",
+        "sourcePath": "src/ts-tailwind/Backgrounds/ColorBends/ColorBends.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "comet-dial",
+        "name": "Comet Dial",
+        "evidencePath": "src/demo/Micro/CometDialDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/comet-dial",
+        "sourcePath": "src/ts-tailwind/Micro/CometDial/CometDial.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "count-up",
+        "name": "Count Up",
+        "evidencePath": "src/demo/TextAnimations/CountUpDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/count-up",
+        "sourcePath": "src/ts-tailwind/TextAnimations/CountUp/CountUp.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "counter",
+        "name": "Counter",
+        "evidencePath": "src/demo/Components/CounterDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/counter",
+        "sourcePath": "src/ts-tailwind/Components/Counter/Counter.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "crosshair",
+        "name": "Crosshair",
+        "evidencePath": "src/demo/Animations/CrosshairDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/crosshair",
+        "sourcePath": "src/ts-tailwind/Animations/Crosshair/Crosshair.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "crt-warp",
+        "name": "Crt Warp",
+        "evidencePath": "src/demo/Backgrounds/CRTWarpDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/crt-warp",
+        "sourcePath": "src/ts-tailwind/Backgrounds/CRTWarp/CRTWarp.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "crystalized-ball",
+        "name": "Crystalized Ball",
+        "evidencePath": "src/demo/Animations/CrystalizedBallDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/crystalized-ball",
+        "sourcePath": "src/ts-tailwind/Animations/CrystalizedBall/CrystalizedBall.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "cubes",
+        "name": "Cubes",
+        "evidencePath": "src/demo/Animations/CubesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/cubes",
+        "sourcePath": "src/ts-tailwind/Animations/Cubes/Cubes.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "cursor-grid",
+        "name": "Cursor Grid",
+        "evidencePath": "src/demo/Animations/CursorGridDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/cursor-grid",
+        "sourcePath": "src/ts-tailwind/Animations/CursorGrid/CursorGrid.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "curved-input",
+        "name": "Curved Input",
+        "evidencePath": "src/demo/Components/CurvedInputDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/curved-input",
+        "sourcePath": "src/ts-tailwind/Components/CurvedInput/CurvedInput.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "curved-loop",
+        "name": "Curved Loop",
+        "evidencePath": "src/demo/TextAnimations/CurvedLoopDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/curved-loop",
+        "sourcePath": "src/ts-tailwind/TextAnimations/CurvedLoop/CurvedLoop.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dark-veil",
+        "name": "Dark Veil",
+        "evidencePath": "src/demo/Backgrounds/DarkVeilDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/dark-veil",
+        "sourcePath": "src/ts-tailwind/Backgrounds/DarkVeil/DarkVeil.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "decay-card",
+        "name": "Decay Card",
+        "evidencePath": "src/demo/Components/DecayCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/decay-card",
+        "sourcePath": "src/ts-tailwind/Components/DecayCard/DecayCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "decrypted-text",
+        "name": "Decrypted Text",
+        "evidencePath": "src/demo/TextAnimations/DecryptedTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/decrypted-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/DecryptedText/DecryptedText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "depth-carousel",
+        "name": "Depth Carousel",
+        "evidencePath": "src/demo/Components/DepthCarouselDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/depth-carousel",
+        "sourcePath": "src/ts-tailwind/Components/DepthCarousel/DepthCarousel.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "depth-text",
+        "name": "Depth Text",
+        "evidencePath": "src/demo/TextAnimations/DepthTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/depth-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/DepthText/DepthText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dither",
+        "name": "Dither",
+        "evidencePath": "src/demo/Backgrounds/DitherDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/dither",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Dither/Dither.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dither-veil",
+        "name": "Dither Veil",
+        "evidencePath": "src/demo/Animations/DitherVeilDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/dither-veil",
+        "sourcePath": "src/ts-tailwind/Animations/DitherVeil/DitherVeil.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dock",
+        "name": "Dock",
+        "evidencePath": "src/demo/Components/DockDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/dock",
+        "sourcePath": "src/ts-tailwind/Components/Dock/Dock.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dodge-field",
+        "name": "Dodge Field",
+        "evidencePath": "src/demo/Micro/DodgeFieldDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/dodge-field",
+        "sourcePath": "src/ts-tailwind/Micro/DodgeField/DodgeField.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dome-gallery",
+        "name": "Dome Gallery",
+        "evidencePath": "src/demo/Components/DomeGalleryDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/dome-gallery",
+        "sourcePath": "src/ts-tailwind/Components/DomeGallery/DomeGallery.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dot-field",
+        "name": "Dot Field",
+        "evidencePath": "src/demo/Backgrounds/DotFieldDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/dot-field",
+        "sourcePath": "src/ts-tailwind/Backgrounds/DotField/DotField.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dot-grid",
+        "name": "Dot Grid",
+        "evidencePath": "src/demo/Backgrounds/DotGridDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/dot-grid",
+        "sourcePath": "src/ts-tailwind/Backgrounds/DotGrid/DotGrid.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "drift-wall",
+        "name": "Drift Wall",
+        "evidencePath": "src/demo/Components/DriftWallDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/drift-wall",
+        "sourcePath": "src/ts-tailwind/Components/DriftWall/DriftWall.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "echo-text",
+        "name": "Echo Text",
+        "evidencePath": "src/demo/TextAnimations/EchoTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/echo-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/EchoText/EchoText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "elastic-mesh",
+        "name": "Elastic Mesh",
+        "evidencePath": "src/demo/Animations/ElasticMeshDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/elastic-mesh",
+        "sourcePath": "src/ts-tailwind/Animations/ElasticMesh/ElasticMesh.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "elastic-slider",
+        "name": "Elastic Slider",
+        "evidencePath": "src/demo/Components/ElasticSliderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/elastic-slider",
+        "sourcePath": "src/ts-tailwind/Components/ElasticSlider/ElasticSlider.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "electric-border",
+        "name": "Electric Border",
+        "evidencePath": "src/demo/Animations/ElectricBorderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/electric-border",
+        "sourcePath": "src/ts-tailwind/Animations/ElectricBorder/ElectricBorder.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "electric-logo",
+        "name": "Electric Logo",
+        "evidencePath": "src/demo/Animations/ElectricLogoDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/electric-logo",
+        "sourcePath": "src/ts-tailwind/Animations/ElectricLogo/ElectricLogo.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "evil-eye",
+        "name": "Evil Eye",
+        "evidencePath": "src/demo/Backgrounds/EvilEyeDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/evil-eye",
+        "sourcePath": "src/ts-tailwind/Backgrounds/EvilEye/EvilEye.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "fade-content",
+        "name": "Fade Content",
+        "evidencePath": "src/demo/Animations/FadeContentDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/fade-content",
+        "sourcePath": "src/ts-tailwind/Animations/FadeContent/FadeContent.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "falling-text",
+        "name": "Falling Text",
+        "evidencePath": "src/demo/TextAnimations/FallingTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/falling-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/FallingText/FallingText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "faulty-terminal",
+        "name": "Faulty Terminal",
+        "evidencePath": "src/demo/Backgrounds/FaultyTerminalDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/faulty-terminal",
+        "sourcePath": "src/ts-tailwind/Backgrounds/FaultyTerminal/FaultyTerminal.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ferrofluid",
+        "name": "Ferrofluid",
+        "evidencePath": "src/demo/Backgrounds/FerrofluidDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/ferrofluid",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Ferrofluid/Ferrofluid.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "flex-carousel",
+        "name": "Flex Carousel",
+        "evidencePath": "src/demo/Components/FlexCarouselDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/flex-carousel",
+        "sourcePath": "src/ts-tailwind/Components/FlexCarousel/FlexCarousel.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "flip-card",
+        "name": "Flip Card",
+        "evidencePath": "src/demo/Micro/FlipCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/flip-card",
+        "sourcePath": "src/ts-tailwind/Micro/FlipCard/FlipCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "floating-lines",
+        "name": "Floating Lines",
+        "evidencePath": "src/demo/Backgrounds/FloatingLinesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/floating-lines",
+        "sourcePath": "src/ts-tailwind/Backgrounds/FloatingLines/FloatingLines.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "flowing-menu",
+        "name": "Flowing Menu",
+        "evidencePath": "src/demo/Components/FlowingMenuDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/flowing-menu",
+        "sourcePath": "src/ts-tailwind/Components/FlowingMenu/FlowingMenu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "fluid-glass",
+        "name": "Fluid Glass",
+        "evidencePath": "src/demo/Components/FluidGlassDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/fluid-glass",
+        "sourcePath": "src/ts-tailwind/Components/FluidGlass/FluidGlass.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "flux-lines",
+        "name": "Flux Lines",
+        "evidencePath": "src/demo/Backgrounds/FluxLinesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/flux-lines",
+        "sourcePath": "src/ts-tailwind/Backgrounds/FluxLines/FluxLines.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "flying-button",
+        "name": "Flying Button",
+        "evidencePath": "src/demo/Micro/FlyingButtonDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/flying-button",
+        "sourcePath": "src/ts-tailwind/Micro/FlyingButton/FlyingButton.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "flying-posters",
+        "name": "Flying Posters",
+        "evidencePath": "src/demo/Components/FlyingPostersDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/flying-posters",
+        "sourcePath": "src/ts-tailwind/Components/FlyingPosters/FlyingPosters.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "fold-text",
+        "name": "Fold Text",
+        "evidencePath": "src/demo/TextAnimations/FoldTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/fold-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/FoldText/FoldText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "folder",
+        "name": "Folder",
+        "evidencePath": "src/demo/Components/FolderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/folder",
+        "sourcePath": "src/ts-tailwind/Components/Folder/Folder.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "folder-float",
+        "name": "Folder Float",
+        "evidencePath": "src/demo/Micro/FolderFloatDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/folder-float",
+        "sourcePath": "src/ts-tailwind/Micro/FolderFloat/FolderFloat.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "fuse-button",
+        "name": "Fuse Button",
+        "evidencePath": "src/demo/Micro/FuseButtonDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/fuse-button",
+        "sourcePath": "src/ts-tailwind/Micro/FuseButton/FuseButton.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "fuzzy-text",
+        "name": "Fuzzy Text",
+        "evidencePath": "src/demo/TextAnimations/FuzzyTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/fuzzy-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/FuzzyText/FuzzyText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "galaxy",
+        "name": "Galaxy",
+        "evidencePath": "src/demo/Backgrounds/GalaxyDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/galaxy",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Galaxy/Galaxy.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ghost-cursor",
+        "name": "Ghost Cursor",
+        "evidencePath": "src/demo/Animations/GhostCursorDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/ghost-cursor",
+        "sourcePath": "src/ts-tailwind/Animations/GhostCursor/GhostCursor.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ghost-fibers",
+        "name": "Ghost Fibers",
+        "evidencePath": "src/demo/Backgrounds/GhostFibersDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/ghost-fibers",
+        "sourcePath": "src/ts-tailwind/Backgrounds/GhostFibers/GhostFibers.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "glare-hover",
+        "name": "Glare Hover",
+        "evidencePath": "src/demo/Animations/GlareHoverDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/glare-hover",
+        "sourcePath": "src/ts-tailwind/Animations/GlareHover/GlareHover.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "glass-icons",
+        "name": "Glass Icons",
+        "evidencePath": "src/demo/Components/GlassIconsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/glass-icons",
+        "sourcePath": "src/ts-tailwind/Components/GlassIcons/GlassIcons.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "glass-surface",
+        "name": "Glass Surface",
+        "evidencePath": "src/demo/Components/GlassSurfaceDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/glass-surface",
+        "sourcePath": "src/ts-tailwind/Components/GlassSurface/GlassSurface.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "glide-select",
+        "name": "Glide Select",
+        "evidencePath": "src/demo/Micro/GlideSelectDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/glide-select",
+        "sourcePath": "src/ts-tailwind/Micro/GlideSelect/GlideSelect.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "glitch-text",
+        "name": "Glitch Text",
+        "evidencePath": "src/demo/TextAnimations/GlitchTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/glitch-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/GlitchText/GlitchText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "glow-cursor",
+        "name": "Glow Cursor",
+        "evidencePath": "src/demo/Animations/GlowCursorDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/glow-cursor",
+        "sourcePath": "src/ts-tailwind/Animations/GlowCursor/GlowCursor.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "gooey-nav",
+        "name": "Gooey Nav",
+        "evidencePath": "src/demo/Components/GooeyNavDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/gooey-nav",
+        "sourcePath": "src/ts-tailwind/Components/GooeyNav/GooeyNav.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "gradient-ascii",
+        "name": "Gradient Ascii",
+        "evidencePath": "src/demo/Backgrounds/GradientASCIIDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/gradient-ascii",
+        "sourcePath": "src/ts-tailwind/Backgrounds/GradientASCII/GradientASCII.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "gradient-blinds",
+        "name": "Gradient Blinds",
+        "evidencePath": "src/demo/Backgrounds/GradientBlindsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/gradient-blinds",
+        "sourcePath": "src/ts-tailwind/Backgrounds/GradientBlinds/GradientBlinds.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "gradient-text",
+        "name": "Gradient Text",
+        "evidencePath": "src/demo/TextAnimations/GradientTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/gradient-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/GradientText/GradientText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "gradient-waves",
+        "name": "Gradient Waves",
+        "evidencePath": "src/demo/Backgrounds/GradientWavesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/gradient-waves",
+        "sourcePath": "src/ts-tailwind/Backgrounds/GradientWaves/GradientWaves.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "gradual-blur",
+        "name": "Gradual Blur",
+        "evidencePath": "src/demo/Animations/GradualBlurDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/gradual-blur",
+        "sourcePath": "src/ts-tailwind/Animations/GradualBlur/GradualBlur.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "grainient",
+        "name": "Grainient",
+        "evidencePath": "src/demo/Backgrounds/GrainientDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/grainient",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Grainient/Grainient.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "grid-distortion",
+        "name": "Grid Distortion",
+        "evidencePath": "src/demo/Backgrounds/GridDistortionDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/grid-distortion",
+        "sourcePath": "src/ts-tailwind/Backgrounds/GridDistortion/GridDistortion.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "grid-motion",
+        "name": "Grid Motion",
+        "evidencePath": "src/demo/Backgrounds/GridMotionDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/grid-motion",
+        "sourcePath": "src/ts-tailwind/Backgrounds/GridMotion/GridMotion.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "grid-scan",
+        "name": "Grid Scan",
+        "evidencePath": "src/demo/Backgrounds/GridScanDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/grid-scan",
+        "sourcePath": "src/ts-tailwind/Backgrounds/GridScan/GridScan.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "halftone-reveal",
+        "name": "Halftone Reveal",
+        "evidencePath": "src/demo/Animations/HalftoneRevealDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/halftone-reveal",
+        "sourcePath": "src/ts-tailwind/Animations/HalftoneReveal/HalftoneReveal.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "hold-button",
+        "name": "Hold Button",
+        "evidencePath": "src/demo/Micro/HoldButtonDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/hold-button",
+        "sourcePath": "src/ts-tailwind/Micro/HoldButton/HoldButton.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "holo-card",
+        "name": "Holo Card",
+        "evidencePath": "src/demo/Components/HoloCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/holo-card",
+        "sourcePath": "src/ts-tailwind/Components/HoloCard/HoloCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "holo-mosaic",
+        "name": "Holo Mosaic",
+        "evidencePath": "src/demo/Backgrounds/HoloMosaicDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/holo-mosaic",
+        "sourcePath": "src/ts-tailwind/Backgrounds/HoloMosaic/HoloMosaic.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "hyperspeed",
+        "name": "Hyperspeed",
+        "evidencePath": "src/demo/Backgrounds/HyperspeedDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/hyperspeed",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Hyperspeed/Hyperspeed.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "image-trail",
+        "name": "Image Trail",
+        "evidencePath": "src/demo/Animations/ImageTrailDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/image-trail",
+        "sourcePath": "src/ts-tailwind/Animations/ImageTrail/ImageTrail.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "infinite-menu",
+        "name": "Infinite Menu",
+        "evidencePath": "src/demo/Components/InfiniteMenuDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/infinite-menu",
+        "sourcePath": "src/ts-tailwind/Components/InfiniteMenu/InfiniteMenu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "infinite-spiral",
+        "name": "Infinite Spiral",
+        "evidencePath": "src/demo/Components/InfiniteSpiralDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/infinite-spiral",
+        "sourcePath": "src/ts-tailwind/Components/InfiniteSpiral/InfiniteSpiral.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "iridescence",
+        "name": "Iridescence",
+        "evidencePath": "src/demo/Backgrounds/IridescenceDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/iridescence",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Iridescence/Iridescence.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "jelly-radio",
+        "name": "Jelly Radio",
+        "evidencePath": "src/demo/Micro/JellyRadioDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/jelly-radio",
+        "sourcePath": "src/ts-tailwind/Micro/JellyRadio/JellyRadio.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "lanyard",
+        "name": "Lanyard",
+        "evidencePath": "src/demo/Components/LanyardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/lanyard",
+        "sourcePath": "src/ts-tailwind/Components/Lanyard/Lanyard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "laser-flow",
+        "name": "Laser Flow",
+        "evidencePath": "src/demo/Animations/LaserFlowDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/laser-flow",
+        "sourcePath": "src/ts-tailwind/Animations/LaserFlow/LaserFlow.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "lattice-loader",
+        "name": "Lattice Loader",
+        "evidencePath": "src/demo/Micro/LatticeLoaderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/lattice-loader",
+        "sourcePath": "src/ts-tailwind/Micro/LatticeLoader/LatticeLoader.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "letter-glitch",
+        "name": "Letter Glitch",
+        "evidencePath": "src/demo/Backgrounds/LetterGlitchDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/letter-glitch",
+        "sourcePath": "src/ts-tailwind/Backgrounds/LetterGlitch/LetterGlitch.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "light-pillar",
+        "name": "Light Pillar",
+        "evidencePath": "src/demo/Backgrounds/LightPillarDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/light-pillar",
+        "sourcePath": "src/ts-tailwind/Backgrounds/LightPillar/LightPillar.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "light-rays",
+        "name": "Light Rays",
+        "evidencePath": "src/demo/Backgrounds/LightRaysDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/light-rays",
+        "sourcePath": "src/ts-tailwind/Backgrounds/LightRays/LightRays.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "light-tunnel",
+        "name": "Light Tunnel",
+        "evidencePath": "src/demo/Backgrounds/LightTunnelDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/light-tunnel",
+        "sourcePath": "src/ts-tailwind/Backgrounds/LightTunnel/LightTunnel.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "lightfall",
+        "name": "Lightfall",
+        "evidencePath": "src/demo/Backgrounds/LightfallDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/lightfall",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Lightfall/Lightfall.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "lightning",
+        "name": "Lightning",
+        "evidencePath": "src/demo/Backgrounds/LightningDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/lightning",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Lightning/Lightning.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "line-sidebar",
+        "name": "Line Sidebar",
+        "evidencePath": "src/demo/Components/LineSidebarDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/line-sidebar",
+        "sourcePath": "src/ts-tailwind/Components/LineSidebar/LineSidebar.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "line-waves",
+        "name": "Line Waves",
+        "evidencePath": "src/demo/Backgrounds/LineWavesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/line-waves",
+        "sourcePath": "src/ts-tailwind/Backgrounds/LineWaves/LineWaves.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "liquid-chrome",
+        "name": "Liquid Chrome",
+        "evidencePath": "src/demo/Backgrounds/LiquidChromeDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/liquid-chrome",
+        "sourcePath": "src/ts-tailwind/Backgrounds/LiquidChrome/LiquidChrome.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "liquid-ether",
+        "name": "Liquid Ether",
+        "evidencePath": "src/demo/Backgrounds/LiquidEtherDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/liquid-ether",
+        "sourcePath": "src/ts-tailwind/Backgrounds/LiquidEther/LiquidEther.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "logo-loop",
+        "name": "Logo Loop",
+        "evidencePath": "src/demo/Animations/LogoLoopDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/logo-loop",
+        "sourcePath": "src/ts-tailwind/Animations/LogoLoop/LogoLoop.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "magic-bento",
+        "name": "Magic Bento",
+        "evidencePath": "src/demo/Components/MagicBentoDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/magic-bento",
+        "sourcePath": "src/ts-tailwind/Components/MagicBento/MagicBento.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "magic-rings",
+        "name": "Magic Rings",
+        "evidencePath": "src/demo/Backgrounds/MagicRingsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/magic-rings",
+        "sourcePath": "src/ts-tailwind/Backgrounds/MagicRings/MagicRings.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "magnet",
+        "name": "Magnet",
+        "evidencePath": "src/demo/Animations/MagnetDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/magnet",
+        "sourcePath": "src/ts-tailwind/Animations/Magnet/Magnet.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "magnet-lines",
+        "name": "Magnet Lines",
+        "evidencePath": "src/demo/Backgrounds/MagnetLinesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/magnet-lines",
+        "sourcePath": "src/ts-tailwind/Backgrounds/MagnetLines/MagnetLines.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "masked-heading",
+        "name": "Masked Heading",
+        "evidencePath": "src/demo/TextAnimations/MaskedHeadingDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/masked-heading",
+        "sourcePath": "src/ts-tailwind/TextAnimations/MaskedHeading/MaskedHeading.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "masonry",
+        "name": "Masonry",
+        "evidencePath": "src/demo/Components/MasonryDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/masonry",
+        "sourcePath": "src/ts-tailwind/Components/Masonry/Masonry.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "meta-balls",
+        "name": "Meta Balls",
+        "evidencePath": "src/demo/Animations/MetaBallsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/meta-balls",
+        "sourcePath": "src/ts-tailwind/Animations/MetaBalls/MetaBalls.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "metallic-paint",
+        "name": "Metallic Paint",
+        "evidencePath": "src/demo/Animations/MetallicPaintDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/metallic-paint",
+        "sourcePath": "src/ts-tailwind/Animations/MetallicPaint/MetallicPaint.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "micro-slats",
+        "name": "Micro Slats",
+        "evidencePath": "src/demo/Backgrounds/MicroSlatsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/micro-slats",
+        "sourcePath": "src/ts-tailwind/Backgrounds/MicroSlats/MicroSlats.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "model-viewer",
+        "name": "Model Viewer",
+        "evidencePath": "src/demo/Components/ModelViewerDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/model-viewer",
+        "sourcePath": "src/ts-tailwind/Components/ModelViewer/ModelViewer.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "molten-metal",
+        "name": "Molten Metal",
+        "evidencePath": "src/demo/Backgrounds/MoltenMetalDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/molten-metal",
+        "sourcePath": "src/ts-tailwind/Backgrounds/MoltenMetal/MoltenMetal.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "morph-slider",
+        "name": "Morph Slider",
+        "evidencePath": "src/demo/Components/MorphSliderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/morph-slider",
+        "sourcePath": "src/ts-tailwind/Components/MorphSlider/MorphSlider.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "noise",
+        "name": "Noise",
+        "evidencePath": "src/demo/Animations/NoiseDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/noise",
+        "sourcePath": "src/ts-tailwind/Animations/Noise/Noise.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "option-wheel",
+        "name": "Option Wheel",
+        "evidencePath": "src/demo/Components/OptionWheelDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/option-wheel",
+        "sourcePath": "src/ts-tailwind/Components/OptionWheel/OptionWheel.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "orb",
+        "name": "Orb",
+        "evidencePath": "src/demo/Backgrounds/OrbDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/orb",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Orb/Orb.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "orbit-images",
+        "name": "Orbit Images",
+        "evidencePath": "src/demo/Animations/OrbitImagesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/orbit-images",
+        "sourcePath": "src/ts-tailwind/Animations/OrbitImages/OrbitImages.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "paper-crumple",
+        "name": "Paper Crumple",
+        "evidencePath": "src/demo/Micro/PaperCrumpleDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/paper-crumple",
+        "sourcePath": "src/ts-tailwind/Micro/PaperCrumple/PaperCrumple.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "particle-text",
+        "name": "Particle Text",
+        "evidencePath": "src/demo/TextAnimations/ParticleTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/particle-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/ParticleText/ParticleText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "particles",
+        "name": "Particles",
+        "evidencePath": "src/demo/Backgrounds/ParticlesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/particles",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Particles/Particles.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pattern-waves",
+        "name": "Pattern Waves",
+        "evidencePath": "src/demo/Backgrounds/PatternWavesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/pattern-waves",
+        "sourcePath": "src/ts-tailwind/Backgrounds/PatternWaves/PatternWaves.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "peek-rating",
+        "name": "Peek Rating",
+        "evidencePath": "src/demo/Micro/PeekRatingDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/peek-rating",
+        "sourcePath": "src/ts-tailwind/Micro/PeekRating/PeekRating.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pill-nav",
+        "name": "Pill Nav",
+        "evidencePath": "src/demo/Components/PillNavDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/pill-nav",
+        "sourcePath": "src/ts-tailwind/Components/PillNav/PillNav.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pixel-blast",
+        "name": "Pixel Blast",
+        "evidencePath": "src/demo/Backgrounds/PixelBlastDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/pixel-blast",
+        "sourcePath": "src/ts-tailwind/Backgrounds/PixelBlast/PixelBlast.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pixel-card",
+        "name": "Pixel Card",
+        "evidencePath": "src/demo/Components/PixelCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/pixel-card",
+        "sourcePath": "src/ts-tailwind/Components/PixelCard/PixelCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pixel-snow",
+        "name": "Pixel Snow",
+        "evidencePath": "src/demo/Backgrounds/PixelSnowDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/pixel-snow",
+        "sourcePath": "src/ts-tailwind/Backgrounds/PixelSnow/PixelSnow.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pixel-swap",
+        "name": "Pixel Swap",
+        "evidencePath": "src/demo/Animations/PixelSwapDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/pixel-swap",
+        "sourcePath": "src/ts-tailwind/Animations/PixelSwap/PixelSwap.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pixel-trail",
+        "name": "Pixel Trail",
+        "evidencePath": "src/demo/Animations/PixelTrailDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/pixel-trail",
+        "sourcePath": "src/ts-tailwind/Animations/PixelTrail/PixelTrail.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pixel-transition",
+        "name": "Pixel Transition",
+        "evidencePath": "src/demo/Animations/PixelTransitionDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/pixel-transition",
+        "sourcePath": "src/ts-tailwind/Animations/PixelTransition/PixelTransition.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "plasma",
+        "name": "Plasma",
+        "evidencePath": "src/demo/Backgrounds/PlasmaDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/plasma",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Plasma/Plasma.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "plasma-wave",
+        "name": "Plasma Wave",
+        "evidencePath": "src/demo/Backgrounds/PlasmaWaveDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/plasma-wave",
+        "sourcePath": "src/ts-tailwind/Backgrounds/PlasmaWave/PlasmaWave.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "prism",
+        "name": "Prism",
+        "evidencePath": "src/demo/Backgrounds/PrismDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/prism",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Prism/Prism.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "prismatic-burst",
+        "name": "Prismatic Burst",
+        "evidencePath": "src/demo/Backgrounds/PrismaticBurstDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/prismatic-burst",
+        "sourcePath": "src/ts-tailwind/Backgrounds/PrismaticBurst/PrismaticBurst.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "profile-card",
+        "name": "Profile Card",
+        "evidencePath": "src/demo/Components/ProfileCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/profile-card",
+        "sourcePath": "src/ts-tailwind/Components/ProfileCard/ProfileCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "prompt-bar",
+        "name": "Prompt Bar",
+        "evidencePath": "src/demo/Micro/PromptBarDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/prompt-bar",
+        "sourcePath": "src/ts-tailwind/Micro/PromptBar/PromptBar.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pulse-heart",
+        "name": "Pulse Heart",
+        "evidencePath": "src/demo/Micro/PulseHeartDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/pulse-heart",
+        "sourcePath": "src/ts-tailwind/Micro/PulseHeart/PulseHeart.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "radar",
+        "name": "Radar",
+        "evidencePath": "src/demo/Backgrounds/RadarDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/radar",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Radar/Radar.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "refine-frame",
+        "name": "Refine Frame",
+        "evidencePath": "src/demo/Micro/RefineFrameDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/refine-frame",
+        "sourcePath": "src/ts-tailwind/Micro/RefineFrame/RefineFrame.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "reflective-card",
+        "name": "Reflective Card",
+        "evidencePath": "src/demo/Components/ReflectiveCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/reflective-card",
+        "sourcePath": "src/ts-tailwind/Components/ReflectiveCard/ReflectiveCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ribbons",
+        "name": "Ribbons",
+        "evidencePath": "src/demo/Animations/RibbonsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/ribbons",
+        "sourcePath": "src/ts-tailwind/Animations/Ribbons/Ribbons.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ripple-distortion",
+        "name": "Ripple Distortion",
+        "evidencePath": "src/demo/Animations/RippleDistortionDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/ripple-distortion",
+        "sourcePath": "src/ts-tailwind/Animations/RippleDistortion/RippleDistortion.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ripple-grid",
+        "name": "Ripple Grid",
+        "evidencePath": "src/demo/Backgrounds/RippleGridDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/ripple-grid",
+        "sourcePath": "src/ts-tailwind/Backgrounds/RippleGrid/RippleGrid.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "rotating-text",
+        "name": "Rotating Text",
+        "evidencePath": "src/demo/TextAnimations/RotatingTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/rotating-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/RotatingText/RotatingText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "rubber-segment",
+        "name": "Rubber Segment",
+        "evidencePath": "src/demo/Micro/RubberSegmentDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/rubber-segment",
+        "sourcePath": "src/ts-tailwind/Micro/RubberSegment/RubberSegment.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scanner",
+        "name": "Scanner",
+        "evidencePath": "src/demo/Backgrounds/ScannerDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/scanner",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Scanner/Scanner.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scrambled-text",
+        "name": "Scrambled Text",
+        "evidencePath": "src/demo/TextAnimations/ScrambledTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/scrambled-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/ScrambledText/ScrambledText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scroll-expand",
+        "name": "Scroll Expand",
+        "evidencePath": "src/demo/Animations/ScrollExpandDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/scroll-expand",
+        "sourcePath": "src/ts-tailwind/Animations/ScrollExpand/ScrollExpand.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scroll-float",
+        "name": "Scroll Float",
+        "evidencePath": "src/demo/TextAnimations/ScrollFloatDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/scroll-float",
+        "sourcePath": "src/ts-tailwind/TextAnimations/ScrollFloat/ScrollFloat.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scroll-reveal",
+        "name": "Scroll Reveal",
+        "evidencePath": "src/demo/TextAnimations/ScrollRevealDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/scroll-reveal",
+        "sourcePath": "src/ts-tailwind/TextAnimations/ScrollReveal/ScrollReveal.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scroll-stack",
+        "name": "Scroll Stack",
+        "evidencePath": "src/demo/Components/ScrollStackDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/scroll-stack",
+        "sourcePath": "src/ts-tailwind/Components/ScrollStack/ScrollStack.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scroll-velocity",
+        "name": "Scroll Velocity",
+        "evidencePath": "src/demo/TextAnimations/ScrollVelocityDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/scroll-velocity",
+        "sourcePath": "src/ts-tailwind/TextAnimations/ScrollVelocity/ScrollVelocity.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scrub-field",
+        "name": "Scrub Field",
+        "evidencePath": "src/demo/Micro/ScrubFieldDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/scrub-field",
+        "sourcePath": "src/ts-tailwind/Micro/ScrubField/ScrubField.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "shape-blur",
+        "name": "Shape Blur",
+        "evidencePath": "src/demo/Animations/ShapeBlurDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/shape-blur",
+        "sourcePath": "src/ts-tailwind/Animations/ShapeBlur/ShapeBlur.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "shape-grid",
+        "name": "Shape Grid",
+        "evidencePath": "src/demo/Backgrounds/ShapeGridDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/shape-grid",
+        "sourcePath": "src/ts-tailwind/Backgrounds/ShapeGrid/ShapeGrid.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "shape-waves",
+        "name": "Shape Waves",
+        "evidencePath": "src/demo/Backgrounds/ShapeWavesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/shape-waves",
+        "sourcePath": "src/ts-tailwind/Backgrounds/ShapeWaves/ShapeWaves.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "shiny-text",
+        "name": "Shiny Text",
+        "evidencePath": "src/demo/TextAnimations/ShinyTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/shiny-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/ShinyText/ShinyText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "shredder",
+        "name": "Shredder",
+        "evidencePath": "src/demo/Micro/ShredderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/shredder",
+        "sourcePath": "src/ts-tailwind/Micro/Shredder/Shredder.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "shuffle",
+        "name": "Shuffle",
+        "evidencePath": "src/demo/TextAnimations/ShuffleDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/shuffle",
+        "sourcePath": "src/ts-tailwind/TextAnimations/Shuffle/Shuffle.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "side-rays",
+        "name": "Side Rays",
+        "evidencePath": "src/demo/Backgrounds/SideRaysDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/side-rays",
+        "sourcePath": "src/ts-tailwind/Backgrounds/SideRays/SideRays.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "silk",
+        "name": "Silk",
+        "evidencePath": "src/demo/Backgrounds/SilkDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/silk",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Silk/Silk.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "sliced-waves",
+        "name": "Sliced Waves",
+        "evidencePath": "src/demo/Backgrounds/SlicedWavesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/sliced-waves",
+        "sourcePath": "src/ts-tailwind/Backgrounds/SlicedWaves/SlicedWaves.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "slide-commit",
+        "name": "Slide Commit",
+        "evidencePath": "src/demo/Micro/SlideCommitDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/slide-commit",
+        "sourcePath": "src/ts-tailwind/Micro/SlideCommit/SlideCommit.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "sling-button",
+        "name": "Sling Button",
+        "evidencePath": "src/demo/Micro/SlingButtonDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/sling-button",
+        "sourcePath": "src/ts-tailwind/Micro/SlingButton/SlingButton.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "slosh-gauge",
+        "name": "Slosh Gauge",
+        "evidencePath": "src/demo/Micro/SloshGaugeDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/slosh-gauge",
+        "sourcePath": "src/ts-tailwind/Micro/SloshGauge/SloshGauge.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "soft-aurora",
+        "name": "Soft Aurora",
+        "evidencePath": "src/demo/Backgrounds/SoftAuroraDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/soft-aurora",
+        "sourcePath": "src/ts-tailwind/Backgrounds/SoftAurora/SoftAurora.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "specular-button",
+        "name": "Specular Button",
+        "evidencePath": "src/demo/Components/SpecularButtonDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/specular-button",
+        "sourcePath": "src/ts-tailwind/Components/SpecularButton/SpecularButton.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "splash-cursor",
+        "name": "Splash Cursor",
+        "evidencePath": "src/demo/Animations/SplashCursorDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/splash-cursor",
+        "sourcePath": "src/ts-tailwind/Animations/SplashCursor/SplashCursor.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "split-flap-text",
+        "name": "Split Flap Text",
+        "evidencePath": "src/demo/TextAnimations/SplitFlapTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/split-flap-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/SplitFlapText/SplitFlapText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "split-text",
+        "name": "Split Text",
+        "evidencePath": "src/demo/TextAnimations/SplitTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/split-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/SplitText/SplitText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "spotlight-card",
+        "name": "Spotlight Card",
+        "evidencePath": "src/demo/Components/SpotlightCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/spotlight-card",
+        "sourcePath": "src/ts-tailwind/Components/SpotlightCard/SpotlightCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "spring-check",
+        "name": "Spring Check",
+        "evidencePath": "src/demo/Micro/SpringCheckDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/spring-check",
+        "sourcePath": "src/ts-tailwind/Micro/SpringCheck/SpringCheck.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "squish-switch",
+        "name": "Squish Switch",
+        "evidencePath": "src/demo/Micro/SquishSwitchDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/squish-switch",
+        "sourcePath": "src/ts-tailwind/Micro/SquishSwitch/SquishSwitch.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "stack",
+        "name": "Stack",
+        "evidencePath": "src/demo/Components/StackDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/stack",
+        "sourcePath": "src/ts-tailwind/Components/Stack/Stack.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "staggered-menu",
+        "name": "Staggered Menu",
+        "evidencePath": "src/demo/Components/StaggeredMenuDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/staggered-menu",
+        "sourcePath": "src/ts-tailwind/Components/StaggeredMenu/StaggeredMenu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "star-border",
+        "name": "Star Border",
+        "evidencePath": "src/demo/Animations/StarBorderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/star-border",
+        "sourcePath": "src/ts-tailwind/Animations/StarBorder/StarBorder.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "status-mark",
+        "name": "Status Mark",
+        "evidencePath": "src/demo/Micro/StatusMarkDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/status-mark",
+        "sourcePath": "src/ts-tailwind/Micro/StatusMark/StatusMark.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "stepper",
+        "name": "Stepper",
+        "evidencePath": "src/demo/Components/StepperDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/stepper",
+        "sourcePath": "src/ts-tailwind/Components/Stepper/Stepper.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "sticker-peel",
+        "name": "Sticker Peel",
+        "evidencePath": "src/demo/Animations/StickerPeelDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/sticker-peel",
+        "sourcePath": "src/ts-tailwind/Animations/StickerPeel/StickerPeel.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "strands",
+        "name": "Strands",
+        "evidencePath": "src/demo/Animations/StrandsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/strands",
+        "sourcePath": "src/ts-tailwind/Animations/Strands/Strands.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "stroke-text",
+        "name": "Stroke Text",
+        "evidencePath": "src/demo/TextAnimations/StrokeTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/stroke-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/StrokeText/StrokeText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "swarm-cursor",
+        "name": "Swarm Cursor",
+        "evidencePath": "src/demo/Animations/SwarmCursorDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/swarm-cursor",
+        "sourcePath": "src/ts-tailwind/Animations/SwarmCursor/SwarmCursor.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "swipe-row",
+        "name": "Swipe Row",
+        "evidencePath": "src/demo/Micro/SwipeRowDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/swipe-row",
+        "sourcePath": "src/ts-tailwind/Micro/SwipeRow/SwipeRow.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "swipe-toast",
+        "name": "Swipe Toast",
+        "evidencePath": "src/demo/Micro/SwipeToastDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/swipe-toast",
+        "sourcePath": "src/ts-tailwind/Micro/SwipeToast/SwipeToast.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "target-cursor",
+        "name": "Target Cursor",
+        "evidencePath": "src/demo/Animations/TargetCursorDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/animations/target-cursor",
+        "sourcePath": "src/ts-tailwind/Animations/TargetCursor/TargetCursor.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "tear-ticket",
+        "name": "Tear Ticket",
+        "evidencePath": "src/demo/Micro/TearTicketDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/tear-ticket",
+        "sourcePath": "src/ts-tailwind/Micro/TearTicket/TearTicket.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "tech-text",
+        "name": "Tech Text",
+        "evidencePath": "src/demo/TextAnimations/TechTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/tech-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/TechText/TechText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "text-cursor",
+        "name": "Text Cursor",
+        "evidencePath": "src/demo/TextAnimations/TextCursorDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/text-cursor",
+        "sourcePath": "src/ts-tailwind/TextAnimations/TextCursor/TextCursor.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "text-loop",
+        "name": "Text Loop",
+        "evidencePath": "src/demo/TextAnimations/TextLoopDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/text-loop",
+        "sourcePath": "src/ts-tailwind/TextAnimations/TextLoop/TextLoop.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "text-pressure",
+        "name": "Text Pressure",
+        "evidencePath": "src/demo/TextAnimations/TextPressureDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/text-pressure",
+        "sourcePath": "src/ts-tailwind/TextAnimations/TextPressure/TextPressure.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "text-type",
+        "name": "Text Type",
+        "evidencePath": "src/demo/TextAnimations/TextTypeDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/text-type",
+        "sourcePath": "src/ts-tailwind/TextAnimations/TextType/TextType.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "thought-line",
+        "name": "Thought Line",
+        "evidencePath": "src/demo/Micro/ThoughtLineDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/thought-line",
+        "sourcePath": "src/ts-tailwind/Micro/ThoughtLine/ThoughtLine.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "threads",
+        "name": "Threads",
+        "evidencePath": "src/demo/Backgrounds/ThreadsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/threads",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Threads/Threads.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "tilted-card",
+        "name": "Tilted Card",
+        "evidencePath": "src/demo/Components/TiltedCardDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/components/tilted-card",
+        "sourcePath": "src/ts-tailwind/Components/TiltedCard/TiltedCard.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "topography",
+        "name": "Topography",
+        "evidencePath": "src/demo/Backgrounds/TopographyDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/topography",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Topography/Topography.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "true-focus",
+        "name": "True Focus",
+        "evidencePath": "src/demo/TextAnimations/TrueFocusDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/true-focus",
+        "sourcePath": "src/ts-tailwind/TextAnimations/TrueFocus/TrueFocus.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "variable-proximity",
+        "name": "Variable Proximity",
+        "evidencePath": "src/demo/TextAnimations/VariableProximityDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/variable-proximity",
+        "sourcePath": "src/ts-tailwind/TextAnimations/VariableProximity/VariableProximity.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "voice-pill",
+        "name": "Voice Pill",
+        "evidencePath": "src/demo/Micro/VoicePillDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/voice-pill",
+        "sourcePath": "src/ts-tailwind/Micro/VoicePill/VoicePill.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "wake-slider",
+        "name": "Wake Slider",
+        "evidencePath": "src/demo/Micro/WakeSliderDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/wake-slider",
+        "sourcePath": "src/ts-tailwind/Micro/WakeSlider/WakeSlider.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "warm-tooltip",
+        "name": "Warm Tooltip",
+        "evidencePath": "src/demo/Micro/WarmTooltipDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/micro/warm-tooltip",
+        "sourcePath": "src/ts-tailwind/Micro/WarmTooltip/WarmTooltip.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "warp-text",
+        "name": "Warp Text",
+        "evidencePath": "src/demo/TextAnimations/WarpTextDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/text-animations/warp-text",
+        "sourcePath": "src/ts-tailwind/TextAnimations/WarpText/WarpText.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "waves",
+        "name": "Waves",
+        "evidencePath": "src/demo/Backgrounds/WavesDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/waves",
+        "sourcePath": "src/ts-tailwind/Backgrounds/Waves/Waves.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "web-threads",
+        "name": "Web Threads",
+        "evidencePath": "src/demo/Backgrounds/WebThreadsDemo.jsx",
+        "documentationUrl": "https://reactbits.dev/backgrounds/web-threads",
+        "sourcePath": "src/ts-tailwind/Backgrounds/WebThreads/WebThreads.tsx",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "animate-ui",
+    "commit": "9873c628afdcdb030e74dc2930774a2aa473bd39",
+    "checkedAt": "2026-11-23T07:43:40.565Z",
+    "scope": "Animate UI v2 的 React 原语和背景。合并多 Base，实现包与文档交叉定位。旧版、Vue、图标集合及工具范围外。",
+    "directoryEvidence": [
+      "apps/v2/content/docs",
+      "packages/react/src",
+      "apps/v2/registry/backgrounds"
+    ],
+    "workspaces": [
+      "package.json",
+      "packages/cli/package.json",
+      "packages/eslint-config/package.json",
+      "packages/react/package.json",
+      "packages/typescript-config/package.json",
+      "packages/vue/package.json"
+    ],
+    "additionalNotices": [
+      "LICENSE.md",
+      "packages/cli/LICENSE.md",
+      "packages/react/LICENSE.md",
+      "packages/vue/LICENSE.md",
+      "skills/animate-ui/NOTICE.md"
+    ],
+    "presentations": {
+      "registryFiles": 580,
+      "demoFiles": 758,
+      "storybook": false
+    },
+    "license": {
+      "id": "Commons Clause",
+      "url": "https://github.com/imskyleen/animate-ui/blob/9873c628afdcdb030e74dc2930774a2aa473bd39/LICENSE.md",
+      "sha256": "bb145c4b692008a88e8e565953d1ca258f2f9ea25190afaa86877a9e9de1c040",
+      "copyrightNotice": "Copyright (c) 2025 Elliot Sutton"
+    },
+    "paid": null,
+    "items": [
+      {
+        "slug": "accordion",
+        "name": "Accordion",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/accordion.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/accordion",
+        "sourcePath": "packages/react/src/primitives/radix-ui/accordion/accordion.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "alert-dialog",
+        "name": "Alert Dialog",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/alert-dialog.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/alert-dialog",
+        "sourcePath": "packages/react/src/primitives/radix-ui/alert-dialog/alert-dialog.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "auto-height",
+        "name": "Auto Height",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/auto-height.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/auto-height",
+        "sourcePath": "packages/react/src/primitives/effects/auto-height/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "avatar-group",
+        "name": "Avatar Group",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/avatar-group.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/avatar-group",
+        "sourcePath": "packages/react/src/primitives/avatar-group/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-bubble",
+        "name": "Background Bubble",
+        "evidencePath": "apps/v2/content/docs/backgrounds/bubble.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/bubble",
+        "sourcePath": "apps/v2/registry/backgrounds/bubble/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-fireworks",
+        "name": "Background Fireworks",
+        "evidencePath": "apps/v2/content/docs/backgrounds/fireworks.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/fireworks",
+        "sourcePath": "apps/v2/registry/backgrounds/fireworks/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-glyph",
+        "name": "Background Glyph",
+        "evidencePath": "apps/v2/content/docs/backgrounds/glyph.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/glyph",
+        "sourcePath": "apps/v2/registry/backgrounds/glyph/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-gradient",
+        "name": "Background Gradient",
+        "evidencePath": "apps/v2/content/docs/backgrounds/gradient.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/gradient",
+        "sourcePath": "apps/v2/registry/backgrounds/gradient/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-gravity-stars",
+        "name": "Background Gravity Stars",
+        "evidencePath": "apps/v2/content/docs/backgrounds/gravity-stars.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/gravity-stars",
+        "sourcePath": "apps/v2/registry/backgrounds/gravity-stars/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-hexagon",
+        "name": "Background Hexagon",
+        "evidencePath": "apps/v2/content/docs/backgrounds/hexagon.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/hexagon",
+        "sourcePath": "apps/v2/registry/backgrounds/hexagon/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-hole",
+        "name": "Background Hole",
+        "evidencePath": "apps/v2/content/docs/backgrounds/hole.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/hole",
+        "sourcePath": "apps/v2/registry/backgrounds/hole/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-stars",
+        "name": "Background Stars",
+        "evidencePath": "apps/v2/content/docs/backgrounds/stars.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/stars",
+        "sourcePath": "apps/v2/registry/backgrounds/stars/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "background-topography",
+        "name": "Background Topography",
+        "evidencePath": "apps/v2/content/docs/backgrounds/topography.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/backgrounds/topography",
+        "sourcePath": "apps/v2/registry/backgrounds/topography/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "blur",
+        "name": "Blur",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/blur.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/blur",
+        "sourcePath": "packages/react/src/primitives/effects/blur/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "bottom-navigation",
+        "name": "Bottom Navigation",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/bottom-navigation.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/bottom-navigation",
+        "sourcePath": "packages/react/src/primitives/bottom-navigation/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "button",
+        "name": "Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/button",
+        "sourcePath": "packages/react/src/primitives/buttons/button/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "carousel",
+        "name": "Carousel",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/carousel.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/carousel",
+        "sourcePath": "packages/react/src/primitives/carousel/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "checkbox",
+        "name": "Checkbox",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/checkbox.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/checkbox",
+        "sourcePath": "packages/react/src/primitives/radix-ui/checkbox/checkbox.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "click",
+        "name": "Click",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/click.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/click",
+        "sourcePath": "packages/react/src/primitives/effects/click/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "code-block",
+        "name": "Code Block",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/code-block.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/code-block",
+        "sourcePath": "packages/react/src/primitives/code-block/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "collapsible",
+        "name": "Collapsible",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/collapsible.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/collapsible",
+        "sourcePath": "packages/react/src/primitives/radix-ui/collapsible/collapsible.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "combobox",
+        "name": "Combobox",
+        "evidencePath": "apps/v2/content/docs/primitives/base-ui/combobox.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/base-ui/combobox",
+        "sourcePath": "packages/react/src/primitives/base-ui/combobox/combobox.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "context-menu",
+        "name": "Context Menu",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/context-menu.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/context-menu",
+        "sourcePath": "packages/react/src/primitives/radix-ui/context-menu/context-menu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "copy-button",
+        "name": "Copy Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/copy-button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/copy-button",
+        "sourcePath": "packages/react/src/primitives/buttons/copy/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "counting-number",
+        "name": "Counting Number",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/counting-number.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/counting-number",
+        "sourcePath": "packages/react/src/primitives/texts/counting-number/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "cursor",
+        "name": "Cursor",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/cursor.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/cursor",
+        "sourcePath": "packages/react/src/primitives/cursor/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dialog",
+        "name": "Dialog",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/dialog.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/dialog",
+        "sourcePath": "packages/react/src/primitives/radix-ui/dialog/dialog.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "drawer",
+        "name": "Drawer",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/drawer.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/drawer",
+        "sourcePath": "packages/react/src/primitives/radix-ui/drawer/drawer.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "dropdown-menu",
+        "name": "Dropdown Menu",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/dropdown-menu.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/dropdown-menu",
+        "sourcePath": "packages/react/src/primitives/radix-ui/dropdown-menu/dropdown-menu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "effect",
+        "name": "Effect",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/effect.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/effect",
+        "sourcePath": "packages/react/src/primitives/effects/effect/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "fade",
+        "name": "Fade",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/fade.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/fade",
+        "sourcePath": "packages/react/src/primitives/effects/fade/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "flip-button",
+        "name": "Flip Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/flip-button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/flip-button",
+        "sourcePath": "apps/v2/registry/buttons/flip/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "github-stars",
+        "name": "Github Stars",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/github-stars.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/github-stars",
+        "sourcePath": "apps/v2/registry/buttons/github-stars/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "github-stars-button",
+        "name": "Github Stars Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/github-stars-button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/github-stars-button",
+        "sourcePath": "apps/v2/registry/buttons/github-stars/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "gradient-text",
+        "name": "Gradient Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/gradient-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/gradient-text",
+        "sourcePath": "packages/react/src/primitives/texts/gradient/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "highlight",
+        "name": "Highlight",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/highlight.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/highlight",
+        "sourcePath": "packages/react/src/primitives/effects/highlight/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "highlight-text",
+        "name": "Highlight Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/highlight-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/highlight-text",
+        "sourcePath": "packages/react/src/primitives/texts/highlight/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "hover-card",
+        "name": "Hover Card",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/hover-card.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/hover-card",
+        "sourcePath": "packages/react/src/primitives/radix-ui/hover-card/hover-card.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "icon-button",
+        "name": "Icon Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/icon-button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/icon-button",
+        "sourcePath": "packages/react/src/primitives/buttons/icon/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "image-zoom",
+        "name": "Image Zoom",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/image-zoom.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/image-zoom",
+        "sourcePath": "packages/react/src/primitives/effects/image-zoom/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "input-otp",
+        "name": "Input OTP",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/input-otp.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/input-otp",
+        "sourcePath": "packages/react/src/primitives/input-otp/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "liquid-button",
+        "name": "Liquid Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/liquid-button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/liquid-button",
+        "sourcePath": "apps/v2/registry/buttons/liquid/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "magnetic",
+        "name": "Magnetic",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/magnetic.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/magnetic",
+        "sourcePath": "packages/react/src/primitives/effects/magnetic/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "menubar",
+        "name": "Menubar",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/menubar.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/menubar",
+        "sourcePath": "packages/react/src/primitives/radix-ui/menubar/menubar.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "morphing-text",
+        "name": "Morphing Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/morphing-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/morphing-text",
+        "sourcePath": "packages/react/src/primitives/texts/morphing/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "motion-grid",
+        "name": "Motion Grid",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/motion-grid.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/motion-grid",
+        "sourcePath": "packages/react/src/primitives/motion-grid/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "navigation-menu",
+        "name": "Navigation Menu",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/navigation-menu.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/navigation-menu",
+        "sourcePath": "packages/react/src/primitives/radix-ui/navigation-menu/navigation-menu.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "page-transition",
+        "name": "Page Transition",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/page-transition.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/page-transition",
+        "sourcePath": "apps/v2/registry/components/page-transition/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pagination",
+        "name": "Pagination",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/pagination.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/pagination",
+        "sourcePath": "packages/react/src/primitives/pagination/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "particles",
+        "name": "Particles",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/particles.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/particles",
+        "sourcePath": "packages/react/src/primitives/effects/particles/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "pinned-list",
+        "name": "Pinned List",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/pinned-list.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/pinned-list",
+        "sourcePath": "packages/react/src/primitives/pinned-list/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "popover",
+        "name": "Popover",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/popover.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/popover",
+        "sourcePath": "packages/react/src/primitives/radix-ui/popover/popover.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "preview-link-card",
+        "name": "Preview Link Card",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/preview-link-card.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/preview-link-card",
+        "sourcePath": "packages/react/src/primitives/radix-ui/preview-link-card/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "progress",
+        "name": "Progress",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/progress.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/progress",
+        "sourcePath": "packages/react/src/primitives/radix-ui/progress/progress.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "questionnaire",
+        "name": "Questionnaire",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/questionnaire.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/questionnaire",
+        "sourcePath": "packages/react/src/primitives/questionnaire/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "radio-group",
+        "name": "Radio Group",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/radio-group.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/radio-group",
+        "sourcePath": "packages/react/src/primitives/radix-ui/radio-group/radio-group.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "ripple-button",
+        "name": "Ripple Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/ripple-button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/ripple-button",
+        "sourcePath": "packages/react/src/primitives/buttons/ripple/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "rolling-text",
+        "name": "Rolling Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/rolling-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/rolling-text",
+        "sourcePath": "packages/react/src/primitives/texts/rolling/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "rotating-text",
+        "name": "Rotating Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/rotating-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/rotating-text",
+        "sourcePath": "packages/react/src/primitives/texts/rotating/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scroll-fade",
+        "name": "Scroll Fade",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/scroll-fade.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/scroll-fade",
+        "sourcePath": "packages/react/src/primitives/effects/scroll-fade/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scroll-progress",
+        "name": "Scroll Progress",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/scroll-progress.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/scroll-progress",
+        "sourcePath": "packages/react/src/primitives/scroll-progress/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "scrolling-number",
+        "name": "Scrolling Number",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/scrolling-number.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/scrolling-number",
+        "sourcePath": "packages/react/src/primitives/texts/scrolling-number/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "select",
+        "name": "Select",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/select.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/select",
+        "sourcePath": "packages/react/src/primitives/radix-ui/select/select.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "sheet",
+        "name": "Sheet",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/sheet.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/sheet",
+        "reason": "官方标注为 Dialog 的侧边配置示例。",
+        "status": "excluded"
+      },
+      {
+        "slug": "shimmering-text",
+        "name": "Shimmering Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/shimmering-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/shimmering-text",
+        "sourcePath": "packages/react/src/primitives/texts/shimmering/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "shine",
+        "name": "Shine",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/shine.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/shine",
+        "sourcePath": "packages/react/src/primitives/effects/shine/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "sidebar",
+        "name": "Sidebar",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/sidebar.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/sidebar",
+        "sourcePath": "packages/react/src/primitives/sidebar/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "slide",
+        "name": "Slide",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/slide.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/slide",
+        "sourcePath": "packages/react/src/primitives/effects/slide/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "slider",
+        "name": "Slider",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/slider.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/slider",
+        "sourcePath": "packages/react/src/primitives/radix-ui/slider/slider.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "sliding-number",
+        "name": "Sliding Number",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/sliding-number.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/sliding-number",
+        "sourcePath": "packages/react/src/primitives/texts/sliding-number/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "sliding-text",
+        "name": "Sliding Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/sliding-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/sliding-text",
+        "sourcePath": "packages/react/src/primitives/texts/sliding/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "splitting-text",
+        "name": "Splitting Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/splitting-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/splitting-text",
+        "sourcePath": "packages/react/src/primitives/texts/splitting/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "spring",
+        "name": "Spring",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/spring.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/spring",
+        "sourcePath": "packages/react/src/primitives/spring/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "swapping-text",
+        "name": "Swapping Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/swapping-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/swapping-text",
+        "sourcePath": "packages/react/src/primitives/texts/swapping/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "switch",
+        "name": "Switch",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/switch.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/switch",
+        "sourcePath": "packages/react/src/primitives/radix-ui/switch/switch.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "tabs",
+        "name": "Tabs",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/tabs.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/tabs",
+        "sourcePath": "packages/react/src/primitives/base-ui/tabs/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "theme-toggler",
+        "name": "Theme Toggler",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/theme-toggler.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/theme-toggler",
+        "sourcePath": "apps/v2/registry/buttons/theme-toggler/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "theme-toggler-button",
+        "name": "Theme Toggler Button",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/theme-toggler-button.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/theme-toggler-button",
+        "sourcePath": "apps/v2/registry/buttons/theme-toggler/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "tilt",
+        "name": "Tilt",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/tilt.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/tilt",
+        "sourcePath": "packages/react/src/primitives/effects/tilt/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "toast",
+        "name": "Toast",
+        "evidencePath": "apps/v2/content/docs/primitives/base-ui/toast.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/base-ui/toast",
+        "sourcePath": "packages/react/src/primitives/base-ui/toast/toast.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "toggle",
+        "name": "Toggle",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/toggle.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/toggle",
+        "sourcePath": "packages/react/src/primitives/radix-ui/toggle/toggle.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "toggle-group",
+        "name": "Toggle Group",
+        "evidencePath": "apps/v2/content/docs/primitives/radix-ui/toggle-group.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/radix-ui/toggle-group",
+        "sourcePath": "packages/react/src/primitives/radix-ui/toggle-group/toggle-group.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "tooltip",
+        "name": "Tooltip",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/tooltip.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/tooltip",
+        "sourcePath": "packages/react/src/primitives/base-ui/tooltip/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "typing-text",
+        "name": "Typing Text",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/typing-text.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/typing-text",
+        "sourcePath": "packages/react/src/primitives/texts/typing/index.tsx",
+        "status": "verified"
+      },
+      {
+        "slug": "zoom",
+        "name": "Zoom",
+        "evidencePath": "apps/v2/content/docs/primitives/animate-ui/zoom.mdx",
+        "documentationUrl": "https://animate-ui.com/docs/primitives/animate-ui/zoom",
+        "sourcePath": "packages/react/src/primitives/effects/zoom/index.tsx",
+        "status": "verified"
+      }
+    ]
   }
 ]

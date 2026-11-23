@@ -3,12 +3,12 @@ import { expect, test } from "@playwright/test";
 test("searches, previews, compares and deep-links real Registry components", async ({ page }) => {
   await page.goto("/components");
   const search = page.getByRole("searchbox", { name: "搜索组件" });
-  await expect(page.getByText("共 127 个组件", { exact: true })).toBeVisible();
+  await expect(page.getByText("共 670 个组件", { exact: true })).toBeVisible();
   await search.fill("Card");
   await search.press("Enter");
   await expect(page.getByRole("heading", { name: "Card", exact: true })).toBeVisible({ timeout: 15_000 });
 
-  const card = page.getByRole("listitem").filter({ has: page.getByRole("heading", { name: "Card", exact: true }) });
+  const card = page.locator('[data-component-id="shadcn-ui/card"]');
   await card.getByRole("button", { name: "加入比较 Card", exact: true }).click();
   const frame = card.locator("iframe");
   await expect(frame).toHaveAttribute("sandbox", "allow-scripts allow-forms");
@@ -47,14 +47,14 @@ test("opens mobile filters and retries a failed search before showing a real emp
   await page.getByRole("button", { name: "重试", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Card", exact: true })).toBeVisible({ timeout: 15_000 });
   await page.getByRole("button", { name: "清除搜索" }).click();
-  await expect(page.getByText("共 127 个组件")).toBeVisible();
+  await expect(page.getByText("共 670 个组件")).toBeVisible();
   await page.getByRole("button", { name: "筛选组件" }).click();
   const drawer = page.getByRole("dialog", { name: "筛选组件" });
-  await drawer.getByRole("combobox", { name: "分类", exact: true }).selectOption("card");
+  await drawer.getByRole("combobox", { name: "组件库", exact: true }).selectOption("radix-ui");
   await drawer.getByRole("combobox", { name: "许可证", exact: true }).selectOption("restricted");
   await drawer.getByRole("button", { name: "查看结果" }).click();
   await expect(page.getByRole("heading", { name: "没有匹配的组件" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
   await page.getByRole("button", { name: "清除筛选" }).click();
-  await expect(page.getByText("共 127 个组件")).toBeVisible();
+  await expect(page.getByText("共 670 个组件")).toBeVisible();
 });

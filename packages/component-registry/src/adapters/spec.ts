@@ -9,6 +9,7 @@ export interface Entry {
   documentationUrl: string;
   demoUrl?: string;
   packageManifest?: string;
+  discoveredSha256?: string;
   capabilities?: string[];
   visualTags?: string[];
   interactionTags?: string[];
@@ -29,5 +30,6 @@ export interface Adapter {
   aliasRoot?: string;
   licenseFile?: string;
   paidExtensions?: string;
+  metadataOnly?: string;
   entries: Entry[];
 }

@@ -7,11 +7,11 @@ async function show(page: Page, id: string, width = 375) {
   await expect(page.locator("main[data-preview-ready=true]")).toBeVisible();
 }
 
-test("audits 127 declared states and opens every implementation in narrow Chromium", async ({ browser, request }) => {
+test("audits 670 declared states and opens every implementation in narrow Chromium", async ({ browser, request }) => {
   test.setTimeout(85_000);
   const { hits, total } = await (await request.get("/api/component-explorer")).json() as Result;
-  expect(total).toBe(127);
-  expect(new Set(hits.map(({ entry }) => entry.id)).size).toBe(127);
+  expect(total).toBe(670);
+  expect(new Set(hits.map(({ entry }) => entry.id)).size).toBe(670);
   const playable = hits.map(({ entry }) => entry).filter(({ preview }) => preview.qualityLevel > 0);
   expect(playable).toHaveLength(53);
   for (const { entry } of hits) {

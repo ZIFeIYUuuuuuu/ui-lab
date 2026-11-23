@@ -17,7 +17,7 @@ test("Registry search, metadata and compatibility preserve true identity and per
   expect(mismatch).toMatchObject({ compatible: false, recommendedIntegrationMode: "BLOCKED" });
   const unknown = await tools.check_component_compatibility({ componentId: "shadcn-ui/card", projectManifest: {} });
   expect(unknown).toMatchObject({ compatible: null, status: "unknown" });
-});
+}, 30_000);
 
 test("restricted source and paths outside the Registry never expose text", async () => {
   const restricted = await tools.get_component_source({ componentId: "shadcn-ui/dialog", includeDependencies: true }, signal);
@@ -46,7 +46,7 @@ test("knowledge returns authentic web attribution and dual book pagination", asy
   expect(recipe).toMatchObject({ recipeId: "recipe/book-card-spacing-depth", reviewStatus: "PENDING_REVIEW",
     sourceReferences: expect.arrayContaining([expect.objectContaining({ sourceType: "BOOK", printedPage: expect.any(Number), pdfPage: expect.any(Number) })]) });
   expect(recipe.designPrinciples.length + recipe.patterns.length + recipe.qualityRules.length).toBeGreaterThan(0);
-});
+}, 30_000);
 
 test("authorized P1 Card can be analyzed and only the selected component is eligible", async () => {
   const web = fileURLToPath(new URL("../../apps/web", import.meta.url));

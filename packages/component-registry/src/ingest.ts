@@ -1,6 +1,9 @@
 import { readFile, rename, rm, writeFile } from "node:fs/promises";
-import { posix } from "node:path";
+import { join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
+import { setTimeout as delay } from "node:timers/promises";
+import { validatedTree } from "./discovery/repository-scanner.ts";
+import { applyAudit, auditFor } from "./discovery/integrate.ts";
 import { adapters } from "./adapters/index.ts";
 import type { Adapter, Entry } from "./adapters/spec.ts";
 import { extractDeclarations } from "./extract.ts";
@@ -9,6 +12,10 @@ import type { Component, Dependency, Library, License, LicenseEvidence, Registry
 import { blobUrl, fetchText, rawFile, repositorySlug, sha256 } from "./upstream.ts";
 
 const snapshot = fileURLToPath(new URL("../../../knowledge/component-libraries/registry.json", import.meta.url));
+const cache = process.argv.find((arg) => arg.startsWith("--tree-cache="))?.slice(13);
+const incremental = process.argv.includes("--incremental");
+const existing = incremental ? JSON.parse(await readFile(snapshot, "utf8")) as RegistrySnapshot : undefined;
+const existingById = new Map(existing?.components.map((component) => [component.id, component]));
 const scannedAt = new Date().toISOString();
 const requests = new Map<string, Promise<string>>();
 
@@ -23,7 +30,13 @@ async function readBounded(url: string, maxBytes?: number) {
     activeRequests++;
   }
   try {
-    return await fetchText(url, { maxBytes });
+    for (let attempt = 0; ; attempt++) {
+      try { return await fetchText(url, { maxBytes }); }
+      catch (error) {
+        if (attempt >= 2 || !(error instanceof TypeError)) throw error;
+        await delay(200 * (attempt + 1));
+      }
+    }
   } finally {
     const next = waiting.shift();
     if (next) next();
@@ -68,9 +81,8 @@ const sourceModule = /\.(?:[cm]?[jt]sx?)$/i;
 async function ingest(adapter: Adapter): Promise<{ library: Library; components: Component[] }> {
   const { repository, commit } = adapter;
   const gh = `https://api.github.com/repos/${repositorySlug(repository)}/git/trees/${commit}?recursive=1`;
-  const tree = JSON.parse(await read(gh, 16 * 1024 * 1024)) as { truncated?: boolean; tree: Array<{ path: string; type: string; mode: string }> };
-  if (tree.truncated || !Array.isArray(tree.tree)) throw new Error(`Incomplete tree for ${adapter.id}.`);
-  const tracked = new Set(tree.tree.filter((row) => row.type === "blob" && row.mode !== "120000").map((row) => row.path));
+  const tree = JSON.parse(cache ? await readFile(join(cache, `ui-lab-tree-${adapter.id}.json`), "utf8") : await read(gh, 16 * 1024 * 1024));
+  const tracked = validatedTree(tree, commit);
   const notices = [...tracked].filter((path) => noticePath.test(posix.basename(path))).sort();
   const contentOf = (path: string, maxBytes?: number) => {
     if (!tracked.has(path)) throw new Error(`File absent from pinned tree: ${adapter.id}/${path}.`);
@@ -87,6 +99,8 @@ async function ingest(adapter: Adapter): Promise<{ library: Library; components:
   }
 
   const root = adapter.licenseFile ? await licenseFile(adapter.licenseFile) : undefined;
+  const scannedLicense = auditFor(adapter)?.license.sha256;
+  if (scannedLicense && root?.evidence.sha256 !== scannedLicense) throw new Error(`Discovery license digest mismatch for ${adapter.id}.`);
   const baseLicense: License = root
     ? { id: root.id, status: licenseStatus(root.id), evidence: [root.evidence] }
     : missingLicense(repository, "public-terms", "没有可核验的仓库许可证。");
@@ -146,8 +160,27 @@ async function ingest(adapter: Adapter): Promise<{ library: Library; components:
   }
 
   async function component(entry: Entry): Promise<Component> {
+    const componentId = `${adapter.id}/${entry.slug}`;
+    for (const path of entry.paths) if (!tracked.has(path)) throw new Error(`Untracked component ${componentId}.`);
+    if (adapter.metadataOnly) {
+      return {
+        id: componentId, name: entry.name, libraryId: adapter.id, category: entry.category, description: entry.description,
+        capabilities: entry.capabilities ?? [], visualTags: entry.visualTags ?? [], interactionTags: entry.interactionTags ?? [],
+        framework: adapter.framework, styling: adapter.styling, dependencies: [], exports: [], props: null, variants: null, sourceFiles: [],
+        documentationUrl: entry.documentationUrl, demoUrl: entry.demoUrl ?? null,
+        licenseStatus: baseLicense.status, license: baseLicense, sourceAccess: "metadata-only", sourceAccessReason: adapter.metadataOnly,
+        upstreamVersion: version(projectManifest), sourceCommit: commit, lastScannedAt: scannedAt,
+      };
+    }
+    const saved = existingById.get(componentId);
+    if (saved?.sourceCommit === commit && root
+      && saved.license.evidence.some(({ kind, path, sha256 }) => kind === "license-file" && path === adapter.licenseFile && sha256 === root.evidence.sha256)
+      && saved.sourceFiles.map(({ path }) => path).join("\n") === entry.paths.join("\n")) return saved;
     const files = await Promise.all(entry.paths.map(async (path) => {
-      const content = await contentOf(path);
+      const content = await contentOf(path, 1024 * 1024);
+      if (entry.discoveredSha256 && path === entry.paths[0] && sha256(content) !== entry.discoveredSha256) {
+        throw new Error(`Discovery digest mismatch for ${componentId}.`);
+      }
       return {
         source: { path, url: urlOf(path), sha256: sha256(content) },
         declarations: extractDeclarations(path, content),
@@ -198,7 +231,7 @@ async function ingest(adapter: Adapter): Promise<{ library: Library; components:
   };
 }
 
-const results = await Promise.all(adapters.map(ingest));
+const results = await Promise.all(adapters.map((adapter) => ingest(applyAudit(adapter))));
 const data: RegistrySnapshot = {
   schemaVersion: 1,
   libraries: results.map((result) => result.library),

@@ -10,7 +10,7 @@ const previews = {
   "shadcn-ui/button": "确认", "shadcn-ui/card": "项目概览", "shadcn-ui/dialog": "打开资料对话框", "shadcn-ui/input": "项目名称",
 };
 
-test("127 Registry entries show live DOM, mount near the viewport and release frames on navigation", async ({ page }) => {
+test("670 Registry entries show live DOM, mount near the viewport and release frames on navigation", async ({ page }) => {
   test.setTimeout(70_000);
   await page.setViewportSize({ width: 1440, height: 960 });
   await page.addInitScript(() => {
@@ -21,7 +21,7 @@ test("127 Registry entries show live DOM, mount near the viewport and release fr
   const start = performance.now();
   await page.goto("/components");
   const items = page.locator("[data-component-id]");
-  await expect(items).toHaveCount(127);
+  await expect(items).toHaveCount(670);
   const listed = Math.round(performance.now() - start);
   const first = page.getByRole("region", { name: "动效精选" }).locator("iframe").first();
   await expect(first).toBeVisible();

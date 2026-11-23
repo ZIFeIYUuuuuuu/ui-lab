@@ -5,13 +5,13 @@ import { componentPath, parseComponentId, queryString, readQuery } from "../../a
 const query = (value: string) => readQuery(new URLSearchParams(value));
 
 describe("Component Explorer", () => {
-  it("reads all 127 items on one page and preserves a shareable query", async () => {
+  it("reads all 670 items on one page and preserves a shareable query", async () => {
     const first = await searchExplorer(query("sort=name"));
-    expect([first.total, first.hits.length]).toEqual([127, 127]);
+    expect([first.total, first.hits.length]).toEqual([670, 670]);
     expect(first.hits[0].entry.name.localeCompare(first.hits.at(-1)!.entry.name)).toBeLessThan(0);
     expect(queryString(query("view=list&category=card&page=2&sort=name"))).toBe("category=card&sort=name&view=list");
     const facets = exploreFacets();
-    expect(facets.library).toHaveLength(6);
+    expect(facets.library).toHaveLength(8);
     expect(facets.category.map(({ value }) => value)).toContain("drawer");
   });
 
@@ -31,7 +31,7 @@ describe("Component Explorer", () => {
     expect(result.hits.map(({ entry }) => entry.id)).toEqual(["magic-ui/magic-card"]);
     expect(result.hits[0].reasons).toContain("匹配所选技术栈：React");
     const restricted = await searchExplorer(query("license=restricted"));
-    expect(restricted.hits).toHaveLength(17);
+    expect(restricted.hits).toHaveLength(384);
     expect(restricted.hits.map(({ entry }) => entry.id)).toContain("shadcn-ui/dialog");
     expect((await searchExplorer(query("category=drawer&license=MIT"))).total).toBeGreaterThan(0);
     expect((await searchExplorer(query("license=not-a-license"))).total).toBe(0);

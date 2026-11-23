@@ -1,10 +1,13 @@
 import collected from "../../../knowledge/component-libraries/registry.json" with { type: "json" };
+import { normalizeComponentType } from "./relationships.ts";
 import { mayReturnSource } from "./license.ts";
 import type { Component, LicenseStatus, RegistrySnapshot } from "./schema.ts";
 import { blobUrl, fetchText, rawFile, sha256 } from "./upstream.ts";
 
 export type * from "./schema.ts";
 export { componentGroup, componentGroups, type ComponentGroup } from "./groups.ts";
+export { normalizeComponentType } from "./relationships.ts";
+export { describeRights, type LicenseClass } from "./discovery/rights.ts";
 export { capabilityGroups } from "./tags.ts";
 
 const snapshot = collected as RegistrySnapshot;
@@ -36,6 +39,19 @@ export function getLibrary(id: string) {
 
 export function getComponent(id: string) {
   return structuredClone(byId.get(id));
+}
+
+export function componentRelationships(id: string) {
+  const component = byId.get(id);
+  if (!component) return undefined;
+  const componentType = normalizeComponentType(id.split("/")[1], component.category);
+  return {
+    componentType, implementationFamily: component.libraryId,
+    behaviorCapabilities: [...component.interactionTags], designCapabilities: [...new Set([...component.visualTags, ...component.capabilities])],
+    relatedComponents: snapshot.components
+      .filter((other) => other.libraryId !== component.libraryId && normalizeComponentType(other.id.split("/")[1], other.category) === componentType)
+      .map((other) => other.id),
+  };
 }
 
 export function searchComponents(filter: ComponentFilter = {}): Component[] {
