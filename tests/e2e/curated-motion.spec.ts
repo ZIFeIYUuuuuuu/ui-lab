@@ -152,3 +152,60 @@ test("Spotlight and Magic Card follow the pointer and have non-hover controls", 
   await expect(fallback).toHaveAttribute("aria-pressed", "true");
   record(info, "magic-ui/magic-card", 2, ["指针驱动真实渐变、减少动态效果的键盘替代"]);
 });
+
+test("Decrypted Text changes visible glyphs and settles without moving its title", async ({ page }, info) => {
+  await page.setViewportSize({ width: 375, height: 450 });
+  await show(page, "react-bits/decrypted-text");
+  const heading = page.getByRole("heading", { name: "SIGNAL LOCKED" });
+  const glyphs = heading.locator("span");
+  const width = (await heading.boundingBox())!.width;
+  const stage = heading.locator("..");
+  await page.mouse.move(0, 0);
+  await stage.hover();
+  await expect(heading).toHaveAttribute("data-decoded", "false");
+  const text = async () => (await glyphs.allTextContents()).join("").trim();
+  const first = await text();
+  expect(first).not.toBe("SIGNAL LOCKED");
+  await expect.poll(text).not.toBe(first);
+  expect((await heading.boundingBox())!.width).toBe(width);
+  await expect(heading).toHaveAttribute("data-decoded", "true");
+  await expect.poll(text).toBe("SIGNAL LOCKED");
+  const replay = page.getByRole("button", { name: "重播解码" });
+  await replay.press("Enter");
+  await expect(heading).toHaveAttribute("data-decoded", "false");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(replay).toBeDisabled();
+  await expect.poll(text).toBe("SIGNAL LOCKED");
+  record(info, "react-bits/decrypted-text", 3, ["指针触发字形变化、布局宽度稳定、键盘重播和减少动态效果"]);
+});
+
+test("Elastic Slider stretches past a clamped value and returns after release", async ({ page, browser }, info) => {
+  await page.setViewportSize({ width: 375, height: 450 });
+  await show(page, "react-bits/elastic-slider");
+  const slider = page.getByRole("slider", { name: "监听音量" });
+  const track = page.locator("[data-elastic-track]");
+  const width = async () => (await track.boundingBox())!.width;
+  const initial = await width();
+  const box = (await slider.boundingBox())!;
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(box.x + box.width + 25, box.y + box.height / 2);
+  await expect(slider).toHaveValue("100");
+  await expect.poll(width).toBeGreaterThan(initial + 5);
+  await page.mouse.up();
+  await expect.poll(width).toBeCloseTo(initial, 0);
+  await slider.press("ArrowLeft");
+  await expect(slider).toHaveValue("99");
+  await slider.press("Home");
+  await expect(page.locator("output")).toHaveText("0%");
+  const touch = await browser.newPage({ viewport: { width: 375, height: 450 }, isMobile: true, hasTouch: true, reducedMotion: "reduce" });
+  try {
+    await show(touch, "react-bits/elastic-slider");
+    const range = touch.getByRole("slider", { name: "监听音量" });
+    const rect = (await range.boundingBox())!;
+    await range.tap({ position: { x: Math.round(rect.width * .75), y: rect.height / 2 } });
+    await expect(range).toHaveValue(/7[45]|76/);
+    expect(await touch.locator("[data-elastic-track]").evaluate((el) => getComputedStyle(el).transitionDuration)).toBe("0s");
+  } finally { await touch.close(); }
+  record(info, "react-bits/elastic-slider", 3, ["拖到端点时宽度继续变化、松手回弹、方向键、375 px 触控和减少动态效果"]);
+});

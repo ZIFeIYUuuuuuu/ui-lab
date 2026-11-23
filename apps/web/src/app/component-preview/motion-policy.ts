@@ -2,6 +2,7 @@ export type MotionPolicy = "AUTO" | "HOVER" | "INTERACTIVE" | "ONCE" | "STATIC";
 
 const policies: Partial<Record<string, MotionPolicy>> = {
   "magic-ui/dock": "HOVER", "motion-primitives/morphing-dialog": "INTERACTIVE",
+  "react-bits/decrypted-text": "HOVER", "react-bits/elastic-slider": "INTERACTIVE",
   "react-bits/blur-text": "ONCE", "react-bits/threads": "AUTO",
   "aceternity-ui/3d-card-effect": "HOVER", "aceternity-ui/spotlight": "ONCE",
   "animate-ui/accordion": "INTERACTIVE", "base-ui/meter": "INTERACTIVE",

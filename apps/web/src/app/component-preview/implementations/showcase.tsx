@@ -26,6 +26,8 @@ import { ecosystemExamples } from "./ecosystem-examples";
 import { additionalExamples } from "./additional-effects";
 import { DockExample } from "./dock";
 import { MorphingDialogExample } from "./morphing-dialog";
+import { DecryptedTextExample } from "./decrypted-text";
+import { ElasticSliderExample } from "./elastic-slider";
 import { BlurTextExample } from "./blur-text";
 import { ThreadsExample } from "./threads";
 import { TiltCardExample } from "./tilt-card";
@@ -129,6 +131,8 @@ export const showcases: Partial<Record<string, ComponentType<Props>>> = {
   "magic-ui/dock": DockExample,
   "motion-primitives/morphing-dialog": MorphingDialogExample,
   "react-bits/blur-text": BlurTextExample,
+  "react-bits/decrypted-text": DecryptedTextExample,
+  "react-bits/elastic-slider": ElasticSliderExample,
   "react-bits/threads": ThreadsExample,
   "aceternity-ui/3d-card-effect": TiltCardExample,
   "aceternity-ui/spotlight": SpotlightEntryExample,

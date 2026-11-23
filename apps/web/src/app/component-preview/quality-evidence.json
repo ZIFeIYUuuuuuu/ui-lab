@@ -1,6 +1,6 @@
 {
   "browser": "Chromium",
-  "checkedAt": "2026-11-23T08:57:28.263Z",
+  "checkedAt": "2026-11-23T09:35:32.138Z",
   "results": {
     "aceternity-ui/3d-card-effect": {
       "level": 3,
@@ -23,17 +23,6 @@
         "tests/e2e/curated-motion.spec.ts · Blur Text and Spotlight move from distinct entry frames to a static accessible state"
       ],
       "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
-    },
-    "animate-ui/accordion": {
-      "level": 2,
-      "behaviors": [
-        "键盘开合、焦点和减少动态效果"
-      ],
-      "accessibility": true,
-      "tests": [
-        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
-      ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },
     "base-ui/accordion": {
       "level": 2,
@@ -162,17 +151,6 @@
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },
-    "magic-ui/animated-circular-progress-bar": {
-      "level": 2,
-      "behaviors": [
-        "键盘推进与进度反馈"
-      ],
-      "accessibility": true,
-      "tests": [
-        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
-      ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
-    },
     "magic-ui/animated-gradient-text": {
       "level": 3,
       "behaviors": [
@@ -203,17 +181,6 @@
       "accessibility": false,
       "tests": [
         "tests/e2e/preview-quality.spec.ts · Bitmap and computed frames confirm Beam and typography use visible motion"
-      ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
-    },
-    "magic-ui/blur-fade": {
-      "level": 2,
-      "behaviors": [
-        "入场中的不透明度、终态与重播"
-      ],
-      "accessibility": true,
-      "tests": [
-        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },
@@ -303,7 +270,7 @@
       "tests": [
         "tests/e2e/curated-motion.spec.ts · Morphing Dialog visibly expands and returns focus after closing"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
     "motion-primitives/spotlight": {
       "level": 2,
@@ -347,7 +314,29 @@
       "tests": [
         "tests/e2e/curated-motion.spec.ts · Blur Text and Spotlight move from distinct entry frames to a static accessible state"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
+    },
+    "react-bits/decrypted-text": {
+      "level": 3,
+      "behaviors": [
+        "指针触发字形变化、布局宽度稳定、键盘重播和减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Decrypted Text changes visible glyphs and settles without moving its title"
+      ],
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
+    },
+    "react-bits/elastic-slider": {
+      "level": 3,
+      "behaviors": [
+        "拖到端点时宽度继续变化、松手回弹、方向键、375 px 触控和减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/curated-motion.spec.ts · Elastic Slider stretches past a clamped value and returns after release"
+      ],
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
     "react-bits/threads": {
       "level": 3,
@@ -358,7 +347,7 @@
       "tests": [
         "tests/e2e/curated-motion.spec.ts · Threads animates actual pixels and responds to pointer without moving visible content"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
     "shadcn-ui/breadcrumb": {
       "level": 2,
@@ -369,7 +358,7 @@
       "tests": [
         "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
     "shadcn-ui/checkbox": {
       "level": 2,
@@ -380,7 +369,7 @@
       "tests": [
         "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
     "shadcn-ui/sheet": {
       "level": 2,
@@ -391,7 +380,75 @@
       "tests": [
         "tests/e2e/motion-gallery.spec.ts · supports touch alternatives and real Accordion, Sheet and static controls"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     }
+  },
+  "visualReviews": {
+    "aceternity-ui/3d-card-effect": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "aceternity-ui/spotlight": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "animate-ui/accordion": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "base-ui/accordion": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/avatar": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/button": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/checkbox": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/checkbox-group": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/collapsible": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/context-menu": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/dialog": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/menu": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/menubar": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/meter": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/navigation-menu": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/popover": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/preview-card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/progress": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/radio-group": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/select": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/slider": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/switch": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/tabs": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/toggle": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "base-ui/tooltip": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "cult-ui/gradient-heading": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "cult-ui/shift-card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "cult-ui/texture-card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/animated-circular-progress-bar": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/animated-gradient-text": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/animated-shiny-text": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/aurora-text": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/blur-fade": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/border-beam": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/dock": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/magic-card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/marquee": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/number-ticker": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "motion-primitives/animated-group": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "motion-primitives/magnetic": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "motion-primitives/morphing-dialog": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "motion-primitives/spotlight": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "motion-primitives/text-effect": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "radix-ui/alert-dialog": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "radix-ui/dialog": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "radix-ui/hover-card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "radix-ui/tabs": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "radix-ui/toast": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "radix-ui/tooltip": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "react-bits/blur-text": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "react-bits/decrypted-text": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "react-bits/elastic-slider": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "react-bits/threads": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "shadcn-ui/alert": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/badge": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/breadcrumb": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "shadcn-ui/button": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/checkbox": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "shadcn-ui/dialog": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "shadcn-ui/input": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/kbd": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/resizable": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/sheet": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
+    "shadcn-ui/skeleton": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "shadcn-ui/table": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
   }
 }

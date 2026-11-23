@@ -5,11 +5,18 @@ const [reportPath] = process.argv.slice(2);
 if (!reportPath) throw new Error("Expected a Playwright Chromium JSON report");
 const report = JSON.parse(readFileSync(reportPath, "utf8"));
 const runs = new Map();
+const visualReviews = {};
+const passingSpecs = [];
 function collect(suite) {
   for (const spec of suite.specs ?? []) {
     const run = spec.tests.find((test) => test.projectName === "chromium");
     if (run?.status === "expected" && run.results.length === 1 && run.results[0].status === "passed") {
-      runs.set(spec.title, `tests/e2e/${spec.file} · ${spec.title}`);
+      passingSpecs.push([spec, run]);
+      const test = `tests/e2e/${spec.file} · ${spec.title}`;
+      runs.set(spec.title, test);
+      for (const { type, description } of run.annotations) {
+        if (type === "preview-visual-evidence") for (const id of JSON.parse(description)) visualReviews[id] ??= test;
+      }
     }
   }
   (suite.suites ?? []).forEach(collect);
@@ -83,9 +90,7 @@ record("new preview controls and motion are live and a recreated control never e
 ]);
 
 // Dedicated tests only add evidence after the asserted Chromium run passes.
-for (const spec of report.suites.flatMap((suite) => suite.specs ?? [])) {
-  const run = spec.tests.find((test) => test.projectName === "chromium");
-  if (run?.status !== "expected" || run.results.length !== 1 || run.results[0].status !== "passed") continue;
+for (const [spec, run] of passingSpecs) {
   const annotations = run.annotations.filter(({ type }) => type === "preview-evidence");
   for (const { description } of annotations) {
     const { id, level, behaviors, accessibility } = JSON.parse(description);
@@ -94,10 +99,9 @@ for (const spec of report.suites.flatMap((suite) => suite.specs ?? [])) {
 }
 
 if (!Object.keys(results).length) throw new Error("No passing interaction cases found");
-const viewportRun = [...runs.entries()].find(([name]) => /^audits .* declared states/u.test(name));
-const publicViewportRun = runs.get("independent demos load no third-party resources and stay responsive in narrow Chromium");
 const ordered = Object.fromEntries(Object.entries(results).sort(([a], [b]) => a.localeCompare(b)).map(([id, result]) =>
-  [id, { ...result, narrowViewport: (id.startsWith("aceternity-ui/") ? publicViewportRun : viewportRun?.[1]) ?? null }]));
+  [id, { ...result, narrowViewport: visualReviews[id] ?? null }]));
 writeFileSync("apps/web/src/app/component-preview/quality-evidence.json", JSON.stringify({
   browser: "Chromium", checkedAt: report.stats.startTime, results: ordered,
+  visualReviews: Object.fromEntries(Object.entries(visualReviews).sort(([a], [b]) => a.localeCompare(b))),
 }, null, 2) + "\n");

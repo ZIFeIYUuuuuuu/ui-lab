@@ -7,13 +7,13 @@ async function show(page: Page, id: string, width = 375) {
   await expect(page.locator("main[data-preview-ready=true]")).toBeVisible();
 }
 
-test("audits 670 declared states and opens every implementation in narrow Chromium", async ({ browser, request }) => {
+test("audits 670 declared states and opens every implementation in narrow Chromium", async ({ browser, request }, info) => {
   test.setTimeout(85_000);
   const { hits, total } = await (await request.get("/api/component-explorer")).json() as Result;
   expect(total).toBe(670);
   expect(new Set(hits.map(({ entry }) => entry.id)).size).toBe(670);
   const playable = hits.map(({ entry }) => entry).filter(({ preview }) => preview.qualityLevel > 0);
-  expect(playable).toHaveLength(62);
+  expect(playable).toHaveLength(64);
   for (const { entry } of hits) {
     expect(entry.preview.qualityLevel === 0).toBe(entry.preview.sourceKind === "UNAVAILABLE");
     if (entry.preview.qualityLevel >= 2) expect(entry.preview.qualityEvidence).not.toHaveLength(0);
@@ -31,12 +31,16 @@ test("audits 670 declared states and opens every implementation in narrow Chromi
         await show(page, item.id);
         const content = page.locator("main > :first-child").first();
         await expect(content, item.id).toBeVisible();
+        const geometry = await content.boundingBox();
+        expect(geometry?.width, item.id).toBeGreaterThan(0);
+        expect(geometry?.height, item.id).toBeGreaterThan(0);
         expect(await page.evaluate(() => document.documentElement.scrollWidth), item.id).toBeLessThanOrEqual(375);
         expect(errors, item.id).toEqual([]);
         page.off("pageerror", report);
       }
     } finally { await page.close(); }
   }));
+  info.annotations.push({ type: "preview-visual-evidence", description: JSON.stringify(playable.map(({ id }) => id)) });
 });
 
 test("Checkbox and Checkbox Group expose mixed, disabled and feedback states", async ({ page }) => {

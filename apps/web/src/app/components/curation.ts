@@ -34,6 +34,8 @@ const reviewed: Readonly<Record<string, Profile>> = {
   "aceternity-ui/3d-card-effect": { category: "cards", reason: "双轴响应和分层内容带来景深，适合展示型卡片。", merit: [24, 23, 18, 13] },
   "aceternity-ui/spotlight": { category: "background", reason: "入场光束把视线引向内容，适合短时强调首屏标题。", merit: [25, 14, 20, 13] },
   "react-bits/blur-text": { category: "typography", reason: "按词依次从模糊到清晰，引导短标题阅读。", merit: [22, 17, 20, 13] },
+  "react-bits/decrypted-text": { category: "typography", reason: "定宽字槽逐个恢复真实字符，用于短状态提示，可表现信号从未知到确认的过程。", merit: [23, 17, 19, 12] },
+  "react-bits/elastic-slider": { category: "inputs", reason: "越界拖动只拉伸轨道，数值保持在有效范围内，用形变向用户反馈输入已经到达边界。", merit: [21, 24, 20, 15] },
   "react-bits/threads": { category: "background", reason: "成组曲线随时间和指针偏移，用于低密度的背景层。", merit: [25, 18, 19, 12] },
 };
 
@@ -51,7 +53,6 @@ const advancedPatterns: Readonly<Record<string, string>> = {
   "halo-dropzone": "文件拖放与上传反馈",
   "infinite-menu": "连续浏览和选择菜单项",
   "card-nav": "以可展开卡片呈现导航层级",
-  "elastic-slider": "连续值调整与弹性反馈",
 };
 const primitives = new Set([
   "accordion", "alert", "alert-dialog", "avatar", "badge", "breadcrumb", "button", "card", "checkbox", "checkbox-group",
@@ -105,8 +106,9 @@ function review({ profile, preview, sourceReliability, licenseCleared, evidence 
   return {
     visualUniqueness, interactionInnovation, motionQuality, practicalValue, sourceReliability,
     previewQuality: preview.qualityLevel, category: profile?.category ?? null, showcaseChecks,
-    reviewMethod: chromiumBehavior ? "FULL_INTERACTION_REVIEW" as const : "CATALOG_TRIAGE" as const,
-    reviewEvidence: [...new Set([...evidence, ...preview.qualityEvidence])],
+    reviewMethod: chromiumBehavior ? "FULL_INTERACTION_REVIEW" as const
+      : preview.browserVisualEvidence ? "BROWSER_VISUAL_REVIEW" as const : "CATALOG_TRIAGE" as const,
+    reviewEvidence: [...new Set([...evidence, ...preview.qualityEvidence, ...(preview.browserVisualEvidence ? [preview.browserVisualEvidence] : [])])],
   };
 }
 

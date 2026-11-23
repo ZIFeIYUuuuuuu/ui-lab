@@ -60,8 +60,9 @@ test("curated gallery and public index agree with evidence-derived audit", async
   await expect(page.getByRole("link", { name: "GitHub 源码" })).toHaveCount(0);
 });
 
-test("independent demos load no third-party resources and stay responsive in narrow Chromium", async ({ page }, info) => {
+test("independent demos load no third-party resources and stay responsive in narrow Chromium", async ({ page, request }, info) => {
   await page.setViewportSize({ width: 375, height: 720 });
+  test.setTimeout(45_000);
   const external: string[] = [];
   await page.route("**/*", (route) => {
     const url = new URL(route.request().url());
@@ -72,7 +73,10 @@ test("independent demos load no third-party resources and stay responsive in nar
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   const stats: { id: string; animations: number; longestFrameMs: number }[] = [];
-  for (const id of ["react-bits/threads", "react-bits/blur-text", "motion-primitives/morphing-dialog", "aceternity-ui/3d-card-effect", "aceternity-ui/spotlight"]) {
+  const { entries } = await (await request.get("/api/component-curation")).json() as { entries: AuditEntry[] };
+  const ids = entries.filter(({ preview }) => preview.sourceKind === "UI_LAB_RECREATED" && preview.implementationSkillName === "frontend-recreation")
+    .map(({ id }) => id);
+  for (const id of ids) {
     await page.goto(`/component-preview/frame/${id}`);
     await expect(page.locator("[data-preview-ready=true]")).toBeVisible();
     await expect(page.locator("main").getByRole("alert")).toHaveCount(0);
@@ -93,5 +97,6 @@ test("independent demos load no third-party resources and stay responsive in nar
   }
   expect(errors).toEqual([]);
   expect(external).toEqual([]);
+  info.annotations.push({ type: "preview-visual-evidence", description: JSON.stringify(ids) });
   console.log(JSON.stringify(stats));
 });

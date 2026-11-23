@@ -19,6 +19,18 @@ export const registryRecreations: Readonly<Record<string, Recreation>> = {
     behaviors: ["CSS 分组对焦、自动入场与键盘重播", "静态读序及减少动态效果"],
     differences: ["原创中文排版，使用四组固定短语和 CSS 关键帧。站内时序、方向、字距和配色独立设计。"],
   },
+  "react-bits/decrypted-text": {
+    file: "decrypted-text", url: "https://reactbits.dev/text-animations/decrypted-text",
+    observed: ["Chromium 1280 px 和 375 px 的公开预览中，初始解码终态可读，悬停后字组反复替换，前缀仍可辨认"],
+    behaviors: ["定宽字符逐步恢复", "指针进入、按键或轻触重播", "减少动态效果下保留可读终态"],
+    differences: ["原创深空信号场景使用等宽字符、约 720 ms 的单次解码；上游循环和可配置变体未纳入。"],
+  },
+  "react-bits/elastic-slider": {
+    file: "elastic-slider", url: "https://reactbits.dev/components/elastic-slider",
+    observed: ["Chromium 1280 px 中悬停轨道高约 5→9 px，拖过右端轨道宽约 350→367 px，松手后回到 350 px", "375 px 窄屏出现相同弹性，方向键能调整数值"],
+    behaviors: ["拖动时调整音量，越界时数值钳位、轨道继续拉伸", "松手回弹，原生范围输入处理方向键和跳至端点", "减少动态效果时维持稳定轨道"],
+    differences: ["原创音量场景采用 0–100 整数、原生范围输入和 CSS 溢出回弹。高度、曲线、配色由 UI Lab 设计。"],
+  },
   "react-bits/threads": {
     file: "threads", url: "https://reactbits.dev/backgrounds/threads",
     observed: ["Canvas 随时间变化；移动指针时画面继续变化；375 px 可渲染"],

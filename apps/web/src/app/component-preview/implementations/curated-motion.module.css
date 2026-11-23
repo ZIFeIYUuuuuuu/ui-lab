@@ -135,3 +135,73 @@
   .spotlightEntry[data-playing="true"] .lightCone { animation: none; }
   .tiltCard { transition: none; }
 }
+
+.decryptStage, .elasticStage {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .8rem;
+  inline-size: min(100%, 26rem);
+  min-block-size: 10rem;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+.decryptStage { background: #151e31; color: #d9f8ff; }
+.decryptStage p { font-size: .75rem; color: #aac4ef; }
+.decryptStage h2 {
+  font: 650 clamp(1rem, 5.4vw, 1.8rem)/1.2 ui-monospace, monospace;
+  letter-spacing: .06em;
+  white-space: pre;
+}
+.decryptStage h2 [data-scrambled="true"] { color: #65d7da; }
+.decryptStage button {
+  padding: .3rem .7rem;
+  border: 1px solid #7b99b8;
+  border-radius: .4rem;
+  font-size: .75rem;
+}
+.decryptStage button:enabled { cursor: pointer; }
+.decryptStage button:disabled { opacity: .62; }
+
+.elasticStage { background: #29203c; color: #f7edff; padding-inline: clamp(1.5rem, 8vw, 2.6rem); }
+.elasticLabel {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  inline-size: 100%;
+  font-size: .875rem;
+}
+.elasticLabel output { font-variant-numeric: tabular-nums; color: #eed3a2; }
+.elasticControl {
+  position: relative;
+  display: grid;
+  align-items: center;
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.elasticTrack {
+  block-size: .45rem;
+  border-radius: .75rem;
+  background: #665780;
+  transform: translateX(var(--offset)) scaleX(var(--stretch));
+  transition: transform 280ms cubic-bezier(.22, 1.55, .48, 1), block-size 150ms ease;
+}
+.elasticTrack > span {
+  display: block;
+  inline-size: var(--level);
+  block-size: 100%;
+  border-radius: inherit;
+  background: #eed3a2;
+}
+.elasticControl[data-dragging="true"] .elasticTrack { transition: none; }
+.elasticControl input { position: absolute; inset: 0; inline-size: 100%; opacity: 0; cursor: inherit; }
+.elasticControl:has(input:focus-visible) { outline: 2px solid #eed3a2; outline-offset: 4px; border-radius: .5rem; }
+.decryptStage button:focus-visible { outline: 2px solid #65d7da; outline-offset: 3px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .elasticControl:hover .elasticTrack, .elasticControl[data-dragging="true"] .elasticTrack { block-size: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .elasticTrack { transition: none; }
+}

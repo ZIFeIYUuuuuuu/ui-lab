@@ -10,6 +10,7 @@ export type PreviewQuality = {
   verifiedBehaviors: readonly string[];
   missingBehaviors: readonly string[];
   qualityEvidence: readonly string[];
+  browserVisualEvidence: string | null;
   lastQualityAudit: string | null;
 };
 
@@ -24,6 +25,7 @@ export function initialPreviewQuality(available: boolean): PreviewQuality {
     verifiedBehaviors: [],
     missingBehaviors: available ? ["专用场景的浏览器验收"] : ["可运行的站内实现"],
     qualityEvidence: [],
+    browserVisualEvidence: null,
     lastQualityAudit: null,
   };
 }
@@ -36,11 +38,21 @@ type BrowserEvidence = {
   narrowViewport: string | null;
 };
 
-const evidence: Readonly<Record<string, BrowserEvidence>> = manifest.results;
+const chromium = manifest.browser === "Chromium";
+const evidence: Readonly<Record<string, BrowserEvidence>> = chromium ? manifest.results : {};
+const visualReviews: Readonly<Record<string, string>> = chromium && "visualReviews" in manifest
+  ? manifest.visualReviews as Readonly<Record<string, string>> : {};
 
 export function previewQuality(componentId: string, available: boolean): PreviewQuality {
   const result = evidence[componentId];
-  if (!available || !result || !result.tests.length || !result.behaviors.length) return initialPreviewQuality(available);
+  const browserVisualEvidence = available ? visualReviews[componentId] ?? null : null;
+  if (!available || !result || !result.tests.length || !result.behaviors.length) {
+    return {
+      ...initialPreviewQuality(available), browserVisualEvidence,
+      responsiveStatus: browserVisualEvidence ? "verified" : "pending",
+      visualQuality: browserVisualEvidence ? "已验证窄屏可见布局" : available ? "基础场景" : "待接入",
+    };
+  }
   const hasMotionEvidence = result.level === 3;
   return {
     qualityLevel: hasMotionEvidence ? 3 : 2,
@@ -52,6 +64,6 @@ export function previewQuality(componentId: string, available: boolean): Preview
     verifiedBehaviors: result.behaviors,
     missingBehaviors: ["真机与其他浏览器", ...(!result.accessibility ? ["逐项键盘与无障碍复核"] : [])],
     qualityEvidence: result.narrowViewport ? [...result.tests, result.narrowViewport] : result.tests,
-    lastQualityAudit: manifest.checkedAt,
+    browserVisualEvidence, lastQualityAudit: manifest.checkedAt,
   };
 }
