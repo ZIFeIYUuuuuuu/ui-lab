@@ -101,7 +101,7 @@ function GradientExample({ animationActive }: Props) {
 
 function GroupExample({ animationActive }: Props) {
   const children = [["结构", "12 个图层"], ["间距", "8 px 网格"], ["色彩", "6 种角色"]].map(([label, value]) =>
-    <div className={styles.groupTile} key={label}><strong>{label}</strong><small>{value}</small></div>);
+    <div className={styles.groupTile} data-group-tile key={label}><strong>{label}</strong><small>{value}</small></div>);
   return <section className={styles.motionStory}><h2>设计令牌</h2>
     {animationActive ? <AnimatedGroup className={styles.groupTiles} preset="slide">{children}</AnimatedGroup> : <div className={styles.groupTiles}>{children}</div>}
   </section>;

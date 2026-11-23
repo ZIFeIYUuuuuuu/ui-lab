@@ -25,7 +25,7 @@ const notificationChannels = [
   { value: "email", label: "邮件通知" }, { value: "product", label: "产品更新" },
   { value: "activity", label: "活动消息" }, { value: "security", label: "安全提醒（管理员设置）", disabled: true },
 ];
-const selectableChannels = notificationChannels.map(({ value }) => value);
+const selectableChannels = notificationChannels.filter(({ disabled }) => !disabled).map(({ value }) => value);
 const sections = [
   { id: "review", heading: "发布要求", copy: "先完成审核，再发布到工作区。", detail: "需一位维护者批准变更。" },
   { id: "members", heading: "协作范围", copy: "项目成员可以查看当前版本。", detail: "外部链接保持关闭。" },

@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { expect, test } from "vitest";
 import { getComponent, listComponents } from "../../packages/component-registry/src/index.ts";
+import { requestAutomaticPreview } from "../../apps/web/src/app/component-preview/motion-budget.ts";
 import { previewDefinition } from "../../apps/web/src/app/component-preview/definitions.ts";
 
 test("evaluates all 127 Registry entries and preserves restricted source metadata", () => {
@@ -55,4 +56,27 @@ test("verifies every newly vendored source and blocks unauthorized adapted previ
       .replaceAll("keyof React.JSX.IntrinsicElements", entry.id === "motion-primitives/animated-group" ? "keyof JSX.IntrinsicElements" : "keyof React.JSX.IntrinsicElements");
     expect(createHash("sha256").update(original).digest("hex")).toBe(entry.sourceFiles[0].sha256);
   }
+});
+
+test("quality is measured independently of provenance and drops when the source is invalidated", () => {
+  const previews = listComponents().map(previewDefinition);
+  expect([0, 1, 2, 3].map((level) => previews.filter(({ qualityLevel }) => qualityLevel === level).length)).toEqual([74, 29, 16, 8]);
+  const checkbox = previewDefinition(getComponent("shadcn-ui/checkbox")!);
+  expect(checkbox).toMatchObject({ sourceKind: "UI_LAB_RECREATED", qualityLevel: 2 });
+  expect(checkbox.upstream).toBeUndefined();
+  const beam = getComponent("magic-ui/border-beam")!;
+  expect(previewDefinition(beam)).toMatchObject({ sourceKind: "UI_LAB_ADAPTED", qualityLevel: 3 });
+  expect(previewDefinition({ ...beam, sourceCommit: "changed" })).toMatchObject({ sourceKind: "UNAVAILABLE", qualityLevel: 0, lastQualityAudit: null });
+});
+
+test("allocates automatic motion to higher-priority visible previews and transfers released slots", () => {
+  const grants = new Map<number, boolean>();
+  const releases = [1, 2, 3, 4, 5].map((priority) =>
+    requestAutomaticPreview(priority, (granted) => grants.set(priority, granted)));
+  try {
+    expect(grants.get(1)).toBe(false);
+    expect([2, 3, 4, 5].every((priority) => grants.get(priority))).toBe(true);
+    releases[4]();
+    expect(grants.get(1)).toBe(true);
+  } finally { releases.forEach((release) => release()); }
 });

@@ -1,4 +1,4 @@
-import { initialPreviewQuality, type PreviewQuality } from "./quality";
+import { initialPreviewQuality, previewQuality, type PreviewQuality } from "./quality";
 import { adaptedIntegrations } from "./adapted-integrations";
 import type { Component } from "@ui-lab/component-registry";
 
@@ -63,7 +63,7 @@ const recreatedControls: Record<string, { url: string; observed: string[]; imple
 
 export function previewDefinition(component: Component): PreviewDefinition {
   const definition = sourceDefinition(component);
-  return { ...definition, ...initialPreviewQuality(definition.sourceKind !== "UNAVAILABLE") };
+  return { ...definition, ...previewQuality(component.id, definition.sourceKind !== "UNAVAILABLE") };
 }
 
 function sourceDefinition(component: Component): Omit<PreviewDefinition, keyof PreviewQuality> {

@@ -178,7 +178,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
                   {[...new Set([entry.framework, ...entry.styling, ...entry.capabilities, ...entry.visual, ...entry.interaction])].map((tag) =>
                     <Badge key={tag} variant="secondary">{tag}</Badge>)}
                 </div>
-                <p className="text-xs text-muted-foreground">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"} · {sourceLabels[entry.preview.sourceKind]}{entry.preview.sourceKind !== "UNAVAILABLE" && ` · ${motionLabels[motionPolicy(entry.id)]}`}</p>
+                <p className="text-xs text-muted-foreground">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"} · {sourceLabels[entry.preview.sourceKind]}{entry.preview.sourceKind !== "UNAVAILABLE" && ` · ${motionLabels[motionPolicy(entry.id)]} · Level ${entry.preview.qualityLevel}`}</p>
                 <details className="relative z-10 text-xs text-muted-foreground">
                   <summary className="cursor-pointer">匹配依据与来源</summary><ul className="mt-1 list-disc pl-4">{[...new Set(reasons)].map((reason) => <li key={reason}>{reason}</li>)}</ul>
                   <p className="mt-1 flex flex-wrap gap-3"><a className="underline" href={entry.docs}>官方文档</a>

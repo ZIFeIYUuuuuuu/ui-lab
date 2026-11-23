@@ -41,6 +41,17 @@ test("automatically moves real pixels, pauses offscreen, and can pause, replay a
   await centerPreview(beam);
   await expect(status(beam)).toHaveAttribute("data-motion-running", "true");
 
+  await page.evaluate(() => {
+    Object.defineProperty(document, "hidden", { configurable: true, value: true });
+    document.dispatchEvent(new Event("visibilitychange"));
+  });
+  await expect(status(beam)).toHaveAttribute("data-motion-running", "false");
+  await page.evaluate(() => {
+    Reflect.deleteProperty(document, "hidden");
+    document.dispatchEvent(new Event("visibilitychange"));
+  });
+  await expect(status(beam)).toHaveAttribute("data-motion-running", "true");
+
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(status(beam)).toHaveAttribute("data-motion-running", "false");
   await expect(inner.getByRole("button", { name: "重播" })).toBeDisabled();

@@ -71,6 +71,9 @@ export function Preview({ entry }: { entry: Entry }) {
             {preview.observedStates.length > 0 && <p>已记录状态 · {preview.observedStates.join(" · ")}</p>}
             {preview.reproducedBehaviors.length > 0 && <ul className="list-disc pl-5">{preview.reproducedBehaviors.map((behavior) => <li key={behavior}>{behavior}</li>)}</ul>}
             <ul className="list-disc pl-5">{preview.knownDifferences.map((note) => <li key={note}>{note}</li>)}</ul>
+            <p>预览质量 · Level {preview.qualityLevel} · {preview.visualQuality}</p>
+            {preview.verifiedBehaviors.length > 0 && <p>已验证 · {preview.verifiedBehaviors.join(" · ")}</p>}
+            {preview.missingBehaviors.length > 0 && <p>待验证 · {preview.missingBehaviors.join(" · ")}</p>}
             <p>{preview.validationStatus === "VERIFIED" ? "已通过站内浏览器验收" : "待完成站内浏览器验收"}</p>
             {preview.lastVerifiedAt && <p>验证日期 · {preview.lastVerifiedAt}</p>}
             <p className="flex flex-wrap gap-3">

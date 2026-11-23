@@ -6,7 +6,7 @@ Chromium 逐项打开了 39 个实现页面。39 个均返回 HTTP 200，未捕�
 
 Registry 测试核对 127 条记录的提交和许可证据，并验证已引入文件与 Registry 源码哈希。Level 0 的条目保留官方定位与缺口，证据来源独立于质量等级。
 
-| 组件 ID | 来源与预览状态 | 等级 | 视觉与交互证据 | 动效 | 无障碍与响应式 | 源来源 | 缺口与计划 |
+| 组件 ID | 来源与预览状态 | 等级 | 视觉与交互证据 | 动效 | 无障碍与响应式 | 来源证据 | 缺口与计划 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `base-ui/accordion` | UI_LAB_ADAPTED · 已渲染 | 1 | 发布要求 / 协作范围。控件 2 个 | INTERACTIVE | 380 px 无横向溢出。逐项键盘 / 触屏待复核 | [官方定位](https://base-ui.com/react/components/accordion) | P0 · 补齐单开、多开及实际发布章节 |
 | `base-ui/autocomplete` | UNAVAILABLE · 不可用 | 0 | 待接入 | — | 待验证 | [官方定位](https://base-ui.com/react/components/autocomplete) | P1 · 接入已许可版本和专用示例 |
@@ -135,3 +135,101 @@ Registry 测试核对 127 条记录的提交和许可证据，并验证已引入
 | `shadcn-ui/textarea` | UNAVAILABLE · 不可用 | 0 | 待接入 | — | 待验证 | [官方定位](https://ui.shadcn.com/docs/components/radix/textarea) | P1 · 接入已许可版本和专用示例 |
 | `shadcn-ui/toggle` | UNAVAILABLE · 不可用 | 0 | 待接入 | — | 待验证 | [官方定位](https://ui.shadcn.com/docs/components/radix/toggle) | P1 · 接入已许可版本和专用示例 |
 | `shadcn-ui/toggle-group` | UNAVAILABLE · 不可用 | 0 | 待接入 | — | 待验证 | [官方定位](https://ui.shadcn.com/docs/components/radix/toggle-group) | P1 · 接入已许可版本和专用示例 |
+
+
+## P2-5.2.3 验收记录
+
+127 条记录均有明确状态，53 个有站内实现。质量等级与来源分开记录。Level 1 已跑通窄屏渲染，具体组件状态、键盘或视觉表现仍需专项证据。Level 2、3 证据覆盖各自行文所列核心行为。无障碍验证依据 Chromium 的可访问角色、键盘、可见焦点或读序断言。真机、读屏器和其他浏览器待验。
+
+| 等级 | 数量 |
+| --- | ---: |
+| Level 0 | 74 |
+| Level 1 | 29 |
+| Level 2 | 16 |
+| Level 3 | 8 |
+
+
+每个 Level 2 或 3 的记录都给出可复现的浏览器断言。实际用例位于 `tests/e2e/preview-quality.spec.ts`、`tests/e2e/motion-gallery.spec.ts` 与 `tests/e2e/preview-engine.spec.ts`。
+
+| 组件 ID | 质量 | 来源 | 浏览器证据 |
+| --- | --- | --- | --- |
+| `base-ui/accordion` | 2 | UI_LAB_ADAPTED | 单开与多开；键盘展开及内容分组 |
+| `base-ui/avatar` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/button` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/checkbox` | 2 | UI_LAB_ADAPTED | 键盘与点击切换；禁用与状态提示 |
+| `base-ui/checkbox-group` | 2 | UI_LAB_ADAPTED | 部分选中、全选、取消全选和计数；禁用选项 |
+| `base-ui/collapsible` | 2 | UI_LAB_ADAPTED | 内容随高度打开和关闭；键盘与减少动态效果 |
+| `base-ui/context-menu` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/dialog` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/menu` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/menubar` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/navigation-menu` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/popover` | 2 | UI_LAB_ADAPTED | 实际定位翻转；点击外部、Escape 与归焦 |
+| `base-ui/preview-card` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/progress` | 2 | UI_LAB_ADAPTED | 进度分段、完成及再次上传 |
+| `base-ui/radio-group` | 2 | UI_LAB_ADAPTED | 键盘单选与状态反馈 |
+| `base-ui/select` | 2 | UI_LAB_ADAPTED | 键盘展开与选择 |
+| `base-ui/slider` | 2 | UI_LAB_ADAPTED | 指针拖动、范围、方向键及禁用 |
+| `base-ui/switch` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/tabs` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/toggle` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `base-ui/tooltip` | 2 | UI_LAB_ADAPTED | 悬停延迟、键盘聚焦与连续切换；描述关联 |
+| `cult-ui/gradient-heading` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `cult-ui/shift-card` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `cult-ui/texture-card` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `magic-ui/animated-gradient-text` | 3 | UI_LAB_ADAPTED | 默认播放与字形内颜色变化；减少动态效果 |
+| `magic-ui/animated-shiny-text` | 3 | UI_LAB_ADAPTED | 轨迹位移与窄高光；减少动态效果 |
+| `magic-ui/aurora-text` | 3 | UI_LAB_ADAPTED | 多色渐变持续变化；减少动态效果 |
+| `magic-ui/border-beam` | 3 | UI_LAB_ADAPTED | 连续边框轨迹、悬停与离屏暂停；截图变化及减少动态效果 |
+| `magic-ui/magic-card` | 1 | UPSTREAM_SOURCE | 可见内容与 375 px 横向边界 |
+| `magic-ui/marquee` | 3 | UI_LAB_ADAPTED | 实际平移、反向、悬停暂停和无横向溢出；减少动态效果 |
+| `magic-ui/number-ticker` | 3 | UI_LAB_ADAPTED | 从初值到终值、手动重播；减少动态效果 |
+| `motion-primitives/animated-group` | 3 | UI_LAB_ADAPTED | 错峰入场、终态保留及重播；减少动态效果 |
+| `motion-primitives/magnetic` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `motion-primitives/spotlight` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `motion-primitives/text-effect` | 3 | UI_LAB_ADAPTED | 逐字模糊揭示、终态保留及阅读顺序；减少动态效果 |
+| `radix-ui/alert-dialog` | 2 | UI_LAB_ADAPTED | 取消初始焦点与确认反馈 |
+| `radix-ui/dialog` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `radix-ui/hover-card` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `radix-ui/tabs` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `radix-ui/toast` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `radix-ui/tooltip` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `shadcn-ui/alert` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `shadcn-ui/badge` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `shadcn-ui/breadcrumb` | 2 | UI_LAB_RECREATED | 披露、Escape、归焦及当前位置 |
+| `shadcn-ui/button` | 1 | UPSTREAM_SOURCE | 可见内容与 375 px 横向边界 |
+| `shadcn-ui/card` | 1 | UPSTREAM_SOURCE | 可见内容与 375 px 横向边界 |
+| `shadcn-ui/checkbox` | 2 | UI_LAB_RECREATED | 点击、Space、禁用和状态反馈 |
+| `shadcn-ui/dialog` | 2 | UI_LAB_RECREATED | 初始焦点、循环、编辑与焦点归还 |
+| `shadcn-ui/input` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `shadcn-ui/resizable` | 2 | UI_LAB_ADAPTED | 方向键及指针调整实际分栏 |
+| `shadcn-ui/sheet` | 2 | UI_LAB_RECREATED | 触摸触发、键盘关闭、归焦及静态过渡 |
+| `shadcn-ui/skeleton` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+| `shadcn-ui/table` | 1 | UI_LAB_ADAPTED | 可见内容与 375 px 横向边界 |
+
+
+剩余 74 条 Level 0 保持基线逐项表中的证据与原因。61 条可读源码待接入，13 条仅元数据的公开演示检查与缺口见[预览覆盖矩阵](PREVIEW_COVERAGE_MATRIX.md)。
+
+### 动效策略与性能
+
+53 个站内预览包括 AUTO 5、HOVER 4、ONCE 3、INTERACTIVE 31、STATIC 10。AUTO 名额上限仍为 4，依据精选身份和可见比例重新分配。iframe 只在视口附近加载，离开预载区时释放。Border Beam 使用单一 CSS 动画沿边缘前进，悬停和离屏冻结当前轨迹，减少动态效果时保留静态样式。
+
+| Chromium 1440 × 960 生产构建 | 单独运行展厅用例 | 双 worker 完整回归 |
+| --- | ---: | ---: |
+| 127 条进入 DOM | 649 ms | 885 ms |
+| 首个实时预览可见 | 1.22 s | 3.61 s |
+| 依次访问 21 个代表预览 | 7.32 s | 11.98 s |
+| 首屏 iframe | 6 | 6 |
+| 滚动 iframe 峰值 | 11 | 11 |
+| 首屏同时运行的 AUTO | 2 | 2 |
+| 结束采样时运行的动画 | 0 | 0 |
+| 主页面长任务数 | 8 | 18 |
+| 离开展厅后 iframe | 0 | 0 |
+
+单独用例的首个预览比 P2-5.2.2 的 1.02 s 样本约慢 0.2 s，iframe 峰值从 10 上升到 11。本次仍有首屏加载耗时。复现命令为 `pnpm test:e2e tests/e2e/inline-showcase.spec.ts -g '127 Registry entries' --workers=1`。
+
+Chromium 的剧本覆盖本次重点组件与既有指针追踪、故障恢复和用户项目只读路径。Border Beam 截图与不同帧位移由测试写入 `test-results`。人工验收重点为 Checkbox Group 的全选状态、Collapsible / Accordion 展开过程、Border Beam 暂停，以及 Marquee 的连续滚动和反向。
+
+可见性测试在 Chromium 中注入 `document.hidden` 变化并触发真实应用监听，验证暂停与恢复。自动化 Chrome 在前后台标签切换探针中仍报告 `visible`，真实浏览器标签切换留作人工验收。
+
+最终类型检查与生产构建通过。Vitest 通过 103 项，有 12 项按环境跳过。完整 Chromium 回归通过 33 项，跳过 1 项需要登录的 Codex 用例；加入可见性事件断言后，该 Chromium 用例单独复验通过。
