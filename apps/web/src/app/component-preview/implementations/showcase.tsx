@@ -22,6 +22,7 @@ import { DrawerExample } from "./drawer";
 import { baseExamples } from "./base-examples";
 import { libraryExamples } from "./library-examples";
 import { RecreatedBreadcrumb, RecreatedCheckbox } from "./recreated-controls";
+import { ecosystemExamples } from "./ecosystem-examples";
 import { additionalExamples } from "./additional-effects";
 import styles from "../frame.module.css";
 
@@ -119,7 +120,7 @@ function TextExample({ animationActive }: Props) {
 }
 
 export const showcases: Partial<Record<string, ComponentType<Props>>> = {
-  ...baseExamples, ...additionalExamples, ...libraryExamples,
+  ...baseExamples, ...additionalExamples, ...libraryExamples, ...ecosystemExamples,
   "shadcn-ui/checkbox": RecreatedCheckbox, "shadcn-ui/breadcrumb": RecreatedBreadcrumb,
   "base-ui/button": BaseButtonExample, "base-ui/dialog": BaseDialogExample, "base-ui/tooltip": BaseTooltipExample,
   "radix-ui/dialog": RadixDialogExample, "radix-ui/tabs": TabsExample, "radix-ui/tooltip": RadixTooltipExample,

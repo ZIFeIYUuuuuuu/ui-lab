@@ -526,4 +526,48 @@ export const adaptedIntegrations = {
     ],
     "difference": "使用经审核的 shadcn 源码及 react-resizable-panels 4.24.1，样式与示例内容由 UI Lab 提供。"
   },
+  "base-ui/meter": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "0868aa8c3a06ac67fbf6088a2e70bfcb4a8459ab7074cdfeb6508cc0c0e44600"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/ecosystem-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用现有 @base-ui/react 1.9.0 Meter，局部主题与用量示例由 UI Lab 提供。"
+  },
+  "shadcn-ui/kbd": {
+    "commit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+    "hashes": [
+      "f04fe8ce9c10023fa4d9907030ec5e26a4c714e5377e6b3864cb03548bd0a56f"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/shadcn-ui--kbd.tsx",
+      "apps/web/src/app/component-preview/upstream/shadcn.LICENSE.txt"
+    ],
+    "difference": "使用固定 MIT 上游实现，调整 UI Lab 场景及局部样式。"
+  },
+  "magic-ui/blur-fade": {
+    "commit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    "hashes": [
+      "99a8e83aa8817f48e26d921e959ff9abefb5c2f1f0b72b166ed95e88e015949f"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/magic-ui--blur-fade.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 MIT 上游实现，调整 UI Lab 场景及局部样式。"
+  },
+  "magic-ui/animated-circular-progress-bar": {
+    "commit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    "hashes": [
+      "37bcc4d9679a80ef02b9adc6b36a8c0b578aa6bc2a69739efad6302d4bdb853c"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/magic-ui--animated-circular-progress-bar.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 MIT 上游实现，调整 UI Lab 场景及局部样式。"
+  },
 } as const;

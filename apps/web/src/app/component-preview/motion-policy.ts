@@ -1,6 +1,8 @@
 export type MotionPolicy = "AUTO" | "HOVER" | "INTERACTIVE" | "ONCE" | "STATIC";
 
 const policies: Partial<Record<string, MotionPolicy>> = {
+  "animate-ui/accordion": "INTERACTIVE", "base-ui/meter": "INTERACTIVE",
+  "magic-ui/animated-circular-progress-bar": "INTERACTIVE", "magic-ui/blur-fade": "ONCE",
   "magic-ui/animated-gradient-text": "AUTO", "magic-ui/border-beam": "AUTO", "magic-ui/marquee": "AUTO",
   "magic-ui/animated-shiny-text": "AUTO", "magic-ui/aurora-text": "AUTO",
   "motion-primitives/magnetic": "HOVER", "magic-ui/magic-card": "HOVER", "motion-primitives/spotlight": "HOVER", "cult-ui/shift-card": "HOVER",
@@ -27,6 +29,7 @@ export function motionPolicy(id: string): MotionPolicy {
 }
 
 export const onceIntervals: Record<string, number> = {
+  "magic-ui/blur-fade": 1300,
   "motion-primitives/animated-group": 1400,
   "motion-primitives/text-effect": 1700,
   "magic-ui/number-ticker": 3200,

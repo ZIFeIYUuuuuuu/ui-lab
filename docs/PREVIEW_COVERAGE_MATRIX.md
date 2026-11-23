@@ -139,3 +139,19 @@ Drawer 是单独的 UI_LAB_ORIGINAL 示例，使用原生模态和底部过渡�
 | sonner | Registry 定位打开 Toast 文档；探针无 Sonner 容器 | 需核对 Sonner 专属官方演示 |
 | input-otp | 10 个输入；抽样观测到 6 位限制及退格 | 粘贴分发、过滤与提交场景 |
 | morphing-dialog | 固定 GitHub 文档页可达 | 待取得可运行的同版公开演示与连续开关样本 |
+
+## P2-5.2.4 生态扩充预览
+
+670 个登记条目中有 58 个站内预览。官方源码 3、上游适配 50、独立复刻 5，另有 1 个原创 Drawer。612 个暂无预览，包括 233 个已许可源码等待接入和 379 个仅开放元数据等待参考审查。覆盖矩阵中的早期统计保留其阶段口径。
+
+| 组件 | 标签 | 固定实现与 Chromium 375 px 验收 |
+| --- | --- | --- |
+| Base UI Meter | UI_LAB_ADAPTED | 现有 1.9.0 发布包；用量 48% 至 84%，状态之变化可用辅具读取 |
+| shadcn/ui Kbd | UI_LAB_ADAPTED | 固定上游源码与 MIT 声明；Tab、Shift + Tab 与 Escape 由原生 kbd 语义呈现 |
+| Magic UI Animated Circular Progress Bar | UI_LAB_ADAPTED | 固定源码；构建反馈由 35% 变为 60%，减少动态效果时保留状态 |
+| Magic UI Blur Fade | UI_LAB_ADAPTED | 固定源码与现有 Motion；错峰、一次进入与手动重播 |
+| Animate UI Accordion | UI_LAB_RECREATED | 独立发布交接面板；原生 details 单项展开、Space 关闭、焦点保留和减少动态效果 |
+
+本机 `~/.codex/skills/frontend-recreation/SKILL.md` 及取帧参考用于 Animate UI 对照。固定资料定位见组件详情。公开 Demo 初始首项展开，点相邻条目时前一项关闭。启用 Chromium 桌面采样后，开启面的高度约由 1.6 增至 49.4 px，透明度由 0.015 增至 0.988。Space 收起后触发器仍聚焦。UI Lab 采用不同内容、布局及原生披露，260 ms CSS 过渡为本地设计选择。仅参考页面可见交互。 [Animate UI Accordion](https://animate-ui.com/docs/primitives/radix-ui/accordion)
+
+React Bits Click Spark 的公开页面可达。桌面与触屏的目标 canvas 采样未稳定复现已知点击反馈，故未据此接入站内预览，条目保留公开参考。 [React Bits Click Spark](https://reactbits.dev/animations/click-spark)

@@ -9,8 +9,8 @@ test("evaluates all 670 Registry entries and preserves restricted source metadat
   const previews = listComponents().map(previewDefinition);
   expect(previews).toHaveLength(670);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UPSTREAM_SOURCE")).toHaveLength(3);
-  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(46);
-  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_RECREATED")).toHaveLength(4);
+  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(50);
+  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_RECREATED")).toHaveLength(5);
   const dialog = previews.find(({ componentId }) => componentId === "shadcn-ui/dialog");
   expect(dialog).toMatchObject({ sourceKind: "UI_LAB_RECREATED", implementationSkillName: "frontend-recreation" });
   expect(dialog?.upstream).toBeUndefined();
@@ -60,7 +60,7 @@ test("verifies every newly vendored source and blocks unauthorized adapted previ
 
 test("quality is measured independently of provenance and drops when the source is invalidated", () => {
   const previews = listComponents().map(previewDefinition);
-  expect([0, 1, 2, 3].map((level) => previews.filter(({ qualityLevel }) => qualityLevel === level).length)).toEqual([617, 29, 16, 8]);
+  expect([0, 1, 2, 3].map((level) => previews.filter(({ qualityLevel }) => qualityLevel === level).length)).toEqual([612, 34, 16, 8]);
   const checkbox = previewDefinition(getComponent("shadcn-ui/checkbox")!);
   expect(checkbox).toMatchObject({ sourceKind: "UI_LAB_RECREATED", qualityLevel: 2 });
   expect(checkbox.upstream).toBeUndefined();

@@ -13,7 +13,7 @@ test("audits 670 declared states and opens every implementation in narrow Chromi
   expect(total).toBe(670);
   expect(new Set(hits.map(({ entry }) => entry.id)).size).toBe(670);
   const playable = hits.map(({ entry }) => entry).filter(({ preview }) => preview.qualityLevel > 0);
-  expect(playable).toHaveLength(53);
+  expect(playable).toHaveLength(58);
   for (const { entry } of hits) {
     expect(entry.preview.qualityLevel === 0).toBe(entry.preview.sourceKind === "UNAVAILABLE");
     expect(entry.preview.qualityLevel ? entry.preview.qualityEvidence : entry.preview.knownDifferences).not.toHaveLength(0);

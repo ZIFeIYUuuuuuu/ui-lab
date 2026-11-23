@@ -201,3 +201,22 @@
 .resizableExample strong, .resizableExample small { display:block; overflow-wrap:anywhere; }
 .resizeHandle { min-width:5px; }
 @media (prefers-reduced-motion:reduce) { .nativeCheck { transition:none; } }
+
+.recreatedDisclosure details { border-bottom:1px solid var(--border); interpolate-size:allow-keywords; }
+.recreatedDisclosure details:last-child { border-bottom:0; }
+.recreatedDisclosure summary { list-style:none; display:flex; justify-content:space-between; align-items:center; padding:.48rem 0; cursor:pointer; font-weight:620; }
+.recreatedDisclosure summary:focus-visible { outline:2px solid var(--ring); outline-offset:2px; }
+.recreatedDisclosure summary svg { transition:transform 220ms ease; }
+.recreatedDisclosure [open] summary svg { transform:rotate(180deg); }
+.recreatedDisclosure details::details-content { height:0; opacity:0; overflow:hidden; transition:height 260ms ease-out, opacity 230ms ease-out, content-visibility 260ms allow-discrete; }
+.recreatedDisclosure details[open]::details-content { height:auto; opacity:1; }
+.recreatedDisclosure details p { color:var(--muted-foreground); font-size:.82rem; padding-bottom:.65rem; }
+.circularGauge { display:grid; place-items:center; }
+.gaugeArt { width:5.2rem; height:5.2rem; font-size:1rem; }
+.shortcutList { display:grid; grid-template-columns:1fr auto; gap:.35rem; align-items:center; font-size:.85rem; }
+.shortcutList kbd[data-slot="kbd"] { padding:.05rem .35rem; background:var(--muted); border:1px solid var(--border); border-radius:.28rem; }
+.shortcutList [data-slot="kbd-group"] { gap:.22rem; }
+@media (prefers-reduced-motion:reduce) {
+  .recreatedDisclosure details::details-content, .recreatedDisclosure summary svg { transition:none; }
+  .gaugeArt { --transition-length:0s !important; }
+}

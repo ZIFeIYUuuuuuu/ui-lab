@@ -47,6 +47,12 @@ const upstreamIntegrations = new Map([
 ]);
 
 const recreatedControls: Record<string, { url: string; observed: string[]; implemented: string[]; differences: string[] }> = {
+  "animate-ui/accordion": {
+    url: "https://animate-ui.com/docs/primitives/radix-ui/accordion",
+    observed: ["默认首项展开", "点击切换且前一项关闭", "开启动画高度与透明度变化", "Space 关闭及焦点保留"],
+    implemented: ["原生 details 单项展开", "高度、透明度、图标状态及减少动态效果"],
+    differences: ["独立发布交接场景，采用原生 disclosure 与 260 ms 渐缓 CSS，保留上游公开行为。", "尚未覆盖上游多项模式、框架 API 和其他浏览器的过渡。"],
+  },
   "shadcn-ui/checkbox": {
     url: "https://ui.shadcn.com/docs/components/radix/checkbox",
     observed: ["点击切换", "空格取消", "16 px 外框", "150 ms 样式过渡", "禁用示例"],
@@ -127,7 +133,7 @@ function sourceDefinition(component: Component): Omit<PreviewDefinition, keyof P
   if (observedControls && component.documentationUrl === observedControls.url) {
     return { ...base, sourceKind: "UI_LAB_RECREATED", referenceDemoUrl: observedControls.url,
       implementationSkillName: "frontend-recreation", implementationSkillPath: "~/.codex/skills/frontend-recreation/SKILL.md",
-      implementationFiles: ["apps/web/src/app/component-preview/implementations/recreated-controls.tsx", "apps/web/src/app/component-preview/frame.module.css"],
+      implementationFiles: [component.id === "animate-ui/accordion" ? "apps/web/src/app/component-preview/implementations/ecosystem-examples.tsx" : "apps/web/src/app/component-preview/implementations/recreated-controls.tsx", "apps/web/src/app/component-preview/frame.module.css"],
       observedStates: [...observedControls.observed], reproducedBehaviors: [...observedControls.implemented],
       knownDifferences: [...observedControls.differences], validationStatus: "PENDING",
     };
