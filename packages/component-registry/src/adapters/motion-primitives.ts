@@ -1,3 +1,4 @@
+import { motionExpansion } from "./expanded.ts";
 import { blobUrl } from "../upstream.ts";
 import type { Adapter } from "./spec.ts";
 
@@ -13,8 +14,8 @@ export const motionPrimitives = {
   id: "motion-primitives", name: "Motion Primitives", description: "基于 React 与 Motion 的可组合动效组件。",
   website: "https://motion-primitives.com", repository, defaultBranch: "main", documentation: `${repository}#readme`,
   framework: "React", styling: ["Tailwind CSS"], commit, aliasRoot: ".", licenseFile: "LICENCE.md",
-  entries: items.map((item) => ({
+  entries: [...items.map((item) => ({
     ...item, paths: [`components/core/${item.slug}.tsx`],
     documentationUrl: blobUrl(repository, commit, `app/docs/${item.slug}/page.mdx`),
-  })),
+  })), ...motionExpansion],
 } satisfies Adapter;

@@ -1,3 +1,4 @@
+import { magicExpansion } from "./expanded.ts";
 import type { Adapter } from "./spec.ts";
 
 const docs = "https://magicui.design/docs/components";
@@ -13,8 +14,8 @@ export const magicUi = {
   defaultBranch: "main", documentation: docs, framework: "React", styling: ["Tailwind CSS"],
   commit: "b0b2e4974b1b68cd5278277c6837a27736e20c3a", licenseFile: "LICENSE.md",
   aliasRoot: "apps/www", paidExtensions: "https://pro.magicui.design/docs/installation",
-  entries: items.map((item) => ({
+  entries: [...items.map((item) => ({
     ...item, paths: [`apps/www/registry/magicui/${item.slug}.tsx`],
     documentationUrl: `${docs}/${item.slug}`, demoUrl: `${docs}/${item.slug}`,
-  })),
+  })), ...magicExpansion],
 } satisfies Adapter;

@@ -1,3 +1,4 @@
+import { baseExpansion } from "./expanded.ts";
 import type { Adapter } from "./spec.ts";
 
 const docs = "https://base-ui.com/react/components";
@@ -12,9 +13,9 @@ export const baseUi = {
   website: "https://base-ui.com", repository: "https://github.com/mui/base-ui", defaultBranch: "master",
   documentation: docs, framework: "React", styling: ["Unstyled"],
   commit: "35fb3007e948750601045d5b88404f5f49646b61", licenseFile: "LICENSE", packageManifest: "packages/react/package.json",
-  entries: elements.map(([slug, name, description, path, interactionTags]) => ({
+  entries: [...elements.map(([slug, name, description, path, interactionTags]) => ({
     slug, name, description, category: slug, interactionTags: [...interactionTags],
     paths: [`packages/react/src/${slug}/index.ts`, `packages/react/src/${path}`],
     documentationUrl: `${docs}/${slug}`, demoUrl: `${docs}/${slug}`,
-  })),
+  })), ...baseExpansion],
 } satisfies Adapter;

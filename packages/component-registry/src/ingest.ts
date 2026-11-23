@@ -12,10 +12,29 @@ const snapshot = fileURLToPath(new URL("../../../knowledge/component-libraries/r
 const scannedAt = new Date().toISOString();
 const requests = new Map<string, Promise<string>>();
 
+const maxConcurrentRequests = 8;
+let activeRequests = 0;
+const waiting: Array<() => void> = [];
+
+async function readBounded(url: string, maxBytes?: number) {
+  if (activeRequests >= maxConcurrentRequests) {
+    await new Promise<void>((resolve) => waiting.push(resolve));
+  } else {
+    activeRequests++;
+  }
+  try {
+    return await fetchText(url, { maxBytes });
+  } finally {
+    const next = waiting.shift();
+    if (next) next();
+    else activeRequests--;
+  }
+}
+
 function read(url: string, maxBytes?: number) {
   let pending = requests.get(url);
   if (!pending) {
-    pending = fetchText(url, { maxBytes });
+    pending = readBounded(url, maxBytes);
     requests.set(url, pending);
   }
   return pending;

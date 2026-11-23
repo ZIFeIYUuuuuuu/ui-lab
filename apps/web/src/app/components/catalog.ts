@@ -1,4 +1,4 @@
-import { getComponent, listLibraries, searchComponents, type Component } from "@ui-lab/component-registry";
+import { getComponent, listLibraries, listComponents, type Component } from "@ui-lab/component-registry";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
@@ -24,7 +24,7 @@ function present(component: Component): Entry {
 }
 
 export function exploreFacets(): FacetOptions {
-  const entries = searchComponents({ limit: 100 });
+  const entries = listComponents();
   const options = (values: string[]) => [...new Set(values)].sort().map((value) => ({ value, label: value }));
   return {
     category: options(entries.map(({ category }) => category)),
@@ -61,10 +61,10 @@ export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
     searchEngine = undefined;
     throw error;
   }));
-  const pool = searchComponents({ limit: 100 });
+  const pool = listComponents();
   const license = pool.find(({ license }) => license.id === query.license)?.license.id;
   const { semantic, hits } = await engine.searchHybrid({
-    text: query.q, kinds: ["component"], limit: 100, componentType: query.category,
+    text: query.q, kinds: ["component"], limit: pool.length, componentType: query.category,
     sourceIds: query.library ? [query.library] : undefined,
     capabilities: query.capability ? [query.capability] : undefined,
     licenses: license ? [license] : undefined,

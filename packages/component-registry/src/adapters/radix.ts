@@ -1,3 +1,4 @@
+import { radixExpansion } from "./expanded.ts";
 import type { Adapter } from "./spec.ts";
 
 const docs = "https://www.radix-ui.com/primitives/docs/components";
@@ -12,10 +13,10 @@ export const radix = {
   website: "https://www.radix-ui.com/primitives", repository: "https://github.com/radix-ui/primitives",
   defaultBranch: "main", documentation: docs, framework: "React", styling: ["Unstyled"],
   commit: "eb3a2b7091293e27df8f9ba906632d8daa3d81a3", licenseFile: "LICENSE",
-  entries: primitives.map(([slug, name, description, interactionTags]) => ({
+  entries: [...primitives.map(([slug, name, description, interactionTags]) => ({
     slug, name, description, category: slug, interactionTags: [...interactionTags],
     paths: [`packages/react/${slug}/src/${slug}.tsx`],
     documentationUrl: `${docs}/${slug}`, demoUrl: `${docs}/${slug}`,
     packageManifest: `packages/react/${slug}/package.json`,
-  })),
+  })), ...radixExpansion],
 } satisfies Adapter;

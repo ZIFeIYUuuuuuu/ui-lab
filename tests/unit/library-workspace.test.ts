@@ -4,10 +4,10 @@ import { filterLibraries, libraryCatalog, libraryDetails } from "../../apps/web/
 test("catalog counts all indexed libraries and component-level access", () => {
   const catalog = libraryCatalog();
   expect(catalog).toHaveLength(6);
-  expect(catalog.reduce((sum, entry) => sum + entry.componentCount, 0)).toBe(19);
-  expect(catalog.reduce((sum, entry) => sum + entry.readableCount, 0)).toBe(18);
+  expect(catalog.reduce((sum, entry) => sum + entry.componentCount, 0)).toBe(127);
+  expect(catalog.reduce((sum, entry) => sum + entry.readableCount, 0)).toBe(110);
   expect(catalog.find(({ library }) => library.id === "shadcn-ui")).toMatchObject({
-    componentCount: 4, readableCount: 3, library: { license: { id: "MIT" } },
+    componentCount: 40, readableCount: 24, library: { license: { id: "MIT" } },
   });
 });
 
@@ -23,7 +23,7 @@ test("name search matches both library and Registry components; filters compose"
 
 test("library detail keeps restricted entries at metadata and links to official docs", () => {
   const detail = libraryDetails("shadcn-ui");
-  expect(detail?.components).toHaveLength(4);
+  expect(detail?.components).toHaveLength(40);
   const dialog = detail?.components.find(({ id }) => id === "shadcn-ui/dialog");
   expect(dialog).toMatchObject({ sourceAccess: "metadata-only", licenseId: "MIT", documentationUrl: "https://ui.shadcn.com/docs/components/radix/dialog" });
   expect(dialog).not.toHaveProperty("sourceFiles");

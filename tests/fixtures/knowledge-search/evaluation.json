@@ -16,7 +16,7 @@
     {"id":"impossible-license","group":"eligibility","query":{"text":"Card","kinds":["component"],"licenses":["Commercial"],"requireSource":true},"expected":[],"mustBeEmpty":true},
     {"id":"verified-book","group":"eligibility","query":{"text":"Card","sourceIds":["refactoring-ui-book"],"reviewStatus":"VERIFIED"},"expected":[],"mustBeEmpty":true},
     {"id":"drawer-generic","group":"provenance","query":{"text":"drawer","kinds":["recipe"],"componentType":"drawer"},"expected":["recipe/filter-drawer","recipe/book-drawer-layering"],"minRank":5},
-    {"id":"no-drawer-implementation","group":"eligibility","query":{"text":"drawer","kinds":["component"],"componentType":"drawer"},"expected":[],"mustBeEmpty":true},
+    {"id":"drawer-implementation","group":"exact","query":{"text":"shadcn-ui/sheet","kinds":["component"],"componentType":"drawer"},"expected":["shadcn-ui/sheet"],"minRank":1},
     {"id":"book-title","group":"exact","query":{"text":"Refactoring UI","kinds":["book"]},"expected":["refactoring-ui-book"],"minRank":1},
     {"id":"emil-frequency","group":"semantic","query":{"text":"每天重复开启的快捷搜索需要迅速加载","kinds":["principle"],"sourceIds":["emil"]},"expected":["principle/frequent-actions"],"minRank":5}
   ]

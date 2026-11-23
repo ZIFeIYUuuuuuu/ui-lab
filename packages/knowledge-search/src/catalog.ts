@@ -1,4 +1,4 @@
-import { listLibraries, searchComponents } from "@ui-lab/component-registry";
+import { listLibraries, listComponents } from "@ui-lab/component-registry";
 import { loadDesignKnowledge, type Knowledge } from "@ui-lab/design-knowledge";
 import type { OriginalRecord, SearchRecord } from "./schema.ts";
 
@@ -82,7 +82,7 @@ export async function loadCatalog() {
     return passed;
   }
   const originals: OriginalRecord[] = [
-    ...searchComponents({ limit: 100 }).map((value) => ({ kind: "component" as const, value })),
+    ...listComponents().map((value) => ({ kind: "component" as const, value })),
     ...listLibraries().map((value) => ({ kind: "library" as const, value })),
     ...knowledge.articles().map((value) => ({ kind: "article" as const, value })),
     ...knowledge.books().map((value) => ({ kind: "book" as const, value })),

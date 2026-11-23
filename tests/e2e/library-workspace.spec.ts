@@ -22,8 +22,8 @@ test("browses real libraries, combines filters and verifies component-level lice
   await libraries.getByRole("link", { name: "shadcn/ui", exact: true }).click();
   await expect(page.getByRole("heading", { name: "shadcn/ui", level: 1 })).toBeVisible();
   await expect(page.getByRole("link", { name: "GitHub", exact: true })).toHaveAttribute("href", "https://github.com/shadcn-ui/ui");
-  const components = page.getByRole("region", { name: "已索引组件（4）" });
-  await expect(components.getByRole("listitem")).toHaveCount(4);
+  const components = page.getByRole("region", { name: "已索引组件（40）" });
+  await expect(components.getByRole("listitem")).toHaveCount(40);
   const dialog = components.getByRole("listitem").filter({ has: page.getByRole("link", { name: "Dialog", exact: true }) });
   await expect(dialog.getByText("仅元数据", { exact: true })).toBeVisible();
   await expect(dialog.getByRole("link", { name: "Dialog" })).toHaveAttribute("href", "https://ui.shadcn.com/docs/components/radix/dialog");

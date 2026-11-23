@@ -1,4 +1,4 @@
-import { getLibrary, listLibraries, searchComponents, type LicenseStatus } from "@ui-lab/component-registry";
+import { getLibrary, listLibraries, listComponents, searchComponents, type LicenseStatus } from "@ui-lab/component-registry";
 
 export const licenseLabels: Record<LicenseStatus, string> = {
   OPEN_SOURCE: "开源",
@@ -10,7 +10,7 @@ export const licenseLabels: Record<LicenseStatus, string> = {
 
 export function libraryCatalog() {
   return listLibraries().map((library) => {
-    const components = searchComponents({ libraryId: library.id });
+    const components = listComponents().filter(({ libraryId }) => libraryId === library.id);
     return {
       library,
       componentCount: components.length,
@@ -39,7 +39,7 @@ export function filterLibraries(query: LibraryQuery, catalog = libraryCatalog())
 export function libraryDetails(id: string) {
   const library = getLibrary(id);
   if (!library) return undefined;
-  const components = searchComponents({ libraryId: id }).map((component) => ({
+  const components = listComponents().filter(({ libraryId }) => libraryId === id).map((component) => ({
     id: component.id, name: component.name, category: component.category, description: component.description,
     documentationUrl: component.documentationUrl, licenseId: component.license.id,
     licenseStatus: component.licenseStatus, sourceAccess: component.sourceAccess,

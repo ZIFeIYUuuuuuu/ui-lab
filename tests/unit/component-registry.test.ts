@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { extractDeclarations } from "../../packages/component-registry/src/extract";
 import { fileLicenseOverride, licenseFromIdentifier, licenseStatus, mayReturnSource } from "../../packages/component-registry/src/license";
-import { getComponent, getLibrary, listLibraries, readComponentSource, searchComponents } from "../../packages/component-registry/src/index";
+import { getComponent, getLibrary, listComponents, listLibraries, readComponentSource, searchComponents } from "../../packages/component-registry/src/index";
 import { rawFile, sha256 } from "../../packages/component-registry/src/upstream";
 
 const sampleIds = ["shadcn-ui/button", "radix-ui/dialog", "base-ui/button", "magic-ui/magic-card", "motion-primitives/spotlight", "cult-ui/shift-card"];
@@ -10,10 +10,10 @@ describe("component registry", () => {
   it("indexes real components and records their pinned license and source evidence", () => {
     const libraries = listLibraries();
     expect(libraries.map(({ id }) => id)).toEqual(["shadcn-ui", "radix-ui", "base-ui", "magic-ui", "motion-primitives", "cult-ui"]);
-    expect(searchComponents()).toHaveLength(19);
+    expect(listComponents()).toHaveLength(127);
     expect(getLibrary("magic-ui")?.license.status).toBe("OPEN_CORE_PAID_EXTENSIONS");
 
-    for (const component of searchComponents()) {
+    for (const component of listComponents()) {
       expect(component.sourceCommit).toMatch(/^[a-f0-9]{40}$/);
       expect(component.sourceCommit).toBe(getLibrary(component.libraryId)?.sourceCommit);
       expect(component.documentationUrl).toMatch(/^https:\/\//);

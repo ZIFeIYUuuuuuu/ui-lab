@@ -1,3 +1,4 @@
+import { shadcnExpansion } from "./expanded.ts";
 import type { Adapter } from "./spec.ts";
 
 const docs = "https://ui.shadcn.com/docs/components/radix";
@@ -14,10 +15,10 @@ export const shadcn = {
   documentation: docs, framework: "React", styling: ["Tailwind CSS"],
   commit: "f50887ae68d0fdcbfbe86b57be08af94a4c88a68", licenseFile: "LICENSE.md",
   packageManifest: "packages/shadcn/package.json", aliasRoot: "apps/v4",
-  entries: items.map(([slug, name, description]) => ({
+  entries: [...items.map(([slug, name, description]) => ({
     slug, name, description, category: slug,
     paths: [`apps/v4/registry/bases/radix/ui/${slug}.tsx`], documentationUrl: `${docs}/${slug}`,
     demoUrl: `${docs}/${slug}`,
     interactionTags: slug === "button" ? ["hover", "focus"] : slug === "dialog" ? ["focus-trap", "escape-dismiss"] : [],
-  })),
+  })), ...shadcnExpansion],
 } satisfies Adapter;

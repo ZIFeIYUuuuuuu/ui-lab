@@ -1,12 +1,12 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { expect, test } from "vitest";
-import { getComponent, searchComponents } from "../../packages/component-registry/src/index.ts";
+import { getComponent, listComponents } from "../../packages/component-registry/src/index.ts";
 import { previewDefinition } from "../../apps/web/src/app/component-preview/definitions.ts";
 
-test("evaluates all 19 Registry entries and preserves restricted source metadata", () => {
-  const previews = searchComponents().map(previewDefinition);
-  expect(previews).toHaveLength(19);
+test("evaluates all 127 Registry entries and preserves restricted source metadata", () => {
+  const previews = listComponents().map(previewDefinition);
+  expect(previews).toHaveLength(127);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UPSTREAM_SOURCE")).toHaveLength(3);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(15);
   const dialog = previews.find(({ componentId }) => componentId === "shadcn-ui/dialog");
@@ -40,7 +40,7 @@ test("vendored source differs only by declared import adapters and retains origi
 
 test("verifies every newly vendored source and blocks unauthorized adapted previews", async () => {
   const base = new URL("../../", import.meta.url);
-  const entries = searchComponents().filter((entry) => previewDefinition(entry).sourceKind === "UI_LAB_ADAPTED");
+  const entries = listComponents().filter((entry) => previewDefinition(entry).sourceKind === "UI_LAB_ADAPTED");
   for (const entry of entries) {
     const definition = previewDefinition(entry);
     expect(previewDefinition({ ...entry, sourceAccess: "metadata-only" }).sourceKind).toBe("UNAVAILABLE");

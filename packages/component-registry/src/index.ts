@@ -4,6 +4,7 @@ import type { Component, LicenseStatus, RegistrySnapshot } from "./schema.ts";
 import { blobUrl, fetchText, rawFile, sha256 } from "./upstream.ts";
 
 export type * from "./schema.ts";
+export { componentGroup, componentGroups, type ComponentGroup } from "./groups.ts";
 export { capabilityGroups } from "./tags.ts";
 
 const snapshot = collected as RegistrySnapshot;
@@ -25,6 +26,10 @@ export function listLibraries() {
   return structuredClone(snapshot.libraries);
 }
 
+export function listComponents() {
+  return structuredClone(snapshot.components);
+}
+
 export function getLibrary(id: string) {
   return structuredClone(byLibrary.get(id));
 }
@@ -36,7 +41,7 @@ export function getComponent(id: string) {
 export function searchComponents(filter: ComponentFilter = {}): Component[] {
   const query = filter.query?.trim().toLowerCase();
   const terms = query?.split(/\s+/) ?? [];
-  const limit = Number.isFinite(filter.limit) ? Math.min(100, Math.max(1, Math.floor(filter.limit!))) : 50;
+  const limit = Number.isFinite(filter.limit) ? Math.min(snapshot.components.length, Math.max(1, Math.floor(filter.limit!))) : 50;
   return structuredClone(snapshot.components.flatMap((component) => {
     const tags = new Set([...component.capabilities, ...component.visualTags, ...component.interactionTags]);
     if ((filter.libraryId && component.libraryId !== filter.libraryId)
