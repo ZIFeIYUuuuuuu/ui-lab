@@ -1,7 +1,8 @@
+import { initialPreviewQuality, type PreviewQuality } from "./quality";
 import { adaptedIntegrations } from "./adapted-integrations";
 import type { Component } from "@ui-lab/component-registry";
 
-export type PreviewDefinition = {
+export type PreviewDefinition = PreviewQuality & {
   previewId: string;
   componentId: string;
   sourceKind: "UPSTREAM_SOURCE" | "UI_LAB_ADAPTED" | "UI_LAB_ORIGINAL" | "UI_LAB_RECREATED" | "UNAVAILABLE";
@@ -27,6 +28,7 @@ export const sourceLabels = {
 } as const;
 
 export const drawerPreview = {
+  ...initialPreviewQuality(true),
   previewId: "preview:ui-lab/drawer", componentId: "ui-lab/drawer", sourceKind: "UI_LAB_ORIGINAL",
   referenceDemoUrl: null, referenceDocumentationUrl: "", implementationSkillName: null, implementationSkillPath: null,
   implementationFiles: ["apps/web/src/app/component-preview/implementations/drawer.tsx"],
@@ -45,6 +47,11 @@ const upstreamIntegrations = new Map([
 ]);
 
 export function previewDefinition(component: Component): PreviewDefinition {
+  const definition = sourceDefinition(component);
+  return { ...definition, ...initialPreviewQuality(definition.sourceKind !== "UNAVAILABLE") };
+}
+
+function sourceDefinition(component: Component): Omit<PreviewDefinition, keyof PreviewQuality> {
   const base = {
     previewId: `preview:${component.id}`, componentId: component.id,
     referenceDemoUrl: component.demoUrl, referenceDocumentationUrl: component.documentationUrl,
