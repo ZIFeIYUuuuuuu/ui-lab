@@ -1,0 +1,309 @@
+{
+  "browser": "Chromium",
+  "checkedAt": "2026-11-23T08:38:16.994Z",
+  "results": {
+    "animate-ui/accordion": {
+      "level": 2,
+      "behaviors": [
+        "键盘开合、焦点和减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/accordion": {
+      "level": 2,
+      "behaviors": [
+        "单开与多开",
+        "键盘展开"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Collapsible runs a height transition and Accordion switches open modes"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/checkbox": {
+      "level": 2,
+      "behaviors": [
+        "键盘与点击切换",
+        "禁用与状态提示"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Checkbox and Checkbox Group expose mixed, disabled and feedback states"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/checkbox-group": {
+      "level": 2,
+      "behaviors": [
+        "部分选中、全选、取消全选和计数",
+        "禁用选项"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Checkbox and Checkbox Group expose mixed, disabled and feedback states"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/collapsible": {
+      "level": 2,
+      "behaviors": [
+        "内容随高度改变",
+        "关闭后内容隐藏"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Collapsible runs a height transition and Accordion switches open modes"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/popover": {
+      "level": 2,
+      "behaviors": [
+        "实际定位翻转",
+        "点击外部、Escape 与归焦"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Popover collision and Tooltip keyboard sequence use the actual floating primitives"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/progress": {
+      "level": 2,
+      "behaviors": [
+        "进度分段、完成及再次上传"
+      ],
+      "accessibility": false,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Progress stages and Slider drag, numeric range and arrows are live"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/radio-group": {
+      "level": 2,
+      "behaviors": [
+        "键盘选择与当前值"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/select": {
+      "level": 2,
+      "behaviors": [
+        "键盘展开与选择"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/slider": {
+      "level": 2,
+      "behaviors": [
+        "指针拖动、范围、方向键及禁用"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Progress stages and Slider drag, numeric range and arrows are live"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "base-ui/tooltip": {
+      "level": 2,
+      "behaviors": [
+        "悬停延迟、键盘聚焦与连续切换",
+        "描述关联"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Popover collision and Tooltip keyboard sequence use the actual floating primitives"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "cult-ui/shift-card": {
+      "level": 2,
+      "behaviors": [
+        "悬停更换摘要、离开恢复"
+      ],
+      "accessibility": false,
+      "tests": [
+        "tests/e2e/motion-gallery.spec.ts · Shift Card restores its content and Magnetic returns to center on pointer exit"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/animated-circular-progress-bar": {
+      "level": 2,
+      "behaviors": [
+        "键盘推进与进度反馈"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/animated-gradient-text": {
+      "level": 3,
+      "behaviors": [
+        "字形渐变变化与减少动态效果"
+      ],
+      "accessibility": false,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Bitmap and computed frames confirm Beam and typography use visible motion"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/animated-shiny-text": {
+      "level": 3,
+      "behaviors": [
+        "高光位置变化与减少动态效果"
+      ],
+      "accessibility": false,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Bitmap and computed frames confirm Beam and typography use visible motion"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/aurora-text": {
+      "level": 3,
+      "behaviors": [
+        "多色位置变化与减少动态效果"
+      ],
+      "accessibility": false,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Bitmap and computed frames confirm Beam and typography use visible motion"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/blur-fade": {
+      "level": 2,
+      "behaviors": [
+        "入场中的不透明度、终态与重播"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/border-beam": {
+      "level": 3,
+      "behaviors": [
+        "边缘路径真实位移、两帧截图变化、悬停暂停"
+      ],
+      "accessibility": false,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Bitmap and computed frames confirm Beam and typography use visible motion"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/marquee": {
+      "level": 3,
+      "behaviors": [
+        "轨道平移、反向、悬停暂停"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Marquee motion reverses and Number Ticker reaches its end without repeating"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/number-ticker": {
+      "level": 3,
+      "behaviors": [
+        "从初值到终值、重播、减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Marquee motion reverses and Number Ticker reaches its end without repeating"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "motion-primitives/animated-group": {
+      "level": 3,
+      "behaviors": [
+        "错峰入场、终态保留及重播、减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Animated Group staggers real entries and Text Effect preserves reading order"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "motion-primitives/magnetic": {
+      "level": 2,
+      "behaviors": [
+        "实际指针位移、离开回中"
+      ],
+      "accessibility": false,
+      "tests": [
+        "tests/e2e/motion-gallery.spec.ts · Shift Card restores its content and Magnetic returns to center on pointer exit"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "motion-primitives/text-effect": {
+      "level": 3,
+      "behaviors": [
+        "字形模糊揭示、阅读顺序、减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · Animated Group staggers real entries and Text Effect preserves reading order"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "radix-ui/alert-dialog": {
+      "level": 2,
+      "behaviors": [
+        "初始焦点与确认反馈"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "shadcn-ui/breadcrumb": {
+      "level": 2,
+      "behaviors": [
+        "披露、Escape、归焦及当前位置"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "shadcn-ui/checkbox": {
+      "level": 2,
+      "behaviors": [
+        "键盘切换、禁用和状态反馈"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/preview-quality.spec.ts · new and recreated showcases preserve their real input and focus behavior"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "shadcn-ui/sheet": {
+      "level": 2,
+      "behaviors": [
+        "触摸打开、键盘关闭、归焦及减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/motion-gallery.spec.ts · supports touch alternatives and real Accordion, Sheet and static controls"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    }
+  }
+}

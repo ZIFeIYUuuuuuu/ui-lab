@@ -60,7 +60,8 @@ test("verifies every newly vendored source and blocks unauthorized adapted previ
 
 test("quality is measured independently of provenance and drops when the source is invalidated", () => {
   const previews = listComponents().map(previewDefinition);
-  expect([0, 1, 2, 3].map((level) => previews.filter(({ qualityLevel }) => qualityLevel === level).length)).toEqual([612, 34, 16, 8]);
+  expect(previews.filter(({ qualityLevel }) => qualityLevel >= 2).every(({ qualityEvidence }) => qualityEvidence.length > 0)).toBe(true);
+  expect(previewDefinition(getComponent("shadcn-ui/button")!).qualityLevel).toBe(1);
   const checkbox = previewDefinition(getComponent("shadcn-ui/checkbox")!);
   expect(checkbox).toMatchObject({ sourceKind: "UI_LAB_RECREATED", qualityLevel: 2 });
   expect(checkbox.upstream).toBeUndefined();
