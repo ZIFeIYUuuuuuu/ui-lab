@@ -95,3 +95,47 @@ Drawer 是单独的 UI_LAB_ORIGINAL 示例，使用原生模态和底部过渡�
 
 - Sheet 在 1280 px 和 375 px 触摸模拟中从右侧进入。桌面面板宽度 384 px，窄屏为视口宽度的 75%。Chromium 报告进入时长 200 ms，缓动为 `cubic-bezier(0.4, 0, 0.2, 1)`。桌面 Escape 关闭后焦点回到触发按钮。站内采用原生模态、220 ms 自定义缓动和独立发布检查内容，保留同方向与可关闭性。退出曲线、其他方向、真机和浏览器差异待复核。 [shadcn/ui Sheet](https://ui.shadcn.com/docs/components/radix/sheet)
 - Marquee 的首个官方轨道实测 20 秒一轮，约 450 ms 内横向移动 18 px。站内使用许可允许的固定源码和局部关键帧，演示内容、密度及速度为 UI Lab 的局部选择。 [Magic UI Marquee](https://magicui.design/docs/components/marquee)
+
+## P2-5.2.3 接入与公开演示复核
+
+当前总数 127，站内预览 53 个，其中官方源码 3 个、上游适配 46 个、独立复刻 4 个。另有原创 Drawer。74 个暂无预览，包括 61 个有许可源码的记录和 13 个仅元数据记录。
+
+| Registry ID | 来源 | 展示场景 |
+| --- | --- | --- |
+| base-ui/checkbox-group | Base UI 1.9.0 · MIT | 通知渠道、父子选项、混合状态和统计 |
+| base-ui/menu | Base UI 1.9.0 · MIT | 资产操作、键盘和禁用选项 |
+| base-ui/context-menu | Base UI 1.9.0 · MIT | 资源右键菜单与操作反馈 |
+| base-ui/menubar | Base UI 1.9.0 · MIT | 文件、编辑与分组命令 |
+| base-ui/navigation-menu | Base UI 1.9.0 · MIT | 设计系统章节与当前页面反馈 |
+| base-ui/preview-card | Base UI 1.9.0 · MIT | 成员链接与悬停资料 |
+| base-ui/radio-group | Base UI 1.9.0 · MIT | 互斥发布状态 |
+| base-ui/select | Base UI 1.9.0 · MIT | 部署区域与选择反馈 |
+| radix-ui/alert-dialog | Radix 1.2.1 · MIT | 归档、取消及确认 |
+| radix-ui/hover-card | Radix 1.2.1 · MIT | 审查负责人简介 |
+| radix-ui/toast | Radix 1.3.1 · MIT | 导出成功、手动关闭及超时 |
+| shadcn-ui/resizable | 固定 MIT 源码，react-resizable-panels 4.24.1 | 编辑器分栏、拖动及键盘调宽 |
+| shadcn-ui/checkbox | UI_LAB_RECREATED | 收件偏好、禁用项和状态反馈 |
+| shadcn-ui/breadcrumb | UI_LAB_RECREATED | 当前路径、中间层级折叠及键盘归焦 |
+
+本机 Skill 入口为 `~/.codex/skills/frontend-recreation/SKILL.md`，读取了 `references/frame-analysis.md`。Chromium 在公开演示查看触发、初始、变化与终态，复刻实现位于 `implementations/recreated-controls.tsx`。
+
+- Checkbox 的盒子约 16 px，浏览器报告 150 ms 样式过渡。Click 从未选中切为选中，Space 再取消，另有禁用示例。站内采用原生复选框及独立文案，18 px 尺寸与 160 ms 过渡由 UI Lab 决定。 [shadcn/ui Checkbox](https://ui.shadcn.com/docs/components/radix/checkbox)
+- Breadcrumb 观测到当前位置和省略入口，点击后出现中间路径。站内采用原生详情披露和普通链接，支持选择、Escape 关闭及归焦。官方多级菜单键位和真机仍待对照。 [shadcn/ui Breadcrumb](https://ui.shadcn.com/docs/components/radix/breadcrumb)
+
+其余仅元数据记录的公开定位均在 Chromium 返回 HTTP 200。下表记录观测范围。DOM 检查未见内嵌 video，其他公开视频待补充。Accordion 和 OTP 做过初步操作，仍缺模式、焦点与边界场景对照。其余可见控件需要完整浏览器交互采样及本地实现。
+
+| Registry 后缀 | 公开记录/探针 | 当前缺口 |
+| --- | --- | --- |
+| accordion | 21 个触发器；抽样观测到展开内容和约 200 ms 动画 | 单开、多开和键盘模式待复核 |
+| calendar | 12 个日期网格 | 导航、禁用日期与跨月选择 |
+| carousel | 7 个前进控件 | 滚动、拖拽与边界策略 |
+| command | 2 个输入 | 查询、空结果、快捷入口与键盘 |
+| context-menu | 10 个触发区 | 右键、触屏、子菜单与边界 |
+| dropdown-menu | 7 个触发器 | 选中、子菜单、定位 |
+| menubar | 16 个触发器 | 横向键盘导航、子菜单 |
+| navigation-menu | 4 个触发器 | 键盘、内容切换和窄屏 |
+| pagination | 4 组导航 | 禁用规则、页码跳转 |
+| select | 8 个触发器 | 搜索、选择、定位与归焦 |
+| sonner | Registry 定位打开 Toast 文档；探针无 Sonner 容器 | 需核对 Sonner 专属官方演示 |
+| input-otp | 10 个输入；抽样观测到 6 位限制及退格 | 粘贴分发、过滤与提交场景 |
+| morphing-dialog | 固定 GitHub 文档页可达 | 待取得可运行的同版公开演示与连续开关样本 |

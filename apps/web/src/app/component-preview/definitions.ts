@@ -46,6 +46,21 @@ const upstreamIntegrations = new Map([
     sha256: "b6ed8ac1dda703f9d7b1b89bbca0162d5ae17c8144c947d663cdac35c29b47a2", notice: "magic-ui", states: ["Default", "Hover", "Pointer move"] }],
 ]);
 
+const recreatedControls: Record<string, { url: string; observed: string[]; implemented: string[]; differences: string[] }> = {
+  "shadcn-ui/checkbox": {
+    url: "https://ui.shadcn.com/docs/components/radix/checkbox",
+    observed: ["点击切换", "空格取消", "16 px 外框", "150 ms 样式过渡", "禁用示例"],
+    implemented: ["原生 Checkbox 的点击和键盘切换", "禁用、说明和状态反馈"],
+    differences: ["UI Lab 自行设计邮件场景，使用原生 input、18 px 外框和 160 ms 局部过渡。"],
+  },
+  "shadcn-ui/breadcrumb": {
+    url: "https://ui.shadcn.com/docs/components/radix/breadcrumb",
+    observed: ["主页、折叠层级与当前页面", "点击省略触发器出现中间项"],
+    implemented: ["原生 details 展开中间路径", "路径选择、当前页语义、Escape 关闭并归焦"],
+    differences: ["站内使用文档导航和普通链接，省略列表采用 disclosure 语义。"],
+  },
+};
+
 export function previewDefinition(component: Component): PreviewDefinition {
   const definition = sourceDefinition(component);
   return { ...definition, ...initialPreviewQuality(definition.sourceKind !== "UNAVAILABLE") };
@@ -106,6 +121,15 @@ function sourceDefinition(component: Component): Omit<PreviewDefinition, keyof P
         "官方演示 Chromium 实测进入动画约 200 ms。站内重新选择 220 ms 和缓动。其他方向及嵌套示例未复刻。",
         "退出参数及真机表现待独立复核。"],
       validationStatus: "PENDING",
+    };
+  }
+  const observedControls = recreatedControls[component.id];
+  if (observedControls && component.documentationUrl === observedControls.url) {
+    return { ...base, sourceKind: "UI_LAB_RECREATED", referenceDemoUrl: observedControls.url,
+      implementationSkillName: "frontend-recreation", implementationSkillPath: "~/.codex/skills/frontend-recreation/SKILL.md",
+      implementationFiles: ["apps/web/src/app/component-preview/implementations/recreated-controls.tsx", "apps/web/src/app/component-preview/frame.module.css"],
+      observedStates: [...observedControls.observed], reproducedBehaviors: [...observedControls.implemented],
+      knownDifferences: [...observedControls.differences], validationStatus: "PENDING",
     };
   }
   return { ...base, sourceKind: "UNAVAILABLE", knownDifferences: [

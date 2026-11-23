@@ -398,4 +398,132 @@ export const adaptedIntegrations = {
     ],
     "difference": "使用 Base UI 1.9.0 的 CheckboxGroup 与父子关联。内容和局部样式由 UI Lab 提供。"
   },
+  "base-ui/menu": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "0046ac544efaab7ad2fd72bd6dbc43175cfc9ac6337df9228e1893bd415425ac",
+      "9cc7e400b6971c5f3197b8fc6e4a3f8881515685b32f3507fc6d461cf88194f5"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 Base UI 1.9.0 发布包，局部主题与工作区示例由 UI Lab 提供。"
+  },
+  "base-ui/context-menu": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "d171a9213243f115def9316380e892a3d3e47a954c52346bcf05d74e24efe4e6",
+      "caf4c5a6b87f40de08a5a97f4a01b0bfc2b698a30417b06c7438c706640daa89"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 Base UI 1.9.0 发布包，局部主题与工作区示例由 UI Lab 提供。"
+  },
+  "base-ui/menubar": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "917f44599dd8e37a59cd9fc26fab5d143d82a8461d0f0f866cc356428c5e0504",
+      "d602774ae522bfd07752a7202056e24ec5c876b6ba34a2cd976a73c19b9a13dc"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 Base UI 1.9.0 发布包，局部主题与工作区示例由 UI Lab 提供。"
+  },
+  "base-ui/navigation-menu": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "b15614e09c245c1b1620901abb28787469482f88bac7fb41222656d6098a5a7c",
+      "2c3e1e08696020a1cfb443b393ea33f5b72fc5458bed0031731fda0324875dfd"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 Base UI 1.9.0 发布包，局部主题与工作区示例由 UI Lab 提供。"
+  },
+  "base-ui/preview-card": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "37095edf6731d21ec829e326d5c60e351cde5179e961b9ccfc4c173de193a9a2",
+      "bac5b7c850afd3d5c4bf9b08e6ac9023ddd7cd5bdbfcc48f62118874e18f2edc"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 Base UI 1.9.0 发布包，局部主题与工作区示例由 UI Lab 提供。"
+  },
+  "base-ui/radio-group": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "8a8451a0bead68eaf93092c92f0915bec91320f9ca79252f023fc163836d34ac",
+      "63d1976367a48264138f4b6ed1bee4b22f85d9d5330f1c253636e8328aecc38b"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 Base UI 1.9.0 发布包，局部主题与工作区示例由 UI Lab 提供。"
+  },
+  "base-ui/select": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "b9ce29b324d6aea4c9f318b83d52207a21b712d0d54878107171a0dfdecf1013",
+      "b720477df6ae15725d8bdb1a21a74fa8c6ffd2a7189b5fe91873604ee03a285c"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定 Base UI 1.9.0 发布包，局部主题与工作区示例由 UI Lab 提供。"
+  },
+  "radix-ui/alert-dialog": {
+    "commit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+    "hashes": [
+      "abdd58682069138d30a7cfcc3d8afc224ce8a19af899d2f6dfbc22cf8ee89e32"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/radix-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定上游清单的 @radix-ui/react-alert-dialog 1.2.1 发布包，演示内容与界面样式由 UI Lab 提供。"
+  },
+  "radix-ui/hover-card": {
+    "commit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+    "hashes": [
+      "ce0d3166fb619bb37e627bbd84f6ee0e47f1aaef6a04de796ff034062e2c8513"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/radix-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定上游清单的 @radix-ui/react-hover-card 1.2.1 发布包，演示内容与界面样式由 UI Lab 提供。"
+  },
+  "radix-ui/toast": {
+    "commit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+    "hashes": [
+      "aa7fa59053162930ae889b3c5f46d4159a37b4c4f4b994b0c3d97990e57180be"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/library-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/radix-ui.LICENSE.txt"
+    ],
+    "difference": "使用固定上游清单的 @radix-ui/react-toast 1.3.1 发布包，演示内容与界面样式由 UI Lab 提供。"
+  },
+  "shadcn-ui/resizable": {
+    "commit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+    "hashes": [
+      "7971b48619d5e322ca95e29b2a2ff72eacb95b730d1fcbdead94511dae056e83"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/upstream/shadcn-ui--resizable.tsx",
+      "apps/web/src/app/component-preview/upstream/shadcn.LICENSE.txt"
+    ],
+    "difference": "使用经审核的 shadcn 源码及 react-resizable-panels 4.24.1，样式与示例内容由 UI Lab 提供。"
+  },
 } as const;

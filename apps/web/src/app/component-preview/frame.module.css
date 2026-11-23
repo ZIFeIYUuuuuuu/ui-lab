@@ -172,3 +172,32 @@
 .marqueeTile { min-inline-size:6.25rem; display:grid; text-align:left; }
 .marqueeTile small { font-size:.75rem; color:var(--muted-foreground); }
 .spotlightStage { background-color:var(--card); background-image:radial-gradient(var(--border) 1px,transparent 1px); background-size:14px 14px; }
+
+.menuBar { display:flex; flex-wrap:wrap; gap:.4rem; }
+.demoMenuItem { display:block; padding:.38rem .5rem; border-radius:.3rem; cursor:pointer; outline:none; }
+.demoMenuItem:is(:focus-visible,[data-highlighted]) { background:var(--muted); color:var(--foreground); }
+.demoMenuItem[data-disabled] { opacity:.5; cursor:default; }
+.contextTarget { border:1px dashed var(--border); border-radius:.5rem; padding:.55rem; }
+.contextTarget small { display:block; }
+.navContent { min-width:8rem; }
+.demoLink, .breadcrumbTrail a { color:var(--primary); text-underline-offset:.18em; text-decoration:underline; }
+.optionRow { display:flex; gap:.65rem; align-items:center; padding:.3rem .1rem; }
+.radio { display:grid; place-items:center; width:1rem; height:1rem; border:1px solid var(--border); border-radius:50%; }
+.radio[data-checked] { border:4px solid var(--primary); }
+.nativeCheck { width:18px; height:18px; accent-color:var(--primary); transition:filter 160ms ease; }
+.nativeCheck:not(:disabled):hover { filter:brightness(1.15); }
+.nativeCheck:focus-visible, .radio:focus-visible { outline:2px solid var(--ring); outline-offset:2px; }
+.nativeCheck:disabled { opacity:.55; }
+.breadcrumbTrail ol { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; font-size:.85rem; }
+.breadcrumbTrail ol > li:not(:last-child)::after { content:"/"; margin-inline-start:.35rem; color:var(--muted-foreground); }
+.breadcrumbTrail details { display:inline-block; position:relative; }
+.breadcrumbTrail summary { list-style:none; padding:0 .3rem; cursor:pointer; border:1px solid var(--border); border-radius:.25rem; }
+.breadcrumbTrail ul { position:absolute; z-index:2; width:max-content; display:grid; gap:.3rem; padding:.5rem; border:1px solid var(--border); border-radius:.35rem; background:var(--card); }
+.toastViewport { position:fixed; inset:auto 8px 8px auto; width:min(15rem,calc(100% - 16px)); z-index:3; }
+.toastCard { display:grid; gap:.35rem; padding:.65rem; border:1px solid var(--border); border-radius:.55rem; background:var(--card); }
+.toastCard button { justify-self:start; }
+.resizableExample { min-height:5.5rem; border:1px solid var(--border); border-radius:.5rem; overflow:hidden; }
+.resizableExample [data-slot="resizable-panel"] > div { padding:.45rem; }
+.resizableExample strong, .resizableExample small { display:block; overflow-wrap:anywhere; }
+.resizeHandle { min-width:5px; }
+@media (prefers-reduced-motion:reduce) { .nativeCheck { transition:none; } }
