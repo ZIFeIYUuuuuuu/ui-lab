@@ -72,6 +72,9 @@ importers:
       '@ui-lab/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
+      '@ui-lab/knowledge-search':
+        specifier: workspace:*
+        version: link:../../packages/knowledge-search
       '@ui-lab/ui':
         specifier: workspace:*
         version: link:../../packages/ui

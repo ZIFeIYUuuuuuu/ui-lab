@@ -1,0 +1,107 @@
+import { getComponent, listLibraries, searchComponents, type Component } from "@ui-lab/component-registry";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
+import { licenseLabels } from "../libraries/catalog";
+import type { Entry, ExplorerQuery, FacetOptions, Result } from "./model";
+
+const libraries = new Map(listLibraries().map((library) => [library.id, library]));
+const adapted = new Set(["shadcn-ui/card", "shadcn-ui/button"]);
+const pageSize = 9;
+let searchEngine: ReturnType<typeof KnowledgeSearch.loadKnowledgeSearch> | undefined;
+
+function present(component: Component): Entry {
+  const library = libraries.get(component.libraryId)!;
+  const readable = component.sourceAccess === "allowed";
+  return {
+    id: component.id, name: component.name, description: component.description, library: library.name, libraryId: library.id,
+    category: component.category, capabilities: component.capabilities, visual: component.visualTags,
+    interaction: component.interactionTags, framework: component.framework, styling: component.styling,
+    dependencies: component.dependencies.map(({ name }) => name), props: component.props?.map(({ name }) => name) ?? null,
+    license: component.license.id, licenseStatus: licenseLabels[component.licenseStatus],
+    libraryLicenseStatus: licenseLabels[library.license.status], sourceAccess: component.sourceAccess,
+    restriction: component.sourceAccessReason, docs: component.documentationUrl,
+    demo: readable ? component.demoUrl : null, adapted: readable && adapted.has(component.id),
+  };
+}
+
+export function exploreFacets(): FacetOptions {
+  const entries = searchComponents({ limit: 100 });
+  const options = (values: string[]) => [...new Set(values)].sort().map((value) => ({ value, label: value }));
+  return {
+    category: options(entries.map(({ category }) => category)),
+    library: [...libraries.values()].map(({ id, name }) => ({ value: id, label: name })),
+    stack: options(entries.flatMap(({ framework, styling }) => [framework, ...styling])),
+    license: [
+      ...options(entries.map(({ license }) => license.id)),
+      ...(entries.some(({ sourceAccess }) => sourceAccess === "metadata-only") ? [{ value: "restricted", label: "源码受限" }] : []),
+    ],
+    capability: options(entries.flatMap(({ capabilities }) => capabilities)),
+    visual: options(entries.flatMap(({ visualTags }) => visualTags)),
+    interaction: options(entries.flatMap(({ interactionTags }) => interactionTags)),
+  };
+}
+
+export function explorerComponent(id: string) {
+  const component = getComponent(id);
+  return component && present(component);
+}
+
+const compareText = (a: string, b: string) => a.localeCompare(b, "en", { sensitivity: "base" });
+
+async function openSearch() {
+  // Resolve from the Web workspace at runtime so native ONNX bindings stay in Node.
+  const nestedWorkspace = join(process.cwd(), "apps/web/package.json");
+  const manifest = existsSync(nestedWorkspace) ? nestedWorkspace : join(process.cwd(), "package.json");
+  const requireFromWeb = process.getBuiltinModule("module")!.createRequire(manifest);
+  const engine = requireFromWeb("@ui-lab/knowledge-search") as typeof KnowledgeSearch;
+  return engine.loadKnowledgeSearch();
+}
+
+export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
+  const engine = await (searchEngine ??= openSearch().catch((error: unknown) => {
+    searchEngine = undefined;
+    throw error;
+  }));
+  const pool = searchComponents({ limit: 100 });
+  const license = pool.find(({ license }) => license.id === query.license)?.license.id;
+  const { semantic, hits } = await engine.searchHybrid({
+    text: query.q, kinds: ["component"], limit: 100, componentType: query.category,
+    sourceIds: query.library ? [query.library] : undefined,
+    capabilities: query.capability ? [query.capability] : undefined,
+    licenses: license ? [license] : undefined,
+  });
+  const target: KnowledgeSearch.ProjectContext | undefined = query.stack ? {
+    componentId: "", componentName: "", componentType: null, purpose: "unknown", purposeBasis: "unknown",
+    businessDescription: null, frameworks: pool.some(({ framework }) => framework === query.stack) ? [query.stack] : [],
+    styling: [query.stack], declaredDependencies: [], observedImports: [], observations: [], inferences: [],
+    unknowns: ["项目框架版本与实际安装依赖尚不可知"],
+  } : undefined;
+  const results = hits.flatMap(({ record, score, reasons }) => {
+    const entry = explorerComponent(record.id);
+    if (!entry || (query.stack && ![entry.framework, ...entry.styling].includes(query.stack))
+      || (query.visual && !entry.visual.includes(query.visual))
+      || (query.interaction && !entry.interaction.includes(query.interaction))
+      || (query.license && !license && (query.license !== "restricted" || entry.sourceAccess !== "metadata-only"))) return [];
+    const compatibility = target ? engine.assess(entry.id, target) : undefined;
+    const compatibilityOrder = compatibility?.status === "met" ? 2 : compatibility?.status === "conflict" ? 0 : 1;
+    return [{ entry, score, compatibilityOrder, reasons: [
+      ...reasons,
+      ...(query.category ? [`分类：${entry.category}`] : []),
+      ...(query.capability ? [`能力：${query.capability}`] : []),
+      ...(query.visual ? [`视觉：${query.visual}`] : []),
+      ...(query.interaction ? [`交互：${query.interaction}`] : []),
+      ...(target ? [`匹配所选技术栈：${query.stack}`, ...compatibility!.reasons] : ["项目兼容性待确认"]),
+    ] }];
+  });
+  results.sort((a, b) => (query.sort === "name" ? compareText(a.entry.name, b.entry.name)
+    : query.sort === "dependencies" ? a.entry.dependencies.length - b.entry.dependencies.length
+      : b.score - a.score || b.compatibilityOrder - a.compatibilityOrder
+        || Number(b.entry.sourceAccess === "allowed") - Number(a.entry.sourceAccess === "allowed")
+        || Number(b.entry.props !== null) - Number(a.entry.props !== null))
+    || compareText(a.entry.id, b.entry.id));
+  const pages = Math.max(1, Math.ceil(results.length / pageSize));
+  const page = Math.min(query.page, pages);
+  return { total: results.length, page, pages, semantic: semantic.status,
+    hits: results.slice((page - 1) * pageSize, page * pageSize).map(({ entry, score, reasons }) => ({ entry, score, reasons })) };
+}

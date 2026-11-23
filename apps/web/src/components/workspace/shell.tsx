@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Box, House, Plug } from "lucide-react";
+import { Box, Compass, House, Plug } from "lucide-react";
 import type { ReactNode } from "react";
 import { Sidebar } from "@ui-lab/ui/sidebar";
 import { connectionLabels, useAgent } from "@/components/agent/provider";
@@ -17,7 +17,8 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
     const path = section.slug === "component-libraries" ? "/libraries" : `/${section.slug}`;
     return pathname === path || pathname.startsWith(path + "/");
   });
-  const title = current?.title ?? (pathname === "/connect" ? "Local Agent" : "Overview");
+  const explorer = pathname === "/components" || pathname.startsWith("/components/");
+  const title = explorer ? "组件探索器" : current?.title ?? (pathname === "/connect" ? "Local Agent" : "Overview");
 
   return (
     <div className="workspace">
@@ -36,6 +37,9 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
               <Icon size={17} aria-hidden="true" /> {title}
             </Link>
           ))}
+          <Link href="/components" aria-current={explorer ? "page" : undefined}>
+            <Compass size={17} aria-hidden="true" /> 组件探索器
+          </Link>
         </nav>
         <Link href="/connect" className="sidebar-agent" data-status={state.status} aria-current={pathname === "/connect" ? "page" : undefined}>
           <Plug size={17} aria-hidden="true" />

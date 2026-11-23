@@ -33,6 +33,7 @@ export default async function LibrariesPage({ searchParams }: { searchParams: Pr
 
   return (
     <>
+      <Link href="/components" className="mb-2 inline-block text-sm text-muted-foreground underline-offset-4 hover:underline">打开组件探索器</Link>
       <PageHeading title="组件库" description="浏览已收录组件库，核对组件覆盖、技术栈和源码访问状态。" />
       <dl className="mb-6 grid grid-cols-3 gap-4 rounded-xl border border-border bg-card p-4 sm:px-6">
         {[
