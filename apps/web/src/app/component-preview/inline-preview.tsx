@@ -6,13 +6,14 @@ import { motionPolicy } from "./motion-policy";
 import { requestAutomaticPreview } from "./motion-budget";
 import type { PreviewDefinition } from "./definitions";
 
-export function InlinePreview({ name, definition }: { name: string; definition: PreviewDefinition }) {
+export function InlinePreview({ name, definition, featured = false }: { name: string; definition: PreviewDefinition; featured?: boolean }) {
   const { resolvedTheme } = useTheme();
   const theme = resolvedTheme === "light" ? "light" : "dark";
   const stage = useRef<HTMLDivElement>(null);
   const frame = useRef<HTMLIFrameElement>(null);
   const onceDone = useRef(false);
-  const [visible, setVisible] = useState(false);
+  const [visibleRatio, setVisibleRatio] = useState(0);
+  const visible = visibleRatio >= .45;
   const [allowed, setAllowed] = useState(false);
   const [near, setNear] = useState(false);
   const [attempt, retry] = useState(0);
@@ -31,7 +32,7 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
       if (!entry.isIntersecting) { setReadyKey(""); setFailure(undefined); }
     }, { rootMargin: "160px 0px" });
     observer.observe(stage.current);
-    const viewport = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting && entry.intersectionRatio >= .45), { threshold: [.45] });
+    const viewport = new IntersectionObserver(([entry]) => setVisibleRatio(entry.intersectionRatio), { threshold: [.45, .75, .98] });
     viewport.observe(stage.current);
     return () => { observer.disconnect(); viewport.disconnect(); };
   }, [available]);
@@ -61,8 +62,8 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
 
   useEffect(() => {
     if (policy !== "AUTO" || !visible || !ready || !near || failed) return;
-    return requestAutomaticPreview(setAllowed);
-  }, [policy, visible, ready, near, failed]);
+    return requestAutomaticPreview((featured ? 2 : 0) + visibleRatio, setAllowed);
+  }, [policy, visible, ready, near, failed, featured, visibleRatio]);
 
   useEffect(() => {
     if (!near || !ready || failed) return;
@@ -78,8 +79,9 @@ export function InlinePreview({ name, definition }: { name: string; definition: 
     return () => document.removeEventListener("visibilitychange", send);
   }, [near, ready, failed, visible, policy, allowed, definition.componentId]);
 
+  const form = ["accordion", "checkbox", "checkbox-group", "collapsible", "popover", "slider"].includes(definition.componentId.split("/")[1]);
   const tall = policy === "HOVER" || definition.componentId === "magic-ui/border-beam";
-  return <div ref={stage} className={`relative isolate min-w-0 overflow-hidden bg-muted/65 ${tall ? "h-64" : "h-56"}`} aria-label={`${name} 实时预览`}>
+  return <div ref={stage} className={`relative isolate min-w-0 overflow-hidden bg-muted/65 ${form ? "h-80" : tall ? "h-64" : "h-56"}`} aria-label={`${name} 实时预览`}>
     {!available || failed || !near || !ready ? <div className="absolute inset-0 grid content-center justify-items-center gap-2 px-4 text-center text-sm text-muted-foreground">
       {!available ? <p>{definition.knownDifferences[0]}</p>
         : failed ? <><p role="alert">预览加载失败。{failure?.reason}</p>

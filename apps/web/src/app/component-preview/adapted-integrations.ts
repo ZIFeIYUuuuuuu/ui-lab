@@ -85,10 +85,10 @@ export const adaptedIntegrations = {
       "ccdfb52cb8f2089e7823a9edfe9c3a52e52ab6759ed5b91d184b1e2bb80cf414"
     ],
     "implementationFiles": [
-      "apps/web/src/app/component-preview/upstream/magic-ui--border-beam.tsx",
+      "apps/web/src/app/component-preview/implementations/beam.tsx",
       "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt"
     ],
-    "difference": "使用固定源码及相同交互，局部主题、依赖路径及演示内容由 UI Lab 提供。"
+    "difference": "使用固定 MIT 上游的光束路径、遮罩与渐变结构。站内参数与 CSS 播放控制由 UI Lab 适配。"
   },
   "motion-primitives/animated-group": {
     "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
@@ -385,5 +385,17 @@ export const adaptedIntegrations = {
       "apps/web/src/app/component-preview/upstream/motion-primitives.LICENSE.txt"
     ],
     "difference": "使用固定 MIT 源码。UI Lab 演示按钮内容和跟随范围，触屏与减少动态效果下保留可操作按钮。"
-  }
+  },
+  "base-ui/checkbox-group": {
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "hashes": [
+      "d5cdb9e120545391494a9399f097079d3d48856009ccd4decf1207ddaf63b7cf",
+      "1039df3bf4e0bdede131cf99cf93a09d041b7700f4260106ba59c35126f90636"
+    ],
+    "implementationFiles": [
+      "apps/web/src/app/component-preview/implementations/base-examples.tsx",
+      "apps/web/src/app/component-preview/upstream/base-ui.LICENSE.txt"
+    ],
+    "difference": "使用 Base UI 1.9.0 的 CheckboxGroup 与父子关联。内容和局部样式由 UI Lab 提供。"
+  },
 } as const;

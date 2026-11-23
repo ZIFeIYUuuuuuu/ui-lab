@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import { Button as BaseButton } from "@base-ui/react/button";
 import { Dialog as BaseDialog } from "@base-ui/react/dialog";
 import { Tooltip as BaseTooltip } from "@base-ui/react/tooltip";
@@ -40,14 +40,26 @@ export function RadixDialogExample() {
   </RadixDialog.Root>;
 }
 
-export function BaseTooltipExample() {
+function TooltipTarget({ label, text, side }: { label: string; text: string; side: "top" | "bottom" }) {
+  const id = useId();
   const [open, setOpen] = useState(false);
-  return <BaseTooltip.Provider delay={120}><BaseTooltip.Root open={open} onOpenChange={setOpen}>
-    <BaseTooltip.Trigger className={styles.action} aria-describedby={open ? "base-preview-tip" : undefined}>同步状态</BaseTooltip.Trigger>
-    <BaseTooltip.Portal><BaseTooltip.Positioner sideOffset={8}>
-      <BaseTooltip.Popup id="base-preview-tip" role="tooltip" className={styles.tip}>已同步到当前工作区</BaseTooltip.Popup>
+  return <BaseTooltip.Root open={open} onOpenChange={setOpen}>
+    <BaseTooltip.Trigger className={styles.action} aria-describedby={open ? id : undefined}>{label}</BaseTooltip.Trigger>
+    <BaseTooltip.Portal><BaseTooltip.Positioner side={side} sideOffset={7}>
+      <BaseTooltip.Popup id={id} role="tooltip" className={styles.tip}>{text}</BaseTooltip.Popup>
     </BaseTooltip.Positioner></BaseTooltip.Portal>
-  </BaseTooltip.Root></BaseTooltip.Provider>;
+  </BaseTooltip.Root>;
+}
+
+export function BaseTooltipExample() {
+  return <section className={styles.demoPanel}>
+    <header className={styles.demoHeader}><h2>工具栏提示</h2></header>
+    <p className={styles.demoBodyText}>指向工具或用 Tab 查看操作说明。</p>
+    <BaseTooltip.Provider delay={350} closeDelay={120}><div className={styles.buttonRow}>
+      <TooltipTarget label="同步状态" text="已同步到当前工作区" side="top" />
+      <TooltipTarget label="导出" text="下载当前版本快照" side="bottom" />
+    </div></BaseTooltip.Provider>
+  </section>;
 }
 
 export function RadixTooltipExample() {

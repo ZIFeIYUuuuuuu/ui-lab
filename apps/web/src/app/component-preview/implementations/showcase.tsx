@@ -10,7 +10,7 @@ import { GradientHeading } from "../upstream/cult-ui--gradient-heading";
 import { ShiftCard } from "../upstream/cult-ui--shift-card";
 import TextureCard from "../upstream/cult-ui--texture-card";
 import { AnimatedGradientText } from "../upstream/magic-ui--animated-gradient-text";
-import { BorderBeam } from "../upstream/magic-ui--border-beam";
+import { BeamExample } from "./beam";
 import { Magnetic } from "../upstream/motion-primitives--magnetic";
 import { Spotlight } from "../upstream/motion-primitives--spotlight";
 import { AnimatedGroup } from "../upstream/motion-primitives--animated-group";
@@ -52,7 +52,7 @@ function CardExample() {
 
 function MagicExample({ pointerMotion }: Props) {
   const [lit, setLit] = useState(false);
-  const content = <div className={styles.magicBody}><h2>指针聚光预览</h2>
+  const content = <div className={styles.magicBody}><span className={styles.inlineStatus}>组件项目 · 最近访问</span><h2>指针聚光预览</h2>
     <p>{pointerMotion ? "移过卡面，观察聚光的位置变化。" : "轻触或按键切换光效。"}</p></div>;
   return <MotionConfig reducedMotion="user">{pointerMotion
     ? <MagicCard className={styles.magic}>{content}</MagicCard>
@@ -62,8 +62,8 @@ function MagicExample({ pointerMotion }: Props) {
 function SpotlightExample({ pointerMotion }: Props) {
   const [lit, setLit] = useState(false);
   return <div className={styles.spotlightStage} data-spotlight-host data-lit={lit}>
-    {pointerMotion && <Spotlight size={230} className="bg-primary/65 blur-2xl" />}
-    <div className="relative"><h2>聚光装饰</h2><p>{pointerMotion ? "移动鼠标观察容器内光斑。" : "轻触或按键切换光效。"}</p>
+    {pointerMotion && <Spotlight size={260} className="bg-primary/75 blur-2xl" />}
+    <div className="relative"><span className={styles.inlineStatus}>背景特效 · 栅格</span><h2>聚光装饰</h2><p>{pointerMotion ? "移动鼠标观察容器内光斑。" : "轻触或按键切换光效。"}</p>
       {!pointerMotion && <button className={styles.smallAction} aria-pressed={lit} onClick={() => setLit(!lit)}>聚光</button>}</div>
   </div>;
 }
@@ -74,7 +74,7 @@ function ShiftExample({ motionEnabled }: Props) {
     <MotionConfig reducedMotion={motionEnabled ? "user" : "always"} transition={motionEnabled ? undefined : { duration: 0 }}>
       <ShiftCard className={styles.shift} {...(!motionEnabled ? { initial: false, whileHover: undefined } : {})}
         topContent={<strong>发布检查</strong>} topAnimateContent={<strong>检查通过</strong>}
-        middleContent={<p>{checked ? "检查通过 · 可以发布" : "预览与文档已更新"}</p>}
+        middleContent={<div><p>{checked ? "检查通过 · 可以发布" : "预览与文档已更新"}</p>{checked && <small>文档、键盘、移动端 · 3 项已验</small>}</div>}
         bottomContent={<p>最近同步 · 今天</p>} />
     </MotionConfig>
     <button className={styles.smallAction} aria-pressed={checked} onClick={() => setChecked(!checked)}>切换检查状态</button>
@@ -84,33 +84,36 @@ function ShiftExample({ motionEnabled }: Props) {
 function MagneticExample({ pointerMotion }: Props) {
   const [saved, setSaved] = useState(false);
   const button = <button className={styles.action} aria-pressed={saved} onClick={() => setSaved(!saved)}>{saved ? "已收藏" : "收藏组件"}</button>;
-  return <div className={styles.magneticStage} data-magnetic-host>
+  return <section className={styles.magneticStage} data-magnetic-host>
     {pointerMotion ? <Magnetic range={90} intensity={.9}><div className={styles.magneticTarget}>{button}</div></Magnetic> : button}
-  </div>;
+  </section>;
 }
 
 function GradientExample({ animationActive }: Props) {
-  return <div className={styles.gradientSample} data-playing={animationActive}><AnimatedGradientText>色彩流动</AnimatedGradientText></div>;
-}
-
-function BeamExample({ animationActive }: Props) {
-  return <div className={styles.beam} data-playing={animationActive}>
-    <BorderBeam transition={{ duration: 0, repeat: 0 }} className={styles.beamLight} size={70} borderWidth={2} />
-    <p>沿边缘流动的光带</p>
-  </div>;
+  return <header className={styles.gradientSample} data-playing={animationActive}>
+    <span className={styles.inlineStatus}>色彩流动</span>
+    <h2><AnimatedGradientText colorFrom="#ffb86a" colorTo="#b59cff">让每个界面都有自己的光</AnimatedGradientText></h2>
+    <p>暖琥珀与冷紫沿字形连续过渡。</p>
+  </header>;
 }
 
 function GroupExample({ animationActive }: Props) {
-  const children = ["结构", "间距", "色彩"].map((label) => <span className={styles.chip} key={label}>{label}</span>);
-  return <div className={styles.controls}>
-    {animationActive ? <AnimatedGroup className={styles.buttonRow} preset="scale">{children}</AnimatedGroup> : <div className={styles.buttonRow}>{children}</div>}
-  </div>;
+  const children = [["结构", "12 个图层"], ["间距", "8 px 网格"], ["色彩", "6 种角色"]].map(([label, value]) =>
+    <div className={styles.groupTile} key={label}><strong>{label}</strong><small>{value}</small></div>);
+  return <section className={styles.motionStory}><h2>设计令牌</h2>
+    {animationActive ? <AnimatedGroup className={styles.groupTiles} preset="slide">{children}</AnimatedGroup> : <div className={styles.groupTiles}>{children}</div>}
+  </section>;
 }
 
 function TextExample({ animationActive }: Props) {
-  return <div className={styles.controls}>
-    {animationActive ? <TextEffect per="char" preset="fade-in-blur">让文字逐步出现</TextEffect> : <p>让文字逐步出现</p>}
-  </div>;
+  const title = "让文字逐步出现";
+  const lines = "先建立阅读焦点。\n再按顺序展开信息。";
+  return <section className={styles.motionStory}>
+    <span className={styles.inlineStatus}>阅读节奏</span>
+    <h2>{animationActive ? <TextEffect as="span" per="char" preset="fade-in-blur">{title}</TextEffect> : title}</h2>
+    {animationActive ? <><span className="sr-only">{lines}</span><div aria-hidden="true"><TextEffect delay={.45} per="line" preset="fade-in-blur">{lines}</TextEffect></div></>
+      : <p className={styles.storyLines}>{lines}</p>}
+  </section>;
 }
 
 export const showcases: Partial<Record<string, ComponentType<Props>>> = {
@@ -121,7 +124,7 @@ export const showcases: Partial<Record<string, ComponentType<Props>>> = {
   "shadcn-ui/input": () => <label className={styles.controls}>项目名称<Input className={styles.input} placeholder="输入项目名称" /></label>,
   "magic-ui/magic-card": MagicExample, "magic-ui/animated-gradient-text": GradientExample, "magic-ui/border-beam": BeamExample,
   "motion-primitives/magnetic": MagneticExample, "motion-primitives/spotlight": SpotlightExample, "motion-primitives/animated-group": GroupExample, "motion-primitives/text-effect": TextExample,
-  "cult-ui/gradient-heading": () => <GradientHeading>色彩层级</GradientHeading>,
+  "cult-ui/gradient-heading": () => <header className={styles.motionStory}><span className={styles.inlineStatus}>样式指南</span><GradientHeading>色彩层级</GradientHeading><p>标题强调重点，正文保持稳定对比。</p></header>,
   "cult-ui/shift-card": ShiftExample,
   "cult-ui/texture-card": () => <TextureCard className={styles.texture}><h2>纹理卡片</h2><p>浅层边框与背景纹理</p></TextureCard>,
   "ui-lab/drawer": DrawerExample,

@@ -6,7 +6,7 @@ const policies: Partial<Record<string, MotionPolicy>> = {
   "motion-primitives/magnetic": "HOVER", "magic-ui/magic-card": "HOVER", "motion-primitives/spotlight": "HOVER", "cult-ui/shift-card": "HOVER",
   "motion-primitives/animated-group": "ONCE", "motion-primitives/text-effect": "ONCE", "magic-ui/number-ticker": "ONCE",
   "base-ui/button": "INTERACTIVE", "base-ui/dialog": "INTERACTIVE", "base-ui/tooltip": "INTERACTIVE",
-  "base-ui/accordion": "INTERACTIVE", "base-ui/checkbox": "INTERACTIVE", "base-ui/collapsible": "INTERACTIVE",
+  "base-ui/accordion": "INTERACTIVE", "base-ui/checkbox": "INTERACTIVE", "base-ui/checkbox-group": "INTERACTIVE", "base-ui/collapsible": "INTERACTIVE",
   "base-ui/popover": "INTERACTIVE", "base-ui/progress": "INTERACTIVE", "base-ui/slider": "INTERACTIVE",
   "base-ui/switch": "INTERACTIVE", "base-ui/tabs": "INTERACTIVE", "base-ui/toggle": "INTERACTIVE",
   "radix-ui/dialog": "INTERACTIVE", "radix-ui/tabs": "INTERACTIVE", "radix-ui/tooltip": "INTERACTIVE",
@@ -28,8 +28,8 @@ export const onceIntervals: Record<string, number> = {
 };
 
 export const featuredMotion = [
-  "magic-ui/magic-card", "magic-ui/border-beam", "motion-primitives/spotlight",
-  "cult-ui/shift-card", "magic-ui/animated-gradient-text", "motion-primitives/text-effect",
+  "magic-ui/border-beam", "magic-ui/magic-card", "magic-ui/animated-gradient-text",
+  "motion-primitives/spotlight", "cult-ui/shift-card", "motion-primitives/text-effect",
 ] as const;
 
 export const maxAutomaticPreviews = 4;

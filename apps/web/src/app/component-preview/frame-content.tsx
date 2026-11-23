@@ -23,6 +23,7 @@ class PreviewBoundary extends Component<{ componentId: string; children: ReactNo
 
 export function PreviewFrameContent({ componentId, theme, inline }: { componentId: string; theme: "light" | "dark"; inline: boolean }) {
   const policy = motionPolicy(componentId);
+  const [ready, setReady] = useState(false);
   const [visible, setVisible] = useState(!inline);
   const [hidden, setHidden] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -36,6 +37,7 @@ export function PreviewFrameContent({ componentId, theme, inline }: { componentI
     const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
     const sync = () => { setPointerMotion(input.matches); setMotionEnabled(motion.matches); };
     sync();
+    setReady(true);
     input.addEventListener("change", sync);
     motion.addEventListener("change", sync);
     function visibility(event: MessageEvent) {
@@ -75,7 +77,7 @@ export function PreviewFrameContent({ componentId, theme, inline }: { componentI
   }, [componentId, policy, running, replay]);
 
   const Showcase = showcases[componentId];
-  return <main className={styles.stage} data-motion-policy={policy} data-motion-running={running}>
+  return <main className={styles.stage} data-preview-ready={ready} data-motion-policy={policy} data-motion-running={running}>
     {Showcase && <PreviewBoundary componentId={componentId}>
       <Showcase key={replay} pointerMotion={pointerMotion} motionEnabled={motionEnabled}
         animationActive={running} inline={inline} />

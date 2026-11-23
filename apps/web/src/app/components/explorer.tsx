@@ -114,7 +114,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
         <h2 id="featured-motion" className="mb-3 text-lg font-semibold">动效精选</h2>
         <ul className={`grid gap-3 ${galleryColumns}`}>
           {gallery.featured.map((entry) => <li key={entry.id} className="min-w-0 overflow-hidden rounded-xl border border-border bg-card">
-            <InlinePreview name={entry.name} definition={entry.preview} />
+            <InlinePreview name={entry.name} definition={entry.preview} featured />
             <div className="flex flex-wrap items-center gap-2 p-3">
               <Link className="mr-auto text-sm font-semibold underline-offset-4 hover:underline" prefetch={false} href={componentPath(entry.id)}>{entry.name}</Link>
               <span className="text-xs text-muted-foreground">{motionLabels[motionPolicy(entry.id)]}</span>
