@@ -42,7 +42,7 @@ test.skipIf(process.env.UI_LAB_LIVE_CODEX !== "1")("Codex discovers and calls re
     } } });
     const status = await initial.audit();
     const started = status.find(({ event }) => event === "initialized");
-    expect(started?.tools).toHaveLength(7);
+    expect(started?.tools).toHaveLength(9);
     expect(status.some(({ name, success }) => name === "get_design_recipe" && success === true)).toBe(true);
     if (typeof started?.pid !== "number") throw new Error("Missing MCP process ID.");
     const completed = status.filter(({ event, success }) => event === "tool_call" && success === true);

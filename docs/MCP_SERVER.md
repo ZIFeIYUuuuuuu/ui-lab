@@ -43,6 +43,8 @@ UI_LAB_LIVE_DESIGN=1 UI_LAB_LIVE_CODEX=1 pnpm test:e2e --workers=1
 | `get_component_source` | 用 ID 和可选精确文件路径读取审核、固定且可分发的源码及原许可声明。依赖展开提供元数据。受限条目返回限制原因和官方文档。 |
 | `search_design_knowledge` | 用问题、类型、来源或证据等级查知识快照。网页引用保留作者和章节定位，书籍引用保留章节、两套页码和证据 ID。 |
 | `get_design_recipe` | 用精确 ID 查询已索引配方，可按目标组件或 Registry ID 过滤。展开关联原则、模式、交互、实现技术、质量规则和复核状态。 |
+| `search_interaction_recipes` | 按场景或组件类型查询交互配方。 |
+| `get_interaction_recipe` | 读取状态机、React 实现、输入方式、浏览器证据和质量评价。 |
 | `check_component_compatibility` | 对已授权扫描或调用者声明的画像做 P2-3 检查。分清声明依赖、静态引用和未知的安装版本。返回改造条件及集成方式。 |
 | `analyze_design_options` | 对授权作用域内选定组件调用 P2-3 的方向融合。返回 Card 的可用方向、淘汰原因和缺口。Button、Dialog、Drawer 由 Codex 调用原始知识和 Registry 工具完成综合。 |
 

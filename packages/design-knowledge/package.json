@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": { ".": "./src/index.ts", "./map": "./src/map.ts" },
+  "exports": { ".": "./src/index.ts", "./map": "./src/map.ts", "./recipes": "./src/recipes/engine.ts" },
   "scripts": {
     "typecheck": "tsc --noEmit",
     "ingest": "node src/ingestion/cli.ts",

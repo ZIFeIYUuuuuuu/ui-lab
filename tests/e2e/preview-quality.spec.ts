@@ -125,7 +125,10 @@ test("Popover collision and Tooltip keyboard sequence use the actual floating pr
   await page.mouse.move(0, 0);
   await sync.press("Tab");
   await expect(page.getByRole("button", { name: "导出" })).toBeFocused();
-  await expect(page.getByRole("tooltip")).toHaveText("下载当前版本快照");
+  const download = page.getByRole("tooltip", { name: "下载当前版本快照" });
+  await expect(download).toBeVisible();
+  await expect(download).toHaveAttribute("data-open", "");
+  await expect(page.getByRole("tooltip", { name: "已同步到当前工作区" })).toBeHidden();
 });
 
 test("Progress stages and Slider drag, numeric range and arrows are live", async ({ page }) => {

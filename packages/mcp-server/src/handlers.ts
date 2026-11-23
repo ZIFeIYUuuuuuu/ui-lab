@@ -1,6 +1,7 @@
 import { getComponent, getLibrary, readComponentSource, type Component, type LicenseId } from "@ui-lab/component-registry";
 import type { ScanResult } from "@ui-lab/contracts";
-import { loadDesignKnowledge, type Knowledge } from "@ui-lab/design-knowledge";
+import { loadDesignKnowledge, mapClaim, mapTopic, type Knowledge } from "@ui-lab/design-knowledge";
+import { loadInteractionRecipes } from "@ui-lab/design-knowledge/recipes";
 import { analyzeDirections, loadKnowledgeSearch, projectContext, type ProjectContext } from "@ui-lab/knowledge-search";
 import { ToolError, type ToolHandlers, type ToolInputs } from "./contracts.ts";
 
@@ -36,14 +37,19 @@ function knowledgeDetails(item: Knowledge) {
     tradeOffs: item.analysis?.tradeOffs ?? null,
     applicability: item.analysis?.applicability ?? ("applicableScenarios" in item ? item.applicableScenarios : null),
     confidence: item.kind === "recipe" ? item.confidence : null,
+    sourceClaim: item.evidenceLevel === "ORIGINAL_PRACTICE" ? mapClaim(item) : null,
+    topic: mapTopic(item),
+    ...(item.mapGuidance ? { designGuidance: { evidenceLevel: "PRINCIPLE_DERIVED", ...item.mapGuidance } } : {}),
   };
 }
 
 export function createHandlers(report?: ScanResult, selectedId?: string) {
   let search: ReturnType<typeof loadKnowledgeSearch> | undefined;
   let knowledge: ReturnType<typeof loadDesignKnowledge> | undefined;
+  let interactionRecipes: ReturnType<typeof loadInteractionRecipes> | undefined;
   const index = () => search ??= loadKnowledgeSearch();
   const design = () => knowledge ??= loadDesignKnowledge();
+  const interactions = () => interactionRecipes ??= design().then(loadInteractionRecipes);
 
   function authorized(projectId: string) {
     if (!report || report.projectId !== projectId) throw new ToolError("FORBIDDEN", "No authorized project scan for this ID.");
@@ -97,7 +103,7 @@ export function createHandlers(report?: ScanResult, selectedId?: string) {
         ...(includeDependencies ? { dependencies: component.dependencies, dependencySourcePolicy: "Registry dependency metadata only." } : {}) };
     },
     async search_design_knowledge(input) {
-      const engine = await index();
+      const [engine, linked] = await Promise.all([index(), interactions()]);
       const sources = new Map((await design()).sources().map((source) => [source.sourceId, source]));
       const books = new Map((await design()).books().map((book) => [book.sourceId, book]));
       const { hits, semantic } = await engine.searchHybrid({
@@ -127,7 +133,7 @@ export function createHandlers(report?: ScanResult, selectedId?: string) {
         });
         return { knowledgeId: record.id, title: record.name, description: record.summary, knowledgeType: record.kind,
           sourceIds: record.sourceIds, locations, sourceReferences: record.provenance, evidenceLevel: record.evidenceLevel,
-          reviewStatus: record.reviewStatus, ...details, relevanceScore: score, reasons };
+          reviewStatus: record.reviewStatus, interactionRecipeIds: linked.forKnowledge(record.id), ...details, relevanceScore: score, reasons };
       }) };
     },
     async get_design_recipe({ recipeId, componentType, registryComponentId }) {
@@ -146,6 +152,16 @@ export function createHandlers(report?: ScanResult, selectedId?: string) {
         relations: engine.relations(recipeId).filter(({ from, to, kind }) =>
           kind === "component-type" || (usable.has(from) && (usable.has(to) || !!getComponent(to)))),
         reviewStatus: recipe.verificationStatus };
+    },
+    async search_interaction_recipes(input) {
+      const engine = await interactions();
+      return { results: engine.search(input).map(({ id, name, goal, componentType, status, sourceReferences, implementation, qualityEvaluation }) =>
+        ({ recipeId: id, name, goal, componentType, status, sourceReferences, implementation, qualityEvaluation })) };
+    },
+    async get_interaction_recipe({ recipeId }) {
+      const recipe = (await interactions()).get(recipeId);
+      if (!recipe) throw new ToolError("NOT_FOUND", "Interaction recipe not found with usable source evidence.");
+      return recipe;
     },
     async check_component_compatibility(input) {
       const component = componentById(input.componentId);

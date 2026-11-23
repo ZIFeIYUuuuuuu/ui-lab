@@ -45,7 +45,7 @@ export async function connectDesignCodex(scope: DesignMcpScope, signal: AbortSig
     const server = data.find(({ name }) => name === serverName);
     const names = Object.keys(server?.tools ?? {});
     if (!server || server.toolsError || names.length !== toolNames.length || toolNames.some((name) => !names.includes(name))) {
-      throw new Error("Codex did not discover all seven UI Lab tools.");
+      throw new Error(`Codex did not discover all ${toolNames.length} UI Lab tools.`);
     }
     return {
       ...launched, close, threadId, platform: initialization.platformOs, version, names,

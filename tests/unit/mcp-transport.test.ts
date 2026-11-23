@@ -5,7 +5,7 @@ import { expect, test } from "vitest";
 import { createServer, toolNames } from "../../packages/mcp-server/src/server.ts";
 import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js";
 
-test("standalone stdio discovers seven read-only tools and validates inputs", async () => {
+test("standalone stdio discovers UI Lab read-only tools and validates inputs", async () => {
   const transport = new StdioClientTransport({
     command: process.execPath,
     args: [fileURLToPath(new URL("../../packages/mcp-server/src/stdio.ts", import.meta.url))],
@@ -22,6 +22,12 @@ test("standalone stdio discovers seven read-only tools and validates inputs", as
       annotations?.readOnlyHint && inputSchema.type === "object" && outputSchema?.type === "object")).toBe(true);
     const invalid = await client.callTool({ name: "get_component", arguments: { componentId: "", token: "secret-test-value" } });
     expect(invalid).toMatchObject({ isError: true, structuredContent: { error: { code: "INVALID_ARGUMENTS" } } });
+    const recipe = await client.callTool({ name: "get_interaction_recipe",
+      arguments: { recipeId: "interaction-recipe/pointer-spotlight" } });
+    expect(recipe.structuredContent).toMatchObject({ ok: true, data: {
+      status: "BROWSER_VERIFIED", implementation: { componentId: "magic-ui/magic-card" },
+    } });
+
   } finally {
     await client.close();
   }

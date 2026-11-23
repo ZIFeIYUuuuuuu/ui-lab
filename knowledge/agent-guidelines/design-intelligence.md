@@ -18,3 +18,5 @@
 - 减少按钮视觉竞争时，额外搜索精确术语 HoverFill，来源 wxad，knowledgeKinds 包含 interaction。只有按钮确属同一交互组且用户在相邻控制项之间连续移动时才考虑共享背景。
 - 用户问是否值得给静态指标加动画时，先核对是否存在明确的状态变化、过渡或需要标示的数据更新。业务收益没有证据时，结论和首选方案都应保持静态。仅将可选动画写成有明确前提的待验证条件。motionRecommendation 填写首选方案的判断，static 表示保持静态，conditional 表示建议先验证明确的业务前提，motion 表示已有直接证据支持具体动效。
 - analyze_design_options 的 componentName 使用 source.name，componentSource 使用 source.relativePath，不附行号。componentUsage 和 currentDesign 是普通短文本。projectConstraints 是字符串数组，例如 ["no-motion"]。项目标识使用输入中的 projectId。
+
+有连续输入、动效或状态迁移时，使用 `search_interaction_recipes` 按用户操作查配方，再用 `get_interaction_recipe` 获取状态机、适用边界、React 参考及浏览器验收。引用该工具返回的配方时使用其证据级别，并明确原项目还需验证的行为。

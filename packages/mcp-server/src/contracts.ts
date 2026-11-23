@@ -41,6 +41,14 @@ export const toolContracts = {
     description: "Get a design recipe, its related knowledge, evidence and review status.",
     schema: z.strictObject({ recipeId: label, componentType: label.optional(), registryComponentId: label.optional() }),
   },
+  search_interaction_recipes: {
+    description: "Find interaction recipes by goal or component type, with implementation and browser evidence.",
+    schema: z.strictObject({ query: prose.optional(), componentType: label.optional(), limit }),
+  },
+  get_interaction_recipe: {
+    description: "Get the state machine, motion, input paths and evidence for an interaction recipe.",
+    schema: z.strictObject({ recipeId: label }),
+  },
   check_component_compatibility: {
     description: "Assess a Registry component against the authorized scan or a caller-declared manifest.",
     schema: z.union([
