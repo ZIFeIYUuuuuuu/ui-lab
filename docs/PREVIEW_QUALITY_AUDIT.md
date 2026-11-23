@@ -233,3 +233,30 @@ Chromium 的剧本覆盖本次重点组件与既有指针追踪、故障恢复�
 可见性测试在 Chromium 中注入 `document.hidden` 变化并触发真实应用监听，验证暂停与恢复。自动化 Chrome 在前后台标签切换探针中仍报告 `visible`，真实浏览器标签切换留作人工验收。
 
 最终类型检查与生产构建通过。Vitest 通过 103 项，有 12 项按环境跳过。完整 Chromium 回归通过 33 项，跳过 1 项需要登录的 Codex 用例；加入可见性事件断言后，该 Chromium 用例单独复验通过。
+
+## P2-5.2.5 当前预览
+
+上文各快照数据记录对应历史提交。当前数量以 [组件审计 JSON](http://127.0.0.1:3000/api/component-curation) 的 `summary` 为准。精选必须达到 Level 2 或 3，并通过来源与许可门槛。Level 2/3 证据由成功的 Chromium 测试报告生成，预览卡详情列出实际可复验的行为。
+
+| 新预览 | 实现及已观察差异 |
+| --- | --- |
+| Magic UI Dock | 固定版本 MIT 源码适配，保留距离驱动、弹簧和归位。加入原创工具状态与触屏静态选择。 [官方 Demo](https://magicui.design/docs/components/dock) |
+| Motion Primitives Morphing Dialog | Chromium 观察缩略卡片进入详情与遮罩，Escape 后退出。站内用原生 dialog 和几何动画，原创潮汐场景、缓动与焦点归还。 [官方 Demo](https://motion-primitives.com/docs/morphing-dialog) |
+| React Bits Blur Text | Chromium 重播采样到首词先从模糊中出现。站内为自主中文排版、CSS 动画和无动效读序。 [官方 Demo](https://reactbits.dev/text-animations/blur-text) |
+| React Bits Threads | Chromium Canvas 两帧有像素差，同一期间的指针影响无法从时间变化中单独量化。站内用原创 SVG 等高线与独立纵向指针偏移，支持暂停。 [官方 Demo](https://reactbits.dev/backgrounds/threads) |
+| Aceternity 3D Card Effect | Chromium 观测到指针触发旋转矩阵、离开后变回初始方向。站内为原创轨道卡片、键盘图层提示与触屏按钮，角度及速度为 UI Lab 设计。 [官方 Demo](https://ui.aceternity.com/components/3d-card-effect) |
+| Aceternity Spotlight | Chromium 采样到入场光束透明度从 0 到接近 1，伴随位移。站内以 CSS 暖光渲染原创场景，附重播与静态终态。 [官方 Demo](https://ui.aceternity.com/components/spotlight) |
+
+公开参考通过本机 `~/.codex/skills/frontend-recreation/SKILL.md` 记录触发、可见变化、实现选择及限制。受限源码、品牌图与付费素材均未进入独立实现。性能用例在 375 px Chromium 下逐个检查第三方请求、运行错误、宽度和动画帧采样。真机和跨浏览器表现仍待复核。
+
+```sh
+pnpm typecheck
+pnpm test
+pnpm build
+pnpm exec playwright test --workers=2 --reporter=json > /tmp/ui-lab-chromium.json
+node scripts/record-preview-evidence.mjs /tmp/ui-lab-chromium.json
+```
+
+更新报告后重新构建，用 `/api/component-curation` 对照新质量分布。Chromium 像素、位移、开合和焦点断言与目录覆盖检查分别运行。可登录本机 Codex 的项目端到端用例需要额外环境配置。
+
+本次 Chromium 全量回归通过 44 项，跳过 1 项需本机登录的测试。1440 × 960 展厅测试首个实时预览约 593 ms，滚动过程中 iframe 峰值 9 个，离开后降为 0。五个独立演示的 375 px 初始场景采样中，20 帧内最大帧间隔为 18–19 ms，外部资源请求及运行异常均为 0。该采样反映本机 Chromium 的一次运行。

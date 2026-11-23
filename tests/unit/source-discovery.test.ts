@@ -52,7 +52,13 @@ it("reconciles every registered ID against audited eligible directories without 
   for (const library of listLibraries()) {
     const audit = getSourceAudit(library.id, library.sourceCommit)!;
     const registered = entries.filter(({ libraryId }) => libraryId === library.id).map(({ id }) => id);
-    expect(registered.sort()).toEqual(audit.items.filter(({ status }) => status === "verified").map(({ slug }) => `${library.id}/${slug}`).sort());
+    const verified = audit.items.filter(({ status }) => status === "verified");
+    expect(registered.sort()).toEqual(verified.map(({ slug }) => `${library.id}/${slug}`).sort());
+    if (library.id === "react-bits") {
+      expect(verified.every(({ declaredDependencies }) =>
+        declaredDependencies?.evidenceUrl.includes(library.sourceCommit))).toBe(true);
+      expect(verified.find(({ slug }) => slug === "blur-text")?.declaredDependencies?.npm).toEqual(["motion@^12.23.12"]);
+    }
   }
   expect(libraryCatalog().every(({ coverage }) => coverage.officialRatio === 1)).toBe(true);
   const relationship = componentRelationships("shadcn-ui/dialog")!;
@@ -63,7 +69,7 @@ it("reconciles every registered ID against audited eligible directories without 
 
 it("keeps source licence classes, read permission and legitimate independent previews distinct", async () => {
   const request = vi.fn<typeof fetch>();
-  for (const id of ["react-bits/click-spark", "animate-ui/accordion"]) {
+  for (const id of ["react-bits/click-spark", "react-bits/blur-text", "react-bits/threads", "animate-ui/accordion"]) {
     expect(getComponentLicenseReview(id)).toMatchObject({
       licenseClass: "B", commercialUse: "conditional", redistribution: false,
       publicRepositoryAllowed: false, internalPreviewAllowed: false, sourceFile: null,

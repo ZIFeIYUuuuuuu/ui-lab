@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("searches, previews, compares and deep-links real Registry components", async ({ page }) => {
-  await page.goto("/components");
+  await page.goto("/components?scope=index");
   const search = page.getByRole("searchbox", { name: "搜索组件" });
   await expect(page.getByText("共 670 个组件", { exact: true })).toBeVisible();
   await search.fill("Card");

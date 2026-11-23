@@ -23,13 +23,14 @@ test("serves all Registry results and progressively renders responsive gallery c
   const { total, hits } = await (await request.get("/api/component-explorer")).json() as Result;
   expect(total).toBe(670);
   expect(hits).toHaveLength(total);
-  await page.goto("/components");
+  await page.goto("/components?scope=index");
   const tiles = page.locator("[data-component-id]");
   await expect(tiles).toHaveCount(64);
   await page.getByRole("button", { name: "加载更多组件" }).click();
   await expect(tiles).toHaveCount(128);
   await page.goto("/components?motion=ONCE");
-  await expect(page.getByText("共 4 个组件")).toBeVisible();
+  const once = await (await request.get("/api/component-explorer?motion=ONCE")).json() as Result;
+  await expect(page.getByText(`共 ${once.total} 个组件`)).toBeVisible();
   await expect(page.locator('[data-component-id="magic-ui/blur-fade"]')).toBeVisible();
   await page.goto("/components?type=dialog");
   await expect(page.locator('[data-component-id="base-ui/dialog"]')).toBeVisible();

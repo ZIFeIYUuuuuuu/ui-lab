@@ -95,8 +95,9 @@ for (const spec of report.suites.flatMap((suite) => suite.specs ?? [])) {
 
 if (!Object.keys(results).length) throw new Error("No passing interaction cases found");
 const viewportRun = [...runs.entries()].find(([name]) => /^audits .* declared states/u.test(name));
+const publicViewportRun = runs.get("independent demos load no third-party resources and stay responsive in narrow Chromium");
 const ordered = Object.fromEntries(Object.entries(results).sort(([a], [b]) => a.localeCompare(b)).map(([id, result]) =>
-  [id, { ...result, narrowViewport: viewportRun?.[1] ?? null }]));
+  [id, { ...result, narrowViewport: (id.startsWith("aceternity-ui/") ? publicViewportRun : viewportRun?.[1]) ?? null }]));
 writeFileSync("apps/web/src/app/component-preview/quality-evidence.json", JSON.stringify({
   browser: "Chromium", checkedAt: report.stats.startTime, results: ordered,
 }, null, 2) + "\n");

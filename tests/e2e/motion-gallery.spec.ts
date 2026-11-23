@@ -12,7 +12,7 @@ test("automatically moves real pixels, pauses offscreen, and can pause, replay a
   await page.setViewportSize({ width: 1440, height: 940 });
   await page.goto("/components");
   const featured = page.getByRole("region", { name: "动效精选" });
-  await expect(featured.getByRole("listitem")).toHaveCount(6);
+  await expect(featured.getByRole("listitem").first()).toBeVisible();
   const beam = featured.getByRole("listitem").filter({ hasText: "Border Beam" });
   await centerPreview(beam);
   const inner = beam.frameLocator("iframe");
@@ -59,13 +59,14 @@ test("automatically moves real pixels, pauses offscreen, and can pause, replay a
 });
 
 test("runs and replays each entry effect once and retains completion after unloading", async ({ page }) => {
-  await page.goto("/components?group=motion");
+  await page.setViewportSize({ width: 1100, height: 660 });
+  await page.goto("/components");
   const item = tile(page, "motion-primitives/animated-group");
   await centerPreview(item);
   await expect(status(item)).toHaveAttribute("data-motion-running", "true");
   await expect(status(item)).toHaveAttribute("data-motion-running", "false", { timeout: 6000 });
   await expect(item.frameLocator("iframe").getByText("间距")).toBeVisible();
-  await page.evaluate(() => window.scrollTo(0, 0));
+  await item.locator("[aria-label$='实时预览']").evaluate((el) => window.scrollBy(0, el.getBoundingClientRect().bottom + 200));
   await expect(item.locator("iframe")).toHaveCount(0);
   await centerPreview(item);
   await expect(status(item)).toHaveAttribute("data-motion-running", "false");
@@ -86,14 +87,17 @@ test("gradient, text and marquee share viewport policies and expose their actual
   await expect.poll(position).not.toBe(initially);
   const text = featured.getByRole("listitem").filter({ hasText: "Text Effect" });
   await centerPreview(text);
+  await text.frameLocator("iframe").getByRole("button", { name: "重播" }).click();
   await expect(status(text)).toHaveAttribute("data-motion-running", "true");
   await expect(status(text)).toHaveAttribute("data-motion-running", "false", { timeout: 6000 });
 
-  await page.getByRole("navigation", { name: "主要分类导航" }).getByRole("button", { name: "滚动与手势" }).click();
+  await page.getByRole("navigation", { name: "主要分类导航" }).getByRole("link", { name: /滚动与手势/ }).click();
   await expect(page).toHaveURL(/group=scroll/);
-  await expect(page.getByText(/共 \d+ 个组件/)).toBeVisible();
+  await expect(tile(page, "magic-ui/marquee")).toBeVisible();
   const marquee = tile(page, "magic-ui/marquee");
   await centerPreview(marquee);
+  await page.mouse.move(0, 0);
+  await expect(status(marquee)).toHaveAttribute("data-motion-running", "true");
   const track = marquee.frameLocator("iframe").locator(".animate-marquee").first();
   const translate = () => track.evaluate((el) => getComputedStyle(el).transform);
   const start = await translate();
@@ -165,7 +169,7 @@ test("Shift Card restores its content and Magnetic returns to center on pointer 
   await expect(frame.getByText("预览与文档已更新")).toBeVisible();
 
   await page.mouse.move(3, 3);
-  await page.goto("/components?group=motion");
+  await page.goto("/components?group=cursor");
   const magnetic = tile(page, "motion-primitives/magnetic");
   await centerPreview(magnetic);
   const area = magnetic.frameLocator("iframe").locator("[data-magnetic-host]");

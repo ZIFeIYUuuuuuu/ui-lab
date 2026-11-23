@@ -1,6 +1,6 @@
 {
   "browser": "Chromium",
-  "checkedAt": "2026-11-23T08:51:11.341Z",
+  "checkedAt": "2026-11-23T08:57:28.263Z",
   "results": {
     "aceternity-ui/3d-card-effect": {
       "level": 3,
@@ -11,7 +11,7 @@
       "tests": [
         "tests/e2e/curated-motion.spec.ts · 3D Card tilts with desktop input and exposes a tactile static toggle"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
     "aceternity-ui/spotlight": {
       "level": 3,
@@ -22,7 +22,7 @@
       "tests": [
         "tests/e2e/curated-motion.spec.ts · Blur Text and Spotlight move from distinct entry frames to a static accessible state"
       ],
-      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
     "animate-ui/accordion": {
       "level": 2,
