@@ -23,6 +23,7 @@ class PreviewBoundary extends Component<{ componentId: string; children: ReactNo
 
 export function PreviewFrameContent({ componentId, theme, inline }: { componentId: string; theme: "light" | "dark"; inline: boolean }) {
   const policy = motionPolicy(componentId);
+  const Showcase = showcases[componentId];
   const [ready, setReady] = useState(false);
   const [visible, setVisible] = useState(!inline);
   const [hidden, setHidden] = useState(false);
@@ -33,6 +34,10 @@ export function PreviewFrameContent({ componentId, theme, inline }: { componentI
   const [motionEnabled, setMotionEnabled] = useState(false);
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
+    if (!Showcase) {
+      window.parent.postMessage({ type: "ui-lab-preview-error", componentId }, "*");
+      return;
+    }
     const input = window.matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
     const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
     const sync = () => { setPointerMotion(input.matches); setMotionEnabled(motion.matches); };
@@ -64,7 +69,7 @@ export function PreviewFrameContent({ componentId, theme, inline }: { componentI
       window.removeEventListener("message", visibility);
       document.removeEventListener("visibilitychange", documentVisibility);
     };
-  }, [componentId, theme, inline]);
+  }, [componentId, theme, inline, Showcase]);
 
   const running = motionEnabled && visible && !hidden && !paused && (policy === "AUTO" || (policy === "ONCE" && !onceDone));
   useEffect(() => {
@@ -76,8 +81,8 @@ export function PreviewFrameContent({ componentId, theme, inline }: { componentI
     return () => window.clearTimeout(timer);
   }, [componentId, policy, running, replay]);
 
-  const Showcase = showcases[componentId];
   return <main className={styles.stage} data-preview-ready={ready} data-motion-policy={policy} data-motion-running={running}>
+    {!Showcase && <p role="alert">此组件的预览实现未注册。</p>}
     {Showcase && <PreviewBoundary componentId={componentId}>
       <Showcase key={replay} pointerMotion={pointerMotion} motionEnabled={motionEnabled}
         animationActive={running} inline={inline} />

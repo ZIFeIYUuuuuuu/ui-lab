@@ -75,7 +75,7 @@ export function gallerySummary(entries: Entry[], registryTotal: number): Gallery
     total: registryTotal, available: entries.filter(({ preview }) => preview.qualityLevel > 0).length,
     featured: featured.length, sources: libraries.size,
     motion: featured.filter(({ id }) => ["AUTO", "ONCE", "HOVER"].includes(motionPolicy(id))).length,
-    interactions: featured.filter(({ id, curation }) => motionPolicy(id) === "INTERACTIVE" || (curation.interactionInnovation ?? 0) >= 20).length,
+    interactions: featured.filter(({ id }) => ["HOVER", "INTERACTIVE"].includes(motionPolicy(id))).length,
   };
 }
 

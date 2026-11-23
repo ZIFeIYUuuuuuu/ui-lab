@@ -1,6 +1,6 @@
 {
   "browser": "Chromium",
-  "checkedAt": "2026-11-23T09:35:32.138Z",
+  "checkedAt": "2026-11-23T09:41:14.745Z",
   "results": {
     "aceternity-ui/3d-card-effect": {
       "level": 3,
@@ -21,6 +21,17 @@
       "accessibility": true,
       "tests": [
         "tests/e2e/curated-motion.spec.ts · Blur Text and Spotlight move from distinct entry frames to a static accessible state"
+      ],
+      "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
+    },
+    "animate-ui/accordion": {
+      "level": 2,
+      "behaviors": [
+        "键盘开合、焦点和减少动态效果"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
       ],
       "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
     },
@@ -151,6 +162,17 @@
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },
+    "magic-ui/animated-circular-progress-bar": {
+      "level": 2,
+      "behaviors": [
+        "键盘推进与进度反馈"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
     "magic-ui/animated-gradient-text": {
       "level": 3,
       "behaviors": [
@@ -181,6 +203,17 @@
       "accessibility": false,
       "tests": [
         "tests/e2e/preview-quality.spec.ts · Bitmap and computed frames confirm Beam and typography use visible motion"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/blur-fade": {
+      "level": 2,
+      "behaviors": [
+        "入场中的不透明度、终态与重播"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/source-coverage.spec.ts · new preview controls and motion are live and a recreated control never exposes upstream code"
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },

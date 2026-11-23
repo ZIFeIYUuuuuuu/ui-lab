@@ -81,7 +81,8 @@ export function InlinePreview({ name, definition, featured = false }: { name: st
 
   const form = ["accordion", "checkbox", "checkbox-group", "collapsible", "popover", "slider"].includes(definition.componentId.split("/")[1]);
   const tall = policy === "HOVER" || definition.componentId === "magic-ui/border-beam";
-  return <div ref={stage} className={`relative isolate min-w-0 overflow-hidden bg-muted/65 ${form ? "h-80" : tall ? "h-64" : "h-56"}`} aria-label={`${name} 实时预览`}>
+  const height = featured ? "h-[15.5rem] md:h-[17rem]" : form ? "h-80" : tall ? "h-64" : "h-56";
+  return <div ref={stage} className={`relative isolate min-w-0 overflow-hidden bg-muted/65 ${height}`} aria-label={`${name} 实时预览`}>
     {!available || failed || !near || !ready ? <div className="absolute inset-0 grid content-center justify-items-center gap-2 px-4 text-center text-sm text-muted-foreground">
       {!available ? <p>{definition.knownDifferences[0]}</p>
         : failed ? <><p role="alert">预览加载失败。{failure?.reason}</p>

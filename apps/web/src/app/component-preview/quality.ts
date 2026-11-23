@@ -40,18 +40,16 @@ type BrowserEvidence = {
 
 const chromium = manifest.browser === "Chromium";
 const evidence: Readonly<Record<string, BrowserEvidence>> = chromium ? manifest.results : {};
-const visualReviews: Readonly<Record<string, string>> = chromium && "visualReviews" in manifest
-  ? manifest.visualReviews as Readonly<Record<string, string>> : {};
+const visualReviews: Readonly<Record<string, string>> = chromium ? manifest.visualReviews : {};
 
 export function previewQuality(componentId: string, available: boolean): PreviewQuality {
   const result = evidence[componentId];
   const browserVisualEvidence = available ? visualReviews[componentId] ?? null : null;
-  if (!available || !result || !result.tests.length || !result.behaviors.length) {
-    return {
-      ...initialPreviewQuality(available), browserVisualEvidence,
-      responsiveStatus: browserVisualEvidence ? "verified" : "pending",
-      visualQuality: browserVisualEvidence ? "已验证窄屏可见布局" : available ? "基础场景" : "待接入",
-    };
+  if (!available || !result || ![2, 3].includes(result.level) || !result.tests.length || !result.behaviors.length) {
+    const initial = initialPreviewQuality(available);
+    return browserVisualEvidence
+      ? { ...initial, browserVisualEvidence, responsiveStatus: "verified", visualQuality: "已验证窄屏可见布局", lastQualityAudit: manifest.checkedAt }
+      : initial;
   }
   const hasMotionEvidence = result.level === 3;
   return {

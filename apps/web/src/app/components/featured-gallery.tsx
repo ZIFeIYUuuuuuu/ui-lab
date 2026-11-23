@@ -1,67 +1,68 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { Badge } from "@ui-lab/ui/badge";
 import { InlinePreview } from "../component-preview/inline-preview";
 import { sourceLabels } from "../component-preview/definitions";
 import { motionLabels, motionPolicy } from "../component-preview/motion-policy";
-import { showcaseCategories } from "./curation-types";
-import { componentPath, type Entry, type GallerySummary } from "./model";
+import { showcaseCategories, type ShowcaseCategory } from "./curation-types";
+import { componentPath, type Entry } from "./model";
 
-export function FeaturedGallery({ entries, active, summary }: { entries: Entry[]; active: string | null; summary: GallerySummary }) {
-  const visible = entries.filter(({ curation }) => !active || curation.category === active);
-  const order = Object.keys(showcaseCategories);
-  // Start with one example from each available category, then show related examples.
-  const byCategory = order.map((category) => visible.filter(({ curation }) => curation.category === category)
-    .sort((a, b) => a.name.localeCompare(b.name)));
-  const cards = [...byCategory.flatMap((group) => group.slice(0, 1)), ...byCategory.flatMap((group) => group.slice(1))];
+const categories = Object.entries(showcaseCategories) as [ShowcaseCategory, string][];
 
-  return <div data-component-gallery>
-    <header className="mb-6 grid gap-5 border-b border-border pb-6 lg:grid-cols-[1fr_auto] lg:items-end">
-      <div>
-        <p className="mb-2 text-sm font-medium text-muted-foreground">Interactive UI &amp; Motion Library</p>
-        <h1 className="text-4xl font-semibold tracking-tight md:text-5xl">高级交互展厅</h1>
-      </div>
-      <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-        <Link href="/components?scope=index" prefetch={false} className="inline-flex items-center gap-1 font-medium hover:underline">
+export function FeaturedGallery({ entries, active }: { entries: Entry[]; active: string | null }) {
+  const groups = categories.map(([category, label]) => ({
+    category, label, entries: entries.filter(({ curation }) => curation.category === category)
+      .sort((a, b) => a.name.localeCompare(b.name)),
+  }));
+  const current = groups.find(({ category }) => category === active);
+  // Show a running effect first, then give each populated category one lead slot.
+  const leads = ["background", "typography", "cards"] as const;
+  const leadGroups = [
+    ...leads.flatMap((category) => groups.filter((group) => group.category === category)),
+    ...groups.filter(({ category }) => !leads.some((lead) => lead === category)),
+  ];
+  const cards = active
+    ? current?.entries ?? []
+    : [...leadGroups.flatMap((group) => group.entries.slice(0, 1)), ...groups.flatMap((group) => group.entries.slice(1))];
+  const filters = [{ category: "", label: "全部精选", entries }, ...groups];
+
+  return <div data-component-gallery className="min-w-0">
+    <header className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-3 md:mb-6">
+      <h1 className="text-3xl font-semibold tracking-tight md:text-5xl">高级交互展厅</h1>
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+        <Link href="/components?scope=index" prefetch={false} className="inline-flex items-center gap-1 font-medium underline-offset-4 hover:underline">
           查看全部组件索引 <ArrowUpRight size={15} aria-hidden="true" />
         </Link>
-        <Link href="/libraries" className="text-muted-foreground hover:underline">浏览组件库</Link>
+        <Link href="/libraries" className="text-muted-foreground underline-offset-4 hover:underline">浏览组件库</Link>
       </div>
     </header>
-    <dl aria-label="展厅统计" className="mb-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-5">
-      {([
-        ["精选组件", summary.featured], ["站内预览", summary.available], ["精选动效", summary.motion],
-        ["精选高级交互", summary.interactions], ["来源仓库", summary.sources],
-      ] as const).map(([label, count]) => <div key={label} className="grid gap-1 bg-card px-4 py-3 lg:px-5">
-        <dt className="text-xs text-muted-foreground">{label}</dt><dd className="text-xl font-semibold tabular-nums">{count}</dd>
-      </div>)}
-    </dl>
-    <nav aria-label="主要分类导航" className="mb-5 flex flex-wrap gap-2">
-      {[["", "全部精选"], ...Object.entries(showcaseCategories)].map(([value, label]) => {
-        const selected = (active ?? "") === value;
-        const count = value ? entries.filter(({ curation }) => curation.category === value).length : entries.length;
-        return <Link key={value} href={value ? `/components?group=${value}` : "/components"} prefetch={false}
+    <nav aria-label="主要分类导航"
+      className="mb-4 flex min-w-0 gap-1.5 overflow-x-auto border-y border-border px-0.5 py-2 [scrollbar-width:thin] lg:flex-wrap">
+      {filters.map(({ category, label, entries: group }) => {
+        const selected = (active ?? "") === category;
+        return <Link key={category} href={category ? `/components?group=${category}` : "/components"} prefetch={false}
           aria-current={selected ? "page" : undefined}
-          className={`inline-flex min-h-9 items-center gap-2 rounded-lg border px-3 text-sm focus-visible:outline-ring ${selected ? "border-ring bg-muted font-medium" : "border-border text-muted-foreground hover:bg-muted"}`}>
-          {label} <span className="tabular-nums opacity-80">{count}</span>
+          className={`inline-flex min-h-10 shrink-0 items-center gap-2 rounded-lg px-3 text-sm whitespace-nowrap focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring ${selected ? "bg-primary font-semibold text-primary-foreground" : "text-muted-foreground hover:bg-muted hover:text-foreground"}`}>
+          {label} <span className="tabular-nums opacity-85">{group.length}</span>
         </Link>;
       })}
     </nav>
     <section aria-label="动效精选">
+      <h2 className={current ? "mb-3 text-sm font-semibold" : "sr-only"}>{current?.label ?? "全部精选"}</h2>
       {cards.length === 0 ? <p className="rounded-xl border border-border p-6 text-muted-foreground">此分类目前没有通过验收的站内预览。</p>
         : <ul className="grid grid-cols-1 gap-4 min-[780px]:grid-cols-2 min-[1320px]:grid-cols-3 min-[1780px]:grid-cols-4">
           {cards.map(({ id, name, library, preview, license, curation, category }) => <li key={id} data-component-id={id}
-            className="grid content-start overflow-hidden rounded-xl border border-border bg-card">
+            className="min-w-0 overflow-hidden rounded-xl border border-border bg-card">
             <InlinePreview name={name} definition={preview} featured />
-            <div className="grid gap-2 p-4">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="font-semibold"><Link href={componentPath(id) + (active ? `?return=group%3D${active}` : "")} prefetch={false}
-                  className="underline-offset-4 hover:underline">{name}</Link></h2>
-                <Badge variant="outline">Level {preview.qualityLevel}</Badge>
-              </div>
-              <p className="text-xs text-muted-foreground">{library} · {showcaseCategories[curation.category!]}{category === "decoration" && " · 装饰原语"} · {motionLabels[motionPolicy(id)]}</p>
-              <p className="text-sm">{curation.curationReason}</p>
-              <p className="text-xs text-muted-foreground">{sourceLabels[preview.sourceKind]} · {license}</p>
+            <div className="grid gap-1.5 border-t border-border px-3.5 py-2.5 md:px-4">
+              <h3 className="text-base font-semibold"><Link href={componentPath(id) + (active ? `?return=${encodeURIComponent(`group=${active}`)}` : "")}
+                prefetch={false} className="group flex min-h-8 items-center justify-between gap-3 rounded-sm underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-ring">
+                {name}<ArrowUpRight size={17} aria-hidden="true" className="shrink-0 text-muted-foreground group-hover:text-foreground" />
+              </Link></h3>
+              <p className="text-sm leading-snug text-card-foreground">{curation.curationReason}</p>
+              <p className="text-xs leading-normal text-muted-foreground">
+                {library} · {motionLabels[motionPolicy(id)]}{category === "decoration" && " · 装饰原语"} · Level {preview.qualityLevel}
+              </p>
+              <p className="text-xs leading-normal text-muted-foreground">{sourceLabels[preview.sourceKind]} · {license}</p>
             </div>
           </li>)}
         </ul>}

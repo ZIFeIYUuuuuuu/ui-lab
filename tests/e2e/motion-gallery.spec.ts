@@ -76,16 +76,16 @@ test("runs and replays each entry effect once and retains completion after unloa
 });
 
 test("gradient, text and marquee share viewport policies and expose their actual motion", async ({ page }) => {
-  await page.goto("/components");
-  const featured = page.getByRole("region", { name: "动效精选" });
-  const gradient = featured.getByRole("listitem").filter({ hasText: "Animated Gradient Text" });
+  await page.goto("/components?scope=index&library=magic-ui&quality=3");
+  const gradient = tile(page, "magic-ui/animated-gradient-text");
   await centerPreview(gradient);
   const fill = gradient.frameLocator("iframe").locator(".animate-gradient");
   await expect(status(gradient)).toHaveAttribute("data-motion-running", "true");
   const position = () => fill.evaluate((el) => getComputedStyle(el).backgroundPositionX);
   const initially = await position();
   await expect.poll(position).not.toBe(initially);
-  const text = featured.getByRole("listitem").filter({ hasText: "Text Effect" });
+  await page.goto("/components");
+  const text = tile(page, "motion-primitives/text-effect");
   await centerPreview(text);
   await text.frameLocator("iframe").getByRole("button", { name: "重播" }).click();
   await expect(status(text)).toHaveAttribute("data-motion-running", "true");

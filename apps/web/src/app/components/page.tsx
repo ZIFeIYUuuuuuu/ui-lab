@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageHeading } from "@/components/workspace/page-content";
 import { Explorer } from "./explorer";
 import { FeaturedGallery } from "./featured-gallery";
-import { curatedEntries, exploreFacets, gallerySummary, publicReferenceEntries, searchExplorer } from "./catalog";
+import { curatedEntries, exploreFacets, publicReferenceEntries, searchExplorer } from "./catalog";
 import { readQuery } from "./model";
 
 export const metadata = { title: "组件探索器", description: "体验高级交互组件、视觉效果和前端动效。" };
@@ -21,8 +21,7 @@ export default async function ComponentsPage({ searchParams }: { searchParams: P
       <Explorer key={params.toString()} initial={initial} initialResult={initialResult} options={exploreFacets()} />
     </>;
   }
-  const registry = curatedEntries();
-  const entries = [...registry, ...publicReferenceEntries()];
+  const entries = [...curatedEntries(), ...publicReferenceEntries()];
   return <FeaturedGallery entries={entries.filter(({ curation }) => curation.curationStatus === "FEATURED_SHOWCASE")}
-    active={params.get("group")} summary={gallerySummary(entries, registry.length)} />;
+    active={params.get("group")} />;
 }

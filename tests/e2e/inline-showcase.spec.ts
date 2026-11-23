@@ -117,3 +117,59 @@ test("Magic Card and Spotlight use live pointer coordinates in the grid", async 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect(light).toHaveCount(0);
 });
+
+test("showcase routing, every detail link and mobile preview layout match the audit", async ({ page, request }, info) => {
+  test.setTimeout(60_000);
+  const { entries } = await (await request.get("/api/component-curation")).json();
+  const featured: { id: string; name: string; curation: { category: string } }[] = entries.filter(
+    (entry: { curation: { curationStatus: string } }) => entry.curation.curationStatus === "FEATURED_SHOWCASE",
+  );
+  await page.goto("/components?group=forms");
+  await expect(page.locator("[data-component-gallery]")).toBeVisible();
+  await expect(page.locator("[data-component-id]")).toHaveCount(0);
+  await page.goto("/components?scope=index&group=forms");
+  await expect(page.getByRole("heading", { name: "全部组件索引" })).toBeVisible();
+  await expect(page.locator('[data-component-id="base-ui/checkbox"]')).toBeVisible();
+  await page.goto("/components?group=background");
+  const nav = page.getByRole("navigation", { name: "主要分类导航" });
+  await expect(nav.getByRole("link", { name: /^背景特效/ })).toHaveAttribute("aria-current", "page");
+  await expect(page.locator("[data-component-id]")).toHaveCount(featured.filter(({ curation }) => curation.category === "background").length);
+  for (const filter of await nav.getByRole("link").all()) {
+    const href = (await filter.getAttribute("href"))!;
+    const category = new URL(href, "http://localhost").searchParams.get("group");
+    const count = category ? featured.filter((entry) => entry.curation.category === category).length : featured.length;
+    await expect(filter.locator("span")).toHaveText(String(count));
+  }
+
+  await page.goto("/components");
+  await expect(page.locator("[data-component-id]")).toHaveCount(featured.length);
+  await expect(page.locator('[data-component-id="base-ui/checkbox"]')).toHaveCount(0);
+  await expect(page.locator('[data-component-id="magic-ui/animated-gradient-text"]')).toHaveCount(0);
+  for (const { id, name } of featured) {
+    await page.locator(`[data-component-id="${id}"]`).getByRole("link", { name, exact: true }).click();
+    await expect(page).toHaveURL(new RegExp(`/components/${id}$`));
+    await expect(page.getByRole("heading", { name, level: 1 })).toBeVisible();
+    await page.getByRole("link", { name: "返回组件探索器" }).click();
+  }
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/components");
+  const card = page.locator("[data-component-id]").first();
+  await expect(card).toHaveAttribute("data-component-id", "magic-ui/border-beam");
+  const preview = card.locator("[aria-label$='实时预览']");
+  await expect(preview.locator("iframe")).toBeVisible();
+  const bounds = await preview.boundingBox();
+  const cardBounds = await card.boundingBox();
+  expect(bounds!.y).toBeLessThan(844 / 2 + 40);
+  expect(bounds!.height / cardBounds!.height).toBeGreaterThan(.6);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.screenshot({ path: info.outputPath("showcase-mobile.png") });
+
+  await nav.getByRole("link", { name: /^高级输入/ }).click();
+  const slider = page.locator('[data-component-id="react-bits/elastic-slider"]');
+  await expect(slider).toBeVisible();
+  await slider.getByRole("link", { name: "Elastic Slider" }).click();
+  await page.getByRole("link", { name: "返回组件探索器" }).click();
+  await expect(page).toHaveURL(/group=inputs$/);
+  await expect(nav.getByRole("link", { name: /^高级输入/ })).toHaveAttribute("aria-current", "page");
+});
