@@ -1,0 +1,3938 @@
+[
+  {
+    "id": "shadcn-ui",
+    "commit": "f50887ae68d0fdcbfbe86b57be08af94a4c88a68",
+    "checkedAt": "2026-11-23T07:37:24.812Z",
+    "scope": "官方组件文档中的 Radix、Base、React Aria 实现合并，优先 Radix。",
+    "directoryEvidence": [
+      "apps/v4/content/docs/components",
+      "apps/v4/registry/bases"
+    ],
+    "workspaces": [
+      "package.json",
+      "packages/helpers/package.json",
+      "packages/react/package.json",
+      "packages/registry/package.json",
+      "packages/shadcn/package.json",
+      "packages/tests/package.json"
+    ],
+    "additionalNotices": [
+      "LICENSE.md",
+      "packages/registry/test/fixtures/frameworks/remix-indie-stack/LICENSE.md",
+      "packages/registry/test/fixtures/layout-corpus/text--license-header-no-imports.tsx",
+      "packages/registry/test/fixtures/transform-corpus/third-party--card-actions.tsx",
+      "packages/registry/test/fixtures/transform-corpus/third-party--license-panel.tsx",
+      "packages/registry/test/fixtures/transform-corpus/third-party--middleware.ts"
+    ],
+    "presentations": {
+      "registryFiles": 11,
+      "demoFiles": 2298,
+      "storybook": false
+    },
+    "license": {
+      "id": "MIT",
+      "url": "https://github.com/shadcn-ui/ui/blob/f50887ae68d0fdcbfbe86b57be08af94a4c88a68/LICENSE.md",
+      "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "copyrightNotice": "Copyright (c) 2023 shadcn"
+    },
+    "paid": null,
+    "items": [
+      {
+        "slug": "accordion",
+        "name": "Accordion",
+        "evidencePath": "apps/v4/content/docs/components/radix/accordion.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/accordion",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/accordion.tsx",
+        "status": "verified",
+        "sourceSha256": "cdd4ad1df94e3c1ae85c77e916e3a6b7dc459efe454ccee35933b0160d2b386e"
+      },
+      {
+        "slug": "alert",
+        "name": "Alert",
+        "evidencePath": "apps/v4/content/docs/components/radix/alert.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/alert",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/alert.tsx",
+        "status": "verified",
+        "sourceSha256": "639c846b57885d8af4dbdf7ddab7b15fd4d392c051f7496c67e811154e7861d9"
+      },
+      {
+        "slug": "alert-dialog",
+        "name": "Alert Dialog",
+        "evidencePath": "apps/v4/content/docs/components/radix/alert-dialog.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/alert-dialog",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/alert-dialog.tsx",
+        "status": "verified",
+        "sourceSha256": "62ad5292954092897bfe1f1707d41f7d1e30bf46dbb8b4cd85736d06cf4a8cfd"
+      },
+      {
+        "slug": "aspect-ratio",
+        "name": "Aspect Ratio",
+        "evidencePath": "apps/v4/content/docs/components/radix/aspect-ratio.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/aspect-ratio",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/aspect-ratio.tsx",
+        "status": "verified",
+        "sourceSha256": "b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407"
+      },
+      {
+        "slug": "attachment",
+        "name": "Attachment",
+        "evidencePath": "apps/v4/content/docs/components/radix/attachment.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/attachment",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/attachment.tsx",
+        "status": "verified",
+        "sourceSha256": "742984b038e9f2fd87919684453bc6d30cdf03a31ee05ceed464a91b7de052e5"
+      },
+      {
+        "slug": "avatar",
+        "name": "Avatar",
+        "evidencePath": "apps/v4/content/docs/components/radix/avatar.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/avatar",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/avatar.tsx",
+        "status": "verified",
+        "sourceSha256": "a85a03da4dba7e7efc440f28fe93408f776fd6fc6390cf68a16faafa790ff724"
+      },
+      {
+        "slug": "badge",
+        "name": "Badge",
+        "evidencePath": "apps/v4/content/docs/components/radix/badge.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/badge",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/badge.tsx",
+        "status": "verified",
+        "sourceSha256": "7e3d99527690ba61aaa540c8305d5e148285907690c6c8e6caec589ad11bb3c8"
+      },
+      {
+        "slug": "breadcrumb",
+        "name": "Breadcrumb",
+        "evidencePath": "apps/v4/content/docs/components/radix/breadcrumb.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/breadcrumb",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/breadcrumb.tsx",
+        "status": "verified",
+        "sourceSha256": "680902831bb5f875fc75b40a5245430dab620ccfab398c3ce37f09111fe8924c"
+      },
+      {
+        "slug": "bubble",
+        "name": "Bubble",
+        "evidencePath": "apps/v4/content/docs/components/radix/bubble.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/bubble",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/bubble.tsx",
+        "status": "verified",
+        "sourceSha256": "f3b952658607bdc73ccf1ee45af54c6189c77b6431cdc7c02b8bff0a7f11f7d9"
+      },
+      {
+        "slug": "button",
+        "name": "Button",
+        "evidencePath": "apps/v4/content/docs/components/radix/button.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/button",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/button.tsx",
+        "status": "verified",
+        "sourceSha256": "76c6abdf94fae4085fd6c50c97c7a99ec21240af187c63ea4b2e71551d33495f"
+      },
+      {
+        "slug": "button-group",
+        "name": "Button Group",
+        "evidencePath": "apps/v4/content/docs/components/radix/button-group.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/button-group",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/button-group.tsx",
+        "status": "verified",
+        "sourceSha256": "d956eb461686e7492743af73c469d31417bb58251ec6aeb72b073ff7b787b247"
+      },
+      {
+        "slug": "calendar",
+        "name": "Calendar",
+        "evidencePath": "apps/v4/content/docs/components/radix/calendar.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/calendar",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/calendar.tsx",
+        "status": "verified",
+        "sourceSha256": "510cd66ea92cfa85832b2106c4fe9ce850b609110925fddb67470cfffe2dac19"
+      },
+      {
+        "slug": "card",
+        "name": "Card",
+        "evidencePath": "apps/v4/content/docs/components/radix/card.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/card",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/card.tsx",
+        "status": "verified",
+        "sourceSha256": "0d525c03e086b0047f7c0700850281023359cfc020eb233fdb0d74ec870ebea0"
+      },
+      {
+        "slug": "carousel",
+        "name": "Carousel",
+        "evidencePath": "apps/v4/content/docs/components/radix/carousel.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/carousel",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/carousel.tsx",
+        "status": "verified",
+        "sourceSha256": "f0cede4c907cec71dfb232e0afa79b1aac14e993d21bf3cbe0cdd60a2386a78f"
+      },
+      {
+        "slug": "chart",
+        "name": "Chart",
+        "evidencePath": "apps/v4/content/docs/components/radix/chart.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/chart",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/chart.tsx",
+        "status": "verified",
+        "sourceSha256": "cdaa7c2e82aaf7b233c4764cf506cd9912aa1a49d5a02d4fd2f9a8c134687877"
+      },
+      {
+        "slug": "checkbox",
+        "name": "Checkbox",
+        "evidencePath": "apps/v4/content/docs/components/radix/checkbox.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/checkbox",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/checkbox.tsx",
+        "status": "verified",
+        "sourceSha256": "4dd2b8d1181fe7851a45e6f786413cf16565fcde9dc4e7caea5818d63f2fc415"
+      },
+      {
+        "slug": "code-block",
+        "name": "Code Block",
+        "evidencePath": "apps/v4/content/docs/components/radix/code-block.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/code-block",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/code-block.tsx",
+        "status": "verified",
+        "sourceSha256": "95d4468cd2da58478f2a28bccc3d42a28db5d82549c7cd83cc9b59d4887680c2"
+      },
+      {
+        "slug": "collapsible",
+        "name": "Collapsible",
+        "evidencePath": "apps/v4/content/docs/components/radix/collapsible.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/collapsible",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/collapsible.tsx",
+        "status": "verified",
+        "sourceSha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b"
+      },
+      {
+        "slug": "combobox",
+        "name": "Combobox",
+        "evidencePath": "apps/v4/content/docs/components/radix/combobox.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/combobox",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/combobox.tsx",
+        "status": "verified",
+        "sourceSha256": "28b9e0955f82acbc4009093b011122b0eb20480405e7be6238a368bffc6f7abb"
+      },
+      {
+        "slug": "command",
+        "name": "Command",
+        "evidencePath": "apps/v4/content/docs/components/radix/command.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/command",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/command.tsx",
+        "status": "verified",
+        "sourceSha256": "63feaaeb6af977e0cb95348b9c405aa09d216d8368cf84710d26cab8610ef25b"
+      },
+      {
+        "slug": "context-menu",
+        "name": "Context Menu",
+        "evidencePath": "apps/v4/content/docs/components/radix/context-menu.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/context-menu",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/context-menu.tsx",
+        "status": "verified",
+        "sourceSha256": "4e8fdb4bd33132b7e61d45c318933552993c2360d52164338551159381ccf61f"
+      },
+      {
+        "slug": "data-table",
+        "name": "Data Table",
+        "evidencePath": "apps/v4/content/docs/components/radix/data-table.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/data-table",
+        "reason": "文档、组装指南或上下文工具",
+        "status": "excluded"
+      },
+      {
+        "slug": "date-picker",
+        "name": "Date Picker",
+        "evidencePath": "apps/v4/content/docs/components/radix/date-picker.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/date-picker",
+        "reason": "文档、组装指南或上下文工具",
+        "status": "excluded"
+      },
+      {
+        "slug": "dialog",
+        "name": "Dialog",
+        "evidencePath": "apps/v4/content/docs/components/radix/dialog.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/dialog",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/dialog.tsx",
+        "status": "verified",
+        "sourceSha256": "71fb4e64866fa41cd770866c433342b3c469a1576d6cc7afe0b3b6cb3b06ae04"
+      },
+      {
+        "slug": "direction",
+        "name": "Direction",
+        "evidencePath": "apps/v4/content/docs/components/radix/direction.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/direction",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/direction.tsx",
+        "reason": "文档、组装指南或上下文工具",
+        "status": "excluded"
+      },
+      {
+        "slug": "drawer",
+        "name": "Drawer",
+        "evidencePath": "apps/v4/content/docs/components/radix/drawer.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/drawer",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/drawer.tsx",
+        "status": "verified",
+        "sourceSha256": "780cfbe88f29a24f7e12a6966f6c8857d42dffbe5c98623f82979c7f7b1d1fcf"
+      },
+      {
+        "slug": "dropdown-menu",
+        "name": "Dropdown Menu",
+        "evidencePath": "apps/v4/content/docs/components/radix/dropdown-menu.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/dropdown-menu",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/dropdown-menu.tsx",
+        "status": "verified",
+        "sourceSha256": "f29f9046532435ec183482ad990ac282e5ecfc76af80a6352eaa500a5689c447"
+      },
+      {
+        "slug": "empty",
+        "name": "Empty",
+        "evidencePath": "apps/v4/content/docs/components/radix/empty.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/empty",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/empty.tsx",
+        "status": "verified",
+        "sourceSha256": "05c419160ac0226973f6f00d7d8865dc46645a75ea0697138992cdbc736efec4"
+      },
+      {
+        "slug": "field",
+        "name": "Field",
+        "evidencePath": "apps/v4/content/docs/components/radix/field.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/field",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/field.tsx",
+        "status": "verified",
+        "sourceSha256": "afcc19444bd161b637a9a0bbc42199c4af281ca12babc34e49e5923fc0539f1b"
+      },
+      {
+        "slug": "hover-card",
+        "name": "Hover Card",
+        "evidencePath": "apps/v4/content/docs/components/radix/hover-card.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/hover-card",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/hover-card.tsx",
+        "status": "verified",
+        "sourceSha256": "f0aacc7c3dd82ba251e6d624e700b8875032ac86c8fd6ec2ec6fa12916fb82b2"
+      },
+      {
+        "slug": "input",
+        "name": "Input",
+        "evidencePath": "apps/v4/content/docs/components/radix/input.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/input",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/input.tsx",
+        "status": "verified",
+        "sourceSha256": "df7e02c82048862d719d69c7b101de130e47f2448d3933f76317c3c853b8a01e"
+      },
+      {
+        "slug": "input-group",
+        "name": "Input Group",
+        "evidencePath": "apps/v4/content/docs/components/radix/input-group.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/input-group",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/input-group.tsx",
+        "status": "verified",
+        "sourceSha256": "1dc8da17e81c94abc4d7b84a48ecd519f6b24e3007c0f2cdb3d70bcf5a657e19"
+      },
+      {
+        "slug": "input-otp",
+        "name": "Input OTP",
+        "evidencePath": "apps/v4/content/docs/components/radix/input-otp.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/input-otp",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/input-otp.tsx",
+        "status": "verified",
+        "sourceSha256": "8f540b9de861859602b3fbfffa5af76045877498aad5401aa4d1e8d94e1f8922"
+      },
+      {
+        "slug": "item",
+        "name": "Item",
+        "evidencePath": "apps/v4/content/docs/components/radix/item.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/item",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/item.tsx",
+        "status": "verified",
+        "sourceSha256": "4c2372a166d80652aff3d201ab8f997acf1bd174a5be613d42cf9e93faa5f849"
+      },
+      {
+        "slug": "kbd",
+        "name": "Kbd",
+        "evidencePath": "apps/v4/content/docs/components/radix/kbd.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/kbd",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/kbd.tsx",
+        "status": "verified",
+        "sourceSha256": "f04fe8ce9c10023fa4d9907030ec5e26a4c714e5377e6b3864cb03548bd0a56f"
+      },
+      {
+        "slug": "label",
+        "name": "Label",
+        "evidencePath": "apps/v4/content/docs/components/radix/label.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/label",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/label.tsx",
+        "status": "verified",
+        "sourceSha256": "075c3ea03aec0f887b9b00c407e1de3b2969371059b9ba84ecd84908f24bdde2"
+      },
+      {
+        "slug": "marker",
+        "name": "Marker",
+        "evidencePath": "apps/v4/content/docs/components/radix/marker.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/marker",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/marker.tsx",
+        "status": "verified",
+        "sourceSha256": "c5dce439a6148458f59226685c7db33587c957543724838c3d6fc5b6f1e59db8"
+      },
+      {
+        "slug": "menubar",
+        "name": "Menubar",
+        "evidencePath": "apps/v4/content/docs/components/radix/menubar.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/menubar",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/menubar.tsx",
+        "status": "verified",
+        "sourceSha256": "d803d245db3a8864f7712f87c5db89018f1cc556c760a8910f2e8d54a067ae90"
+      },
+      {
+        "slug": "message",
+        "name": "Message",
+        "evidencePath": "apps/v4/content/docs/components/radix/message.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/message",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/message.tsx",
+        "status": "verified",
+        "sourceSha256": "b57f3c9921ceb0695cb8164c7be8ce229519f2b485b95923bb980a5e39e11c72"
+      },
+      {
+        "slug": "message-scroller",
+        "name": "Message Scroller",
+        "evidencePath": "apps/v4/content/docs/components/radix/message-scroller.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/message-scroller",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/message-scroller.tsx",
+        "status": "verified",
+        "sourceSha256": "80328938060d2c7dd782f0a8ffa501b391cb4af77564cd682c574de2e5564ac2"
+      },
+      {
+        "slug": "native-select",
+        "name": "Native Select",
+        "evidencePath": "apps/v4/content/docs/components/radix/native-select.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/native-select",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/native-select.tsx",
+        "status": "verified",
+        "sourceSha256": "a96068a0bf403eac169f8b1e605f314dd268dde7ee2841ed72ff2b41cd944875"
+      },
+      {
+        "slug": "navigation-menu",
+        "name": "Navigation Menu",
+        "evidencePath": "apps/v4/content/docs/components/radix/navigation-menu.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/navigation-menu",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/navigation-menu.tsx",
+        "status": "verified",
+        "sourceSha256": "5a2b654ec0da927bc19df76e60a845a733ba4011ca394606a59f6c338b1e9657"
+      },
+      {
+        "slug": "pagination",
+        "name": "Pagination",
+        "evidencePath": "apps/v4/content/docs/components/radix/pagination.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/pagination",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/pagination.tsx",
+        "status": "verified",
+        "sourceSha256": "3bfc525c64ff38edef32c6d856661778e4bec9ef379e377a0ebf417383889da4"
+      },
+      {
+        "slug": "popover",
+        "name": "Popover",
+        "evidencePath": "apps/v4/content/docs/components/radix/popover.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/popover",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/popover.tsx",
+        "status": "verified",
+        "sourceSha256": "6cc31619ff458ec3d9685eb4ad127aa422841e1ec6758bddb0679db090aadf16"
+      },
+      {
+        "slug": "progress",
+        "name": "Progress",
+        "evidencePath": "apps/v4/content/docs/components/radix/progress.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/progress",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/progress.tsx",
+        "status": "verified",
+        "sourceSha256": "507bab79d74484391049814b1459476eb1e4c061e99e20a7270f46e510609920"
+      },
+      {
+        "slug": "questionnaire",
+        "name": "Questionnaire",
+        "evidencePath": "apps/v4/content/docs/components/radix/questionnaire.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/questionnaire",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/questionnaire.tsx",
+        "status": "verified",
+        "sourceSha256": "133ef45f190c8e2ec4595fa5e88a95149bd89cd2db0cf836deaeccef798dfbf3"
+      },
+      {
+        "slug": "radio-group",
+        "name": "Radio Group",
+        "evidencePath": "apps/v4/content/docs/components/radix/radio-group.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/radio-group",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/radio-group.tsx",
+        "status": "verified",
+        "sourceSha256": "9e685ae7218c69ec80c7b5a34d2aa3f2470b8f552d9afbd7f51d98d18ada4803"
+      },
+      {
+        "slug": "resizable",
+        "name": "Resizable",
+        "evidencePath": "apps/v4/content/docs/components/radix/resizable.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/resizable",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/resizable.tsx",
+        "status": "verified",
+        "sourceSha256": "7971b48619d5e322ca95e29b2a2ff72eacb95b730d1fcbdead94511dae056e83"
+      },
+      {
+        "slug": "scroll-area",
+        "name": "Scroll Area",
+        "evidencePath": "apps/v4/content/docs/components/radix/scroll-area.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/scroll-area",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/scroll-area.tsx",
+        "status": "verified",
+        "sourceSha256": "088a0379c48cf5c856b7e182ebabd7ecc41b0dd298fc9cf794b34f718c765f74"
+      },
+      {
+        "slug": "select",
+        "name": "Select",
+        "evidencePath": "apps/v4/content/docs/components/radix/select.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/select",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/select.tsx",
+        "status": "verified",
+        "sourceSha256": "6e6ba85872b1b0f7286ee934adaadb8a18130d7ffb535e1f04f3505fa041428a"
+      },
+      {
+        "slug": "separator",
+        "name": "Separator",
+        "evidencePath": "apps/v4/content/docs/components/radix/separator.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/separator",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/separator.tsx",
+        "status": "verified",
+        "sourceSha256": "b5b5460e5337c2d5f361c1512001615b2e5eacb38c7449a4418bb9ddb47c4bba"
+      },
+      {
+        "slug": "sheet",
+        "name": "Sheet",
+        "evidencePath": "apps/v4/content/docs/components/radix/sheet.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/sheet",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/sheet.tsx",
+        "status": "verified",
+        "sourceSha256": "0b90787b36db17aa84acc5c30d9df896eae06581955ed4f1d7ab28986e659aed"
+      },
+      {
+        "slug": "sidebar",
+        "name": "Sidebar",
+        "evidencePath": "apps/v4/content/docs/components/radix/sidebar.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/sidebar",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/sidebar.tsx",
+        "status": "verified",
+        "sourceSha256": "5a1f82f0165377a9149c85f41dea5893d4e15431f47f822e6c365b4291b105ed"
+      },
+      {
+        "slug": "skeleton",
+        "name": "Skeleton",
+        "evidencePath": "apps/v4/content/docs/components/radix/skeleton.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/skeleton",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/skeleton.tsx",
+        "status": "verified",
+        "sourceSha256": "8fcbad84e494a75484a0975221fb40f54c4a7d68f79cfc305cb158d1feb1badf"
+      },
+      {
+        "slug": "slider",
+        "name": "Slider",
+        "evidencePath": "apps/v4/content/docs/components/radix/slider.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/slider",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/slider.tsx",
+        "status": "verified",
+        "sourceSha256": "2d11a86268cf55a555c6e0ba490c9161159527e35a3966cf9d0d459fbfbb3b68"
+      },
+      {
+        "slug": "sonner",
+        "name": "Sonner",
+        "evidencePath": "apps/v4/content/docs/components/radix/sonner.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/sonner",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/sonner.tsx",
+        "status": "verified",
+        "sourceSha256": "d5178ce4c7834d3f46d261698395b498b8f45fef29975585df7e26cb43aa3cc7"
+      },
+      {
+        "slug": "spinner",
+        "name": "Spinner",
+        "evidencePath": "apps/v4/content/docs/components/radix/spinner.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/spinner",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/spinner.tsx",
+        "status": "verified",
+        "sourceSha256": "494f71fd2733709d0e43be44e3353d9df215b370137af0195251cbdfdcc9e17b"
+      },
+      {
+        "slug": "switch",
+        "name": "Switch",
+        "evidencePath": "apps/v4/content/docs/components/radix/switch.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/switch",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/switch.tsx",
+        "status": "verified",
+        "sourceSha256": "b664dba8da5024488799fb472e964d98c3b03be40b0224b33697caa34d09b198"
+      },
+      {
+        "slug": "table",
+        "name": "Table",
+        "evidencePath": "apps/v4/content/docs/components/radix/table.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/table",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/table.tsx",
+        "status": "verified",
+        "sourceSha256": "77d15e11fcf1fb2f5e1b814aa64868e7644bb59c5e1498ecb93bcbdca1c7a070"
+      },
+      {
+        "slug": "tabs",
+        "name": "Tabs",
+        "evidencePath": "apps/v4/content/docs/components/radix/tabs.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/tabs",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/tabs.tsx",
+        "status": "verified",
+        "sourceSha256": "96ad5bec050c42dc755c8254c9d7408a04969df29ce5230d29196d1c64bff497"
+      },
+      {
+        "slug": "textarea",
+        "name": "Textarea",
+        "evidencePath": "apps/v4/content/docs/components/radix/textarea.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/textarea",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/textarea.tsx",
+        "status": "verified",
+        "sourceSha256": "8f527c89dec40a9b372376dc93d2ebb149bfd82f209856d110ead1aabec19c6a"
+      },
+      {
+        "slug": "toast",
+        "name": "Toast",
+        "evidencePath": "apps/v4/content/docs/components/base/toast.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/base/toast",
+        "sourcePath": "apps/v4/registry/bases/base/ui/toast.tsx",
+        "status": "verified",
+        "sourceSha256": "7109c9718288d39c49fe62e5a55a19a63a56ab60e950619df64d30d63564c0b9"
+      },
+      {
+        "slug": "toggle",
+        "name": "Toggle",
+        "evidencePath": "apps/v4/content/docs/components/radix/toggle.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/toggle",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/toggle.tsx",
+        "status": "verified",
+        "sourceSha256": "e2badd54fdb8c16f7967b6ddfce782d7e44beda5b2d2468045564bc690fbea8d"
+      },
+      {
+        "slug": "toggle-group",
+        "name": "Toggle Group",
+        "evidencePath": "apps/v4/content/docs/components/radix/toggle-group.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/toggle-group",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/toggle-group.tsx",
+        "status": "verified",
+        "sourceSha256": "bb574f981de9e581604af13725ff0218e6afbbdda651bdc5e02fc2752e27219a"
+      },
+      {
+        "slug": "tooltip",
+        "name": "Tooltip",
+        "evidencePath": "apps/v4/content/docs/components/radix/tooltip.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/tooltip",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/tooltip.tsx",
+        "status": "verified",
+        "sourceSha256": "25b33cd3bfd6046067259e476c3b5137b9f018c394d6ea51926accb8d6d5134a"
+      },
+      {
+        "slug": "trace",
+        "name": "Trace",
+        "evidencePath": "apps/v4/content/docs/components/radix/trace.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/trace",
+        "sourcePath": "apps/v4/registry/bases/radix/ui/trace.tsx",
+        "status": "verified",
+        "sourceSha256": "e0bdf9c08f78fc785b15ff76826009c48ddbfcb3414ad4cd3db5169e0bba086d"
+      },
+      {
+        "slug": "typography",
+        "name": "Typography",
+        "evidencePath": "apps/v4/content/docs/components/radix/typography.mdx",
+        "documentationUrl": "https://ui.shadcn.com/docs/components/radix/typography",
+        "reason": "文档、组装指南或上下文工具",
+        "status": "excluded"
+      }
+    ]
+  },
+  {
+    "id": "radix-ui",
+    "commit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+    "checkedAt": "2026-11-23T07:37:25.693Z",
+    "scope": "官方 Primitives Components 列表和固定工作区，包含明确标注的 Preview。",
+    "directoryEvidence": [
+      "packages/react",
+      "apps/storybook"
+    ],
+    "workspaces": [
+      "package.json"
+    ],
+    "additionalNotices": [
+      "LICENSE"
+    ],
+    "presentations": {
+      "registryFiles": 0,
+      "demoFiles": 76,
+      "storybook": true
+    },
+    "license": {
+      "id": "MIT",
+      "url": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/LICENSE",
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "copyrightNotice": "Copyright (c) 2022 WorkOS"
+    },
+    "paid": null,
+    "items": [
+      {
+        "slug": "accessible-icon",
+        "name": "Accessible Icon",
+        "evidencePath": "packages/react/accessible-icon/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/accessible-icon/package.json",
+        "sourcePath": "packages/react/accessible-icon/src/accessible-icon.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/accessible-icon/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "accordion",
+        "name": "Accordion",
+        "evidencePath": "packages/react/accordion/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/accordion",
+        "sourcePath": "packages/react/accordion/src/accordion.tsx",
+        "packageManifest": "packages/react/accordion/package.json",
+        "status": "verified",
+        "sourceSha256": "38013149ee6d5bf54f5f1b1685b31eed36779c2105c9bb5b24f5bbbcfe65c48e"
+      },
+      {
+        "slug": "alert-dialog",
+        "name": "Alert Dialog",
+        "evidencePath": "packages/react/alert-dialog/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/alert-dialog",
+        "sourcePath": "packages/react/alert-dialog/src/alert-dialog.tsx",
+        "packageManifest": "packages/react/alert-dialog/package.json",
+        "status": "verified",
+        "sourceSha256": "abdd58682069138d30a7cfcc3d8afc224ce8a19af899d2f6dfbc22cf8ee89e32"
+      },
+      {
+        "slug": "announce",
+        "name": "Announce",
+        "evidencePath": "packages/react/announce/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/announce/package.json",
+        "sourcePath": "packages/react/announce/src/announce.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/announce/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "arrow",
+        "name": "Arrow",
+        "evidencePath": "packages/react/arrow/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/arrow/package.json",
+        "sourcePath": "packages/react/arrow/src/arrow.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/arrow/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "aspect-ratio",
+        "name": "Aspect Ratio",
+        "evidencePath": "packages/react/aspect-ratio/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/aspect-ratio",
+        "sourcePath": "packages/react/aspect-ratio/src/aspect-ratio.tsx",
+        "packageManifest": "packages/react/aspect-ratio/package.json",
+        "status": "verified",
+        "sourceSha256": "8c2aa08dd68f40cbf02c965907e8378336d94ffd4dad5fa309ee7b289d353a7f"
+      },
+      {
+        "slug": "avatar",
+        "name": "Avatar",
+        "evidencePath": "packages/react/avatar/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/avatar",
+        "sourcePath": "packages/react/avatar/src/avatar.tsx",
+        "packageManifest": "packages/react/avatar/package.json",
+        "status": "verified",
+        "sourceSha256": "a3bcf11905ba317c45476886295dd14cd551a2606daa9dc854b3940e40eedc35"
+      },
+      {
+        "slug": "checkbox",
+        "name": "Checkbox",
+        "evidencePath": "packages/react/checkbox/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/checkbox",
+        "sourcePath": "packages/react/checkbox/src/checkbox.tsx",
+        "packageManifest": "packages/react/checkbox/package.json",
+        "status": "verified",
+        "sourceSha256": "7373b3d09736423775f3f793cd8a964593c5eeefd97c4ed4496a5e251c1ef1b8"
+      },
+      {
+        "slug": "collapsible",
+        "name": "Collapsible",
+        "evidencePath": "packages/react/collapsible/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/collapsible",
+        "sourcePath": "packages/react/collapsible/src/collapsible.tsx",
+        "packageManifest": "packages/react/collapsible/package.json",
+        "status": "verified",
+        "sourceSha256": "011db29f0c30889cc2749963cd79838cf0d844adea5fc6d991c03f86e2254a3d"
+      },
+      {
+        "slug": "collection",
+        "name": "Collection",
+        "evidencePath": "packages/react/collection/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/collection/package.json",
+        "sourcePath": "packages/react/collection/src/collection.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/collection/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "compose-refs",
+        "name": "Compose Refs",
+        "evidencePath": "packages/react/compose-refs/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/compose-refs/package.json",
+        "sourcePath": "packages/react/compose-refs/src/compose-refs.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/compose-refs/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "context",
+        "name": "Context",
+        "evidencePath": "packages/react/context/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/context/package.json",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/context/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "context-menu",
+        "name": "Context Menu",
+        "evidencePath": "packages/react/context-menu/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/context-menu",
+        "sourcePath": "packages/react/context-menu/src/context-menu.tsx",
+        "packageManifest": "packages/react/context-menu/package.json",
+        "status": "verified",
+        "sourceSha256": "a63ad5fc756382ece71fa1cde4423a0d23676f3413ef99aea884f18c0b8d7be2"
+      },
+      {
+        "slug": "dialog",
+        "name": "Dialog",
+        "evidencePath": "packages/react/dialog/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/dialog",
+        "sourcePath": "packages/react/dialog/src/dialog.tsx",
+        "packageManifest": "packages/react/dialog/package.json",
+        "status": "verified",
+        "sourceSha256": "f12123db9af35afdc341d71f2759027ae172762cc6693d5c08e3bb059e7ee1d1"
+      },
+      {
+        "slug": "direction",
+        "name": "Direction",
+        "evidencePath": "packages/react/direction/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/direction/package.json",
+        "sourcePath": "packages/react/direction/src/direction.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/direction/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "dismissable-layer",
+        "name": "Dismissable Layer",
+        "evidencePath": "packages/react/dismissable-layer/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/dismissable-layer/package.json",
+        "sourcePath": "packages/react/dismissable-layer/src/dismissable-layer.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/dismissable-layer/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "dropdown-menu",
+        "name": "Dropdown Menu",
+        "evidencePath": "packages/react/dropdown-menu/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/dropdown-menu",
+        "sourcePath": "packages/react/dropdown-menu/src/dropdown-menu.tsx",
+        "packageManifest": "packages/react/dropdown-menu/package.json",
+        "status": "verified",
+        "sourceSha256": "37abdedd35141de1072686bc1f1257a6acd5be7fd07485ddd1eed3881b1836be"
+      },
+      {
+        "slug": "focus-guards",
+        "name": "Focus Guards",
+        "evidencePath": "packages/react/focus-guards/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/focus-guards/package.json",
+        "sourcePath": "packages/react/focus-guards/src/focus-guards.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/focus-guards/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "focus-scope",
+        "name": "Focus Scope",
+        "evidencePath": "packages/react/focus-scope/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/focus-scope/package.json",
+        "sourcePath": "packages/react/focus-scope/src/focus-scope.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/focus-scope/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "form",
+        "name": "Form",
+        "evidencePath": "packages/react/form/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/form",
+        "sourcePath": "packages/react/form/src/form.tsx",
+        "packageManifest": "packages/react/form/package.json",
+        "status": "verified",
+        "sourceSha256": "5221157fa5606c220f7725fc55a63ec2b3a214bef90747fb3c336625e32d798f"
+      },
+      {
+        "slug": "hover-card",
+        "name": "Hover Card",
+        "evidencePath": "packages/react/hover-card/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/hover-card",
+        "sourcePath": "packages/react/hover-card/src/hover-card.tsx",
+        "packageManifest": "packages/react/hover-card/package.json",
+        "status": "verified",
+        "sourceSha256": "ce0d3166fb619bb37e627bbd84f6ee0e47f1aaef6a04de796ff034062e2c8513"
+      },
+      {
+        "slug": "id",
+        "name": "Id",
+        "evidencePath": "packages/react/id/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/id/package.json",
+        "sourcePath": "packages/react/id/src/id.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/id/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "label",
+        "name": "Label",
+        "evidencePath": "packages/react/label/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/label",
+        "sourcePath": "packages/react/label/src/label.tsx",
+        "packageManifest": "packages/react/label/package.json",
+        "status": "verified",
+        "sourceSha256": "4ae357f462c3ee06fad145d502ead5463e8807d7b8ecf4bffaa3eeea519ceb7a"
+      },
+      {
+        "slug": "menu",
+        "name": "Menu",
+        "evidencePath": "packages/react/menu/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/menu/package.json",
+        "sourcePath": "packages/react/menu/src/menu.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/menu/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "menubar",
+        "name": "Menubar",
+        "evidencePath": "packages/react/menubar/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/menubar",
+        "sourcePath": "packages/react/menubar/src/menubar.tsx",
+        "packageManifest": "packages/react/menubar/package.json",
+        "status": "verified",
+        "sourceSha256": "d1de780afc68a75f49a2352dc370117eb2b4b08627926b367af5cf2cc7efa6e5"
+      },
+      {
+        "slug": "navigation-menu",
+        "name": "Navigation Menu",
+        "evidencePath": "packages/react/navigation-menu/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/navigation-menu",
+        "sourcePath": "packages/react/navigation-menu/src/navigation-menu.tsx",
+        "packageManifest": "packages/react/navigation-menu/package.json",
+        "status": "verified",
+        "sourceSha256": "41a6d1875398d7598e0863fa8e7cf72bc105c664d5b2695cae8e8708e23fb174"
+      },
+      {
+        "slug": "one-time-password-field",
+        "name": "One Time Password Field",
+        "evidencePath": "packages/react/one-time-password-field/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/one-time-password-field",
+        "sourcePath": "packages/react/one-time-password-field/src/one-time-password-field.tsx",
+        "packageManifest": "packages/react/one-time-password-field/package.json",
+        "status": "verified",
+        "sourceSha256": "652f9c46ca0edd272f7c43b3595d485863ebfa7aa208160a6efcccc50960bd01"
+      },
+      {
+        "slug": "password-toggle-field",
+        "name": "Password Toggle Field",
+        "evidencePath": "packages/react/password-toggle-field/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/password-toggle-field",
+        "sourcePath": "packages/react/password-toggle-field/src/password-toggle-field.tsx",
+        "packageManifest": "packages/react/password-toggle-field/package.json",
+        "status": "verified",
+        "sourceSha256": "a6662f334fb8d4b8e0ff98a029e59e0f885aaa7c9f1b249ac8b7f3466cf02338"
+      },
+      {
+        "slug": "popover",
+        "name": "Popover",
+        "evidencePath": "packages/react/popover/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/popover",
+        "sourcePath": "packages/react/popover/src/popover.tsx",
+        "packageManifest": "packages/react/popover/package.json",
+        "status": "verified",
+        "sourceSha256": "213ab95123324b528bc46d861d6ec9f584356a94f78ea347b82c2f3e0ae2e581"
+      },
+      {
+        "slug": "popper",
+        "name": "Popper",
+        "evidencePath": "packages/react/popper/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/popper/package.json",
+        "sourcePath": "packages/react/popper/src/popper.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/popper/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "portal",
+        "name": "Portal",
+        "evidencePath": "packages/react/portal/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/portal/package.json",
+        "sourcePath": "packages/react/portal/src/portal.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/portal/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "presence",
+        "name": "Presence",
+        "evidencePath": "packages/react/presence/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/presence/package.json",
+        "sourcePath": "packages/react/presence/src/presence.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/presence/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "primitive",
+        "name": "Primitive",
+        "evidencePath": "packages/react/primitive/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/primitive/package.json",
+        "sourcePath": "packages/react/primitive/src/primitive.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/primitive/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "progress",
+        "name": "Progress",
+        "evidencePath": "packages/react/progress/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/progress",
+        "sourcePath": "packages/react/progress/src/progress.tsx",
+        "packageManifest": "packages/react/progress/package.json",
+        "status": "verified",
+        "sourceSha256": "1456b65b61e692bda37d314c3200f217a7e5cbe7ac55ef8738480d66e154c4e0"
+      },
+      {
+        "slug": "radio-group",
+        "name": "Radio Group",
+        "evidencePath": "packages/react/radio-group/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/radio-group",
+        "sourcePath": "packages/react/radio-group/src/radio-group.tsx",
+        "packageManifest": "packages/react/radio-group/package.json",
+        "status": "verified",
+        "sourceSha256": "5e9e6f5d2d1a9e0494a7177d225dbf4de1838f0c49f8582f6b69f18e5b2c4a42"
+      },
+      {
+        "slug": "radix-ui",
+        "name": "Radix UI",
+        "evidencePath": "packages/react/radix-ui/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/radix-ui/package.json",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/radix-ui/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "roving-focus",
+        "name": "Roving Focus",
+        "evidencePath": "packages/react/roving-focus/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/roving-focus/package.json",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/roving-focus/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "scroll-area",
+        "name": "Scroll Area",
+        "evidencePath": "packages/react/scroll-area/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/scroll-area",
+        "sourcePath": "packages/react/scroll-area/src/scroll-area.tsx",
+        "packageManifest": "packages/react/scroll-area/package.json",
+        "status": "verified",
+        "sourceSha256": "46b0ed3afbcfe158d0f609e1bd04c22a478bcdb1203c61454271b68932209de1"
+      },
+      {
+        "slug": "select",
+        "name": "Select",
+        "evidencePath": "packages/react/select/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/select",
+        "sourcePath": "packages/react/select/src/select.tsx",
+        "packageManifest": "packages/react/select/package.json",
+        "status": "verified",
+        "sourceSha256": "eaa0971251519a13e98232beefce40373941c6423fca2c2d7fc754008079c3bc"
+      },
+      {
+        "slug": "separator",
+        "name": "Separator",
+        "evidencePath": "packages/react/separator/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/separator",
+        "sourcePath": "packages/react/separator/src/separator.tsx",
+        "packageManifest": "packages/react/separator/package.json",
+        "status": "verified",
+        "sourceSha256": "5ad73226300004eef21823e85e5538c5fe89b94130932ed9f03e1fa705b58aaf"
+      },
+      {
+        "slug": "slider",
+        "name": "Slider",
+        "evidencePath": "packages/react/slider/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/slider",
+        "sourcePath": "packages/react/slider/src/slider.tsx",
+        "packageManifest": "packages/react/slider/package.json",
+        "status": "verified",
+        "sourceSha256": "9eb2f7f08596b204af8fcb71e2c66943554f5c9396ae104e0f2c969bab40eddc"
+      },
+      {
+        "slug": "slot",
+        "name": "Slot",
+        "evidencePath": "packages/react/slot/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/slot/package.json",
+        "sourcePath": "packages/react/slot/src/slot.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/slot/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "switch",
+        "name": "Switch",
+        "evidencePath": "packages/react/switch/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/switch",
+        "sourcePath": "packages/react/switch/src/switch.tsx",
+        "packageManifest": "packages/react/switch/package.json",
+        "status": "verified",
+        "sourceSha256": "157bd433d73b43369d7617c1a45105fec993d92589e9c6675ece09df6256b999"
+      },
+      {
+        "slug": "tabs",
+        "name": "Tabs",
+        "evidencePath": "packages/react/tabs/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/tabs",
+        "sourcePath": "packages/react/tabs/src/tabs.tsx",
+        "packageManifest": "packages/react/tabs/package.json",
+        "status": "verified",
+        "sourceSha256": "16398e474abfd040ed77ede5e0630c199da2082bf57207e2feae4234d165c617"
+      },
+      {
+        "slug": "toast",
+        "name": "Toast",
+        "evidencePath": "packages/react/toast/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/toast",
+        "sourcePath": "packages/react/toast/src/toast.tsx",
+        "packageManifest": "packages/react/toast/package.json",
+        "status": "verified",
+        "sourceSha256": "aa7fa59053162930ae889b3c5f46d4159a37b4c4f4b994b0c3d97990e57180be"
+      },
+      {
+        "slug": "toggle",
+        "name": "Toggle",
+        "evidencePath": "packages/react/toggle/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/toggle",
+        "sourcePath": "packages/react/toggle/src/toggle.tsx",
+        "packageManifest": "packages/react/toggle/package.json",
+        "status": "verified",
+        "sourceSha256": "09ff67a027c1d3e53d561d64d9de3cdf88bb3bcfa28315effa10b9b4e28f8b10"
+      },
+      {
+        "slug": "toggle-group",
+        "name": "Toggle Group",
+        "evidencePath": "packages/react/toggle-group/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/toggle-group",
+        "sourcePath": "packages/react/toggle-group/src/toggle-group.tsx",
+        "packageManifest": "packages/react/toggle-group/package.json",
+        "status": "verified",
+        "sourceSha256": "b78b1135a8d61928cb03769897f5b28bb8f7de7d36fc12869e60f3ad07c78058"
+      },
+      {
+        "slug": "toolbar",
+        "name": "Toolbar",
+        "evidencePath": "packages/react/toolbar/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/toolbar",
+        "sourcePath": "packages/react/toolbar/src/toolbar.tsx",
+        "packageManifest": "packages/react/toolbar/package.json",
+        "status": "verified",
+        "sourceSha256": "c3037e075daed725caf4beb9ffd7ee731047924a89526e0e5bedebde4d1a9217"
+      },
+      {
+        "slug": "tooltip",
+        "name": "Tooltip",
+        "evidencePath": "packages/react/tooltip/package.json",
+        "documentationUrl": "https://www.radix-ui.com/primitives/docs/components/tooltip",
+        "sourcePath": "packages/react/tooltip/src/tooltip.tsx",
+        "packageManifest": "packages/react/tooltip/package.json",
+        "status": "verified",
+        "sourceSha256": "9767a44c8f89ce3ab89fd55dfbdda0b9775282a28b3786ed03855f1128ff3267"
+      },
+      {
+        "slug": "use-callback-ref",
+        "name": "Use Callback Ref",
+        "evidencePath": "packages/react/use-callback-ref/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-callback-ref/package.json",
+        "sourcePath": "packages/react/use-callback-ref/src/use-callback-ref.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-callback-ref/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-controllable-state",
+        "name": "Use Controllable State",
+        "evidencePath": "packages/react/use-controllable-state/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-controllable-state/package.json",
+        "sourcePath": "packages/react/use-controllable-state/src/use-controllable-state.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-controllable-state/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-effect-event",
+        "name": "Use Effect Event",
+        "evidencePath": "packages/react/use-effect-event/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-effect-event/package.json",
+        "sourcePath": "packages/react/use-effect-event/src/use-effect-event.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-effect-event/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-escape-keydown",
+        "name": "Use Escape Keydown",
+        "evidencePath": "packages/react/use-escape-keydown/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-escape-keydown/package.json",
+        "sourcePath": "packages/react/use-escape-keydown/src/use-escape-keydown.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-escape-keydown/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-is-hydrated",
+        "name": "Use Is Hydrated",
+        "evidencePath": "packages/react/use-is-hydrated/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-is-hydrated/package.json",
+        "sourcePath": "packages/react/use-is-hydrated/src/use-is-hydrated.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-is-hydrated/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-layout-effect",
+        "name": "Use Layout Effect",
+        "evidencePath": "packages/react/use-layout-effect/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-layout-effect/package.json",
+        "sourcePath": "packages/react/use-layout-effect/src/use-layout-effect.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-layout-effect/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-previous",
+        "name": "Use Previous",
+        "evidencePath": "packages/react/use-previous/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-previous/package.json",
+        "sourcePath": "packages/react/use-previous/src/use-previous.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-previous/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-rect",
+        "name": "Use Rect",
+        "evidencePath": "packages/react/use-rect/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-rect/package.json",
+        "sourcePath": "packages/react/use-rect/src/use-rect.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-rect/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "use-size",
+        "name": "Use Size",
+        "evidencePath": "packages/react/use-size/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/use-size/package.json",
+        "sourcePath": "packages/react/use-size/src/use-size.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/use-size/package.json",
+        "status": "excluded"
+      },
+      {
+        "slug": "visually-hidden",
+        "name": "Visually Hidden",
+        "evidencePath": "packages/react/visually-hidden/package.json",
+        "documentationUrl": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/packages/react/visually-hidden/package.json",
+        "sourcePath": "packages/react/visually-hidden/src/visually-hidden.tsx",
+        "reason": "内部包、打包入口或官方 Utilities",
+        "packageManifest": "packages/react/visually-hidden/package.json",
+        "status": "excluded"
+      }
+    ]
+  },
+  {
+    "id": "base-ui",
+    "commit": "35fb3007e948750601045d5b88404f5f49646b61",
+    "checkedAt": "2026-11-23T07:37:27.473Z",
+    "scope": "固定文档 Components 清单，根实现和发布包清单交叉核对。",
+    "directoryEvidence": [
+      "docs/src/app/(docs)/react/components",
+      "packages/react/src"
+    ],
+    "workspaces": [
+      "package.json",
+      "packages/react/package.json",
+      "packages/utils/package.json"
+    ],
+    "additionalNotices": [
+      "LICENSE"
+    ],
+    "presentations": {
+      "registryFiles": 0,
+      "demoFiles": 566,
+      "storybook": false
+    },
+    "license": {
+      "id": "MIT",
+      "url": "https://github.com/mui/base-ui/blob/35fb3007e948750601045d5b88404f5f49646b61/LICENSE",
+      "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a",
+      "copyrightNotice": "Copyright (c) 2019 Material-UI SAS"
+    },
+    "paid": null,
+    "items": [
+      {
+        "slug": "accordion",
+        "name": "Accordion",
+        "evidencePath": "docs/src/app/(docs)/react/components/accordion/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/accordion",
+        "sourcePath": "packages/react/src/accordion/root/AccordionRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "b91b6567c44f24b17fd04f319aef818549297b6f2702fd4fc74a35caa86cd0b8"
+      },
+      {
+        "slug": "alert-dialog",
+        "name": "Alert Dialog",
+        "evidencePath": "docs/src/app/(docs)/react/components/alert-dialog/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/alert-dialog",
+        "sourcePath": "packages/react/src/alert-dialog/root/AlertDialogRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "0167bb8c134d8910082fe54b46af3e6a21fc156ee292cff570defe41160aecef"
+      },
+      {
+        "slug": "autocomplete",
+        "name": "Autocomplete",
+        "evidencePath": "docs/src/app/(docs)/react/components/autocomplete/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/autocomplete",
+        "sourcePath": "packages/react/src/autocomplete/root/AutocompleteRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "12d67ae77880839c0e735250dd3349fa5388261abce5d30a40c799345ba3fc0a"
+      },
+      {
+        "slug": "avatar",
+        "name": "Avatar",
+        "evidencePath": "docs/src/app/(docs)/react/components/avatar/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/avatar",
+        "sourcePath": "packages/react/src/avatar/root/AvatarRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "40cb8a0d6bc316568cba0aff538c373357b42081ea8d99f03dea229ba48764b6"
+      },
+      {
+        "slug": "button",
+        "name": "Button",
+        "evidencePath": "docs/src/app/(docs)/react/components/button/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/button",
+        "sourcePath": "packages/react/src/button/Button.tsx",
+        "status": "verified",
+        "sourceSha256": "fd4dc1814b342609badd55ca9cb60ed54162dd61bc5bfc5faa1d4c5bb39c4c1f"
+      },
+      {
+        "slug": "checkbox",
+        "name": "Checkbox",
+        "evidencePath": "docs/src/app/(docs)/react/components/checkbox/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/checkbox",
+        "sourcePath": "packages/react/src/checkbox/root/CheckboxRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "e4ec2e5c8681836f7b1c0a50f87d136c2ea350e28f4b9f819574c44db68a8687"
+      },
+      {
+        "slug": "checkbox-group",
+        "name": "Checkbox Group",
+        "evidencePath": "docs/src/app/(docs)/react/components/checkbox-group/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/checkbox-group",
+        "sourcePath": "packages/react/src/checkbox-group/CheckboxGroup.tsx",
+        "status": "verified",
+        "sourceSha256": "1039df3bf4e0bdede131cf99cf93a09d041b7700f4260106ba59c35126f90636"
+      },
+      {
+        "slug": "collapsible",
+        "name": "Collapsible",
+        "evidencePath": "docs/src/app/(docs)/react/components/collapsible/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/collapsible",
+        "sourcePath": "packages/react/src/collapsible/root/CollapsibleRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "044f9ad8a80d537c78c897837d413fd92976aa1c0c18d1b923fd806209ff68b0"
+      },
+      {
+        "slug": "combobox",
+        "name": "Combobox",
+        "evidencePath": "docs/src/app/(docs)/react/components/combobox/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/combobox",
+        "sourcePath": "packages/react/src/combobox/root/ComboboxRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "ff918495997fc559259b00d3529574ae099937d458b0f056a2af9324a60d3087"
+      },
+      {
+        "slug": "context-menu",
+        "name": "Context Menu",
+        "evidencePath": "docs/src/app/(docs)/react/components/context-menu/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/context-menu",
+        "sourcePath": "packages/react/src/context-menu/root/ContextMenuRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "caf4c5a6b87f40de08a5a97f4a01b0bfc2b698a30417b06c7438c706640daa89"
+      },
+      {
+        "slug": "dialog",
+        "name": "Dialog",
+        "evidencePath": "docs/src/app/(docs)/react/components/dialog/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/dialog",
+        "sourcePath": "packages/react/src/dialog/root/DialogRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "8e7438e3e022401083f619d8efde3fbfc4275f63b236b2e72ac270e51aea4d00"
+      },
+      {
+        "slug": "drawer",
+        "name": "Drawer",
+        "evidencePath": "docs/src/app/(docs)/react/components/drawer/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/drawer",
+        "sourcePath": "packages/react/src/drawer/root/DrawerRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "0b3468b0da2a9639b7db3ef7b13a713a96beaaf8e807f493bd932379131690ef"
+      },
+      {
+        "slug": "field",
+        "name": "Field",
+        "evidencePath": "docs/src/app/(docs)/react/components/field/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/field",
+        "sourcePath": "packages/react/src/field/root/FieldRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "e07d65bffbb1fa2c98c4b8116a2fc1b8b1ea4134473011126f6d045518da6a78"
+      },
+      {
+        "slug": "fieldset",
+        "name": "Fieldset",
+        "evidencePath": "docs/src/app/(docs)/react/components/fieldset/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/fieldset",
+        "sourcePath": "packages/react/src/fieldset/root/FieldsetRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "670a976b982ba32841cedc257e83a0d2fa2d0a2e7cf0398574737f2ef9bf266c"
+      },
+      {
+        "slug": "form",
+        "name": "Form",
+        "evidencePath": "docs/src/app/(docs)/react/components/form/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/form",
+        "sourcePath": "packages/react/src/form/Form.tsx",
+        "status": "verified",
+        "sourceSha256": "1bbdf712f4d03c6e0e9a10762fdeb3b10c8f9970d7c4577a153d15cdfa919b2d"
+      },
+      {
+        "slug": "input",
+        "name": "Input",
+        "evidencePath": "docs/src/app/(docs)/react/components/input/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/input",
+        "sourcePath": "packages/react/src/input/Input.tsx",
+        "status": "verified",
+        "sourceSha256": "4923582c825b8c951a547b28442ecec197320b447f80085b8da1607396e5fda8"
+      },
+      {
+        "slug": "menu",
+        "name": "Menu",
+        "evidencePath": "docs/src/app/(docs)/react/components/menu/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/menu",
+        "sourcePath": "packages/react/src/menu/root/MenuRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "9cc7e400b6971c5f3197b8fc6e4a3f8881515685b32f3507fc6d461cf88194f5"
+      },
+      {
+        "slug": "menubar",
+        "name": "Menubar",
+        "evidencePath": "docs/src/app/(docs)/react/components/menubar/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/menubar",
+        "sourcePath": "packages/react/src/menubar/Menubar.tsx",
+        "status": "verified",
+        "sourceSha256": "d602774ae522bfd07752a7202056e24ec5c876b6ba34a2cd976a73c19b9a13dc"
+      },
+      {
+        "slug": "meter",
+        "name": "Meter",
+        "evidencePath": "docs/src/app/(docs)/react/components/meter/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/meter",
+        "sourcePath": "packages/react/src/meter/root/MeterRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "0868aa8c3a06ac67fbf6088a2e70bfcb4a8459ab7074cdfeb6508cc0c0e44600"
+      },
+      {
+        "slug": "navigation-menu",
+        "name": "Navigation Menu",
+        "evidencePath": "docs/src/app/(docs)/react/components/navigation-menu/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/navigation-menu",
+        "sourcePath": "packages/react/src/navigation-menu/root/NavigationMenuRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "2c3e1e08696020a1cfb443b393ea33f5b72fc5458bed0031731fda0324875dfd"
+      },
+      {
+        "slug": "number-field",
+        "name": "Number Field",
+        "evidencePath": "docs/src/app/(docs)/react/components/number-field/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/number-field",
+        "sourcePath": "packages/react/src/number-field/root/NumberFieldRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "b449a963f5134ab4597d01e3d550fbe7fb72c00ac107a0d8d8d58c9f1faa82b4"
+      },
+      {
+        "slug": "otp-field",
+        "name": "OTP Field",
+        "evidencePath": "docs/src/app/(docs)/react/components/otp-field/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/otp-field",
+        "sourcePath": "packages/react/src/otp-field/root/OTPFieldRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "9491ab3f4e5e98f047ec78066e1318d1280cf64a0a33823842142f32572c96d9"
+      },
+      {
+        "slug": "popover",
+        "name": "Popover",
+        "evidencePath": "docs/src/app/(docs)/react/components/popover/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/popover",
+        "sourcePath": "packages/react/src/popover/root/PopoverRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "c0e49c4df6d6db138d816b0ad82a444aaf101849e1ff8abb7b009553b047e3d7"
+      },
+      {
+        "slug": "preview-card",
+        "name": "Preview Card",
+        "evidencePath": "docs/src/app/(docs)/react/components/preview-card/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/preview-card",
+        "sourcePath": "packages/react/src/preview-card/root/PreviewCardRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "bac5b7c850afd3d5c4bf9b08e6ac9023ddd7cd5bdbfcc48f62118874e18f2edc"
+      },
+      {
+        "slug": "progress",
+        "name": "Progress",
+        "evidencePath": "docs/src/app/(docs)/react/components/progress/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/progress",
+        "sourcePath": "packages/react/src/progress/root/ProgressRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "bb47191378bb8eabc8fdd11fe9d3f2022075e78b0b40bca0d1235ef236eeb083"
+      },
+      {
+        "slug": "radio-group",
+        "name": "Radio Group",
+        "evidencePath": "docs/src/app/(docs)/react/components/radio-group/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/radio-group",
+        "sourcePath": "packages/react/src/radio-group/RadioGroup.tsx",
+        "status": "verified",
+        "sourceSha256": "63d1976367a48264138f4b6ed1bee4b22f85d9d5330f1c253636e8328aecc38b"
+      },
+      {
+        "slug": "scroll-area",
+        "name": "Scroll Area",
+        "evidencePath": "docs/src/app/(docs)/react/components/scroll-area/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/scroll-area",
+        "sourcePath": "packages/react/src/scroll-area/root/ScrollAreaRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "2ba8862775e2108a5b0d8357b250d6bb73ac499570732bb375b21b54ebc034c4"
+      },
+      {
+        "slug": "select",
+        "name": "Select",
+        "evidencePath": "docs/src/app/(docs)/react/components/select/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/select",
+        "sourcePath": "packages/react/src/select/root/SelectRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "b720477df6ae15725d8bdb1a21a74fa8c6ffd2a7189b5fe91873604ee03a285c"
+      },
+      {
+        "slug": "separator",
+        "name": "Separator",
+        "evidencePath": "docs/src/app/(docs)/react/components/separator/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/separator",
+        "sourcePath": "packages/react/src/separator/Separator.tsx",
+        "status": "verified",
+        "sourceSha256": "9f96ca74136dd0fcf9d9c972862561b348bbee99278b966e9bd6f71668c0c017"
+      },
+      {
+        "slug": "slider",
+        "name": "Slider",
+        "evidencePath": "docs/src/app/(docs)/react/components/slider/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/slider",
+        "sourcePath": "packages/react/src/slider/root/SliderRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "580453c95afed2ae49aa8091d49f958579b28f10c650cb13b10a245963ec93d3"
+      },
+      {
+        "slug": "switch",
+        "name": "Switch",
+        "evidencePath": "docs/src/app/(docs)/react/components/switch/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/switch",
+        "sourcePath": "packages/react/src/switch/root/SwitchRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "72dc684eff23c82f8a6906b814c4934d64868aa28ecc17da7010e40df1422d83"
+      },
+      {
+        "slug": "tabs",
+        "name": "Tabs",
+        "evidencePath": "docs/src/app/(docs)/react/components/tabs/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/tabs",
+        "sourcePath": "packages/react/src/tabs/root/TabsRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "b9839f11ad438078f959585f9a23c33ac07016c5035210152c506774749ee9e0"
+      },
+      {
+        "slug": "toast",
+        "name": "Toast",
+        "evidencePath": "docs/src/app/(docs)/react/components/toast/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/toast",
+        "sourcePath": "packages/react/src/toast/root/ToastRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "118690748da885dba0620195bf0d5c6cd5d702d35b3ca30da962551ccedeea54"
+      },
+      {
+        "slug": "toggle",
+        "name": "Toggle",
+        "evidencePath": "docs/src/app/(docs)/react/components/toggle/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/toggle",
+        "sourcePath": "packages/react/src/toggle/Toggle.tsx",
+        "status": "verified",
+        "sourceSha256": "05b481bd2cd64d3165d0b3dac2ce34496fbd9d9a4ebdf7e049b97f3ce059de54"
+      },
+      {
+        "slug": "toggle-group",
+        "name": "Toggle Group",
+        "evidencePath": "docs/src/app/(docs)/react/components/toggle-group/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/toggle-group",
+        "sourcePath": "packages/react/src/toggle-group/ToggleGroup.tsx",
+        "status": "verified",
+        "sourceSha256": "7deaadaeb831392cd61623944efc6cceea2be0b89a5202198191016d3a4bb47c"
+      },
+      {
+        "slug": "toolbar",
+        "name": "Toolbar",
+        "evidencePath": "docs/src/app/(docs)/react/components/toolbar/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/toolbar",
+        "sourcePath": "packages/react/src/toolbar/root/ToolbarRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "ed3241a7234e92582bdbbd54a2bf0f32ea01d5a4317a5dddca10835ccc17153c"
+      },
+      {
+        "slug": "tooltip",
+        "name": "Tooltip",
+        "evidencePath": "docs/src/app/(docs)/react/components/tooltip/page.mdx",
+        "documentationUrl": "https://base-ui.com/react/components/tooltip",
+        "sourcePath": "packages/react/src/tooltip/root/TooltipRoot.tsx",
+        "status": "verified",
+        "sourceSha256": "4565ed0796682120584e125554c63d068852756c6ba93f0d61be97dda43e4474"
+      }
+    ]
+  },
+  {
+    "id": "magic-ui",
+    "commit": "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    "checkedAt": "2026-11-23T07:37:29.617Z",
+    "scope": "固定官方 Components 文档与同版免费实现。外部 Pro、独立站点及品牌复刻另计。",
+    "directoryEvidence": [
+      "apps/www/content/docs/components",
+      "apps/www/registry/magicui"
+    ],
+    "workspaces": [
+      "package.json"
+    ],
+    "additionalNotices": [
+      "LICENSE.md"
+    ],
+    "presentations": {
+      "registryFiles": 5,
+      "demoFiles": 179,
+      "storybook": false
+    },
+    "license": {
+      "id": "MIT",
+      "url": "https://github.com/magicuidesign/magicui/blob/b0b2e4974b1b68cd5278277c6837a27736e20c3a/LICENSE.md",
+      "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba",
+      "copyrightNotice": "Copyright (c) Magic UI"
+    },
+    "paid": {
+      "url": "https://pro.magicui.design/docs/installation",
+      "count": null
+    },
+    "items": [
+      {
+        "slug": "android",
+        "name": "Android",
+        "evidencePath": "apps/www/content/docs/components/android.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/android",
+        "sourcePath": "apps/www/registry/magicui/android.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "animated-beam",
+        "name": "Animated Beam",
+        "evidencePath": "apps/www/content/docs/components/animated-beam.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/animated-beam",
+        "sourcePath": "apps/www/registry/magicui/animated-beam.tsx",
+        "status": "verified",
+        "sourceSha256": "6afa2ee1d01694a428eb8517d48deebe5c6b532dc0ee871800bb9d92aae43e79"
+      },
+      {
+        "slug": "animated-circular-progress-bar",
+        "name": "Animated Circular Progress Bar",
+        "evidencePath": "apps/www/content/docs/components/animated-circular-progress-bar.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/animated-circular-progress-bar",
+        "sourcePath": "apps/www/registry/magicui/animated-circular-progress-bar.tsx",
+        "status": "verified",
+        "sourceSha256": "37bcc4d9679a80ef02b9adc6b36a8c0b578aa6bc2a69739efad6302d4bdb853c"
+      },
+      {
+        "slug": "animated-gradient-text",
+        "name": "Animated Gradient Text",
+        "evidencePath": "apps/www/content/docs/components/animated-gradient-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/animated-gradient-text",
+        "sourcePath": "apps/www/registry/magicui/animated-gradient-text.tsx",
+        "status": "verified",
+        "sourceSha256": "e5f0b81be1a9dc707199c2fd10c588bde872c72a02e2eb6d195d080112a34692"
+      },
+      {
+        "slug": "animated-grid-pattern",
+        "name": "Animated Grid Pattern",
+        "evidencePath": "apps/www/content/docs/components/animated-grid-pattern.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/animated-grid-pattern",
+        "sourcePath": "apps/www/registry/magicui/animated-grid-pattern.tsx",
+        "status": "verified",
+        "sourceSha256": "fda051f51f5b805983beb855633e05bfcbf17a4b94a2459e5352d8bd624f618a"
+      },
+      {
+        "slug": "animated-list",
+        "name": "Animated List",
+        "evidencePath": "apps/www/content/docs/components/animated-list.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/animated-list",
+        "sourcePath": "apps/www/registry/magicui/animated-list.tsx",
+        "status": "verified",
+        "sourceSha256": "9363c5afa61d7aab1919b4500f7325cc8871b35103d5dd60a2a1625fe5e7dc58"
+      },
+      {
+        "slug": "animated-shiny-text",
+        "name": "Animated Shiny Text",
+        "evidencePath": "apps/www/content/docs/components/animated-shiny-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/animated-shiny-text",
+        "sourcePath": "apps/www/registry/magicui/animated-shiny-text.tsx",
+        "status": "verified",
+        "sourceSha256": "3743a0a0b4894840a96bacd839e493872bac484a940684f91fd23a1784c00fbb"
+      },
+      {
+        "slug": "animated-theme-toggler",
+        "name": "Animated Theme Toggler",
+        "evidencePath": "apps/www/content/docs/components/animated-theme-toggler.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/animated-theme-toggler",
+        "sourcePath": "apps/www/registry/magicui/animated-theme-toggler.tsx",
+        "status": "verified",
+        "sourceSha256": "5d09afdb5968e9f7f3967943c27103d727f264fdd51fa14b10a4b3130a1970a8"
+      },
+      {
+        "slug": "aurora-text",
+        "name": "Aurora Text",
+        "evidencePath": "apps/www/content/docs/components/aurora-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/aurora-text",
+        "sourcePath": "apps/www/registry/magicui/aurora-text.tsx",
+        "status": "verified",
+        "sourceSha256": "c7bd0b72a093084a881416975249c507ddd715249ac5832a9161538eeef29927"
+      },
+      {
+        "slug": "avatar-circles",
+        "name": "Avatar Circles",
+        "evidencePath": "apps/www/content/docs/components/avatar-circles.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/avatar-circles",
+        "sourcePath": "apps/www/registry/magicui/avatar-circles.tsx",
+        "status": "verified",
+        "sourceSha256": "e0900fa87df8042ad4f98d1ec8168b1504b207eb0211ed19b1ba079d1f9741dd"
+      },
+      {
+        "slug": "backlight",
+        "name": "Backlight",
+        "evidencePath": "apps/www/content/docs/components/backlight.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/backlight",
+        "sourcePath": "apps/www/registry/magicui/backlight.tsx",
+        "status": "verified",
+        "sourceSha256": "d302fbcbfa80f42cf59f3ffbf4451627f6a79d9206d6e3bc1fb3f65511515108"
+      },
+      {
+        "slug": "bento-grid",
+        "name": "Bento Grid",
+        "evidencePath": "apps/www/content/docs/components/bento-grid.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/bento-grid",
+        "sourcePath": "apps/www/registry/magicui/bento-grid.tsx",
+        "status": "verified",
+        "sourceSha256": "9c2abcb2a4e51519e56d510299771a2d0e170ab9927a9a792a58614b1837ed47"
+      },
+      {
+        "slug": "blur-fade",
+        "name": "Blur Fade",
+        "evidencePath": "apps/www/content/docs/components/blur-fade.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/blur-fade",
+        "sourcePath": "apps/www/registry/magicui/blur-fade.tsx",
+        "status": "verified",
+        "sourceSha256": "99a8e83aa8817f48e26d921e959ff9abefb5c2f1f0b72b166ed95e88e015949f"
+      },
+      {
+        "slug": "border-beam",
+        "name": "Border Beam",
+        "evidencePath": "apps/www/content/docs/components/border-beam.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/border-beam",
+        "sourcePath": "apps/www/registry/magicui/border-beam.tsx",
+        "status": "verified",
+        "sourceSha256": "ccdfb52cb8f2089e7823a9edfe9c3a52e52ab6759ed5b91d184b1e2bb80cf414"
+      },
+      {
+        "slug": "code-comparison",
+        "name": "Code Comparison",
+        "evidencePath": "apps/www/content/docs/components/code-comparison.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/code-comparison",
+        "sourcePath": "apps/www/registry/magicui/code-comparison.tsx",
+        "status": "verified",
+        "sourceSha256": "265f1ae0a56c5b099dee546c9caf47ca1c8469a8e14720d045a4354d4c29f12c"
+      },
+      {
+        "slug": "comic-text",
+        "name": "Comic Text",
+        "evidencePath": "apps/www/content/docs/components/comic-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/comic-text",
+        "sourcePath": "apps/www/registry/magicui/comic-text.tsx",
+        "status": "verified",
+        "sourceSha256": "d259aa2d9ef9fadcfd565a9bf29557660c511a08e3c18b675dd4b3d731417113"
+      },
+      {
+        "slug": "confetti",
+        "name": "Confetti",
+        "evidencePath": "apps/www/content/docs/components/confetti.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/confetti",
+        "sourcePath": "apps/www/registry/magicui/confetti.tsx",
+        "status": "verified",
+        "sourceSha256": "c2a713b9a768d0f62f2c67837c441586de02a744b528c91548d043d8cb3fc8a6"
+      },
+      {
+        "slug": "cool-mode",
+        "name": "Cool Mode",
+        "evidencePath": "apps/www/content/docs/components/cool-mode.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/cool-mode",
+        "sourcePath": "apps/www/registry/magicui/cool-mode.tsx",
+        "status": "verified",
+        "sourceSha256": "becd2f4a1438403960739d12b6cfc19fe8ebb0e769238f6b0266a202d425a5e2"
+      },
+      {
+        "slug": "dia-text-reveal",
+        "name": "Dia Text Reveal",
+        "evidencePath": "apps/www/content/docs/components/dia-text-reveal.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/dia-text-reveal",
+        "sourcePath": "apps/www/registry/magicui/dia-text-reveal.tsx",
+        "status": "verified",
+        "sourceSha256": "7611d11b14175e074876cb94d21deca1da3e2b7d2cc7993ef2d28a0caa653d24"
+      },
+      {
+        "slug": "dither-field",
+        "name": "Dither Field",
+        "evidencePath": "apps/www/content/docs/components/dither-field.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/dither-field",
+        "sourcePath": "apps/www/registry/magicui/dither-field.tsx",
+        "status": "verified",
+        "sourceSha256": "9a566b684f310e945e057a206ba9a9280d21e721f0df4b5d08ff077a6f5008a0"
+      },
+      {
+        "slug": "dock",
+        "name": "Dock",
+        "evidencePath": "apps/www/content/docs/components/dock.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/dock",
+        "sourcePath": "apps/www/registry/magicui/dock.tsx",
+        "status": "verified",
+        "sourceSha256": "c12d578d4a273036fa435b67d8374d6fe9c7bcb962665cefc7b851aa86d12441"
+      },
+      {
+        "slug": "dot-pattern",
+        "name": "Dot Pattern",
+        "evidencePath": "apps/www/content/docs/components/dot-pattern.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/dot-pattern",
+        "sourcePath": "apps/www/registry/magicui/dot-pattern.tsx",
+        "status": "verified",
+        "sourceSha256": "23020b74a7060b1d83a57a9c221b615790cc69d3e073e911a55e0b6584981e58"
+      },
+      {
+        "slug": "dotted-map",
+        "name": "Dotted Map",
+        "evidencePath": "apps/www/content/docs/components/dotted-map.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/dotted-map",
+        "sourcePath": "apps/www/registry/magicui/dotted-map.tsx",
+        "status": "verified",
+        "sourceSha256": "027142db369f710c2b368ab2be41782dc0022acacdf4631c5115ef7537dee989"
+      },
+      {
+        "slug": "file-tree",
+        "name": "File Tree",
+        "evidencePath": "apps/www/content/docs/components/file-tree.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/file-tree",
+        "sourcePath": "apps/www/registry/magicui/file-tree.tsx",
+        "status": "verified",
+        "sourceSha256": "19f8c8923a3aba1ef840b8a2c0eca1c7e4772f850140c38a532c0cb2d4d20875"
+      },
+      {
+        "slug": "flickering-grid",
+        "name": "Flickering Grid",
+        "evidencePath": "apps/www/content/docs/components/flickering-grid.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/flickering-grid",
+        "sourcePath": "apps/www/registry/magicui/flickering-grid.tsx",
+        "status": "verified",
+        "sourceSha256": "16e5ee59fda4298a8e2210b38ad260b9c278ab8cf4a0817ed410d9e78edbdc3b"
+      },
+      {
+        "slug": "floating-3d-particles",
+        "name": "Floating 3d Particles",
+        "evidencePath": "apps/www/content/docs/components/floating-3d-particles.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/floating-3d-particles",
+        "sourcePath": "apps/www/registry/magicui/floating-3d-particles.tsx",
+        "status": "verified",
+        "sourceSha256": "282d0f8a54a98b8617ee286a07c494e4212a26134af97cc58b581dca18070b1e"
+      },
+      {
+        "slug": "glare-hover",
+        "name": "Glare Hover",
+        "evidencePath": "apps/www/content/docs/components/glare-hover.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/glare-hover",
+        "sourcePath": "apps/www/registry/magicui/glare-hover.tsx",
+        "status": "verified",
+        "sourceSha256": "db8084ae31fb41978ce5c2fc164e7d2c63cf414e3817fe444dca4ed177c9986f"
+      },
+      {
+        "slug": "globe",
+        "name": "Globe",
+        "evidencePath": "apps/www/content/docs/components/globe.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/globe",
+        "sourcePath": "apps/www/registry/magicui/globe.tsx",
+        "status": "verified",
+        "sourceSha256": "76422bf378c6503883706fe7af90132f7716dbe383fab7728a95c95e4d16cfd0"
+      },
+      {
+        "slug": "glyph-matrix",
+        "name": "Glyph Matrix",
+        "evidencePath": "apps/www/content/docs/components/glyph-matrix.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/glyph-matrix",
+        "sourcePath": "apps/www/registry/magicui/glyph-matrix.tsx",
+        "status": "verified",
+        "sourceSha256": "0c4c11f8a81dab493b0adbf9ed3dd7342c64fd8957926a4e39b31294b1853633"
+      },
+      {
+        "slug": "grid-pattern",
+        "name": "Grid Pattern",
+        "evidencePath": "apps/www/content/docs/components/grid-pattern.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/grid-pattern",
+        "sourcePath": "apps/www/registry/magicui/grid-pattern.tsx",
+        "status": "verified",
+        "sourceSha256": "1d1caaf01de0a1ebfdffea1163535f8fbfdfbee33cd0a640e09388815d1823df"
+      },
+      {
+        "slug": "hero-video-dialog",
+        "name": "Hero Video Dialog",
+        "evidencePath": "apps/www/content/docs/components/hero-video-dialog.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/hero-video-dialog",
+        "sourcePath": "apps/www/registry/magicui/hero-video-dialog.tsx",
+        "status": "verified",
+        "sourceSha256": "8a7a25227054b5b747e77efe12aacf3e4fff4410a55e4bcd8fda6c5bcf71b670"
+      },
+      {
+        "slug": "hexagon-pattern",
+        "name": "Hexagon Pattern",
+        "evidencePath": "apps/www/content/docs/components/hexagon-pattern.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/hexagon-pattern",
+        "sourcePath": "apps/www/registry/magicui/hexagon-pattern.tsx",
+        "status": "verified",
+        "sourceSha256": "466ed6cafc0de757a37ced4b3659e6713d98dd6f97325982813f5f390d97ad68"
+      },
+      {
+        "slug": "highlighter",
+        "name": "Highlighter",
+        "evidencePath": "apps/www/content/docs/components/highlighter.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/highlighter",
+        "sourcePath": "apps/www/registry/magicui/highlighter.tsx",
+        "status": "verified",
+        "sourceSha256": "521c876ac04938ae747126a5277c14c6eb19114a9a09c3567249a7d2ee2af5b2"
+      },
+      {
+        "slug": "hyper-text",
+        "name": "Hyper Text",
+        "evidencePath": "apps/www/content/docs/components/hyper-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/hyper-text",
+        "sourcePath": "apps/www/registry/magicui/hyper-text.tsx",
+        "status": "verified",
+        "sourceSha256": "12a2f5aa5d53e20ccbe611bde8057083451bda69a31318db166f758289cb93e8"
+      },
+      {
+        "slug": "icon-cloud",
+        "name": "Icon Cloud",
+        "evidencePath": "apps/www/content/docs/components/icon-cloud.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/icon-cloud",
+        "sourcePath": "apps/www/registry/magicui/icon-cloud.tsx",
+        "status": "verified",
+        "sourceSha256": "6f444da87b450d27c3496ac613d128b92d9c6c150b8ca9bd50df77dbc7098dbb"
+      },
+      {
+        "slug": "index",
+        "name": "Index",
+        "evidencePath": "apps/www/content/docs/components/index.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/index",
+        "reason": "目录首页",
+        "status": "excluded"
+      },
+      {
+        "slug": "interactive-grid-pattern",
+        "name": "Interactive Grid Pattern",
+        "evidencePath": "apps/www/content/docs/components/interactive-grid-pattern.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/interactive-grid-pattern",
+        "sourcePath": "apps/www/registry/magicui/interactive-grid-pattern.tsx",
+        "status": "verified",
+        "sourceSha256": "953385a7fae475dac73f5a88de878cfd8dab1ea5b83a95638ef06bbb10f0a6e2"
+      },
+      {
+        "slug": "interactive-hover-button",
+        "name": "Interactive Hover Button",
+        "evidencePath": "apps/www/content/docs/components/interactive-hover-button.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/interactive-hover-button",
+        "sourcePath": "apps/www/registry/magicui/interactive-hover-button.tsx",
+        "status": "verified",
+        "sourceSha256": "ab16b3a2efea7fcc84a0eddeb7dad5304b403f89d22e056427fd3f905baaa0de"
+      },
+      {
+        "slug": "iphone",
+        "name": "Iphone",
+        "evidencePath": "apps/www/content/docs/components/iphone.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/iphone",
+        "sourcePath": "apps/www/registry/magicui/iphone.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "kinetic-text",
+        "name": "Kinetic Text",
+        "evidencePath": "apps/www/content/docs/components/kinetic-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/kinetic-text",
+        "sourcePath": "apps/www/registry/magicui/kinetic-text.tsx",
+        "status": "verified",
+        "sourceSha256": "a02ab6c77ae376778fec3c27b0b1c9d0d7ec0f7e0ac9434d0716eb217556c355"
+      },
+      {
+        "slug": "lens",
+        "name": "Lens",
+        "evidencePath": "apps/www/content/docs/components/lens.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/lens",
+        "sourcePath": "apps/www/registry/magicui/lens.tsx",
+        "status": "verified",
+        "sourceSha256": "85e2ae91387ee22d1492224e5767788653b5954a2d65ec0fd59ca023dae6f0e3"
+      },
+      {
+        "slug": "light-rays",
+        "name": "Light Rays",
+        "evidencePath": "apps/www/content/docs/components/light-rays.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/light-rays",
+        "sourcePath": "apps/www/registry/magicui/light-rays.tsx",
+        "status": "verified",
+        "sourceSha256": "e0b8d42d19a7b05b80f69bf023dadc24143d6b7b75da113bd158eddbf36d46bf"
+      },
+      {
+        "slug": "line-shadow-text",
+        "name": "Line Shadow Text",
+        "evidencePath": "apps/www/content/docs/components/line-shadow-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/line-shadow-text",
+        "sourcePath": "apps/www/registry/magicui/line-shadow-text.tsx",
+        "status": "verified",
+        "sourceSha256": "5103c5e2c2d30325d8581c1d172837b0040810f7361080208ecba1556bd52afa"
+      },
+      {
+        "slug": "magic-card",
+        "name": "Magic Card",
+        "evidencePath": "apps/www/content/docs/components/magic-card.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/magic-card",
+        "sourcePath": "apps/www/registry/magicui/magic-card.tsx",
+        "status": "verified",
+        "sourceSha256": "b6ed8ac1dda703f9d7b1b89bbca0162d5ae17c8144c947d663cdac35c29b47a2"
+      },
+      {
+        "slug": "marquee",
+        "name": "Marquee",
+        "evidencePath": "apps/www/content/docs/components/marquee.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/marquee",
+        "sourcePath": "apps/www/registry/magicui/marquee.tsx",
+        "status": "verified",
+        "sourceSha256": "779f360a107409bfa35cda13bcef7d54cd620a15ab4a0ee50412442a4dd6b9c7"
+      },
+      {
+        "slug": "meteors",
+        "name": "Meteors",
+        "evidencePath": "apps/www/content/docs/components/meteors.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/meteors",
+        "sourcePath": "apps/www/registry/magicui/meteors.tsx",
+        "status": "verified",
+        "sourceSha256": "0730d0d6449fb3fb098a5e9edc80d066bdf06ebbb1d1e598b8fb6a10ff4a5ff9"
+      },
+      {
+        "slug": "morphing-text",
+        "name": "Morphing Text",
+        "evidencePath": "apps/www/content/docs/components/morphing-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/morphing-text",
+        "sourcePath": "apps/www/registry/magicui/morphing-text.tsx",
+        "status": "verified",
+        "sourceSha256": "8475ec9beae637a2af6183ed1f91227d0e048f93051352faa0e8d921b2c53d62"
+      },
+      {
+        "slug": "neon-gradient-card",
+        "name": "Neon Gradient Card",
+        "evidencePath": "apps/www/content/docs/components/neon-gradient-card.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/neon-gradient-card",
+        "sourcePath": "apps/www/registry/magicui/neon-gradient-card.tsx",
+        "status": "verified",
+        "sourceSha256": "bd96e18be176f3f2365cf27d686bf31d6f062c0abb707ca21e88079ab28f76ed"
+      },
+      {
+        "slug": "noise-texture",
+        "name": "Noise Texture",
+        "evidencePath": "apps/www/content/docs/components/noise-texture.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/noise-texture",
+        "sourcePath": "apps/www/registry/magicui/noise-texture.tsx",
+        "status": "verified",
+        "sourceSha256": "90cad110cf368c95bd40edcdfe64d52c6aacb0656996e20867562787f4ca4c1c"
+      },
+      {
+        "slug": "number-ticker",
+        "name": "Number Ticker",
+        "evidencePath": "apps/www/content/docs/components/number-ticker.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/number-ticker",
+        "sourcePath": "apps/www/registry/magicui/number-ticker.tsx",
+        "status": "verified",
+        "sourceSha256": "0f7dcbc6a1962615a877590304e846f33d390002a51f2226f544938577c220f4"
+      },
+      {
+        "slug": "orbiting-circles",
+        "name": "Orbiting Circles",
+        "evidencePath": "apps/www/content/docs/components/orbiting-circles.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/orbiting-circles",
+        "sourcePath": "apps/www/registry/magicui/orbiting-circles.tsx",
+        "status": "verified",
+        "sourceSha256": "859b88b6c22144e5cd4bf04ab49d339090eea13b422d3085a80584e6b9d4da68"
+      },
+      {
+        "slug": "particles",
+        "name": "Particles",
+        "evidencePath": "apps/www/content/docs/components/particles.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/particles",
+        "sourcePath": "apps/www/registry/magicui/particles.tsx",
+        "status": "verified",
+        "sourceSha256": "6d5461967cef426b1c90e6eeb472ce53fdeff859d6907ed1759a7d2b7c9a5af8"
+      },
+      {
+        "slug": "pixel-image",
+        "name": "Pixel Image",
+        "evidencePath": "apps/www/content/docs/components/pixel-image.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/pixel-image",
+        "sourcePath": "apps/www/registry/magicui/pixel-image.tsx",
+        "status": "verified",
+        "sourceSha256": "d569ada0c677d060361456f4fe9467b9fc7b5b788d54bb77a56e259e3c7c3ade"
+      },
+      {
+        "slug": "pointer",
+        "name": "Pointer",
+        "evidencePath": "apps/www/content/docs/components/pointer.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/pointer",
+        "sourcePath": "apps/www/registry/magicui/pointer.tsx",
+        "status": "verified",
+        "sourceSha256": "f46b0109767ca079e5bc87ccbaac0091216ad84c3da09b15b7c176664aff9e6f"
+      },
+      {
+        "slug": "progressive-blur",
+        "name": "Progressive Blur",
+        "evidencePath": "apps/www/content/docs/components/progressive-blur.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/progressive-blur",
+        "sourcePath": "apps/www/registry/magicui/progressive-blur.tsx",
+        "status": "verified",
+        "sourceSha256": "2d1a95b26a66b707cd786c626e3fe7819330d7ec585618afb301e6cd776d811b"
+      },
+      {
+        "slug": "pulsating-button",
+        "name": "Pulsating Button",
+        "evidencePath": "apps/www/content/docs/components/pulsating-button.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/pulsating-button",
+        "sourcePath": "apps/www/registry/magicui/pulsating-button.tsx",
+        "status": "verified",
+        "sourceSha256": "f73dd2d7da811ea0202b5bab7d441562f48772a55459b26316c8dc836ee852ca"
+      },
+      {
+        "slug": "rainbow-button",
+        "name": "Rainbow Button",
+        "evidencePath": "apps/www/content/docs/components/rainbow-button.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/rainbow-button",
+        "sourcePath": "apps/www/registry/magicui/rainbow-button.tsx",
+        "status": "verified",
+        "sourceSha256": "cda40de677181acd8690cd24bad7f734753fec3b2d921206e733f7d6a4e36ea0"
+      },
+      {
+        "slug": "retro-grid",
+        "name": "Retro Grid",
+        "evidencePath": "apps/www/content/docs/components/retro-grid.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/retro-grid",
+        "sourcePath": "apps/www/registry/magicui/retro-grid.tsx",
+        "status": "verified",
+        "sourceSha256": "7434890f7345291453245866ae78f3f8d622a75a4e3b806729ca33c995ef6142"
+      },
+      {
+        "slug": "ripple",
+        "name": "Ripple",
+        "evidencePath": "apps/www/content/docs/components/ripple.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/ripple",
+        "sourcePath": "apps/www/registry/magicui/ripple.tsx",
+        "status": "verified",
+        "sourceSha256": "1ac207017c0f4e993f83a1ead8b8a1b4a92286ef1595a297aba79782b2616eaf"
+      },
+      {
+        "slug": "ripple-button",
+        "name": "Ripple Button",
+        "evidencePath": "apps/www/content/docs/components/ripple-button.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/ripple-button",
+        "sourcePath": "apps/www/registry/magicui/ripple-button.tsx",
+        "status": "verified",
+        "sourceSha256": "446f62f2971876799014f6fab30ee76d03b022de2411c960d491c67b31b353fa"
+      },
+      {
+        "slug": "safari",
+        "name": "Safari",
+        "evidencePath": "apps/www/content/docs/components/safari.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/safari",
+        "sourcePath": "apps/www/registry/magicui/safari.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "scroll-based-velocity",
+        "name": "Scroll Based Velocity",
+        "evidencePath": "apps/www/content/docs/components/scroll-based-velocity.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/scroll-based-velocity",
+        "sourcePath": "apps/www/registry/magicui/scroll-based-velocity.tsx",
+        "status": "verified",
+        "sourceSha256": "17cebe769a2337587bcb0e8e5d3ebd71f5b7ffc27ad1f6f59a8971f5d277b844"
+      },
+      {
+        "slug": "scroll-progress",
+        "name": "Scroll Progress",
+        "evidencePath": "apps/www/content/docs/components/scroll-progress.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/scroll-progress",
+        "sourcePath": "apps/www/registry/magicui/scroll-progress.tsx",
+        "status": "verified",
+        "sourceSha256": "4d79d33956520a69ff3c74509deaee7be6036125b0e0fb54078eba7eeefe894a"
+      },
+      {
+        "slug": "shimmer-button",
+        "name": "Shimmer Button",
+        "evidencePath": "apps/www/content/docs/components/shimmer-button.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/shimmer-button",
+        "sourcePath": "apps/www/registry/magicui/shimmer-button.tsx",
+        "status": "verified",
+        "sourceSha256": "c85ffda63ba086d2078a8dacffdfc25f0b106e1566362fa251888a214ee3c010"
+      },
+      {
+        "slug": "shine-border",
+        "name": "Shine Border",
+        "evidencePath": "apps/www/content/docs/components/shine-border.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/shine-border",
+        "sourcePath": "apps/www/registry/magicui/shine-border.tsx",
+        "status": "verified",
+        "sourceSha256": "c9344b563c2427f26393f6f5e2fe5c72d6a3fcb4b90b8f073ebad515e963c46c"
+      },
+      {
+        "slug": "shiny-button",
+        "name": "Shiny Button",
+        "evidencePath": "apps/www/content/docs/components/shiny-button.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/shiny-button",
+        "sourcePath": "apps/www/registry/magicui/shiny-button.tsx",
+        "status": "verified",
+        "sourceSha256": "916c8b8ffe1a018b560dff80aed78cdfaeded889bcbec70e3fe34618d5073abf"
+      },
+      {
+        "slug": "smooth-cursor",
+        "name": "Smooth Cursor",
+        "evidencePath": "apps/www/content/docs/components/smooth-cursor.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/smooth-cursor",
+        "sourcePath": "apps/www/registry/magicui/smooth-cursor.tsx",
+        "status": "verified",
+        "sourceSha256": "fa49d23c7e404accf04b2f32274c02d9a01c0d4fdc14e88e8347911a37942877"
+      },
+      {
+        "slug": "sparkles-text",
+        "name": "Sparkles Text",
+        "evidencePath": "apps/www/content/docs/components/sparkles-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/sparkles-text",
+        "sourcePath": "apps/www/registry/magicui/sparkles-text.tsx",
+        "status": "verified",
+        "sourceSha256": "bab902a2260bcf17ae0065d13e0a231ddc0ec3a9ab74da164998ed1d4a330697"
+      },
+      {
+        "slug": "spinning-text",
+        "name": "Spinning Text",
+        "evidencePath": "apps/www/content/docs/components/spinning-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/spinning-text",
+        "sourcePath": "apps/www/registry/magicui/spinning-text.tsx",
+        "status": "verified",
+        "sourceSha256": "55726f972d09705b0cd10e8739e74afe8d11b7164537554f99905267e456dafa"
+      },
+      {
+        "slug": "striped-pattern",
+        "name": "Striped Pattern",
+        "evidencePath": "apps/www/content/docs/components/striped-pattern.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/striped-pattern",
+        "sourcePath": "apps/www/registry/magicui/striped-pattern.tsx",
+        "status": "verified",
+        "sourceSha256": "e7616db6087216fc5e8ad0e0aa3fada349ea238a651d85ef4986c88f1f070966"
+      },
+      {
+        "slug": "terminal",
+        "name": "Terminal",
+        "evidencePath": "apps/www/content/docs/components/terminal.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/terminal",
+        "sourcePath": "apps/www/registry/magicui/terminal.tsx",
+        "status": "verified",
+        "sourceSha256": "a0ece03773e1a17862e049f11f72647b5db44dc1400473bdecd3c0e81f43f2d7"
+      },
+      {
+        "slug": "text-3d-flip",
+        "name": "Text 3d Flip",
+        "evidencePath": "apps/www/content/docs/components/text-3d-flip.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/text-3d-flip",
+        "sourcePath": "apps/www/registry/magicui/text-3d-flip.tsx",
+        "status": "verified",
+        "sourceSha256": "d0ec56314f80b3e1ca9a56bc2b690ab379dcda2306562849fd137ab59ea14615"
+      },
+      {
+        "slug": "text-animate",
+        "name": "Text Animate",
+        "evidencePath": "apps/www/content/docs/components/text-animate.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/text-animate",
+        "sourcePath": "apps/www/registry/magicui/text-animate.tsx",
+        "status": "verified",
+        "sourceSha256": "0ebece79c412661f57bc0489416b55a376e9f006e0f558162bb6e91f814a99a6"
+      },
+      {
+        "slug": "text-reveal",
+        "name": "Text Reveal",
+        "evidencePath": "apps/www/content/docs/components/text-reveal.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/text-reveal",
+        "sourcePath": "apps/www/registry/magicui/text-reveal.tsx",
+        "status": "verified",
+        "sourceSha256": "af69b435aa66a762af04d7d85b8578627ad9fb6541d01170135756e647d36240"
+      },
+      {
+        "slug": "tweet-card",
+        "name": "Tweet Card",
+        "evidencePath": "apps/www/content/docs/components/tweet-card.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/tweet-card",
+        "sourcePath": "apps/www/registry/magicui/tweet-card.tsx",
+        "status": "verified",
+        "sourceSha256": "c7d2ad4ed54bfa57c45c3484da3c20e5a5a3cc6db442b932f585f8ea37776c2c"
+      },
+      {
+        "slug": "typing-animation",
+        "name": "Typing Animation",
+        "evidencePath": "apps/www/content/docs/components/typing-animation.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/typing-animation",
+        "sourcePath": "apps/www/registry/magicui/typing-animation.tsx",
+        "status": "verified",
+        "sourceSha256": "f055ad4ad8591f70af7a575572a8ba9909344afa98de26e0048d1ad4a66b9683"
+      },
+      {
+        "slug": "video-text",
+        "name": "Video Text",
+        "evidencePath": "apps/www/content/docs/components/video-text.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/video-text",
+        "sourcePath": "apps/www/registry/magicui/video-text.tsx",
+        "status": "verified",
+        "sourceSha256": "93fdb8caeb85d84700b78a14cfccc471d1b364b4c23bab702eb0ef832683e0dd"
+      },
+      {
+        "slug": "warp-background",
+        "name": "Warp Background",
+        "evidencePath": "apps/www/content/docs/components/warp-background.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/warp-background",
+        "sourcePath": "apps/www/registry/magicui/warp-background.tsx",
+        "status": "verified",
+        "sourceSha256": "614bdf2b7ca3793525288a1858504c03d97513731c20fa83cdc496e937c7e230"
+      },
+      {
+        "slug": "word-rotate",
+        "name": "Word Rotate",
+        "evidencePath": "apps/www/content/docs/components/word-rotate.mdx",
+        "documentationUrl": "https://magicui.design/docs/components/word-rotate",
+        "sourcePath": "apps/www/registry/magicui/word-rotate.tsx",
+        "status": "verified",
+        "sourceSha256": "201852c2ddd0c63f1cefa730c50f97d88c1d4ee4b7158ca35032b8efc91d2293"
+      }
+    ]
+  },
+  {
+    "id": "motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "checkedAt": "2026-11-23T07:37:30.321Z",
+    "scope": "固定主站 docs 与 components/core；按文章对应实现收录。",
+    "directoryEvidence": [
+      "app/docs",
+      "components/core"
+    ],
+    "workspaces": [
+      "package.json"
+    ],
+    "additionalNotices": [
+      "LICENCE.md"
+    ],
+    "presentations": {
+      "registryFiles": 1,
+      "demoFiles": 0,
+      "storybook": false
+    },
+    "license": {
+      "id": "MIT",
+      "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+      "sha256": "f668f5ef3635eb906f10b1eea9a32e449eb6e1a183ab6879ef6d56c0980dd2f3",
+      "copyrightNotice": "Copyright (c) 2024 ibelick"
+    },
+    "paid": null,
+    "items": [
+      {
+        "slug": "accordion",
+        "name": "Accordion",
+        "evidencePath": "app/docs/accordion/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/accordion/page.mdx",
+        "sourcePath": "components/core/accordion.tsx",
+        "status": "verified",
+        "sourceSha256": "5de8206a53d083d3c5d4503fc4d203efaed734ea904de4fd77b33c1ebc991b7c"
+      },
+      {
+        "slug": "animated-background",
+        "name": "Animated Background",
+        "evidencePath": "app/docs/animated-background/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/page.mdx",
+        "sourcePath": "components/core/animated-background.tsx",
+        "status": "verified",
+        "sourceSha256": "fa592713c408eaf58b21976c20737d84239c42a0b7e47cf9e7843121b1c0852c"
+      },
+      {
+        "slug": "animated-group",
+        "name": "Animated Group",
+        "evidencePath": "app/docs/animated-group/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-group/page.mdx",
+        "sourcePath": "components/core/animated-group.tsx",
+        "status": "verified",
+        "sourceSha256": "0c162bbdd3c332e7aa113cd7ddfa7ac36de3184866cb82ad9140525561e08c35"
+      },
+      {
+        "slug": "animated-number",
+        "name": "Animated Number",
+        "evidencePath": "app/docs/animated-number/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-number/page.mdx",
+        "sourcePath": "components/core/animated-number.tsx",
+        "status": "verified",
+        "sourceSha256": "3b4a9f3262cb79527fba01a76576e920e340137f0643bf34a7732f7f8b1ff792"
+      },
+      {
+        "slug": "border-trail",
+        "name": "Border Trail",
+        "evidencePath": "app/docs/border-trail/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/border-trail/page.mdx",
+        "sourcePath": "components/core/border-trail.tsx",
+        "status": "verified",
+        "sourceSha256": "6b6334b83c97304c68143a45971fe492aaf24676047d05e4fec13cd42cefe916"
+      },
+      {
+        "slug": "carousel",
+        "name": "Carousel",
+        "evidencePath": "app/docs/carousel/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/carousel/page.mdx",
+        "sourcePath": "components/core/carousel.tsx",
+        "status": "verified",
+        "sourceSha256": "7ba8079ae027252f34ba5707e057182d87a8243da61556a3192513f1924beff9"
+      },
+      {
+        "slug": "cursor",
+        "name": "Cursor",
+        "evidencePath": "app/docs/cursor/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/cursor/page.mdx",
+        "sourcePath": "components/core/cursor.tsx",
+        "status": "verified",
+        "sourceSha256": "e856a3aa32030525929b0e2262565b33859f9a16175b3ebf4ef220bcd7e18fc6"
+      },
+      {
+        "slug": "dialog",
+        "name": "Dialog",
+        "evidencePath": "app/docs/dialog/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dialog/page.mdx",
+        "sourcePath": "components/core/dialog.tsx",
+        "status": "verified",
+        "sourceSha256": "11ab87b504cb42e778f947ad722925b051b977f62638741402f170a57ca6ba2d"
+      },
+      {
+        "slug": "disclosure",
+        "name": "Disclosure",
+        "evidencePath": "app/docs/disclosure/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/disclosure/page.mdx",
+        "sourcePath": "components/core/disclosure.tsx",
+        "status": "verified",
+        "sourceSha256": "6ff585f95b063f1fdcff31c117051f732ef247a99fe039fe500bcccb3dc8bd40"
+      },
+      {
+        "slug": "dock",
+        "name": "Dock",
+        "evidencePath": "app/docs/dock/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dock/page.mdx",
+        "sourcePath": "components/core/dock.tsx",
+        "status": "verified",
+        "sourceSha256": "5b624424f0fd8b66f174ecbd4e0d8c260f438d933963126bf34298eadcebf719"
+      },
+      {
+        "slug": "glow-effect",
+        "name": "Glow Effect",
+        "evidencePath": "app/docs/glow-effect/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/glow-effect/page.mdx",
+        "sourcePath": "components/core/glow-effect.tsx",
+        "status": "verified",
+        "sourceSha256": "cd9f31a6d7cf261801569547241530794f578b37b946ff320bd6192897658949"
+      },
+      {
+        "slug": "image-comparison",
+        "name": "Image Comparison",
+        "evidencePath": "app/docs/image-comparison/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/image-comparison/page.mdx",
+        "sourcePath": "components/core/image-comparison.tsx",
+        "status": "verified",
+        "sourceSha256": "010bb85a8051bcb341974eb9a1f3ec65ca0eecb8281d5dab8c082bfaa06ed08a"
+      },
+      {
+        "slug": "in-view",
+        "name": "In View",
+        "evidencePath": "app/docs/in-view/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/in-view/page.mdx",
+        "sourcePath": "components/core/in-view.tsx",
+        "status": "verified",
+        "sourceSha256": "8504e2e6fd2126619be6170132c8557fb2070a6a5225587cd2813f1f83b1e468"
+      },
+      {
+        "slug": "infinite-slider",
+        "name": "Infinite Slider",
+        "evidencePath": "app/docs/infinite-slider/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/infinite-slider/page.mdx",
+        "sourcePath": "components/core/infinite-slider.tsx",
+        "status": "verified",
+        "sourceSha256": "66bca95cd394826200cca57d9efd1824de9d08df40ecfb7dd5c61946ec6773c0"
+      },
+      {
+        "slug": "installation",
+        "name": "Installation",
+        "evidencePath": "app/docs/installation/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/installation/page.mdx",
+        "reason": "安装指南",
+        "status": "excluded"
+      },
+      {
+        "slug": "magnetic",
+        "name": "Magnetic",
+        "evidencePath": "app/docs/magnetic/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/magnetic/page.mdx",
+        "sourcePath": "components/core/magnetic.tsx",
+        "status": "verified",
+        "sourceSha256": "3fd95392d2c7929336a25e513130c26ae4b57af695fceb01378800cd10522762"
+      },
+      {
+        "slug": "morphing-dialog",
+        "name": "Morphing Dialog",
+        "evidencePath": "app/docs/morphing-dialog/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-dialog/page.mdx",
+        "sourcePath": "components/core/morphing-dialog.tsx",
+        "status": "verified",
+        "sourceSha256": "3783289015c56be36cd74701468a4d2aa345b48676b7fa12964ace9558e4e33e"
+      },
+      {
+        "slug": "morphing-popover",
+        "name": "Morphing Popover",
+        "evidencePath": "app/docs/morphing-popover/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-popover/page.mdx",
+        "sourcePath": "components/core/morphing-popover.tsx",
+        "status": "verified",
+        "sourceSha256": "72811cafa2d38d548919e2742325a5360dbd698ca19baf5d1af4c3417e8c425c"
+      },
+      {
+        "slug": "progressive-blur",
+        "name": "Progressive Blur",
+        "evidencePath": "app/docs/progressive-blur/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/progressive-blur/page.mdx",
+        "sourcePath": "components/core/progressive-blur.tsx",
+        "status": "verified",
+        "sourceSha256": "28271af357f7f52bf69e6f13f3b0ac33042204e8338427881c28456419b936cd"
+      },
+      {
+        "slug": "scroll-progress",
+        "name": "Scroll Progress",
+        "evidencePath": "app/docs/scroll-progress/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/scroll-progress/page.mdx",
+        "sourcePath": "components/core/scroll-progress.tsx",
+        "status": "verified",
+        "sourceSha256": "e5decf683e55b351e971ecb47483e12169daaaf1a0a7ba079a2270d8ca6270b3"
+      },
+      {
+        "slug": "sliding-number",
+        "name": "Sliding Number",
+        "evidencePath": "app/docs/sliding-number/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/sliding-number/page.mdx",
+        "sourcePath": "components/core/sliding-number.tsx",
+        "status": "verified",
+        "sourceSha256": "cc30412f3ee6d925457e8559b7cda36faf3330e29da1e832b7a3e3bd087a6290"
+      },
+      {
+        "slug": "spinning-text",
+        "name": "Spinning Text",
+        "evidencePath": "app/docs/spinning-text/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spinning-text/page.mdx",
+        "sourcePath": "components/core/spinning-text.tsx",
+        "status": "verified",
+        "sourceSha256": "e1c49be937f4427987f650c8eb35d644d9f47095435d924e0f8f330534c32c38"
+      },
+      {
+        "slug": "spotlight",
+        "name": "Spotlight",
+        "evidencePath": "app/docs/spotlight/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spotlight/page.mdx",
+        "sourcePath": "components/core/spotlight.tsx",
+        "status": "verified",
+        "sourceSha256": "04419912db5ebe72a03199a39265a3db33398b3c48c0e854e9fb5be604700041"
+      },
+      {
+        "slug": "text-effect",
+        "name": "Text Effect",
+        "evidencePath": "app/docs/text-effect/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/page.mdx",
+        "sourcePath": "components/core/text-effect.tsx",
+        "status": "verified",
+        "sourceSha256": "4b93c0ea6b9d747d69b7a244d5279f790a11a784e73713f3fe17a636abf53484"
+      },
+      {
+        "slug": "text-loop",
+        "name": "Text Loop",
+        "evidencePath": "app/docs/text-loop/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-loop/page.mdx",
+        "sourcePath": "components/core/text-loop.tsx",
+        "status": "verified",
+        "sourceSha256": "87707ae5f7a3e13f1e6d348e735e65b05d742dc24343d20b6470f8b857d0d2d4"
+      },
+      {
+        "slug": "text-morph",
+        "name": "Text Morph",
+        "evidencePath": "app/docs/text-morph/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-morph/page.mdx",
+        "sourcePath": "components/core/text-morph.tsx",
+        "status": "verified",
+        "sourceSha256": "e3839272d22e1b041378263019d0716a29a8b99656b64eb385b66402698c9294"
+      },
+      {
+        "slug": "text-roll",
+        "name": "Text Roll",
+        "evidencePath": "app/docs/text-roll/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-roll/page.mdx",
+        "sourcePath": "components/core/text-roll.tsx",
+        "status": "verified",
+        "sourceSha256": "3b5ff3fea2734bedfe03cfe03561c3e04e5e4f97152ed3e748fb45093b716ca6"
+      },
+      {
+        "slug": "text-scramble",
+        "name": "Text Scramble",
+        "evidencePath": "app/docs/text-scramble/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-scramble/page.mdx",
+        "sourcePath": "components/core/text-scramble.tsx",
+        "status": "verified",
+        "sourceSha256": "119cda3b695ee97235ab7aaa62698a98e881d5bdc8b9c96d2597730cd07aeff2"
+      },
+      {
+        "slug": "text-shimmer",
+        "name": "Text Shimmer",
+        "evidencePath": "app/docs/text-shimmer/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-shimmer/page.mdx",
+        "sourcePath": "components/core/text-shimmer.tsx",
+        "status": "verified",
+        "sourceSha256": "a294c8a1092296a38e28128ad8f2953401fcca85b5ae29ee479bd71bfac3348e"
+      },
+      {
+        "slug": "text-shimmer-wave",
+        "name": "Text Shimmer Wave",
+        "evidencePath": "app/docs/text-shimmer-wave/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-shimmer-wave/page.mdx",
+        "sourcePath": "components/core/text-shimmer-wave.tsx",
+        "status": "verified",
+        "sourceSha256": "d2b8c2e8a5bd24ce75ded6ea559d7f660ce947e75ea9cf2be092e07f19ccb78f"
+      },
+      {
+        "slug": "tilt",
+        "name": "Tilt",
+        "evidencePath": "app/docs/tilt/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/tilt/page.mdx",
+        "sourcePath": "components/core/tilt.tsx",
+        "status": "verified",
+        "sourceSha256": "a572d002cf82f396eea5ea4e04665114bee7ed075ad0123f32bc0dfa5867abf4"
+      },
+      {
+        "slug": "toolbar-dynamic",
+        "name": "Toolbar Dynamic",
+        "evidencePath": "app/docs/toolbar-dynamic/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/toolbar-dynamic/page.mdx",
+        "sourcePath": "components/core/toolbar-dynamic.tsx",
+        "status": "verified",
+        "sourceSha256": "96ddeb748b166d7d14906800239ba1cc03ec452f007405677e5626814ae20046"
+      },
+      {
+        "slug": "toolbar-expandable",
+        "name": "Toolbar Expandable",
+        "evidencePath": "app/docs/toolbar-expandable/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/toolbar-expandable/page.mdx",
+        "sourcePath": "components/core/toolbar-expandable.tsx",
+        "status": "verified",
+        "sourceSha256": "00dafdb8ab9c667a8460b693ac7dfdab4f04057251cd374a5887aecfc103d5e1"
+      },
+      {
+        "slug": "transition-panel",
+        "name": "Transition Panel",
+        "evidencePath": "app/docs/transition-panel/page.mdx",
+        "documentationUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/transition-panel/page.mdx",
+        "sourcePath": "components/core/transition-panel.tsx",
+        "status": "verified",
+        "sourceSha256": "1b3c67058a09a560a034b7fe52ad1c205b589a63ed80055900e8a66830db0be2"
+      }
+    ]
+  },
+  {
+    "id": "cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "checkedAt": "2026-11-23T07:37:33.690Z",
+    "scope": "固定官方 Components 文档与同版免费实现。外部 Pro、独立站点及品牌复刻另计。",
+    "directoryEvidence": [
+      "apps/www/content/docs/components",
+      "apps/www/registry/default/ui"
+    ],
+    "workspaces": [
+      "package.json"
+    ],
+    "additionalNotices": [
+      "LICENSE.md"
+    ],
+    "presentations": {
+      "registryFiles": 4,
+      "demoFiles": 145,
+      "storybook": false
+    },
+    "license": {
+      "id": "MIT",
+      "url": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+      "sha256": "78045e58dfd5f039ad350ad293da2ad9a2c0362b82dadb069b1c10be382ddac7",
+      "copyrightNotice": "Copyright (c) 2023 Jordan-Gilliam"
+    },
+    "paid": null,
+    "items": [
+      {
+        "slug": "agent-suggest-card-stack",
+        "name": "Agent Suggest Card Stack",
+        "evidencePath": "apps/www/content/docs/components/agent-suggest-card-stack.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/agent-suggest-card-stack",
+        "sourcePath": "apps/www/registry/default/ui/agent-suggest-card-stack.tsx",
+        "status": "verified",
+        "sourceSha256": "1c38030b740de23496b416b2837994a45fa103fee4419cd9436abaa848921a40"
+      },
+      {
+        "slug": "ai-blob-warp",
+        "name": "AI Blob Warp",
+        "evidencePath": "apps/www/content/docs/components/ai-blob-warp.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/ai-blob-warp",
+        "sourcePath": "apps/www/registry/default/ui/ai-blob-warp.tsx",
+        "status": "verified",
+        "sourceSha256": "f0fb2fc4b0c9ec13d3f8b881ed783c0ddfbc8ffb78ea6fe990a248dabe65c72c"
+      },
+      {
+        "slug": "ai-instructions",
+        "name": "AI Instructions",
+        "evidencePath": "apps/www/content/docs/components/ai-instructions.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/ai-instructions",
+        "sourcePath": "apps/www/registry/default/ui/ai-instructions.tsx",
+        "status": "verified",
+        "sourceSha256": "50999d8a90d7e3a7c23e644f955a82fa569a6de6d184861b3fe7449d7606fa38"
+      },
+      {
+        "slug": "analytics-chart",
+        "name": "Analytics Chart",
+        "evidencePath": "apps/www/content/docs/components/analytics-chart.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/analytics-chart",
+        "sourcePath": "apps/www/registry/default/ui/analytics-chart.tsx",
+        "status": "verified",
+        "sourceSha256": "aced483e21c63f36d493ddf8596e4333537375ec0c5eb9668f88acae2b184add"
+      },
+      {
+        "slug": "apple-iphone-17-pro",
+        "name": "Apple Iphone 17 Pro",
+        "evidencePath": "apps/www/content/docs/components/apple-iphone-17-pro.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/apple-iphone-17-pro",
+        "sourcePath": "apps/www/registry/default/ui/apple-iphone-17-pro.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "apple-keyboard",
+        "name": "Apple Keyboard",
+        "evidencePath": "apps/www/content/docs/components/apple-keyboard.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/apple-keyboard",
+        "sourcePath": "apps/www/registry/default/ui/apple-keyboard.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "apple-pro-display-xdr",
+        "name": "Apple Pro Display Xdr",
+        "evidencePath": "apps/www/content/docs/components/apple-pro-display-xdr.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/apple-pro-display-xdr",
+        "sourcePath": "apps/www/registry/default/ui/apple-pro-display-xdr.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "apple-watch-ultra",
+        "name": "Apple Watch Ultra",
+        "evidencePath": "apps/www/content/docs/components/apple-watch-ultra.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/apple-watch-ultra",
+        "sourcePath": "apps/www/registry/default/ui/apple-watch-ultra.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "bg-animate-button",
+        "name": "Bg Animate Button",
+        "evidencePath": "apps/www/content/docs/components/bg-animate-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/bg-animate-button",
+        "sourcePath": "apps/www/registry/default/ui/bg-animate-button.tsx",
+        "status": "verified",
+        "sourceSha256": "8dba4420c01c87116e88cd766acb91ca33a824d9eec32ea12358c87c04888c4a"
+      },
+      {
+        "slug": "bg-animated-fractal-grid",
+        "name": "Bg Animated Fractal Grid",
+        "evidencePath": "apps/www/content/docs/components/bg-animated-fractal-grid.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/bg-animated-fractal-grid",
+        "sourcePath": "apps/www/registry/default/ui/bg-animated-fractal-dot-grid.tsx",
+        "status": "verified",
+        "sourceSha256": "a4ce8793b747858bd6d134c6ffcc67cf308a45dfadbc8d777186e15f77c8cc8b"
+      },
+      {
+        "slug": "bg-image-texture",
+        "name": "Bg Image Texture",
+        "evidencePath": "apps/www/content/docs/components/bg-image-texture.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/bg-image-texture",
+        "sourcePath": "apps/www/registry/default/ui/bg-image-texture.tsx",
+        "status": "verified",
+        "sourceSha256": "6d98c6cb281e5ec2abab44ee16fd6b2770f1b970c3db880b756068860631087e"
+      },
+      {
+        "slug": "bg-media",
+        "name": "Bg Media",
+        "evidencePath": "apps/www/content/docs/components/bg-media.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/bg-media",
+        "sourcePath": "apps/www/registry/default/ui/bg-media.tsx",
+        "status": "verified",
+        "sourceSha256": "f29727b7c0b7d83dda99b1f66b04d7d1933a20135f81d69b949c5ade1eccc9e1"
+      },
+      {
+        "slug": "border-beam-button",
+        "name": "Border Beam Button",
+        "evidencePath": "apps/www/content/docs/components/border-beam-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/border-beam-button",
+        "sourcePath": "apps/www/registry/default/ui/border-beam-button.tsx",
+        "status": "verified",
+        "sourceSha256": "8ad1421ddc8316f5e398bea13e1af738d7c521a9e64abb0c67cb8e0e341be9bc"
+      },
+      {
+        "slug": "border-beam-card",
+        "name": "Border Beam Card",
+        "evidencePath": "apps/www/content/docs/components/border-beam-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/border-beam-card",
+        "sourcePath": "apps/www/registry/default/ui/border-beam-card.tsx",
+        "status": "verified",
+        "sourceSha256": "8810daef32c295ab0d7dbcc39baab49e2844a58d84da7f84505263896d0887a6"
+      },
+      {
+        "slug": "border-beam-input",
+        "name": "Border Beam Input",
+        "evidencePath": "apps/www/content/docs/components/border-beam-input.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/border-beam-input",
+        "sourcePath": "apps/www/registry/default/ui/border-beam-input.tsx",
+        "status": "verified",
+        "sourceSha256": "fcb1b3e47c464b8c19302f171ecad364244731d679d581762ed7e3d4a4648411"
+      },
+      {
+        "slug": "canvas-fractal-grid",
+        "name": "Canvas Fractal Grid",
+        "evidencePath": "apps/www/content/docs/components/canvas-fractal-grid.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/canvas-fractal-grid",
+        "sourcePath": "apps/www/registry/default/ui/canvas-fractal-grid.tsx",
+        "status": "verified",
+        "sourceSha256": "33b1a319577bb367a137f4c90166328bb6ee5b828dbccf577b021293969994fa"
+      },
+      {
+        "slug": "choice-poll",
+        "name": "Choice Poll",
+        "evidencePath": "apps/www/content/docs/components/choice-poll.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/choice-poll",
+        "sourcePath": "apps/www/registry/default/ui/choice-poll.tsx",
+        "status": "verified",
+        "sourceSha256": "070403fec259f28bbb01d8d12370bf8c5ed2fdf4dc72880e6f05b8d2d162257a"
+      },
+      {
+        "slug": "circuit-board",
+        "name": "Circuit Board",
+        "evidencePath": "apps/www/content/docs/components/circuit-board.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/circuit-board",
+        "sourcePath": "apps/www/registry/default/ui/circuit-board.tsx",
+        "status": "verified",
+        "sourceSha256": "b7c7f6b68f408813e75ca5d88487407f098ea1ac97ee2192ac7257b5f59c3450"
+      },
+      {
+        "slug": "code-block",
+        "name": "Code Block",
+        "evidencePath": "apps/www/content/docs/components/code-block.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/code-block",
+        "sourcePath": "apps/www/registry/default/ui/code-block.tsx",
+        "status": "verified",
+        "sourceSha256": "6d6c66e50de2d975b6be32e30702b367a68f383595353e117016bf988251d281"
+      },
+      {
+        "slug": "collab-avatar",
+        "name": "Collab Avatar",
+        "evidencePath": "apps/www/content/docs/components/collab-avatar.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/collab-avatar",
+        "sourcePath": "apps/www/registry/default/ui/collab-avatar.tsx",
+        "status": "verified",
+        "sourceSha256": "550267a88e1980ee5b2bdbf7d18108af7a48eb855e1cbc8f713dcc4a5a00109e"
+      },
+      {
+        "slug": "collab-toolbar",
+        "name": "Collab Toolbar",
+        "evidencePath": "apps/www/content/docs/components/collab-toolbar.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/collab-toolbar",
+        "sourcePath": "apps/www/registry/default/ui/collab-toolbar.tsx",
+        "status": "verified",
+        "sourceSha256": "fa5095fc644e30d371b66ecda04b9ae4846a6c4004c8175f46ac5c0ce201c9f2"
+      },
+      {
+        "slug": "color-picker",
+        "name": "Color Picker",
+        "evidencePath": "apps/www/content/docs/components/color-picker.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/color-picker",
+        "sourcePath": "apps/www/registry/default/ui/color-picker.tsx",
+        "status": "verified",
+        "sourceSha256": "1507e886ae34ca0eef9bf07c262601ba891738fd803da768b2e0a168d74a2aec"
+      },
+      {
+        "slug": "copy-button",
+        "name": "Copy Button",
+        "evidencePath": "apps/www/content/docs/components/copy-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/copy-button",
+        "sourcePath": "apps/www/registry/default/ui/copy-button.tsx",
+        "status": "verified",
+        "sourceSha256": "e8b2015121efcb5227bd315d1cb1c9bf99f86db99faa9be092a34255d4d37d30"
+      },
+      {
+        "slug": "cosmic-button",
+        "name": "Cosmic Button",
+        "evidencePath": "apps/www/content/docs/components/cosmic-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/cosmic-button",
+        "sourcePath": "apps/www/registry/default/ui/cosmic-button.tsx",
+        "status": "verified",
+        "sourceSha256": "a3b0a8ba0787f97def6a4a97f0a674e663a114aa2dbe6d78c5e9f2769240ce65"
+      },
+      {
+        "slug": "cutout-card",
+        "name": "Cutout Card",
+        "evidencePath": "apps/www/content/docs/components/cutout-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/cutout-card",
+        "sourcePath": "apps/www/registry/default/ui/cutout-card.tsx",
+        "status": "verified",
+        "sourceSha256": "abe47e900a9c7548119ecba3f11a7a92e96416d3861c72c2bf59500fa54446ef"
+      },
+      {
+        "slug": "direction-aware-tabs",
+        "name": "Direction Aware Tabs",
+        "evidencePath": "apps/www/content/docs/components/direction-aware-tabs.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/direction-aware-tabs",
+        "sourcePath": "apps/www/registry/default/ui/direction-aware-tabs.tsx",
+        "status": "verified",
+        "sourceSha256": "e0fd337557453325a9cfcd25c803aa5aa57d137ebccbe12658415c7162c6a260"
+      },
+      {
+        "slug": "distorted-glass",
+        "name": "Distorted Glass",
+        "evidencePath": "apps/www/content/docs/components/distorted-glass.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/distorted-glass",
+        "sourcePath": "apps/www/registry/default/ui/distorted-glass.tsx",
+        "status": "verified",
+        "sourceSha256": "f16df915a47d9e46c113b598d908f2579f6fd67cd7438d6fe2c2a27d0eb94e79"
+      },
+      {
+        "slug": "dither-image",
+        "name": "Dither Image",
+        "evidencePath": "apps/www/content/docs/components/dither-image.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/dither-image",
+        "sourcePath": "apps/www/registry/default/ui/dither-image.tsx",
+        "status": "verified",
+        "sourceSha256": "e3fc0b115301e226ba7f1f50741829396826b723689964d072a11ecb5ebe53a9"
+      },
+      {
+        "slug": "dock",
+        "name": "Dock",
+        "evidencePath": "apps/www/content/docs/components/dock.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/dock",
+        "sourcePath": "apps/www/registry/default/ui/dock.tsx",
+        "status": "verified",
+        "sourceSha256": "847ae57ac9e44e46f8e9927bc8a7feaf7d778af2d6f63b11853960237494467e"
+      },
+      {
+        "slug": "dynamic-island",
+        "name": "Dynamic Island",
+        "evidencePath": "apps/www/content/docs/components/dynamic-island.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/dynamic-island",
+        "sourcePath": "apps/www/registry/default/ui/dynamic-island.tsx",
+        "status": "verified",
+        "sourceSha256": "689da225bf220b36aeb277223c384aecc328ff2a268a4f13e1d9c17aef3b8e51"
+      },
+      {
+        "slug": "edge-blur",
+        "name": "Edge Blur",
+        "evidencePath": "apps/www/content/docs/components/edge-blur.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/edge-blur",
+        "sourcePath": "apps/www/registry/default/ui/edge-blur.tsx",
+        "status": "verified",
+        "sourceSha256": "fdac17863eb28e2630f47df070ec3f22aa9e6a24a58c3d318b9e2f1a3df79862"
+      },
+      {
+        "slug": "expandable",
+        "name": "Expandable",
+        "evidencePath": "apps/www/content/docs/components/expandable.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/expandable",
+        "sourcePath": "apps/www/registry/default/ui/expandable.tsx",
+        "status": "verified",
+        "sourceSha256": "49470c2fe5badf937c3a9ff523aef703cf9da9853f667a54da437ed0609e59a7"
+      },
+      {
+        "slug": "expandable-screen",
+        "name": "Expandable Screen",
+        "evidencePath": "apps/www/content/docs/components/expandable-screen.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/expandable-screen",
+        "sourcePath": "apps/www/registry/default/ui/expandable-screen.tsx",
+        "status": "verified",
+        "sourceSha256": "c62c706eece6f5a7be84071fc82d41e7631a136fecad04067363c92ef0872b6a"
+      },
+      {
+        "slug": "family-button",
+        "name": "Family Button",
+        "evidencePath": "apps/www/content/docs/components/family-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/family-button",
+        "sourcePath": "apps/www/registry/default/ui/family-button.tsx",
+        "status": "verified",
+        "sourceSha256": "63dd75f1441ae8dab0a27e6948746010f33f2776f22052a71621c60659919c03"
+      },
+      {
+        "slug": "family-drawer",
+        "name": "Family Drawer",
+        "evidencePath": "apps/www/content/docs/components/family-drawer.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/family-drawer",
+        "sourcePath": "apps/www/registry/default/ui/family-drawer.tsx",
+        "status": "verified",
+        "sourceSha256": "57d7520e6d643562049e615d8b903600f35f5a7f71a2e262f7d2e76eb34143c5"
+      },
+      {
+        "slug": "feature-carousel",
+        "name": "Feature Carousel",
+        "evidencePath": "apps/www/content/docs/components/feature-carousel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/feature-carousel",
+        "sourcePath": "apps/www/registry/default/ui/feature-carousel.tsx",
+        "status": "verified",
+        "sourceSha256": "7112108fc87817ed9227dc3f09b8e6ac2f19986f11ad9542dd7f160288c37bb7"
+      },
+      {
+        "slug": "feature-poll",
+        "name": "Feature Poll",
+        "evidencePath": "apps/www/content/docs/components/feature-poll.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/feature-poll",
+        "sourcePath": "apps/www/registry/default/ui/feature-poll.tsx",
+        "status": "verified",
+        "sourceSha256": "b5c4154381b9ad3caa41b59edc9eafad37802b02a722097a6e0427aa3aa2b0e9"
+      },
+      {
+        "slug": "feature-sticky-section",
+        "name": "Feature Sticky Section",
+        "evidencePath": "apps/www/content/docs/components/feature-sticky-section.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/feature-sticky-section",
+        "sourcePath": "apps/www/registry/default/ui/feature-sticky-section.tsx",
+        "status": "verified",
+        "sourceSha256": "de17c1613a2d1a29c79a45c5a9be686e7ccced0e52d4be3bb3b96c48d9a739bb"
+      },
+      {
+        "slug": "feature-voting",
+        "name": "Feature Voting",
+        "evidencePath": "apps/www/content/docs/components/feature-voting.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/feature-voting",
+        "sourcePath": "apps/www/registry/default/ui/feature-voting.tsx",
+        "status": "verified",
+        "sourceSha256": "359f8443cdb6ab882e708658674517a7ebe9ea5145a52f9670a4dda5f3119280"
+      },
+      {
+        "slug": "file-icons",
+        "name": "File Icons",
+        "evidencePath": "apps/www/content/docs/components/file-icons.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/file-icons",
+        "sourcePath": "apps/www/registry/default/ui/file-icons.tsx",
+        "status": "verified",
+        "sourceSha256": "7346ad90d14d351faa8a5df265f5e6821c2c639ca51862e83676425adcecca9f"
+      },
+      {
+        "slug": "floating-panel",
+        "name": "Floating Panel",
+        "evidencePath": "apps/www/content/docs/components/floating-panel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/floating-panel",
+        "sourcePath": "apps/www/registry/default/ui/floating-panel.tsx",
+        "status": "verified",
+        "sourceSha256": "009eaa383306d9d0566dc5a22f595f09dd1fe1f09c6f9b32c833c0dc75226533"
+      },
+      {
+        "slug": "fluid-ai-workloads",
+        "name": "Fluid AI Workloads",
+        "evidencePath": "apps/www/content/docs/components/fluid-ai-workloads.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/fluid-ai-workloads",
+        "sourcePath": "apps/www/registry/default/ui/fluid-ai-workloads.tsx",
+        "status": "verified",
+        "sourceSha256": "9c768ed70bc030f2fbf37d41790cc34d3f588167aa76d92d679f72464781de54"
+      },
+      {
+        "slug": "fluted-glass",
+        "name": "Fluted Glass",
+        "evidencePath": "apps/www/content/docs/components/fluted-glass.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/fluted-glass",
+        "sourcePath": "apps/www/registry/default/ui/fluted-glass.tsx",
+        "status": "verified",
+        "sourceSha256": "f936edd562efe1695b24070d27dc5013d8a2581102b5cc11904e60465c065429"
+      },
+      {
+        "slug": "folded-card",
+        "name": "Folded Card",
+        "evidencePath": "apps/www/content/docs/components/folded-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/folded-card",
+        "sourcePath": "apps/www/registry/default/ui/folded-card.tsx",
+        "status": "verified",
+        "sourceSha256": "edd9e4c57428b9ff7aea0463fa3c51eb001b2b027e000931f1af179a9e0ced89"
+      },
+      {
+        "slug": "gateway-endpoint-illustration",
+        "name": "Gateway Endpoint Illustration",
+        "evidencePath": "apps/www/content/docs/components/gateway-endpoint-illustration.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/gateway-endpoint-illustration",
+        "sourcePath": "apps/www/registry/default/ui/gateway-endpoint-illustration.tsx",
+        "status": "verified",
+        "sourceSha256": "bd54ec25bcc6c1bb8e841c4fae7d3ca63cc5bf022549b4cdcd559ae15dbdf057"
+      },
+      {
+        "slug": "gateway-route-illustration",
+        "name": "Gateway Route Illustration",
+        "evidencePath": "apps/www/content/docs/components/gateway-route-illustration.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/gateway-route-illustration",
+        "sourcePath": "apps/www/registry/default/ui/gateway-route-illustration.tsx",
+        "status": "verified",
+        "sourceSha256": "b86b9dd4436280fa7fd210e2642d234639657e0de95303125dc3a74bcf226191"
+      },
+      {
+        "slug": "gateway-svg-illustration",
+        "name": "Gateway Svg Illustration",
+        "evidencePath": "apps/www/content/docs/components/gateway-svg-illustration.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/gateway-svg-illustration",
+        "sourcePath": "apps/www/registry/default/ui/gateway-svg-illustration.tsx",
+        "status": "verified",
+        "sourceSha256": "b4213e3e26b9e9f01522c45ab07d8dbda4170c8784aa67e5d1d99149155345f9"
+      },
+      {
+        "slug": "globe",
+        "name": "Globe",
+        "evidencePath": "apps/www/content/docs/components/globe.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/globe",
+        "sourcePath": "apps/www/registry/default/ui/globe.tsx",
+        "status": "verified",
+        "sourceSha256": "dbe7294288eeaf198bc50b1a12c1c0d6462aaeaccd6d3d9f08225a2eb972f818"
+      },
+      {
+        "slug": "gradient-button-group",
+        "name": "Gradient Button Group",
+        "evidencePath": "apps/www/content/docs/components/gradient-button-group.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/gradient-button-group",
+        "sourcePath": "apps/www/registry/default/ui/gradient-button-group.tsx",
+        "status": "verified",
+        "sourceSha256": "c73068d496dd802b1de03124d00453853b90adcdbd70a4d623a41814fc4e3f3e"
+      },
+      {
+        "slug": "gradient-heading",
+        "name": "Gradient Heading",
+        "evidencePath": "apps/www/content/docs/components/gradient-heading.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/gradient-heading",
+        "sourcePath": "apps/www/registry/default/ui/gradient-heading.tsx",
+        "status": "verified",
+        "sourceSha256": "59854e1929eef78748ed00806478c832cd00feb9bf55c7afa1d9283991848e25"
+      },
+      {
+        "slug": "grid-beam",
+        "name": "Grid Beam",
+        "evidencePath": "apps/www/content/docs/components/grid-beam.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/grid-beam",
+        "sourcePath": "apps/www/registry/default/ui/grid-beam.tsx",
+        "status": "verified",
+        "sourceSha256": "7eb557a07a869dd12035c6b8e62ed42046ddf22d750ad2ff14a85186d160daed"
+      },
+      {
+        "slug": "halo-badge",
+        "name": "Halo Badge",
+        "evidencePath": "apps/www/content/docs/components/halo-badge.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-badge",
+        "sourcePath": "apps/www/registry/default/ui/halo-badge.tsx",
+        "status": "verified",
+        "sourceSha256": "6c2151105df1f2eeddf0132159e5a17bff2c4c805590ecdd4acba4573a4adbb0"
+      },
+      {
+        "slug": "halo-button",
+        "name": "Halo Button",
+        "evidencePath": "apps/www/content/docs/components/halo-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-button",
+        "sourcePath": "apps/www/registry/default/ui/halo-button.tsx",
+        "status": "verified",
+        "sourceSha256": "219a9568613a4c730cc66a59d14d295ffbb1de5d10c1a46f28abb6e438d5e918"
+      },
+      {
+        "slug": "halo-card",
+        "name": "Halo Card",
+        "evidencePath": "apps/www/content/docs/components/halo-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-card",
+        "sourcePath": "apps/www/registry/default/ui/halo-card.tsx",
+        "status": "verified",
+        "sourceSha256": "a237b203bbcd5868cff3ee4bd44f955fd314adba3bb58ec5b0eef84ef8906059"
+      },
+      {
+        "slug": "halo-dropzone",
+        "name": "Halo Dropzone",
+        "evidencePath": "apps/www/content/docs/components/halo-dropzone.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-dropzone",
+        "sourcePath": "apps/www/registry/default/ui/halo-dropzone.tsx",
+        "status": "verified",
+        "sourceSha256": "80352081d422d1fa09a1e29434c5c1051042118d6ae8721e374547834f997b04"
+      },
+      {
+        "slug": "halo-field",
+        "name": "Halo Field",
+        "evidencePath": "apps/www/content/docs/components/halo-field.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-field",
+        "sourcePath": "apps/www/registry/default/ui/halo-field.tsx",
+        "status": "verified",
+        "sourceSha256": "ef0234cff8e75ea37ec39863c9e14f35ac3301b790bd54601043e74ade3d1258"
+      },
+      {
+        "slug": "halo-input",
+        "name": "Halo Input",
+        "evidencePath": "apps/www/content/docs/components/halo-input.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-input",
+        "sourcePath": "apps/www/registry/default/ui/halo-input.tsx",
+        "status": "verified",
+        "sourceSha256": "4a7a48c35f916285c2f2f03dcae577831b3ed44cd127928c75f11fb82332bf85"
+      },
+      {
+        "slug": "halo-notification",
+        "name": "Halo Notification",
+        "evidencePath": "apps/www/content/docs/components/halo-notification.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-notification",
+        "sourcePath": "apps/www/registry/default/ui/halo-notification.tsx",
+        "status": "verified",
+        "sourceSha256": "89d200017f77f6fd920a680321e02b494675e54aebcbea8f67ceebd19538d18a"
+      },
+      {
+        "slug": "halo-progress",
+        "name": "Halo Progress",
+        "evidencePath": "apps/www/content/docs/components/halo-progress.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-progress",
+        "sourcePath": "apps/www/registry/default/ui/halo-progress.tsx",
+        "status": "verified",
+        "sourceSha256": "1ded8f484c68d9986771b2190e86044be629425d78a01b1ae1e32bf7d0e92ef9"
+      },
+      {
+        "slug": "halo-search",
+        "name": "Halo Search",
+        "evidencePath": "apps/www/content/docs/components/halo-search.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-search",
+        "sourcePath": "apps/www/registry/default/ui/halo-search.tsx",
+        "status": "verified",
+        "sourceSha256": "397f06267866567dee2b2b406c50eb3762b4457e4ed12866a5761d0da1bf6a19"
+      },
+      {
+        "slug": "halo-segmented",
+        "name": "Halo Segmented",
+        "evidencePath": "apps/www/content/docs/components/halo-segmented.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-segmented",
+        "sourcePath": "apps/www/registry/default/ui/halo-segmented.tsx",
+        "status": "verified",
+        "sourceSha256": "5b5ae9a17f54c3f0737de398d8cf56bfb41feb45d63c5ac1166a668cad162663"
+      },
+      {
+        "slug": "halo-select",
+        "name": "Halo Select",
+        "evidencePath": "apps/www/content/docs/components/halo-select.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-select",
+        "sourcePath": "apps/www/registry/default/ui/halo-select.tsx",
+        "status": "verified",
+        "sourceSha256": "6af226e3356f63cd27e9ad4965feec0ba53996cd8e00f2d2e6217019d87e9392"
+      },
+      {
+        "slug": "halo-switch",
+        "name": "Halo Switch",
+        "evidencePath": "apps/www/content/docs/components/halo-switch.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-switch",
+        "sourcePath": "apps/www/registry/default/ui/halo-switch.tsx",
+        "status": "verified",
+        "sourceSha256": "47c98c595f19ce9d4578f35fd8b8ce36fd1e7c5ada82171b2ebc993e486159d0"
+      },
+      {
+        "slug": "halo-tabs",
+        "name": "Halo Tabs",
+        "evidencePath": "apps/www/content/docs/components/halo-tabs.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-tabs",
+        "sourcePath": "apps/www/registry/default/ui/halo-tabs.tsx",
+        "status": "verified",
+        "sourceSha256": "c79f19215f9fce4e6089cf5532d577c1bedbc9f1153d9352a285d94237d4bc35"
+      },
+      {
+        "slug": "halo-toast",
+        "name": "Halo Toast",
+        "evidencePath": "apps/www/content/docs/components/halo-toast.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-toast",
+        "sourcePath": "apps/www/registry/default/ui/halo-toast.tsx",
+        "status": "verified",
+        "sourceSha256": "f5e46667438f9d737a1db865fea7ac4b80af346a216b1d996ad9d4be79879335"
+      },
+      {
+        "slug": "halo-toggle-group",
+        "name": "Halo Toggle Group",
+        "evidencePath": "apps/www/content/docs/components/halo-toggle-group.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/halo-toggle-group",
+        "sourcePath": "apps/www/registry/default/ui/halo-toggle-group.tsx",
+        "status": "verified",
+        "sourceSha256": "79f7873a7829e3d9e573f6a087fdb79b7eb22addb90d74d14d5bf398b9c557e3"
+      },
+      {
+        "slug": "hero-color-panels",
+        "name": "Hero Color Panels",
+        "evidencePath": "apps/www/content/docs/components/hero-color-panels.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/hero-color-panels",
+        "sourcePath": "apps/www/registry/default/ui/hero-color-panel.tsx",
+        "status": "verified",
+        "sourceSha256": "f23eac62f40237536400a40f5dc7a03064173182d16d4d39284ced7c283e9f72"
+      },
+      {
+        "slug": "hero-dithering",
+        "name": "Hero Dithering",
+        "evidencePath": "apps/www/content/docs/components/hero-dithering.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/hero-dithering",
+        "sourcePath": "apps/www/registry/default/ui/hero-dithering.tsx",
+        "status": "verified",
+        "sourceSha256": "dd2870bbe32e1185a1fd71a5c7e0f3620583cef12337b95b6c9ff0563ea1bc0c"
+      },
+      {
+        "slug": "hero-heatmap",
+        "name": "Hero Heatmap",
+        "evidencePath": "apps/www/content/docs/components/hero-heatmap.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/hero-heatmap",
+        "sourcePath": "apps/www/registry/default/ui/hero-heatmap.tsx",
+        "status": "verified",
+        "sourceSha256": "8148c490c3e4834c2ff91e6044c09c2099417afa517c69018b08240424853cfd"
+      },
+      {
+        "slug": "hero-liquid-metal",
+        "name": "Hero Liquid Metal",
+        "evidencePath": "apps/www/content/docs/components/hero-liquid-metal.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/hero-liquid-metal",
+        "sourcePath": "apps/www/registry/default/ui/hero-liquid-metal.tsx",
+        "status": "verified",
+        "sourceSha256": "b0989179edf936caf1f40863dfae5d41d21164305ed1260c2a6f99570bd33988"
+      },
+      {
+        "slug": "hero-static-radial-gradient",
+        "name": "Hero Static Radial Gradient",
+        "evidencePath": "apps/www/content/docs/components/hero-static-radial-gradient.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/hero-static-radial-gradient",
+        "sourcePath": "apps/www/registry/default/ui/hero-static-radial-gradient.tsx",
+        "status": "verified",
+        "sourceSha256": "fa267af2b2d91c7bbccd93cddc24252944ac6a9f75b2a3cf5aa5339b6223aee4"
+      },
+      {
+        "slug": "hover-video-player",
+        "name": "Hover Video Player",
+        "evidencePath": "apps/www/content/docs/components/hover-video-player.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/hover-video-player",
+        "sourcePath": "apps/www/registry/default/ui/hover-video-player.tsx",
+        "status": "verified",
+        "sourceSha256": "c894f47301cf93ad259af91b08cc06c2eaccc06fcc6703ff62a19578dfce8190"
+      },
+      {
+        "slug": "illustration-card-grid",
+        "name": "Illustration Card Grid",
+        "evidencePath": "apps/www/content/docs/components/illustration-card-grid.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/illustration-card-grid",
+        "sourcePath": "apps/www/registry/default/ui/illustration-card-grid.tsx",
+        "status": "verified",
+        "sourceSha256": "7e85562d3485cb0f8eb2180fd495e9697c6c585b90a431c7829d76afbf9924a8"
+      },
+      {
+        "slug": "illustration-comment-bubble",
+        "name": "Illustration Comment Bubble",
+        "evidencePath": "apps/www/content/docs/components/illustration-comment-bubble.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/illustration-comment-bubble",
+        "sourcePath": "apps/www/registry/default/ui/illustration-comment-bubble.tsx",
+        "status": "verified",
+        "sourceSha256": "491d89da74eb1e7348ba85858ccf98561606079422d45daef290f2b7cb30a0a5"
+      },
+      {
+        "slug": "illustration-cursor",
+        "name": "Illustration Cursor",
+        "evidencePath": "apps/www/content/docs/components/illustration-cursor.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/illustration-cursor",
+        "sourcePath": "apps/www/registry/default/ui/illustration-cursor.tsx",
+        "status": "verified",
+        "sourceSha256": "14f663fa126de29c511ef4187dba89a4debba95a64c7887c34554f4058015598"
+      },
+      {
+        "slug": "illustration-fluid-rendering",
+        "name": "Illustration Fluid Rendering",
+        "evidencePath": "apps/www/content/docs/components/illustration-fluid-rendering.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/illustration-fluid-rendering",
+        "sourcePath": "apps/www/registry/default/ui/illustration-fluid-rendering.tsx",
+        "status": "verified",
+        "sourceSha256": "5148ee74fa8dc6d363d7f31b1365972d23df37c99d8da5cf2e52d5fbdf1d5fda"
+      },
+      {
+        "slug": "illustration-globe-vercel",
+        "name": "Illustration Globe Vercel",
+        "evidencePath": "apps/www/content/docs/components/illustration-globe-vercel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/illustration-globe-vercel",
+        "sourcePath": "apps/www/registry/default/ui/illustration-globe-vercel.tsx",
+        "status": "verified",
+        "sourceSha256": "042285c2fef351782363eefdf409794f657bae3d13c7e0993000ec2fa64af0f7"
+      },
+      {
+        "slug": "illustration-graph",
+        "name": "Illustration Graph",
+        "evidencePath": "apps/www/content/docs/components/illustration-graph.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/illustration-graph",
+        "sourcePath": "apps/www/registry/default/ui/illustration-graph.tsx",
+        "status": "verified",
+        "sourceSha256": "7f66a53014e375bb459468910b58a2b7c0b84830001553cf2c331d0f429bce9b"
+      },
+      {
+        "slug": "intro-disclosure",
+        "name": "Intro Disclosure",
+        "evidencePath": "apps/www/content/docs/components/intro-disclosure.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/intro-disclosure",
+        "sourcePath": "apps/www/registry/default/ui/intro-disclosure.tsx",
+        "status": "verified",
+        "sourceSha256": "17da8f63ab151f4a8e35e2cff9ef11443210197632961bfa0599b79484240e21"
+      },
+      {
+        "slug": "kanban-board",
+        "name": "Kanban Board",
+        "evidencePath": "apps/www/content/docs/components/kanban-board.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/kanban-board",
+        "sourcePath": "apps/www/registry/default/ui/kanban-board.tsx",
+        "status": "verified",
+        "sourceSha256": "f20f840e05f22381a26c9e6c81de522000d282e1dae2a9664b62c2e839652c13"
+      },
+      {
+        "slug": "lightboard",
+        "name": "Lightboard",
+        "evidencePath": "apps/www/content/docs/components/lightboard.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/lightboard",
+        "sourcePath": "apps/www/registry/default/ui/lightboard.tsx",
+        "status": "verified",
+        "sourceSha256": "8e907af4245d45b0e9ba9f70e215b0b7c3af6a144b3f6316f3434e8be36039d5"
+      },
+      {
+        "slug": "loading-carousel",
+        "name": "Loading Carousel",
+        "evidencePath": "apps/www/content/docs/components/loading-carousel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/loading-carousel",
+        "sourcePath": "apps/www/registry/default/ui/loading-carousel.tsx",
+        "status": "verified",
+        "sourceSha256": "98bb2e4bf4784d92551903ff7a55fcd247e6219b10c3ef650b4617501f56a866"
+      },
+      {
+        "slug": "logo-carousel",
+        "name": "Logo Carousel",
+        "evidencePath": "apps/www/content/docs/components/logo-carousel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/logo-carousel",
+        "sourcePath": "apps/www/registry/default/ui/logo-carousel.tsx",
+        "status": "verified",
+        "sourceSha256": "f8d7b99efaa9a99762e470d5716b3552a79ccd4bfba9d5a6d3e5b7a5cc487a06"
+      },
+      {
+        "slug": "mac-screen",
+        "name": "Mac Screen",
+        "evidencePath": "apps/www/content/docs/components/mac-screen.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/mac-screen",
+        "sourcePath": "apps/www/registry/default/ui/mac-screen.tsx",
+        "reason": "品牌外观与素材权利待独立核验",
+        "status": "excluded"
+      },
+      {
+        "slug": "marketing-feature-code",
+        "name": "Marketing Feature Code",
+        "evidencePath": "apps/www/content/docs/components/marketing-feature-code.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/marketing-feature-code",
+        "sourcePath": "apps/www/registry/default/ui/marketing-feature-code.tsx",
+        "status": "verified",
+        "sourceSha256": "5fbf839a4aaefdbf15472bd7da4eff604709af05aa5394edf64d009217ec896f"
+      },
+      {
+        "slug": "marketing-hero-analytics",
+        "name": "Marketing Hero Analytics",
+        "evidencePath": "apps/www/content/docs/components/marketing-hero-analytics.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/marketing-hero-analytics",
+        "sourcePath": "apps/www/registry/default/ui/marketing-hero-analytics.tsx",
+        "status": "verified",
+        "sourceSha256": "28b0bbcab4421c4e26130fc8b378079e146e0af19c8c1aaa356d8c558154c4c7"
+      },
+      {
+        "slug": "merging-bubbles",
+        "name": "Merging Bubbles",
+        "evidencePath": "apps/www/content/docs/components/merging-bubbles.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/merging-bubbles",
+        "sourcePath": "apps/www/registry/default/ui/merging-bubbles.tsx",
+        "status": "verified",
+        "sourceSha256": "aaabe1a15d7b1d8f2c5cada4104a5a6b6d530851f9e4a7cbf08c484e15d0c2e6"
+      },
+      {
+        "slug": "metal-button",
+        "name": "Metal Button",
+        "evidencePath": "apps/www/content/docs/components/metal-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/metal-button",
+        "sourcePath": "apps/www/registry/default/ui/metal-button.tsx",
+        "status": "verified",
+        "sourceSha256": "54a91e7e9404b1762117341fe3b3fece9c91296153130a973d8f3bc44a178c47"
+      },
+      {
+        "slug": "minimal-card",
+        "name": "Minimal Card",
+        "evidencePath": "apps/www/content/docs/components/minimal-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/minimal-card",
+        "sourcePath": "apps/www/registry/default/ui/minimal-card.tsx",
+        "status": "verified",
+        "sourceSha256": "2177425eaf8c254af43ec4541a971cac746ac0eb0b9f2317e01fc09a6cca38ad"
+      },
+      {
+        "slug": "mock-browser-window",
+        "name": "Mock Browser Window",
+        "evidencePath": "apps/www/content/docs/components/mock-browser-window.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/mock-browser-window",
+        "sourcePath": "apps/www/registry/default/ui/mock-browser-window.tsx",
+        "status": "verified",
+        "sourceSha256": "6af8fe736e3b6c480469ee038b03b678ec6c403310916c661a28d8fe6fc49126"
+      },
+      {
+        "slug": "morph-surface",
+        "name": "Morph Surface",
+        "evidencePath": "apps/www/content/docs/components/morph-surface.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/morph-surface",
+        "sourcePath": "apps/www/registry/default/ui/morph-surface.tsx",
+        "status": "verified",
+        "sourceSha256": "f8ab774c836382307e1a298ff21398718489cbf21d29e77e7344d240dc58ebc9"
+      },
+      {
+        "slug": "neumorph-button",
+        "name": "Neumorph Button",
+        "evidencePath": "apps/www/content/docs/components/neumorph-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/neumorph-button",
+        "sourcePath": "apps/www/registry/default/ui/neumorph-button.tsx",
+        "status": "verified",
+        "sourceSha256": "cdd9ffecb52f32b20aef2fe665aa644099e07778b6c07dff41e7da87c78c2da8"
+      },
+      {
+        "slug": "neumorph-eyebrow",
+        "name": "Neumorph Eyebrow",
+        "evidencePath": "apps/www/content/docs/components/neumorph-eyebrow.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/neumorph-eyebrow",
+        "sourcePath": "apps/www/registry/default/ui/neumorph-eyebrow.tsx",
+        "status": "verified",
+        "sourceSha256": "a688a0eb8f98e81c1c87e428ff08961309bdd395e373cb70af71a3e1ec642ceb"
+      },
+      {
+        "slug": "onboarding",
+        "name": "Onboarding",
+        "evidencePath": "apps/www/content/docs/components/onboarding.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/onboarding",
+        "sourcePath": "apps/www/registry/default/ui/onboarding.tsx",
+        "status": "verified",
+        "sourceSha256": "444e24307b013cb4383d9bcca5d0ecf5c8e0b51383d7d3f5aebf2eec2160c170"
+      },
+      {
+        "slug": "organic-button",
+        "name": "Organic Button",
+        "evidencePath": "apps/www/content/docs/components/organic-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/organic-button",
+        "sourcePath": "apps/www/registry/default/ui/organic-button.tsx",
+        "status": "verified",
+        "sourceSha256": "21e576d377ad5a2e683b285c9e8cc9bba28349c0886d9abbcb27c073f073cb52"
+      },
+      {
+        "slug": "organic-card",
+        "name": "Organic Card",
+        "evidencePath": "apps/www/content/docs/components/organic-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/organic-card",
+        "sourcePath": "apps/www/registry/default/ui/organic-card.tsx",
+        "status": "verified",
+        "sourceSha256": "92995d0105e07fa8032f666d7d000e70b83b63d0be912d16ab45b02901968496"
+      },
+      {
+        "slug": "organic-card-small",
+        "name": "Organic Card Small",
+        "evidencePath": "apps/www/content/docs/components/organic-card-small.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/organic-card-small",
+        "sourcePath": "apps/www/registry/default/ui/organic-card-small.tsx",
+        "status": "verified",
+        "sourceSha256": "2b79856a146d31a6d358d4dcd6cf5a00f04c4b5c5a7969073eccf259475dfec4"
+      },
+      {
+        "slug": "pixel-heading-character",
+        "name": "Pixel Heading Character",
+        "evidencePath": "apps/www/content/docs/components/pixel-heading-character.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/pixel-heading-character",
+        "sourcePath": "apps/www/registry/default/ui/pixel-heading-character.tsx",
+        "status": "verified",
+        "sourceSha256": "71979c13104ae9d636d8485779e623b72d68e2d35eece8d804f7b8e8f970638a"
+      },
+      {
+        "slug": "pixel-heading-word",
+        "name": "Pixel Heading Word",
+        "evidencePath": "apps/www/content/docs/components/pixel-heading-word.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/pixel-heading-word",
+        "sourcePath": "apps/www/registry/default/ui/pixel-heading-word.tsx",
+        "status": "verified",
+        "sourceSha256": "adae4abe0dccbe6b0af73cdc4acec61bfea1a20509a7a542434ec9a690d3b952"
+      },
+      {
+        "slug": "pixel-paragraph-words",
+        "name": "Pixel Paragraph Words",
+        "evidencePath": "apps/www/content/docs/components/pixel-paragraph-words.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/pixel-paragraph-words",
+        "sourcePath": "apps/www/registry/default/ui/pixel-paragraph-words.tsx",
+        "status": "verified",
+        "sourceSha256": "fd3279054bf0364a3da91152698ad70d2f1b2fde5e8d9a20b559c2983d074d8f"
+      },
+      {
+        "slug": "pixel-paragraph-words-inverse",
+        "name": "Pixel Paragraph Words Inverse",
+        "evidencePath": "apps/www/content/docs/components/pixel-paragraph-words-inverse.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/pixel-paragraph-words-inverse",
+        "sourcePath": "apps/www/registry/default/ui/pixel-paragraph-words-inverse.tsx",
+        "status": "verified",
+        "sourceSha256": "2375f7b5a74f6cbfefa18ac91c9eeb7f96b85f2d7a389160b4f36e1eab0ed782"
+      },
+      {
+        "slug": "poll-widget",
+        "name": "Poll Widget",
+        "evidencePath": "apps/www/content/docs/components/poll-widget.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/poll-widget",
+        "sourcePath": "apps/www/registry/default/ui/poll-widget.tsx",
+        "status": "verified",
+        "sourceSha256": "054266cf23079b4ffb09a856430419dbe7e5961cb98c8715ac20aa122baed542"
+      },
+      {
+        "slug": "popover",
+        "name": "Popover",
+        "evidencePath": "apps/www/content/docs/components/popover.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/popover",
+        "sourcePath": "apps/www/registry/default/ui/popover.tsx",
+        "status": "verified",
+        "sourceSha256": "ec479560d0ef04af3eccb170d3b86f2bb9663b9edafecde9ea0fb3192077a557"
+      },
+      {
+        "slug": "popover-form",
+        "name": "Popover Form",
+        "evidencePath": "apps/www/content/docs/components/popover-form.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/popover-form",
+        "sourcePath": "apps/www/registry/default/ui/popover-form.tsx",
+        "status": "verified",
+        "sourceSha256": "1f50e32a41444d84ea4cf317a23c68041f592be6a3645b20b8ff66eaa21a33b6"
+      },
+      {
+        "slug": "prompt-composer",
+        "name": "Prompt Composer",
+        "evidencePath": "apps/www/content/docs/components/prompt-composer.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/prompt-composer",
+        "sourcePath": "apps/www/registry/default/ui/prompt-composer.tsx",
+        "status": "verified",
+        "sourceSha256": "6ce0d6e2acab06ce233184c90628c6e7ad536bad4d265449c43db95965f957d2"
+      },
+      {
+        "slug": "prompt-library",
+        "name": "Prompt Library",
+        "evidencePath": "apps/www/content/docs/components/prompt-library.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/prompt-library",
+        "sourcePath": "apps/www/registry/default/ui/prompt-library.tsx",
+        "status": "verified",
+        "sourceSha256": "889169291e722bfa8d8048b6098425d8cf982d79f92a7f88350b306c96a68875"
+      },
+      {
+        "slug": "rolling-number",
+        "name": "Rolling Number",
+        "evidencePath": "apps/www/content/docs/components/rolling-number.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/rolling-number",
+        "sourcePath": "apps/www/registry/default/ui/rolling-number.tsx",
+        "status": "verified",
+        "sourceSha256": "baca6e6acf2a71334bd865218a44fe941cf7a786dd9fe95706253f9d7ebab39e"
+      },
+      {
+        "slug": "security-checkpoint",
+        "name": "Security Checkpoint",
+        "evidencePath": "apps/www/content/docs/components/security-checkpoint.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/security-checkpoint",
+        "sourcePath": "apps/www/registry/default/ui/security-checkpoint.tsx",
+        "status": "verified",
+        "sourceSha256": "360907db183d47e4fce50e186bd621f64b09ef9e0d88abac01e1b26926adaa95"
+      },
+      {
+        "slug": "shader-lens-blur",
+        "name": "Shader Lens Blur",
+        "evidencePath": "apps/www/content/docs/components/shader-lens-blur.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/shader-lens-blur",
+        "sourcePath": "apps/www/registry/default/ui/shader-lens-blur.tsx",
+        "status": "verified",
+        "sourceSha256": "a81ae00aa54ede35f3b221707f775cfc17733fe4619debd8d294d5b61b9d8956"
+      },
+      {
+        "slug": "shadow-card",
+        "name": "Shadow Card",
+        "evidencePath": "apps/www/content/docs/components/shadow-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/shadow-card",
+        "sourcePath": "apps/www/registry/default/ui/shadow-card.tsx",
+        "status": "verified",
+        "sourceSha256": "4fb8007dfd260e55d13262033539974471c68bddc3cb29047b03af61802fbe98"
+      },
+      {
+        "slug": "shift-card",
+        "name": "Shift Card",
+        "evidencePath": "apps/www/content/docs/components/shift-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/shift-card",
+        "sourcePath": "apps/www/registry/default/ui/shift-card.tsx",
+        "status": "verified",
+        "sourceSha256": "69baa5dd8c6350ff08ca08c5f8e8cd3c90e21b313245786a933aa5860fc4a43b"
+      },
+      {
+        "slug": "side-panel",
+        "name": "Side Panel",
+        "evidencePath": "apps/www/content/docs/components/side-panel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/side-panel",
+        "sourcePath": "apps/www/registry/default/ui/side-panel.tsx",
+        "status": "verified",
+        "sourceSha256": "1d5eda0e84a4d16353ca6089d65aa6c339da943698813adf34154fcc96ad5979"
+      },
+      {
+        "slug": "sortable-list",
+        "name": "Sortable List",
+        "evidencePath": "apps/www/content/docs/components/sortable-list.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/sortable-list",
+        "sourcePath": "apps/www/registry/default/ui/sortable-list.tsx",
+        "status": "verified",
+        "sourceSha256": "6fd3712c00ba6d721b9481f3786c34a6d1b5eb3cdc8fd3c511bff208a51e55ee"
+      },
+      {
+        "slug": "speech-bubble",
+        "name": "Speech Bubble",
+        "evidencePath": "apps/www/content/docs/components/speech-bubble.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/speech-bubble",
+        "sourcePath": "apps/www/registry/default/ui/speech-bubble.tsx",
+        "status": "verified",
+        "sourceSha256": "d7aaa5df4aec8a60950fc4a300f2d35a2b1ec62e1f4e026de290c813f2d085c9"
+      },
+      {
+        "slug": "squiggle-arrow",
+        "name": "Squiggle Arrow",
+        "evidencePath": "apps/www/content/docs/components/squiggle-arrow.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/squiggle-arrow",
+        "sourcePath": "apps/www/registry/default/ui/squiggle-arrow.tsx",
+        "status": "verified",
+        "sourceSha256": "61fa142ba6981771c169ec9b9e3224786ca4d1859954c92bce25ec9ee7dd4da4"
+      },
+      {
+        "slug": "stripe-bg-guides",
+        "name": "Stripe Bg Guides",
+        "evidencePath": "apps/www/content/docs/components/stripe-bg-guides.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/stripe-bg-guides",
+        "sourcePath": "apps/www/registry/default/ui/stripe-bg-guides.tsx",
+        "status": "verified",
+        "sourceSha256": "f80022509cf638ab5c13bfcea942189c0d0acb0859d2744f2daa5323319a8aee"
+      },
+      {
+        "slug": "svg-bands",
+        "name": "Svg Bands",
+        "evidencePath": "apps/www/content/docs/components/svg-bands.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/svg-bands",
+        "sourcePath": "apps/www/registry/default/ui/svg-bands.tsx",
+        "status": "verified",
+        "sourceSha256": "2d6430b1c94e6b7ae8260285d3b46866e2afc4ff9ee13599148a8bac9d808d8d"
+      },
+      {
+        "slug": "svg-shapes",
+        "name": "Svg Shapes",
+        "evidencePath": "apps/www/content/docs/components/svg-shapes.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/svg-shapes",
+        "sourcePath": "apps/www/registry/default/ui/svg-shapes.tsx",
+        "status": "verified",
+        "sourceSha256": "3dde4b9306d861d3ece535be9d27d12c12b18b5e9e63e40a2335adcf58a1c4dc"
+      },
+      {
+        "slug": "svg-shapes-animated",
+        "name": "Svg Shapes Animated",
+        "evidencePath": "apps/www/content/docs/components/svg-shapes-animated.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/svg-shapes-animated",
+        "sourcePath": "apps/www/registry/default/ui/svg-shapes-animated.tsx",
+        "status": "verified",
+        "sourceSha256": "0c1e8cf69e2031dff544c54fba537eec93f809023a96e0d02e1c6260f1f355c9"
+      },
+      {
+        "slug": "tabs-illustration-vercel",
+        "name": "Tabs Illustration Vercel",
+        "evidencePath": "apps/www/content/docs/components/tabs-illustration-vercel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/tabs-illustration-vercel",
+        "sourcePath": "apps/www/registry/default/ui/tabs-illustration-vercel.tsx",
+        "status": "verified",
+        "sourceSha256": "1c8a114f23be85f9701a9e95078880b8bc4b9e5e8371d0e5c6c53140e1d2531d"
+      },
+      {
+        "slug": "terminal-animation",
+        "name": "Terminal Animation",
+        "evidencePath": "apps/www/content/docs/components/terminal-animation.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/terminal-animation",
+        "sourcePath": "apps/www/registry/default/ui/terminal-animation.tsx",
+        "status": "verified",
+        "sourceSha256": "d4aceb4fd0771718c06a514bf4a7fdcbb1cd40de0b3d91e0600efe4e77bd51c9"
+      },
+      {
+        "slug": "text-animate",
+        "name": "Text Animate",
+        "evidencePath": "apps/www/content/docs/components/text-animate.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/text-animate",
+        "sourcePath": "apps/www/registry/default/ui/text-animate.tsx",
+        "status": "verified",
+        "sourceSha256": "32025e80bd4857cd539399c59e7cb934004b834519640cf4b9795b9f8ab4ca91"
+      },
+      {
+        "slug": "text-gif",
+        "name": "Text Gif",
+        "evidencePath": "apps/www/content/docs/components/text-gif.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/text-gif",
+        "sourcePath": "apps/www/registry/default/ui/text-gif.tsx",
+        "status": "verified",
+        "sourceSha256": "9511d1d690f9a89ba0c1bc2828ef66e96f93f2ff6e4578c59b2f93baacba919d"
+      },
+      {
+        "slug": "texture-button",
+        "name": "Texture Button",
+        "evidencePath": "apps/www/content/docs/components/texture-button.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/texture-button",
+        "sourcePath": "apps/www/registry/default/ui/texture-button.tsx",
+        "status": "verified",
+        "sourceSha256": "7307a44cf4ecc1e20d1e35df4fba2efa6d2a325963f6c5d1adc72081f7c910bf"
+      },
+      {
+        "slug": "texture-card",
+        "name": "Texture Card",
+        "evidencePath": "apps/www/content/docs/components/texture-card.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/texture-card",
+        "sourcePath": "apps/www/registry/default/ui/texture-card.tsx",
+        "status": "verified",
+        "sourceSha256": "5a1084d98795fdd84b9802d545835604920f7550cbbb06afa809f3c246f8a33a"
+      },
+      {
+        "slug": "texture-overlay",
+        "name": "Texture Overlay",
+        "evidencePath": "apps/www/content/docs/components/texture-overlay.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/texture-overlay",
+        "sourcePath": "apps/www/registry/default/ui/texture-overlay.tsx",
+        "status": "verified",
+        "sourceSha256": "7ffa510c52760ff2f43d6e83ef7eca515e35ff8b29371bb83093d2325c473278"
+      },
+      {
+        "slug": "three-d-carousel",
+        "name": "Three D Carousel",
+        "evidencePath": "apps/www/content/docs/components/three-d-carousel.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/three-d-carousel",
+        "sourcePath": "apps/www/registry/default/ui/three-d-carousel.tsx",
+        "status": "verified",
+        "sourceSha256": "3f9b720cf86edbec294ad1f31bcbff4c003e8d975dbaec1aa6e78704ddbd4948"
+      },
+      {
+        "slug": "timer",
+        "name": "Timer",
+        "evidencePath": "apps/www/content/docs/components/timer.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/timer",
+        "sourcePath": "apps/www/registry/default/ui/timer.tsx",
+        "status": "verified",
+        "sourceSha256": "b10dd6f47386dd99303499cbbcf53c8f99a47702dfc76cf2cabb85abd46eca48"
+      },
+      {
+        "slug": "toolbar-expandable",
+        "name": "Toolbar Expandable",
+        "evidencePath": "apps/www/content/docs/components/toolbar-expandable.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/toolbar-expandable",
+        "sourcePath": "apps/www/registry/default/ui/toolbar-expandable.tsx",
+        "status": "verified",
+        "sourceSha256": "33077d12a25dff3314e056728a04519a2c0337d82a491714f3fe2b6e1feb4ac6"
+      },
+      {
+        "slug": "tweet-grid",
+        "name": "Tweet Grid",
+        "evidencePath": "apps/www/content/docs/components/tweet-grid.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/tweet-grid",
+        "sourcePath": "apps/www/registry/default/ui/tweet-grid.tsx",
+        "status": "verified",
+        "sourceSha256": "ae0e9354aa92d43bca0fb20250ad6bb4061bbf02b96242fb4c09484fee6919d2"
+      },
+      {
+        "slug": "typewriter",
+        "name": "Typewriter",
+        "evidencePath": "apps/www/content/docs/components/typewriter.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/typewriter",
+        "sourcePath": "apps/www/registry/default/ui/typewriter.tsx",
+        "status": "verified",
+        "sourceSha256": "5d50c3c0e3ab4a578029b255f2b46badfc501095bf062d556c9c07caeb49ed6f"
+      },
+      {
+        "slug": "vote-tally",
+        "name": "Vote Tally",
+        "evidencePath": "apps/www/content/docs/components/vote-tally.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/vote-tally",
+        "sourcePath": "apps/www/registry/default/ui/vote-tally.tsx",
+        "status": "verified",
+        "sourceSha256": "08deaa946fdfd9eff345992fe270ef55649e25710f481953dd7c1130abdd16da"
+      },
+      {
+        "slug": "wizard-expandable",
+        "name": "Wizard Expandable",
+        "evidencePath": "apps/www/content/docs/components/wizard-expandable.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/wizard-expandable",
+        "sourcePath": "apps/www/registry/default/ui/wizard-expandable.tsx",
+        "status": "verified",
+        "sourceSha256": "8a59e757854b2bad1ab00dc0f2d597f9e77d0b7c8590f40f9ac8da8a0946c44d"
+      },
+      {
+        "slug": "youtube-video-player",
+        "name": "Youtube Video Player",
+        "evidencePath": "apps/www/content/docs/components/youtube-video-player.mdx",
+        "documentationUrl": "https://www.cult-ui.com/docs/components/youtube-video-player",
+        "sourcePath": "apps/www/registry/default/ui/youtube-video-player.tsx",
+        "status": "verified",
+        "sourceSha256": "9e767f1b488227ffa1599e9da76dddca7795f7f72d79a0a08f9769166ea72ce1"
+      }
+    ]
+  }
+]

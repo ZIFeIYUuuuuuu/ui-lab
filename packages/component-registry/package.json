@@ -9,7 +9,8 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "ingest": "node src/ingest.ts",
-    "registry": "node src/cli.ts"
+    "registry": "node src/cli.ts",
+    "discover": "node src/discovery/scan.ts"
   },
   "dependencies": {
     "typescript": "5.9.3"
