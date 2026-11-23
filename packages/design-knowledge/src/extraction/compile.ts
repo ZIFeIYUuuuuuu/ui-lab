@@ -1,6 +1,8 @@
 import type { Article, ArticleReference, EvidenceLevel, Knowledge } from "../schemas/index.ts";
 import { hash, type ArticleDraft } from "../ingestion/model.ts";
 import { rules, recipes, type KnowledgeEntry } from "./rules.ts";
+import type { MapTopic } from "../map.ts";
+import mapNotes from "./map-notes.json" with { type: "json" };
 
 const unread = { status: "pending", reviewedAt: null, note: null } as const;
 
@@ -64,6 +66,43 @@ export function compileKnowledge(articles: Article[], drafts: ArticleDraft[], pr
     }
     if (candidates.length === checks.length) put(entry, candidates, inputHash);
     else skipped.push(entry.id);
+  }
+
+  // Editorial notes are tied to the exact reviewed section. Changed text requires a new review.
+  for (const note of mapNotes) {
+    const article = indexed.get(note.articleId);
+    const reference = article && evidence(article, note.sectionId, "ORIGINAL_PRACTICE");
+    const kind = note.topic === "interaction-patterns" ? "pattern"
+      : note.topic === "micro-interactions" ? "interaction" : note.topic === "animation-engineering" ? "technique" : "principle";
+    const id = `${kind}/map-${note.id}`;
+    if (!reference || reference.verification !== "article" || reference.sectionHash !== note.sectionHash) {
+      if (article) skipped.push(id);
+      continue;
+    }
+    const section = article.sections.find(({ id }) => id === note.sectionId)!;
+    const base = {
+      id, name: note.name, componentTypes: section.componentTypes, evidenceLevel: "ORIGINAL_PRACTICE" as const,
+      mapGuidance: { topic: note.topic as MapTopic, applicability: note.applicability, implementation: note.implementation,
+        tradeOff: note.tradeOff, counterexample: note.counterexample },
+    };
+    const guidance = "PRINCIPLE_DERIVED" as const;
+    const entry: KnowledgeEntry = kind === "pattern" ? {
+      ...base, kind, description: note.claim, visualCharacteristics: [], interactionCharacteristics: [note.claim],
+      applicableScenarios: [note.applicability], constraints: [note.tradeOff],
+      fieldEvidenceLevels: { applicableScenarios: guidance, constraints: guidance, mapGuidance: guidance },
+    } : kind === "interaction" ? {
+      ...base, kind, trigger: note.applicability, behavior: note.claim, animation: null, timing: null, easing: null,
+      implementationTechniques: [], accessibility: [], performanceConstraints: [],
+      fieldEvidenceLevels: { trigger: guidance, mapGuidance: guidance },
+    } : kind === "technique" ? {
+      ...base, kind, description: note.claim, technology: "交互工程", codeReference: null, dependencies: null,
+      limitations: [note.tradeOff], fieldEvidenceLevels: { limitations: guidance, mapGuidance: guidance },
+    } : {
+      ...base, kind, description: note.claim, rationale: note.implementation, applicableScenarios: [note.applicability],
+      unsuitableScenarios: [note.counterexample], relatedComponents: [],
+      fieldEvidenceLevels: { rationale: guidance, applicableScenarios: guidance, unsuitableScenarios: guidance, mapGuidance: guidance },
+    };
+    put(entry, [reference], note.sectionHash);
   }
 
   for (const entry of [...entries.values()]) {

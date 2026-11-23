@@ -166,6 +166,7 @@ test("showcase routing, every detail link and mobile preview layout match the au
   await page.screenshot({ path: info.outputPath("showcase-mobile.png") });
 
   await nav.getByRole("link", { name: /^高级输入/ }).click();
+  await expect(page).toHaveURL(/group=inputs$/);
   const slider = page.locator('[data-component-id="react-bits/elastic-slider"]');
   await expect(slider).toBeVisible();
   await slider.getByRole("link", { name: "Elastic Slider" }).click();

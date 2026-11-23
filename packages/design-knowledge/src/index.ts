@@ -7,6 +7,7 @@ import { readSnapshot } from "./ingestion/store.ts";
 import { findKnowledge, findRelations, type KnowledgeFilter } from "./search/index.ts";
 
 export type * from "./schemas/index.ts";
+export { mapTopics, mapTopic, mapClaim, type MapTopic } from "./map.ts";
 export type { KnowledgeFilter } from "./search/index.ts";
 
 export async function loadDesignKnowledge() {

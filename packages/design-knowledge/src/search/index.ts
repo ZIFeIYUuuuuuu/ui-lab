@@ -1,3 +1,4 @@
+import { mapTopic, type MapTopic } from "../map.ts";
 import { verificationStatus } from "../extraction/review.ts";
 import { getComponent } from "@ui-lab/component-registry";
 import { referencesOf } from "../extraction/compile.ts";
@@ -9,6 +10,7 @@ export interface KnowledgeFilter {
   registryComponentId?: string;
   sourceId?: string;
   kind?: Knowledge["kind"];
+  topic?: MapTopic;
   review?: ReviewStatus;
 }
 
@@ -30,6 +32,7 @@ export function findKnowledge(snapshot: KnowledgeSnapshot, filter: KnowledgeFilt
   };
   return snapshot.knowledge.filter((item) => {
     if (filter.kind && filter.kind !== item.kind) return false;
+    if (filter.topic && filter.topic !== mapTopic(item)) return false;
     if (filter.review && filter.review !== item.review.status) return false;
     if (filter.review !== "rejected" && !reviewPathIsUsable(item)) return false;
     if (type && !item.componentTypes.includes(type)) return false;
@@ -37,6 +40,7 @@ export function findKnowledge(snapshot: KnowledgeSnapshot, filter: KnowledgeFilt
     if (filter.sourceId && !item.sourceReferences.some((reference) => reference.sourceId === filter.sourceId)) return false;
     const text = [item.name, item.id, ...item.componentTypes,
       ...(item.analysis ? Object.values(item.analysis.designRationale) : []),
+      ...Object.values(item.mapGuidance ?? {}), ...item.sourceReferences.map((ref) => ref.sourceType === "BOOK" ? ref.sectionTitle : ref.section),
       ...Object.values(item).flatMap((value) => typeof value === "string" ? [value]
         : Array.isArray(value) ? value.filter((part): part is string => typeof part === "string") : [])].join(" ").toLowerCase();
     return terms.every((term) => text.includes(term));

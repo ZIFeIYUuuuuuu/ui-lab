@@ -1,3 +1,4 @@
+import type { MapGuidance } from "../map.ts";
 import type { BookReference, BookSource } from "../book/schema.ts";
 export type { BookSource, BookEvidence, BookReference } from "../book/schema.ts";
 import type { DesignAnalysis, Inference } from "../quality/schema.ts";
@@ -79,6 +80,7 @@ export interface ExtractionRecord {
   evidenceLevel: EvidenceLevel;
   /** Older snapshots have no editorial analysis or per-field evidence overrides. */
   analysis?: DesignAnalysis;
+  mapGuidance?: MapGuidance;
   fieldEvidenceLevels?: Record<string, Inference>;
   version: number;
   contentHash: string;

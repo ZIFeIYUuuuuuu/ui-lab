@@ -161,3 +161,19 @@ it.skipIf(process.env.UI_LAB_LIVE_KNOWLEDGE !== "1")("recollects the real articl
   expect(collected.articles.find(({ id }) => id === codrops.id)?.sections.some((section) => section.verification === "publisher-demo")).toBe(true);
   expect(comparableSnapshot(collected)).toEqual(comparableSnapshot(snapshot));
 }, 150_000);
+
+it("indexes authored map notes for every reviewed article and keeps author claims distinct from UI Lab guidance", async () => {
+  const api = await loadDesignKnowledge();
+  const notes = api.search().filter(({ mapGuidance }) => mapGuidance);
+  const expected = api.articles().filter(({ sourceId }) => ["wxad", "emil"].includes(sourceId));
+  expect(new Set(notes.flatMap((note) => note.sourceReferences.map(({ articleId }) => articleId))))
+    .toEqual(new Set(expected.map(({ id }) => id)));
+  expect(notes.every((note) => api.checkEvidence(note) && note.evidenceLevel === "ORIGINAL_PRACTICE"
+    && note.fieldEvidenceLevels?.mapGuidance === "PRINCIPLE_DERIVED")).toBe(true);
+  expect(api.search({ query: "HoverFill", topic: "interaction-patterns" })).toEqual(expect.arrayContaining([
+    expect.objectContaining({ name: "同组目标共用一个 HoverFill", mapGuidance: expect.objectContaining({ counterexample: expect.any(String) }) }),
+  ]));
+  const chapters = new Set(api.search({ sourceId: "refactoring-ui-book", kind: "principle" })
+    .flatMap(({ sourceReferences }) => sourceReferences.flatMap((ref) => ref.sourceType === "BOOK" ? [ref.chapterId] : [])));
+  expect(chapters.size).toBe(9);
+});

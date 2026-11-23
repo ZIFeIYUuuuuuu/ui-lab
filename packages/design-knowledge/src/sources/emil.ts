@@ -5,22 +5,35 @@ const website = "https://emilkowal.ski";
 const sourceId = "emil";
 const author = "Emil Kowalski";
 
+// These public essays remain accessible at source URLs outside the current home index.
+const additionalEssays = {
+  "good-vs-great-animations": "Good vs Great Animations",
+  "great-animations": "Great Animations",
+  "train-your-judgement": "Train Your Judgement",
+};
+
 export const emil: Adapter = {
   source: {
     sourceId, name: author, website, author, category: ["组件实现", "动效", "设计工程"],
-    articleIndexUrl: `${website}/`, collectionStrategy: "读取作者站公开文章列表与文章正文",
+    articleIndexUrl: `${website}/`, collectionStrategy: "读取作者站文章列表及已核实仍公开的补充文章",
     licenseStatus: "NO_ARTICLE_REUSE_LICENSE_VERIFIED", contentPolicy: "references-and-original-notes", enabled: true, lastScannedAt: null,
   },
   allowedOrigins: [website],
   discover(html) {
     const $ = load(html);
-    return $('main a[href^="/ui/"]').toArray().flatMap((el) => {
+    const indexed = $('main a[href^="/ui/"]').toArray().flatMap((el) => {
       const path = $(el).attr("href");
       const slug = path?.match(/^\/ui\/([\w-]+)\/?$/u)?.[1];
       const title = normalize($(el).children().first().text());
       if (!slug || !title) return [];
       return [{ id: `${sourceId}/${slug}`, url: `${website}/ui/${slug}`, title, author, publishedAt: null }];
     });
+    if (!indexed.length) return [];
+    const ids = new Set(indexed.map(({ id }) => id));
+    return [...indexed, ...Object.entries(additionalEssays).flatMap(([slug, title]) => {
+      const id = `${sourceId}/${slug}`;
+      return ids.has(id) ? [] : [{ id, url: `${website}/ui/${slug}`, title, author, publishedAt: null }];
+    })];
   },
   parse(html, link) {
     const $ = load(html);

@@ -18,7 +18,7 @@ function notes(item: Knowledge) {
       case "quality-rule": return [item.check];
     }
   })();
-  return [...details, ...(rationale ? Object.values(rationale) : []), ...(applicability?.suitableScenarios ?? [])].join(" ");
+  return [...details, ...(rationale ? Object.values(rationale) : []), ...(applicability?.suitableScenarios ?? []), ...Object.values(item.mapGuidance ?? {})].join(" ");
 }
 
 function entry(original: OriginalRecord): SearchRecord {

@@ -75,7 +75,7 @@ describe("Refactoring UI book import", () => {
       ...base, knowledge: oldKnowledge, relations: base.relations.filter(({ from }) => oldIds.has(from)),
     }));
     validateReferences(legacy.articles, legacy.knowledge);
-    expect(legacy.articles).toHaveLength(39);
+    expect(legacy.articles).toHaveLength(42);
     expect(legacy.knowledge.filter(({ kind }) => kind === "recipe")).toHaveLength(4);
     expect(integrateBook(legacy, book).knowledge.filter(({ id }) => oldIds.has(id))).toEqual(oldKnowledge);
     expect(integrateBook(snapshot, { ...book, scannedAt: now })).toEqual(snapshot);

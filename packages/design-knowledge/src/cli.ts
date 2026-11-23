@@ -1,5 +1,5 @@
 import { parseArgs } from "node:util";
-import { loadDesignKnowledge, type KnowledgeFilter, type ReviewStatus } from "./index.ts";
+import { loadDesignKnowledge, mapTopics, type KnowledgeFilter, type MapTopic, type ReviewStatus } from "./index.ts";
 import { reviewEntry } from "./extraction/review.ts";
 import { readSnapshot, writeSnapshot } from "./ingestion/store.ts";
 
@@ -10,12 +10,13 @@ try {
   if (command === "search") {
     const { positionals, values } = parseArgs({ args, allowPositionals: true, options: {
       "component-type": { type: "string" }, "registry-id": { type: "string" }, source: { type: "string" }, kind: { type: "string" },
-      review: { type: "string" },
+      review: { type: "string" }, topic: { type: "string" },
     } });
     if (values.kind && !["principle", "pattern", "interaction", "technique", "recipe", "quality-rule"].includes(values.kind)) throw new Error("无效的知识类型");
+    if (values.topic && !Object.hasOwn(mapTopics, values.topic)) throw new Error("无效的知识地图主题");
     if (values.review && !["pending", "approved", "rejected"].includes(values.review)) throw new Error("无效的复核状态");
     show(data.search({ query: positionals.join(" "), componentType: values["component-type"], registryComponentId: values["registry-id"],
-      sourceId: values.source, kind: values.kind as KnowledgeFilter["kind"], review: values.review as KnowledgeFilter["review"] }));
+      sourceId: values.source, topic: values.topic as MapTopic | undefined, kind: values.kind as KnowledgeFilter["kind"], review: values.review as KnowledgeFilter["review"] }));
   } else if (command === "book-guidance") {
     const { values } = parseArgs({ args, options: {
       "component-type": { type: "string" }, "registry-id": { type: "string" },
