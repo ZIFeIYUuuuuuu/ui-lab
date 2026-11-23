@@ -18,7 +18,9 @@ export default async function ExplorerDetail({ params, searchParams }: {
   const rights = getComponentLicenseReview(entry.id);
   const source = entry.sourceAccess === "allowed" ? getComponent(entry.id)?.sourceFiles : undefined;
   const origin = (await searchParams).return;
-  const query = queryString(readQuery(new URLSearchParams(typeof origin === "string" ? origin.slice(0, 3000) : "")));
+  const previous = new URLSearchParams(typeof origin === "string" ? origin.slice(0, 3000) : "");
+  const filters = queryString(readQuery(previous));
+  const query = [previous.get("scope") === "index" ? "scope=index" : "", filters].filter(Boolean).join("&");
   return <>
     <Link href={`/components${query ? `?${query}` : ""}`} className="mb-4 inline-block text-sm underline">返回组件探索器</Link>
     <PageHeading title={entry.name} description={entry.description} />

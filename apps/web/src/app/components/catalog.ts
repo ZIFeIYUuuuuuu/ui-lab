@@ -2,8 +2,10 @@ import { componentGroup, componentGroups, normalizeComponentType, getComponent, 
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
-import { featuredMotion, motionLabels, motionPolicy } from "../component-preview/motion-policy";
+import { motionLabels, motionPolicy } from "../component-preview/motion-policy";
 import { previewDefinition } from "../component-preview/definitions";
+import { curate } from "./curation";
+import { curationLabels } from "./curation-types";
 import { licenseLabels } from "../libraries/catalog";
 import type { Entry, ExplorerQuery, FacetOptions, GallerySummary, Result } from "./model";
 
@@ -12,6 +14,7 @@ let searchEngine: ReturnType<typeof KnowledgeSearch.loadKnowledgeSearch> | undef
 
 function present(component: Component): Entry {
   const library = libraries.get(component.libraryId)!;
+  const preview = previewDefinition(component);
   return {
     id: component.id, name: component.name, description: component.description, library: library.name, libraryId: library.id,
     componentType: normalizeComponentType(component.id.split("/")[1], component.category), group: componentGroup(component), category: component.category, capabilities: component.capabilities, visual: component.visualTags,
@@ -20,7 +23,7 @@ function present(component: Component): Entry {
     license: component.license.id, licenseStatus: licenseLabels[component.licenseStatus],
     libraryLicenseStatus: licenseLabels[library.license.status], sourceAccess: component.sourceAccess,
     restriction: component.sourceAccessReason, docs: component.documentationUrl,
-    preview: previewDefinition(component),
+    preview, curation: curate(component, library, preview),
   };
 }
 
@@ -28,6 +31,7 @@ export function exploreFacets(): FacetOptions {
   const entries = listComponents();
   const options = (values: string[]) => [...new Set(values)].sort().map((value) => ({ value, label: value }));
   return {
+    curationStatus: Object.entries(curationLabels).map(([value, label]) => ({ value, label })),
     type: options(entries.map(({ id, category }) => normalizeComponentType(id.split("/")[1], category))),
     motion: Object.entries(motionLabels).map(([value, label]) => ({ value, label })),
     quality: [0, 1, 2, 3].map((level) => ({ value: String(level), label: `Level ${level}` })),
@@ -45,14 +49,18 @@ export function exploreFacets(): FacetOptions {
   };
 }
 
-export function gallerySummary(): GallerySummary {
-  const entries = listComponents().map(present);
-  const available = entries.filter(({ preview }) => preview.sourceKind !== "UNAVAILABLE");
-  const byId = new Map(available.map((entry) => [entry.id, entry]));
-  const policies: GallerySummary["policies"] = { AUTO: 0, HOVER: 0, INTERACTIVE: 0, ONCE: 0, STATIC: 0 };
-  for (const { id } of available) policies[motionPolicy(id)]++;
-  return { total: entries.length, available: available.length, unavailable: entries.length - available.length, policies,
-    featured: featuredMotion.flatMap((id) => { const entry = byId.get(id); return entry ? [entry] : []; }) };
+export function curatedEntries() {
+  return listComponents().map(present);
+}
+
+export function gallerySummary(entries: Entry[]): GallerySummary {
+  const featured = entries.filter(({ curation }) => curation.curationStatus === "FEATURED_SHOWCASE");
+  return {
+    total: entries.length, available: entries.filter(({ preview }) => preview.qualityLevel > 0).length,
+    featured: featured.length, sources: libraries.size,
+    motion: featured.filter(({ id }) => ["AUTO", "ONCE", "HOVER"].includes(motionPolicy(id))).length,
+    interactions: featured.filter(({ id, curation }) => motionPolicy(id) === "INTERACTIVE" || curation.interactionInnovation >= 20).length,
+  };
 }
 
 export function explorerComponent(id: string) {
@@ -92,7 +100,7 @@ export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
   } : undefined;
   const results = hits.flatMap(({ record, score, reasons }) => {
     const entry = explorerComponent(record.id);
-    if (!entry || (query.type && entry.componentType !== query.type)
+    if (!entry || (query.curationStatus && entry.curation.curationStatus !== query.curationStatus) || (query.type && entry.componentType !== query.type)
       || (query.quality && String(entry.preview.qualityLevel) !== query.quality)
       || (query.motion && (entry.preview.qualityLevel === 0 || motionPolicy(entry.id) !== query.motion))
       || (query.group && entry.group !== query.group) || (query.stack && ![entry.framework, ...entry.styling].includes(query.stack))

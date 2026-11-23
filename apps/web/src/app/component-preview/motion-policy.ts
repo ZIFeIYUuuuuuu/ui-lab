@@ -35,9 +35,4 @@ export const onceIntervals: Record<string, number> = {
   "magic-ui/number-ticker": 3200,
 };
 
-export const featuredMotion = [
-  "magic-ui/border-beam", "magic-ui/magic-card", "magic-ui/animated-gradient-text",
-  "motion-primitives/spotlight", "cult-ui/shift-card", "motion-primitives/text-effect",
-] as const;
-
 export const maxAutomaticPreviews = 4;

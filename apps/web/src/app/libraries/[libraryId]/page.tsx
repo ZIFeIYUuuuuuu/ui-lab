@@ -79,7 +79,7 @@ export default async function LibraryPage({ params }: Props) {
         <h2 id="library-coverage" className="font-semibold">公开组件清单</h2>
         <div className="mt-2 flex flex-wrap gap-4 text-sm">
           <a href="#library-components" className="underline">浏览登记清单</a>
-          <Link href={`/components?library=${library.id}&quality=0`} className="underline">待预览组件（{components.length - coverage.ready}）</Link>
+          <Link href={`/components?scope=index&library=${library.id}&quality=0`} className="underline">待预览组件（{components.length - coverage.ready}）</Link>
         </div>
         <details className="mt-3 text-sm">
           <summary className="cursor-pointer">已核验待登记（{coverage.missing.length}）</summary>

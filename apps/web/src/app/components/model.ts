@@ -1,8 +1,8 @@
-import type { MotionPolicy } from "../component-preview/motion-policy";
+import type { Curation } from "./curation";
 import type { PreviewDefinition } from "../component-preview/definitions";
 
 export const facets = {
-  type: "组件类型", motion: "动效类型", quality: "预览质量", group: "主要分类", category: "分类", library: "组件库", stack: "技术栈", license: "许可证",
+  curationStatus: "收录状态", type: "组件类型", motion: "动效类型", quality: "预览质量", group: "主要分类", category: "分类", library: "组件库", stack: "技术栈", license: "许可证",
   capability: "能力", visual: "视觉", interaction: "交互",
 } as const;
 export type Facet = keyof typeof facets;
@@ -47,10 +47,12 @@ export type Entry = {
   framework: string; styling: string[]; dependencies: string[]; props: string[] | null;
   license: string; licenseStatus: string; libraryLicenseStatus: string;
   sourceAccess: "allowed" | "metadata-only"; restriction?: string;
-  docs: string; preview: PreviewDefinition;
+  docs: string; preview: PreviewDefinition; curation: Curation;
 };
 
 export type SearchHit = { entry: Entry; score: number; reasons: string[] };
 export type Result = { hits: SearchHit[]; total: number; semantic: string };
 
-export type GallerySummary = { total: number; available: number; unavailable: number; policies: Record<MotionPolicy, number>; featured: Entry[] };
+export type GallerySummary = {
+  total: number; available: number; featured: number; motion: number; interactions: number; sources: number;
+};

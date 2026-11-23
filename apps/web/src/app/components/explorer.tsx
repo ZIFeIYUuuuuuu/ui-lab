@@ -8,10 +8,11 @@ import { Button } from "@ui-lab/ui/button";
 import { Input } from "@ui-lab/ui/input";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@ui-lab/ui/dialog";
 import { motionLabels, motionPolicy } from "../component-preview/motion-policy";
-import { drawerPreview, sourceLabels } from "../component-preview/definitions";
+import { sourceLabels } from "../component-preview/definitions";
+import { curationLabels } from "./curation-types";
 import { Comparison } from "./comparison";
 import { InlinePreview } from "../component-preview/inline-preview";
-import { componentPath, facets, queryString, type Entry, type ExplorerQuery, type Facet, type FacetOptions, type GallerySummary, type Result } from "./model";
+import { componentPath, facets, queryString, type Entry, type ExplorerQuery, type Facet, type FacetOptions, type Result } from "./model";
 
 const galleryColumns = "grid-cols-1 min-[780px]:grid-cols-2 min-[1320px]:grid-cols-3 min-[1780px]:grid-cols-4";
 const pageSize = 64;
@@ -32,7 +33,7 @@ function FiltersPanel({ options, query, update, scope }: {
   ))}</div>;
 }
 
-export function Explorer({ initial, initialResult, options, gallery }: { initial: ExplorerQuery; initialResult?: Result; options: FacetOptions; gallery: GallerySummary }) {
+export function Explorer({ initial, initialResult, options }: { initial: ExplorerQuery; initialResult?: Result; options: FacetOptions }) {
   const [query, setQuery] = useState(initial);
   const [draft, setDraft] = useState(initial.q);
   const [results, setResults] = useState(initialResult);
@@ -42,7 +43,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
   const params = queryString(query);
   const [shown, setShown] = useState({ params, count: pageSize });
   const visibleCount = shown.params === params ? shown.count : pageSize;
-  const detailSuffix = params ? `?return=${encodeURIComponent(params)}` : "";
+  const detailSuffix = `?return=${encodeURIComponent(params ? `scope=index&${params}` : "scope=index")}`;
   const active = keys.filter((key) => query[key]);
 
   useEffect(() => {
@@ -54,7 +55,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
   }, [draft]);
 
   useEffect(() => {
-    const url = "/components" + (params ? `?${params}` : "");
+    const url = "/components?scope=index" + (params ? `&${params}` : "");
     if (location.pathname === "/components" && location.pathname + location.search !== url) history.replaceState(null, "", url);
   }, [params]);
 
@@ -101,30 +102,12 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
         {options.group.map(({ value, label }) => <Button key={value} size="sm" variant={query.group === value ? "secondary" : "outline"}
           aria-pressed={query.group === value} onClick={() => filter("group", value)}>{label}</Button>)}
       </nav>
-      <p aria-label="展厅统计" className="mb-5 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
-        <span>全部 {gallery.total}</span><span>站内预览 {gallery.available}</span>
-        <span>自动播放 {gallery.policies.AUTO}</span><span>悬停互动 {gallery.policies.HOVER}</span>
-        <span>入场一次 {gallery.policies.ONCE}</span><span>直接交互 {gallery.policies.INTERACTIVE}</span>
-        <span>暂不可用 {gallery.unavailable}</span>
-      </p>
       <form className="mb-5 flex flex-wrap gap-2" role="search" onSubmit={submit}>
         <Input type="search" aria-label="搜索组件" value={draft} onChange={(event) => setDraft(event.target.value)}
           maxLength={200} placeholder="例如：鼠标跟随光效的 Card" className="min-w-[12rem] flex-1" />
         {draft && <Button variant="ghost" onClick={clearSearch} aria-label="清除搜索"><X aria-hidden="true" /></Button>}
         <Button type="submit"><Search aria-hidden="true" /> 搜索</Button>
       </form>
-      {!query.q && active.length === 0 && query.view === "grid" && gallery.featured.length > 0 && <section className="mb-8" aria-labelledby="featured-motion">
-        <h2 id="featured-motion" className="mb-3 text-lg font-semibold">动效精选</h2>
-        <ul className={`grid gap-3 ${galleryColumns}`}>
-          {gallery.featured.map((entry) => <li key={entry.id} className="min-w-0 overflow-hidden rounded-xl border border-border bg-card">
-            <InlinePreview name={entry.name} definition={entry.preview} featured />
-            <div className="flex flex-wrap items-center gap-2 p-3">
-              <Link className="mr-auto text-sm font-semibold underline-offset-4 hover:underline" prefetch={false} href={componentPath(entry.id)}>{entry.name}</Link>
-              <span className="text-xs text-muted-foreground">{motionLabels[motionPolicy(entry.id)]}</span>
-            </div>
-          </li>)}
-        </ul>
-      </section>}
       <div className="grid items-start gap-5 xl:grid-cols-[10.5rem_minmax(0,1fr)]">
         <aside className="hidden rounded-xl border border-border bg-card p-4 xl:block" aria-label="组件筛选">
           <h2 className="mb-3 font-semibold">筛选组件</h2>
@@ -168,7 +151,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
             {results?.hits.slice(0, visibleCount).map(({ entry, reasons }) => {
               const isSelected = selected.some(({ id }) => id === entry.id);
               return <li key={entry.id} data-component-id={entry.id} className="grid min-w-0 content-start overflow-hidden rounded-xl border border-border bg-card">
-                <InlinePreview name={entry.name} definition={entry.preview} />
+                {entry.preview.qualityLevel > 0 && query.view === "grid" && <InlinePreview name={entry.name} definition={entry.preview} />}
                 <div className="relative isolate grid min-w-0 gap-3 p-4">
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div><p className="text-xs text-muted-foreground">{entry.library} · {options.group.find(({ value }) => value === entry.group)?.label}{entry.category === "decoration" && " · 装饰原语"}</p>
@@ -177,6 +160,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
                   <Badge variant="outline">{entry.license} · {entry.licenseStatus}</Badge>
                 </div>
                 <p className="text-sm text-muted-foreground">{entry.description}</p>
+                <p className="text-xs text-muted-foreground">{curationLabels[entry.curation.curationStatus]} · {entry.curation.curationReason}</p>
                 <div className="flex flex-wrap gap-1.5">
                   {[...new Set([entry.framework, ...entry.styling, ...entry.capabilities, ...entry.visual, ...entry.interaction])].map((tag) =>
                     <Badge key={tag} variant="secondary">{tag}</Badge>)}
@@ -204,10 +188,6 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
             <span className="text-sm text-muted-foreground">已显示 {visibleCount} / {results.total}</span>
             <Button variant="outline" onClick={() => setShown({ params, count: visibleCount + pageSize })}>加载更多组件</Button>
           </div>}
-          {!query.q && active.length === 0 && status === "done" && <section className="mt-5 overflow-hidden rounded-xl border border-border bg-card" aria-label="UI Lab 原创示例">
-            <InlinePreview name="Drawer" definition={drawerPreview} />
-            <div className="p-4"><h2 className="font-semibold">Drawer</h2><p className="text-sm text-muted-foreground">UI Lab 原创 · 附加示例</p></div>
-          </section>}
           <div className="sticky bottom-2 mt-5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border bg-card p-3">
             <div>
               <p className="text-sm font-semibold">已选 {selected.length} / 4 个组件</p>
