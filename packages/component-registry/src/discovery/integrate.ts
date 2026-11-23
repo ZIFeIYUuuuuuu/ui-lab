@@ -34,7 +34,12 @@ function taxonomy(item: Provenance) {
     [/parallax/, "parallax"], [/scroll/, "scroll"], [/hover/, "hover"], [/cursor|pointer|magnet/, "cursor-follow"],
     [/morph/, "morph"], [/spring|bounce/, "spring"],
   ] as const;
-  return { category, capabilities: traits.flatMap(([pattern, value]) => pattern.test(slug) ? [value] : []) };
+  const capabilities = traits.flatMap(([pattern, value]) => pattern.test(slug) ? [value] : []);
+  const visual = new Set<string>(["gradient", "grid", "blur", "glow", "parallax"]);
+  return { category, capabilities,
+    visualTags: capabilities.filter((value) => visual.has(value)),
+    interactionTags: capabilities.filter((value) => !visual.has(value)),
+  };
 }
 
 export function auditFor(adapter: Pick<Adapter, "id" | "commit">) {

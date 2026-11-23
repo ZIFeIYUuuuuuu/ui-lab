@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./coverage": "./src/discovery/coverage.ts",
+    "./rescan": "./src/discovery/rescan.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",

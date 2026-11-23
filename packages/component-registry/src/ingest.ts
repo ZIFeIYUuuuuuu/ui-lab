@@ -175,7 +175,12 @@ async function ingest(adapter: Adapter): Promise<{ library: Library; components:
     const saved = existingById.get(componentId);
     if (saved?.sourceCommit === commit && root
       && saved.license.evidence.some(({ kind, path, sha256 }) => kind === "license-file" && path === adapter.licenseFile && sha256 === root.evidence.sha256)
-      && saved.sourceFiles.map(({ path }) => path).join("\n") === entry.paths.join("\n")) return saved;
+      && saved.sourceFiles.map(({ path }) => path).join("\n") === entry.paths.join("\n")
+      && (!entry.discoveredSha256 || saved.sourceFiles[0]?.sha256 === entry.discoveredSha256)) {
+      return entry.discoveredSha256
+        ? { ...saved, category: entry.category, capabilities: entry.capabilities ?? [], visualTags: entry.visualTags ?? [], interactionTags: entry.interactionTags ?? [] }
+        : saved;
+    }
     const files = await Promise.all(entry.paths.map(async (path) => {
       const content = await contentOf(path, 1024 * 1024);
       if (entry.discoveredSha256 && path === entry.paths[0] && sha256(content) !== entry.discoveredSha256) {

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { componentRelationships, getComponent, getComponentLicenseReview } from "@ui-lab/component-registry";
 import { Badge } from "@ui-lab/ui/badge";
 import { PageHeading } from "@/components/workspace/page-content";
 import { explorerComponent } from "../catalog";
@@ -13,6 +14,9 @@ export default async function ExplorerDetail({ params, searchParams }: {
   const id = parseComponentId((await params).componentId);
   const entry = id && explorerComponent(id);
   if (!entry) notFound();
+  const related = componentRelationships(entry.id);
+  const rights = getComponentLicenseReview(entry.id);
+  const source = entry.sourceAccess === "allowed" ? getComponent(entry.id)?.sourceFiles : undefined;
   const origin = (await searchParams).return;
   const query = queryString(readQuery(new URLSearchParams(typeof origin === "string" ? origin.slice(0, 3000) : "")));
   return <>
@@ -31,7 +35,18 @@ export default async function ExplorerDetail({ params, searchParams }: {
         <Preview entry={entry} />
         <Link className="underline" href={`/libraries/${entry.libraryId}`}>{entry.library}</Link>
         <a className="underline" href={entry.docs}>官方文档</a>
+        {!!related?.relatedComponents.length && <Link className="underline" href={`/components?type=${encodeURIComponent(related.componentType)}`}>查看同类实现</Link>}
       </div>
+      {rights && <details className="text-sm">
+        <summary className="cursor-pointer">授权与源码证据</summary>
+        <div className="mt-2 space-y-2 text-muted-foreground">
+          <p>授权类别 {rights.licenseClass} · 当前{rights.publicRepositoryAllowed ? "允许" : "禁止"}接入公开源码预览</p>
+          {rights.copyrightNotice && <p>{rights.copyrightNotice}</p>}
+          {rights.restrictions.map((text) => <p key={text}>{text}</p>)}
+          {rights.licenseUrl && <a href={rights.licenseUrl} className="underline">固定许可证</a>}
+          {source && <ul className="space-y-1">{source.map(({ path, url }) => <li key={path}><a className="break-all underline" href={url}>{path}</a></li>)}</ul>}
+        </div>
+      </details>}
     </section>
   </>;
 }

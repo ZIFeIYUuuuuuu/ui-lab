@@ -4,7 +4,8 @@ import { Badge } from "@ui-lab/ui/badge";
 import { Button } from "@ui-lab/ui/button";
 import { Input } from "@ui-lab/ui/input";
 import { EmptyState, PageHeading } from "@/components/workspace/page-content";
-import { filterLibraries, libraryCatalog, licenseLabels, scanDate, type LibraryQuery } from "./catalog";
+import { ecosystemCandidates } from "@ui-lab/component-registry/coverage";
+import { filterLibraries, libraryCatalog, licenseLabels, percent, type LibraryQuery } from "./catalog";
 
 export const metadata = { title: "组件库", description: "浏览 UI Lab 收录的开源组件库、许可证和源码访问状态。" };
 
@@ -91,7 +92,7 @@ export default async function LibrariesPage({ searchParams }: { searchParams: Pr
       <p className="mb-3 text-sm text-muted-foreground">共 {results.length} 个匹配的组件库</p>
       {results.length > 0 ? (
         <ul className="grid gap-3 lg:grid-cols-2" aria-label="组件库列表">
-          {results.map(({ library, componentCount, readableCount, categories: types }) => (
+          {results.map(({ library, componentCount, readableCount, coverage, categories: types }) => (
             <li key={library.id} className="grid gap-4 rounded-xl border border-border bg-card p-4 sm:p-5">
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <h2 className="text-lg font-semibold"><Link href={`/libraries/${library.id}`} className={linkClass}>{library.name}</Link></h2>
@@ -101,11 +102,13 @@ export default async function LibrariesPage({ searchParams }: { searchParams: Pr
               <div className="flex flex-wrap gap-1.5">
                 {[library.framework, ...library.styling, ...types].map((label) => <Badge variant="secondary" key={label}>{label}</Badge>)}
               </div>
-              <dl className="grid grid-cols-2 gap-2 border-t border-border pt-3 text-sm">
-                <div><dt className="text-muted-foreground">已索引组件</dt><dd className="font-semibold tabular-nums">{componentCount}</dd></div>
-                <div><dt className="text-muted-foreground">可读取源码</dt><dd className="font-semibold tabular-nums">{readableCount}</dd></div>
-                <div><dt className="text-muted-foreground">最近采集（UTC）</dt><dd>{scanDate(library.lastScannedAt) ?? "未记录"}</dd></div>
-                <div><dt className="text-muted-foreground">扫描状态</dt><dd>已有索引快照</dd></div>
+              <dl className="grid grid-cols-2 gap-x-3 gap-y-2 border-t border-border pt-3 text-sm sm:grid-cols-3">
+                {[
+                  ["官方核验", coverage.official ?? "未核定"], ["发现", coverage.discovered ?? "未核定"], ["已索引组件", componentCount],
+                  ["可读取源码", readableCount], ["仅元数据", coverage.sourceRestricted], ["特殊授权", coverage.licenceRestricted],
+                  ["付费（审计范围）", coverage.paid ?? "未核定"], ["站内预览", coverage.ready], ["Level 2 / 3", `${coverage.level2} / ${coverage.level3}`],
+                  ["官方覆盖", percent(coverage.officialRatio)], ["预览覆盖", percent(coverage.previewRatio)], ["质量覆盖", percent(coverage.qualityRatio)],
+                ].map(([label, value]) => <div key={label}><dt className="text-muted-foreground">{label}</dt><dd className="font-semibold tabular-nums">{value}</dd></div>)}
               </dl>
               <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
                 <a href={library.website} className={linkClass}>官网 <ArrowUpRight size={14} aria-hidden="true" /></a>
@@ -115,6 +118,18 @@ export default async function LibrariesPage({ searchParams }: { searchParams: Pr
           ))}
         </ul>
       ) : <EmptyState icon={<Layers3 size={19} aria-hidden="true" />} title="没有匹配的组件库" description="更换搜索词或清除筛选条件。" />}
+      <p className="mt-5 text-xs text-muted-foreground">官方覆盖基于固定版本已核验的公开组件；质量覆盖是 Level 2 与 Level 3 占站内预览的比例。</p>
+      <details className="mt-6 rounded-xl border border-border bg-card p-4">
+        <summary className="cursor-pointer font-medium">候选与商业范围</summary>
+        <ul className="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+          {ecosystemCandidates.filter(({ status }) => status !== "metadata-integrated").map(({ id, repository, website, review }) => (
+            <li key={id} className="rounded-md border border-border p-3">
+              <a className="font-medium underline-offset-4 hover:underline" href={repository ?? website ?? undefined}>{id}</a>
+              <p className="mt-1 text-muted-foreground">{review}</p>
+            </li>
+          ))}
+        </ul>
+      </details>
     </>
   );
 }

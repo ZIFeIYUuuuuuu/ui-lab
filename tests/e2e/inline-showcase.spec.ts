@@ -21,7 +21,8 @@ test("670 Registry entries show live DOM, mount near the viewport and release fr
   const start = performance.now();
   await page.goto("/components");
   const items = page.locator("[data-component-id]");
-  await expect(items).toHaveCount(670);
+  await expect(items).toHaveCount(64);
+  await expect(page.getByText("共 670 个组件", { exact: true })).toBeVisible();
   const listed = Math.round(performance.now() - start);
   const first = page.getByRole("region", { name: "动效精选" }).locator("iframe").first();
   await expect(first).toBeVisible();

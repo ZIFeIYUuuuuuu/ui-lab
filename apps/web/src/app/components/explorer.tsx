@@ -14,6 +14,7 @@ import { InlinePreview } from "../component-preview/inline-preview";
 import { componentPath, facets, queryString, type Entry, type ExplorerQuery, type Facet, type FacetOptions, type GallerySummary, type Result } from "./model";
 
 const galleryColumns = "grid-cols-1 min-[780px]:grid-cols-2 min-[1320px]:grid-cols-3 min-[1780px]:grid-cols-4";
+const pageSize = 64;
 const keys = Object.keys(facets) as Facet[];
 const selectClass = "h-control min-w-0 rounded-md border border-input bg-background px-2 text-sm";
 
@@ -39,6 +40,8 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
   const [revision, retry] = useState(0);
   const [selected, setSelected] = useState<Entry[]>([]);
   const params = queryString(query);
+  const [shown, setShown] = useState({ params, count: pageSize });
+  const visibleCount = shown.params === params ? shown.count : pageSize;
   const detailSuffix = params ? `?return=${encodeURIComponent(params)}` : "";
   const active = keys.filter((key) => query[key]);
 
@@ -162,7 +165,7 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
           </div> : status === "done" && !results?.total ? <div className="mt-4 rounded-xl border border-border p-5">
             <h2 className="font-semibold">没有匹配的组件</h2><p className="mt-1 text-sm text-muted-foreground">试试缩短搜索词，或移除一个筛选条件。</p>
           </div> : <ul aria-label="搜索结果" aria-busy={status === "loading"} className={`mt-4 grid gap-3 ${query.view === "grid" ? galleryColumns : ""}`}>
-            {results?.hits.map(({ entry, reasons }) => {
+            {results?.hits.slice(0, visibleCount).map(({ entry, reasons }) => {
               const isSelected = selected.some(({ id }) => id === entry.id);
               return <li key={entry.id} data-component-id={entry.id} className="grid min-w-0 content-start overflow-hidden rounded-xl border border-border bg-card">
                 <InlinePreview name={entry.name} definition={entry.preview} />
@@ -197,6 +200,10 @@ export function Explorer({ initial, initialResult, options, gallery }: { initial
               </li>;
             })}
           </ul>}
+          {status === "done" && results && visibleCount < results.total && <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <span className="text-sm text-muted-foreground">已显示 {visibleCount} / {results.total}</span>
+            <Button variant="outline" onClick={() => setShown({ params, count: visibleCount + pageSize })}>加载更多组件</Button>
+          </div>}
           {!query.q && active.length === 0 && status === "done" && <section className="mt-5 overflow-hidden rounded-xl border border-border bg-card" aria-label="UI Lab 原创示例">
             <InlinePreview name="Drawer" definition={drawerPreview} />
             <div className="p-4"><h2 className="font-semibold">Drawer</h2><p className="text-sm text-muted-foreground">UI Lab 原创 · 附加示例</p></div>

@@ -1,5 +1,7 @@
 import collected from "../../../knowledge/component-libraries/registry.json" with { type: "json" };
 import { normalizeComponentType } from "./relationships.ts";
+import { getSourceAudit } from "./discovery/coverage.ts";
+import { describeRights } from "./discovery/rights.ts";
 import { mayReturnSource } from "./license.ts";
 import type { Component, LicenseStatus, RegistrySnapshot } from "./schema.ts";
 import { blobUrl, fetchText, rawFile, sha256 } from "./upstream.ts";
@@ -39,6 +41,20 @@ export function getLibrary(id: string) {
 
 export function getComponent(id: string) {
   return structuredClone(byId.get(id));
+}
+
+export function getComponentLicenseReview(id: string) {
+  const component = byId.get(id);
+  if (!component) return undefined;
+  const audit = getSourceAudit(component.libraryId, component.sourceCommit);
+  const notice = component.license.evidence.find(({ kind }) => kind === "license-file");
+  return {
+    ...describeRights(component.license.id, component.licenseStatus, component.sourceAccess === "allowed"),
+    licenseId: component.license.id, licenseName: component.license.id,
+    licenseUrl: notice?.url ?? audit?.license.url ?? null,
+    sourceFile: component.sourceAccess === "allowed" ? component.sourceFiles[0]?.path ?? null : null,
+    copyrightNotice: audit?.license.copyrightNotice ?? null,
+  };
 }
 
 export function componentRelationships(id: string) {

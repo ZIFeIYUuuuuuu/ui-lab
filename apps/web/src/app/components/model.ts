@@ -2,7 +2,7 @@ import type { MotionPolicy } from "../component-preview/motion-policy";
 import type { PreviewDefinition } from "../component-preview/definitions";
 
 export const facets = {
-  group: "主要分类", category: "分类", library: "组件库", stack: "技术栈", license: "许可证",
+  type: "组件类型", motion: "动效类型", quality: "预览质量", group: "主要分类", category: "分类", library: "组件库", stack: "技术栈", license: "许可证",
   capability: "能力", visual: "视觉", interaction: "交互",
 } as const;
 export type Facet = keyof typeof facets;
@@ -42,7 +42,7 @@ export function parseComponentId(segments: string[]) {
 }
 
 export type Entry = {
-  id: string; name: string; description: string; library: string; libraryId: string; group: string; category: string;
+  id: string; name: string; description: string; library: string; libraryId: string; componentType: string; group: string; category: string;
   capabilities: string[]; visual: string[]; interaction: string[];
   framework: string; styling: string[]; dependencies: string[]; props: string[] | null;
   license: string; licenseStatus: string; libraryLicenseStatus: string;

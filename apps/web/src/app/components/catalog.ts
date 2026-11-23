@@ -1,8 +1,8 @@
-import { componentGroup, componentGroups, getComponent, listLibraries, listComponents, type Component } from "@ui-lab/component-registry";
+import { componentGroup, componentGroups, normalizeComponentType, getComponent, listLibraries, listComponents, type Component } from "@ui-lab/component-registry";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
-import { featuredMotion, motionPolicy } from "../component-preview/motion-policy";
+import { featuredMotion, motionLabels, motionPolicy } from "../component-preview/motion-policy";
 import { previewDefinition } from "../component-preview/definitions";
 import { licenseLabels } from "../libraries/catalog";
 import type { Entry, ExplorerQuery, FacetOptions, GallerySummary, Result } from "./model";
@@ -14,7 +14,7 @@ function present(component: Component): Entry {
   const library = libraries.get(component.libraryId)!;
   return {
     id: component.id, name: component.name, description: component.description, library: library.name, libraryId: library.id,
-    group: componentGroup(component), category: component.category, capabilities: component.capabilities, visual: component.visualTags,
+    componentType: normalizeComponentType(component.id.split("/")[1], component.category), group: componentGroup(component), category: component.category, capabilities: component.capabilities, visual: component.visualTags,
     interaction: component.interactionTags, framework: component.framework, styling: component.styling,
     dependencies: component.dependencies.map(({ name }) => name), props: component.props?.map(({ name }) => name) ?? null,
     license: component.license.id, licenseStatus: licenseLabels[component.licenseStatus],
@@ -28,6 +28,9 @@ export function exploreFacets(): FacetOptions {
   const entries = listComponents();
   const options = (values: string[]) => [...new Set(values)].sort().map((value) => ({ value, label: value }));
   return {
+    type: options(entries.map(({ id, category }) => normalizeComponentType(id.split("/")[1], category))),
+    motion: Object.entries(motionLabels).map(([value, label]) => ({ value, label })),
+    quality: [0, 1, 2, 3].map((level) => ({ value: String(level), label: `Level ${level}` })),
     group: Object.entries(componentGroups).map(([value, label]) => ({ value, label })),
     category: options(entries.map(({ category }) => category)),
     library: [...libraries.values()].map(({ id, name }) => ({ value: id, label: name })),
@@ -89,7 +92,10 @@ export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
   } : undefined;
   const results = hits.flatMap(({ record, score, reasons }) => {
     const entry = explorerComponent(record.id);
-    if (!entry || (query.group && entry.group !== query.group) || (query.stack && ![entry.framework, ...entry.styling].includes(query.stack))
+    if (!entry || (query.type && entry.componentType !== query.type)
+      || (query.quality && String(entry.preview.qualityLevel) !== query.quality)
+      || (query.motion && (entry.preview.qualityLevel === 0 || motionPolicy(entry.id) !== query.motion))
+      || (query.group && entry.group !== query.group) || (query.stack && ![entry.framework, ...entry.styling].includes(query.stack))
       || (query.visual && !entry.visual.includes(query.visual))
       || (query.interaction && !entry.interaction.includes(query.interaction))
       || (query.license && !license && (query.license !== "restricted" || entry.sourceAccess !== "metadata-only"))) return [];
@@ -106,7 +112,9 @@ export async function searchExplorer(query: ExplorerQuery): Promise<Result> {
   });
   results.sort((a, b) => (query.sort === "name" ? compareText(a.entry.name, b.entry.name)
     : query.sort === "dependencies" ? a.entry.dependencies.length - b.entry.dependencies.length
-      : b.score - a.score || b.compatibilityOrder - a.compatibilityOrder
+      : b.score - a.score
+        || Number(!query.q && b.entry.preview.qualityLevel > 0) - Number(!query.q && a.entry.preview.qualityLevel > 0)
+        || b.compatibilityOrder - a.compatibilityOrder
         || Number(b.entry.sourceAccess === "allowed") - Number(a.entry.sourceAccess === "allowed")
         || Number(b.entry.props !== null) - Number(a.entry.props !== null))
     || compareText(a.entry.id, b.entry.id));
