@@ -1,4 +1,15 @@
 export const adaptedIntegrations = {
+  "magic-ui/animated-beam": {
+    commit: "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
+    hashes: ["6afa2ee1d01694a428eb8517d48deebe5c6b532dc0ee871800bb9d92aae43e79"],
+    implementationFiles: [
+      "apps/web/src/app/component-preview/upstream/magic-ui--animated-beam.tsx",
+      "apps/web/src/app/component-preview/upstream/magic-ui.LICENSE.txt",
+      "apps/web/src/app/component-preview/implementations/route-beam.tsx",
+      "apps/web/src/app/component-preview/frame.module.css",
+    ],
+    difference: "保留官方轨迹组件，原创资料入口与归档关系。减少动态时保留所选路线和文字方向。",
+  },
   "magic-ui/dock": {
     commit: "b0b2e4974b1b68cd5278277c6837a27736e20c3a",
     hashes: ["c12d578d4a273036fa435b67d8374d6fe9c7bcb962665cefc7b851aa86d12441"],

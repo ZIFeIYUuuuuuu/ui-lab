@@ -2,12 +2,14 @@ import { existsSync } from "node:fs";
 import { expect, test } from "vitest";
 import { loadInteractionRecipes, nextRecipeState } from "../../packages/design-knowledge/src/recipes/engine.ts";
 import { createHandlers } from "../../packages/mcp-server/src/handlers.ts";
+import { experiments } from "../../apps/web/src/app/experiments/catalog.ts";
+import { loadDesignKnowledge } from "../../packages/design-knowledge/src/index.ts";
 import evidence from "../../apps/web/src/app/component-preview/quality-evidence.json";
 
 test("each verified recipe resolves design sources, actual implementations and recorded Chromium cases", async () => {
   const engine = await loadInteractionRecipes();
   const verified = engine.search({ limit: 50 }).filter(({ status }) => status === "BROWSER_VERIFIED");
-  expect(verified).toHaveLength(10);
+  expect(verified).toHaveLength(11);
   const proof: Record<string, { level: number; tests: string[] }> = evidence.results;
   for (const item of verified) {
     expect(item.knowledge.principle.kind).toBe("principle");
@@ -40,4 +42,14 @@ test("MCP lets Codex discover and retrieve a recipe with the implementation and 
     knowledge: { pattern: { id: "pattern/map-wxad-functional-motion-4" } },
   });
   await expect(handlers.get_interaction_recipe({ recipeId: "unknown" })).rejects.toMatchObject({ code: "NOT_FOUND" });
+});
+
+test("original experiment links resolve to grounded design knowledge", async () => {
+  const source = await loadDesignKnowledge();
+  for (const sample of Object.values(experiments)) {
+    for (const id of sample.knowledgeIds) {
+      const item = source.get(id);
+      expect(item && source.checkEvidence(item), id).toBe(true);
+    }
+  }
 });

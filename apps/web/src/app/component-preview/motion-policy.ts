@@ -1,6 +1,9 @@
 export type MotionPolicy = "AUTO" | "HOVER" | "INTERACTIVE" | "ONCE" | "STATIC";
 
 const policies: Partial<Record<string, MotionPolicy>> = {
+  "ui-lab/shared-hoverfill": "HOVER", "ui-lab/press-hold": "INTERACTIVE", "ui-lab/adaptive-empty": "INTERACTIVE",
+  "ui-lab/origin-popover": "INTERACTIVE", "ui-lab/asymmetric-list": "INTERACTIVE", "ui-lab/layered-toast": "INTERACTIVE",
+  "magic-ui/animated-beam": "AUTO",
   "magic-ui/dock": "HOVER", "motion-primitives/morphing-dialog": "INTERACTIVE",
   "react-bits/decrypted-text": "HOVER", "react-bits/elastic-slider": "INTERACTIVE",
   "react-bits/blur-text": "ONCE", "react-bits/threads": "AUTO",

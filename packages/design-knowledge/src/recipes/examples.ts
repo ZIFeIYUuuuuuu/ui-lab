@@ -35,9 +35,13 @@ export const recipes: readonly InteractionRecipe[] = [
     applicability: "相邻且互斥的一组工具按钮。", unsuitable: "多个条目能独立激活的批量选择列表。",
     tradeOffs: "保留连续性需测量目标与容器；本地淡入方案没有这项布局依赖。",
     principleId: "principle/map-wxad-making-fluid-interfaces-3", patternId: "pattern/map-wxad-springen-6",
-    implementation: null, browserEvidence: null,
+    implementation: {
+      componentId: "ui-lab/shared-hoverfill", previewPath: "/component-preview/frame/ui-lab/shared-hoverfill",
+      sourceFiles: ["apps/web/src/app/experiments/samples.tsx", "apps/web/src/app/experiments/samples.module.css"],
+    },
+    browserEvidence: verified(3, "original-experiments", "shared HoverFill reuses its layer through pointer reversal and keyboard selection"),
     acceptance: ["组内多次切换复用同一背景节点", "中途反向可继续", "键盘和触屏能提交", "减少动态时无位移过渡"],
-    limitations: ["候选参数，待原创实验验收。"],
+    limitations: ["验收覆盖单行三个按钮，跨行、多选和超大文字仍需验证。"],
   },
   {
     id: "interaction-recipe/pointer-spotlight", name: "Pointer Spotlight · 卡片定向聚光", componentType: "card",

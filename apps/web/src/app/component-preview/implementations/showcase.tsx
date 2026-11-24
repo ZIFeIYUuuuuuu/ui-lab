@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type ComponentType } from "react";
+import { ExperimentPreview } from "../../experiments/experiment-preview";
 import { MotionConfig } from "motion/react";
 import { Button } from "../upstream/shadcn-button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "../upstream/shadcn-card";
@@ -11,6 +12,7 @@ import { ShiftCard } from "../upstream/cult-ui--shift-card";
 import TextureCard from "../upstream/cult-ui--texture-card";
 import { AnimatedGradientText } from "../upstream/magic-ui--animated-gradient-text";
 import { BeamExample } from "./beam";
+import { RouteBeamExample } from "./route-beam";
 import { Magnetic } from "../upstream/motion-primitives--magnetic";
 import { Spotlight } from "../upstream/motion-primitives--spotlight";
 import { AnimatedGroup } from "../upstream/motion-primitives--animated-group";
@@ -128,6 +130,7 @@ function TextExample({ animationActive }: Props) {
 }
 
 export const showcases: Partial<Record<string, ComponentType<Props>>> = {
+  "magic-ui/animated-beam": RouteBeamExample,
   "magic-ui/dock": DockExample,
   "motion-primitives/morphing-dialog": MorphingDialogExample,
   "react-bits/blur-text": BlurTextExample,
@@ -147,5 +150,11 @@ export const showcases: Partial<Record<string, ComponentType<Props>>> = {
   "cult-ui/gradient-heading": () => <header className={styles.motionStory}><span className={styles.inlineStatus}>样式指南</span><GradientHeading>色彩层级</GradientHeading><p>标题强调重点，正文保持稳定对比。</p></header>,
   "cult-ui/shift-card": ShiftExample,
   "cult-ui/texture-card": () => <TextureCard className={styles.texture}><h2>纹理卡片</h2><p>浅层边框与背景纹理</p></TextureCard>,
+  "ui-lab/shared-hoverfill": () => <ExperimentPreview id="shared-hoverfill" />,
+  "ui-lab/origin-popover": () => <ExperimentPreview id="origin-popover" />,
+  "ui-lab/asymmetric-list": () => <ExperimentPreview id="asymmetric-list" />,
+  "ui-lab/adaptive-empty": () => <ExperimentPreview id="adaptive-empty" />,
+  "ui-lab/press-hold": () => <ExperimentPreview id="press-hold" />,
+  "ui-lab/layered-toast": () => <ExperimentPreview id="layered-toast" />,
   "ui-lab/drawer": DrawerExample,
 };

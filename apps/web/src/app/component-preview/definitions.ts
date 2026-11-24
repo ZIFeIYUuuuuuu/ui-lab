@@ -1,6 +1,7 @@
 import { initialPreviewQuality, previewQuality, type PreviewQuality } from "./quality";
 import { adaptedIntegrations } from "./adapted-integrations";
 import { publicReferences, registryRecreations, type Recreation } from "./public-reference";
+import { findExperiment } from "../experiments/catalog";
 import type { Component } from "@ui-lab/component-registry";
 
 export type PreviewDefinition = PreviewQuality & {
@@ -88,6 +89,22 @@ function recreated(id: string, documentationUrl: string, item: Recreation): Prev
       "apps/web/src/app/component-preview/implementations/curated-motion.module.css",
     ],
     observedStates: item.observed, reproducedBehaviors: item.behaviors, knownDifferences: item.differences,
+    validationStatus: quality.qualityLevel >= 2 ? "VERIFIED" : "PENDING", lastVerifiedAt: quality.lastQualityAudit,
+  };
+}
+
+export function originalPreviewDefinition(id: string): PreviewDefinition | undefined {
+  if (!id.startsWith("ui-lab/")) return;
+  const slug = id.slice("ui-lab/".length);
+  const experiment = findExperiment(slug);
+  if (!experiment) return;
+  const quality = previewQuality(id, true);
+  return {
+    ...definitionBase(id, `/experiments/${slug}`, null), ...quality, sourceKind: "UI_LAB_ORIGINAL",
+    implementationSkillName: "ui-lab-interaction-design",
+    implementationSkillPath: ".agents/skills/ui-lab-interaction-design/SKILL.md",
+    implementationFiles: ["apps/web/src/app/experiments/samples.tsx", "apps/web/src/app/experiments/samples.module.css"],
+    observedStates: experiment.states, reproducedBehaviors: [experiment.rationale], knownDifferences: [experiment.limitations],
     validationStatus: quality.qualityLevel >= 2 ? "VERIFIED" : "PENDING", lastVerifiedAt: quality.lastQualityAudit,
   };
 }

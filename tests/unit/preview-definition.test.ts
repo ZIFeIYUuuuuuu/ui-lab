@@ -9,7 +9,7 @@ test("evaluates all 670 Registry entries and preserves restricted source metadat
   const previews = listComponents().map(previewDefinition);
   expect(previews).toHaveLength(670);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UPSTREAM_SOURCE")).toHaveLength(3);
-  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(51);
+  expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_ADAPTED")).toHaveLength(52);
   expect(previews.filter(({ sourceKind }) => sourceKind === "UI_LAB_RECREATED")).toHaveLength(10);
   const dialog = previews.find(({ componentId }) => componentId === "shadcn-ui/dialog");
   expect(dialog).toMatchObject({ sourceKind: "UI_LAB_RECREATED", implementationSkillName: "frontend-recreation" });

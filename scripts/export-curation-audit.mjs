@@ -46,7 +46,10 @@ for (const status of statuses) {
   const items = entries.filter(({ curation }) => curation.curationStatus === status)
     .sort((a, b) => a.componentId.localeCompare(b.componentId));
   const registered = items.filter(({ provenance }) => provenance === "registry").length;
-  lines.push(`### ${status}`, "", `${registered} 条 Registry 记录${registered === items.length ? "" : `，另有 ${items.length - registered} 条公开演示参考`}。`, "",
+  const demos = items.filter(({ provenance }) => provenance === "public-demo").length;
+  const originals = items.filter(({ provenance }) => provenance === "original").length;
+  const counts = [`${registered} 条 Registry 记录`, ...(demos ? [`${demos} 条公开演示参考`] : []), ...(originals ? [`${originals} 条原创作品`] : [])];
+  lines.push(`### ${status}`, "", `${counts.join("，")}。`, "",
     tableRow(headers), tableRow(headers.map(() => "---")));
   for (const { componentId, sourceLibrary, componentName, componentType, curation } of items) {
     lines.push(tableRow([

@@ -46,7 +46,7 @@ export type Entry = {
   capabilities: string[]; visual: string[]; interaction: string[];
   framework: string; styling: string[]; dependencies: string[]; props: string[] | null;
   license: string; licenseStatus: string; libraryLicenseStatus: string;
-  sourceAccess: "allowed" | "metadata-only"; restriction?: string;
+  sourceAccess: "allowed" | "metadata-only" | "internal"; restriction?: string;
   docs: string; preview: PreviewDefinition; curation: Curation;
 };
 

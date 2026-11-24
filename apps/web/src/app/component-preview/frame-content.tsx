@@ -57,15 +57,15 @@ export function PreviewFrameContent({ componentId, theme, inline }: { componentI
     window.addEventListener("message", visibility);
     window.parent.postMessage({ type: "ui-lab-preview-ready", componentId }, "*");
     function escape(event: KeyboardEvent) {
-      if (!inline && event.key === "Escape" && !document.querySelector("dialog[open]")) {
+      if (!inline && event.key === "Escape" && !event.defaultPrevented && !document.querySelector("dialog[open]")) {
         window.parent.postMessage({ type: "ui-lab-preview-close", componentId }, "*");
       }
     }
-    window.addEventListener("keydown", escape, true);
+    window.addEventListener("keydown", escape);
     return () => {
       input.removeEventListener("change", sync);
       motion.removeEventListener("change", sync);
-      window.removeEventListener("keydown", escape, true);
+      window.removeEventListener("keydown", escape);
       window.removeEventListener("message", visibility);
       document.removeEventListener("visibilitychange", documentVisibility);
     };

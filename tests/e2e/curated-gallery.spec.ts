@@ -5,7 +5,7 @@ import type { PreviewDefinition } from "../../apps/web/src/app/component-preview
 
 type AuditEntry = {
   id: string;
-  provenance: "registry" | "public-demo";
+  provenance: "registry" | "public-demo" | "original";
   sourceAccess: string;
   curation: Curation;
   preview: PreviewDefinition;

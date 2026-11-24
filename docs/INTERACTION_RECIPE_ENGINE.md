@@ -35,6 +35,6 @@
 | Elastic Limit | Elastic Slider | 越界到达有效值上限、回弹、方向键与触控 |
 | Glyph Resolution | Decrypted Text | 字形真实变化、标题宽度稳定、重播与减少动态 |
 
-Shared HoverFill 已示范如何记录状态机、同一个视觉层、离组规则、持续选择、键盘和触控。实现与 Chromium 证据将在原创实验提供后关联。
+Shared HoverFill 已从研发配方关联到第一个原创实验。A/B 对照验证了同一背景节点、快速反向、离组规则、持续选择、键盘和触控。
 
 原创研发 Skill 位于 [ui-lab-interaction-design](../.agents/skills/ui-lab-interaction-design/SKILL.md)。外部公开 Demo 研究使用既有 `frontend-recreation`。

@@ -1,5 +1,7 @@
 # UI Lab 展厅策展审计
 
+本表记录 `c724717` 整改基线。后续原创和外部作品的增量见 [阶段三进度](ORIGINAL_INTERACTION_EXPERIMENTS.md)。
+
 ## 运行基线
 
 2026-11-23 对 `origin/ui-lab-v2` 执行 fetch，本地工作区干净，分支和远端 HEAD 均为 `914559a8022e0cfdb8b39bc847c2752f86287551`。工作树为 `/Users/zifeiyu/Desktop/前端小玩意/ui-lab-v2`。3000 端口的初始 PID 为 61840，工作目录为该工作树下的 `apps/web`，父进程通过 `pnpm --filter @ui-lab/web start --port 3000` 启动 Next.js 16.1.3 生产服务。Chromium 响应的构建 ID `GDwBixwaEKyO4Lc8XmZb3` 与该目录的 `.next/BUILD_ID` 一致。
@@ -14,7 +16,7 @@
 
 初始 API 实测 Registry 670 条，站内实现 62 条，Level 0 为 608 条。另外有两个 Aceternity UI 官网参考预览。服务已经指向正确工作树，因此版本核验阶段只记录证据。
 
-## 结果
+## 整改阶段基线结果
 
 | 状态 | Registry 记录 |
 | --- | ---: |

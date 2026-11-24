@@ -4,7 +4,7 @@ import { componentRelationships, getComponent, getComponentLicenseReview } from 
 import { Badge } from "@ui-lab/ui/badge";
 import { PageHeading } from "@/components/workspace/page-content";
 import { aceternityTerms } from "../../component-preview/public-reference";
-import { explorerComponent, publicReferenceEntries } from "../catalog";
+import { explorerComponent, originalShowcaseEntry, publicReferenceEntries } from "../catalog";
 import { parseComponentId, queryString, readQuery } from "../model";
 import { Preview } from "../preview";
 
@@ -14,7 +14,8 @@ export default async function ExplorerDetail({ params, searchParams }: {
 }) {
   const id = parseComponentId((await params).componentId);
   const publicReference = id ? publicReferenceEntries().find((record) => record.id === id) : undefined;
-  const entry = id && (explorerComponent(id) ?? publicReference);
+  const original = id ? originalShowcaseEntry(id) : undefined;
+  const entry = id && (explorerComponent(id) ?? publicReference ?? original);
   if (!entry) notFound();
   const related = componentRelationships(entry.id);
   const rights = getComponentLicenseReview(entry.id);
@@ -32,14 +33,14 @@ export default async function ExplorerDetail({ params, searchParams }: {
         <Badge variant="secondary">{entry.category === "decoration" ? "装饰原语" : entry.category}</Badge>
         <Badge variant="outline">{entry.framework}</Badge>
         <Badge variant="outline">{entry.license} · {entry.licenseStatus}</Badge>
-        <Badge variant="outline">{entry.sourceAccess === "allowed" ? "源码可读取" : "源码仅元数据"}</Badge>
+        <Badge variant="outline">{entry.sourceAccess === "allowed" ? "源码可读取" : original ? "站内实现" : "源码仅元数据"}</Badge>
       </div>
       {entry.restriction && <p className="text-sm text-muted-foreground">{entry.restriction}</p>}
       <div className="flex flex-wrap items-center gap-4 text-sm">
         <Preview entry={entry} />
         {publicReference ? <a className="underline" href={aceternityTerms}>上游授权说明</a>
-          : <Link className="underline" href={`/libraries/${entry.libraryId}`}>{entry.library}</Link>}
-        <a className="underline" href={entry.docs}>官方文档</a>
+          : original ? null : <Link className="underline" href={`/libraries/${entry.libraryId}`}>{entry.library}</Link>}
+        <a className="underline" href={entry.docs}>{original ? "体验 A/B 对照" : "官方文档"}</a>
         {!!related?.relatedComponents.length && <Link className="underline" href={`/components?type=${encodeURIComponent(related.componentType)}`}>查看同类实现</Link>}
       </div>
       {rights && <details className="text-sm">

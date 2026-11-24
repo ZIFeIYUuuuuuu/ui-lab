@@ -1,10 +1,8 @@
 import Link from "next/link";
-import { existsSync } from "node:fs";
-import { join } from "node:path";
-import type * as DesignKnowledge from "@ui-lab/design-knowledge";
 import type { Knowledge, SourceReference } from "@ui-lab/design-knowledge";
 import { mapClaim, mapTopic, mapTopics, type MapTopic } from "@ui-lab/design-knowledge/map";
 import { PageHeading } from "@/components/workspace/page-content";
+import { loadKnowledgeAtRuntime } from "./load";
 
 export const metadata = { title: "设计知识库" };
 
@@ -69,11 +67,7 @@ export default async function DesignKnowledgePage({ searchParams }: { searchPara
   const query = typeof params.q === "string" ? params.q.trim().slice(0, 160) : "";
   const source = typeof params.source === "string" && Object.hasOwn(sources, params.source) ? params.source : "";
   const topic = typeof params.topic === "string" && Object.hasOwn(mapTopics, params.topic) ? params.topic as MapTopic : undefined;
-  const nested = join(process.cwd(), "apps/web/package.json");
-  const manifest = existsSync(nested) ? nested : join(process.cwd(), "package.json");
-  // Keep the snapshot path relative to the real workspace package at runtime.
-  const { loadDesignKnowledge } = process.getBuiltinModule("module")!.createRequire(manifest)("@ui-lab/design-knowledge") as typeof DesignKnowledge;
-  const api = await loadDesignKnowledge();
+  const api = await loadKnowledgeAtRuntime();
   const results = api.search({ query, sourceId: source || undefined, topic }).filter((record) =>
     record.sourceReferences.some((reference) => Object.hasOwn(sources, reference.sourceId)) && api.checkEvidence(record));
   const maxPage = Math.max(1, Math.ceil(results.length / pageSize));

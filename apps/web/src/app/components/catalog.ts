@@ -3,9 +3,10 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import type * as KnowledgeSearch from "@ui-lab/knowledge-search";
 import { motionLabels, motionPolicy } from "../component-preview/motion-policy";
-import { previewDefinition, publicPreviewDefinition } from "../component-preview/definitions";
+import { originalPreviewDefinition, previewDefinition, publicPreviewDefinition } from "../component-preview/definitions";
 import { aceternityTerms, publicReferences } from "../component-preview/public-reference";
-import { curate, curatePublicReference } from "./curation";
+import { curate, curateOriginal, curatePublicReference } from "./curation";
+import { experiments, findExperiment } from "../experiments/catalog";
 import { curationLabels } from "./curation-types";
 import { licenseLabels } from "../libraries/catalog";
 import type { Entry, ExplorerQuery, FacetOptions, GallerySummary, Result } from "./model";
@@ -67,6 +68,24 @@ export function publicReferenceEntries(): Entry[] {
       sourceAccess: "metadata-only", docs: reference.url, preview, curation,
     };
   });
+}
+
+export function originalShowcaseEntry(id: string): Entry | undefined {
+  const preview = originalPreviewDefinition(id);
+  const experiment = preview && findExperiment(id.slice("ui-lab/".length));
+  if (!experiment || !preview) return;
+  const curation = curateOriginal(preview, experiment.category, experiment.rationale, experiment.knowledgeIds);
+  return {
+    id, name: experiment.name, description: experiment.objective, library: "UI Lab", libraryId: "ui-lab",
+    componentType: experiment.componentType, group: experiment.category, category: experiment.category,
+    capabilities: [], visual: [], interaction: [], framework: "React", styling: ["CSS Modules"], dependencies: [], props: null,
+    license: "UI Lab 原创作品", licenseStatus: "站内原创实现", libraryLicenseStatus: "UI Lab 原创",
+    sourceAccess: "internal", docs: preview.referenceDocumentationUrl, preview, curation,
+  };
+}
+
+export function originalShowcaseEntries(): Entry[] {
+  return Object.keys(experiments).map((slug) => originalShowcaseEntry(`ui-lab/${slug}`)!);
 }
 
 export function gallerySummary(entries: Entry[], registryTotal: number): GallerySummary {

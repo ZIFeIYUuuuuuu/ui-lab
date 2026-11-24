@@ -9,17 +9,18 @@ type Dimensions = {
   motionQuality: number | null;
   practicalValue: number | null;
   previewQuality: PreviewDefinition["qualityLevel"];
-  sourceReliability: "PINNED_CATALOG" | "PUBLIC_DEMO" | "UNVERIFIED";
+  sourceReliability: "PINNED_CATALOG" | "PUBLIC_DEMO" | "UI_LAB_ORIGINAL" | "UNVERIFIED";
 };
 
 type Profile = {
   category: ShowcaseCategory;
   reason: string;
   referenceOnly?: boolean;
-  merit: readonly [visual: number, interaction: number, motion: number, practical: number];
+  merit?: readonly [visual: number, interaction: number, motion: number, practical: number];
 };
 
 const reviewed: Readonly<Record<string, Profile>> = {
+  "magic-ui/animated-beam": { category: "data", reason: "按输入节点改写通往归档的实际路径，突出资料流向，静态路线同样可读。", merit: [22, 19, 19, 14] },
   "magic-ui/border-beam": { category: "background", reason: "沿卡片轮廓运行的光轨，可标记正在处理的区域。", merit: [25, 16, 20, 14] },
   "magic-ui/magic-card": { category: "cards", reason: "聚光受卡面约束且跟随指针，让可操作入口的边缘和方位更清晰。", merit: [25, 21, 16, 14] },
   "magic-ui/animated-gradient-text": { category: "typography", reason: "循环渐变只改变字形填色，可作标题装饰原语。字形、阅读顺序和内容状态保持固定。", referenceOnly: true, merit: [24, 14, 20, 13] },
@@ -167,6 +168,19 @@ export function curatePublicReference(id: string, preview: PreviewDefinition, te
   });
   return {
     ...assessment, curationReason: profile?.reason ?? "公开演示待完成独立设计审阅。",
+    curationStatus: Object.values(assessment.showcaseChecks).every(Boolean) ? "FEATURED_SHOWCASE" : "RESEARCH_CANDIDATE",
+  };
+}
+
+export function curateOriginal(preview: PreviewDefinition, category: ShowcaseCategory, reason: string, knowledgeIds: string[]): Curation {
+  const original = preview.sourceKind === "UI_LAB_ORIGINAL" && preview.implementationFiles.length > 0;
+  const assessment = review({
+    profile: { category, reason }, preview, licenseCleared: original,
+    sourceReliability: original && knowledgeIds.length > 0 ? "UI_LAB_ORIGINAL" : "UNVERIFIED",
+    evidence: [preview.referenceDocumentationUrl, ...preview.implementationFiles, ...knowledgeIds],
+  });
+  return {
+    ...assessment, curationReason: reason,
     curationStatus: Object.values(assessment.showcaseChecks).every(Boolean) ? "FEATURED_SHOWCASE" : "RESEARCH_CANDIDATE",
   };
 }

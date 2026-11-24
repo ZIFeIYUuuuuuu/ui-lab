@@ -220,3 +220,31 @@
   .recreatedDisclosure details::details-content, .recreatedDisclosure summary svg { transition:none; }
   .gaugeArt { --transition-length:0s !important; }
 }
+
+.routeBeam {
+  display: grid;
+  gap: .5rem;
+  inline-size: min(100%, 25rem);
+  border-radius: .8rem;
+  padding: .9rem;
+  background: #162b3a;
+  color: #eefbff;
+}
+.routeBeam > p { font-size: .8rem; color: #c2ddeb; }
+.routeGraph { display: flex; align-items: center; justify-content: space-between; position: relative; isolation: isolate; }
+.routeInputs { display: grid; gap: .32rem; }
+.routeInputs button, .routeTarget {
+  position: relative;
+  z-index: 1;
+  min-inline-size: 3.7rem;
+  padding: .25rem .5rem;
+  font-size: .8rem;
+  text-align: center;
+  border: 1px solid #405f71;
+  border-radius: .45rem;
+  background: #233d51;
+}
+.routeInputs button { cursor: pointer; }
+.routeInputs button[aria-pressed="true"] { background: #c2e8fc; color: #152f44; font-weight: 675; }
+.routeInputs button:focus-visible { outline: 2px solid #d9c8ff; outline-offset: 2px; }
+.routeLine { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }

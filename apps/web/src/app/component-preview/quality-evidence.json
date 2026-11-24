@@ -1,6 +1,6 @@
 {
   "browser": "Chromium",
-  "checkedAt": "2026-11-23T09:41:14.745Z",
+  "checkedAt": "2026-11-23T13:29:11.008Z",
   "results": {
     "aceternity-ui/3d-card-effect": {
       "level": 3,
@@ -159,6 +159,19 @@
       "accessibility": false,
       "tests": [
         "tests/e2e/motion-gallery.spec.ts · Shift Card restores its content and Magnetic returns to center on pointer exit"
+      ],
+      "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    },
+    "magic-ui/animated-beam": {
+      "level": 3,
+      "behaviors": [
+        "真实 SVG 渐变移动",
+        "键盘选择改变路径几何",
+        "375 px 减少动态保留选择和方向"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/original-experiments.spec.ts · licensed Animated Beam changes route geometry and moves the SVG gradient"
       ],
       "narrowViewport": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
     },
@@ -414,6 +427,72 @@
         "tests/e2e/motion-gallery.spec.ts · supports touch alternatives and real Accordion, Sheet and static controls"
       ],
       "narrowViewport": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium"
+    },
+    "ui-lab/adaptive-empty": {
+      "level": 2,
+      "behaviors": [
+        "按结果上下文切换标题和恢复动作、键盘恢复、390 px 布局、两侧状态独立"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/original-experiments.spec.ts · adaptive empty state distinguishes a filtered result from a first use"
+      ],
+      "narrowViewport": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local"
+    },
+    "ui-lab/asymmetric-list": {
+      "level": 3,
+      "behaviors": [
+        "同一时点 A/B 的透明度与高度不同、提交完成、键盘归焦、减少动态下立即移除"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/original-experiments.spec.ts · asymmetric list separates fade from collapse while preserving the next action"
+      ],
+      "narrowViewport": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local"
+    },
+    "ui-lab/layered-toast": {
+      "level": 2,
+      "behaviors": [
+        "真实层矩阵、展开三项、关闭、焦点输入和减少动态"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/original-experiments.spec.ts · notification stack preserves the list after expanding and dismissing"
+      ],
+      "narrowViewport": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local"
+    },
+    "ui-lab/origin-popover": {
+      "level": 3,
+      "behaviors": [
+        "比较计算原点、左右定位、Esc 归焦、连续关闭再打开、减少动态"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/original-experiments.spec.ts · anchored popover changes origin with its trigger and remains reversible"
+      ],
+      "narrowViewport": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local"
+    },
+    "ui-lab/press-hold": {
+      "level": 3,
+      "behaviors": [
+        "早释放取消、真实进度变化和计时确认、键盘两步替代"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/original-experiments.spec.ts · hold confirmation cancels on early release and leaves a keyboard alternative"
+      ],
+      "narrowViewport": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local"
+    },
+    "ui-lab/shared-hoverfill": {
+      "level": 3,
+      "behaviors": [
+        "同一背景连续切换、反向、离组、键盘激活、375 px 触控和减少动态"
+      ],
+      "accessibility": true,
+      "tests": [
+        "tests/e2e/original-experiments.spec.ts · shared HoverFill reuses its layer through pointer reversal and keyboard selection"
+      ],
+      "narrowViewport": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local"
     }
   },
   "visualReviews": {
@@ -445,6 +524,7 @@
     "cult-ui/gradient-heading": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
     "cult-ui/shift-card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
     "cult-ui/texture-card": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "magic-ui/animated-beam": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
     "magic-ui/animated-circular-progress-bar": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
     "magic-ui/animated-gradient-text": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
     "magic-ui/animated-shiny-text": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
@@ -482,6 +562,12 @@
     "shadcn-ui/resizable": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
     "shadcn-ui/sheet": "tests/e2e/curated-gallery.spec.ts · independent demos load no third-party resources and stay responsive in narrow Chromium",
     "shadcn-ui/skeleton": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
-    "shadcn-ui/table": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium"
+    "shadcn-ui/table": "tests/e2e/preview-quality.spec.ts · audits 670 declared states and opens every implementation in narrow Chromium",
+    "ui-lab/adaptive-empty": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local",
+    "ui-lab/asymmetric-list": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local",
+    "ui-lab/layered-toast": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local",
+    "ui-lab/origin-popover": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local",
+    "ui-lab/press-hold": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local",
+    "ui-lab/shared-hoverfill": "tests/e2e/original-experiments.spec.ts · all original experiments render inside the Preview Engine and keep nested Escape local"
   }
 }

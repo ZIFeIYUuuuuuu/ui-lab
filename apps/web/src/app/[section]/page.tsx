@@ -5,7 +5,7 @@ import { sections } from "@/components/workspace/sections";
 type SectionPageProps = { params: Promise<{ section: string }> };
 
 export function generateStaticParams() {
-  return sections.filter(({ slug }) => !["component-lab", "projects", "design-knowledge"].includes(slug)).map(({ slug }) => ({ section: slug }));
+  return sections.filter(({ slug }) => !["component-lab", "projects", "design-knowledge", "experiments"].includes(slug)).map(({ slug }) => ({ section: slug }));
 }
 
 async function getSection(params: SectionPageProps["params"]) {
