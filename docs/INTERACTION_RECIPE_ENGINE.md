@@ -1,50 +1,87 @@
 # Interaction Recipe Engine
 
-配方把作者及原文定位、设计原则、交互模式、站内 React 实现、Chromium 证据和质量评价放在同一个结果里。现有设计知识配方继续通过 get_design_recipe 查询。
+交互配方把设计来源、组件兼容性、状态机、视觉与运动规格、实现入口、浏览器证据和质量状态连接起来。
 
-**设计决策的上位规范：** [UI Lab Design Constitution](./DESIGN_CONSTITUTION.md)。所有 Recipe 的设计目标、适用边界、动效机制、无障碍要求、来源归因和浏览器证据必须符合该宪章。
+**上位规范：** [UI Lab Design Constitution](./DESIGN_CONSTITUTION.md)。  
+**详细匹配规则：** [Component Selection & Enhancement](./design-constitution/12-component-selection-and-enhancement.md)。  
+**决策记录：** [Design Decision Record](./DESIGN_DECISION_RECORD.md)。
 
-## 入口
+## 1. MCP 入口
 
 | MCP 工具 | 输入 | 结果 |
-| --- | --- | --- |
-| search_design_knowledge | 任务、来源或知识类型 | 原文证据、UI Lab 推导及可用的交互配方 ID |
-| search_interaction_recipes | 可选关键词、组件类型与条数 | 匹配的交互配方、实现入口、状态与来源位置 |
-| get_interaction_recipe | 完整配方 ID | 状态机、动效规格、键盘、触控、减少动态效果、React 实现、设计证据及验收记录 |
+|---|---|---|
+| search_design_knowledge | 任务、来源或知识类型 | 原文证据、UI Lab 推导及可用配方 ID |
+| search_interaction_recipes | 关键词、组件类型和条数 | 匹配配方、实现入口、状态和来源位置 |
+| get_interaction_recipe | 完整配方 ID | 状态机、动效规格、键盘、触控、减少动态效果、实现、证据和限制 |
 
-例如，在已连接 UI Lab MCP 的 Codex 中查询 search_interaction_recipes，关键词填写“越界”，再打开返回的 interaction-recipe/elastic-limit。同时查阅附带的范围提示模式与转盘回弹原则，区分作者实践和站内滑块实现。点击结果中的本地预览路径或打开对应组件详情验证。
+来源知识与实现配方是不同实体。搜索结果必须保留归因类型和审核状态。
 
-## 配方规格
+## 2. Recipe 必需契约
 
-每份配方描述任务和触发事件、初态、可执行状态转换、视觉和空间关系、动效类型与参数、进入、退出及中断策略。键盘、触屏、减少动态效果、辅助技术、适用与不适用场景、取舍、验收和限制均为独立字段。
+每份配方必须声明：
 
-配方还必须声明兼容的组件角色、所需能力、事件、状态、Slots、冲突项、实现策略、依赖和来源授权信息。共享状态只用于真正属于同一互斥交互组的瞬时状态；不能覆盖独立业务状态或嵌套操作。
+- 身份：id、name、version、status。
+- 来源：sourceEvidence、provenanceType、licenseContext。
+- 目标：designGoal、userBenefit、interactionIntent。
+- 兼容性：compatibleRoles、requiredCapabilities、optionalCapabilities、requiredEvents、requiredStates、requiredSlots。
+- 冲突：conflictsWith、constraints、dependencies。
+- 行为：trigger、stateMachine、entry、exit、interruption、reversal。
+- 视觉：visualChange、spatialRelationship、contentImpact。
+- 动效：motionType、duration、easing、spring、transformOrigin、frequencyConsideration。
+- 无障碍：keyboard、focus、assistiveTechnology、reducedMotion。
+- 自适应：responsiveRules、touchBehavior。
+- 性能：performanceBudget、resourceLifecycle。
+- 适用边界：appliesWhen、avoidWhen、tradeoffs。
+- 实现：implementationStrategy、implementationReference。
+- 证据：browserEvidence、humanReview、knownLimitations。
 
-状态机通过 nextRecipeState(recipe, state, event) 解析当前状态与事件。未定义事件保持当前状态。重复的状态与事件组合、不可达分支会被拒绝。React 示例通过自己的运行时更新状态，配方描述可迁移的行为契约。durationMs、easing 与 spring 中的 null 表示该参数不适用或实现使用默认值，具体含义由 motion 类型和描述确定。
+具体 TypeScript 字段应与 packages/design-knowledge 中实际 schema 保持兼容。新增字段先通过迁移和向后兼容测试，不得只更新文档却假装运行时已支持。
 
-源知识已被拒绝或章节证据失效时，关联配方退出查询。运行时从当前快照展开设计原则、交互模式及证据。实施与验证状态分开记录。BROWSER_VERIFIED 对应指定 Chromium 用例实际检查的行为，配方其余适配与限制仍能读取。DRAFT 可供设计研究，等待实现及复验。
+## 3. 归因和状态
 
-## 十份已验证示例
+来源性质：
 
-| 配方 | 实现 | 行为证据 |
-| --- | --- | --- |
-| Pointer Spotlight | Magic Card | 指针驱动渐变和减少动态下的按键替代 |
-| Path Beam | Border Beam | 轨迹变化、两帧差异与悬停暂停 |
-| Proximity Dock | Dock | 邻近放大、复位、键盘及 375 px 触控 |
-| Looping Rail | Marquee | 轨道真实位移、暂停和反向 |
-| Number Settle | Number Ticker | 数值到达稳定终值、重播和减少动态 |
-| Card-to-Dialog | Morphing Dialog | 几何中间态、开合、键盘及焦点返回 |
-| Staggered Entrance | Animated Group | 错峰入场、重播与静态终态 |
-| Word Focus | Blur Text | 文字对焦、键盘重播和静态可读性 |
-| Elastic Limit | Elastic Slider | 越界到达有效值上限、回弹、方向键与触控 |
-| Glyph Resolution | Decrypted Text | 字形真实变化、标题宽度稳定、重播与减少动态 |
+- AUTHOR_EXPLICIT
+- UI_LAB_DERIVED
+- AI_EXPLORATION
 
-Shared HoverFill 已从研发配方关联到第一个原创实验。A/B 对照验证了同一背景节点、快速反向、离组规则、持续选择、键盘和触控。
+审核状态：
 
-## 设计来源与实现边界
+- DRAFT
+- SOURCE_REVIEWED
+- IMPLEMENTED
+- BROWSER_VERIFIED
+- HUMAN_REVIEWED
+- APPROVED
+- BLOCKED
+- DEPRECATED
 
-- [Design Knowledge Map](./DESIGN_KNOWLEDGE_MAP.md) 记录设计垂点、Emil Kowalski 和《Refactoring UI》的来源范围、证据及应用边界。
-- [UI Lab Design Constitution](./DESIGN_CONSTITUTION.md) 规定如何从用户目标、Foundation 选择、视觉审查、交互关系和运动机制形成设计决策。
-- 原创研发 Skill 位于 [ui-lab-interaction-design](../.agents/skills/ui-lab-interaction-design/SKILL.md)。外部公开 Demo 研究使用既有 frontend-recreation。
+状态可以按证据范围分开记录。例如某配方的桌面 Hover 已验证，不代表触屏、键盘和所有浏览器均已验证。
 
-所有知识和配方必须区分作者明确观点、UI Lab 推导与 AI 实验。不得把代码能运行等同于设计优秀，也不得把复刻 Skill 当作规避第三方许可的工具。
+## 4. 匹配原则
+
+先进行硬兼容过滤，再进行上下文适用性判断，最后进行候选排序。
+
+必须检查组件角色、所需能力、事件、状态、Slots、冲突、依赖、业务行为、无障碍、响应式、性能、许可证和素材权限。
+
+不兼容的方案不得进入抽卡池。没有合适增强时允许返回 No Enhancement Required。
+
+## 5. A/B 与浏览器验证
+
+A/B 必须比较有意义的设计决策，尽量保持同一任务、内容、数据、业务功能和视口。记录具体差异、适用边界、取舍和未验证范围。
+
+BROWSER_VERIFIED 必须对应明确的浏览器、视口、输入方式和测试行为。自动化通过、浏览器观察、性能测量和人工评审分开记录。
+
+## 6. 现有示例
+
+现有十份示例配方和 Shared HoverFill 实验继续保留。其既有证据范围不因本规范更新而自动扩大。任何未实际测试的设备、状态或行为都必须保持未验证标记。
+
+## 7. 相关规范
+
+- [设计宪章](./DESIGN_CONSTITUTION.md)
+- [设计知识地图](./DESIGN_KNOWLEDGE_MAP.md)
+- [设计领域规范索引](./design-constitution/README.md)
+- [来源登记](./design-constitution/11-source-register.md)
+- [评估与证据](./design-constitution/10-evaluation-and-evidence.md)
+- [决策记录模板](./DESIGN_DECISION_RECORD.md)
+- [ui-lab-interaction-design Skill](../.agents/skills/ui-lab-interaction-design/SKILL.md)
