@@ -84,6 +84,10 @@ The optional [UI Lab profile](profiles/ui-lab/PROFILE.md) connects these generic
 
 The profile is not required. Generic Skills work without it and should use the target project's own design guidelines when available.
 
+## Export to a standalone repository
+
+This package is currently staged inside the UI Lab repository for review. To publish it as its own repository, create an empty GitHub repository and copy the contents of this directory (not the parent UI Lab repository) into the new repository root. See [Migration](docs/MIGRATION.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

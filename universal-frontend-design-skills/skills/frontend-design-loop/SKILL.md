@@ -1,6 +1,6 @@
 ---
 name: frontend-design-loop
-description: "Orchestrate an end-to-end frontend design improvement cycle across any framework: inspect the project, create an art-direction brief, implement through the available coding agent, independently critique the rendered page, refine the highest-impact issues, and verify regressions. Use for new pages and substantial redesigns. Requires explicit write authorization for code changes."
+description: "Coordinate art direction, authorized frontend implementation, independent visual critique, focused refinement, and browser re-verification across any framework."
 ---
 
 # Frontend Design Loop

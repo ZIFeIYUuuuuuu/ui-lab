@@ -1,6 +1,6 @@
 ---
 name: frontend-visual-critic
-description: "Independently review the rendered visual quality, originality, craft, usability, and interaction behavior of any frontend page or component. Use after implementation or when a page feels generic, unfinished, inconsistent, or visually weak. Prefer real browser evidence; read-only and framework-agnostic."
+description: "Independently review a rendered frontend page for visual quality, originality, craft, usability, and interaction. Prefer real browser evidence; read-only and framework-agnostic."
 ---
 
 # Frontend Visual Critic

@@ -1,6 +1,6 @@
 ---
 name: frontend-art-director
-description: "Create a clear, product-specific visual direction before building a frontend page or substantially redesigning an existing one. Inspect the actual project, users, content, brand, design system, assets, and constraints; then produce an actionable art-direction brief. Framework-agnostic and usable without UI Lab."
+description: "Plan product-specific visual direction for any frontend project before implementation. Inspect the existing design system and produce an actionable art-direction brief."
 ---
 
 # Frontend Art Director
