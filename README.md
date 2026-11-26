@@ -22,6 +22,14 @@ UI Lab 使用 Design Constitution V2 作为项目级设计决策规范：
 - [视觉质量迭代流程](docs/VISUAL_QUALITY_LOOP.md)
 - [Visual Critic 首轮试验说明](docs/design-reviews/VISUAL_CRITIC_FIRST_TRIAL.md)
 
+### 可移植的通用 Skills
+
+另有一个可导出的通用 Skill 包，包含 Art Director、Visual Critic 和 Design Loop，不依赖 UI Lab：
+
+- [Universal Frontend Design Skills](universal-frontend-design-skills/README.md)
+- [架构](universal-frontend-design-skills/docs/ARCHITECTURE.md)
+- [安装说明](universal-frontend-design-skills/docs/INSTALLATION.md)
+
 ## 本地运行
 
 需要 Node.js 24.9+ 和 pnpm 10.34.9。
