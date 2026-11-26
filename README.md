@@ -14,8 +14,12 @@ UI Lab 使用 Design Constitution V2 作为项目级设计决策规范：
 - [设计知识地图与来源状态](docs/DESIGN_KNOWLEDGE_MAP.md)
 - [交互配方引擎](docs/INTERACTION_RECIPE_ENGINE.md)
 - [ui-lab-interaction-design Skill](.agents/skills/ui-lab-interaction-design/SKILL.md)
+- [ui-lab-art-direction Skill](.agents/skills/ui-lab-art-direction/SKILL.md)
+- [ui-lab-visual-critic Skill](.agents/skills/ui-lab-visual-critic/SKILL.md)
+- [ui-lab-design-loop Skill](.agents/skills/ui-lab-design-loop/SKILL.md)
 - [ui-lab-design-review Skill](.agents/skills/ui-lab-design-review/SKILL.md)
 - [设计审查示例报告](docs/design-reviews/README.md)
+- [视觉质量迭代流程](docs/VISUAL_QUALITY_LOOP.md)
 
 ## 本地运行
 

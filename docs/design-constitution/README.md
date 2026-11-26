@@ -25,17 +25,23 @@
 ## Agent Skills
 
 - [ui-lab-interaction-design](../../.agents/skills/ui-lab-interaction-design/SKILL.md)：按宪章设计、实现和验证交互。
-- [ui-lab-design-review](../../.agents/skills/ui-lab-design-review/SKILL.md)：只读审查真实页面和组件，输出证据驱动的设计报告。
+- [ui-lab-design-review](../../.agents/skills/ui-lab-design-review/SKILL.md)：只读源码与结构审查。
+- [ui-lab-art-direction](../../.agents/skills/ui-lab-art-direction/SKILL.md)：实现前制定视觉艺术指导。
+- [ui-lab-visual-critic](../../.agents/skills/ui-lab-visual-critic/SKILL.md)：独立、只读、基于真实浏览器的视觉评审。
+- [ui-lab-design-loop](../../.agents/skills/ui-lab-design-loop/SKILL.md)：编排生成、独立评审、定向修改和复验。
 
 ## 使用规则
 
 1. 开始设计任务时先读总宪章。
-2. 根据任务读取相关领域文件，不要求每个简单任务加载所有细节。
-3. 涉及增强时必须读取交互、动效、无障碍、响应式和组件匹配规则。
-4. 涉及页面结构时必须读取视觉设计和信息架构规则。
-5. 涉及表单、异步操作或错误处理时必须读取状态与反馈规则。
-6. 重要决策使用 [DESIGN_DECISION_RECORD.md](../DESIGN_DECISION_RECORD.md) 记录。
-7. 外部来源未完成内容级审阅前，只能标记为参考来源，不得宣称已完整采集或形成逐条知识索引。
+2. 新页面或大幅视觉改版，先调用 Art Direction。
+3. 页面渲染后调用 Visual Critic；不能以代码自评代替。
+4. 需要多轮生成、审查和修正时调用 Design Loop。
+5. 根据任务读取相关领域文件，不要求每个简单任务加载所有细节。
+6. 涉及增强时必须读取交互、动效、无障碍、响应式和组件匹配规则。
+7. 涉及页面结构时必须读取视觉设计和信息架构规则。
+8. 涉及表单、异步操作或错误处理时必须读取状态与反馈规则。
+9. 重要决策使用 [DESIGN_DECISION_RECORD.md](../DESIGN_DECISION_RECORD.md) 记录。
+10. 外部来源未完成内容级审阅前，只能标记为参考来源，不得宣称已完整采集或形成逐条知识索引。
 
 ## 规范与知识库的关系
 

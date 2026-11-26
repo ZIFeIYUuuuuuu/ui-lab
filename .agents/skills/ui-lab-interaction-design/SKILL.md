@@ -1,29 +1,25 @@
 ---
 name: ui-lab-interaction-design
-description: Make source-grounded UI design decisions, select foundation components, design and compare interaction enhancements, implement motion, and verify real browser behavior using UI Lab's Design Constitution V2. Use for UI architecture, component enhancement, micro-interactions, design recipes, and A/B work. Public-demo reconstruction must follow the separate frontend-recreation skill and licensing boundaries.
+description: Make source-grounded UI design decisions, select foundation components, design and compare interaction enhancements, implement motion, and verify real browser behavior using UI Lab's Design Constitution V2. For new page visual direction use ui-lab-art-direction; for independent visual critique and iterative refinement use ui-lab-visual-critic and ui-lab-design-loop.
 ---
 
 # UI Lab Interaction Design
 
 The project-level rules are defined in docs/DESIGN_CONSTITUTION.md. They are mandatory. Do not treat this Skill as a replacement for source evidence or human review.
 
+## Skill routing
+
+- New page or substantial visual redesign: create an Art Direction Brief with `ui-lab-art-direction` before implementation.
+- Component-level interaction enhancement: use this Skill and the Interaction Recipe Engine.
+- After a page is rendered, use `ui-lab-visual-critic` for independent browser-based critique.
+- For a full generate → critique → refine → verify cycle, use `ui-lab-design-loop`.
+- Source/code audit without visual generation: use `ui-lab-design-review`.
+
 ## Before work
 
 1. Read docs/DESIGN_CONSTITUTION.md.
 2. Read docs/design-constitution/README.md.
-3. Load only the domain references relevant to the task:
-   - Visual/layout: 01-visual-design.md.
-   - Interaction/state relationships: 02-interaction-design.md.
-   - Motion: 03-motion-design.md.
-   - Navigation/task structure: 04-information-architecture.md.
-   - Accessibility: 05-accessibility.md.
-   - Responsive/input adaptation: 06-responsive-design.md.
-   - Loading/errors/recovery: 07-ux-states-feedback.md.
-   - Tokens/performance/maintainability: 08-design-systems-engineering.md.
-   - Risks: 09-anti-patterns.md.
-   - Testing/A-B/evidence: 10-evaluation-and-evidence.md.
-   - Provenance/licensing: 11-source-register.md.
-   - Foundation/enhancement matching: 12-component-selection-and-enhancement.md.
+3. Load only the domain references relevant to the task.
 4. Consult docs/DESIGN_KNOWLEDGE_MAP.md and the Interaction Recipe Engine for source-grounded knowledge. Use MCP search tools when available; do not invent article or PDF evidence.
 5. For important decisions, use docs/DESIGN_DECISION_RECORD.md.
 
@@ -67,17 +63,4 @@ Use docs/INTERACTION_RECIPE_ENGINE.md and docs/design-constitution/12-component-
 
 ## Decision output
 
-For important choices, create a Design Decision Record containing:
-
-- User Goal and Current State.
-- Foundation Choice.
-- Visual and Information Architecture Assessment.
-- Interaction Assessment.
-- Motion Specification.
-- Accessibility and Responsive Assessment.
-- Candidates and Rejected Options.
-- Recommendation and Trade-offs.
-- Source Provenance.
-- Verification and untested cases.
-
-The visible explanation may be concise, but evidence and constraints must remain auditable.
+For important choices, create a Design Decision Record containing user goal, current state, Foundation choice, visual and information architecture assessment, interaction assessment, motion specification, accessibility and responsive assessment, candidates, rejected options, recommendation, trade-offs, source provenance, verification and untested cases.
