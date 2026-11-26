@@ -4,7 +4,7 @@ UI Lab 是面向前端项目的设计工作台。产品方向是通过本地 Cod
 
 P1 已打通 Web、Local Agent 和 Codex App Server。配对后可授权一个项目目录，在 Projects 里只读查看项目画像、路由、组件和 Design Tokens。设计知识地图在 /design-knowledge，精选交互展厅在 /components。
 
-## 设计决策规范
+## 设计决策规范与 Skills
 
 UI Lab 使用 Design Constitution V2 作为项目级设计决策规范：
 
@@ -13,6 +13,9 @@ UI Lab 使用 Design Constitution V2 作为项目级设计决策规范：
 - [Design Decision Record 模板](docs/DESIGN_DECISION_RECORD.md)
 - [设计知识地图与来源状态](docs/DESIGN_KNOWLEDGE_MAP.md)
 - [交互配方引擎](docs/INTERACTION_RECIPE_ENGINE.md)
+- [ui-lab-interaction-design Skill](.agents/skills/ui-lab-interaction-design/SKILL.md)
+- [ui-lab-design-review Skill](.agents/skills/ui-lab-design-review/SKILL.md)
+- [设计审查示例报告](docs/design-reviews/README.md)
 
 ## 本地运行
 

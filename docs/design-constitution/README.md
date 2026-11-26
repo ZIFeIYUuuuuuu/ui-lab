@@ -22,6 +22,11 @@
 - [11-source-register.md](./11-source-register.md)：来源类型、权威级别、官方链接、当前审阅状态和归因要求。
 - [12-component-selection-and-enhancement.md](./12-component-selection-and-enhancement.md)：Foundation、Enhancement、Composite 的选择与组合规则。
 
+## Agent Skills
+
+- [ui-lab-interaction-design](../../.agents/skills/ui-lab-interaction-design/SKILL.md)：按宪章设计、实现和验证交互。
+- [ui-lab-design-review](../../.agents/skills/ui-lab-design-review/SKILL.md)：只读审查真实页面和组件，输出证据驱动的设计报告。
+
 ## 使用规则
 
 1. 开始设计任务时先读总宪章。
