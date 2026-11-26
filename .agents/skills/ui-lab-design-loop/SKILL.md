@@ -19,9 +19,9 @@ The loop exists to improve actual rendered quality, not to maximize iteration co
 Read:
 - `docs/DESIGN_CONSTITUTION.md`
 - `docs/VISUAL_QUALITY_LOOP.md`
-- `ui-lab-art-direction/SKILL.md`
-- `ui-lab-visual-critic/SKILL.md`
-- `ui-lab-interaction-design/SKILL.md`
+- `../ui-lab-art-direction/SKILL.md`
+- `../ui-lab-visual-critic/SKILL.md`
+- `../ui-lab-interaction-design/SKILL.md`
 - Relevant domain references for the page.
 
 ## Roles and separation

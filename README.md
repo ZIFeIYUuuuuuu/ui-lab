@@ -20,6 +20,7 @@ UI Lab 使用 Design Constitution V2 作为项目级设计决策规范：
 - [ui-lab-design-review Skill](.agents/skills/ui-lab-design-review/SKILL.md)
 - [设计审查示例报告](docs/design-reviews/README.md)
 - [视觉质量迭代流程](docs/VISUAL_QUALITY_LOOP.md)
+- [Visual Critic 首轮试验说明](docs/design-reviews/VISUAL_CRITIC_FIRST_TRIAL.md)
 
 ## 本地运行
 
