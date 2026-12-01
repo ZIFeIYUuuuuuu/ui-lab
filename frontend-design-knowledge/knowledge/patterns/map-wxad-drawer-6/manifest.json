@@ -1,0 +1,122 @@
+{
+  "id": "pattern/map-wxad-drawer-6",
+  "name": "为抽屉手势定义分支和停点",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "button",
+    "drawer"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "滑动交互",
+      "sectionId": "滑动交互",
+      "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+      "verification": "article",
+      "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-drawer-6/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-drawer-6/rule.md",
+  "summary": "抽屉对越界拖动以及释放时的运动方向和强弱分别处理，也可以提供多个停靠位置。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-drawer-6/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-drawer-6/implementation/styles.css",
+    "knowledge/patterns/map-wxad-drawer-6/implementation/usage-example.jsx",
+    "knowledge/interactions/drawer-dismiss/implementation/Component.jsx",
+    "knowledge/interactions/drawer-dismiss/implementation/styles.css",
+    "knowledge/interactions/drawer-dismiss/implementation/usage-example.jsx",
+    "knowledge/interactions/drawer-dismiss/examples/recommended/Demo.jsx",
+    "knowledge/interactions/drawer-dismiss/examples/avoid/Demo.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "vaul",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动并停靠抽屉",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-drawer-6/recommended",
+      "knowledgeId": "pattern/map-wxad-drawer-6",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-drawer-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/recommended/Demo.jsx",
+      "description": "在面板把手上拖动，观察释放后的停点以及内容滚动归属。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-drawer-6/avoid",
+      "knowledgeId": "pattern/map-wxad-drawer-6",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-drawer-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/avoid/Demo.jsx",
+      "description": "对照拖动归属与关闭阈值，观察误关闭。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-drawer-6/comparison",
+      "knowledgeId": "pattern/map-wxad-drawer-6",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-drawer-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/comparison/Demo.jsx",
+      "description": "拖动并停靠抽屉"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "vaul": "1.1.2"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

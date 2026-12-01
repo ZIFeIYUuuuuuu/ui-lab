@@ -1,0 +1,498 @@
+{
+  "id": "recipe/book-card-spacing-depth",
+  "name": "Card 间距与深度",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "card"
+  ],
+  "relatedKnowledge": [
+    "principle/book-grid-width",
+    "principle/book-independent-sizing",
+    "principle/book-spacing-group",
+    "principle/book-baseline",
+    "principle/book-flat-depth",
+    "principle/book-fewer-borders",
+    "pattern/book-width-fit",
+    "pattern/book-spacing-groups",
+    "pattern/book-elevation",
+    "pattern/book-baseline",
+    "quality-rule/book-responsive-width",
+    "quality-rule/book-group-spacing",
+    "quality-rule/book-text-rhythm"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 72,
+      "pdfPage": 79,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=79",
+      "evidenceReference": "grid-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 78,
+      "pdfPage": 86,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=86",
+      "evidenceReference": "visual/card-max",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 79,
+      "pdfPage": 87,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=87",
+      "evidenceReference": "independent-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 82,
+      "pdfPage": 91,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=91",
+      "evidenceReference": "visual/button-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 83,
+      "pdfPage": 92,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=92",
+      "evidenceReference": "spacing-group",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 84,
+      "pdfPage": 93,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=93",
+      "evidenceReference": "visual/form-gaps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 102,
+      "pdfPage": 114,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=114",
+      "evidenceReference": "baseline",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 103,
+      "pdfPage": 115,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=115",
+      "evidenceReference": "visual/baseline-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 104,
+      "pdfPage": 116,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=116",
+      "evidenceReference": "visual/baseline-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 206,
+      "pdfPage": 222,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=222",
+      "evidenceReference": "fewer-borders",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 209,
+      "pdfPage": 225,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=225",
+      "evidenceReference": "visual/border-alternatives",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 65,
+      "pdfPage": 72,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=72",
+      "evidenceReference": "fit-content",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 70,
+      "pdfPage": 77,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=77",
+      "evidenceReference": "visual/form-column",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 163,
+      "pdfPage": 178,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=178",
+      "evidenceReference": "two-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 164,
+      "pdfPage": 179,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=179",
+      "evidenceReference": "visual/dual-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 166,
+      "pdfPage": 181,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=181",
+      "evidenceReference": "visual/shadow-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 99,
+      "pdfPage": 111,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=111",
+      "evidenceReference": "line-length",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 101,
+      "pdfPage": 113,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=113",
+      "evidenceReference": "visual/line-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 105,
+      "pdfPage": 117,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=117",
+      "evidenceReference": "line-height",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 106,
+      "pdfPage": 119,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=119",
+      "evidenceReference": "visual/leading-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/book-card-spacing-depth/manifest.json",
+  "rulePath": "knowledge/recipes/book-card-spacing-depth/rule.md",
+  "summary": "桌面卡片挤到手机时比例失衡，或列表边框过重。",
+  "implementationFiles": [
+    "knowledge/recipes/book-card-spacing-depth/implementation/Component.jsx",
+    "knowledge/recipes/book-card-spacing-depth/implementation/styles.css",
+    "knowledge/recipes/book-card-spacing-depth/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/compact-action-card.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "收窄卡片并执行归档",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "可用宽度",
+        "type": "range",
+        "initial": "330",
+        "min": "170",
+        "max": "500",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/recipe--book-card-spacing-depth/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/recipe--book-card-spacing-depth/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/recipe--book-card-spacing-depth/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/recipe--book-card-spacing-depth/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/recipe--book-card-spacing-depth/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/recipe--book-card-spacing-depth/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/book-card-spacing-depth/recommended",
+      "knowledgeId": "recipe/book-card-spacing-depth",
+      "variant": "recommended",
+      "path": "knowledge/recipes/book-card-spacing-depth/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/book-card-spacing-depth/examples/recommended/Demo.jsx",
+      "description": "卡片按内容限宽，字号与内距独立变化，主动作紧邻对象。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/book-card-spacing-depth/avoid",
+      "knowledgeId": "recipe/book-card-spacing-depth",
+      "variant": "avoid",
+      "path": "knowledge/recipes/book-card-spacing-depth/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/book-card-spacing-depth/examples/avoid/Demo.jsx",
+      "description": "固定宽度和大内距挤压卡片，主动作与对象分离。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/book-card-spacing-depth/comparison",
+      "knowledgeId": "recipe/book-card-spacing-depth",
+      "variant": "comparison",
+      "path": "knowledge/recipes/book-card-spacing-depth/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/book-card-spacing-depth/examples/comparison/Demo.jsx",
+      "description": "收窄卡片并执行归档"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

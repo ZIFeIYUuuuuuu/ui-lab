@@ -1,0 +1,118 @@
+{
+  "id": "principle/map-wxad-shadcn-3",
+  "name": "源码所有权与交付速度有取舍",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "form"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/shadcn",
+      "articleUrl": "https://wxad.design/abc/shadcn",
+      "author": "Aragakey.",
+      "section": "自由度和掌控感的建立",
+      "sectionId": "自由度和掌控感的建立",
+      "locator": "https://wxad.design/abc/shadcn#%E8%87%AA%E7%94%B1%E5%BA%A6%E5%92%8C%E6%8E%8C%E6%8E%A7%E6%84%9F%E7%9A%84%E5%BB%BA%E7%AB%8B",
+      "verification": "article",
+      "sectionHash": "6710bd7f6b1281523811d77541fede151e6fb9cdd3433ffedf0c8e9de001e52a",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-shadcn-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-shadcn-3/rule.md",
+  "summary": "作者指出源码式组件便于深改和长期控制，成熟整库在工期紧时更快。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-shadcn-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-shadcn-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-shadcn-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "编辑原语外观后检查键盘行为",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "边角",
+        "type": "range",
+        "initial": "8",
+        "min": "0",
+        "max": "30",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-shadcn-3/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-shadcn-3/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-shadcn-3/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-shadcn-3/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-shadcn-3/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-shadcn-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-shadcn-3/recommended",
+      "knowledgeId": "principle/map-wxad-shadcn-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-shadcn-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-shadcn-3/examples/recommended/Demo.jsx",
+      "description": "保留原生 dialog 的焦点约束与 Escape 关闭，自行修改外观。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-shadcn-3/avoid",
+      "knowledgeId": "principle/map-wxad-shadcn-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-shadcn-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-shadcn-3/examples/avoid/Demo.jsx",
+      "description": "仅复制面板外观与按钮，自制浮层丢失模态行为。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-shadcn-3/comparison",
+      "knowledgeId": "principle/map-wxad-shadcn-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-shadcn-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-shadcn-3/examples/comparison/Demo.jsx",
+      "description": "编辑原语外观后检查键盘行为"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

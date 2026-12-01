@@ -1,0 +1,328 @@
+{
+  "id": "recipe/book-color-scale",
+  "name": "Color Scale 色阶系统",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "color-system"
+  ],
+  "relatedKnowledge": [
+    "principle/book-limit-choices",
+    "principle/book-palette-families",
+    "principle/book-predefine-shades",
+    "principle/book-neutral-temperature",
+    "principle/book-contrast",
+    "principle/book-redundant-state",
+    "pattern/book-palette",
+    "quality-rule/book-role-colors",
+    "quality-rule/book-theme-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "limit-choices",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "visual/limited-palette",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 123,
+      "pdfPage": 136,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=136",
+      "evidenceReference": "palette-families",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 124,
+      "pdfPage": 137,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=137",
+      "evidenceReference": "visual/palette-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 146,
+      "pdfPage": 160,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=160",
+      "evidenceReference": "redundant-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 147,
+      "pdfPage": 161,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=161",
+      "evidenceReference": "visual/non-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/book-color-scale/manifest.json",
+  "rulePath": "knowledge/recipes/book-color-scale/rule.md",
+  "summary": "页面出现大量近似灰色和临时计算的品牌色。",
+  "implementationFiles": [
+    "knowledge/recipes/book-color-scale/implementation/Component.jsx",
+    "knowledge/recipes/book-color-scale/implementation/styles.css",
+    "knowledge/recipes/book-color-scale/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-palette-families.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换色板角色并检查实际控件",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "角色",
+        "type": "select-one",
+        "initial": "中性",
+        "options": [
+          "中性",
+          "主色",
+          "错误"
+        ]
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/recipe--book-color-scale/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/recipe--book-color-scale/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/recipe--book-color-scale/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/recipe--book-color-scale/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/recipe--book-color-scale/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/recipe--book-color-scale/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/book-color-scale/recommended",
+      "knowledgeId": "recipe/book-color-scale",
+      "variant": "recommended",
+      "path": "knowledge/recipes/book-color-scale/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/book-color-scale/examples/recommended/Demo.jsx",
+      "description": "将中性、主色和错误分别绑定到背景、边界、文字，按角色检查色阶。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/book-color-scale/avoid",
+      "knowledgeId": "recipe/book-color-scale",
+      "variant": "avoid",
+      "path": "knowledge/recipes/book-color-scale/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/book-color-scale/examples/avoid/Demo.jsx",
+      "description": "跨角色混用色阶，同样的红色或绿色无法持续表示同一种状态。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/book-color-scale/comparison",
+      "knowledgeId": "recipe/book-color-scale",
+      "variant": "comparison",
+      "path": "knowledge/recipes/book-color-scale/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/book-color-scale/examples/comparison/Demo.jsx",
+      "description": "切换色板角色并检查实际控件"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

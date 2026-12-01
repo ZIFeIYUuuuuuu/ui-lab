@@ -1,0 +1,99 @@
+{
+  "originalRecord": {
+    "id": "principle/book-feature-first",
+    "name": "从真实任务起步",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "form",
+      "navigation"
+    ],
+    "sourceComponentTypes": [
+      "form"
+    ],
+    "description": "先画一个能够完成任务的功能，再决定整体外壳。",
+    "rationale": "真实的搜索条件和结果比预设导航更能揭示所需结构。",
+    "applicableScenarios": [
+      "产品早期、单条关键任务"
+    ],
+    "unsuitableScenarios": [
+      "已明确要求对接的全局导航与合规框架仍需保留"
+    ],
+    "relatedComponents": [
+      "form",
+      "navigation"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 7,
+        "pdfPage": 7,
+        "sectionTitle": "从功能开始，而不是从布局开始",
+        "locator": "local-book:refactoring-ui-book#page=7",
+        "evidenceReference": "feature-first",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 9,
+        "pdfPage": 9,
+        "sectionTitle": "从功能开始，而不是从布局开始",
+        "locator": "local-book:refactoring-ui-book#page=9",
+        "evidenceReference": "visual/task-form",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "f846935df44e325136fd13abea657a716292d3e7217351ea117c93bb168aebe6",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 7,
+      "pdfPage": 7,
+      "sectionTitle": "从功能开始，而不是从布局开始",
+      "locator": "local-book:refactoring-ui-book#page=7",
+      "evidenceReference": "feature-first",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 9,
+      "pdfPage": 9,
+      "sectionTitle": "从功能开始，而不是从布局开始",
+      "locator": "local-book:refactoring-ui-book#page=9",
+      "evidenceReference": "visual/task-form",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

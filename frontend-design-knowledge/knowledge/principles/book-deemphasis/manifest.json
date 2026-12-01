@@ -1,0 +1,129 @@
+{
+  "id": "principle/book-deemphasis",
+  "name": "从弱化竞争元素入手",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "navigation",
+    "tabs",
+    "sidebar"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "deemphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "visual/quiet-nav",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-deemphasis/manifest.json",
+  "rulePath": "knowledge/principles/book-deemphasis/rule.md",
+  "summary": "适度降低非活跃选项和周边区域的对比。",
+  "implementationFiles": [
+    "knowledge/principles/book-deemphasis/implementation/Component.jsx",
+    "knowledge/principles/book-deemphasis/implementation/styles.css",
+    "knowledge/principles/book-deemphasis/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-importance.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换编辑与确认阶段",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-deemphasis/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-deemphasis/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-deemphasis/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-deemphasis/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-deemphasis/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-deemphasis/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-deemphasis/recommended",
+      "knowledgeId": "principle/book-deemphasis",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-deemphasis/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-deemphasis/examples/recommended/Demo.jsx",
+      "description": "按当前任务分配填充、字重与次要信息的对比；风险动作保留明确名称。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-deemphasis/avoid",
+      "knowledgeId": "principle/book-deemphasis",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-deemphasis/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-deemphasis/examples/avoid/Demo.jsx",
+      "description": "同时强化元数据、主次命令和图标，使不同任务阶段难以辨认。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-deemphasis/comparison",
+      "knowledgeId": "principle/book-deemphasis",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-deemphasis/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-deemphasis/examples/comparison/Demo.jsx",
+      "description": "切换编辑与确认阶段"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

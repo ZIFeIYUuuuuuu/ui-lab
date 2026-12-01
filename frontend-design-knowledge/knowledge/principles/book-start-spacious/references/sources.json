@@ -1,0 +1,101 @@
+{
+  "originalRecord": {
+    "id": "principle/book-start-spacious",
+    "name": "从宽裕留白逐步收紧",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "dashboard",
+      "card",
+      "form"
+    ],
+    "sourceComponentTypes": [
+      "dashboard"
+    ],
+    "description": "先让元素有空间，再按实际内容和信息密度收紧。",
+    "rationale": "从宽松起步更容易看清哪些空间应保留。",
+    "applicableScenarios": [
+      "初版布局、过于拥挤的页面"
+    ],
+    "unsuitableScenarios": [
+      "高密度仪表板有自己的信息优先级"
+    ],
+    "relatedComponents": [
+      "dashboard",
+      "card",
+      "form"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 56,
+        "pdfPage": 62,
+        "sectionTitle": "开始时留白过多",
+        "locator": "local-book:refactoring-ui-book#page=62",
+        "evidenceReference": "start-spacious",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 58,
+        "pdfPage": 64,
+        "sectionTitle": "开始时留白过多",
+        "locator": "local-book:refactoring-ui-book#page=64",
+        "evidenceReference": "visual/air-then-trim",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "792aeaffa3a7edd904e63e179e0751536dc65e993867373788388d79ce9460b6",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 56,
+      "pdfPage": 62,
+      "sectionTitle": "开始时留白过多",
+      "locator": "local-book:refactoring-ui-book#page=62",
+      "evidenceReference": "start-spacious",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 58,
+      "pdfPage": 64,
+      "sectionTitle": "开始时留白过多",
+      "locator": "local-book:refactoring-ui-book#page=64",
+      "evidenceReference": "visual/air-then-trim",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

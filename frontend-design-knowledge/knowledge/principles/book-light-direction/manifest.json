@@ -1,0 +1,143 @@
+{
+  "id": "principle/book-light-direction",
+  "name": "以统一光向区分凸起与凹入",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "input",
+    "checkbox"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-input-inset"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 150,
+      "pdfPage": 164,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=164",
+      "evidenceReference": "light-direction",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 155,
+      "pdfPage": 169,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=169",
+      "evidenceReference": "visual/raised-button",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 157,
+      "pdfPage": 171,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=171",
+      "evidenceReference": "visual/inset-well",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-light-direction/manifest.json",
+  "rulePath": "knowledge/principles/book-light-direction/rule.md",
+  "summary": "凸起可在上沿提亮，下方给投影；凹槽可在内顶压暗、底唇提亮。",
+  "implementationFiles": [
+    "knowledge/principles/book-light-direction/implementation/Component.jsx",
+    "knowledge/principles/book-light-direction/implementation/styles.css",
+    "knowledge/principles/book-light-direction/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-light-direction.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "抬起或放下印章",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-light-direction/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-light-direction/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-light-direction/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-light-direction/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-light-direction/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-light-direction/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-light-direction/recommended",
+      "knowledgeId": "principle/book-light-direction",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-light-direction/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-light-direction/examples/recommended/Demo.jsx",
+      "description": "接触影贴近物体，抬起后扩散影增大，受光面和凹槽保持一致光向。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-light-direction/avoid",
+      "knowledgeId": "principle/book-light-direction",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-light-direction/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-light-direction/examples/avoid/Demo.jsx",
+      "description": "抬起与放下使用同一投影，凹槽的光向与物体矛盾。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-light-direction/comparison",
+      "knowledgeId": "principle/book-light-direction",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-light-direction/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-light-direction/examples/comparison/Demo.jsx",
+      "description": "抬起或放下印章"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

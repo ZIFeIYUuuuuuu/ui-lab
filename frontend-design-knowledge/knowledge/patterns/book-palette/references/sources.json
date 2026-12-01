@@ -1,0 +1,203 @@
+{
+  "originalRecord": {
+    "id": "pattern/book-palette",
+    "name": "中性与品牌色阶",
+    "kind": "pattern",
+    "patternDomain": "visual",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "color-system",
+      "design-system"
+    ],
+    "description": "按用途选浅深端点，补必要的中间色阶并统一色温。",
+    "visualCharacteristics": [
+      "按用途选浅深端点，补必要的中间色阶并统一色温。"
+    ],
+    "interactionCharacteristics": [],
+    "applicableScenarios": [
+      "核对 color-system、design-system 的视觉分组及表面关系。"
+    ],
+    "constraints": [
+      "色阶数按需求及主题调节，勿用纯数学替代复核。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 123,
+        "pdfPage": 136,
+        "sectionTitle": "你需要的颜色比你想象的要多",
+        "locator": "local-book:refactoring-ui-book#page=136",
+        "evidenceReference": "palette-families",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 124,
+        "pdfPage": 137,
+        "sectionTitle": "你需要的颜色比你想象的要多",
+        "locator": "local-book:refactoring-ui-book#page=137",
+        "evidenceReference": "visual/palette-roles",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 129,
+        "pdfPage": 142,
+        "sectionTitle": "预先确定您的色调",
+        "locator": "local-book:refactoring-ui-book#page=142",
+        "evidenceReference": "predefine-shades",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 131,
+        "pdfPage": 144,
+        "sectionTitle": "预先确定您的色调",
+        "locator": "local-book:refactoring-ui-book#page=144",
+        "evidenceReference": "visual/palette-steps",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 139,
+        "pdfPage": 153,
+        "sectionTitle": "灰色不一定是灰色",
+        "locator": "local-book:refactoring-ui-book#page=153",
+        "evidenceReference": "neutral-temperature",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 140,
+        "pdfPage": 154,
+        "sectionTitle": "灰色不一定是灰色",
+        "locator": "local-book:refactoring-ui-book#page=154",
+        "evidenceReference": "visual/gray-temperature",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "b5fb815f487f109419525c4bb42069e3fa6e6a37607002de065b475d4afee3cb",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 123,
+      "pdfPage": 136,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=136",
+      "evidenceReference": "palette-families",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 124,
+      "pdfPage": 137,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=137",
+      "evidenceReference": "visual/palette-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "originalRecord": {
+    "id": "principle/book-colored-bg",
+    "name": "用与底色相关的次级文字色",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "typography",
+      "card"
+    ],
+    "sourceComponentTypes": [],
+    "description": "在彩色背景寻找同色相的次级前景，透明前景只用于底色可控的环境。",
+    "rationale": "目的在于降低相对对比，而色彩不协调会让文本显得浑浊。",
+    "applicableScenarios": [
+      "徽标、彩色面板"
+    ],
+    "unsuitableScenarios": [
+      "图像和渐变底须核对局部实际对比"
+    ],
+    "relatedComponents": [
+      "typography",
+      "card"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 36,
+        "pdfPage": 40,
+        "sectionTitle": "不要在彩色背景上使用灰色文字",
+        "locator": "local-book:refactoring-ui-book#page=40",
+        "evidenceReference": "colored-bg",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 38,
+        "pdfPage": 42,
+        "sectionTitle": "不要在彩色背景上使用灰色文字",
+        "locator": "local-book:refactoring-ui-book#page=42",
+        "evidenceReference": "visual/tinted-label",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "1e0ea70a8f459d547124e2bdb4bd38df23ec094f36c85e03a26e00ca93c5e0db",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 36,
+      "pdfPage": 40,
+      "sectionTitle": "不要在彩色背景上使用灰色文字",
+      "locator": "local-book:refactoring-ui-book#page=40",
+      "evidenceReference": "colored-bg",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 38,
+      "pdfPage": 42,
+      "sectionTitle": "不要在彩色背景上使用灰色文字",
+      "locator": "local-book:refactoring-ui-book#page=42",
+      "evidenceReference": "visual/tinted-label",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

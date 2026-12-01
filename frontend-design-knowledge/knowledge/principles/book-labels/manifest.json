@@ -1,0 +1,129 @@
+{
+  "id": "principle/book-labels",
+  "name": "按上下文决定标签密度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "table",
+    "form",
+    "card",
+    "dashboard"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 41,
+      "pdfPage": 46,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=46",
+      "evidenceReference": "labels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 43,
+      "pdfPage": 49,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=49",
+      "evidenceReference": "visual/label-in-value",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-labels/manifest.json",
+  "rulePath": "knowledge/principles/book-labels/rule.md",
+  "summary": "用格式、位置或自然语言说明展示值；重复的可比较值仍可配标签。",
+  "implementationFiles": [
+    "knowledge/principles/book-labels/implementation/Component.jsx",
+    "knowledge/principles/book-labels/implementation/styles.css",
+    "knowledge/principles/book-labels/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换单份详情与多份比较",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-labels/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-labels/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-labels/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-labels/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-labels/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-labels/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-labels/recommended",
+      "knowledgeId": "principle/book-labels",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-labels/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-labels/examples/recommended/Demo.jsx",
+      "description": "详情用自然语句，比较时列名只出现一次并与数据对齐。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-labels/avoid",
+      "knowledgeId": "principle/book-labels",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-labels/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-labels/examples/avoid/Demo.jsx",
+      "description": "每个值重复前缀，占据用于读数的空间。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-labels/comparison",
+      "knowledgeId": "principle/book-labels",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-labels/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-labels/examples/comparison/Demo.jsx",
+      "description": "切换单份详情与多份比较"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,102 @@
+{
+  "originalRecord": {
+    "id": "principle/book-grid-width",
+    "name": "固定、限宽和流体按内容选用",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "card",
+      "sidebar",
+      "grid"
+    ],
+    "sourceComponentTypes": [
+      "card",
+      "sidebar"
+    ],
+    "description": "侧栏可在合理条件下固定宽度，由主区吸收剩余空间；登录卡按内容设上限，小屏再收缩。",
+    "rationale": "百分比跨断点可能让中屏卡比宽屏卡还宽。",
+    "applicableScenarios": [
+      "卡片、侧栏和应用框架"
+    ],
+    "unsuitableScenarios": [
+      "需要真实比例列关系的布局可继续用网格"
+    ],
+    "relatedComponents": [
+      "card",
+      "sidebar",
+      "grid"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 72,
+        "pdfPage": 79,
+        "sectionTitle": "网格被高估了",
+        "locator": "local-book:refactoring-ui-book#page=79",
+        "evidenceReference": "grid-width",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 78,
+        "pdfPage": 86,
+        "sectionTitle": "网格被高估了",
+        "locator": "local-book:refactoring-ui-book#page=86",
+        "evidenceReference": "visual/card-max",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "2a8c27bbd11330537c679d19d851163c6d35c361054c06f75b6734fdcbf29a38",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 72,
+      "pdfPage": 79,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=79",
+      "evidenceReference": "grid-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 78,
+      "pdfPage": 86,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=86",
+      "evidenceReference": "visual/card-max",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

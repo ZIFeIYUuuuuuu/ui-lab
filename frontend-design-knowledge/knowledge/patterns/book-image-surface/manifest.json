@@ -1,0 +1,206 @@
+{
+  "id": "pattern/book-image-surface",
+  "name": "图上文字与稳定媒体框",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "image-card",
+    "hero",
+    "product-card",
+    "avatar"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-image-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 187,
+      "pdfPage": 203,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=203",
+      "evidenceReference": "user-media",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 188,
+      "pdfPage": 204,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=204",
+      "evidenceReference": "visual/media-cover",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 189,
+      "pdfPage": 205,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=205",
+      "evidenceReference": "visual/avatar-edge",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-image-surface/manifest.json",
+  "rulePath": "knowledge/patterns/book-image-surface/rule.md",
+  "summary": "对文字底下的最亮和最暗区域建立对比，同时限制图像比例。",
+  "implementationFiles": [
+    "knowledge/patterns/book-image-surface/implementation/Component.jsx",
+    "knowledge/patterns/book-image-surface/implementation/styles.css",
+    "knowledge/patterns/book-image-surface/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-image-contrast.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变裁切位置，或选择本地图片",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "裁切焦点 28%",
+        "type": "range",
+        "initial": "28",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      {
+        "name": "替换图片",
+        "type": "file",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--book-image-surface/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-image-surface/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-image-surface/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--book-image-surface/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--book-image-surface/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--book-image-surface/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-image-surface/recommended",
+      "knowledgeId": "pattern/book-image-surface",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-image-surface/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-image-surface/examples/recommended/Demo.jsx",
+      "description": "固定媒体框、独立的局部遮罩和可调焦点共同保护图像与标题。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-image-surface/avoid",
+      "knowledgeId": "pattern/book-image-surface",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-image-surface/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-image-surface/examples/avoid/Demo.jsx",
+      "description": "图像随其原始比例撑开，标题直接叠在不可预测的明暗区域。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-image-surface/comparison",
+      "knowledgeId": "pattern/book-image-surface",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-image-surface/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-image-surface/examples/comparison/Demo.jsx",
+      "description": "改变裁切位置，或选择本地图片"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

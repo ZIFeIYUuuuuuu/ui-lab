@@ -1,0 +1,119 @@
+{
+  "id": "principle/map-wxad-font-family-8",
+  "name": "内容字体与宿主环境保持关联",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/font-family",
+      "articleUrl": "https://wxad.design/abc/font-family",
+      "author": "Aragakey.",
+      "section": "3. 内容与 UI 强联结",
+      "sectionId": "3-内容与-ui-强联结",
+      "locator": "https://wxad.design/abc/font-family#3-%E5%86%85%E5%AE%B9%E4%B8%8E-ui-%E5%BC%BA%E8%81%94%E7%BB%93",
+      "verification": "article",
+      "sectionHash": "fed6dc1ba0203a755c1a01167b2f47ab32fc155b44dbe4441472747fb48ee167",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-font-family-8/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-font-family-8/rule.md",
+  "summary": "作者选择系统字体，使业务 WebView 内容和原生标题及状态栏产生连续的视觉体验。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-font-family-8/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-font-family-8/implementation/styles.css",
+    "knowledge/principles/map-wxad-font-family-8/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-font-family-8.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换宿主字体",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "宿主字体",
+        "type": "select-one",
+        "initial": "system-ui",
+        "options": [
+          "system-ui",
+          "Georgia",
+          "monospace"
+        ]
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-font-family-8/recommended",
+      "knowledgeId": "principle/map-wxad-font-family-8",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-font-family-8/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/recommended/Demo.jsx",
+      "description": "正文继承宿主字族，在实际字号下比较中英文字和数字。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-font-family-8/avoid",
+      "knowledgeId": "principle/map-wxad-font-family-8",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-font-family-8/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/avoid/Demo.jsx",
+      "description": "正文强制使用另一套字体，与宿主的字体设置脱节。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-font-family-8/comparison",
+      "knowledgeId": "principle/map-wxad-font-family-8",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-font-family-8/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/comparison/Demo.jsx",
+      "description": "切换宿主字体"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

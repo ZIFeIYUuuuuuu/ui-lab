@@ -1,0 +1,129 @@
+{
+  "id": "principle/book-size-weight",
+  "name": "同时调节字号、字重与对比度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "card",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-size-weight/manifest.json",
+  "rulePath": "knowledge/principles/book-size-weight/rule.md",
+  "summary": "用正文可读字号、少量字重与适当对比度表达主次。",
+  "implementationFiles": [
+    "knowledge/principles/book-size-weight/implementation/Component.jsx",
+    "knowledge/principles/book-size-weight/implementation/styles.css",
+    "knowledge/principles/book-size-weight/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-importance.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换编辑与确认阶段",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-size-weight/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-size-weight/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-size-weight/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-size-weight/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-size-weight/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-size-weight/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-size-weight/recommended",
+      "knowledgeId": "principle/book-size-weight",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-size-weight/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-size-weight/examples/recommended/Demo.jsx",
+      "description": "按当前任务分配填充、字重与次要信息的对比；风险动作保留明确名称。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-size-weight/avoid",
+      "knowledgeId": "principle/book-size-weight",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-size-weight/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-size-weight/examples/avoid/Demo.jsx",
+      "description": "同时强化元数据、主次命令和图标，使不同任务阶段难以辨认。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-size-weight/comparison",
+      "knowledgeId": "principle/book-size-weight",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-size-weight/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-size-weight/examples/comparison/Demo.jsx",
+      "description": "切换编辑与确认阶段"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

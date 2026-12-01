@@ -1,0 +1,146 @@
+{
+  "id": "principle/book-photo-quality",
+  "name": "用接近交付的图像设计",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "hero",
+    "product-card",
+    "gallery"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 174,
+      "pdfPage": 189,
+      "sectionTitle": "使用好照片",
+      "locator": "local-book:refactoring-ui-book#page=189",
+      "evidenceReference": "photo-quality",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 174,
+      "pdfPage": 189,
+      "sectionTitle": "使用好照片",
+      "locator": "local-book:refactoring-ui-book#page=189",
+      "evidenceReference": "visual/photo-swap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-photo-quality/manifest.json",
+  "rulePath": "knowledge/principles/book-photo-quality/rule.md",
+  "summary": "尽早使用质量和内容接近最终版的照片，必要时委托摄影或选择适当的图库。",
+  "implementationFiles": [
+    "knowledge/principles/book-photo-quality/implementation/Component.jsx",
+    "knowledge/principles/book-photo-quality/implementation/styles.css",
+    "knowledge/principles/book-photo-quality/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "替换交付照片检查构图",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "裁切焦点 28%",
+        "type": "range",
+        "initial": "28",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      {
+        "name": "替换图片",
+        "type": "file",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-photo-quality/recommended",
+      "knowledgeId": "principle/book-photo-quality",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-photo-quality/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-photo-quality/examples/recommended/Demo.jsx",
+      "description": "使用已知尺寸的肖像检查裁切区域，再用自己的交付图片替换比较。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-photo-quality/avoid",
+      "knowledgeId": "principle/book-photo-quality",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-photo-quality/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-photo-quality/examples/avoid/Demo.jsx",
+      "description": "用空色块决定构图，无法看出主体是否被截断。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-photo-quality/comparison",
+      "knowledgeId": "principle/book-photo-quality",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-photo-quality/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-photo-quality/examples/comparison/Demo.jsx",
+      "description": "替换交付照片检查构图"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

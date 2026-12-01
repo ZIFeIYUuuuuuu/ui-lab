@@ -1,0 +1,95 @@
+{
+  "originalRecord": {
+    "id": "principle/book-choose-fonts",
+    "name": "按主要使用尺度挑字体",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "typography"
+    ],
+    "sourceComponentTypes": [],
+    "description": "小字重阅读性，看 x-height、字重和字体在真实内容上的表现。",
+    "rationale": "显示字体的细节不一定适合小字号文本。",
+    "applicableScenarios": [
+      "正文与标题分别选择"
+    ],
+    "unsuitableScenarios": [
+      "中文字体字重和回退需按目标终端验证"
+    ],
+    "relatedComponents": [
+      "typography"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 94,
+        "pdfPage": 105,
+        "sectionTitle": "使用好的字体",
+        "locator": "local-book:refactoring-ui-book#page=105",
+        "evidenceReference": "choose-fonts",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 96,
+        "pdfPage": 107,
+        "sectionTitle": "使用好的字体",
+        "locator": "local-book:refactoring-ui-book#page=107",
+        "evidenceReference": "visual/font-body",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "35650d62e3452c6ae1389cf3ba0c8777f6d071aaf1f3a850dd4b7c90f03674d8",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 94,
+      "pdfPage": 105,
+      "sectionTitle": "使用好的字体",
+      "locator": "local-book:refactoring-ui-book#page=105",
+      "evidenceReference": "choose-fonts",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 96,
+      "pdfPage": 107,
+      "sectionTitle": "使用好的字体",
+      "locator": "local-book:refactoring-ui-book#page=107",
+      "evidenceReference": "visual/font-body",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

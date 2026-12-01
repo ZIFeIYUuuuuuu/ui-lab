@@ -1,0 +1,99 @@
+{
+  "originalRecord": {
+    "id": "principle/book-size-weight",
+    "name": "同时调节字号、字重与对比度",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "typography",
+      "card",
+      "form"
+    ],
+    "sourceComponentTypes": [],
+    "description": "用正文可读字号、少量字重与适当对比度表达主次。",
+    "rationale": "只放大标题或缩小辅助内容容易挤乱版面和降低可读性。",
+    "applicableScenarios": [
+      "卡片、表单与密集列表"
+    ],
+    "unsuitableScenarios": [
+      "辅助文字仍须可读"
+    ],
+    "relatedComponents": [
+      "typography",
+      "card",
+      "form"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 32,
+        "pdfPage": 36,
+        "sectionTitle": "尺寸并不代表一切",
+        "locator": "local-book:refactoring-ui-book#page=36",
+        "evidenceReference": "size-weight",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 33,
+        "pdfPage": 37,
+        "sectionTitle": "尺寸并不代表一切",
+        "locator": "local-book:refactoring-ui-book#page=37",
+        "evidenceReference": "visual/weight-color",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "50f52de2eaabd83f241e8f16ba86038eb58d5ac5a1007afcffd76f13a02aa4be",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

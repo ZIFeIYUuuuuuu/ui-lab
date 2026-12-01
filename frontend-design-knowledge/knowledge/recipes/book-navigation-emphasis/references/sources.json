@@ -1,0 +1,681 @@
+{
+  "originalRecord": {
+    "id": "recipe/book-navigation-emphasis",
+    "name": "Navigation 当前项",
+    "kind": "recipe",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "navigation",
+      "tabs"
+    ],
+    "targetComponent": "navigation",
+    "targetScenario": "导航项全部突出，难判断当前页和任务路径。",
+    "principles": [
+      "principle/book-deemphasis",
+      "principle/book-link-emphasis",
+      "principle/book-accent-border",
+      "principle/book-redundant-state"
+    ],
+    "patterns": [
+      "pattern/book-hierarchy",
+      "pattern/book-accent"
+    ],
+    "interactions": [],
+    "techniques": [],
+    "qualityRules": [
+      "quality-rule/book-active-nav",
+      "quality-rule/book-role-colors"
+    ],
+    "confidence": "medium",
+    "constraints": [
+      "过度弱化会使其他链接难发现。"
+    ],
+    "accessibilityRules": [
+      "非颜色线索、可见键盘焦点和适当的状态属性。"
+    ],
+    "implementationHints": [
+      "维持布局，以边线和明显字形标识当前项并控制其余项；Tabs 原语仅应用其选择语义，页面导航使用 aria-current。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "同等视觉重量让当前位置和可用路径不易区分。",
+        "designReasoning": "弱化其余项，给当前位置少量形状、边线或字重线索。",
+        "expectedOutcome": "当前项及焦点可快速分辨。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "当前项及焦点可快速分辨。"
+        ],
+        "disadvantages": [
+          "过度弱化会使其他链接难发现。"
+        ],
+        "implementationCost": "复用现有组件原语并检查真实状态和宽度。",
+        "structuralConstraints": [
+          "区分真实导航链接、局部 Tabs 与焦点状态。"
+        ],
+        "performanceRisks": [],
+        "accessibilityRisks": [
+          "非颜色线索、可见键盘焦点和适当的状态属性。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "导航项全部突出，难判断当前页和任务路径。"
+        ],
+        "unsuitableScenarios": [
+          "关键导航不能靠 hover 揭示。"
+        ],
+        "prerequisites": [
+          "区分真实导航链接、局部 Tabs 与焦点状态。"
+        ],
+        "componentTypes": [
+          "navigation",
+          "tabs"
+        ],
+        "projectConstraints": [
+          "完成配方中的 2 项质量复核。"
+        ]
+      }
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 39,
+        "pdfPage": 43,
+        "sectionTitle": "通过取消强调来强调",
+        "locator": "local-book:refactoring-ui-book#page=43",
+        "evidenceReference": "deemphasis",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 39,
+        "pdfPage": 43,
+        "sectionTitle": "通过取消强调来强调",
+        "locator": "local-book:refactoring-ui-book#page=43",
+        "evidenceReference": "visual/quiet-nav",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 109,
+        "pdfPage": 122,
+        "sectionTitle": "并非每个链接都需要颜色",
+        "locator": "local-book:refactoring-ui-book#page=122",
+        "evidenceReference": "link-emphasis",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 109,
+        "pdfPage": 122,
+        "sectionTitle": "并非每个链接都需要颜色",
+        "locator": "local-book:refactoring-ui-book#page=122",
+        "evidenceReference": "visual/link-context",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 195,
+        "pdfPage": 211,
+        "sectionTitle": "用重点边框增添色彩",
+        "locator": "local-book:refactoring-ui-book#page=211",
+        "evidenceReference": "accent-border",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 196,
+        "pdfPage": 212,
+        "sectionTitle": "用重点边框增添色彩",
+        "locator": "local-book:refactoring-ui-book#page=212",
+        "evidenceReference": "visual/nav-accent",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 146,
+        "pdfPage": 160,
+        "sectionTitle": "不要只依赖颜色",
+        "locator": "local-book:refactoring-ui-book#page=160",
+        "evidenceReference": "redundant-state",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 147,
+        "pdfPage": 161,
+        "sectionTitle": "不要只依赖颜色",
+        "locator": "local-book:refactoring-ui-book#page=161",
+        "evidenceReference": "visual/non-color",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 30,
+        "pdfPage": 34,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=34",
+        "evidenceReference": "importance",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 30,
+        "pdfPage": 34,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=34",
+        "evidenceReference": "visual/dashboard-before",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 31,
+        "pdfPage": 35,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=35",
+        "evidenceReference": "visual/dashboard-after",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 32,
+        "pdfPage": 36,
+        "sectionTitle": "尺寸并不代表一切",
+        "locator": "local-book:refactoring-ui-book#page=36",
+        "evidenceReference": "size-weight",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 33,
+        "pdfPage": 37,
+        "sectionTitle": "尺寸并不代表一切",
+        "locator": "local-book:refactoring-ui-book#page=37",
+        "evidenceReference": "visual/weight-color",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 52,
+        "pdfPage": 58,
+        "sectionTitle": "语义是次要的",
+        "locator": "local-book:refactoring-ui-book#page=58",
+        "evidenceReference": "action-semantics",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 54,
+        "pdfPage": 60,
+        "sectionTitle": "语义是次要的",
+        "locator": "local-book:refactoring-ui-book#page=60",
+        "evidenceReference": "visual/destructive-levels",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 198,
+        "pdfPage": 214,
+        "sectionTitle": "装饰您的背景",
+        "locator": "local-book:refactoring-ui-book#page=214",
+        "evidenceReference": "background-treatment",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 199,
+        "pdfPage": 215,
+        "sectionTitle": "装饰您的背景",
+        "locator": "local-book:refactoring-ui-book#page=215",
+        "evidenceReference": "visual/quiet-background",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 139,
+        "pdfPage": 153,
+        "sectionTitle": "灰色不一定是灰色",
+        "locator": "local-book:refactoring-ui-book#page=153",
+        "evidenceReference": "neutral-temperature",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 140,
+        "pdfPage": 154,
+        "sectionTitle": "灰色不一定是灰色",
+        "locator": "local-book:refactoring-ui-book#page=154",
+        "evidenceReference": "visual/gray-temperature",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 129,
+        "pdfPage": 142,
+        "sectionTitle": "预先确定您的色调",
+        "locator": "local-book:refactoring-ui-book#page=142",
+        "evidenceReference": "predefine-shades",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 131,
+        "pdfPage": 144,
+        "sectionTitle": "预先确定您的色调",
+        "locator": "local-book:refactoring-ui-book#page=144",
+        "evidenceReference": "visual/palette-steps",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "7ac6c0aa401976ea68b4d177a1839b2125c56689794e4fe5aef3cdfd0e46ff9e",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "deemphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "visual/quiet-nav",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "link-emphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "visual/link-context",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 195,
+      "pdfPage": 211,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=211",
+      "evidenceReference": "accent-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 196,
+      "pdfPage": 212,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=212",
+      "evidenceReference": "visual/nav-accent",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 146,
+      "pdfPage": 160,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=160",
+      "evidenceReference": "redundant-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 147,
+      "pdfPage": 161,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=161",
+      "evidenceReference": "visual/non-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 198,
+      "pdfPage": 214,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=214",
+      "evidenceReference": "background-treatment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 199,
+      "pdfPage": 215,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=215",
+      "evidenceReference": "visual/quiet-background",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

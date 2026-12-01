@@ -1,0 +1,113 @@
+{
+  "id": "technique/map-wxad-circular-text-3",
+  "name": "随字体度量更新弧形排字",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/circular-text",
+      "articleUrl": "https://wxad.design/abc/circular-text",
+      "author": "Aragakey.",
+      "section": "最终实现",
+      "sectionId": "最终实现",
+      "locator": "https://wxad.design/abc/circular-text#%E6%9C%80%E7%BB%88%E5%AE%9E%E7%8E%B0",
+      "verification": "article",
+      "sectionHash": "5e4836240788c742a7b8cf28138a173f5d4d9ecca34337831569405a8586c548",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-wxad-circular-text-3/manifest.json",
+  "rulePath": "knowledge/techniques/map-wxad-circular-text-3/rule.md",
+  "summary": "比例字形需要不同间距，正文示例让父元素统一监听布局尺寸变化。",
+  "implementationFiles": [
+    "knowledge/techniques/map-wxad-circular-text-3/implementation/Component.jsx",
+    "knowledge/techniques/map-wxad-circular-text-3/implementation/styles.css",
+    "knowledge/techniques/map-wxad-circular-text-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "替换环形标题",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "环形标题",
+        "type": "text",
+        "initial": "W i · 环形文字 · III"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-wxad-circular-text-3/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-circular-text-3/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-circular-text-3/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/technique--map-wxad-circular-text-3/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-wxad-circular-text-3/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-wxad-circular-text-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-wxad-circular-text-3/recommended",
+      "knowledgeId": "technique/map-wxad-circular-text-3",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-wxad-circular-text-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-circular-text-3/examples/recommended/Demo.jsx",
+      "description": "SVG 沿路径使用当前字体的真实字宽排版，路径随视口缩放。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-wxad-circular-text-3/avoid",
+      "knowledgeId": "technique/map-wxad-circular-text-3",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-wxad-circular-text-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-circular-text-3/examples/avoid/Demo.jsx",
+      "description": "按字符数均分角度，窄字与宽字占用相同空间。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-wxad-circular-text-3/comparison",
+      "knowledgeId": "technique/map-wxad-circular-text-3",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-wxad-circular-text-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-circular-text-3/examples/comparison/Demo.jsx",
+      "description": "替换环形标题"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

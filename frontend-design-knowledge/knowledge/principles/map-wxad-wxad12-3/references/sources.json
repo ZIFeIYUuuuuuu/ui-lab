@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-wxad12-3",
+    "name": "放大后仍是同一个可操作对象",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "spatial-relationships",
+      "applicability": "视图变换但操作对象和方向需要保持时",
+      "implementation": "保留稳定视觉标识和输入方向，先测试快速反向和回到概览。",
+      "tradeOff": "共享身份要求布局源可测量，并给触控拖拽留出空间。",
+      "counterexample": "进入详情后突然反转手势方向，用明显相同的外壳暗示行为不变。"
+    },
+    "kind": "principle",
+    "description": "活动用可追踪秒针连接时钟与放大后的照片转盘，强调用户仍在操纵原对象。",
+    "rationale": "保留稳定视觉标识和输入方向，先测试快速反向和回到概览。",
+    "applicableScenarios": [
+      "视图变换但操作对象和方向需要保持时"
+    ],
+    "unsuitableScenarios": [
+      "进入详情后突然反转手势方向，用明显相同的外壳暗示行为不变。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/wxad12",
+        "articleUrl": "https://wxad.design/abc/wxad12",
+        "author": "Aragakey.",
+        "section": "时钟转盘",
+        "sectionId": "时钟转盘",
+        "locator": "https://wxad.design/abc/wxad12#%E6%97%B6%E9%92%9F%E8%BD%AC%E7%9B%98",
+        "verification": "article",
+        "sectionHash": "da50d5a4be97531b132058fd176312dd0af0743dd8668dd755d27f9946470c33",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "e89a75f4f7be1b4cd3930b6109caed6b7ff96a7f41973db645bb2eeeefec990d",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/wxad12",
+      "articleUrl": "https://wxad.design/abc/wxad12",
+      "author": "Aragakey.",
+      "section": "时钟转盘",
+      "sectionId": "时钟转盘",
+      "locator": "https://wxad.design/abc/wxad12#%E6%97%B6%E9%92%9F%E8%BD%AC%E7%9B%98",
+      "verification": "article",
+      "sectionHash": "da50d5a4be97531b132058fd176312dd0af0743dd8668dd755d27f9946470c33",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

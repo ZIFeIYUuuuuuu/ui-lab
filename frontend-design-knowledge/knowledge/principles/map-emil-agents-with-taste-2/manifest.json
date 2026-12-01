@@ -1,0 +1,121 @@
+{
+  "id": "principle/map-emil-agents-with-taste-2",
+  "name": "把审美判断写成可观察的差异",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "dialog",
+    "drawer",
+    "popover",
+    "tooltip",
+    "table"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/agents-with-taste",
+      "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+      "author": "Emil Kowalski",
+      "section": "Transferring taste",
+      "sectionId": "transferring-taste",
+      "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+      "verification": "article",
+      "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-agents-with-taste-2/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-agents-with-taste-2/rule.md",
+  "summary": "作者要求能说明哪个过渡更好以及原因，把判断转写成 Agent 可用的规则。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-agents-with-taste-2/implementation/Component.jsx",
+    "knowledge/principles/map-emil-agents-with-taste-2/implementation/styles.css",
+    "knowledge/principles/map-emil-agents-with-taste-2/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-emil-agents-with-taste-2.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "记录一次实际对照观察",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "对象、观察到的差异及复验步骤",
+        "type": "textarea",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-agents-with-taste-2/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-agents-with-taste-2/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-agents-with-taste-2/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-agents-with-taste-2/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-agents-with-taste-2/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-agents-with-taste-2/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-agents-with-taste-2/recommended",
+      "knowledgeId": "principle/map-emil-agents-with-taste-2",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-agents-with-taste-2/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-agents-with-taste-2/examples/recommended/Demo.jsx",
+      "description": "在同一控件上往返操作，记录具体对象、差异和复验步骤。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-agents-with-taste-2/avoid",
+      "knowledgeId": "principle/map-emil-agents-with-taste-2",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-agents-with-taste-2/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-agents-with-taste-2/examples/avoid/Demo.jsx",
+      "description": "只保留总体印象，难以按同一对象与动作重现判断。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-agents-with-taste-2/comparison",
+      "knowledgeId": "principle/map-emil-agents-with-taste-2",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-agents-with-taste-2/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-agents-with-taste-2/examples/comparison/Demo.jsx",
+      "description": "记录一次实际对照观察"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

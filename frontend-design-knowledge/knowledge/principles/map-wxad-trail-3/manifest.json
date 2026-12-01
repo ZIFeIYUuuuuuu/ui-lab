@@ -1,0 +1,108 @@
+{
+  "id": "principle/map-wxad-trail-3",
+  "name": "用不同响应速度表现拖尾",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/trail",
+      "articleUrl": "https://wxad.design/abc/trail",
+      "author": "Aragakey.",
+      "section": "不是 2 个元素，而是同个元素的 2 个端点",
+      "sectionId": "不是-2-个元素，而是同个元素的-2-个端点",
+      "locator": "https://wxad.design/abc/trail#%E4%B8%8D%E6%98%AF-2-%E4%B8%AA%E5%85%83%E7%B4%A0%EF%BC%8C%E8%80%8C%E6%98%AF%E5%90%8C%E4%B8%AA%E5%85%83%E7%B4%A0%E7%9A%84-2-%E4%B8%AA%E7%AB%AF%E7%82%B9",
+      "verification": "article",
+      "sectionHash": "90b36fe9df96d2de04074bbd3f45b77de37c99709935867edcb37ad5084edea4",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-trail-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-trail-3/rule.md",
+  "summary": "示例以快速近端和迟缓远端塑造同一本体的惯性拉伸。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-trail-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-trail-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-trail-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-trail-3.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "移动指针或以方向键移动",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-trail-3/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-trail-3/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-trail-3/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-trail-3/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-trail-3/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-trail-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-trail-3/recommended",
+      "knowledgeId": "principle/map-wxad-trail-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-trail-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/recommended/Demo.jsx",
+      "description": "装饰层跟随真实指针坐标，用独立速度状态追踪，焦点和点击目标保持稳定。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-trail-3/avoid",
+      "knowledgeId": "principle/map-wxad-trail-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-trail-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/avoid/Demo.jsx",
+      "description": "装饰层立即跳到输入位置，两端同时移动。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-trail-3/comparison",
+      "knowledgeId": "principle/map-wxad-trail-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-trail-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/comparison/Demo.jsx",
+      "description": "移动指针或以方向键移动"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,70 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-quality-of-ui-4",
+    "name": "从一个交互手法提炼完整取舍",
+    "componentTypes": [
+      "form"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "组内希望统一表达相似状态时",
+      "implementation": "收集能采用该规律的对象与例外，记录共享和各自状态。",
+      "tradeOff": "一致性带来可预期，也可能过拟合既往的组件。",
+      "counterexample": "定下共享模板后用同一入场动效覆盖紧急告警和普通提示。"
+    },
+    "kind": "principle",
+    "description": "作者把同一过渡语言放进多类组件观察，通过复用和验证建立质量标尺。",
+    "rationale": "收集能采用该规律的对象与例外，记录共享和各自状态。",
+    "applicableScenarios": [
+      "组内希望统一表达相似状态时"
+    ],
+    "unsuitableScenarios": [
+      "定下共享模板后用同一入场动效覆盖紧急告警和普通提示。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/quality-of-ui",
+        "articleUrl": "https://wxad.design/abc/quality-of-ui",
+        "author": "Aragakey.",
+        "section": "完整化",
+        "sectionId": "完整化",
+        "locator": "https://wxad.design/abc/quality-of-ui#%E5%AE%8C%E6%95%B4%E5%8C%96",
+        "verification": "article",
+        "sectionHash": "c7a0eade6fb1a3bb0020d4c7ed775f7cdf6728e5e5e6f62de93f0f7e2cd39646",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "b297110bc861ba751848af31ffe8ecc0f637e82a7905df81ce30ad50bfed67ef",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/quality-of-ui",
+      "articleUrl": "https://wxad.design/abc/quality-of-ui",
+      "author": "Aragakey.",
+      "section": "完整化",
+      "sectionId": "完整化",
+      "locator": "https://wxad.design/abc/quality-of-ui#%E5%AE%8C%E6%95%B4%E5%8C%96",
+      "verification": "article",
+      "sectionHash": "c7a0eade6fb1a3bb0020d4c7ed775f7cdf6728e5e5e6f62de93f0f7e2cd39646",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

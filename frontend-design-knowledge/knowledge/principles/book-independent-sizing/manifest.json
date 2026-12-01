@@ -1,0 +1,145 @@
+{
+  "id": "principle/book-independent-sizing",
+  "name": "分别调整组件文字与内距",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "card",
+    "typography"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 79,
+      "pdfPage": 87,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=87",
+      "evidenceReference": "independent-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 82,
+      "pdfPage": 91,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=91",
+      "evidenceReference": "visual/button-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-independent-sizing/manifest.json",
+  "rulePath": "knowledge/principles/book-independent-sizing/rule.md",
+  "summary": "标题和正文、按钮内距与字号可独立调整，不强求固定倍数。",
+  "implementationFiles": [
+    "knowledge/principles/book-independent-sizing/implementation/Component.jsx",
+    "knowledge/principles/book-independent-sizing/implementation/styles.css",
+    "knowledge/principles/book-independent-sizing/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "分别调整字号与点击内距",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "字号",
+        "type": "range",
+        "initial": "15",
+        "min": "12",
+        "max": "24",
+        "step": "1"
+      },
+      {
+        "name": "内距",
+        "type": "range",
+        "initial": "12",
+        "min": "2",
+        "max": "24",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-independent-sizing/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-independent-sizing/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-independent-sizing/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-independent-sizing/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-independent-sizing/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-independent-sizing/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-independent-sizing/recommended",
+      "knowledgeId": "principle/book-independent-sizing",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-independent-sizing/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-independent-sizing/examples/recommended/Demo.jsx",
+      "description": "字号和内距可以独立调整，在维持阅读尺寸时扩大可点击区域。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-independent-sizing/avoid",
+      "knowledgeId": "principle/book-independent-sizing",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-independent-sizing/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-independent-sizing/examples/avoid/Demo.jsx",
+      "description": "按固定比例放大字号与内距，小字无法保留宽裕的点击面积。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-independent-sizing/comparison",
+      "knowledgeId": "principle/book-independent-sizing",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-independent-sizing/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-independent-sizing/examples/comparison/Demo.jsx",
+      "description": "分别调整字号与点击内距"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

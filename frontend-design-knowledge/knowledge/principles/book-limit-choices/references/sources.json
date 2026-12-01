@@ -1,0 +1,95 @@
+{
+  "originalRecord": {
+    "id": "principle/book-limit-choices",
+    "name": "先定义有限的设计选项",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "design-system"
+    ],
+    "sourceComponentTypes": [],
+    "description": "为颜色、排版、间距等常见决策建立只含可区分选项的尺度。",
+    "rationale": "把反复挑选接近值的成本变成一次系统判断。",
+    "applicableScenarios": [
+      "常见组件共享决策"
+    ],
+    "unsuitableScenarios": [
+      "少见需求确需不同尺寸时记录例外"
+    ],
+    "relatedComponents": [
+      "design-system"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 24,
+        "pdfPage": 27,
+        "sectionTitle": "限制你的选择",
+        "locator": "local-book:refactoring-ui-book#page=27",
+        "evidenceReference": "limit-choices",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 24,
+        "pdfPage": 27,
+        "sectionTitle": "限制你的选择",
+        "locator": "local-book:refactoring-ui-book#page=27",
+        "evidenceReference": "visual/limited-palette",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "ff5b72d369f9e9ee063007194e13e4e6ee4e95b132250a7584f275c2a841de8e",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "limit-choices",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "visual/limited-palette",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

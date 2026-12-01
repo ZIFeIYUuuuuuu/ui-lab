@@ -1,0 +1,111 @@
+{
+  "id": "interaction/map-emil-7-practical-animation-tips-2",
+  "name": "按下即时响应，业务结果另行反馈",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "button",
+    "form"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/7-practical-animation-tips",
+      "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+      "author": "Emil Kowalski",
+      "section": "1. Scale your buttons",
+      "sectionId": "1.-scale-your-buttons",
+      "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#1.-scale-your-buttons",
+      "verification": "article",
+      "sectionHash": "0edc4726f826a41f9671ab53c3fecb30134d59691f9d22d253104285b7d64255",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/manifest.json",
+  "rulePath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/rule.md",
+  "summary": "作者以按钮缩放和其它即时线索说明界面应及时承接操作。",
+  "implementationFiles": [
+    "knowledge/interactions/map-emil-7-practical-animation-tips-2/implementation/Component.jsx",
+    "knowledge/interactions/map-emil-7-practical-animation-tips-2/implementation/styles.css",
+    "knowledge/interactions/map-emil-7-practical-animation-tips-2/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-functional-motion-5.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "按下、移出和激活投票按钮",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-2/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-2/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-2/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-2/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-2/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-2/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "interaction/map-emil-7-practical-animation-tips-2/recommended",
+      "knowledgeId": "interaction/map-emil-7-practical-animation-tips-2",
+      "variant": "recommended",
+      "path": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/recommended/Demo.jsx",
+      "description": "原生 click 提交本地选择，按压只提供预反馈，结果装饰随实际计数变化。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/map-emil-7-practical-animation-tips-2/avoid",
+      "knowledgeId": "interaction/map-emil-7-practical-animation-tips-2",
+      "variant": "avoid",
+      "path": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/avoid/Demo.jsx",
+      "description": "在指针按下时提前更新计数，即使移出取消仍被计入。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/map-emil-7-practical-animation-tips-2/comparison",
+      "knowledgeId": "interaction/map-emil-7-practical-animation-tips-2",
+      "variant": "comparison",
+      "path": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/comparison/Demo.jsx",
+      "description": "按下、移出和激活投票按钮"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "principle/book-readable-alignment",
+  "name": "按内容类型对齐",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "table",
+    "typography",
+    "data-display"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 111,
+      "pdfPage": 124,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=124",
+      "evidenceReference": "readable-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 113,
+      "pdfPage": 126,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=126",
+      "evidenceReference": "visual/table-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-readable-alignment/manifest.json",
+  "rulePath": "knowledge/principles/book-readable-alignment/rule.md",
+  "summary": "长文本贴阅读起始边；同类数字右对齐，保证小数精度一致后更便于比较。",
+  "implementationFiles": [
+    "knowledge/principles/book-readable-alignment/implementation/Component.jsx",
+    "knowledge/principles/book-readable-alignment/implementation/styles.css",
+    "knowledge/principles/book-readable-alignment/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-readable-alignment.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "按印量排序并比较数字",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-readable-alignment/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-readable-alignment/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-readable-alignment/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-readable-alignment/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-readable-alignment/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-readable-alignment/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-readable-alignment/recommended",
+      "knowledgeId": "principle/book-readable-alignment",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-readable-alignment/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-readable-alignment/examples/recommended/Demo.jsx",
+      "description": "保留列头、同精度数字和右对齐；辅助说明跟随名称。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-readable-alignment/avoid",
+      "knowledgeId": "principle/book-readable-alignment",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-readable-alignment/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-readable-alignment/examples/avoid/Demo.jsx",
+      "description": "数字混用精度且靠左，使数量级难以比较。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-readable-alignment/comparison",
+      "knowledgeId": "principle/book-readable-alignment",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-readable-alignment/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-readable-alignment/examples/comparison/Demo.jsx",
+      "description": "按印量排序并比较数字"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

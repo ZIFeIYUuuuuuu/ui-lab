@@ -1,0 +1,300 @@
+{
+  "id": "recipe/book-button-hierarchy",
+  "name": "Button 视觉主次",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [
+    "principle/book-action-semantics",
+    "principle/book-importance",
+    "principle/book-weight-contrast",
+    "pattern/book-hierarchy",
+    "quality-rule/book-action-weight",
+    "quality-rule/book-theme-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 48,
+      "pdfPage": 54,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=54",
+      "evidenceReference": "weight-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 51,
+      "pdfPage": 57,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=57",
+      "evidenceReference": "visual/soft-heavy-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/book-button-hierarchy/manifest.json",
+  "rulePath": "knowledge/recipes/book-button-hierarchy/rule.md",
+  "summary": "同页多个操作都呈实心强调。",
+  "implementationFiles": [
+    "knowledge/recipes/book-button-hierarchy/implementation/Component.jsx",
+    "knowledge/recipes/book-button-hierarchy/implementation/styles.css",
+    "knowledge/recipes/book-button-hierarchy/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-importance.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换编辑与确认阶段",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/recipe--book-button-hierarchy/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/recipe--book-button-hierarchy/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/recipe--book-button-hierarchy/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/recipe--book-button-hierarchy/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/recipe--book-button-hierarchy/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/recipe--book-button-hierarchy/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/book-button-hierarchy/recommended",
+      "knowledgeId": "recipe/book-button-hierarchy",
+      "variant": "recommended",
+      "path": "knowledge/recipes/book-button-hierarchy/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/book-button-hierarchy/examples/recommended/Demo.jsx",
+      "description": "按当前任务分配填充、字重与次要信息的对比；风险动作保留明确名称。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/book-button-hierarchy/avoid",
+      "knowledgeId": "recipe/book-button-hierarchy",
+      "variant": "avoid",
+      "path": "knowledge/recipes/book-button-hierarchy/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/book-button-hierarchy/examples/avoid/Demo.jsx",
+      "description": "同时强化元数据、主次命令和图标，使不同任务阶段难以辨认。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/book-button-hierarchy/comparison",
+      "knowledgeId": "recipe/book-button-hierarchy",
+      "variant": "comparison",
+      "path": "knowledge/recipes/book-button-hierarchy/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/book-button-hierarchy/examples/comparison/Demo.jsx",
+      "description": "切换编辑与确认阶段"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

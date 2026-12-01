@@ -1,0 +1,137 @@
+{
+  "id": "principle/book-weight-contrast",
+  "name": "用面积和对比度平衡视觉重量",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "card",
+    "table"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-button-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 48,
+      "pdfPage": 54,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=54",
+      "evidenceReference": "weight-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 51,
+      "pdfPage": 57,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=57",
+      "evidenceReference": "visual/soft-heavy-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-weight-contrast/manifest.json",
+  "rulePath": "knowledge/principles/book-weight-contrast/rule.md",
+  "summary": "对重图标减对比，太浅的细边可适当增宽而非一律加深。",
+  "implementationFiles": [
+    "knowledge/principles/book-weight-contrast/implementation/Component.jsx",
+    "knowledge/principles/book-weight-contrast/implementation/styles.css",
+    "knowledge/principles/book-weight-contrast/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "比较图标与正文的重量",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "图标尺寸",
+        "type": "range",
+        "initial": "30",
+        "min": "16",
+        "max": "60",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-weight-contrast/recommended",
+      "knowledgeId": "principle/book-weight-contrast",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-weight-contrast/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-weight-contrast/examples/recommended/Demo.jsx",
+      "description": "面积较大的实心图标使用较轻色值，让标题保留阅读优先级。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-weight-contrast/avoid",
+      "knowledgeId": "principle/book-weight-contrast",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-weight-contrast/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-weight-contrast/examples/avoid/Demo.jsx",
+      "description": "实心图标与标题同样浓重，扩大图标后更抢眼。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-weight-contrast/comparison",
+      "knowledgeId": "principle/book-weight-contrast",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-weight-contrast/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-weight-contrast/examples/comparison/Demo.jsx",
+      "description": "比较图标与正文的重量"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

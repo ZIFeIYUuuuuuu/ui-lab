@@ -1,0 +1,180 @@
+{
+  "id": "recipe/contextual-dialog",
+  "name": "保留触发上下文的确认对话框",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "dialog"
+  ],
+  "relatedKnowledge": [
+    "principle/action-hierarchy",
+    "principle/functional-motion",
+    "principle/frequent-actions",
+    "interaction/dialog-click-origin",
+    "technique/dialog-primitive-focus"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "1. Use color and weight to create hierarchy instead of size",
+      "sectionId": "hierarchy",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "7. Not every button needs a background color",
+      "sectionId": "actions",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "价值一：服务功能",
+      "sectionId": "价值一：服务功能",
+      "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+      "verification": "article",
+      "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/you-dont-need-animations",
+      "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+      "author": "Emil Kowalski",
+      "section": "Frequency of use",
+      "sectionId": "frequency-of-use",
+      "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+      "verification": "article",
+      "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "点击来源放大",
+      "sectionId": "点击来源放大",
+      "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
+      "verification": "article",
+      "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Anatomy",
+      "sectionId": "anatomy",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+      "verification": "article",
+      "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/contextual-dialog/manifest.json",
+  "rulePath": "knowledge/recipes/contextual-dialog/rule.md",
+  "summary": "需要在当前页面对低频、具有明确入口的操作二次确认。",
+  "implementationFiles": [
+    "knowledge/recipes/contextual-dialog/implementation/Component.jsx",
+    "knowledge/recipes/contextual-dialog/implementation/styles.css",
+    "knowledge/recipes/contextual-dialog/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "从不同条目打开确认，再返回原条目",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/recipe--contextual-dialog/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/recipe--contextual-dialog/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/recipe--contextual-dialog/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/recipe--contextual-dialog/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/recipe--contextual-dialog/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/recipe--contextual-dialog/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/contextual-dialog/recommended",
+      "knowledgeId": "recipe/contextual-dialog",
+      "variant": "recommended",
+      "path": "knowledge/recipes/contextual-dialog/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/contextual-dialog/examples/recommended/Demo.jsx",
+      "description": "在触发处记录对象，用原生模态对话框显示其名称；确认只改变该对象。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/contextual-dialog/avoid",
+      "knowledgeId": "recipe/contextual-dialog",
+      "variant": "avoid",
+      "path": "knowledge/recipes/contextual-dialog/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/contextual-dialog/examples/avoid/Demo.jsx",
+      "description": "弹层只显示通用确认，确认动作始终使用首项，容易修改错误对象。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/contextual-dialog/comparison",
+      "knowledgeId": "recipe/contextual-dialog",
+      "variant": "comparison",
+      "path": "knowledge/recipes/contextual-dialog/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/contextual-dialog/examples/comparison/Demo.jsx",
+      "description": "从不同条目打开确认，再返回原条目"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

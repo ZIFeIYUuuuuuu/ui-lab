@@ -1,0 +1,134 @@
+{
+  "id": "principle/book-semantic-structure",
+  "name": "独立选择 HTML 语义与视觉样式",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "navigation"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 46,
+      "pdfPage": 52,
+      "sectionTitle": "将视觉层次结构与文件层次结构分开",
+      "locator": "local-book:refactoring-ui-book#page=52",
+      "evidenceReference": "semantic-structure",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 47,
+      "pdfPage": 53,
+      "sectionTitle": "将视觉层次结构与文件层次结构分开",
+      "locator": "local-book:refactoring-ui-book#page=53",
+      "evidenceReference": "visual/quiet-heading",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-semantic-structure/manifest.json",
+  "rulePath": "knowledge/principles/book-semantic-structure/rule.md",
+  "summary": "保留正确的标题和文档层级，按实际重要性设置标题样式。",
+  "implementationFiles": [
+    "knowledge/principles/book-semantic-structure/implementation/Component.jsx",
+    "knowledge/principles/book-semantic-structure/implementation/styles.css",
+    "knowledge/principles/book-semantic-structure/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "调整副标题视觉重量",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "标题字号",
+        "type": "range",
+        "initial": "18",
+        "min": "14",
+        "max": "28",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-semantic-structure/recommended",
+      "knowledgeId": "principle/book-semantic-structure",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-semantic-structure/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-semantic-structure/examples/recommended/Demo.jsx",
+      "description": "视觉字号可以按需要调整，真实章节始终保留标题语义。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-semantic-structure/avoid",
+      "knowledgeId": "principle/book-semantic-structure",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-semantic-structure/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-semantic-structure/examples/avoid/Demo.jsx",
+      "description": "只用加粗段落模拟标题，按标题浏览时该章节消失。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-semantic-structure/comparison",
+      "knowledgeId": "principle/book-semantic-structure",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-semantic-structure/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-semantic-structure/examples/comparison/Demo.jsx",
+      "description": "调整副标题视觉重量"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

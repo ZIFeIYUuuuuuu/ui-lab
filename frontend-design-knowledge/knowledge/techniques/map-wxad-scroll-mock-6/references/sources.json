@@ -1,0 +1,64 @@
+{
+  "originalRecord": {
+    "id": "technique/map-wxad-scroll-mock-6",
+    "name": "模拟惯性滚动要验证低帧率",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "只有产品结构确实要求模拟滚动时",
+      "implementation": "用真机检查中断、长列表、滚动边界和省电场景，再对比原生机制。",
+      "tradeOff": "自实现需要承担滚动、键盘、性能和辅助技术责任。",
+      "counterexample": "常规长文页拿自写 transform 全面替换原生滚动。"
+    },
+    "kind": "technique",
+    "description": "作者报告 transform 模拟在低电量降帧时会卡顿，手感也与原生滚动有差异。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "自实现需要承担滚动、键盘、性能和辅助技术责任。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/scroll-mock",
+        "articleUrl": "https://wxad.design/abc/scroll-mock",
+        "author": "Aragakey.",
+        "section": "模拟存在的问题",
+        "sectionId": "模拟存在的问题",
+        "locator": "https://wxad.design/abc/scroll-mock#%E6%A8%A1%E6%8B%9F%E5%AD%98%E5%9C%A8%E7%9A%84%E9%97%AE%E9%A2%98",
+        "verification": "article",
+        "sectionHash": "ab25f66f1d0a7a36c74fb1068d0c39299d51de53c753ee98fa2544da9d66436e",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "5af7b3be5fe6636399423358f418cef7e00909b0e6351cc968fd40ad3ced7ca7",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/scroll-mock",
+      "articleUrl": "https://wxad.design/abc/scroll-mock",
+      "author": "Aragakey.",
+      "section": "模拟存在的问题",
+      "sectionId": "模拟存在的问题",
+      "locator": "https://wxad.design/abc/scroll-mock#%E6%A8%A1%E6%8B%9F%E5%AD%98%E5%9C%A8%E7%9A%84%E9%97%AE%E9%A2%98",
+      "verification": "article",
+      "sectionHash": "ab25f66f1d0a7a36c74fb1068d0c39299d51de53c753ee98fa2544da9d66436e",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

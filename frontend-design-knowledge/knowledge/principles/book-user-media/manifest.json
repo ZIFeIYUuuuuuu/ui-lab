@@ -1,0 +1,163 @@
+{
+  "id": "principle/book-user-media",
+  "name": "用固定比例和裁切管理不确定图片",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "avatar",
+    "product-card",
+    "gallery"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-image-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 187,
+      "pdfPage": 203,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=203",
+      "evidenceReference": "user-media",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 188,
+      "pdfPage": 204,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=204",
+      "evidenceReference": "visual/media-cover",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 189,
+      "pdfPage": 205,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=205",
+      "evidenceReference": "visual/avatar-edge",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-user-media/manifest.json",
+  "rulePath": "knowledge/principles/book-user-media/rule.md",
+  "summary": "以稳定的媒体框容纳上传图，按比例裁切。与背景相融时可考虑细弱 inset 或半透明边界。",
+  "implementationFiles": [
+    "knowledge/principles/book-user-media/implementation/Component.jsx",
+    "knowledge/principles/book-user-media/implementation/styles.css",
+    "knowledge/principles/book-user-media/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-image-contrast.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变裁切位置，或选择本地图片",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "裁切焦点 28%",
+        "type": "range",
+        "initial": "28",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      {
+        "name": "替换图片",
+        "type": "file",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-user-media/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-user-media/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-user-media/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-user-media/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-user-media/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-user-media/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-user-media/recommended",
+      "knowledgeId": "principle/book-user-media",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-user-media/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-user-media/examples/recommended/Demo.jsx",
+      "description": "固定媒体框、独立的局部遮罩和可调焦点共同保护图像与标题。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-user-media/avoid",
+      "knowledgeId": "principle/book-user-media",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-user-media/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-user-media/examples/avoid/Demo.jsx",
+      "description": "图像随其原始比例撑开，标题直接叠在不可预测的明暗区域。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-user-media/comparison",
+      "knowledgeId": "principle/book-user-media",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-user-media/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-user-media/examples/comparison/Demo.jsx",
+      "description": "改变裁切位置，或选择本地图片"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

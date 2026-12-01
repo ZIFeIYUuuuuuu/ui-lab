@@ -1,0 +1,135 @@
+{
+  "id": "principle/book-asset-size",
+  "name": "按目标展示尺寸选图标和截图",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "image-card",
+    "empty-state",
+    "gallery"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 181,
+      "pdfPage": 197,
+      "sectionTitle": "万物皆有预定尺寸",
+      "locator": "local-book:refactoring-ui-book#page=197",
+      "evidenceReference": "asset-size",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 182,
+      "pdfPage": 198,
+      "sectionTitle": "万物皆有预定尺寸",
+      "locator": "local-book:refactoring-ui-book#page=198",
+      "evidenceReference": "visual/icons-at-size",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-asset-size/manifest.json",
+  "rulePath": "knowledge/principles/book-asset-size/rule.md",
+  "summary": "大图标用专门绘制版或给小图标配容器；细小截图在窄画布重截图或局部裁切。",
+  "implementationFiles": [
+    "knowledge/principles/book-asset-size/implementation/Component.jsx",
+    "knowledge/principles/book-asset-size/implementation/styles.css",
+    "knowledge/principles/book-asset-size/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "缩小图标展示尺寸",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "显示尺寸 16px",
+        "type": "range",
+        "initial": "16",
+        "min": "12",
+        "max": "80",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-asset-size/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-asset-size/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-asset-size/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-asset-size/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-asset-size/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-asset-size/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-asset-size/recommended",
+      "knowledgeId": "principle/book-asset-size",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-asset-size/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-asset-size/examples/recommended/Demo.jsx",
+      "description": "小尺寸只保留单一粗轮廓与镜柄；放大时增加镜框细节。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-asset-size/avoid",
+      "knowledgeId": "principle/book-asset-size",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-asset-size/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-asset-size/examples/avoid/Demo.jsx",
+      "description": "缩小时仍使用发丝线和完整细节，线条变得难以分辨。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-asset-size/comparison",
+      "knowledgeId": "principle/book-asset-size",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-asset-size/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-asset-size/examples/comparison/Demo.jsx",
+      "description": "缩小图标展示尺寸"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,66 @@
+{
+  "originalRecord": {
+    "id": "technique/map-emil-building-a-drawer-component-4",
+    "name": "拖拽高频更新走小范围渲染",
+    "componentTypes": [
+      "drawer"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "抽屉、面板和图库滑动等连续事件",
+      "implementation": "将每帧位置变动限制在实际运动层，拖动期间同时验证滚动、焦点和长列表。",
+      "tradeOff": "把状态移出渲染路径后要额外同步最终状态与取消操作。",
+      "counterexample": "每个 pointermove 重渲染完整抽屉树并读取全局布局。"
+    },
+    "kind": "technique",
+    "description": "作者在较长列表中观察拖拽卡顿，通过避免大量内容随手势更新减轻开销。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "把状态移出渲染路径后要额外同步最终状态与取消操作。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Drag gesture",
+        "sectionId": "drag-gesture",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+        "verification": "article",
+        "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "c8ed7a8b6f082cb2528188e7d0b742d80eb0c2468389725ac6d91918dc212ddd",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

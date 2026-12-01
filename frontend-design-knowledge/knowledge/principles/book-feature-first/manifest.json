@@ -1,0 +1,132 @@
+{
+  "id": "principle/book-feature-first",
+  "name": "从真实任务起步",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "form",
+    "navigation"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 7,
+      "pdfPage": 7,
+      "sectionTitle": "从功能开始，而不是从布局开始",
+      "locator": "local-book:refactoring-ui-book#page=7",
+      "evidenceReference": "feature-first",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 9,
+      "pdfPage": 9,
+      "sectionTitle": "从功能开始，而不是从布局开始",
+      "locator": "local-book:refactoring-ui-book#page=9",
+      "evidenceReference": "visual/task-form",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-feature-first/manifest.json",
+  "rulePath": "knowledge/principles/book-feature-first/rule.md",
+  "summary": "先画一个能够完成任务的功能，再决定整体外壳。",
+  "implementationFiles": [
+    "knowledge/principles/book-feature-first/implementation/Component.jsx",
+    "knowledge/principles/book-feature-first/implementation/styles.css",
+    "knowledge/principles/book-feature-first/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-feature-first.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "创建第一份本地校样，再搜索",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "校样名称",
+        "type": "text",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-feature-first/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-feature-first/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-feature-first/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-feature-first/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-feature-first/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-feature-first/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-feature-first/recommended",
+      "knowledgeId": "principle/book-feature-first",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-feature-first/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-feature-first/examples/recommended/Demo.jsx",
+      "description": "首次使用给出实际创建表单，真实输入生成列表；过滤为空时提供清除过滤。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-feature-first/avoid",
+      "knowledgeId": "principle/book-feature-first",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-feature-first/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-feature-first/examples/avoid/Demo.jsx",
+      "description": "首次无数据时仍只展示过滤器，缺少就地创建入口。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-feature-first/comparison",
+      "knowledgeId": "principle/book-feature-first",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-feature-first/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-feature-first/examples/comparison/Demo.jsx",
+      "description": "创建第一份本地校样，再搜索"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,131 @@
+{
+  "originalRecord": {
+    "id": "principle/book-light-direction",
+    "name": "以统一光向区分凸起与凹入",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "button",
+      "input",
+      "checkbox"
+    ],
+    "sourceComponentTypes": [
+      "button",
+      "input",
+      "checkbox"
+    ],
+    "description": "凸起可在上沿提亮，下方给投影；凹槽可在内顶压暗、底唇提亮。",
+    "rationale": "上下边缘分配光暗让控件与表面的位置更好理解。",
+    "applicableScenarios": [
+      "按钮、输入和上传槽"
+    ],
+    "unsuitableScenarios": [
+      "细线对比不得成为识别编辑区的唯一线索"
+    ],
+    "relatedComponents": [
+      "button",
+      "input",
+      "checkbox"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 150,
+        "pdfPage": 164,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=164",
+        "evidenceReference": "light-direction",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 155,
+        "pdfPage": 169,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=169",
+        "evidenceReference": "visual/raised-button",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 157,
+        "pdfPage": 171,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=171",
+        "evidenceReference": "visual/inset-well",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "a453c82b670b16ea5ff1abcc7047f5c09bd3f44ef2c54e5acc6df7a3c228a314",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 150,
+      "pdfPage": 164,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=164",
+      "evidenceReference": "light-direction",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 155,
+      "pdfPage": 169,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=169",
+      "evidenceReference": "visual/raised-button",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 157,
+      "pdfPage": 171,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=171",
+      "evidenceReference": "visual/inset-well",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

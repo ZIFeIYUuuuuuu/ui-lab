@@ -1,0 +1,134 @@
+{
+  "id": "principle/book-defer-detail",
+  "name": "用低保真先定结构",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 10,
+      "pdfPage": 11,
+      "sectionTitle": "细节在后",
+      "locator": "local-book:refactoring-ui-book#page=11",
+      "evidenceReference": "defer-detail",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 11,
+      "pdfPage": 13,
+      "sectionTitle": "细节在后",
+      "locator": "local-book:refactoring-ui-book#page=13",
+      "evidenceReference": "visual/grayscale-structure",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-defer-detail/manifest.json",
+  "rulePath": "knowledge/principles/book-defer-detail/rule.md",
+  "summary": "用粗稿和灰度区分结构与重量，把品牌细节留到构图成立之后。",
+  "implementationFiles": [
+    "knowledge/principles/book-defer-detail/implementation/Component.jsx",
+    "knowledge/principles/book-defer-detail/implementation/styles.css",
+    "knowledge/principles/book-defer-detail/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-defer-detail.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择设计尺度",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "视觉语言",
+        "type": "select-one",
+        "initial": "灰稿",
+        "options": [
+          "灰稿",
+          "出版",
+          "工作台"
+        ]
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-defer-detail/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-defer-detail/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-defer-detail/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-defer-detail/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-defer-detail/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-defer-detail/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-defer-detail/recommended",
+      "knowledgeId": "principle/book-defer-detail",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-defer-detail/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-defer-detail/examples/recommended/Demo.jsx",
+      "description": "切换时采用一组协调的字号、语气、留白和圆角；灰稿保留原有结构。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-defer-detail/avoid",
+      "knowledgeId": "principle/book-defer-detail",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-defer-detail/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-defer-detail/examples/avoid/Demo.jsx",
+      "description": "为每种元素分别指定不一致的尺度与品牌处理。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-defer-detail/comparison",
+      "knowledgeId": "principle/book-defer-detail",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-defer-detail/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-defer-detail/examples/comparison/Demo.jsx",
+      "description": "选择设计尺度"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

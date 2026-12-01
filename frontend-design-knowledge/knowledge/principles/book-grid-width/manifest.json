@@ -1,0 +1,143 @@
+{
+  "id": "principle/book-grid-width",
+  "name": "固定、限宽和流体按内容选用",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "sidebar",
+    "grid"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 72,
+      "pdfPage": 79,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=79",
+      "evidenceReference": "grid-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 78,
+      "pdfPage": 86,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=86",
+      "evidenceReference": "visual/card-max",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-grid-width/manifest.json",
+  "rulePath": "knowledge/principles/book-grid-width/rule.md",
+  "summary": "侧栏可在合理条件下固定宽度，由主区吸收剩余空间；登录卡按内容设上限，小屏再收缩。",
+  "implementationFiles": [
+    "knowledge/principles/book-grid-width/implementation/Component.jsx",
+    "knowledge/principles/book-grid-width/implementation/styles.css",
+    "knowledge/principles/book-grid-width/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-fit-content.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变容器宽度",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "容器 340px",
+        "type": "range",
+        "initial": "340",
+        "min": "180",
+        "max": "650",
+        "step": "1"
+      },
+      {
+        "name": "收件人",
+        "type": "text",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-grid-width/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-grid-width/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-grid-width/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-grid-width/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-grid-width/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-grid-width/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-grid-width/recommended",
+      "knowledgeId": "principle/book-grid-width",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-grid-width/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-grid-width/examples/recommended/Demo.jsx",
+      "description": "主区可收缩，表单按内容限宽，窄屏独立收紧内距。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-grid-width/avoid",
+      "knowledgeId": "principle/book-grid-width",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-grid-width/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-grid-width/examples/avoid/Demo.jsx",
+      "description": "采用固定卡宽和按比例放大的内距，小容器出现水平溢出。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-grid-width/comparison",
+      "knowledgeId": "principle/book-grid-width",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-grid-width/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-grid-width/examples/comparison/Demo.jsx",
+      "description": "改变容器宽度"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

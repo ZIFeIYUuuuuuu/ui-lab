@@ -1,0 +1,118 @@
+{
+  "id": "principle/map-wxad-figma-make-5",
+  "name": "把界面修改绑定到选中的对象",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/figma-make",
+      "articleUrl": "https://wxad.design/abc/figma-make",
+      "author": "Aragakey.",
+      "section": "快速选择元素修改",
+      "sectionId": "快速选择元素修改",
+      "locator": "https://wxad.design/abc/figma-make#%E5%BF%AB%E9%80%9F%E9%80%89%E6%8B%A9%E5%85%83%E7%B4%A0%E4%BF%AE%E6%94%B9",
+      "verification": "article",
+      "sectionHash": "9f6ed3757d900208e612f1188cc83fb0730d40d3c75accac1acd04fd8abba758",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-figma-make-5/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-figma-make-5/rule.md",
+  "summary": "案例展示先选择特定元素，再调整样式或把目标交给 AI 的做法。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-figma-make-5/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-figma-make-5/implementation/styles.css",
+    "knowledge/principles/map-wxad-figma-make-5/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选中一个对象后调整强调色",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "为 封面 选色",
+        "type": "select-one",
+        "initial": "#95a398",
+        "options": [
+          "中性",
+          "陶土",
+          "松绿"
+        ]
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-figma-make-5/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-figma-make-5/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-figma-make-5/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-figma-make-5/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-figma-make-5/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-figma-make-5/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-figma-make-5/recommended",
+      "knowledgeId": "principle/map-wxad-figma-make-5",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-figma-make-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-figma-make-5/examples/recommended/Demo.jsx",
+      "description": "以对象 ID 为样式键，修改只作用于选中对象。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-figma-make-5/avoid",
+      "knowledgeId": "principle/map-wxad-figma-make-5",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-figma-make-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-figma-make-5/examples/avoid/Demo.jsx",
+      "description": "共享全局颜色，修改一个对象时同类型对象全部变色。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-figma-make-5/comparison",
+      "knowledgeId": "principle/map-wxad-figma-make-5",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-figma-make-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-figma-make-5/examples/comparison/Demo.jsx",
+      "description": "选中一个对象后调整强调色"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

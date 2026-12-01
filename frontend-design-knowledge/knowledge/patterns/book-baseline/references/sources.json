@@ -1,0 +1,232 @@
+{
+  "originalRecord": {
+    "id": "pattern/book-baseline",
+    "name": "文字基线与可读宽度",
+    "kind": "pattern",
+    "patternDomain": "visual",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "typography",
+      "card",
+      "table"
+    ],
+    "description": "同一行多字号以文字基线为基准，连续正文保持适中宽度。",
+    "visualCharacteristics": [
+      "同一行多字号以文字基线为基准，连续正文保持适中宽度。"
+    ],
+    "interactionCharacteristics": [],
+    "applicableScenarios": [
+      "核对 typography、card、table 的视觉分组及表面关系。"
+    ],
+    "constraints": [
+      "混排、多行及不同文字系统要另行校准。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 102,
+        "pdfPage": 114,
+        "sectionTitle": "基线，非中心",
+        "locator": "local-book:refactoring-ui-book#page=114",
+        "evidenceReference": "baseline",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 103,
+        "pdfPage": 115,
+        "sectionTitle": "基线，非中心",
+        "locator": "local-book:refactoring-ui-book#page=115",
+        "evidenceReference": "visual/baseline-before",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 104,
+        "pdfPage": 116,
+        "sectionTitle": "基线，非中心",
+        "locator": "local-book:refactoring-ui-book#page=116",
+        "evidenceReference": "visual/baseline-after",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 99,
+        "pdfPage": 111,
+        "sectionTitle": "控制生产线长度",
+        "locator": "local-book:refactoring-ui-book#page=111",
+        "evidenceReference": "line-length",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 101,
+        "pdfPage": 113,
+        "sectionTitle": "控制生产线长度",
+        "locator": "local-book:refactoring-ui-book#page=113",
+        "evidenceReference": "visual/line-width",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 105,
+        "pdfPage": 117,
+        "sectionTitle": "线高成正比",
+        "locator": "local-book:refactoring-ui-book#page=117",
+        "evidenceReference": "line-height",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 106,
+        "pdfPage": 119,
+        "sectionTitle": "线高成正比",
+        "locator": "local-book:refactoring-ui-book#page=119",
+        "evidenceReference": "visual/leading-width",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "ca6734af8e6978e9fd21759bdc7b236c063f07f59e076ceb9ac3b4e741fb0e69",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 102,
+      "pdfPage": 114,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=114",
+      "evidenceReference": "baseline",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 103,
+      "pdfPage": 115,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=115",
+      "evidenceReference": "visual/baseline-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 104,
+      "pdfPage": 116,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=116",
+      "evidenceReference": "visual/baseline-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 99,
+      "pdfPage": 111,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=111",
+      "evidenceReference": "line-length",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 101,
+      "pdfPage": 113,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=113",
+      "evidenceReference": "visual/line-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 105,
+      "pdfPage": 117,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=117",
+      "evidenceReference": "line-height",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 106,
+      "pdfPage": 119,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=119",
+      "evidenceReference": "visual/leading-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

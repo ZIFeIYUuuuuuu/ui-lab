@@ -1,0 +1,64 @@
+{
+  "originalRecord": {
+    "id": "technique/map-wxad-circular-text-3",
+    "name": "随字体度量更新弧形排字",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "环形标题使用可变语言或可后加载字体时",
+      "implementation": "收集实际字宽并按弧长分布，合并 resize 通知，同步保留线性可读文本。",
+      "tradeOff": "逐字定位增加维护成本，缩放后还需检查间距和语义。",
+      "counterexample": "按英文等宽字符均分旋转角度，换用比例字或中文后相邻字重叠。"
+    },
+    "kind": "technique",
+    "description": "比例字形需要不同间距，正文示例让父元素统一监听布局尺寸变化。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "逐字定位增加维护成本，缩放后还需检查间距和语义。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/circular-text",
+        "articleUrl": "https://wxad.design/abc/circular-text",
+        "author": "Aragakey.",
+        "section": "最终实现",
+        "sectionId": "最终实现",
+        "locator": "https://wxad.design/abc/circular-text#%E6%9C%80%E7%BB%88%E5%AE%9E%E7%8E%B0",
+        "verification": "article",
+        "sectionHash": "5e4836240788c742a7b8cf28138a173f5d4d9ecca34337831569405a8586c548",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "477eaf81ed75c59032e93d9169813e0a43672854581d13e6c3477f1eed5119c8",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/circular-text",
+      "articleUrl": "https://wxad.design/abc/circular-text",
+      "author": "Aragakey.",
+      "section": "最终实现",
+      "sectionId": "最终实现",
+      "locator": "https://wxad.design/abc/circular-text#%E6%9C%80%E7%BB%88%E5%AE%9E%E7%8E%B0",
+      "verification": "article",
+      "sectionHash": "5e4836240788c742a7b8cf28138a173f5d4d9ecca34337831569405a8586c548",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+.fn-lab {
+  container-type: inline-size;
+  color: #202e29;
+  background: #f6f6ef;
+  padding: 14px;
+  min-width: 0;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.fn-lab * {
+  box-sizing: border-box;
+}
+.fn-lab .fn-controls,
+.fn-lab .fn-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.fn-lab .fn-controls {
+  margin: 0 0 12px;
+}
+.fn-lab button,
+.fn-lab select,
+.fn-lab input:not([type="range"]),
+.fn-lab textarea {
+  font: inherit;
+  border: 1px solid #a0aba4;
+  border-radius: 6px;
+  padding: 5px 9px;
+  color: inherit;
+  background: white;
+  max-width: 100%;
+}
+.fn-lab button {
+  cursor: pointer;
+}
+.fn-lab :focus-visible {
+  outline: 3px solid #257e91;
+  outline-offset: 2px;
+}
+.fn-lab .fn-paper {
+  background: white;
+  border: 1px solid #d5d9ca;
+  padding: 14px;
+  border-radius: 9px;
+  min-width: 0;
+}
+.fn-lab .fn-paper h3,
+.fn-lab .fn-paper p {
+  margin: 0 0 6px;
+}
+.fn-lab .fn-primary,
+.fn-lab button[aria-pressed="true"] {
+  background: #225747;
+  color: white;
+}
+.fn-lab output {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.fn-lab svg {
+  max-width: 100%;
+}
+.fn-lab img {
+  max-width: 100%;
+  display: block;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fn-lab *,
+  .fn-lab *::before,
+  .fn-lab *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+@keyframes fn-enter {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes fn-jump-right {
+  from {
+    left: 0;
+  }
+  to {
+    left: 72%;
+  }
+}
+@keyframes fn-jump-left {
+  from {
+    left: 72%;
+  }
+  to {
+    left: 0;
+  }
+}
+.fn-vote:active {
+  transform: scale(0.95);
+}
+.fn-level-flat::backdrop {
+  background: transparent;
+}
+.fn-level-modal::backdrop {
+  background: #11251c66;
+}

@@ -1,0 +1,123 @@
+{
+  "id": "principle/map-wxad-deng-4",
+  "name": "用真实产出判断界面工作匹配",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/deng",
+      "articleUrl": "https://wxad.design/abc/deng",
+      "author": "Aragakey.",
+      "section": "适合很难，适合足矣",
+      "sectionId": "适合很难，适合足矣",
+      "locator": "https://wxad.design/abc/deng#%E9%80%82%E5%90%88%E5%BE%88%E9%9A%BE%EF%BC%8C%E9%80%82%E5%90%88%E8%B6%B3%E7%9F%A3",
+      "verification": "article",
+      "sectionHash": "7e9219276e61981ada64d8d614d5f9dd830e436e6f6a868ee523007f5dd315f8",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-deng-4/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-deng-4/rule.md",
+  "summary": "作者以团队经验说明，通用能力和适合细做 UI 的工作方式是不同判断。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-deng-4/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-deng-4/implementation/styles.css",
+    "knowledge/principles/map-wxad-deng-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "交付一份可检验的界面改稿",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "作品标题",
+        "type": "text",
+        "initial": "工作室五月选集"
+      },
+      {
+        "name": "窄画布",
+        "type": "checkbox",
+        "initial": false
+      },
+      {
+        "name": "窄画布复验记录",
+        "type": "text",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-deng-4/recommended",
+      "knowledgeId": "principle/map-wxad-deng-4",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-deng-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/recommended/Demo.jsx",
+      "description": "修改真实标题并切换到窄画布，提交时同时保留产出与复验说明。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-deng-4/avoid",
+      "knowledgeId": "principle/map-wxad-deng-4",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-deng-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/avoid/Demo.jsx",
+      "description": "只记录自评，查看结论时没有可用来复核的界面产出。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-deng-4/comparison",
+      "knowledgeId": "principle/map-wxad-deng-4",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-deng-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/comparison/Demo.jsx",
+      "description": "交付一份可检验的界面改稿"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

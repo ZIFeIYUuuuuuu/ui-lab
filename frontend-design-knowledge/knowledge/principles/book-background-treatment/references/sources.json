@@ -1,0 +1,97 @@
+{
+  "originalRecord": {
+    "id": "principle/book-background-treatment",
+    "name": "以低干扰背景塑造区块",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "hero",
+      "card"
+    ],
+    "sourceComponentTypes": [],
+    "description": "背景色、渐变、图案或简单形状可丰富分区，保持内容的对比。",
+    "rationale": "较弱的装饰能保持布局识别又不抢夺前景。",
+    "applicableScenarios": [
+      "简单营销区块与内容分段"
+    ],
+    "unsuitableScenarios": [
+      "明暗不均或密集正文优先可读性"
+    ],
+    "relatedComponents": [
+      "hero",
+      "card"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 198,
+        "pdfPage": 214,
+        "sectionTitle": "装饰您的背景",
+        "locator": "local-book:refactoring-ui-book#page=214",
+        "evidenceReference": "background-treatment",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 199,
+        "pdfPage": 215,
+        "sectionTitle": "装饰您的背景",
+        "locator": "local-book:refactoring-ui-book#page=215",
+        "evidenceReference": "visual/quiet-background",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "65fab2d2af97c2f5a43c6aeb7801a2771ff04ef4b8ca578a7ccfc220e1c5008c",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 198,
+      "pdfPage": 214,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=214",
+      "evidenceReference": "background-treatment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 199,
+      "pdfPage": 215,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=215",
+      "evidenceReference": "visual/quiet-background",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

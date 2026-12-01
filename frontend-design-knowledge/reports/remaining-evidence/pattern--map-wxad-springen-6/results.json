@@ -1,0 +1,33 @@
+{
+  "id": "pattern/map-wxad-springen-6",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 连续经过同组按钮",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 连续经过同组按钮",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/patterns/map-wxad-springen-6/implementation/Component.jsx": "f3af1bb0192855857718823b72f6260cd1e2b6804572827fb82aa16b8aad6edc",
+    "knowledge/patterns/map-wxad-springen-6/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/patterns/map-wxad-springen-6/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/interactions/hover-fill/implementation/Component.jsx": "4b540c676685b128f5a019c163f1ac50c72f60da95b7953023e40b95c2d38dbe",
+    "knowledge/interactions/hover-fill/implementation/styles.css": "17b25f3666c9e66e462f5b4b136db900df2801837f00c788ea28d5cc63e51525",
+    "knowledge/interactions/hover-fill/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462",
+    "knowledge/interactions/hover-fill/examples/recommended/Demo.jsx": "934f92758a4cf1bb789c587b3a4f114410d7caa537844bbd6782975c497111ec",
+    "knowledge/interactions/hover-fill/examples/avoid/Demo.jsx": "a7df5cde38c8bf568e9770fd4abef680ca0036ea112183e96c3ea9045b016324",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}

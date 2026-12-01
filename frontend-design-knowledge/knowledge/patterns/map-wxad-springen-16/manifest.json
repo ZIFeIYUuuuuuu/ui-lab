@@ -1,0 +1,111 @@
+{
+  "id": "pattern/map-wxad-springen-16",
+  "name": "相邻工具共享提示层和短宽限",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "button",
+    "tooltip"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "工具提示 Tooltip",
+      "sectionId": "工具提示-tooltip",
+      "locator": "https://wxad.design/abc/springen#%E5%B7%A5%E5%85%B7%E6%8F%90%E7%A4%BA-tooltip",
+      "verification": "article",
+      "sectionHash": "716518a2d474559ae617b9300d6c614ed7e5b1bf7c845ce37df122e5ea96f819",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-springen-16/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-springen-16/rule.md",
+  "summary": "示例保留离开后的短窗口，移入相邻按钮时沿用浮层和位置反馈。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-springen-16/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-springen-16/implementation/styles.css",
+    "knowledge/patterns/map-wxad-springen-16/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-functional-motion-3.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换相邻工具",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-springen-16/recommended",
+      "knowledgeId": "pattern/map-wxad-springen-16",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-springen-16/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/recommended/Demo.jsx",
+      "description": "同组共用一个提示外壳，首次进入延迟，跨相邻目标保留短宽限，Escape 关闭。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-springen-16/avoid",
+      "knowledgeId": "pattern/map-wxad-springen-16",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-springen-16/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/avoid/Demo.jsx",
+      "description": "每次进入都重新等待，移开后立即卸载外壳。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-springen-16/comparison",
+      "knowledgeId": "pattern/map-wxad-springen-16",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-springen-16/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/comparison/Demo.jsx",
+      "description": "切换相邻工具"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

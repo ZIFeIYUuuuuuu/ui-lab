@@ -1,15 +1,7 @@
-Motion decision — 2026-12-01
+Signal acquisition, December 1, 2026
 
-User goal: choose a smoother loading treatment while preserving the established final 2077 palette, composition, controls, and four-second loop.
+A loop starts with a blank black frame. A new weighted propagation field starts near the centre and spreads faster along five irregular paths. Each visible piece samples the live scene, initially with a small offset. A muted red trace on the fastest paths resolves to the existing yellow and cyan palette. The dialog uses the same arrival field, with additional delays on its clipped strips. Its controls activate after acquisition.
 
-Change: replace the quantized five-burst reveal with a continuous radial signal-acquisition front. Pixel-space radius keeps the origin centered across aspect ratios. Low-amplitude coherent contour noise and 9x5px fragment noise preserve the digital character without large ring-shaped cuts. Quadratic ease-out drives a 1.8s acquisition after 120ms quiet; the complete scene holds until 3.78s, followed by a 220ms smooth fade into the next cycle.
+The opening holds for 0.28 seconds. Acquisition finishes at 2.85 seconds. The full scene holds until 7.15 seconds and loses signal over the following 0.63 seconds. Each new 7.8-second cycle generates a new field. The loop=0 view stays settled. The original scene supplies the final frame.
 
-Final-state contract: at loadProgress >= .9999, the shader selects the original palette-mapped finalColor directly. The loading edge contribution is entirely removed; while settled, visibility is exactly 1. No UI layout, fonts, assets, geometry or base glitch timing changes.
-
-Interaction: pause freezes the acquisition clock; replay restarts it. Existing close, keyboard and links remain. Reduced motion bypasses acquisition and decay, showing the final scene directly. No new dependencies or model/supplier calls.
-
-Rejected: quantized radial bursts (the user observed image-like hard cuts); vertical sweep (wrong origin); smooth global opacity-only fade (loses the center-out relationship).
-
-Source: existing local shader and scene implementation, user feedback, local knowledge/principles/functional-motion/rule.md for continuity/interruption principles. This aesthetic is an implementation choice, not an attributed author recommendation. Skill-referenced docs/ files are absent from this checkout and local skill installations; no source content was invented.
-
-Verification: production build passed. Parent real-browser inspection sampled continuous progress through 12–100%, observed the center-out front at 57%, confirmed pause holds at 57%, resumed successfully, and found no console errors. Separate CODE_ONLY review confirmed the exact settled-color branch and identified a pause discontinuity in the original tear effect; the effect now derives from the frozen elapsed clock. Independent temporal browser review was unavailable in the child session. This is an artistic background sequence, not a progress indicator for a remote task.
+Verified in the local browser via replay and a complete cycle. Observed a blank black frame, an incomplete purple dialog against a partly acquired background, then the complete message and interface. No console errors during verification. Production build passed.

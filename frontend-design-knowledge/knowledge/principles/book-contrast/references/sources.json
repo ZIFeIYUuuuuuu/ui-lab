@@ -1,0 +1,97 @@
+{
+  "originalRecord": {
+    "id": "principle/book-contrast",
+    "name": "保证实际前景背景对比",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "typography",
+      "color-system"
+    ],
+    "sourceComponentTypes": [],
+    "description": "彩色弱提示可尝试浅底深字，保留色彩又满足可读性。",
+    "rationale": "深色底上的浅字有时会把辅助控件提得过重。",
+    "applicableScenarios": [
+      "警报、标签和辅助信息"
+    ],
+    "unsuitableScenarios": [
+      "执行时按 WCAG 尺寸及字重定义，勿把译文约 18px 当精确分界"
+    ],
+    "relatedComponents": [
+      "typography",
+      "color-system"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 142,
+        "pdfPage": 156,
+        "sectionTitle": "无障碍并不一定意味着丑陋",
+        "locator": "local-book:refactoring-ui-book#page=156",
+        "evidenceReference": "contrast",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 142,
+        "pdfPage": 156,
+        "sectionTitle": "无障碍并不一定意味着丑陋",
+        "locator": "local-book:refactoring-ui-book#page=156",
+        "evidenceReference": "visual/contrast-rows",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "eaa4b6c2a18515d6a4eb35e5eca47f102c00071ed77a5ec2efac361e192e8a89",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

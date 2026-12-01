@@ -1,0 +1,127 @@
+{
+  "id": "pattern/map-wxad-functional-motion-4",
+  "name": "值重叠时合并范围提示",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "tooltip",
+    "slider"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "状态合并：Slider",
+      "sectionId": "状态合并：slider",
+      "locator": "https://wxad.design/abc/functional-motion#%E7%8A%B6%E6%80%81%E5%90%88%E5%B9%B6%EF%BC%9Aslider",
+      "verification": "article",
+      "sectionHash": "ac76bf7db71c0a737a7c74b88989241ff646ba703261c828854debe729013dc3",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-functional-motion-4/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-functional-motion-4/rule.md",
+  "summary": "当双滑块的两个提示挤到一起时，用一个提示呈现完整区间，空间足够再分开。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-functional-motion-4/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-functional-motion-4/implementation/styles.css",
+    "knowledge/patterns/map-wxad-functional-motion-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "移动范围端点",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "最低",
+        "type": "range",
+        "initial": "38",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      },
+      {
+        "name": "最高",
+        "type": "range",
+        "initial": "65",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-functional-motion-4/recommended",
+      "knowledgeId": "pattern/map-wxad-functional-motion-4",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/recommended/Demo.jsx",
+      "description": "根据两个文字框的实际宽度和输入轨道宽度判断碰撞，合并后两个输入仍可分别调节。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-functional-motion-4/avoid",
+      "knowledgeId": "pattern/map-wxad-functional-motion-4",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/avoid/Demo.jsx",
+      "description": "无论距离多近都分别绘制数值。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-functional-motion-4/comparison",
+      "knowledgeId": "pattern/map-wxad-functional-motion-4",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/comparison/Demo.jsx",
+      "description": "移动范围端点"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

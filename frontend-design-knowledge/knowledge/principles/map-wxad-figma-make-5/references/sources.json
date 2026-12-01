@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-figma-make-5",
+    "name": "把界面修改绑定到选中的对象",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "需要局部迭代的原型时",
+      "implementation": "同时传递目标节点和触发状态，保留与同类元素的构成一致性。",
+      "tradeOff": "局部编辑容易忽略同一变体在其他状态的共用样式。",
+      "counterexample": "按钮只在截图的默认态改色，focus 与禁用仍使用旧逻辑。"
+    },
+    "kind": "principle",
+    "description": "案例展示先选择特定元素，再调整样式或把目标交给 AI 的做法。",
+    "rationale": "同时传递目标节点和触发状态，保留与同类元素的构成一致性。",
+    "applicableScenarios": [
+      "需要局部迭代的原型时"
+    ],
+    "unsuitableScenarios": [
+      "按钮只在截图的默认态改色，focus 与禁用仍使用旧逻辑。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/figma-make",
+        "articleUrl": "https://wxad.design/abc/figma-make",
+        "author": "Aragakey.",
+        "section": "快速选择元素修改",
+        "sectionId": "快速选择元素修改",
+        "locator": "https://wxad.design/abc/figma-make#%E5%BF%AB%E9%80%9F%E9%80%89%E6%8B%A9%E5%85%83%E7%B4%A0%E4%BF%AE%E6%94%B9",
+        "verification": "article",
+        "sectionHash": "9f6ed3757d900208e612f1188cc83fb0730d40d3c75accac1acd04fd8abba758",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "fe866dffa30348dbfe6a9f80ce7f170a4fcdd0912bdf0f97b39f2b62b0b14d96",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/figma-make",
+      "articleUrl": "https://wxad.design/abc/figma-make",
+      "author": "Aragakey.",
+      "section": "快速选择元素修改",
+      "sectionId": "快速选择元素修改",
+      "locator": "https://wxad.design/abc/figma-make#%E5%BF%AB%E9%80%9F%E9%80%89%E6%8B%A9%E5%85%83%E7%B4%A0%E4%BF%AE%E6%94%B9",
+      "verification": "article",
+      "sectionHash": "9f6ed3757d900208e612f1188cc83fb0730d40d3c75accac1acd04fd8abba758",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

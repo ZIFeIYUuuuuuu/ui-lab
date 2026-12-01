@@ -1,0 +1,133 @@
+{
+  "id": "principle/book-letter-spacing",
+  "name": "只在有语境时调整字距",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 115,
+      "pdfPage": 128,
+      "sectionTitle": "有效使用字母间距",
+      "locator": "local-book:refactoring-ui-book#page=128",
+      "evidenceReference": "letter-spacing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 117,
+      "pdfPage": 130,
+      "sectionTitle": "有效使用字母间距",
+      "locator": "local-book:refactoring-ui-book#page=130",
+      "evidenceReference": "visual/uppercase-spacing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-letter-spacing/manifest.json",
+  "rulePath": "knowledge/principles/book-letter-spacing/rule.md",
+  "summary": "较宽正文型字体可谨慎用于紧凑大标题；拉丁全大写可给略多字距。",
+  "implementationFiles": [
+    "knowledge/principles/book-letter-spacing/implementation/Component.jsx",
+    "knowledge/principles/book-letter-spacing/implementation/styles.css",
+    "knowledge/principles/book-letter-spacing/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "分别比较全大写标签、标题和正文",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "标签字距",
+        "type": "range",
+        "initial": "0.09",
+        "min": "0",
+        "max": ".2",
+        "step": ".01"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-letter-spacing/recommended",
+      "knowledgeId": "principle/book-letter-spacing",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-letter-spacing/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-letter-spacing/examples/recommended/Demo.jsx",
+      "description": "英文全大写标签略加字距，正文维持自然间距，紧凑标题单独控制。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-letter-spacing/avoid",
+      "knowledgeId": "principle/book-letter-spacing",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-letter-spacing/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-letter-spacing/examples/avoid/Demo.jsx",
+      "description": "全页面统一加大字距，使多行正文持续扩张。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-letter-spacing/comparison",
+      "knowledgeId": "principle/book-letter-spacing",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-letter-spacing/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-letter-spacing/examples/comparison/Demo.jsx",
+      "description": "分别比较全大写标签、标题和正文"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

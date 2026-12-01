@@ -1,0 +1,176 @@
+{
+  "originalRecord": {
+    "id": "pattern/book-empty",
+    "name": "任务导向的空状态",
+    "kind": "pattern",
+    "patternDomain": "visual",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "empty-state",
+      "table",
+      "card"
+    ],
+    "description": "解释当前缺少什么，提供明确下一步和有意义的标记。",
+    "visualCharacteristics": [
+      "解释当前缺少什么，提供明确下一步和有意义的标记。"
+    ],
+    "interactionCharacteristics": [],
+    "applicableScenarios": [
+      "核对 empty-state、table、card 的视觉分组及表面关系。"
+    ],
+    "constraints": [
+      "禁用、权限、错误和等待态应各自解释。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 203,
+        "pdfPage": 219,
+        "sectionTitle": "不要忽视空白状态",
+        "locator": "local-book:refactoring-ui-book#page=219",
+        "evidenceReference": "empty-state",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 204,
+        "pdfPage": 220,
+        "sectionTitle": "不要忽视空白状态",
+        "locator": "local-book:refactoring-ui-book#page=220",
+        "evidenceReference": "visual/first-use",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 205,
+        "pdfPage": 221,
+        "sectionTitle": "不要忽视空白状态",
+        "locator": "local-book:refactoring-ui-book#page=221",
+        "evidenceReference": "visual/empty-filters",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 192,
+        "pdfPage": 208,
+        "sectionTitle": "为默认设置充电",
+        "locator": "local-book:refactoring-ui-book#page=208",
+        "evidenceReference": "enrich-defaults",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 192,
+        "pdfPage": 208,
+        "sectionTitle": "为默认设置充电",
+        "locator": "local-book:refactoring-ui-book#page=208",
+        "evidenceReference": "visual/icon-default",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "d1c0f9d7358f28730462b7fb10cf1e8fea46a80c1c2f7238b3f3830d2dfa25f5",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 203,
+      "pdfPage": 219,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=219",
+      "evidenceReference": "empty-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 204,
+      "pdfPage": 220,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=220",
+      "evidenceReference": "visual/first-use",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 205,
+      "pdfPage": 221,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=221",
+      "evidenceReference": "visual/empty-filters",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "enrich-defaults",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "visual/icon-default",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

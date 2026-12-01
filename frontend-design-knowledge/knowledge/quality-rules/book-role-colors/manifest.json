@@ -1,0 +1,193 @@
+{
+  "id": "quality-rule/book-role-colors",
+  "name": "配色色阶与状态提示",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "color-system",
+    "form",
+    "navigation"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale",
+    "recipe/book-navigation-emphasis",
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 146,
+      "pdfPage": 160,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=160",
+      "evidenceReference": "redundant-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 147,
+      "pdfPage": 161,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=161",
+      "evidenceReference": "visual/non-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-role-colors/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-role-colors/rule.md",
+  "summary": "检查背景、前景、边界和状态的色板角色；去除色相后仍能辨认错误和当前项。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-role-colors/implementation/Component.jsx",
+    "knowledge/quality-rules/book-role-colors/implementation/styles.css",
+    "knowledge/quality-rules/book-role-colors/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-redundant-state.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换当前项，移除颜色后再辨认",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "灰度查看",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/quality-rule--book-role-colors/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/quality-rule--book-role-colors/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/quality-rule--book-role-colors/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/quality-rule--book-role-colors/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/quality-rule--book-role-colors/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/quality-rule--book-role-colors/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-role-colors/recommended",
+      "knowledgeId": "quality-rule/book-role-colors",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-role-colors/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-role-colors/examples/recommended/Demo.jsx",
+      "description": "当前项由字重、边线、aria-current 共同标记；状态同时显示文字。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-role-colors/avoid",
+      "knowledgeId": "quality-rule/book-role-colors",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-role-colors/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-role-colors/examples/avoid/Demo.jsx",
+      "description": "仅用色相区分当前项，灰度时难以判断。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-role-colors/comparison",
+      "knowledgeId": "quality-rule/book-role-colors",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-role-colors/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-role-colors/examples/comparison/Demo.jsx",
+      "description": "切换当前项，移除颜色后再辨认"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

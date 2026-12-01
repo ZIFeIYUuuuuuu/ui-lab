@@ -1,0 +1,137 @@
+{
+  "id": "principle/book-type-scale",
+  "name": "为文字角色手选字号尺度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "design-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 88,
+      "pdfPage": 97,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=97",
+      "evidenceReference": "type-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 93,
+      "pdfPage": 102,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=102",
+      "evidenceReference": "visual/type-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-type-scale/manifest.json",
+  "rulePath": "knowledge/principles/book-type-scale/rule.md",
+  "summary": "为 UI 考虑手选值，避免用嵌套 em 意外产生超出尺度的字号。",
+  "implementationFiles": [
+    "knowledge/principles/book-type-scale/implementation/Component.jsx",
+    "knowledge/principles/book-type-scale/implementation/styles.css",
+    "knowledge/principles/book-type-scale/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-type-scale.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变阅读宽度与字号",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "阅读字号 16px",
+        "type": "range",
+        "initial": "16",
+        "min": "13",
+        "max": "26",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-type-scale/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-type-scale/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-type-scale/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-type-scale/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-type-scale/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-type-scale/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-type-scale/recommended",
+      "knowledgeId": "principle/book-type-scale",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-type-scale/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-type-scale/examples/recommended/Demo.jsx",
+      "description": "将标题、辅助文字按基线对齐，让连续正文独立限宽；正文链接保留下划线。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-type-scale/avoid",
+      "knowledgeId": "principle/book-type-scale",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-type-scale/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-type-scale/examples/avoid/Demo.jsx",
+      "description": "混用上下居中、密集行高、过宽行长和平均字距。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-type-scale/comparison",
+      "knowledgeId": "principle/book-type-scale",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-type-scale/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-type-scale/examples/comparison/Demo.jsx",
+      "description": "改变阅读宽度与字号"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

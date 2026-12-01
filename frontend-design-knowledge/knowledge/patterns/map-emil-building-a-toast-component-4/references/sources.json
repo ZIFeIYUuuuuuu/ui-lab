@@ -1,0 +1,71 @@
+{
+  "originalRecord": {
+    "id": "pattern/map-emil-building-a-toast-component-4",
+    "name": "通知堆用索引表达前后层级",
+    "componentTypes": [
+      "toast"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "interaction-patterns",
+      "applicability": "多条暂态通知需要保留历史且避免遮住正文",
+      "implementation": "分离折叠堆、展开队列和实时公告，按实际高度计算展开位置。",
+      "tradeOff": "动画堆提高密度，但持久错误与主要操作仍需可访问入口。",
+      "counterexample": "把必须处理的长表单错误全部堆到瞬时通知后排。"
+    },
+    "kind": "pattern",
+    "description": "作者按堆叠顺序计算间距与缩放，较前通知决定堆叠的视觉基准。",
+    "visualCharacteristics": [],
+    "interactionCharacteristics": [
+      "作者按堆叠顺序计算间距与缩放，较前通知决定堆叠的视觉基准。"
+    ],
+    "applicableScenarios": [
+      "多条暂态通知需要保留历史且避免遮住正文"
+    ],
+    "constraints": [
+      "动画堆提高密度，但持久错误与主要操作仍需可访问入口。"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "constraints": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-toast-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+        "author": "Emil Kowalski",
+        "section": "Stacking toasts",
+        "sectionId": "stacking-toasts",
+        "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
+        "verification": "article",
+        "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "8dd50f352aba78da7d95acede50f3a13b74fc63ca7c1b5f781fe332a1f33dd66",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Stacking toasts",
+      "sectionId": "stacking-toasts",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
+      "verification": "article",
+      "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "principle/book-rethink-components",
+  "name": "按任务重新组织已有组件的外观",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "dropdown",
+    "table",
+    "radio",
+    "card"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 210,
+      "pdfPage": 226,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=226",
+      "evidenceReference": "rethink-components",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 212,
+      "pdfPage": 228,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=228",
+      "evidenceReference": "visual/table-columns",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-rethink-components/manifest.json",
+  "rulePath": "knowledge/principles/book-rethink-components/rule.md",
+  "summary": "下拉可容纳丰富内容；无需排序的相关表格字段可合并，重要单选项可用可选卡。",
+  "implementationFiles": [
+    "knowledge/principles/book-rethink-components/implementation/Component.jsx",
+    "knowledge/principles/book-rethink-components/implementation/styles.css",
+    "knowledge/principles/book-rethink-components/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择装订工艺",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "骑马钉 · 适合薄册",
+        "type": "radio",
+        "initial": true
+      },
+      {
+        "name": "线装 · 可平摊阅读",
+        "type": "radio",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-rethink-components/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-rethink-components/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-rethink-components/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-rethink-components/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-rethink-components/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-rethink-components/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-rethink-components/recommended",
+      "knowledgeId": "principle/book-rethink-components",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-rethink-components/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-rethink-components/examples/recommended/Demo.jsx",
+      "description": "让完整说明成为原生单选标签的点击区域。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-rethink-components/avoid",
+      "knowledgeId": "principle/book-rethink-components",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-rethink-components/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-rethink-components/examples/avoid/Demo.jsx",
+      "description": "只把单选框与名称关联，说明独立堆放，选择时需来回对应。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-rethink-components/comparison",
+      "knowledgeId": "principle/book-rethink-components",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-rethink-components/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-rethink-components/examples/comparison/Demo.jsx",
+      "description": "选择装订工艺"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

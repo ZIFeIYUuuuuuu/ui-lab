@@ -1,0 +1,101 @@
+{
+  "originalRecord": {
+    "id": "principle/book-fit-content",
+    "name": "按内容限制有效宽度",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "form",
+      "card",
+      "dashboard"
+    ],
+    "sourceComponentTypes": [
+      "form"
+    ],
+    "description": "内容可以独立限宽；宽屏可把说明拆到旁栏，而保持表单宽度。",
+    "rationale": "容器扩宽会改变阅读和操作路径。",
+    "applicableScenarios": [
+      "窄表单和长文栏位"
+    ],
+    "unsuitableScenarios": [
+      "时间轴和横向对照需要更多宽度"
+    ],
+    "relatedComponents": [
+      "form",
+      "card",
+      "dashboard"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 65,
+        "pdfPage": 72,
+        "sectionTitle": "不必填满整个屏幕",
+        "locator": "local-book:refactoring-ui-book#page=72",
+        "evidenceReference": "fit-content",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 70,
+        "pdfPage": 77,
+        "sectionTitle": "不必填满整个屏幕",
+        "locator": "local-book:refactoring-ui-book#page=77",
+        "evidenceReference": "visual/form-column",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "53eec356a390d572c8db88036e4763fae359e0c08860355d2880721686e4cb2d",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 65,
+      "pdfPage": 72,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=72",
+      "evidenceReference": "fit-content",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 70,
+      "pdfPage": 77,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=77",
+      "evidenceReference": "visual/form-column",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

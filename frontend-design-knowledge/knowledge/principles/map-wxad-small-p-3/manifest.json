@@ -1,0 +1,116 @@
+{
+  "id": "principle/map-wxad-small-p-3",
+  "name": "用画面指向建立对话所指",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "dialog"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/small-p",
+      "articleUrl": "https://wxad.design/abc/small-p",
+      "author": "Aragakey.",
+      "section": "给 AI 一个指针：小 p 是一位组员",
+      "sectionId": "给-ai-一个指针：小-p-是一位组员",
+      "locator": "https://wxad.design/abc/small-p#%E7%BB%99-ai-%E4%B8%80%E4%B8%AA%E6%8C%87%E9%92%88%EF%BC%9A%E5%B0%8F-p-%E6%98%AF%E4%B8%80%E4%BD%8D%E7%BB%84%E5%91%98",
+      "verification": "article",
+      "sectionHash": "3a5af80734a9677befd8d3325100a21a1bb4ad1a15e9d82f02bd64f4906158a4",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-small-p-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-small-p-3/rule.md",
+  "summary": "案例用 AI 指针将对话和页面上的项目位置关联，模拟面对面讨论时指向对象。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-small-p-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-small-p-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-small-p-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-facing-agents-and-designers-6.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择对象，再改变排列",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "对象批注",
+        "type": "text",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-small-p-3/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-small-p-3/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-small-p-3/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-small-p-3/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-small-p-3/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-small-p-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-small-p-3/recommended",
+      "knowledgeId": "principle/map-wxad-small-p-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-small-p-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-small-p-3/examples/recommended/Demo.jsx",
+      "description": "按稳定对象 ID 保存选中项，重排后批注和修改仍跟随原对象。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-small-p-3/avoid",
+      "knowledgeId": "principle/map-wxad-small-p-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-small-p-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-small-p-3/examples/avoid/Demo.jsx",
+      "description": "把数组位置当引用，重排后同一个下标命中另一对象。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-small-p-3/comparison",
+      "knowledgeId": "principle/map-wxad-small-p-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-small-p-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-small-p-3/examples/comparison/Demo.jsx",
+      "description": "选择对象，再改变排列"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "principle/map-wxad-wxad12-3",
+  "name": "放大后仍是同一个可操作对象",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/wxad12",
+      "articleUrl": "https://wxad.design/abc/wxad12",
+      "author": "Aragakey.",
+      "section": "时钟转盘",
+      "sectionId": "时钟转盘",
+      "locator": "https://wxad.design/abc/wxad12#%E6%97%B6%E9%92%9F%E8%BD%AC%E7%9B%98",
+      "verification": "article",
+      "sectionHash": "da50d5a4be97531b132058fd176312dd0af0743dd8668dd755d27f9946470c33",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-wxad12-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-wxad12-3/rule.md",
+  "summary": "活动用可追踪秒针连接时钟与放大后的照片转盘，强调用户仍在操纵原对象。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-wxad12-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-wxad12-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-wxad12-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-wxad-21.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "放大或缩回同一张肖像",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad12-3/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad12-3/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad12-3/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad12-3/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad12-3/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad12-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-wxad12-3/recommended",
+      "knowledgeId": "principle/map-wxad-wxad12-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-wxad12-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-wxad12-3/examples/recommended/Demo.jsx",
+      "description": "保留同一按钮和图像节点，从当前位置调整宽度、裁切并允许反向输入。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-wxad12-3/avoid",
+      "knowledgeId": "principle/map-wxad-wxad12-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-wxad12-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-wxad12-3/examples/avoid/Demo.jsx",
+      "description": "重新挂载图像并切换裁切中心，难以追踪同一对象。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-wxad12-3/comparison",
+      "knowledgeId": "principle/map-wxad-wxad12-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-wxad12-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-wxad12-3/examples/comparison/Demo.jsx",
+      "description": "放大或缩回同一张肖像"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

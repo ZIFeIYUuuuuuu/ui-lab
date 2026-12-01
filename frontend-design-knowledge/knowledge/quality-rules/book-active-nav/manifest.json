@@ -1,0 +1,190 @@
+{
+  "id": "quality-rule/book-active-nav",
+  "name": "导航当前态",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "navigation",
+    "tabs"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 195,
+      "pdfPage": 211,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=211",
+      "evidenceReference": "accent-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 196,
+      "pdfPage": 212,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=212",
+      "evidenceReference": "visual/nav-accent",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "link-emphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "visual/link-context",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 146,
+      "pdfPage": 160,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=160",
+      "evidenceReference": "redundant-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 147,
+      "pdfPage": 161,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=161",
+      "evidenceReference": "visual/non-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-active-nav/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-active-nav/rule.md",
+  "summary": "去掉颜色后仍可识别当前项和焦点，审查 aria-current 或适当选择语义。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-active-nav/implementation/Component.jsx",
+    "knowledge/quality-rules/book-active-nav/implementation/styles.css",
+    "knowledge/quality-rules/book-active-nav/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-redundant-state.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换当前项，移除颜色后再辨认",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "灰度查看",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/quality-rule--book-active-nav/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/quality-rule--book-active-nav/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/quality-rule--book-active-nav/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/quality-rule--book-active-nav/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/quality-rule--book-active-nav/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/quality-rule--book-active-nav/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-active-nav/recommended",
+      "knowledgeId": "quality-rule/book-active-nav",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-active-nav/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-active-nav/examples/recommended/Demo.jsx",
+      "description": "当前项由字重、边线、aria-current 共同标记；状态同时显示文字。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-active-nav/avoid",
+      "knowledgeId": "quality-rule/book-active-nav",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-active-nav/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-active-nav/examples/avoid/Demo.jsx",
+      "description": "仅用色相区分当前项，灰度时难以判断。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-active-nav/comparison",
+      "knowledgeId": "quality-rule/book-active-nav",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-active-nav/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-active-nav/examples/comparison/Demo.jsx",
+      "description": "切换当前项，移除颜色后再辨认"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "technique/map-emil-building-a-drawer-component-4",
+  "name": "拖拽高频更新走小范围渲染",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "drawer"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-emil-building-a-drawer-component-4/manifest.json",
+  "rulePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/rule.md",
+  "summary": "作者在较长列表中观察拖拽卡顿，通过避免大量内容随手势更新减轻开销。",
+  "implementationFiles": [
+    "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/Component.jsx",
+    "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/styles.css",
+    "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/usage-example.jsx",
+    "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx",
+    "knowledge/techniques/direct-drawer-transform/implementation/styles.css",
+    "knowledge/techniques/direct-drawer-transform/implementation/usage-example.jsx",
+    "knowledge/techniques/direct-drawer-transform/examples/recommended/Demo.jsx",
+    "knowledge/techniques/direct-drawer-transform/examples/avoid/Demo.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "打开面板并拖动把手",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "后代条数",
+        "type": "range",
+        "initial": "400",
+        "min": "100",
+        "max": "800",
+        "step": "100"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-emil-building-a-drawer-component-4/recommended",
+      "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/recommended/Demo.jsx",
+      "description": "在实际移动面板上写 transform。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-emil-building-a-drawer-component-4/avoid",
+      "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/avoid/Demo.jsx",
+      "description": "在包含大量子项的祖先上更新可继承变量。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-emil-building-a-drawer-component-4/comparison",
+      "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/comparison/Demo.jsx",
+      "description": "打开面板并拖动把手"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "@radix-ui/react-dialog": "1.1.15"
+  },
+  "lastVerifiedAt": "2026-12-01",
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ]
+}

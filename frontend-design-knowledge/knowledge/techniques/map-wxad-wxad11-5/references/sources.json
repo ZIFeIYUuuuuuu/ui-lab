@@ -1,0 +1,64 @@
+{
+  "originalRecord": {
+    "id": "technique/map-wxad-wxad11-5",
+    "name": "同一索引共享运动面",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "文本列共享索引且使用等宽字符时",
+      "implementation": "先固定量纲和读序，仅将视觉层按列组合；测量每帧开销。",
+      "tradeOff": "比例字、换行或双向文本条件下不宜直接沿用轨道假设。",
+      "counterexample": "对动态混排富文本逐字符强制使用同一角宽。"
+    },
+    "kind": "technique",
+    "description": "案例按相同字符索引组织同心轨道，减少需要单独运动的元素数量。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "比例字、换行或双向文本条件下不宜直接沿用轨道假设。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/wxad11",
+        "articleUrl": "https://wxad.design/abc/wxad11",
+        "author": "Aragakey.",
+        "section": "多个转盘",
+        "sectionId": "多个转盘",
+        "locator": "https://wxad.design/abc/wxad11#%E5%A4%9A%E4%B8%AA%E8%BD%AC%E7%9B%98",
+        "verification": "article",
+        "sectionHash": "9b1672fabe5b8c1fefd06e63f0e50171e6ea9835979d4d93e51426faab3aab29",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "44af593fe032b4d555760a2335bb4e5fa7aad682770b176c427aa44c89504dcb",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/wxad11",
+      "articleUrl": "https://wxad.design/abc/wxad11",
+      "author": "Aragakey.",
+      "section": "多个转盘",
+      "sectionId": "多个转盘",
+      "locator": "https://wxad.design/abc/wxad11#%E5%A4%9A%E4%B8%AA%E8%BD%AC%E7%9B%98",
+      "verification": "article",
+      "sectionHash": "9b1672fabe5b8c1fefd06e63f0e50171e6ea9835979d4d93e51426faab3aab29",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

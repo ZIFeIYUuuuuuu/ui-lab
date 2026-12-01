@@ -1,0 +1,176 @@
+{
+  "id": "pattern/book-spacing-groups",
+  "name": "间距分组",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "card",
+    "form",
+    "input",
+    "table"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-input-inset",
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 83,
+      "pdfPage": 92,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=92",
+      "evidenceReference": "spacing-group",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 84,
+      "pdfPage": 93,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=93",
+      "evidenceReference": "visual/form-gaps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-spacing-groups/manifest.json",
+  "rulePath": "knowledge/patterns/book-spacing-groups/rule.md",
+  "summary": "相邻信息的组内间距应明显小于分组外间距。",
+  "implementationFiles": [
+    "knowledge/patterns/book-spacing-groups/implementation/Component.jsx",
+    "knowledge/patterns/book-spacing-groups/implementation/styles.css",
+    "knowledge/patterns/book-spacing-groups/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-start-spacious.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "调整密度并填写字段",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "紧凑排列",
+        "type": "checkbox",
+        "initial": false
+      },
+      {
+        "name": "印件名称",
+        "type": "text",
+        "initial": ""
+      },
+      {
+        "name": "纸张规格",
+        "type": "text",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--book-spacing-groups/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-spacing-groups/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-spacing-groups/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--book-spacing-groups/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--book-spacing-groups/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--book-spacing-groups/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-spacing-groups/recommended",
+      "knowledgeId": "pattern/book-spacing-groups",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-spacing-groups/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-spacing-groups/examples/recommended/Demo.jsx",
+      "description": "标签、输入和错误属于同一组，组间距大于组内距，切换密度仍保留比例。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-spacing-groups/avoid",
+      "knowledgeId": "pattern/book-spacing-groups",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-spacing-groups/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-spacing-groups/examples/avoid/Demo.jsx",
+      "description": "相邻字段与字段自己的说明距离相同，错误信息出现时分组更模糊。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-spacing-groups/comparison",
+      "knowledgeId": "pattern/book-spacing-groups",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-spacing-groups/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-spacing-groups/examples/comparison/Demo.jsx",
+      "description": "调整密度并填写字段"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

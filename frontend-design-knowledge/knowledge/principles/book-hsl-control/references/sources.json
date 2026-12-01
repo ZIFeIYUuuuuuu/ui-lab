@@ -1,0 +1,97 @@
+{
+  "originalRecord": {
+    "id": "principle/book-hsl-control",
+    "name": "选择能解释色相、饱和度和明度的表示",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "color-system",
+      "design-system"
+    ],
+    "sourceComponentTypes": [],
+    "description": "HSL 适合表达变体调节，但相等 L 未必等感知亮度。",
+    "rationale": "按维度调整比比较无关联的 Hex 数字更容易讨论。",
+    "applicableScenarios": [
+      "色彩系统编辑和渐变调节"
+    ],
+    "unsuitableScenarios": [
+      "别把历史浏览器描述用作现在的色彩能力清单"
+    ],
+    "relatedComponents": [
+      "color-system",
+      "design-system"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 119,
+        "pdfPage": 132,
+        "sectionTitle": "摒弃十六进制，采用 HSL",
+        "locator": "local-book:refactoring-ui-book#page=132",
+        "evidenceReference": "hsl-control",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 120,
+        "pdfPage": 133,
+        "sectionTitle": "摒弃十六进制，采用 HSL",
+        "locator": "local-book:refactoring-ui-book#page=133",
+        "evidenceReference": "visual/hsl-dimensions",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "bb253c8ba4aebe39a63b652252a35a5278bfa976d15eefeb71d4f3488d8e9a28",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 119,
+      "pdfPage": 132,
+      "sectionTitle": "摒弃十六进制，采用 HSL",
+      "locator": "local-book:refactoring-ui-book#page=132",
+      "evidenceReference": "hsl-control",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 120,
+      "pdfPage": 133,
+      "sectionTitle": "摒弃十六进制，采用 HSL",
+      "locator": "local-book:refactoring-ui-book#page=133",
+      "evidenceReference": "visual/hsl-dimensions",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

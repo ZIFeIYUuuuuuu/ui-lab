@@ -1,0 +1,124 @@
+{
+  "id": "technique/map-emil-the-magic-of-clip-path-4",
+  "name": "比较图保持像素空间一致",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "slider"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/the-magic-of-clip-path",
+      "articleUrl": "https://emilkowal.ski/ui/the-magic-of-clip-path",
+      "author": "Emil Kowalski",
+      "section": "Comparison Sliders",
+      "sectionId": "comparison-sliders",
+      "locator": "https://emilkowal.ski/ui/the-magic-of-clip-path#comparison-sliders",
+      "verification": "article",
+      "sectionHash": "e546f3321231951da14610c71fc098b83d370e0ac8b893f648a85edd04e62d9a",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/manifest.json",
+  "rulePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/rule.md",
+  "summary": "作者使用裁切改变比较图的可见比例，避免上下图各自缩放或重新排版。",
+  "implementationFiles": [
+    "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/Component.jsx",
+    "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/styles.css",
+    "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "移动图像对比线",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "揭示比例 50%",
+        "type": "range",
+        "initial": "50",
+        "min": "0",
+        "max": "100",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-emil-the-magic-of-clip-path-4/recommended",
+      "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/recommended/Demo.jsx",
+      "description": "两层图像始终使用相同坐标，裁切宽度仅决定可见部分。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-emil-the-magic-of-clip-path-4/avoid",
+      "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/avoid/Demo.jsx",
+      "description": "上层图像随遮罩缩放，轮廓在分界线处无法对齐。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-emil-the-magic-of-clip-path-4/comparison",
+      "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/comparison/Demo.jsx",
+      "description": "移动图像对比线"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

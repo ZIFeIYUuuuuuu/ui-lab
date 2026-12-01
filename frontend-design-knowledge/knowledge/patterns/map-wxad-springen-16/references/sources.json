@@ -1,0 +1,72 @@
+{
+  "originalRecord": {
+    "id": "pattern/map-wxad-springen-16",
+    "name": "相邻工具共享提示层和短宽限",
+    "componentTypes": [
+      "button",
+      "tooltip"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "interaction-patterns",
+      "applicability": "紧邻且语义一致的工具提示组",
+      "implementation": "首次进入允许意图延迟，组内切换更新锚点和可访问描述，退出或 Escape 清理。",
+      "tradeOff": "已有内容如果切换太慢，可能让描述与触发器错配。",
+      "counterexample": "在屏幕两端不相关的工具之间强制共享一个飞行提示。"
+    },
+    "kind": "pattern",
+    "description": "示例保留离开后的短窗口，移入相邻按钮时沿用浮层和位置反馈。",
+    "visualCharacteristics": [],
+    "interactionCharacteristics": [
+      "示例保留离开后的短窗口，移入相邻按钮时沿用浮层和位置反馈。"
+    ],
+    "applicableScenarios": [
+      "紧邻且语义一致的工具提示组"
+    ],
+    "constraints": [
+      "已有内容如果切换太慢，可能让描述与触发器错配。"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "constraints": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "工具提示 Tooltip",
+        "sectionId": "工具提示-tooltip",
+        "locator": "https://wxad.design/abc/springen#%E5%B7%A5%E5%85%B7%E6%8F%90%E7%A4%BA-tooltip",
+        "verification": "article",
+        "sectionHash": "716518a2d474559ae617b9300d6c614ed7e5b1bf7c845ce37df122e5ea96f819",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "a37d1e56b8cd6b50cc517449cd816e35a04bbe56c5ca0a82b0b279bb680c20f5",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "工具提示 Tooltip",
+      "sectionId": "工具提示-tooltip",
+      "locator": "https://wxad.design/abc/springen#%E5%B7%A5%E5%85%B7%E6%8F%90%E7%A4%BA-tooltip",
+      "verification": "article",
+      "sectionHash": "716518a2d474559ae617b9300d6c614ed7e5b1bf7c845ce37df122e5ea96f819",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-generative-6",
+    "name": "让素材变化来自一套生成规则",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "品牌展示或可重播的生成图形",
+      "implementation": "记录输入、种子和可控的输出维度，验证同类输入的可辨识性。",
+      "tradeOff": "随机性可扩展变化，但难以覆蓋所有可读和对比状态。",
+      "counterexample": "告警等级用任意随机颜色编码，用户无法稳定辨认风险。"
+    },
+    "kind": "principle",
+    "description": "作者从输入到视觉结果的映射解释生成艺术，规则可以保留输入特征。",
+    "rationale": "记录输入、种子和可控的输出维度，验证同类输入的可辨识性。",
+    "applicableScenarios": [
+      "品牌展示或可重播的生成图形"
+    ],
+    "unsuitableScenarios": [
+      "告警等级用任意随机颜色编码，用户无法稳定辨认风险。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/generative",
+        "articleUrl": "https://wxad.design/abc/generative",
+        "author": "Aragakey.",
+        "section": "用代码生成艺术，是一种正向的过程",
+        "sectionId": "用代码生成艺术，是一种正向的过程",
+        "locator": "https://wxad.design/abc/generative#%E7%94%A8%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E8%89%BA%E6%9C%AF%EF%BC%8C%E6%98%AF%E4%B8%80%E7%A7%8D%E6%AD%A3%E5%90%91%E7%9A%84%E8%BF%87%E7%A8%8B",
+        "verification": "article",
+        "sectionHash": "e59a2cc7be30fc9cfe11465bf4613848365e3a6b6b6d309d7603f86264abd8bd",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "020e59a1906b01ccdb8bad7b685b084b871f263172758b7b3b26c21b52ac6921",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/generative",
+      "articleUrl": "https://wxad.design/abc/generative",
+      "author": "Aragakey.",
+      "section": "用代码生成艺术，是一种正向的过程",
+      "sectionId": "用代码生成艺术，是一种正向的过程",
+      "locator": "https://wxad.design/abc/generative#%E7%94%A8%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E8%89%BA%E6%9C%AF%EF%BC%8C%E6%98%AF%E4%B8%80%E7%A7%8D%E6%AD%A3%E5%90%91%E7%9A%84%E8%BF%87%E7%A8%8B",
+      "verification": "article",
+      "sectionHash": "e59a2cc7be30fc9cfe11465bf4613848365e3a6b6b6d309d7603f86264abd8bd",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

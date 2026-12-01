@@ -1,0 +1,142 @@
+{
+  "id": "principle/book-background-treatment",
+  "name": "以低干扰背景塑造区块",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "hero",
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 198,
+      "pdfPage": 214,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=214",
+      "evidenceReference": "background-treatment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 199,
+      "pdfPage": 215,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=215",
+      "evidenceReference": "visual/quiet-background",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-background-treatment/manifest.json",
+  "rulePath": "knowledge/principles/book-background-treatment/rule.md",
+  "summary": "背景色、渐变、图案或简单形状可丰富分区，保持内容的对比。",
+  "implementationFiles": [
+    "knowledge/principles/book-background-treatment/implementation/Component.jsx",
+    "knowledge/principles/book-background-treatment/implementation/styles.css",
+    "knowledge/principles/book-background-treatment/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-enrich-defaults.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择校对项目",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "封面",
+        "type": "checkbox",
+        "initial": true
+      },
+      {
+        "name": "目录",
+        "type": "checkbox",
+        "initial": false
+      },
+      {
+        "name": "正文",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-background-treatment/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-background-treatment/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-background-treatment/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-background-treatment/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-background-treatment/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-background-treatment/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-background-treatment/recommended",
+      "knowledgeId": "principle/book-background-treatment",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-background-treatment/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-background-treatment/examples/recommended/Demo.jsx",
+      "description": "保留原生复选框，以低对比表面和单条强调边标记选中组。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-background-treatment/avoid",
+      "knowledgeId": "principle/book-background-treatment",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-background-treatment/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-background-treatment/examples/avoid/Demo.jsx",
+      "description": "每一行都使用强调边、强纹理和高对比分隔，削弱选中项的独特线索。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-background-treatment/comparison",
+      "knowledgeId": "principle/book-background-treatment",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-background-treatment/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-background-treatment/examples/comparison/Demo.jsx",
+      "description": "选择校对项目"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

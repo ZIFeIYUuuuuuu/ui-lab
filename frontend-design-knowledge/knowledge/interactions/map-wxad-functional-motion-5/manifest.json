@@ -1,0 +1,111 @@
+{
+  "id": "interaction/map-wxad-functional-motion-5",
+  "name": "区分按下预反馈和真实选中",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "button",
+    "checkbox"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "细致的交互反馈：Checkbox / Switch",
+      "sectionId": "细致的交互反馈：checkbox-/-switch",
+      "locator": "https://wxad.design/abc/functional-motion#%E7%BB%86%E8%87%B4%E7%9A%84%E4%BA%A4%E4%BA%92%E5%8F%8D%E9%A6%88%EF%BC%9Acheckbox-%2F-switch",
+      "verification": "article",
+      "sectionHash": "f549f0b902d705e0a766c4c4c2173d679e6eecd988d43b257cc6a9852f57466f",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/map-wxad-functional-motion-5/manifest.json",
+  "rulePath": "knowledge/interactions/map-wxad-functional-motion-5/rule.md",
+  "summary": "案例将手指或指针仍按住时的局部变化与最终控件状态区分。",
+  "implementationFiles": [
+    "knowledge/interactions/map-wxad-functional-motion-5/implementation/Component.jsx",
+    "knowledge/interactions/map-wxad-functional-motion-5/implementation/styles.css",
+    "knowledge/interactions/map-wxad-functional-motion-5/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-functional-motion-5.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "按下、移出和激活投票按钮",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/interaction--map-wxad-functional-motion-5/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/interaction--map-wxad-functional-motion-5/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/interaction--map-wxad-functional-motion-5/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/interaction--map-wxad-functional-motion-5/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/interaction--map-wxad-functional-motion-5/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/interaction--map-wxad-functional-motion-5/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "interaction/map-wxad-functional-motion-5/recommended",
+      "knowledgeId": "interaction/map-wxad-functional-motion-5",
+      "variant": "recommended",
+      "path": "knowledge/interactions/map-wxad-functional-motion-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-functional-motion-5/examples/recommended/Demo.jsx",
+      "description": "原生 click 提交本地选择，按压只提供预反馈，结果装饰随实际计数变化。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/map-wxad-functional-motion-5/avoid",
+      "knowledgeId": "interaction/map-wxad-functional-motion-5",
+      "variant": "avoid",
+      "path": "knowledge/interactions/map-wxad-functional-motion-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-functional-motion-5/examples/avoid/Demo.jsx",
+      "description": "在指针按下时提前更新计数，即使移出取消仍被计入。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/map-wxad-functional-motion-5/comparison",
+      "knowledgeId": "interaction/map-wxad-functional-motion-5",
+      "variant": "comparison",
+      "path": "knowledge/interactions/map-wxad-functional-motion-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-functional-motion-5/examples/comparison/Demo.jsx",
+      "description": "按下、移出和激活投票按钮"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

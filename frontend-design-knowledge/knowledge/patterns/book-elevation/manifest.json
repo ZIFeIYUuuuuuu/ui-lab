@@ -1,0 +1,219 @@
+{
+  "id": "pattern/book-elevation",
+  "name": "相对高程",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "button",
+    "card",
+    "dialog",
+    "drawer",
+    "tooltip",
+    "dropdown",
+    "select"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-dialog-elevation",
+    "recipe/book-drawer-layering"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 163,
+      "pdfPage": 178,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=178",
+      "evidenceReference": "two-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 164,
+      "pdfPage": 179,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=179",
+      "evidenceReference": "visual/dual-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 166,
+      "pdfPage": 181,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=181",
+      "evidenceReference": "visual/shadow-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-elevation/manifest.json",
+  "rulePath": "knowledge/patterns/book-elevation/rule.md",
+  "summary": "按承载层的责任设置扩散影和近影；平面语言可用色面和硬边。",
+  "implementationFiles": [
+    "knowledge/patterns/book-elevation/implementation/Component.jsx",
+    "knowledge/patterns/book-elevation/implementation/styles.css",
+    "knowledge/patterns/book-elevation/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-light-direction.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "抬起或放下印章",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--book-elevation/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-elevation/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-elevation/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--book-elevation/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--book-elevation/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--book-elevation/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-elevation/recommended",
+      "knowledgeId": "pattern/book-elevation",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-elevation/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-elevation/examples/recommended/Demo.jsx",
+      "description": "接触影贴近物体，抬起后扩散影增大，受光面和凹槽保持一致光向。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-elevation/avoid",
+      "knowledgeId": "pattern/book-elevation",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-elevation/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-elevation/examples/avoid/Demo.jsx",
+      "description": "抬起与放下使用同一投影，凹槽的光向与物体矛盾。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-elevation/comparison",
+      "knowledgeId": "pattern/book-elevation",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-elevation/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-elevation/examples/comparison/Demo.jsx",
+      "description": "抬起或放下印章"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

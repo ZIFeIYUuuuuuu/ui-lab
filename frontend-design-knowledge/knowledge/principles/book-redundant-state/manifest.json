@@ -1,0 +1,137 @@
+{
+  "id": "principle/book-redundant-state",
+  "name": "用双重线索表达状态",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "table",
+    "navigation",
+    "form",
+    "dashboard"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale",
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 146,
+      "pdfPage": 160,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=160",
+      "evidenceReference": "redundant-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 147,
+      "pdfPage": 161,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=161",
+      "evidenceReference": "visual/non-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-redundant-state/manifest.json",
+  "rulePath": "knowledge/principles/book-redundant-state/rule.md",
+  "summary": "颜色与正负符号、图标、标签或明暗区别共同表达状态。",
+  "implementationFiles": [
+    "knowledge/principles/book-redundant-state/implementation/Component.jsx",
+    "knowledge/principles/book-redundant-state/implementation/styles.css",
+    "knowledge/principles/book-redundant-state/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-redundant-state.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换当前项，移除颜色后再辨认",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "灰度查看",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-redundant-state/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-redundant-state/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-redundant-state/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-redundant-state/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-redundant-state/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-redundant-state/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-redundant-state/recommended",
+      "knowledgeId": "principle/book-redundant-state",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-redundant-state/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-redundant-state/examples/recommended/Demo.jsx",
+      "description": "当前项由字重、边线、aria-current 共同标记；状态同时显示文字。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-redundant-state/avoid",
+      "knowledgeId": "principle/book-redundant-state",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-redundant-state/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-redundant-state/examples/avoid/Demo.jsx",
+      "description": "仅用色相区分当前项，灰度时难以判断。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-redundant-state/comparison",
+      "knowledgeId": "principle/book-redundant-state",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-redundant-state/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-redundant-state/examples/comparison/Demo.jsx",
+      "description": "切换当前项，移除颜色后再辨认"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

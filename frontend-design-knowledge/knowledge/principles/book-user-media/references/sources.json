@@ -1,0 +1,130 @@
+{
+  "originalRecord": {
+    "id": "principle/book-user-media",
+    "name": "用固定比例和裁切管理不确定图片",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "avatar",
+      "product-card",
+      "gallery"
+    ],
+    "sourceComponentTypes": [
+      "avatar",
+      "product-card"
+    ],
+    "description": "以稳定的媒体框容纳上传图，按比例裁切。与背景相融时可考虑细弱 inset 或半透明边界。",
+    "rationale": "波动的固有比例及不确定底色会破坏网格。",
+    "applicableScenarios": [
+      "头像、上传图网格和产品卡"
+    ],
+    "unsuitableScenarios": [
+      "不能切掉决定内容意义的主体或文本"
+    ],
+    "relatedComponents": [
+      "avatar",
+      "product-card",
+      "gallery"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 187,
+        "pdfPage": 203,
+        "sectionTitle": "小心用户上传的内容",
+        "locator": "local-book:refactoring-ui-book#page=203",
+        "evidenceReference": "user-media",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 188,
+        "pdfPage": 204,
+        "sectionTitle": "小心用户上传的内容",
+        "locator": "local-book:refactoring-ui-book#page=204",
+        "evidenceReference": "visual/media-cover",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 189,
+        "pdfPage": 205,
+        "sectionTitle": "小心用户上传的内容",
+        "locator": "local-book:refactoring-ui-book#page=205",
+        "evidenceReference": "visual/avatar-edge",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "5e8a8dcc5f0f63f40a3560d846a4ef5203181a6da8b92a096b03141a7694d0b2",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 187,
+      "pdfPage": 203,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=203",
+      "evidenceReference": "user-media",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 188,
+      "pdfPage": 204,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=204",
+      "evidenceReference": "visual/media-cover",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 189,
+      "pdfPage": 205,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=205",
+      "evidenceReference": "visual/avatar-edge",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

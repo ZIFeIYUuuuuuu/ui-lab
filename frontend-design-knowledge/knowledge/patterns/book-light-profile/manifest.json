@@ -1,0 +1,171 @@
+{
+  "id": "pattern/book-light-profile",
+  "name": "凸起与嵌入剖面",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "input",
+    "button",
+    "checkbox"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-input-inset"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 150,
+      "pdfPage": 164,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=164",
+      "evidenceReference": "light-direction",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 155,
+      "pdfPage": 169,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=169",
+      "evidenceReference": "visual/raised-button",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 157,
+      "pdfPage": 171,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=171",
+      "evidenceReference": "visual/inset-well",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-light-profile/manifest.json",
+  "rulePath": "knowledge/patterns/book-light-profile/rule.md",
+  "summary": "以同一光向排列上缘高光、下方投影和内侧凹陷线索。",
+  "implementationFiles": [
+    "knowledge/patterns/book-light-profile/implementation/Component.jsx",
+    "knowledge/patterns/book-light-profile/implementation/styles.css",
+    "knowledge/patterns/book-light-profile/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-light-direction.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "抬起或放下印章",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--book-light-profile/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-light-profile/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-light-profile/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--book-light-profile/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--book-light-profile/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--book-light-profile/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-light-profile/recommended",
+      "knowledgeId": "pattern/book-light-profile",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-light-profile/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-light-profile/examples/recommended/Demo.jsx",
+      "description": "接触影贴近物体，抬起后扩散影增大，受光面和凹槽保持一致光向。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-light-profile/avoid",
+      "knowledgeId": "pattern/book-light-profile",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-light-profile/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-light-profile/examples/avoid/Demo.jsx",
+      "description": "抬起与放下使用同一投影，凹槽的光向与物体矛盾。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-light-profile/comparison",
+      "knowledgeId": "pattern/book-light-profile",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-light-profile/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-light-profile/examples/comparison/Demo.jsx",
+      "description": "抬起或放下印章"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

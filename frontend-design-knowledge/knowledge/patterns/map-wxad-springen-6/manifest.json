@@ -1,0 +1,112 @@
+{
+  "id": "pattern/map-wxad-springen-6",
+  "name": "同组目标共用一个 HoverFill",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "共享背景",
+      "sectionId": "共享背景",
+      "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+      "verification": "article",
+      "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-springen-6/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-springen-6/rule.md",
+  "summary": "作者在相邻同父元素间共享背景，目标变更时沿用同一可见对象。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-springen-6/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-springen-6/implementation/styles.css",
+    "knowledge/patterns/map-wxad-springen-6/implementation/usage-example.jsx",
+    "knowledge/interactions/hover-fill/implementation/Component.jsx",
+    "knowledge/interactions/hover-fill/implementation/styles.css",
+    "knowledge/interactions/hover-fill/implementation/usage-example.jsx",
+    "knowledge/interactions/hover-fill/examples/recommended/Demo.jsx",
+    "knowledge/interactions/hover-fill/examples/avoid/Demo.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "连续经过同组按钮",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-springen-6/recommended",
+      "knowledgeId": "pattern/map-wxad-springen-6",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-springen-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/recommended/Demo.jsx",
+      "description": "观察背景从前一按钮移动至后一按钮，并检查跨组和焦点行为。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-springen-6/avoid",
+      "knowledgeId": "pattern/map-wxad-springen-6",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-springen-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/avoid/Demo.jsx",
+      "description": "逐项独立绘制悬停反馈，组间缺少连续性。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-springen-6/comparison",
+      "knowledgeId": "pattern/map-wxad-springen-6",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-springen-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/comparison/Demo.jsx",
+      "description": "连续经过同组按钮"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

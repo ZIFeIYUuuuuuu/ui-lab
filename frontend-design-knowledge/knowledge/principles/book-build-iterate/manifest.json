@@ -1,0 +1,133 @@
+{
+  "id": "principle/book-build-iterate",
+  "name": "用真实功能暴露边缘情况",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 13,
+      "pdfPage": 15,
+      "sectionTitle": "不要设计太多",
+      "locator": "local-book:refactoring-ui-book#page=15",
+      "evidenceReference": "build-iterate",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 16,
+      "pdfPage": 18,
+      "sectionTitle": "不要设计太多",
+      "locator": "local-book:refactoring-ui-book#page=18",
+      "evidenceReference": "visual/working-cycle",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-build-iterate/manifest.json",
+  "rulePath": "knowledge/principles/book-build-iterate/rule.md",
+  "summary": "做出最小可用版本，在真实输入下逐项迭代。",
+  "implementationFiles": [
+    "knowledge/principles/book-build-iterate/implementation/Component.jsx",
+    "knowledge/principles/book-build-iterate/implementation/styles.css",
+    "knowledge/principles/book-build-iterate/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "安排校对时段并尝试重复预约",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "校样名称",
+        "type": "text",
+        "initial": ""
+      },
+      {
+        "name": "开始时间",
+        "type": "time",
+        "initial": "09:00"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-build-iterate/recommended",
+      "knowledgeId": "principle/book-build-iterate",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-build-iterate/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-build-iterate/examples/recommended/Demo.jsx",
+      "description": "按实际表单输入检查同一时段的冲突，并保留已经安排的任务。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-build-iterate/avoid",
+      "knowledgeId": "principle/book-build-iterate",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-build-iterate/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-build-iterate/examples/avoid/Demo.jsx",
+      "description": "只处理首次成功路径，相同时段可以被重复加入。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-build-iterate/comparison",
+      "knowledgeId": "principle/book-build-iterate",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-build-iterate/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-build-iterate/examples/comparison/Demo.jsx",
+      "description": "安排校对时段并尝试重复预约"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

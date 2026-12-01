@@ -1,0 +1,101 @@
+{
+  "originalRecord": {
+    "id": "principle/book-labels",
+    "name": "按上下文决定标签密度",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "table",
+      "form",
+      "card",
+      "dashboard"
+    ],
+    "sourceComponentTypes": [],
+    "description": "用格式、位置或自然语言说明展示值；重复的可比较值仍可配标签。",
+    "rationale": "标签过多会争夺注意，缺少必要标签会妨碍浏览。",
+    "applicableScenarios": [
+      "已格式化的价格、身份信息或 Dashboard"
+    ],
+    "unsuitableScenarios": [
+      "表单字段的可访问标签和必要单位不可省略"
+    ],
+    "relatedComponents": [
+      "table",
+      "form",
+      "card",
+      "dashboard"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 41,
+        "pdfPage": 46,
+        "sectionTitle": "标签是最后的手段",
+        "locator": "local-book:refactoring-ui-book#page=46",
+        "evidenceReference": "labels",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 43,
+        "pdfPage": 49,
+        "sectionTitle": "标签是最后的手段",
+        "locator": "local-book:refactoring-ui-book#page=49",
+        "evidenceReference": "visual/label-in-value",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "38241af756bf233c18c81f084616eced81a512bbf0116c3be09b6ad99cdf4b1e",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 41,
+      "pdfPage": 46,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=46",
+      "evidenceReference": "labels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 43,
+      "pdfPage": 49,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=49",
+      "evidenceReference": "visual/label-in-value",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

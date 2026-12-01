@@ -1,0 +1,202 @@
+{
+  "id": "pattern/book-accent",
+  "name": "强调边与弱装饰",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "navigation",
+    "card",
+    "hero",
+    "tabs"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 195,
+      "pdfPage": 211,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=211",
+      "evidenceReference": "accent-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 196,
+      "pdfPage": 212,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=212",
+      "evidenceReference": "visual/nav-accent",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 198,
+      "pdfPage": 214,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=214",
+      "evidenceReference": "background-treatment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 199,
+      "pdfPage": 215,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=215",
+      "evidenceReference": "visual/quiet-background",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "deemphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "visual/quiet-nav",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-accent/manifest.json",
+  "rulePath": "knowledge/patterns/book-accent/rule.md",
+  "summary": "以少量色边、背景差或低对比图案表达当前和分区。",
+  "implementationFiles": [
+    "knowledge/patterns/book-accent/implementation/Component.jsx",
+    "knowledge/patterns/book-accent/implementation/styles.css",
+    "knowledge/patterns/book-accent/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-enrich-defaults.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择校对项目",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "封面",
+        "type": "checkbox",
+        "initial": true
+      },
+      {
+        "name": "目录",
+        "type": "checkbox",
+        "initial": false
+      },
+      {
+        "name": "正文",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--book-accent/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-accent/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--book-accent/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--book-accent/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--book-accent/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--book-accent/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-accent/recommended",
+      "knowledgeId": "pattern/book-accent",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-accent/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-accent/examples/recommended/Demo.jsx",
+      "description": "保留原生复选框，以低对比表面和单条强调边标记选中组。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-accent/avoid",
+      "knowledgeId": "pattern/book-accent",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-accent/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-accent/examples/avoid/Demo.jsx",
+      "description": "每一行都使用强调边、强纹理和高对比分隔，削弱选中项的独特线索。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-accent/comparison",
+      "knowledgeId": "pattern/book-accent",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-accent/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-accent/examples/comparison/Demo.jsx",
+      "description": "选择校对项目"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

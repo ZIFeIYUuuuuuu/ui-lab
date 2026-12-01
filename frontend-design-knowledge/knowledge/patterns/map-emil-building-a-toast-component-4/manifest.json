@@ -1,0 +1,109 @@
+{
+  "id": "pattern/map-emil-building-a-toast-component-4",
+  "name": "通知堆用索引表达前后层级",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "toast"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Stacking toasts",
+      "sectionId": "stacking-toasts",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
+      "verification": "article",
+      "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-emil-building-a-toast-component-4/manifest.json",
+  "rulePath": "knowledge/patterns/map-emil-building-a-toast-component-4/rule.md",
+  "summary": "作者按堆叠顺序计算间距与缩放，较前通知决定堆叠的视觉基准。",
+  "implementationFiles": [
+    "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/Component.jsx",
+    "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/styles.css",
+    "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "连续添加通知并展开或收起",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-emil-building-a-toast-component-4/recommended",
+      "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/recommended/Demo.jsx",
+      "description": "折叠时按索引设置位移、缩放与层级；展开时按每条实际高度累加间距。新通知只在独立 live 区公告一次。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-emil-building-a-toast-component-4/avoid",
+      "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/avoid/Demo.jsx",
+      "description": "通知共用同一位置和层级；新增或移除后后排内容互相遮盖。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-emil-building-a-toast-component-4/comparison",
+      "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/comparison/Demo.jsx",
+      "description": "连续添加通知并展开或收起"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

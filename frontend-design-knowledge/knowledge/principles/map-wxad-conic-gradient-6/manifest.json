@@ -1,0 +1,109 @@
+{
+  "id": "principle/map-wxad-conic-gradient-6",
+  "name": "切换时改变环形轨迹速度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/conic-gradient",
+      "articleUrl": "https://wxad.design/abc/conic-gradient",
+      "author": "Aragakey.",
+      "section": "如何加速和切换",
+      "sectionId": "如何加速和切换",
+      "locator": "https://wxad.design/abc/conic-gradient#%E5%A6%82%E4%BD%95%E5%8A%A0%E9%80%9F%E5%92%8C%E5%88%87%E6%8D%A2",
+      "verification": "article",
+      "sectionHash": "32f22046dea329579bc97ba9f327522fe9de894837840ab8008cc2f9d3427886",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-conic-gradient-6/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-conic-gradient-6/rule.md",
+  "summary": "作者让连续旋转在切页时短暂加速并回到匀速，以表现光线流转。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-conic-gradient-6/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-conic-gradient-6/implementation/styles.css",
+    "knowledge/principles/map-wxad-conic-gradient-6/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换下一页",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-conic-gradient-6/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-conic-gradient-6/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-conic-gradient-6/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-conic-gradient-6/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-conic-gradient-6/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-conic-gradient-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-conic-gradient-6/recommended",
+      "knowledgeId": "principle/map-wxad-conic-gradient-6",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-conic-gradient-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-conic-gradient-6/examples/recommended/Demo.jsx",
+      "description": "环形轨道保持同一动画实例，切页后短暂加速再恢复。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-conic-gradient-6/avoid",
+      "knowledgeId": "principle/map-wxad-conic-gradient-6",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-conic-gradient-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-conic-gradient-6/examples/avoid/Demo.jsx",
+      "description": "每次切页销毁并重新播放轨道动画，相位跳回起点。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-conic-gradient-6/comparison",
+      "knowledgeId": "principle/map-wxad-conic-gradient-6",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-conic-gradient-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-conic-gradient-6/examples/comparison/Demo.jsx",
+      "description": "切换下一页"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

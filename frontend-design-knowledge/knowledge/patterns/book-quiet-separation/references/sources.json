@@ -1,0 +1,204 @@
+{
+  "originalRecord": {
+    "id": "pattern/book-quiet-separation",
+    "name": "减少边框与信息分层",
+    "kind": "pattern",
+    "patternDomain": "visual",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "table",
+      "card",
+      "form"
+    ],
+    "description": "用间距、背景或吸收同类次信息减少重复分隔。",
+    "visualCharacteristics": [
+      "用间距、背景或吸收同类次信息减少重复分隔。"
+    ],
+    "interactionCharacteristics": [],
+    "applicableScenarios": [
+      "核对 table、card、form 的视觉分组及表面关系。"
+    ],
+    "constraints": [
+      "可比较、可排序的字段与功能边界仍需显式。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 206,
+        "pdfPage": 222,
+        "sectionTitle": "减少边框",
+        "locator": "local-book:refactoring-ui-book#page=222",
+        "evidenceReference": "fewer-borders",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 209,
+        "pdfPage": 225,
+        "sectionTitle": "减少边框",
+        "locator": "local-book:refactoring-ui-book#page=225",
+        "evidenceReference": "visual/border-alternatives",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 210,
+        "pdfPage": 226,
+        "sectionTitle": "换位思考",
+        "locator": "local-book:refactoring-ui-book#page=226",
+        "evidenceReference": "rethink-components",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 212,
+        "pdfPage": 228,
+        "sectionTitle": "换位思考",
+        "locator": "local-book:refactoring-ui-book#page=228",
+        "evidenceReference": "visual/table-columns",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 111,
+        "pdfPage": 124,
+        "sectionTitle": "考虑可读性",
+        "locator": "local-book:refactoring-ui-book#page=124",
+        "evidenceReference": "readable-alignment",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 113,
+        "pdfPage": 126,
+        "sectionTitle": "考虑可读性",
+        "locator": "local-book:refactoring-ui-book#page=126",
+        "evidenceReference": "visual/table-alignment",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "b661a30db5811f1c4740bf842dd11ff02f10da2701bcd07f8e79e4f8694d12ef",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 206,
+      "pdfPage": 222,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=222",
+      "evidenceReference": "fewer-borders",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 209,
+      "pdfPage": 225,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=225",
+      "evidenceReference": "visual/border-alternatives",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 210,
+      "pdfPage": 226,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=226",
+      "evidenceReference": "rethink-components",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 212,
+      "pdfPage": 228,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=228",
+      "evidenceReference": "visual/table-columns",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 111,
+      "pdfPage": 124,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=124",
+      "evidenceReference": "readable-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 113,
+      "pdfPage": 126,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=126",
+      "evidenceReference": "visual/table-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

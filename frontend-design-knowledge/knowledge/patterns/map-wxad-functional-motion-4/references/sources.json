@@ -1,0 +1,72 @@
+{
+  "originalRecord": {
+    "id": "pattern/map-wxad-functional-motion-4",
+    "name": "值重叠时合并范围提示",
+    "componentTypes": [
+      "tooltip",
+      "slider"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "interaction-patterns",
+      "applicability": "两个值共同定义一个范围且需要同时阅读时",
+      "implementation": "比较视觉气泡占位并设置进入、退出阈值差；保持两个输入的独立可访问值。",
+      "tradeOff": "视觉合并需要防抖，区间单位和次序仍需明确。",
+      "counterexample": "对两个无关数值复用一个提示，使用户误认它们组成区间。"
+    },
+    "kind": "pattern",
+    "description": "当双滑块的两个提示挤到一起时，用一个提示呈现完整区间，空间足够再分开。",
+    "visualCharacteristics": [],
+    "interactionCharacteristics": [
+      "当双滑块的两个提示挤到一起时，用一个提示呈现完整区间，空间足够再分开。"
+    ],
+    "applicableScenarios": [
+      "两个值共同定义一个范围且需要同时阅读时"
+    ],
+    "constraints": [
+      "视觉合并需要防抖，区间单位和次序仍需明确。"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "constraints": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/functional-motion",
+        "articleUrl": "https://wxad.design/abc/functional-motion",
+        "author": "Aragakey.",
+        "section": "状态合并：Slider",
+        "sectionId": "状态合并：slider",
+        "locator": "https://wxad.design/abc/functional-motion#%E7%8A%B6%E6%80%81%E5%90%88%E5%B9%B6%EF%BC%9Aslider",
+        "verification": "article",
+        "sectionHash": "ac76bf7db71c0a737a7c74b88989241ff646ba703261c828854debe729013dc3",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "c20a1214b90949b58be5ce65be49a0d6722ee0f3d40a30a563dc0da08f8d8fde",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "状态合并：Slider",
+      "sectionId": "状态合并：slider",
+      "locator": "https://wxad.design/abc/functional-motion#%E7%8A%B6%E6%80%81%E5%90%88%E5%B9%B6%EF%BC%9Aslider",
+      "verification": "article",
+      "sectionHash": "ac76bf7db71c0a737a7c74b88989241ff646ba703261c828854debe729013dc3",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

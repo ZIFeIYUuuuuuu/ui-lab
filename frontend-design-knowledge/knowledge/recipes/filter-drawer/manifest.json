@@ -1,0 +1,232 @@
+{
+  "id": "recipe/filter-drawer",
+  "name": "承载筛选子流程的抽屉",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "principle/functional-motion",
+    "pattern/floating-drawer",
+    "interaction/drawer-dismiss",
+    "technique/dialog-primitive-focus",
+    "technique/direct-drawer-transform"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "价值一：服务功能",
+      "sectionId": "价值一：服务功能",
+      "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+      "verification": "article",
+      "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "桌面端 Drawer",
+      "sectionId": "桌面端-drawer",
+      "locator": "https://wxad.design/abc/drawer#%E6%A1%8C%E9%9D%A2%E7%AB%AF-drawer",
+      "verification": "article",
+      "sectionHash": "b1324033e9d4ea766a4647f1a801987d61d40f9d12b4eed7327f0ef958a13d7a",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Scrolling",
+      "sectionId": "scrolling",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#scrolling",
+      "verification": "article",
+      "sectionHash": "53b503cd0a0d1dfdf7c2cf1d7c2b204ac5df3d92836bfa398181674a84790a43",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Snap points",
+      "sectionId": "snap-points",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+      "verification": "article",
+      "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Background animation",
+      "sectionId": "background-animation",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#background-animation",
+      "verification": "article",
+      "sectionHash": "289e9ae6401d6bd4fa943420976367c01b699d1d846b0a1180cbff4530f401d6",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Inputs",
+      "sectionId": "inputs",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#inputs",
+      "verification": "article",
+      "sectionHash": "00444102fdb1879a348c8b3d53d2fe5f9ad9756fb62120b768385366490f868d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "滑动交互",
+      "sectionId": "滑动交互",
+      "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+      "verification": "article",
+      "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "连接",
+      "sectionId": "连接",
+      "locator": "https://wxad.design/abc/drawer#%E8%BF%9E%E6%8E%A5",
+      "verification": "article",
+      "sectionHash": "15379975504a0f4502e4e1a17120130f9338105d5827b77d9a0c7348317d3ab7",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Anatomy",
+      "sectionId": "anatomy",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+      "verification": "article",
+      "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/filter-drawer/manifest.json",
+  "rulePath": "knowledge/recipes/filter-drawer/rule.md",
+  "summary": "在保留列表上下文的同时编辑可能需要多步的筛选条件。",
+  "implementationFiles": [
+    "knowledge/recipes/filter-drawer/implementation/Component.jsx",
+    "knowledge/recipes/filter-drawer/implementation/styles.css",
+    "knowledge/recipes/filter-drawer/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "打开筛选并应用条件",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/recipe--filter-drawer/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/recipe--filter-drawer/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/recipe--filter-drawer/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/recipe--filter-drawer/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/recipe--filter-drawer/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/recipe--filter-drawer/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/filter-drawer/recommended",
+      "knowledgeId": "recipe/filter-drawer",
+      "variant": "recommended",
+      "path": "knowledge/recipes/filter-drawer/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/filter-drawer/examples/recommended/Demo.jsx",
+      "description": "在抽屉内保留草稿，应用后再更新结果，取消时丢弃本轮草稿。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/filter-drawer/avoid",
+      "knowledgeId": "recipe/filter-drawer",
+      "variant": "avoid",
+      "path": "knowledge/recipes/filter-drawer/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/filter-drawer/examples/avoid/Demo.jsx",
+      "description": "每次勾选都立即改变底层结果，即使随后取消。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/filter-drawer/comparison",
+      "knowledgeId": "recipe/filter-drawer",
+      "variant": "comparison",
+      "path": "knowledge/recipes/filter-drawer/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/filter-drawer/examples/comparison/Demo.jsx",
+      "description": "打开筛选并应用条件"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recipe/book-dialog-elevation",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 在两种主题下打开高程对话框",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 在两种主题下打开高程对话框",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/recipes/book-dialog-elevation/implementation/Component.jsx": "6735bc152d917e67cbbfec36871e2554a550dc8a136c0e2f502ced6ff49ed03c",
+    "knowledge/recipes/book-dialog-elevation/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/recipes/book-dialog-elevation/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}

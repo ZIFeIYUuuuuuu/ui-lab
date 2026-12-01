@@ -1,0 +1,111 @@
+{
+  "id": "principle/map-wxad-designing-depth-10",
+  "name": "并列元素错落但保持整体",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/designing-depth",
+      "articleUrl": "https://wxad.design/abc/designing-depth",
+      "author": "Aragakey.",
+      "section": "第 3 种层级：错落动画",
+      "sectionId": "第-3-种层级：错落动画",
+      "locator": "https://wxad.design/abc/designing-depth#%E7%AC%AC-3-%E7%A7%8D%E5%B1%82%E7%BA%A7%EF%BC%9A%E9%94%99%E8%90%BD%E5%8A%A8%E7%94%BB",
+      "verification": "article",
+      "sectionHash": "78846d9dfb37a6df5f418310b3ab617a9d23df63af3102a55fc8a0fc20da5df9",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-designing-depth-10/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-designing-depth-10/rule.md",
+  "summary": "并列对象用细微的启动时间、行程或阻尼差获得动态感，同时仍被视作一组。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-designing-depth-10/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-designing-depth-10/implementation/styles.css",
+    "knowledge/principles/map-wxad-designing-depth-10/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-designing-depth-10.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换两组数据",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-designing-depth-10/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-designing-depth-10/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-designing-depth-10/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-designing-depth-10/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-designing-depth-10/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-designing-depth-10/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-designing-depth-10/recommended",
+      "knowledgeId": "principle/map-wxad-designing-depth-10",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-designing-depth-10/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-designing-depth-10/examples/recommended/Demo.jsx",
+      "description": "每列共享一个运动面，三个列组以很小的时间差进入。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-designing-depth-10/avoid",
+      "knowledgeId": "principle/map-wxad-designing-depth-10",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-designing-depth-10/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-designing-depth-10/examples/avoid/Demo.jsx",
+      "description": "拆成各自延迟的数值，最后一项明显落后于同组其他项。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-designing-depth-10/comparison",
+      "knowledgeId": "principle/map-wxad-designing-depth-10",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-designing-depth-10/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-designing-depth-10/examples/comparison/Demo.jsx",
+      "description": "切换两组数据"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

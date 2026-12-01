@@ -1,0 +1,99 @@
+{
+  "originalRecord": {
+    "id": "principle/book-weight-contrast",
+    "name": "用面积和对比度平衡视觉重量",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "button",
+      "card",
+      "table"
+    ],
+    "sourceComponentTypes": [],
+    "description": "对重图标减对比，太浅的细边可适当增宽而非一律加深。",
+    "rationale": "面积和色差都作用于显著性。",
+    "applicableScenarios": [
+      "实心图标、分隔与细线"
+    ],
+    "unsuitableScenarios": [
+      "功能性图标或边界仍需可辨识"
+    ],
+    "relatedComponents": [
+      "button",
+      "card",
+      "table"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 48,
+        "pdfPage": 54,
+        "sectionTitle": "平衡重量和对比度",
+        "locator": "local-book:refactoring-ui-book#page=54",
+        "evidenceReference": "weight-contrast",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 51,
+        "pdfPage": 57,
+        "sectionTitle": "平衡重量和对比度",
+        "locator": "local-book:refactoring-ui-book#page=57",
+        "evidenceReference": "visual/soft-heavy-border",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "89850d5967359cf4ada6e86c6c55d4b612382c1565e4264ab753a4eb6ed3b6f2",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 48,
+      "pdfPage": 54,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=54",
+      "evidenceReference": "weight-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 51,
+      "pdfPage": 57,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=57",
+      "evidenceReference": "visual/soft-heavy-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

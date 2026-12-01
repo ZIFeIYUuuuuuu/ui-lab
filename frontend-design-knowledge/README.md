@@ -1,6 +1,6 @@
 # Frontend Design Knowledge System
 
-将设计经验组织为可追溯、可运行、可迁移的知识单元。原始数据共 156 条，本次仅建设原数组前 10 条；其余索引明确为 `NOT_IMPLEMENTED`，没有对应占位单元。
+将设计经验组织为可追溯、可运行、可迁移的知识单元。原始数组中的 156 条均已建设，共有 469 个可运行入口。每条规则的实现状态、浏览器证据与原始审核状态可在详情页查看。
 
 ## 运行
 
@@ -47,4 +47,22 @@ pnpm verify:browser
 
 ## 第二批增量交付
 
-第二批按原始顺序建设第 11–20 条，当前共 20 个完整单元、61 个 HTML 示例入口，后续 136 条仍为 NOT_IMPLEMENTED。原始 JSON、第一批知识文件和原网站样式保持不变。沿用上述运行命令；具体交付与只读网站审查见 `reports/phase-2-acceptance-report.md` 与 `reports/website-audit/audit-report.md`。授权批次登记于 `catalog/build-batches.json`，校验器据此校验新增范围，不将本次数量写死为永久限制。第一批说明作为历史交付保留。
+第二批按原始顺序建设第 11–20 条，该批交付时共 20 个完整单元、61 个 HTML 示例入口。原始 JSON、第一批知识文件和原网站样式保持不变。沿用上述运行命令；具体交付与只读网站审查见 `reports/phase-2-acceptance-report.md` 与 `reports/website-audit/audit-report.md`。授权批次登记于 `catalog/build-batches.json`，校验器据此校验新增范围，不将本次数量写死为永久限制。第一批说明作为历史交付保留。
+
+
+## 第 21–156 条
+
+新增 136 个单元与 408 个推荐、反例和对照入口。六类知识均可从工作台筛选。共享组件位于 `knowledge/shared/`，各单元的 manifest 登记了本地实现和依赖。示例中使用的照片可在 `reports/remaining-source-checks.json` 查到来源。
+
+生产构建后，可在项目根目录分别运行静态服务和浏览器验收。
+
+```sh
+python3 -m http.server 5181 --bind 127.0.0.1 --directory dist
+```
+
+```sh
+node scripts/verify-remaining.mjs
+node scripts/verify-remaining-integration.mjs
+```
+
+验收脚本可通过 `FIELDNOTES_URL` 指向其他端口。单元验收支持传入原数组的序号，例如 `node scripts/verify-remaining.mjs 29 39 156`。实际操作、截图与录屏保存在 `reports/remaining-evidence/`，范围和限制见 [本批验收报告](reports/remaining-acceptance.md)。

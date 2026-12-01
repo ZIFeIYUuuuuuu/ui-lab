@@ -1,0 +1,75 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-agents-with-taste-2",
+    "name": "把审美判断写成可观察的差异",
+    "componentTypes": [
+      "button",
+      "dialog",
+      "drawer",
+      "popover",
+      "tooltip",
+      "table"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "用 AI 编写或审查产品交互",
+      "implementation": "固定任务和内容进行有证据的 A/B 走查，把具体现象归纳到规则，并列例外。",
+      "tradeOff": "示例过窄时 AI 可能把局部取舍当成通用标准。",
+      "counterexample": "只把“要有高级感”交给 Agent 并用主观评分验收。"
+    },
+    "kind": "principle",
+    "description": "作者要求能说明哪个过渡更好以及原因，把判断转写成 Agent 可用的规则。",
+    "rationale": "固定任务和内容进行有证据的 A/B 走查，把具体现象归纳到规则，并列例外。",
+    "applicableScenarios": [
+      "用 AI 编写或审查产品交互"
+    ],
+    "unsuitableScenarios": [
+      "只把“要有高级感”交给 Agent 并用主观评分验收。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/agents-with-taste",
+        "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+        "author": "Emil Kowalski",
+        "section": "Transferring taste",
+        "sectionId": "transferring-taste",
+        "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+        "verification": "article",
+        "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "7e1b12838f4bda7c279a3ea9ef81e992c16e480a3b5fa46f6341db1401c3d706",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/agents-with-taste",
+      "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+      "author": "Emil Kowalski",
+      "section": "Transferring taste",
+      "sectionId": "transferring-taste",
+      "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+      "verification": "article",
+      "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

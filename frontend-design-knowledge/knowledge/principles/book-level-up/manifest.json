@@ -1,0 +1,147 @@
+{
+  "id": "principle/book-level-up",
+  "name": "观察意外的决定并重建验证",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch9",
+      "printedPage": 216,
+      "pdfPage": 232,
+      "sectionTitle": "提升等级",
+      "locator": "local-book:refactoring-ui-book#page=232",
+      "evidenceReference": "level-up",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch9",
+      "printedPage": 218,
+      "pdfPage": 235,
+      "sectionTitle": "提升等级",
+      "locator": "local-book:refactoring-ui-book#page=235",
+      "evidenceReference": "visual/rebuild-details",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-level-up/manifest.json",
+  "rulePath": "knowledge/principles/book-level-up/rule.md",
+  "summary": "遇到优秀设计时找自己想不到的决定，独立重建一小段，再比较线高、裁切、阴影和字距。",
+  "implementationFiles": [
+    "knowledge/principles/book-level-up/implementation/Component.jsx",
+    "knowledge/principles/book-level-up/implementation/styles.css",
+    "knowledge/principles/book-level-up/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "独立重建卡片，再与参照比较",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "行高",
+        "type": "range",
+        "initial": "1.15",
+        "min": "1",
+        "max": "2",
+        "step": ".05"
+      },
+      {
+        "name": "字距",
+        "type": "range",
+        "initial": "0",
+        "min": "0",
+        "max": "2",
+        "step": ".1"
+      },
+      {
+        "name": "影宽",
+        "type": "range",
+        "initial": "0",
+        "min": "0",
+        "max": "16",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-level-up/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-level-up/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-level-up/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-level-up/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-level-up/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-level-up/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-level-up/recommended",
+      "knowledgeId": "principle/book-level-up",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-level-up/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-level-up/examples/recommended/Demo.jsx",
+      "description": "编辑卡片的行高、字距和投影，把实际效果与原卡片并排核对。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-level-up/avoid",
+      "knowledgeId": "principle/book-level-up",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-level-up/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-level-up/examples/avoid/Demo.jsx",
+      "description": "只调卡片背景色，字面与表面关系没有可复验的控制量。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-level-up/comparison",
+      "knowledgeId": "principle/book-level-up",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-level-up/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-level-up/examples/comparison/Demo.jsx",
+      "description": "独立重建卡片，再与参照比较"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

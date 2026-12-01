@@ -1,0 +1,117 @@
+{
+  "id": "technique/map-wxad-scroll-mock-6",
+  "name": "模拟惯性滚动要验证低帧率",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/scroll-mock",
+      "articleUrl": "https://wxad.design/abc/scroll-mock",
+      "author": "Aragakey.",
+      "section": "模拟存在的问题",
+      "sectionId": "模拟存在的问题",
+      "locator": "https://wxad.design/abc/scroll-mock#%E6%A8%A1%E6%8B%9F%E5%AD%98%E5%9C%A8%E7%9A%84%E9%97%AE%E9%A2%98",
+      "verification": "article",
+      "sectionHash": "ab25f66f1d0a7a36c74fb1068d0c39299d51de53c753ee98fa2544da9d66436e",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-wxad-scroll-mock-6/manifest.json",
+  "rulePath": "knowledge/techniques/map-wxad-scroll-mock-6/rule.md",
+  "summary": "作者报告 transform 模拟在低电量降帧时会卡顿，手感也与原生滚动有差异。",
+  "implementationFiles": [
+    "knowledge/techniques/map-wxad-scroll-mock-6/implementation/Component.jsx",
+    "knowledge/techniques/map-wxad-scroll-mock-6/implementation/styles.css",
+    "knowledge/techniques/map-wxad-scroll-mock-6/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "降低更新频率，再拖动长列表",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "目标更新率",
+        "type": "select-one",
+        "initial": "60",
+        "options": [
+          "60 Hz",
+          "15 Hz"
+        ]
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-wxad-scroll-mock-6/recommended",
+      "knowledgeId": "technique/map-wxad-scroll-mock-6",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/recommended/Demo.jsx",
+      "description": "以真实时间间隔积分减速位置；记录实际帧间隔，支持新输入打断惯性。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-wxad-scroll-mock-6/avoid",
+      "knowledgeId": "technique/map-wxad-scroll-mock-6",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/avoid/Demo.jsx",
+      "description": "每次更新推进固定“每帧”距离，降低刷新频率就缩短相同时间内的位移。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-wxad-scroll-mock-6/comparison",
+      "knowledgeId": "technique/map-wxad-scroll-mock-6",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/comparison/Demo.jsx",
+      "description": "降低更新频率，再拖动长列表"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

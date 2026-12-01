@@ -1,0 +1,137 @@
+{
+  "id": "principle/book-link-emphasis",
+  "name": "按语境决定链接强调程度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "navigation",
+    "typography"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "link-emphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "visual/link-context",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-link-emphasis/manifest.json",
+  "rulePath": "knowledge/principles/book-link-emphasis/rule.md",
+  "summary": "正文里的链接明确可辨，链接密集 UI 可以用字重、较深前景或定位线索来控制重量。",
+  "implementationFiles": [
+    "knowledge/principles/book-link-emphasis/implementation/Component.jsx",
+    "knowledge/principles/book-link-emphasis/implementation/styles.css",
+    "knowledge/principles/book-link-emphasis/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-type-scale.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变阅读宽度与字号",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "阅读字号 16px",
+        "type": "range",
+        "initial": "16",
+        "min": "13",
+        "max": "26",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-link-emphasis/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-link-emphasis/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-link-emphasis/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-link-emphasis/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-link-emphasis/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-link-emphasis/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-link-emphasis/recommended",
+      "knowledgeId": "principle/book-link-emphasis",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-link-emphasis/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-link-emphasis/examples/recommended/Demo.jsx",
+      "description": "将标题、辅助文字按基线对齐，让连续正文独立限宽；正文链接保留下划线。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-link-emphasis/avoid",
+      "knowledgeId": "principle/book-link-emphasis",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-link-emphasis/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-link-emphasis/examples/avoid/Demo.jsx",
+      "description": "混用上下居中、密集行高、过宽行长和平均字距。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-link-emphasis/comparison",
+      "knowledgeId": "principle/book-link-emphasis",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-link-emphasis/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-link-emphasis/examples/comparison/Demo.jsx",
+      "description": "改变阅读宽度与字号"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

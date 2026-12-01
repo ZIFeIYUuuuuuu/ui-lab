@@ -1,0 +1,245 @@
+{
+  "originalRecord": {
+    "id": "recipe/contextual-dialog",
+    "kind": "recipe",
+    "name": "保留触发上下文的确认对话框",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "dialog"
+    ],
+    "targetComponent": "dialog",
+    "targetScenario": "需要在当前页面对低频、具有明确入口的操作二次确认。",
+    "principles": [
+      "principle/action-hierarchy",
+      "principle/functional-motion",
+      "principle/frequent-actions"
+    ],
+    "patterns": [],
+    "interactions": [
+      "interaction/dialog-click-origin"
+    ],
+    "techniques": [
+      "technique/dialog-primitive-focus"
+    ],
+    "confidence": "medium",
+    "constraints": [
+      "低频打开可用轻量展开。频繁出现时优先即时呈现。"
+    ],
+    "accessibilityRules": [
+      "保留 Dialog 标题、Escape 和焦点回归。危险操作的默认焦点落在安全选项。"
+    ],
+    "implementationHints": [
+      "指针从可见触发位置展开；键盘可用触发器中心，无稳定锚点或减弱动效则即时出现。外观动画与焦点进入、返回独立。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "低频确认时用户应理解从哪个操作进入，又不能让重复操作变慢。",
+        "designReasoning": "为明确可见的触发点使用克制的变换原点，高频或减弱动效场景即时呈现。",
+        "expectedOutcome": "对话框语义和注意力移动明确，并保留安全的操作路径。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "保留触发来源的线索。"
+        ],
+        "disadvantages": [
+          "反复播放或错位的原点会分散注意。"
+        ],
+        "implementationCost": "处理键盘激活、触发点移除与焦点回退。",
+        "structuralConstraints": [
+          "语义层、焦点管理与外观层分开。"
+        ],
+        "performanceRisks": [
+          "一次读取开始时的几何，避免逐帧读取。"
+        ],
+        "accessibilityRisks": [
+          "依赖动画传递关键信息会遗漏减弱动效用户。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "可见触发控件发起的低频确认。"
+        ],
+        "unsuitableScenarios": [
+          "快捷搜索、后台触发、无稳定触发点。"
+        ],
+        "prerequisites": [
+          "标题、描述、关闭和焦点回归都能独立运行。"
+        ],
+        "componentTypes": [
+          "dialog"
+        ],
+        "projectConstraints": [
+          "0.8 是发芽案例参数，采用前需用实际尺寸与频率对照静态版本。"
+        ]
+      }
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "refactoring-ui",
+        "articleId": "refactoring-ui/7-practical-tips",
+        "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "author": "Adam Wathan & Steve Schoger",
+        "section": "1. Use color and weight to create hierarchy instead of size",
+        "sectionId": "hierarchy",
+        "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "verification": "public-index",
+        "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "refactoring-ui",
+        "articleId": "refactoring-ui/7-practical-tips",
+        "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "author": "Adam Wathan & Steve Schoger",
+        "section": "7. Not every button needs a background color",
+        "sectionId": "actions",
+        "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "verification": "public-index",
+        "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/functional-motion",
+        "articleUrl": "https://wxad.design/abc/functional-motion",
+        "author": "Aragakey.",
+        "section": "价值一：服务功能",
+        "sectionId": "价值一：服务功能",
+        "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+        "verification": "article",
+        "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/you-dont-need-animations",
+        "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+        "author": "Emil Kowalski",
+        "section": "Frequency of use",
+        "sectionId": "frequency-of-use",
+        "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+        "verification": "article",
+        "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/spross",
+        "articleUrl": "https://wxad.design/abc/spross",
+        "author": "Aragakey.",
+        "section": "点击来源放大",
+        "sectionId": "点击来源放大",
+        "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
+        "verification": "article",
+        "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Anatomy",
+        "sectionId": "anatomy",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+        "verification": "article",
+        "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "6478e5a7aa64b6f1d466bbb4dc093e12886e5f928ffb1cb97a1ed9ef9a95be37",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "1. Use color and weight to create hierarchy instead of size",
+      "sectionId": "hierarchy",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "7. Not every button needs a background color",
+      "sectionId": "actions",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "价值一：服务功能",
+      "sectionId": "价值一：服务功能",
+      "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+      "verification": "article",
+      "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/you-dont-need-animations",
+      "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+      "author": "Emil Kowalski",
+      "section": "Frequency of use",
+      "sectionId": "frequency-of-use",
+      "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+      "verification": "article",
+      "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "点击来源放大",
+      "sectionId": "点击来源放大",
+      "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
+      "verification": "article",
+      "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Anatomy",
+      "sectionId": "anatomy",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+      "verification": "article",
+      "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

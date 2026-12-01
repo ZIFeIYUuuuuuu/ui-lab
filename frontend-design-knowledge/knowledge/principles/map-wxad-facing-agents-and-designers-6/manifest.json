@@ -1,0 +1,116 @@
+{
+  "id": "principle/map-wxad-facing-agents-and-designers-6",
+  "name": "给走查意见附上 DOM 锚点",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "select"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "讨论与走查",
+      "sectionId": "讨论与走查",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+      "verification": "article",
+      "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/rule.md",
+  "summary": "作者的协作案例将评论与具体元素绑定，从预览中导出可定位的修改意见。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-facing-agents-and-designers-6/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-facing-agents-and-designers-6/implementation/styles.css",
+    "knowledge/principles/map-wxad-facing-agents-and-designers-6/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-facing-agents-and-designers-6.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择对象，再改变排列",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "对象批注",
+        "type": "text",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-facing-agents-and-designers-6/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-facing-agents-and-designers-6/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-facing-agents-and-designers-6/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-facing-agents-and-designers-6/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-facing-agents-and-designers-6/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-facing-agents-and-designers-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-facing-agents-and-designers-6/recommended",
+      "knowledgeId": "principle/map-wxad-facing-agents-and-designers-6",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/recommended/Demo.jsx",
+      "description": "按稳定对象 ID 保存选中项，重排后批注和修改仍跟随原对象。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-facing-agents-and-designers-6/avoid",
+      "knowledgeId": "principle/map-wxad-facing-agents-and-designers-6",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/avoid/Demo.jsx",
+      "description": "把数组位置当引用，重排后同一个下标命中另一对象。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-facing-agents-and-designers-6/comparison",
+      "knowledgeId": "principle/map-wxad-facing-agents-and-designers-6",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/comparison/Demo.jsx",
+      "description": "选择对象，再改变排列"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

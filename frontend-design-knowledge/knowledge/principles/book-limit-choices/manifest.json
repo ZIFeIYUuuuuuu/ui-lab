@@ -1,0 +1,139 @@
+{
+  "id": "principle/book-limit-choices",
+  "name": "先定义有限的设计选项",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "design-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "limit-choices",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "visual/limited-palette",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-limit-choices/manifest.json",
+  "rulePath": "knowledge/principles/book-limit-choices/rule.md",
+  "summary": "为颜色、排版、间距等常见决策建立只含可区分选项的尺度。",
+  "implementationFiles": [
+    "knowledge/principles/book-limit-choices/implementation/Component.jsx",
+    "knowledge/principles/book-limit-choices/implementation/styles.css",
+    "knowledge/principles/book-limit-choices/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "为操作控件选择间距尺度",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "按钮内距",
+        "type": "select-one",
+        "initial": "8",
+        "options": [
+          "4px",
+          "8px",
+          "12px",
+          "20px",
+          "32px"
+        ]
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-limit-choices/recommended",
+      "knowledgeId": "principle/book-limit-choices",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-limit-choices/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-limit-choices/examples/recommended/Demo.jsx",
+      "description": "只提供少量可区分的间距选项，在真实按钮中比较相邻两档。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-limit-choices/avoid",
+      "knowledgeId": "principle/book-limit-choices",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-limit-choices/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-limit-choices/examples/avoid/Demo.jsx",
+      "description": "把每个像素都作为选项，产生大量难以区分的变体。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-limit-choices/comparison",
+      "knowledgeId": "principle/book-limit-choices",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-limit-choices/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-limit-choices/examples/comparison/Demo.jsx",
+      "description": "为操作控件选择间距尺度"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

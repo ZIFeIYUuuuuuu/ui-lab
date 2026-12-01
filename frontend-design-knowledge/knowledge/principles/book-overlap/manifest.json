@@ -1,0 +1,129 @@
+{
+  "id": "principle/book-overlap",
+  "name": "让需要连接的视觉层跨过边界",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "gallery",
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-drawer-layering"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 170,
+      "pdfPage": 185,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=185",
+      "evidenceReference": "overlap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 171,
+      "pdfPage": 186,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=186",
+      "evidenceReference": "visual/overlap-card",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-overlap/manifest.json",
+  "rulePath": "knowledge/principles/book-overlap/rule.md",
+  "summary": "卡片或媒体跨过相邻背景区域，两张图片重叠时可保留边界间隔。",
+  "implementationFiles": [
+    "knowledge/principles/book-overlap/implementation/Component.jsx",
+    "knowledge/principles/book-overlap/implementation/styles.css",
+    "knowledge/principles/book-overlap/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-overlap.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "展开跨区卡片",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-overlap/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-overlap/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-overlap/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-overlap/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-overlap/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-overlap/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-overlap/recommended",
+      "knowledgeId": "principle/book-overlap",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-overlap/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-overlap/examples/recommended/Demo.jsx",
+      "description": "卡片跨过上下色面，以白色边缘保留与背景的分离。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-overlap/avoid",
+      "knowledgeId": "principle/book-overlap",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-overlap/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-overlap/examples/avoid/Demo.jsx",
+      "description": "表面完全退到下一分区，失去对上方对象的连接。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-overlap/comparison",
+      "knowledgeId": "principle/book-overlap",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-overlap/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-overlap/examples/comparison/Demo.jsx",
+      "description": "展开跨区卡片"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

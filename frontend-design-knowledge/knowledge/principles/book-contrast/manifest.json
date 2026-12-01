@@ -1,0 +1,138 @@
+{
+  "id": "principle/book-contrast",
+  "name": "保证实际前景背景对比",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "color-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale",
+    "recipe/book-image-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-contrast/manifest.json",
+  "rulePath": "knowledge/principles/book-contrast/rule.md",
+  "summary": "彩色弱提示可尝试浅底深字，保留色彩又满足可读性。",
+  "implementationFiles": [
+    "knowledge/principles/book-contrast/implementation/Component.jsx",
+    "knowledge/principles/book-contrast/implementation/styles.css",
+    "knowledge/principles/book-contrast/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-colored-bg.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变主色并测量实际文字对比",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "色相 150°",
+        "type": "range",
+        "initial": "150",
+        "min": "0",
+        "max": "360",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-contrast/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-contrast/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-contrast/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-contrast/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-contrast/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-contrast/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-contrast/recommended",
+      "knowledgeId": "principle/book-contrast",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-contrast/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-contrast/examples/recommended/Demo.jsx",
+      "description": "角色色从同一色相构成；把浏览器实际渲染的前景和底色换算为相对亮度后比较。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-contrast/avoid",
+      "knowledgeId": "principle/book-contrast",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-contrast/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-contrast/examples/avoid/Demo.jsx",
+      "description": "将中间色阶直接用于正文，改变色相时读数可能低于普通文字要求。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-contrast/comparison",
+      "knowledgeId": "principle/book-contrast",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-contrast/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-contrast/examples/comparison/Demo.jsx",
+      "description": "改变主色并测量实际文字对比"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

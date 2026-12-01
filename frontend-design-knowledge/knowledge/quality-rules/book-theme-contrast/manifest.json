@@ -1,0 +1,186 @@
+{
+  "id": "quality-rule/book-theme-contrast",
+  "name": "真实界面文字对比",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "color-system",
+    "typography",
+    "image-card",
+    "empty-state"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-button-hierarchy",
+    "recipe/book-input-inset",
+    "recipe/book-type-hierarchy",
+    "recipe/book-color-scale",
+    "recipe/book-image-contrast",
+    "recipe/book-empty-state"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-theme-contrast/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-theme-contrast/rule.md",
+  "summary": "按 WCAG 2.2 AA 的适用文本定义检查实际前景和背景；普通字参考 4.5:1，大字参考 3:1。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-theme-contrast/implementation/Component.jsx",
+    "knowledge/quality-rules/book-theme-contrast/implementation/styles.css",
+    "knowledge/quality-rules/book-theme-contrast/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-colored-bg.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变主色并测量实际文字对比",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "色相 150°",
+        "type": "range",
+        "initial": "150",
+        "min": "0",
+        "max": "360",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-theme-contrast/recommended",
+      "knowledgeId": "quality-rule/book-theme-contrast",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-theme-contrast/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/recommended/Demo.jsx",
+      "description": "角色色从同一色相构成；把浏览器实际渲染的前景和底色换算为相对亮度后比较。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-theme-contrast/avoid",
+      "knowledgeId": "quality-rule/book-theme-contrast",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-theme-contrast/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/avoid/Demo.jsx",
+      "description": "将中间色阶直接用于正文，改变色相时读数可能低于普通文字要求。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-theme-contrast/comparison",
+      "knowledgeId": "quality-rule/book-theme-contrast",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-theme-contrast/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/comparison/Demo.jsx",
+      "description": "改变主色并测量实际文字对比"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

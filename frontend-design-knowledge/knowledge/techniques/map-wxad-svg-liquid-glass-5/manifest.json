@@ -1,0 +1,115 @@
+{
+  "id": "technique/map-wxad-svg-liquid-glass-5",
+  "name": "在采用复杂滤镜前评估回退",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/svg-liquid-glass",
+      "articleUrl": "https://wxad.design/abc/svg-liquid-glass",
+      "author": "Aragakey.",
+      "section": "相关问题",
+      "sectionId": "相关问题",
+      "locator": "https://wxad.design/abc/svg-liquid-glass#%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98",
+      "verification": "article",
+      "sectionHash": "4511f9abce6dff61beb031ea139d1080be0bb5f46b866a5f1892be88fbe3eae2",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/manifest.json",
+  "rulePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/rule.md",
+  "summary": "作者记录 SVG 折射模拟的兼容、像素锯齿和尺寸变化计算成本。",
+  "implementationFiles": [
+    "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/Component.jsx",
+    "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/styles.css",
+    "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换 SVG 滤镜和静态回退",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "启用位移滤镜",
+        "type": "checkbox",
+        "initial": true
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-wxad-svg-liquid-glass-5/recommended",
+      "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/recommended/Demo.jsx",
+      "description": "用 SVG 位移滤镜处理局部装饰层，支持检测和开关共同决定回退；标签拥有独立可读表面。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-wxad-svg-liquid-glass-5/avoid",
+      "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/avoid/Demo.jsx",
+      "description": "把文字一同放进滤镜，关闭效果后仍用透明文字底板。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-wxad-svg-liquid-glass-5/comparison",
+      "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/comparison/Demo.jsx",
+      "description": "切换 SVG 滤镜和静态回退"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

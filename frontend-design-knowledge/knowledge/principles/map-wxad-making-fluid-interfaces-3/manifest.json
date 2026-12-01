@@ -1,0 +1,116 @@
+{
+  "id": "principle/map-wxad-making-fluid-interfaces-3",
+  "name": "过渡中保持继续操作的能力",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/making-fluid-interfaces",
+      "articleUrl": "https://wxad.design/abc/making-fluid-interfaces",
+      "author": "Aragakey.",
+      "section": "可打断，可反悔",
+      "sectionId": "可打断，可反悔",
+      "locator": "https://wxad.design/abc/making-fluid-interfaces#%E5%8F%AF%E6%89%93%E6%96%AD%EF%BC%8C%E5%8F%AF%E5%8F%8D%E6%82%94",
+      "verification": "article",
+      "sectionHash": "d603bc2f324f7a337afbc9db3d6dde0da54efd6417bbf979e529373cd33b92a8",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/rule.md",
+  "summary": "互动式过渡进行时用户仍可取消和返回，应用应延续当前状态。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-making-fluid-interfaces-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-making-fluid-interfaces-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-making-fluid-interfaces-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-interactive-design-in-ai-13.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在途中反向切换",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "慢放",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-making-fluid-interfaces-3/recommended",
+      "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/recommended/Demo.jsx",
+      "description": "CSS 从当前计算位置重新定向，可慢放并比较进入与在场移动。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-making-fluid-interfaces-3/avoid",
+      "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/avoid/Demo.jsx",
+      "description": "每次切换用新节点从端点重播，反向时出现位置跳跃。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-making-fluid-interfaces-3/comparison",
+      "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/comparison/Demo.jsx",
+      "description": "在途中反向切换"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

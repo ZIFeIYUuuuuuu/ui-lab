@@ -1,0 +1,95 @@
+{
+  "originalRecord": {
+    "id": "principle/book-preserve-chroma",
+    "name": "调明度时同时观察色彩强度",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "color-system"
+    ],
+    "sourceComponentTypes": [],
+    "description": "HSL 两端显色弱，可适度补偿饱和度或小幅旋转色相，并用实际样本比较。",
+    "rationale": "相同 HSL 数字不保证同样的视觉感受。",
+    "applicableScenarios": [
+      "主色深浅层和品牌状态"
+    ],
+    "unsuitableScenarios": [
+      "不要让不同语义色因旋转混淆，检查色域与对比"
+    ],
+    "relatedComponents": [
+      "color-system"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 133,
+        "pdfPage": 147,
+        "sectionTitle": "不要让亮度扼杀饱和度",
+        "locator": "local-book:refactoring-ui-book#page=147",
+        "evidenceReference": "preserve-chroma",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 136,
+        "pdfPage": 150,
+        "sectionTitle": "不要让亮度扼杀饱和度",
+        "locator": "local-book:refactoring-ui-book#page=150",
+        "evidenceReference": "visual/hue-vs-lightness",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "c250abe989d3bee27973ddc4bc5a39e407258c802174f8e1186b85c146251d9e",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 133,
+      "pdfPage": 147,
+      "sectionTitle": "不要让亮度扼杀饱和度",
+      "locator": "local-book:refactoring-ui-book#page=147",
+      "evidenceReference": "preserve-chroma",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 136,
+      "pdfPage": 150,
+      "sectionTitle": "不要让亮度扼杀饱和度",
+      "locator": "local-book:refactoring-ui-book#page=150",
+      "evidenceReference": "visual/hue-vs-lightness",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

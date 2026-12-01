@@ -1,0 +1,137 @@
+{
+  "id": "principle/book-predefine-shades",
+  "name": "用真实角色锚定色阶",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "color-system",
+    "design-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-predefine-shades/manifest.json",
+  "rulePath": "knowledge/principles/book-predefine-shades/rule.md",
+  "summary": "先定基色和两端；中性阶从深文字和浅背景出发，再补中间，最后在 UI 中校正。",
+  "implementationFiles": [
+    "knowledge/principles/book-predefine-shades/implementation/Component.jsx",
+    "knowledge/principles/book-predefine-shades/implementation/styles.css",
+    "knowledge/principles/book-predefine-shades/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-colored-bg.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变主色并测量实际文字对比",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "色相 150°",
+        "type": "range",
+        "initial": "150",
+        "min": "0",
+        "max": "360",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-predefine-shades/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-predefine-shades/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-predefine-shades/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-predefine-shades/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-predefine-shades/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-predefine-shades/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-predefine-shades/recommended",
+      "knowledgeId": "principle/book-predefine-shades",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-predefine-shades/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-predefine-shades/examples/recommended/Demo.jsx",
+      "description": "角色色从同一色相构成；把浏览器实际渲染的前景和底色换算为相对亮度后比较。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-predefine-shades/avoid",
+      "knowledgeId": "principle/book-predefine-shades",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-predefine-shades/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-predefine-shades/examples/avoid/Demo.jsx",
+      "description": "将中间色阶直接用于正文，改变色相时读数可能低于普通文字要求。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-predefine-shades/comparison",
+      "knowledgeId": "principle/book-predefine-shades",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-predefine-shades/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-predefine-shades/examples/comparison/Demo.jsx",
+      "description": "改变主色并测量实际文字对比"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

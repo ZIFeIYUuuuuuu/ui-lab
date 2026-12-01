@@ -1,0 +1,102 @@
+{
+  "originalRecord": {
+    "id": "principle/book-enrich-defaults",
+    "name": "优先强化已有控件与标记",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "radio",
+      "checkbox",
+      "form"
+    ],
+    "sourceComponentTypes": [
+      "radio",
+      "checkbox"
+    ],
+    "description": "选择有内容意义的图标，原生控件可以用品牌色改变已选状态。",
+    "rationale": "已有元素的变化能提供精致感而不增加新噪声。",
+    "applicableScenarios": [
+      "列表、引用、单选框和复选框"
+    ],
+    "unsuitableScenarios": [
+      "定制后应保留原语可访问性"
+    ],
+    "relatedComponents": [
+      "radio",
+      "checkbox",
+      "form"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 192,
+        "pdfPage": 208,
+        "sectionTitle": "为默认设置充电",
+        "locator": "local-book:refactoring-ui-book#page=208",
+        "evidenceReference": "enrich-defaults",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 192,
+        "pdfPage": 208,
+        "sectionTitle": "为默认设置充电",
+        "locator": "local-book:refactoring-ui-book#page=208",
+        "evidenceReference": "visual/icon-default",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "3f9c7a5c85ed617ce0c4534d810f99c878f6b6573654292defc4c3f376267a6a",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "enrich-defaults",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "visual/icon-default",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

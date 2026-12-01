@@ -1,0 +1,70 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-making-fluid-interfaces-3",
+    "name": "过渡中保持继续操作的能力",
+    "componentTypes": [
+      "card"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "可快速关开、来回切换或反复抓取的界面",
+      "implementation": "从当前视觉值重定向，处理打开一半关闭和紧接着重开的序列。",
+      "tradeOff": "可取消的视觉过渡仍需和不可撤销业务操作分开建模。",
+      "counterexample": "点击打开后禁用关闭按钮，直到完整播放入场。"
+    },
+    "kind": "principle",
+    "description": "互动式过渡进行时用户仍可取消和返回，应用应延续当前状态。",
+    "rationale": "从当前视觉值重定向，处理打开一半关闭和紧接着重开的序列。",
+    "applicableScenarios": [
+      "可快速关开、来回切换或反复抓取的界面"
+    ],
+    "unsuitableScenarios": [
+      "点击打开后禁用关闭按钮，直到完整播放入场。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/making-fluid-interfaces",
+        "articleUrl": "https://wxad.design/abc/making-fluid-interfaces",
+        "author": "Aragakey.",
+        "section": "可打断，可反悔",
+        "sectionId": "可打断，可反悔",
+        "locator": "https://wxad.design/abc/making-fluid-interfaces#%E5%8F%AF%E6%89%93%E6%96%AD%EF%BC%8C%E5%8F%AF%E5%8F%8D%E6%82%94",
+        "verification": "article",
+        "sectionHash": "d603bc2f324f7a337afbc9db3d6dde0da54efd6417bbf979e529373cd33b92a8",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "4a673eb5e5523eed0bc6c1562a6085392e1aabb693d9889e07742d359451c334",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/making-fluid-interfaces",
+      "articleUrl": "https://wxad.design/abc/making-fluid-interfaces",
+      "author": "Aragakey.",
+      "section": "可打断，可反悔",
+      "sectionId": "可打断，可反悔",
+      "locator": "https://wxad.design/abc/making-fluid-interfaces#%E5%8F%AF%E6%89%93%E6%96%AD%EF%BC%8C%E5%8F%AF%E5%8F%8D%E6%82%94",
+      "verification": "article",
+      "sectionHash": "d603bc2f324f7a337afbc9db3d6dde0da54efd6417bbf979e529373cd33b92a8",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

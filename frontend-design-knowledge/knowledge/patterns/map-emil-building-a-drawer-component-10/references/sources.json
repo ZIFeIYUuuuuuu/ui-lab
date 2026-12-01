@@ -1,0 +1,72 @@
+{
+  "originalRecord": {
+    "id": "pattern/map-emil-building-a-drawer-component-10",
+    "name": "抽屉停点提供稳定的层级位置",
+    "componentTypes": [
+      "drawer",
+      "input"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "interaction-patterns",
+      "applicability": "地图详情或内容面板需要预览、展开等状态时",
+      "implementation": "定义有序停点，按速度和位置决策，给键盘用户同等切换入口。",
+      "tradeOff": "更多状态使方向判断和键盘逻辑复杂，窄屏需适配内容高度。",
+      "counterexample": "多档抽屉每次激活自动跳过半展开状态且没有恢复入口。"
+    },
+    "kind": "pattern",
+    "description": "作者说明抽屉可固定于多个可操作高度，而释放行为受拖拽位置和速度影响。",
+    "visualCharacteristics": [],
+    "interactionCharacteristics": [
+      "作者说明抽屉可固定于多个可操作高度，而释放行为受拖拽位置和速度影响。"
+    ],
+    "applicableScenarios": [
+      "地图详情或内容面板需要预览、展开等状态时"
+    ],
+    "constraints": [
+      "更多状态使方向判断和键盘逻辑复杂，窄屏需适配内容高度。"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "constraints": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Snap points",
+        "sectionId": "snap-points",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+        "verification": "article",
+        "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "105c14804d55ab6e46040da26369c0fa2ca5dcc5a6619bfb46215d34def32217",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Snap points",
+      "sectionId": "snap-points",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+      "verification": "article",
+      "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

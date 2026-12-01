@@ -1,0 +1,132 @@
+{
+  "id": "principle/book-neutral-temperature",
+  "name": "让中性阶的色温一致",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "color-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-neutral-temperature/manifest.json",
+  "rulePath": "knowledge/principles/book-neutral-temperature/rule.md",
+  "summary": "灰色可带少量蓝或暖色倾向，深浅两端按感知补偿。",
+  "implementationFiles": [
+    "knowledge/principles/book-neutral-temperature/implementation/Component.jsx",
+    "knowledge/principles/book-neutral-temperature/implementation/styles.css",
+    "knowledge/principles/book-neutral-temperature/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换暖灰和冷灰表面",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "暖灰",
+        "type": "checkbox",
+        "initial": true
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-neutral-temperature/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-neutral-temperature/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-neutral-temperature/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-neutral-temperature/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-neutral-temperature/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-neutral-temperature/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-neutral-temperature/recommended",
+      "knowledgeId": "principle/book-neutral-temperature",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-neutral-temperature/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-neutral-temperature/examples/recommended/Demo.jsx",
+      "description": "背景、边缘与正文共享低饱和色相，深浅两端保留温度连续性。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-neutral-temperature/avoid",
+      "knowledgeId": "principle/book-neutral-temperature",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-neutral-temperature/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-neutral-temperature/examples/avoid/Demo.jsx",
+      "description": "中间几阶突然切换冷暖色相，叠放时显得脏杂。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-neutral-temperature/comparison",
+      "knowledgeId": "principle/book-neutral-temperature",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-neutral-temperature/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-neutral-temperature/examples/comparison/Demo.jsx",
+      "description": "切换暖灰和冷灰表面"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

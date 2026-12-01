@@ -1,0 +1,145 @@
+{
+  "id": "principle/book-spacing-scale",
+  "name": "间距和尺寸采用有区分度的尺度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "design-system",
+    "card",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-spacing-scale/manifest.json",
+  "rulePath": "knowledge/principles/book-spacing-scale/rule.md",
+  "summary": "小尺度值可更密集，大尺度之间保持更明显的差距。",
+  "implementationFiles": [
+    "knowledge/principles/book-spacing-scale/implementation/Component.jsx",
+    "knowledge/principles/book-spacing-scale/implementation/styles.css",
+    "knowledge/principles/book-spacing-scale/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-start-spacious.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "调整密度并填写字段",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "紧凑排列",
+        "type": "checkbox",
+        "initial": false
+      },
+      {
+        "name": "印件名称",
+        "type": "text",
+        "initial": ""
+      },
+      {
+        "name": "纸张规格",
+        "type": "text",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-spacing-scale/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-spacing-scale/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-spacing-scale/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-spacing-scale/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-spacing-scale/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-spacing-scale/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-spacing-scale/recommended",
+      "knowledgeId": "principle/book-spacing-scale",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-spacing-scale/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-spacing-scale/examples/recommended/Demo.jsx",
+      "description": "标签、输入和错误属于同一组，组间距大于组内距，切换密度仍保留比例。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-spacing-scale/avoid",
+      "knowledgeId": "principle/book-spacing-scale",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-spacing-scale/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-spacing-scale/examples/avoid/Demo.jsx",
+      "description": "相邻字段与字段自己的说明距离相同，错误信息出现时分组更模糊。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-spacing-scale/comparison",
+      "knowledgeId": "principle/book-spacing-scale",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-spacing-scale/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-spacing-scale/examples/comparison/Demo.jsx",
+      "description": "调整密度并填写字段"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

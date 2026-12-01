@@ -1,0 +1,70 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-making-fun-interfaces-4",
+    "name": "让确认页的视觉重点回到动作",
+    "componentTypes": [
+      "button"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "visual-hierarchy",
+      "applicability": "需要在结果预览中明确唯一下一步时",
+      "implementation": "保持内容可读，用更小的对比和更少的运动给次要提示降权。",
+      "tradeOff": "过度褪色可能丢失被选中的语义或文字对比。",
+      "counterexample": "所有选项、装饰和主按钮用同样高饱和度闪动。"
+    },
+    "kind": "principle",
+    "description": "作者减弱投票确认气泡的色彩和高亮，让底部按钮成为下一步入口。",
+    "rationale": "保持内容可读，用更小的对比和更少的运动给次要提示降权。",
+    "applicableScenarios": [
+      "需要在结果预览中明确唯一下一步时"
+    ],
+    "unsuitableScenarios": [
+      "所有选项、装饰和主按钮用同样高饱和度闪动。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/making-fun-interfaces",
+        "articleUrl": "https://wxad.design/abc/making-fun-interfaces",
+        "author": "Aragakey.",
+        "section": "确认",
+        "sectionId": "确认",
+        "locator": "https://wxad.design/abc/making-fun-interfaces#%E7%A1%AE%E8%AE%A4",
+        "verification": "article",
+        "sectionHash": "631552e6a8810946de0355752fde01b28e1604af0fa2a584fdb5d3e564c9a853",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "fe4302fc54bf55c2a8e335c16680a159b2af04e8c544b16945372cb5f77c1688",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/making-fun-interfaces",
+      "articleUrl": "https://wxad.design/abc/making-fun-interfaces",
+      "author": "Aragakey.",
+      "section": "确认",
+      "sectionId": "确认",
+      "locator": "https://wxad.design/abc/making-fun-interfaces#%E7%A1%AE%E8%AE%A4",
+      "verification": "article",
+      "sectionHash": "631552e6a8810946de0355752fde01b28e1604af0fa2a584fdb5d3e564c9a853",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "principle/book-preserve-chroma",
+  "name": "调明度时同时观察色彩强度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "color-system"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 133,
+      "pdfPage": 147,
+      "sectionTitle": "不要让亮度扼杀饱和度",
+      "locator": "local-book:refactoring-ui-book#page=147",
+      "evidenceReference": "preserve-chroma",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 136,
+      "pdfPage": 150,
+      "sectionTitle": "不要让亮度扼杀饱和度",
+      "locator": "local-book:refactoring-ui-book#page=150",
+      "evidenceReference": "visual/hue-vs-lightness",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-preserve-chroma/manifest.json",
+  "rulePath": "knowledge/principles/book-preserve-chroma/rule.md",
+  "summary": "HSL 两端显色弱，可适度补偿饱和度或小幅旋转色相，并用实际样本比较。",
+  "implementationFiles": [
+    "knowledge/principles/book-preserve-chroma/implementation/Component.jsx",
+    "knowledge/principles/book-preserve-chroma/implementation/styles.css",
+    "knowledge/principles/book-preserve-chroma/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "调节明度并比较补偿前后的色样",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "明度",
+        "type": "range",
+        "initial": "82",
+        "min": "8",
+        "max": "92",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-preserve-chroma/recommended",
+      "knowledgeId": "principle/book-preserve-chroma",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-preserve-chroma/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-preserve-chroma/examples/recommended/Demo.jsx",
+      "description": "越靠近明暗两端，越在有限范围内补偿饱和度；并排检查实际色样。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-preserve-chroma/avoid",
+      "knowledgeId": "principle/book-preserve-chroma",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-preserve-chroma/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-preserve-chroma/examples/avoid/Demo.jsx",
+      "description": "仅改变 HSL 明度，始终使用同一饱和度。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-preserve-chroma/comparison",
+      "knowledgeId": "principle/book-preserve-chroma",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-preserve-chroma/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-preserve-chroma/examples/comparison/Demo.jsx",
+      "description": "调节明度并比较补偿前后的色样"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

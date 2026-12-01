@@ -1,0 +1,114 @@
+{
+  "id": "principle/map-wxad-quality-of-ui-4",
+  "name": "从一个交互手法提炼完整取舍",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "form"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/quality-of-ui",
+      "articleUrl": "https://wxad.design/abc/quality-of-ui",
+      "author": "Aragakey.",
+      "section": "完整化",
+      "sectionId": "完整化",
+      "locator": "https://wxad.design/abc/quality-of-ui#%E5%AE%8C%E6%95%B4%E5%8C%96",
+      "verification": "article",
+      "sectionHash": "c7a0eade6fb1a3bb0020d4c7ed775f7cdf6728e5e5e6f62de93f0f7e2cd39646",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-quality-of-ui-4/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-quality-of-ui-4/rule.md",
+  "summary": "作者把同一过渡语言放进多类组件观察，通过复用和验证建立质量标尺。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-quality-of-ui-4/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-quality-of-ui-4/implementation/styles.css",
+    "knowledge/principles/map-wxad-quality-of-ui-4/implementation/usage-example.jsx",
+    "knowledge/interactions/hover-fill/implementation/Component.jsx",
+    "knowledge/interactions/hover-fill/implementation/styles.css",
+    "knowledge/interactions/hover-fill/implementation/usage-example.jsx",
+    "knowledge/interactions/hover-fill/examples/recommended/Demo.jsx",
+    "knowledge/interactions/hover-fill/examples/avoid/Demo.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "连续经过同组按钮",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-quality-of-ui-4/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-quality-of-ui-4/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-quality-of-ui-4/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-quality-of-ui-4/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-quality-of-ui-4/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-quality-of-ui-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-quality-of-ui-4/recommended",
+      "knowledgeId": "principle/map-wxad-quality-of-ui-4",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-quality-of-ui-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-quality-of-ui-4/examples/recommended/Demo.jsx",
+      "description": "观察背景从前一按钮移动至后一按钮，并检查跨组和焦点行为。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-quality-of-ui-4/avoid",
+      "knowledgeId": "principle/map-wxad-quality-of-ui-4",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-quality-of-ui-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-quality-of-ui-4/examples/avoid/Demo.jsx",
+      "description": "逐项独立绘制悬停反馈，组间缺少连续性。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-quality-of-ui-4/comparison",
+      "knowledgeId": "principle/map-wxad-quality-of-ui-4",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-quality-of-ui-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-quality-of-ui-4/examples/comparison/Demo.jsx",
+      "description": "连续经过同组按钮"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

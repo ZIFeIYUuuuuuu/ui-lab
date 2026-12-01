@@ -1,0 +1,116 @@
+{
+  "id": "principle/map-wxad-wxad-21",
+  "name": "卡片到详情保持图像身份",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/wxad",
+      "articleUrl": "https://wxad.design/abc/wxad",
+      "author": "Aragakey.",
+      "section": "容器放大",
+      "sectionId": "容器放大",
+      "locator": "https://wxad.design/abc/wxad#%E5%AE%B9%E5%99%A8%E6%94%BE%E5%A4%A7",
+      "verification": "article",
+      "sectionHash": "991d312bfef57ca5ac01f75e30586a9dc5401d3a22c1f0ef1b71d406900572e5",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-wxad-21/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-wxad-21/rule.md",
+  "summary": "案例分别变换背景、图片容器、图片和蒙版，让不同裁切比例的缩略图仍能连续过渡。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-wxad-21/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-wxad-21/implementation/styles.css",
+    "knowledge/principles/map-wxad-wxad-21/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-wxad-21.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "放大或缩回同一张肖像",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad-21/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad-21/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad-21/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad-21/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad-21/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-wxad-21/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-wxad-21/recommended",
+      "knowledgeId": "principle/map-wxad-wxad-21",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-wxad-21/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-wxad-21/examples/recommended/Demo.jsx",
+      "description": "保留同一按钮和图像节点，从当前位置调整宽度、裁切并允许反向输入。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-wxad-21/avoid",
+      "knowledgeId": "principle/map-wxad-wxad-21",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-wxad-21/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-wxad-21/examples/avoid/Demo.jsx",
+      "description": "重新挂载图像并切换裁切中心，难以追踪同一对象。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-wxad-21/comparison",
+      "knowledgeId": "principle/map-wxad-wxad-21",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-wxad-21/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-wxad-21/examples/comparison/Demo.jsx",
+      "description": "放大或缩回同一张肖像"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

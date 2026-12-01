@@ -1,0 +1,200 @@
+{
+  "id": "recipe/compact-action-card",
+  "name": "紧凑工作台中的可操作卡片",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "card"
+  ],
+  "relatedKnowledge": [
+    "principle/action-hierarchy",
+    "interaction/hover-fill"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "1. Use color and weight to create hierarchy instead of size",
+      "sectionId": "hierarchy",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "7. Not every button needs a background color",
+      "sectionId": "actions",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "悬浮填充 HoverFill",
+      "sectionId": "悬浮填充-hoverfill",
+      "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
+      "verification": "article",
+      "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "共享背景",
+      "sectionId": "共享背景",
+      "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+      "verification": "article",
+      "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量卡片",
+      "sectionId": "作为轻量卡片",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
+      "verification": "article",
+      "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量输入框",
+      "sectionId": "作为轻量输入框",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+      "verification": "article",
+      "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "标签页 Tabs",
+      "sectionId": "标签页-tabs",
+      "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+      "verification": "article",
+      "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/compact-action-card/manifest.json",
+  "rulePath": "knowledge/recipes/compact-action-card/rule.md",
+  "summary": "多个相邻卡片都是可进入的条目，默认视觉需要克制。",
+  "implementationFiles": [
+    "knowledge/recipes/compact-action-card/implementation/Component.jsx",
+    "knowledge/recipes/compact-action-card/implementation/styles.css",
+    "knowledge/recipes/compact-action-card/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/compact-action-card.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "收窄卡片并执行归档",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "可用宽度",
+        "type": "range",
+        "initial": "330",
+        "min": "170",
+        "max": "500",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/recipe--compact-action-card/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/recipe--compact-action-card/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/recipe--compact-action-card/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/recipe--compact-action-card/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/recipe--compact-action-card/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/recipe--compact-action-card/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/compact-action-card/recommended",
+      "knowledgeId": "recipe/compact-action-card",
+      "variant": "recommended",
+      "path": "knowledge/recipes/compact-action-card/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/compact-action-card/examples/recommended/Demo.jsx",
+      "description": "卡片按内容限宽，字号与内距独立变化，主动作紧邻对象。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/compact-action-card/avoid",
+      "knowledgeId": "recipe/compact-action-card",
+      "variant": "avoid",
+      "path": "knowledge/recipes/compact-action-card/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/compact-action-card/examples/avoid/Demo.jsx",
+      "description": "固定宽度和大内距挤压卡片，主动作与对象分离。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/compact-action-card/comparison",
+      "knowledgeId": "recipe/compact-action-card",
+      "variant": "comparison",
+      "path": "knowledge/recipes/compact-action-card/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/compact-action-card/examples/comparison/Demo.jsx",
+      "description": "收窄卡片并执行归档"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

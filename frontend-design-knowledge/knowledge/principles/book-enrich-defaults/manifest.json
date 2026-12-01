@@ -1,0 +1,145 @@
+{
+  "id": "principle/book-enrich-defaults",
+  "name": "优先强化已有控件与标记",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "radio",
+    "checkbox",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-empty-state"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "enrich-defaults",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "visual/icon-default",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-enrich-defaults/manifest.json",
+  "rulePath": "knowledge/principles/book-enrich-defaults/rule.md",
+  "summary": "选择有内容意义的图标，原生控件可以用品牌色改变已选状态。",
+  "implementationFiles": [
+    "knowledge/principles/book-enrich-defaults/implementation/Component.jsx",
+    "knowledge/principles/book-enrich-defaults/implementation/styles.css",
+    "knowledge/principles/book-enrich-defaults/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-enrich-defaults.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择校对项目",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "封面",
+        "type": "checkbox",
+        "initial": true
+      },
+      {
+        "name": "目录",
+        "type": "checkbox",
+        "initial": false
+      },
+      {
+        "name": "正文",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-enrich-defaults/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-enrich-defaults/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-enrich-defaults/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-enrich-defaults/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-enrich-defaults/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-enrich-defaults/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-enrich-defaults/recommended",
+      "knowledgeId": "principle/book-enrich-defaults",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-enrich-defaults/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-enrich-defaults/examples/recommended/Demo.jsx",
+      "description": "保留原生复选框，以低对比表面和单条强调边标记选中组。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-enrich-defaults/avoid",
+      "knowledgeId": "principle/book-enrich-defaults",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-enrich-defaults/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-enrich-defaults/examples/avoid/Demo.jsx",
+      "description": "每一行都使用强调边、强纹理和高对比分隔，削弱选中项的独特线索。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-enrich-defaults/comparison",
+      "knowledgeId": "principle/book-enrich-defaults",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-enrich-defaults/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-enrich-defaults/examples/comparison/Demo.jsx",
+      "description": "选择校对项目"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

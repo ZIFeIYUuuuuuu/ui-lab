@@ -1,0 +1,66 @@
+{
+  "originalRecord": {
+    "id": "technique/map-wxad-svg-liquid-glass-5",
+    "name": "在采用复杂滤镜前评估回退",
+    "componentTypes": [
+      "button"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "考虑加入复杂光学效果或过滤器时",
+      "implementation": "从支持检测、静态背景、可读性和低性能设备体验倒推是否采用。",
+      "tradeOff": "复杂滤镜的视觉辨识度伴随绘制和兼容成本。",
+      "counterexample": "正文的文字和主要操作依赖滤镜才能读清。"
+    },
+    "kind": "technique",
+    "description": "作者记录 SVG 折射模拟的兼容、像素锯齿和尺寸变化计算成本。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "复杂滤镜的视觉辨识度伴随绘制和兼容成本。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/svg-liquid-glass",
+        "articleUrl": "https://wxad.design/abc/svg-liquid-glass",
+        "author": "Aragakey.",
+        "section": "相关问题",
+        "sectionId": "相关问题",
+        "locator": "https://wxad.design/abc/svg-liquid-glass#%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98",
+        "verification": "article",
+        "sectionHash": "4511f9abce6dff61beb031ea139d1080be0bb5f46b866a5f1892be88fbe3eae2",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "464f9223413ea43f8aa7605fecaf548086933774d53ecf2ead73db4fa1de2aa6",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/svg-liquid-glass",
+      "articleUrl": "https://wxad.design/abc/svg-liquid-glass",
+      "author": "Aragakey.",
+      "section": "相关问题",
+      "sectionId": "相关问题",
+      "locator": "https://wxad.design/abc/svg-liquid-glass#%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98",
+      "verification": "article",
+      "sectionHash": "4511f9abce6dff61beb031ea139d1080be0bb5f46b866a5f1892be88fbe3eae2",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

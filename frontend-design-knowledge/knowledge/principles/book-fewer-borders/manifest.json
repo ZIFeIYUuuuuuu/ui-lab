@@ -1,0 +1,146 @@
+{
+  "id": "principle/book-fewer-borders",
+  "name": "先试间距、背景差和阴影做分隔",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "table",
+    "dialog"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 206,
+      "pdfPage": 222,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=222",
+      "evidenceReference": "fewer-borders",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 209,
+      "pdfPage": 225,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=225",
+      "evidenceReference": "visual/border-alternatives",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-fewer-borders/manifest.json",
+  "rulePath": "knowledge/principles/book-fewer-borders/rule.md",
+  "summary": "共同的表面差异和适当间距可代替重复边线；边界仍不清晰时保留必要线条。",
+  "implementationFiles": [
+    "knowledge/principles/book-fewer-borders/implementation/Component.jsx",
+    "knowledge/principles/book-fewer-borders/implementation/styles.css",
+    "knowledge/principles/book-fewer-borders/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-enrich-defaults.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择校对项目",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "封面",
+        "type": "checkbox",
+        "initial": true
+      },
+      {
+        "name": "目录",
+        "type": "checkbox",
+        "initial": false
+      },
+      {
+        "name": "正文",
+        "type": "checkbox",
+        "initial": false
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-fewer-borders/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-fewer-borders/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-fewer-borders/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-fewer-borders/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-fewer-borders/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-fewer-borders/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-fewer-borders/recommended",
+      "knowledgeId": "principle/book-fewer-borders",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-fewer-borders/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-fewer-borders/examples/recommended/Demo.jsx",
+      "description": "保留原生复选框，以低对比表面和单条强调边标记选中组。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-fewer-borders/avoid",
+      "knowledgeId": "principle/book-fewer-borders",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-fewer-borders/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-fewer-borders/examples/avoid/Demo.jsx",
+      "description": "每一行都使用强调边、强纹理和高对比分隔，削弱选中项的独特线索。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-fewer-borders/comparison",
+      "knowledgeId": "principle/book-fewer-borders",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-fewer-borders/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-fewer-borders/examples/comparison/Demo.jsx",
+      "description": "选择校对项目"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

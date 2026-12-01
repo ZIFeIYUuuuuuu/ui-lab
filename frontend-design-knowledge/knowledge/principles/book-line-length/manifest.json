@@ -1,0 +1,137 @@
+{
+  "id": "principle/book-line-length",
+  "name": "按阅读体验限制段落长度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "card"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 99,
+      "pdfPage": 111,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=111",
+      "evidenceReference": "line-length",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 101,
+      "pdfPage": 113,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=113",
+      "evidenceReference": "visual/line-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-line-length/manifest.json",
+  "rulePath": "knowledge/principles/book-line-length/rule.md",
+  "summary": "英文正文每行约 45–75 个字符是书中参考，可让长文本和大媒体不同宽。",
+  "implementationFiles": [
+    "knowledge/principles/book-line-length/implementation/Component.jsx",
+    "knowledge/principles/book-line-length/implementation/styles.css",
+    "knowledge/principles/book-line-length/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-type-scale.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变阅读宽度与字号",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "阅读字号 16px",
+        "type": "range",
+        "initial": "16",
+        "min": "13",
+        "max": "26",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-line-length/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-line-length/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-line-length/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-line-length/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-line-length/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-line-length/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-line-length/recommended",
+      "knowledgeId": "principle/book-line-length",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-line-length/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-line-length/examples/recommended/Demo.jsx",
+      "description": "将标题、辅助文字按基线对齐，让连续正文独立限宽；正文链接保留下划线。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-line-length/avoid",
+      "knowledgeId": "principle/book-line-length",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-line-length/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-line-length/examples/avoid/Demo.jsx",
+      "description": "混用上下居中、密集行高、过宽行长和平均字距。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-line-length/comparison",
+      "knowledgeId": "principle/book-line-length",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-line-length/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-line-length/examples/comparison/Demo.jsx",
+      "description": "改变阅读宽度与字号"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

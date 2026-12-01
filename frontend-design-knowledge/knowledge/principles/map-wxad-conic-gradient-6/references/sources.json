@@ -1,0 +1,70 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-conic-gradient-6",
+    "name": "切换时改变环形轨迹速度",
+    "componentTypes": [
+      "button"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "背景运动已经存在且切换需要给出轻量视觉回应时",
+      "implementation": "保持旋转相位连续，平滑调整角速度；减弱动态时将状态显示降为静态。",
+      "tradeOff": "持续运动消耗绘制资源，颜色和速度同时突变时主体更难识别。",
+      "counterexample": "把内容加载结果只编码进无止境加速的装饰背景。"
+    },
+    "kind": "principle",
+    "description": "作者让连续旋转在切页时短暂加速并回到匀速，以表现光线流转。",
+    "rationale": "保持旋转相位连续，平滑调整角速度；减弱动态时将状态显示降为静态。",
+    "applicableScenarios": [
+      "背景运动已经存在且切换需要给出轻量视觉回应时"
+    ],
+    "unsuitableScenarios": [
+      "把内容加载结果只编码进无止境加速的装饰背景。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/conic-gradient",
+        "articleUrl": "https://wxad.design/abc/conic-gradient",
+        "author": "Aragakey.",
+        "section": "如何加速和切换",
+        "sectionId": "如何加速和切换",
+        "locator": "https://wxad.design/abc/conic-gradient#%E5%A6%82%E4%BD%95%E5%8A%A0%E9%80%9F%E5%92%8C%E5%88%87%E6%8D%A2",
+        "verification": "article",
+        "sectionHash": "32f22046dea329579bc97ba9f327522fe9de894837840ab8008cc2f9d3427886",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "a561cb66740c816e4145a085fff216fd6a67376bfbc39c3e9f25b8d93886bfe9",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/conic-gradient",
+      "articleUrl": "https://wxad.design/abc/conic-gradient",
+      "author": "Aragakey.",
+      "section": "如何加速和切换",
+      "sectionId": "如何加速和切换",
+      "locator": "https://wxad.design/abc/conic-gradient#%E5%A6%82%E4%BD%95%E5%8A%A0%E9%80%9F%E5%92%8C%E5%88%87%E6%8D%A2",
+      "verification": "article",
+      "sectionHash": "32f22046dea329579bc97ba9f327522fe9de894837840ab8008cc2f9d3427886",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

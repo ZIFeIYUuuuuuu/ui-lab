@@ -1,0 +1,29 @@
+{
+  "id": "principle/book-choose-fonts",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 切换宿主字体",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 切换宿主字体",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/principles/book-choose-fonts/implementation/Component.jsx": "6664f33b4475368e02878e14823e62f207a9f391acbf0efbac1d315dc6fe6b3b",
+    "knowledge/principles/book-choose-fonts/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/principles/book-choose-fonts/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/shared/fieldnotes/map-wxad-font-family-8.jsx": "fd4e621c59540a9e0aadaef9e86e23ce1a9bd741e1cb27fb95319f2311759182",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}

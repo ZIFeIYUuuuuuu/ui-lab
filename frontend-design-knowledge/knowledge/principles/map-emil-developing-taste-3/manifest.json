@@ -1,0 +1,114 @@
+{
+  "id": "principle/map-emil-developing-taste-3",
+  "name": "描述可复验的设计因果",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/developing-taste",
+      "articleUrl": "https://emilkowal.ski/ui/developing-taste",
+      "author": "Emil Kowalski",
+      "section": "Think about why you like something",
+      "sectionId": "think-about-why-you-like-something",
+      "locator": "https://emilkowal.ski/ui/developing-taste#think-about-why-you-like-something",
+      "verification": "article",
+      "sectionHash": "77fc2db69afbda062bec3e44f6baa008548abc542c9b9b4d9e6036c46475b191",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-developing-taste-3/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-developing-taste-3/rule.md",
+  "summary": "作者建议把模糊的好坏判断拆解成可理解的模式与理由，并持续实践。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-developing-taste-3/implementation/Component.jsx",
+    "knowledge/principles/map-emil-developing-taste-3/implementation/styles.css",
+    "knowledge/principles/map-emil-developing-taste-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-emil-agents-with-taste-2.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "记录一次实际对照观察",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "对象、观察到的差异及复验步骤",
+        "type": "textarea",
+        "initial": ""
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-developing-taste-3/recommended",
+      "knowledgeId": "principle/map-emil-developing-taste-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-developing-taste-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/recommended/Demo.jsx",
+      "description": "在同一控件上往返操作，记录具体对象、差异和复验步骤。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-developing-taste-3/avoid",
+      "knowledgeId": "principle/map-emil-developing-taste-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-developing-taste-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/avoid/Demo.jsx",
+      "description": "只保留总体印象，难以按同一对象与动作重现判断。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-developing-taste-3/comparison",
+      "knowledgeId": "principle/map-emil-developing-taste-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-developing-taste-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/comparison/Demo.jsx",
+      "description": "记录一次实际对照观察"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

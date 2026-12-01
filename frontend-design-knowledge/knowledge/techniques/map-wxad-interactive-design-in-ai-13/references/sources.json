@@ -1,0 +1,64 @@
+{
+  "originalRecord": {
+    "id": "technique/map-wxad-interactive-design-in-ai-13",
+    "name": "用慢放定位状态衔接失败",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "交互在正常速度下只能感到模糊的不自然时",
+      "implementation": "从同一操作起点拍开始、途中和结束，标注用户输入时间并检查计算样式。",
+      "tradeOff": "单帧截图缺少时间证据，录屏还需保留设备和视口信息。",
+      "counterexample": "只对比打开后的静止画面，直接认定快速反向也能顺畅。"
+    },
+    "kind": "technique",
+    "description": "作者以录屏慢放找出跳帧、时序错位和关键帧的状态断层。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "单帧截图缺少时间证据，录屏还需保留设备和视口信息。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/interactive-design-in-ai",
+        "articleUrl": "https://wxad.design/abc/interactive-design-in-ai",
+        "author": "Aragakey.",
+        "section": "1. 用录屏的方式调试",
+        "sectionId": "1-用录屏的方式调试",
+        "locator": "https://wxad.design/abc/interactive-design-in-ai#1-%E7%94%A8%E5%BD%95%E5%B1%8F%E7%9A%84%E6%96%B9%E5%BC%8F%E8%B0%83%E8%AF%95",
+        "verification": "article",
+        "sectionHash": "339882e61ef9fbb77e7414021a73673aca17e63239a97aeed194a3e89ce1c557",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "123ed4473432c922c761a6a6f3c309309b59fe6c947bf8904e84e7afe802989a",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/interactive-design-in-ai",
+      "articleUrl": "https://wxad.design/abc/interactive-design-in-ai",
+      "author": "Aragakey.",
+      "section": "1. 用录屏的方式调试",
+      "sectionId": "1-用录屏的方式调试",
+      "locator": "https://wxad.design/abc/interactive-design-in-ai#1-%E7%94%A8%E5%BD%95%E5%B1%8F%E7%9A%84%E6%96%B9%E5%BC%8F%E8%B0%83%E8%AF%95",
+      "verification": "article",
+      "sectionHash": "339882e61ef9fbb77e7414021a73673aca17e63239a97aeed194a3e89ce1c557",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "principle/book-line-height",
+  "name": "以字号和行宽共同决定行高",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 105,
+      "pdfPage": 117,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=117",
+      "evidenceReference": "line-height",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 106,
+      "pdfPage": 119,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=119",
+      "evidenceReference": "visual/leading-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-line-height/manifest.json",
+  "rulePath": "knowledge/principles/book-line-height/rule.md",
+  "summary": "正文较小或行较长时留出更多行间距；多行大标题常可收紧。",
+  "implementationFiles": [
+    "knowledge/principles/book-line-height/implementation/Component.jsx",
+    "knowledge/principles/book-line-height/implementation/styles.css",
+    "knowledge/principles/book-line-height/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/book-type-scale.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变阅读宽度与字号",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "阅读字号 16px",
+        "type": "range",
+        "initial": "16",
+        "min": "13",
+        "max": "26",
+        "step": "1"
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-line-height/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-line-height/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-line-height/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-line-height/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-line-height/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-line-height/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-line-height/recommended",
+      "knowledgeId": "principle/book-line-height",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-line-height/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-line-height/examples/recommended/Demo.jsx",
+      "description": "将标题、辅助文字按基线对齐，让连续正文独立限宽；正文链接保留下划线。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-line-height/avoid",
+      "knowledgeId": "principle/book-line-height",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-line-height/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-line-height/examples/avoid/Demo.jsx",
+      "description": "混用上下居中、密集行高、过宽行长和平均字距。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-line-height/comparison",
+      "knowledgeId": "principle/book-line-height",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-line-height/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-line-height/examples/comparison/Demo.jsx",
+      "description": "改变阅读宽度与字号"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

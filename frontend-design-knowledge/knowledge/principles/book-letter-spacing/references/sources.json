@@ -1,0 +1,95 @@
+{
+  "originalRecord": {
+    "id": "principle/book-letter-spacing",
+    "name": "只在有语境时调整字距",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "typography"
+    ],
+    "sourceComponentTypes": [],
+    "description": "较宽正文型字体可谨慎用于紧凑大标题；拉丁全大写可给略多字距。",
+    "rationale": "不同字形辨识方式需要不同间隔。",
+    "applicableScenarios": [
+      "拉丁标题与全大写标签"
+    ],
+    "unsuitableScenarios": [
+      "不要把字距直接套给中日韩文字或其他脚本"
+    ],
+    "relatedComponents": [
+      "typography"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 115,
+        "pdfPage": 128,
+        "sectionTitle": "有效使用字母间距",
+        "locator": "local-book:refactoring-ui-book#page=128",
+        "evidenceReference": "letter-spacing",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 117,
+        "pdfPage": 130,
+        "sectionTitle": "有效使用字母间距",
+        "locator": "local-book:refactoring-ui-book#page=130",
+        "evidenceReference": "visual/uppercase-spacing",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "b3d5218321435f068eb6d10db38bcfdefbcbb07803c8ee3125a17337e7caf28f",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 115,
+      "pdfPage": 128,
+      "sectionTitle": "有效使用字母间距",
+      "locator": "local-book:refactoring-ui-book#page=128",
+      "evidenceReference": "letter-spacing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 117,
+      "pdfPage": 130,
+      "sectionTitle": "有效使用字母间距",
+      "locator": "local-book:refactoring-ui-book#page=130",
+      "evidenceReference": "visual/uppercase-spacing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

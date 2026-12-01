@@ -1,0 +1,108 @@
+{
+  "id": "technique/map-emil-great-animations-6",
+  "name": "用实际帧数据检查布局与绘制",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/great-animations",
+      "author": "Emil Kowalski",
+      "section": "Great animations are performant",
+      "sectionId": "great-animations-are-performant",
+      "locator": "https://emilkowal.ski/ui/great-animations#great-animations-are-performant",
+      "verification": "article",
+      "sectionHash": "2a9e0f5cfac3b724780462d23ac8b2a6a79e56ee40a05102b048a4e781a7241f",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-emil-great-animations-6/manifest.json",
+  "rulePath": "knowledge/techniques/map-emil-great-animations-6/rule.md",
+  "summary": "作者讨论 transform、opacity 与掉帧案例，指出页面繁重时必须考虑主线程负载。",
+  "implementationFiles": [
+    "knowledge/techniques/map-emil-great-animations-6/implementation/Component.jsx",
+    "knowledge/techniques/map-emil-great-animations-6/implementation/styles.css",
+    "knowledge/techniques/map-emil-great-animations-6/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-scroll-mock-6.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "滚动长列表并记录帧间隔",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-emil-great-animations-6/recommended",
+      "knowledgeId": "technique/map-emil-great-animations-6",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-emil-great-animations-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/recommended/Demo.jsx",
+      "description": "使用原生滚动，采样实际 rAF 间隔检查长帧。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-emil-great-animations-6/avoid",
+      "knowledgeId": "technique/map-emil-great-animations-6",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-emil-great-animations-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/avoid/Demo.jsx",
+      "description": "滚动时交错读写每一行的尺寸，观察当前设备上的间隔变化。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-emil-great-animations-6/comparison",
+      "knowledgeId": "technique/map-emil-great-animations-6",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-emil-great-animations-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/comparison/Demo.jsx",
+      "description": "滚动长列表并记录帧间隔"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

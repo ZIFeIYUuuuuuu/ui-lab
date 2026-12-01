@@ -1,0 +1,130 @@
+{
+  "id": "principle/book-flat-depth",
+  "name": "用相邻色面或硬边表达深度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "button",
+    "input"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-drawer-layering",
+    "recipe/book-input-inset"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-flat-depth/manifest.json",
+  "rulePath": "knowledge/principles/book-flat-depth/rule.md",
+  "summary": "明暗对照可表现前后和嵌入；平面风格可用短垂直硬阴影。",
+  "implementationFiles": [
+    "knowledge/principles/book-flat-depth/implementation/Component.jsx",
+    "knowledge/principles/book-flat-depth/implementation/styles.css",
+    "knowledge/principles/book-flat-depth/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "按下硬边按钮",
+    "scope": "本地工程示例",
+    "initialControls": []
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-flat-depth/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-flat-depth/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-flat-depth/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-flat-depth/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-flat-depth/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-flat-depth/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-flat-depth/recommended",
+      "knowledgeId": "principle/book-flat-depth",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-flat-depth/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-flat-depth/examples/recommended/Demo.jsx",
+      "description": "通过相邻色面和短硬边表示高程，按下时物体落向底边。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-flat-depth/avoid",
+      "knowledgeId": "principle/book-flat-depth",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-flat-depth/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-flat-depth/examples/avoid/Demo.jsx",
+      "description": "按压前后只改变文本，平面缺少相对位置线索。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-flat-depth/comparison",
+      "knowledgeId": "principle/book-flat-depth",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-flat-depth/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-flat-depth/examples/comparison/Demo.jsx",
+      "description": "按下硬边按钮"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

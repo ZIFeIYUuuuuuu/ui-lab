@@ -1,0 +1,136 @@
+{
+  "id": "principle/book-choose-fonts",
+  "name": "按主要使用尺度挑字体",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 94,
+      "pdfPage": 105,
+      "sectionTitle": "使用好的字体",
+      "locator": "local-book:refactoring-ui-book#page=105",
+      "evidenceReference": "choose-fonts",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 96,
+      "pdfPage": 107,
+      "sectionTitle": "使用好的字体",
+      "locator": "local-book:refactoring-ui-book#page=107",
+      "evidenceReference": "visual/font-body",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-choose-fonts/manifest.json",
+  "rulePath": "knowledge/principles/book-choose-fonts/rule.md",
+  "summary": "小字重阅读性，看 x-height、字重和字体在真实内容上的表现。",
+  "implementationFiles": [
+    "knowledge/principles/book-choose-fonts/implementation/Component.jsx",
+    "knowledge/principles/book-choose-fonts/implementation/styles.css",
+    "knowledge/principles/book-choose-fonts/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/map-wxad-font-family-8.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换宿主字体",
+    "scope": "本地工程示例",
+    "initialControls": [
+      {
+        "name": "宿主字体",
+        "type": "select-one",
+        "initial": "system-ui",
+        "options": [
+          "system-ui",
+          "Georgia",
+          "monospace"
+        ]
+      }
+    ]
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-choose-fonts/results.json"
+    },
+    {
+      "label": "推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-choose-fonts/recommended.png"
+    },
+    {
+      "label": "反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-choose-fonts/avoid.png"
+    },
+    {
+      "label": "并排对照",
+      "path": "reports/remaining-evidence/principle--book-choose-fonts/comparison.png"
+    },
+    {
+      "label": "390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-choose-fonts/narrow-keyboard.png"
+    },
+    {
+      "label": "连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-choose-fonts/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-choose-fonts/recommended",
+      "knowledgeId": "principle/book-choose-fonts",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-choose-fonts/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-choose-fonts/examples/recommended/Demo.jsx",
+      "description": "正文继承宿主字族，在实际字号下比较中英文字和数字。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-choose-fonts/avoid",
+      "knowledgeId": "principle/book-choose-fonts",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-choose-fonts/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-choose-fonts/examples/avoid/Demo.jsx",
+      "description": "正文强制使用另一套字体，与宿主的字体设置脱节。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-choose-fonts/comparison",
+      "knowledgeId": "principle/book-choose-fonts",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-choose-fonts/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-choose-fonts/examples/comparison/Demo.jsx",
+      "description": "切换宿主字体"
+    }
+  ],
+  "runtimeVersions": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}
