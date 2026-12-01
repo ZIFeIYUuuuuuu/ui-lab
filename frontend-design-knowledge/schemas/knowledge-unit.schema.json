@@ -1,0 +1,34 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://local.design-knowledge/schemas/knowledge-unit.schema.json",
+ "title":"Design Knowledge Unit",
+ "description":"开放 kind，原始 ID 不重写。所有路径相对仓库根。验证与规则审核分别记录。",
+ "type":"object",
+ "required":["id","name","kind","category","evidenceLevel","reviewStatus","implementationStatus","demoVerificationStatus","componentTypes","relatedKnowledge","sourceReferences","rulePath","recommendedExamples","avoidExamples","comparisonExamples","implementationFiles","libraries","supportedFrameworks","verificationEvidence"],
+ "properties":{
+  "id":{"type":"string","pattern":"^[^/]+/.+$"},
+  "name":{"type":"string","minLength":1},
+  "kind":{"type":"string","minLength":1},
+  "category":{"type":"string"},
+  "evidenceLevel":{"enum":["ORIGINAL_PRACTICE","PRINCIPLE_DERIVED"]},
+  "reviewStatus":{"type":"string"},
+  "implementationStatus":{"$ref":"#/$defs/state"},
+  "demoVerificationStatus":{"$ref":"#/$defs/state"},
+  "componentTypes":{"type":"array","items":{"type":"string"}},
+  "relatedKnowledge":{"type":"array","items":{"type":"string"}},
+  "sourceReferences":{"type":"array","items":{"type":"object"}},
+  "rulePath":{"type":"string"},
+  "recommendedExamples":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/example"}},
+  "avoidExamples":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/example"}},
+  "comparisonExamples":{"type":"array","items":{"$ref":"#/$defs/example"}},
+  "implementationFiles":{"type":"array","minItems":1,"items":{"type":"string"}},
+  "libraries":{"type":"array","items":{"type":"object","required":["name","usageStatus","registryPath"],"properties":{"name":{"type":"string"},"usageStatus":{"enum":["RESEARCHED","INTEGRATED","REJECTED"]},"registryPath":{"type":"string"}}}},
+  "supportedFrameworks":{"type":"array","items":{"type":"string"}},
+  "verificationEvidence":{"type":"array","items":{"type":"object","required":["label","path"],"properties":{"label":{"type":"string"},"path":{"type":"string"}}}}
+ },
+ "$defs":{
+  "state":{"enum":["NOT_IMPLEMENTED","IMPLEMENTED","DEMO_VERIFIED","NEEDS_FIX","VERIFIED"]},
+  "example":{"type":"object","required":["id","knowledgeId","variant","path","sourcePath"],"properties":{"id":{"type":"string"},"knowledgeId":{"type":"string"},"variant":{"enum":["recommended","avoid","comparison"]},"path":{"type":"string"},"sourcePath":{"type":"string"}}}
+ },
+ "additionalProperties":true
+}

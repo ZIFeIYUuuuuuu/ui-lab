@@ -1,0 +1,262 @@
+{
+  "original": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Stacking toasts",
+      "sectionId": "stacking-toasts",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
+      "verification": "article",
+      "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Animations",
+      "sectionId": "animations",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#animations",
+      "verification": "article",
+      "sectionHash": "8b207ff917628eb40d30657036cae03a750ed440b5123120ce34ff3dc9ed76c1",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Swiping",
+      "sectionId": "swiping",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#swiping",
+      "verification": "article",
+      "sectionHash": "26dcd178d931482e2c12befa244c6eeae975243c356d258fbe5b4ac1c72b76a2",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Expanding toasts",
+      "sectionId": "expanding-toasts",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#expanding-toasts",
+      "verification": "article",
+      "sectionHash": "a15e68f427ea9e5a7fbdc8354e702ab5fd1b9ed8a952dec8ecf85f15527904df",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "The big little details",
+      "sectionId": "the-big-little-details",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#the-big-little-details",
+      "verification": "article",
+      "sectionHash": "77e635528ab72443e742b6a52bca9c849ea2d019f52c1f74a2594c52494eb9d1",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "pattern/stacked-toast",
+    "kind": "pattern",
+    "name": "堆叠 Toast",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "toast"
+    ],
+    "description": "用固定通知区域叠放多条反馈，以位置和缩放表达深度。",
+    "visualCharacteristics": [
+      "按索引偏移纵向位置",
+      "后方通知逐级缩小"
+    ],
+    "interactionCharacteristics": [
+      "CSS transition 可以在位置变化时重定向",
+      "悬停展开时累加前序项高度与间隙",
+      "拖拽期间捕获指针，页面隐藏时暂停计时"
+    ],
+    "applicableScenarios": [
+      "连续操作反馈",
+      "可能同时出现多条通知的页面"
+    ],
+    "constraints": [
+      "需要丰富内容或阻止提交的错误应保留在原任务位置"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "多个反馈快速到达时，旧项会被重排，用户也可能来不及阅读。",
+        "designReasoning": "堆叠压缩占用，展开保留阅读路径。过渡可重定向，隐藏标签页暂停计时。",
+        "expectedOutcome": "反馈可以连续到达和撤除，用户仍能识别、展开或关闭各项。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "有限屏幕内可显示连续反馈。"
+        ],
+        "disadvantages": [
+          "堆叠时部分正文暂不可见。"
+        ],
+        "implementationCost": "协调进入、展开、倒计时暂停、拖拽、离场与移除。",
+        "structuralConstraints": [
+          "按 ID 保持项的身份，展开时基于各项实际高度。"
+        ],
+        "performanceRisks": [
+          "同一帧中重复测量和写入会冲击快速入列。"
+        ],
+        "accessibilityRisks": [
+          "仅靠悬停展开会排除键盘与触屏。批量播报可能打断读屏。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "连续保存或提交反馈。"
+        ],
+        "unsuitableScenarios": [
+          "阻塞错误、必须读完或确认的信息。"
+        ],
+        "prerequisites": [
+          "可关闭或查看的重要消息有持续可达的路径。"
+        ],
+        "componentTypes": [
+          "toast"
+        ],
+        "projectConstraints": [
+          "测试快速连发、变高内容、切标签页和拖出元素后的释放。"
+        ]
+      }
+    },
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "constraints": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-toast-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+        "author": "Emil Kowalski",
+        "section": "Stacking toasts",
+        "sectionId": "stacking-toasts",
+        "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
+        "verification": "article",
+        "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-toast-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+        "author": "Emil Kowalski",
+        "section": "Animations",
+        "sectionId": "animations",
+        "locator": "https://emilkowal.ski/ui/building-a-toast-component#animations",
+        "verification": "article",
+        "sectionHash": "8b207ff917628eb40d30657036cae03a750ed440b5123120ce34ff3dc9ed76c1",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-toast-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+        "author": "Emil Kowalski",
+        "section": "Swiping",
+        "sectionId": "swiping",
+        "locator": "https://emilkowal.ski/ui/building-a-toast-component#swiping",
+        "verification": "article",
+        "sectionHash": "26dcd178d931482e2c12befa244c6eeae975243c356d258fbe5b4ac1c72b76a2",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-toast-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+        "author": "Emil Kowalski",
+        "section": "Expanding toasts",
+        "sectionId": "expanding-toasts",
+        "locator": "https://emilkowal.ski/ui/building-a-toast-component#expanding-toasts",
+        "verification": "article",
+        "sectionHash": "a15e68f427ea9e5a7fbdc8354e702ab5fd1b9ed8a952dec8ecf85f15527904df",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-toast-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+        "author": "Emil Kowalski",
+        "section": "The big little details",
+        "sectionId": "the-big-little-details",
+        "locator": "https://emilkowal.ski/ui/building-a-toast-component#the-big-little-details",
+        "verification": "article",
+        "sectionHash": "77e635528ab72443e742b6a52bca9c849ea2d019f52c1f74a2594c52494eb9d1",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "433ca66f1cdb4a293cba17767e878478c7e8d6f7e1a39eb4e3e5d0a51f54ff7d",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [
+    {
+      "name": "sonner",
+      "version": "2.0.7",
+      "license": "MIT",
+      "github": "https://github.com/emilkowalski/sonner",
+      "documentation": "https://sonner.emilkowal.ski",
+      "checkedAt": "2026-12-01",
+      "status": "INTEGRATED_CHROMIUM_VERIFIED_WITH_GAP",
+      "licensePath": "libraries/sonner/LICENSE",
+      "peerDependencies": {
+        "react": "^18.0.0 || ^19.0.0 || ^19.0.0-rc",
+        "react-dom": "^18.0.0 || ^19.0.0 || ^19.0.0-rc"
+      },
+      "maintenanceNote": "官方 README 已核对；GitHub API 受 rate limit 限制，无法核实最新提交日期。",
+      "checks": [
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/LICENSE.md",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/LICENSE",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/README.md",
+          "httpStatus": 200
+        }
+      ],
+      "limitations": "仅验收 Chromium；真实 iOS 软键盘、读屏与其他浏览器未验证。",
+      "actualUsage": [
+        {
+          "knowledgeId": "pattern/stacked-toast",
+          "path": "knowledge/patterns/stacked-toast/implementation/Component.jsx"
+        }
+      ],
+      "verificationReport": "reports/acceptance-results.json"
+    }
+  ],
+  "currentAccessChecks": [
+    {
+      "url": "https://emilkowal.ski/ui/building-a-toast-component",
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

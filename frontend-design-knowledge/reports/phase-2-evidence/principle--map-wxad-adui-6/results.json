@@ -1,0 +1,70 @@
+{
+  "knowledgeId": "principle/map-wxad-adui-6",
+  "browser": "158.0.8127.37",
+  "status": "VERIFIED",
+  "sourceHashes": {
+    "knowledge/principles/map-wxad-adui-6/implementation/Component.jsx": "667995f092540b8c43c808346e5aecf7ba59fc29b3b4769997632b3a77f0e06e",
+    "knowledge/principles/map-wxad-adui-6/implementation/styles.css": "41ae799612468535bb8d96a6f97b794558c6fe81f69fe39873843e8f1c253aa0",
+    "knowledge/principles/map-wxad-adui-6/implementation/usage-example.jsx": "b55cc4a854ed94cf2ea6b0abbd2c80a8bf2a292e3c991397d7dedfe1541c6e5b",
+    "knowledge/shared/phase-two.css": "182387e0e64d2a9d5c28f5f452086a83905dddf94d517f326cad53f2958d050f"
+  },
+  "results": [
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "recommended：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-adui-6/examples/recommended/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "avoid：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-adui-6/examples/avoid/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "comparison：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-adui-6/examples/comparison/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-extended-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "同类开合参数、快速反向与退出完成时机",
+      "status": "PASS",
+      "detail": [
+        [
+          180
+        ],
+        [
+          180
+        ]
+      ],
+      "sourceReport": "reports/phase-2-extended-results.json"
+    }
+  ],
+  "scope": "本地真实 Chromium，鼠标/键盘/已执行的原生触摸及减少动态。原始规则仍待人工审核。"
+}

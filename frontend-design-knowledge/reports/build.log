@@ -1,0 +1,58 @@
+$ node scripts/build.mjs
+vite v7.2.4 building client environment for production...
+transforming...
+node_modules/.pnpm/@radix-ui+react-dialog@1.1.15_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dialog/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-dialog@1.1.15_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dialog/dist/index.mjs" was ignored.
+node_modules/.pnpm/sonner@2.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/sonner/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/sonner@2.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/sonner/dist/index.mjs" was ignored.
+node_modules/.pnpm/vaul@1.1.2_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/vaul/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/vaul@1.1.2_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/vaul/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-portal@1.1.9_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-portal/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-portal@1.1.9_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-portal/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-focus-guards@1.1.3_react@19.2.0/node_modules/@radix-ui/react-focus-guards/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-focus-guards@1.1.3_react@19.2.0/node_modules/@radix-ui/react-focus-guards/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-dismissable-layer@1.1.11_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-dismissable-layer@1.1.11_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-focus-scope@1.1.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-focus-scope/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-focus-scope@1.1.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-focus-scope/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-presence@1.1.5_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-presence/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-presence@1.1.5_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-presence/dist/index.mjs" was ignored.
+✓ 275 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/demo-lab/index.html                                                                0.47 kB │ gzip:   0.30 kB
+dist/knowledge/patterns/stacked-toast/examples/avoid/index.html                         0.54 kB │ gzip:   0.35 kB
+dist/knowledge/patterns/floating-drawer/examples/avoid/index.html                       0.54 kB │ gzip:   0.36 kB
+dist/knowledge/patterns/stacked-toast/examples/comparison/index.html                    0.55 kB │ gzip:   0.35 kB
+dist/knowledge/interactions/hover-fill/examples/avoid/index.html                        0.55 kB │ gzip:   0.36 kB
+dist/knowledge/principles/functional-motion/examples/avoid/index.html                   0.55 kB │ gzip:   0.37 kB
+dist/knowledge/patterns/stacked-toast/examples/recommended/index.html                   0.55 kB │ gzip:   0.35 kB
+dist/knowledge/patterns/floating-drawer/examples/comparison/index.html                  0.55 kB │ gzip:   0.36 kB
+dist/knowledge/principles/action-hierarchy/examples/avoid/index.html                    0.55 kB │ gzip:   0.38 kB
+dist/knowledge/patterns/floating-drawer/examples/recommended/index.html                 0.55 kB │ gzip:   0.36 kB
+dist/knowledge/principles/frequent-actions/examples/avoid/index.html                    0.56 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/css-hover-fill/examples/avoid/index.html                    0.56 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/drawer-dismiss/examples/avoid/index.html                    0.56 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/hover-fill/examples/comparison/index.html                   0.56 kB │ gzip:   0.37 kB
+dist/knowledge/principles/functional-motion/examples/comparison/index.html              0.56 kB │ gzip:   0.37 kB
+dist/knowledge/interactions/hover-fill/examples/recommended/index.html                  0.56 kB │ gzip:   0.37 kB
+dist/knowledge/principles/functional-motion/examples/recommended/index.html             0.56 kB │ gzip:   0.37 kB
+dist/knowledge/principles/action-hierarchy/examples/comparison/index.html               0.56 kB │ gzip:   0.38 kB
+dist/knowledge/principles/action-hierarchy/examples/recommended/index.html              0.56 kB │ gzip:   0.38 kB
+dist/knowledge/principles/frequent-actions/examples/comparison/index.html               0.57 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/dialog-click-origin/examples/avoid/index.html               0.57 kB │ gzip:   0.39 kB
+dist/knowledge/interactions/css-hover-fill/examples/comparison/index.html               0.57 kB │ gzip:   0.38 kB
+dist/knowledge/principles/frequent-actions/examples/recommended/index.html              0.57 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/drawer-dismiss/examples/comparison/index.html               0.57 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/css-hover-fill/examples/recommended/index.html              0.57 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/drawer-dismiss/examples/recommended/index.html              0.57 kB │ gzip:   0.39 kB
+dist/knowledge/principles/calibrate-design-language/examples/avoid/index.html           0.58 kB │ gzip:   0.40 kB
+dist/knowledge/interactions/dialog-click-origin/examples/comparison/index.html          0.58 kB │ gzip:   0.39 kB
+dist/knowledge/interactions/dialog-click-origin/examples/recommended/index.html         0.58 kB │ gzip:   0.39 kB
+dist/knowledge/principles/calibrate-design-language/examples/comparison/index.html      0.59 kB │ gzip:   0.40 kB
+dist/index.html                                                                         0.59 kB │ gzip:   0.39 kB
+dist/knowledge/principles/calibrate-design-language/examples/recommended/index.html     0.59 kB │ gzip:   0.40 kB
+dist/knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/index.html    0.62 kB │ gzip:   0.39 kB
+dist/assets/styles-B1gwd97y.css                                                        18.82 kB │ gzip:   4.85 kB
+dist/assets/example-DOzSxeUd.js                                                         0.86 kB │ gzip:   0.56 kB
+dist/assets/main-DwYxN3oQ.js                                                           48.82 kB │ gzip:  15.50 kB
+dist/assets/styles-C9g7Mbd8.js                                                        900.11 kB │ gzip: 182.32 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 836ms
+Static artifact includes rule articles, manifests, sources, library licenses and browser evidence.

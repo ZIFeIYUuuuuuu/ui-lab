@@ -1,0 +1,408 @@
+{
+  "browser": "158.0.8127.37",
+  "baseURL": "http://127.0.0.1:5173",
+  "results": [
+    {
+      "knowledgeId": "principle/action-hierarchy",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:03.528Z",
+      "detail": {
+        "path": "knowledge/principles/action-hierarchy/examples/recommended/index.html",
+        "screenshot": "reports/evidence/principle--action-hierarchy/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/action-hierarchy",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:04.566Z",
+      "detail": {
+        "path": "knowledge/principles/action-hierarchy/examples/avoid/index.html",
+        "screenshot": "reports/evidence/principle--action-hierarchy/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/action-hierarchy",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:05.411Z",
+      "detail": {
+        "path": "knowledge/principles/action-hierarchy/examples/comparison/index.html",
+        "screenshot": "reports/evidence/principle--action-hierarchy/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/action-hierarchy",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:06.297Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:06.593Z",
+      "detail": {
+        "path": "knowledge/principles/functional-motion/examples/recommended/index.html",
+        "screenshot": "reports/evidence/principle--functional-motion/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "avoid 页面与真实交互",
+      "status": "FAIL",
+      "at": "2026-12-01T07:58:08.653Z",
+      "error": "expect(locator).toContainText(expected) failed\n\nLocator: locator('.stage-content').getByRole('status')\nExpected substring: \"3 / 3\"\nReceived string:    \"当前步骤：1 / 3 · 装饰旋转 1600ms\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"to.have.text\" with timeout 5000ms\n  - waiting for locator('.stage-content').getByRole('status')\n    5 × locator resolved to <p role=\"status\">当前步骤：2 / 3 · 装饰旋转 1600ms</p>\n      - unexpected value \"当前步骤：2 / 3 · 装饰旋转 1600ms\"\n    4 × locator resolved to <p role=\"status\">当前步骤：1 / 3 · 装饰旋转 1600ms</p>\n      - unexpected value \"当前步骤：1 / 3 · 装饰旋转 1600ms\"\n"
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:19.886Z",
+      "detail": {
+        "path": "knowledge/principles/functional-motion/examples/comparison/index.html",
+        "screenshot": "reports/evidence/principle--functional-motion/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:21.925Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:22.162Z",
+      "detail": {
+        "path": "knowledge/principles/frequent-actions/examples/recommended/index.html",
+        "screenshot": "reports/evidence/principle--frequent-actions/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:23.028Z",
+      "detail": {
+        "path": "knowledge/principles/frequent-actions/examples/avoid/index.html",
+        "screenshot": "reports/evidence/principle--frequent-actions/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:23.947Z",
+      "detail": {
+        "path": "knowledge/principles/frequent-actions/examples/comparison/index.html",
+        "screenshot": "reports/evidence/principle--frequent-actions/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:24.801Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:25.117Z",
+      "detail": {
+        "path": "knowledge/principles/calibrate-design-language/examples/recommended/index.html",
+        "screenshot": "reports/evidence/principle--calibrate-design-language/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:26.016Z",
+      "detail": {
+        "path": "knowledge/principles/calibrate-design-language/examples/avoid/index.html",
+        "screenshot": "reports/evidence/principle--calibrate-design-language/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:26.636Z",
+      "detail": {
+        "path": "knowledge/principles/calibrate-design-language/examples/comparison/index.html",
+        "screenshot": "reports/evidence/principle--calibrate-design-language/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:27.305Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:27.607Z",
+      "detail": {
+        "path": "knowledge/patterns/floating-drawer/examples/recommended/index.html",
+        "screenshot": "reports/evidence/pattern--floating-drawer/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:31.284Z",
+      "detail": {
+        "path": "knowledge/patterns/floating-drawer/examples/avoid/index.html",
+        "screenshot": "reports/evidence/pattern--floating-drawer/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:35.021Z",
+      "detail": {
+        "path": "knowledge/patterns/floating-drawer/examples/comparison/index.html",
+        "screenshot": "reports/evidence/pattern--floating-drawer/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:38.595Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "recommended 页面与真实交互",
+      "status": "FAIL",
+      "at": "2026-12-01T07:58:38.869Z",
+      "error": "locator.hover: Timeout 7000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-sonner-toast]').last()\u001b[22m\n\u001b[2m    - locator resolved to <li tabindex=\"0\" data-index=\"3\" data-styled=\"true\" data-front=\"false\" data-mounted=\"true\" data-swiped=\"false\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-removed=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    6 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <li tabindex=\"0\" data-index=\"0\" data-front=\"true\" data-styled=\"true\" data-mounted=\"true\" data-swiped=\"false\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-removed=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n\u001b[2m    - waiting for\" http://127.0.0.1:5173/knowledge/patterns/stacked-toast/examples/recommended/index.html\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:5173/knowledge/patterns/stacked-toast/examples/recommended/index.html\"\u001b[22m\n"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:46.733Z",
+      "detail": {
+        "path": "knowledge/patterns/stacked-toast/examples/avoid/index.html",
+        "screenshot": "reports/evidence/pattern--stacked-toast/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "comparison 页面与真实交互",
+      "status": "FAIL",
+      "at": "2026-12-01T07:58:47.570Z",
+      "error": "locator.hover: Timeout 7000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-sonner-toast]').last()\u001b[22m\n\u001b[2m    - locator resolved to <li tabindex=\"0\" data-index=\"3\" data-styled=\"true\" data-front=\"false\" data-mounted=\"true\" data-swiped=\"false\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-removed=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    9 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <li tabindex=\"0\" data-index=\"0\" data-front=\"true\" data-styled=\"true\" data-mounted=\"true\" data-swiped=\"false\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-removed=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n\u001b[2m    - locator resolved to <li tabindex=\"0\" data-index=\"0\" data-front=\"true\" data-styled=\"true\" data-mounted=\"true\" data-swiped=\"false\" data-removed=\"true\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m    - element is not stable\u001b[22m\n\u001b[2m  - retrying hover action\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:55.370Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:55.738Z",
+      "detail": {
+        "path": "knowledge/interactions/hover-fill/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--hover-fill/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:57.175Z",
+      "detail": {
+        "path": "knowledge/interactions/hover-fill/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--hover-fill/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:58.528Z",
+      "detail": {
+        "path": "knowledge/interactions/hover-fill/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--hover-fill/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:58:59.950Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:00.188Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:07.176Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:09.588Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:16.374Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:16.617Z",
+      "detail": {
+        "path": "knowledge/interactions/dialog-click-origin/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--dialog-click-origin/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:17.868Z",
+      "detail": {
+        "path": "knowledge/interactions/dialog-click-origin/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--dialog-click-origin/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:18.952Z",
+      "detail": {
+        "path": "knowledge/interactions/dialog-click-origin/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--dialog-click-origin/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:20.106Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:20.511Z",
+      "detail": {
+        "path": "knowledge/interactions/css-hover-fill/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--css-hover-fill/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:21.692Z",
+      "detail": {
+        "path": "knowledge/interactions/css-hover-fill/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--css-hover-fill/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:22.760Z",
+      "detail": {
+        "path": "knowledge/interactions/css-hover-fill/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--css-hover-fill/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:23.810Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "demo-lab",
+      "scenario": "目录、筛选、源码复制与移动布局",
+      "status": "FAIL",
+      "at": "2026-12-01T07:59:23.940Z",
+      "error": "expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.knowledge-row')\nExpected: 2\nReceived: 3\nTimeout:  5000ms\n\nCall log:\n  - Expect \"to.have.count\" with timeout 5000ms\n  - waiting for locator('.knowledge-row')\n    9 × locator resolved to 3 elements\n      - unexpected value \"3\"\n"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "reduced-motion 禁用实际 WAAPI 动画",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:29.318Z",
+      "detail": null
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "触屏按钮、卡片与 Tabs",
+      "status": "PASS",
+      "at": "2026-12-01T07:59:29.914Z",
+      "detail": null
+    }
+  ]
+}

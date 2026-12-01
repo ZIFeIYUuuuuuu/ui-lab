@@ -1,0 +1,161 @@
+{
+  "id": "pattern/stacked-toast",
+  "name": "堆叠 Toast",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "toast"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Stacking toasts",
+      "sectionId": "stacking-toasts",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
+      "verification": "article",
+      "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Animations",
+      "sectionId": "animations",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#animations",
+      "verification": "article",
+      "sectionHash": "8b207ff917628eb40d30657036cae03a750ed440b5123120ce34ff3dc9ed76c1",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Swiping",
+      "sectionId": "swiping",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#swiping",
+      "verification": "article",
+      "sectionHash": "26dcd178d931482e2c12befa244c6eeae975243c356d258fbe5b4ac1c72b76a2",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Expanding toasts",
+      "sectionId": "expanding-toasts",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#expanding-toasts",
+      "verification": "article",
+      "sectionHash": "a15e68f427ea9e5a7fbdc8354e702ab5fd1b9ed8a952dec8ecf85f15527904df",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "The big little details",
+      "sectionId": "the-big-little-details",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#the-big-little-details",
+      "verification": "article",
+      "sectionHash": "77e635528ab72443e742b6a52bca9c849ea2d019f52c1f74a2594c52494eb9d1",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "DEMO_VERIFIED",
+  "manifestPath": "knowledge/patterns/stacked-toast/manifest.json",
+  "rulePath": "knowledge/patterns/stacked-toast/rule.md",
+  "summary": "用固定通知区域叠放多条反馈，以位置和缩放表达深度。",
+  "recommendedExamples": [
+    {
+      "id": "pattern/stacked-toast/recommended",
+      "knowledgeId": "pattern/stacked-toast",
+      "variant": "recommended",
+      "path": "knowledge/patterns/stacked-toast/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/stacked-toast/examples/recommended/Demo.jsx",
+      "description": "使用 Sonner 的稳定 ID、堆叠位置与缩放；悬停展开以读取实际高度不同的通知，按钮展开为触屏提供同等路径。每条通知有撤销动作和关闭按钮，可左右拖走。自动关闭不是读完保证：重要信息仍应保留在原任务里。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/stacked-toast/avoid",
+      "knowledgeId": "pattern/stacked-toast",
+      "variant": "avoid",
+      "path": "knowledge/patterns/stacked-toast/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/stacked-toast/examples/avoid/Demo.jsx",
+      "description": "反例把全部通知绝对定位到同一坐标，不按动态高度累计间距，也不给悬停展开与自动退出。连续添加长短文案，可以实际看到遮挡及删除后突然露出旧项。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/stacked-toast/comparison",
+      "knowledgeId": "pattern/stacked-toast",
+      "variant": "comparison",
+      "path": "knowledge/patterns/stacked-toast/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/stacked-toast/examples/comparison/Demo.jsx",
+      "description": "相同内容和操作入口的推荐/反例并排对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/patterns/stacked-toast/implementation/Component.jsx",
+    "knowledge/patterns/stacked-toast/implementation/styles.css",
+    "knowledge/patterns/stacked-toast/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "sonner",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/pattern--stacked-toast/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/evidence/pattern--stacked-toast/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/evidence/pattern--stacked-toast/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/evidence/pattern--stacked-toast/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/evidence/pattern--stacked-toast/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "duration": {
+      "default": 5000,
+      "unit": "ms",
+      "scope": "本地示例参数；仅动效/Toast组件使用"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,111 @@
+{
+  "knowledgeId": "pattern/stacked-toast",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/patterns/stacked-toast/implementation/Component.jsx": "d2e3c5d510d50cffb4f412047f759a73310041fa1d552dc5a118f96e2b965817",
+    "knowledge/patterns/stacked-toast/implementation/styles.css": "82467d92b37d1e8a4d9a36e5c615131b6b75e66a35df80a3f39ed14d4de65338",
+    "knowledge/patterns/stacked-toast/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "DEMO_VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:01.812Z",
+      "detail": {
+        "path": "knowledge/patterns/stacked-toast/examples/recommended/index.html",
+        "screenshot": "reports/evidence/pattern--stacked-toast/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:05.573Z",
+      "detail": {
+        "path": "knowledge/patterns/stacked-toast/examples/avoid/index.html",
+        "screenshot": "reports/evidence/pattern--stacked-toast/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:06.230Z",
+      "detail": {
+        "path": "knowledge/patterns/stacked-toast/examples/comparison/index.html",
+        "screenshot": "reports/evidence/pattern--stacked-toast/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:09.950Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "自动关闭、悬停暂停、动态高度与触屏展开",
+      "status": "PASS",
+      "detail": {
+        "measuredCards": [
+          {
+            "h": 73.6875,
+            "y": 754.3125
+          },
+          {
+            "h": 91.875,
+            "y": 648.4375
+          },
+          {
+            "h": 73.6875,
+            "y": 560.75
+          }
+        ]
+      },
+      "sourceReport": "reports/extended-results.json"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "真实标签页隐藏暂停计时",
+      "status": "NOT_TESTED",
+      "error": "运行环境中前后台页面均报告 visible；另行最小化自有 Chrome 窗口仍为 visible，无法触发真实 document.hidden 分支。未伪造 visibilitychange。",
+      "sourceReport": "reports/extended-results.json"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "完成展开后的真实布局截图",
+      "status": "PASS",
+      "detail": [
+        {
+          "y": 884.125,
+          "h": 91.875
+        },
+        {
+          "y": 796.4375,
+          "h": 73.6875
+        },
+        {
+          "y": 690.5625,
+          "h": 91.875
+        },
+        {
+          "y": 602.875,
+          "h": 73.6875
+        }
+      ],
+      "sourceReport": "reports/final-surface-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "interaction/dialog-click-origin",
+  "name": "从触发位置展开对话框",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "dialog"
+  ],
+  "relatedKnowledge": [
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "点击来源放大",
+      "sectionId": "点击来源放大",
+      "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
+      "verification": "article",
+      "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/dialog-click-origin/manifest.json",
+  "rulePath": "knowledge/interactions/dialog-click-origin/rule.md",
+  "summary": "对话框从触发点方向出现，文章演示的初始缩放为 0.8。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/dialog-click-origin/recommended",
+      "knowledgeId": "interaction/dialog-click-origin",
+      "variant": "recommended",
+      "path": "knowledge/interactions/dialog-click-origin/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/dialog-click-origin/examples/recommended/Demo.jsx",
+      "description": "指针激活时记录 clientX/clientY；键盘激活用触发器矩形中心。打开后测量 Dialog 矩形，将视口坐标减去矩形左上角得到局部 transform-origin。尺寸只测量一次，后续用 transform 和 opacity 插值。关闭时将焦点归还实际入口。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/dialog-click-origin/avoid",
+      "knowledgeId": "interaction/dialog-click-origin",
+      "variant": "avoid",
+      "path": "knowledge/interactions/dialog-click-origin/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/dialog-click-origin/examples/avoid/Demo.jsx",
+      "description": "反例不管点击位置，都从内容中心缩放。内容、对话框最终位置、触发按钮和持续时间保持一致，仅改变空间来源。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/dialog-click-origin/comparison",
+      "knowledgeId": "interaction/dialog-click-origin",
+      "variant": "comparison",
+      "path": "knowledge/interactions/dialog-click-origin/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/dialog-click-origin/examples/comparison/Demo.jsx",
+      "description": "相同内容和操作入口的推荐/反例并排对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/dialog-click-origin/implementation/Component.jsx",
+    "knowledge/interactions/dialog-click-origin/implementation/styles.css",
+    "knowledge/interactions/dialog-click-origin/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/interaction--dialog-click-origin/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/evidence/interaction--dialog-click-origin/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/evidence/interaction--dialog-click-origin/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/evidence/interaction--dialog-click-origin/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/evidence/interaction--dialog-click-origin/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "duration": {
+      "default": 220,
+      "unit": "ms",
+      "scope": "本地示例参数；仅动效/Toast组件使用"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-01"
+}

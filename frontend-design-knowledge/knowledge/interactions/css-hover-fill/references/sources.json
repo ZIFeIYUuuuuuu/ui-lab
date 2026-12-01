@@ -1,0 +1,74 @@
+{
+  "original": [
+    {
+      "sourceId": "codrops",
+      "articleId": "codrops/button-hover-animations",
+      "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+      "author": "Manoela Ilic",
+      "section": "Pan 按钮的悬停填充",
+      "sectionId": "hover-fill-demo",
+      "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L208-L230",
+      "verification": "publisher-demo",
+      "sectionHash": "35feea4a3c19e90c3973c0ff72259e533c3c80a843d36b2a8f33672ec05b60aa",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "interaction/css-hover-fill",
+    "kind": "interaction",
+    "name": "CSS 伪元素悬停过渡",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "button"
+    ],
+    "trigger": "指针悬停按钮。",
+    "behavior": "伪元素填充层向上移开，按钮文本与变化中的背景保持区分。",
+    "animation": "transform 平移",
+    "timing": "300 ms，Demo 参数",
+    "easing": "cubic-bezier(0.7, 0, 0.2, 1)",
+    "implementationTechniques": [],
+    "accessibility": [
+      "交付时为键盘焦点和普通触屏保留同等可用的状态。"
+    ],
+    "performanceConstraints": [
+      "限制动效在伪元素范围内。"
+    ],
+    "fieldEvidenceLevels": {
+      "accessibility": "PRINCIPLE_DERIVED",
+      "performanceConstraints": "PRINCIPLE_DERIVED",
+      "implementationTechniques": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "codrops",
+        "articleId": "codrops/button-hover-animations",
+        "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+        "author": "Manoela Ilic",
+        "section": "Pan 按钮的悬停填充",
+        "sectionId": "hover-fill-demo",
+        "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L208-L230",
+        "verification": "publisher-demo",
+        "sectionHash": "35feea4a3c19e90c3973c0ff72259e533c3c80a843d36b2a8f33672ec05b60aa",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "13c458b5443c81b83bdcd08ec522a84970235b7bd5f38b14221e5d7a3eb59bbb",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [],
+  "currentAccessChecks": [
+    {
+      "url": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css",
+      "status": "ACCESSIBLE",
+      "note": "核对指定 commit；原始文章历史 403 不覆盖。"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "original": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "点击来源放大",
+      "sectionId": "点击来源放大",
+      "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
+      "verification": "article",
+      "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "interaction/dialog-click-origin",
+    "kind": "interaction",
+    "name": "从触发位置展开对话框",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "dialog"
+    ],
+    "trigger": "用户激活会打开对话框的入口。",
+    "behavior": "对话框从触发点方向出现，文章演示的初始缩放为 0.8。",
+    "animation": "小幅缩放",
+    "timing": null,
+    "easing": null,
+    "implementationTechniques": [],
+    "accessibility": [
+      "键盘触发可以从控件几何中心推导起点。减弱动效模式可直接显示对话框。"
+    ],
+    "performanceConstraints": [
+      "避免在每帧反复测量布局。"
+    ],
+    "fieldEvidenceLevels": {
+      "accessibility": "PRINCIPLE_DERIVED",
+      "performanceConstraints": "PRINCIPLE_DERIVED",
+      "implementationTechniques": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/spross",
+        "articleUrl": "https://wxad.design/abc/spross",
+        "author": "Aragakey.",
+        "section": "点击来源放大",
+        "sectionId": "点击来源放大",
+        "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
+        "verification": "article",
+        "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "a17400c42439866212659b2350b816eaa33189a4d298a329a1bcf496a4e09227",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.15",
+      "license": "MIT",
+      "github": "https://github.com/radix-ui/primitives",
+      "documentation": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "repositoryArchived": false,
+      "lastPush": "2026-10-14T21:52:47Z",
+      "checkedAt": "2026-12-01",
+      "status": "INTEGRATED_CHROMIUM_VERIFIED",
+      "licensePath": "libraries/radix-ui-react-dialog/LICENSE",
+      "peerDependencies": {
+        "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "@types/react": "*",
+        "@types/react-dom": "*"
+      },
+      "limitations": "浏览器、输入设备与 reduced-motion 需本地实测；不构成跨浏览器兼容性认证。",
+      "actualUsage": [
+        {
+          "knowledgeId": "principle/frequent-actions",
+          "path": "knowledge/principles/frequent-actions/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/action-hierarchy",
+          "path": "knowledge/principles/action-hierarchy/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/dialog-click-origin",
+          "path": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx"
+        }
+      ],
+      "verificationReport": "reports/acceptance-results.json"
+    }
+  ],
+  "currentAccessChecks": [
+    {
+      "url": "https://wxad.design/abc/spross",
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

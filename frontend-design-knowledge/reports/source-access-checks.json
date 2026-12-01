@@ -1,0 +1,16 @@
+{
+ "checkedAt":"2026-12-01",
+ "method":"实际 web open；只保留核验结果，不复制文章正文",
+ "checks":[
+  {"url":"https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886","status":"ACCESSIBLE","note":"本次可读取层级与按钮背景章节。原始记录的 public-index 与历史 HTTP 403 保持不变。"},
+  {"url":"https://wxad.design/abc/functional-motion","status":"ACCESSIBLE"},
+  {"url":"https://emilkowal.ski/ui/you-dont-need-animations","status":"ACCESSIBLE"},
+  {"url":"https://wxad.design/abc/facing-agents-and-designers","status":"UNAVAILABLE_VIA_WEB_TOOL","note":"两次 open 均返回不可访问。保留原始章节定位，新增实现属于工程推导，原始规则待人工复核。"},
+  {"url":"https://wxad.design/abc/drawer","status":"ACCESSIBLE"},
+  {"url":"https://emilkowal.ski/ui/building-a-toast-component","status":"ACCESSIBLE"},
+  {"url":"https://wxad.design/abc/springen","status":"ACCESSIBLE"},
+  {"url":"https://emilkowal.ski/ui/building-a-drawer-component","status":"ACCESSIBLE"},
+  {"url":"https://wxad.design/abc/spross","status":"ACCESSIBLE"},
+  {"url":"https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css","status":"ACCESSIBLE","note":"核对指定 commit；原始文章历史 403 不覆盖。"}
+ ]
+}

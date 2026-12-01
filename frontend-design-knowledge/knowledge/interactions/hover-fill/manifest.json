@@ -1,0 +1,154 @@
+{
+  "id": "interaction/hover-fill",
+  "name": "HoverFill 悬浮填充",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "button",
+    "card",
+    "input"
+  ],
+  "relatedKnowledge": [
+    "recipe/toolbar-button",
+    "recipe/compact-action-card"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "悬浮填充 HoverFill",
+      "sectionId": "悬浮填充-hoverfill",
+      "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
+      "verification": "article",
+      "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "共享背景",
+      "sectionId": "共享背景",
+      "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+      "verification": "article",
+      "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量卡片",
+      "sectionId": "作为轻量卡片",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
+      "verification": "article",
+      "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量输入框",
+      "sectionId": "作为轻量输入框",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+      "verification": "article",
+      "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "标签页 Tabs",
+      "sectionId": "标签页-tabs",
+      "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+      "verification": "article",
+      "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/hover-fill/manifest.json",
+  "rulePath": "knowledge/interactions/hover-fill/rule.md",
+  "summary": "指针进入时以轻微缩放和中心偏移回应方向。同一父元素内相邻条目移动共享底色。Tabs 案例移动的是选中指示器和文字裁切层。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/hover-fill/recommended",
+      "knowledgeId": "interaction/hover-fill",
+      "variant": "recommended",
+      "path": "knowledge/interactions/hover-fill/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/hover-fill/examples/recommended/Demo.jsx",
+      "description": "显式分组中只放一层共享背景，目标位置变化时移动背景层，按钮本身不改尺寸。初次移入根据左右方向偏移 4px，随后跨项连续移动。按钮与卡片的点击状态保留独立勾选；Tabs 的选中由激活状态决定，悬停另一项不会悄悄切换页面。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/hover-fill/avoid",
+      "knowledgeId": "interaction/hover-fill",
+      "variant": "avoid",
+      "path": "knowledge/interactions/hover-fill/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/hover-fill/examples/avoid/Demo.jsx",
+      "description": "反例对每一项独立重播 500ms 淡入，跨项存在重新出现的断裂。选中标记仍保留，因此可将瞬时 Hover 与持久选中分开观察。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/hover-fill/comparison",
+      "knowledgeId": "interaction/hover-fill",
+      "variant": "comparison",
+      "path": "knowledge/interactions/hover-fill/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/hover-fill/examples/comparison/Demo.jsx",
+      "description": "相同内容和操作入口的推荐/反例并排对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/hover-fill/implementation/Component.jsx",
+    "knowledge/interactions/hover-fill/implementation/styles.css",
+    "knowledge/interactions/hover-fill/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/interaction--hover-fill/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/evidence/interaction--hover-fill/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/evidence/interaction--hover-fill/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/evidence/interaction--hover-fill/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/evidence/interaction--hover-fill/interaction.webm"
+    }
+  ],
+  "parameters": {},
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "pattern/adaptive-popover",
+  "name": "自适应锚定弹层",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "popover"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "自动内滚动跟随",
+      "sectionId": "自动内滚动跟随",
+      "locator": "https://wxad.design/abc/spross#%E8%87%AA%E5%8A%A8%E5%86%85%E6%BB%9A%E5%8A%A8%E8%B7%9F%E9%9A%8F",
+      "verification": "article",
+      "sectionHash": "b47bf6a2ed71481636851ebd05e0555efd25f621eeb2d183f85c66e9f1089632",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "自动翻转与偏移",
+      "sectionId": "自动翻转与偏移",
+      "locator": "https://wxad.design/abc/spross#%E8%87%AA%E5%8A%A8%E7%BF%BB%E8%BD%AC%E4%B8%8E%E5%81%8F%E7%A7%BB",
+      "verification": "article",
+      "sectionHash": "ed87c409e9f4379a624079801e7c916f63c97fde1efbba01832f377000d3a0f8",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "自适应高度",
+      "sectionId": "自适应高度",
+      "locator": "https://wxad.design/abc/spross#%E8%87%AA%E9%80%82%E5%BA%94%E9%AB%98%E5%BA%A6",
+      "verification": "article",
+      "sectionHash": "03b910af28630b120fa7b5e974bc652406f8c2895a4ec295590c7fe8b3c7f953",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/adaptive-popover/manifest.json",
+  "rulePath": "knowledge/patterns/adaptive-popover/rule.md",
+  "summary": "弹层挂到外层避开滚动裁切，监听滚动祖先并重算与锚点的关系。",
+  "recommendedExamples": [
+    {
+      "id": "pattern/adaptive-popover/recommended",
+      "knowledgeId": "pattern/adaptive-popover",
+      "variant": "recommended",
+      "path": "knowledge/patterns/adaptive-popover/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/adaptive-popover/examples/recommended/Demo.jsx",
+      "description": "本地采用真实 @floating-ui/react 0.27.16：FloatingPortal 处理渲染层，useFloating 管坐标，offset、flip、shift、arrow、size 分别处理距离、翻转、横移、箭头和可用尺寸。autoUpdate 只在浮层与入口同时挂载时注册，关闭后清理。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/adaptive-popover/avoid",
+      "knowledgeId": "pattern/adaptive-popover",
+      "variant": "avoid",
+      "path": "knowledge/patterns/adaptive-popover/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/adaptive-popover/examples/avoid/Demo.jsx",
+      "description": "反例把固定 absolute 坐标放在裁切容器内，不监听滚动，也不处理碰撞。打开后移动锚点或缩窄窗口，会实际暴露相对位置和裁切问题。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/adaptive-popover/comparison",
+      "knowledgeId": "pattern/adaptive-popover",
+      "variant": "comparison",
+      "path": "knowledge/patterns/adaptive-popover/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/adaptive-popover/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/patterns/adaptive-popover/implementation/Component.jsx",
+    "knowledge/patterns/adaptive-popover/implementation/styles.css",
+    "knowledge/patterns/adaptive-popover/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@floating-ui/react",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/reduced-mobile.png"
+    },
+    {
+      "label": "自动翻转与箭头，实际视口截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/flipped-arrow.png"
+    }
+  ],
+  "parameters": {
+    "offset": {
+      "value": 10,
+      "unit": "px"
+    },
+    "collisionPadding": {
+      "value": 12,
+      "unit": "px"
+    },
+    "maxHeight": {
+      "value": 320,
+      "unit": "px"
+    },
+    "autoUpdate": {
+      "value": "open only"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,7 @@
+import React,{useState,useRef} from 'react';
+import './styles.css';
+export default function TaskTransition({decorative=false,duration=220}){
+ const [step,setStep]=useState(0),[title,setTitle]=useState('季度设计回顾'); const ref=useRef(null);
+ function move(next){const node=ref.current;node?.getAnimations().forEach(a=>a.cancel());setStep(next);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(()=>node?.animate(decorative?[{opacity:0,transform:'rotate(20deg) scale(.2)'},{opacity:1,transform:'rotate(360deg) scale(1)'}]:[{opacity:.5,transform:`translateX(${next>step?16:-16}px)`},{opacity:1,transform:'translateX(0)'}],{duration:decorative?1600:duration,easing:'cubic-bezier(.2,.8,.2,1)'}));}
+ return <div><ol className="step-track">{['编辑','预览','完成'].map((s,i)=><li key={s} aria-current={step===i?'step':undefined}>{s}</li>)}</ol><div ref={ref} className="task-pane" key="persistent"><h3>{['编辑项目简报','预览即将发布的内容','项目简报已就绪'][step]}</h3>{step===0?<label>文档标题<input value={title} onChange={e=>setTitle(e.target.value)}/></label>:<><strong>{title}</strong><p>{step===1?'确认内容后完成。上一步的标题仍然保留。':'演示任务已完成，可以返回修改。'}</p></>}<div className="toolbar"><button disabled={step===0} onClick={()=>move(step-1)}>上一步</button><button className="primary" onClick={()=>move(step===2?0:step+1)}>{step===2?'重新编辑':'下一步'}</button></div></div><p role="status">当前步骤：{step+1} / 3 · {decorative?'装饰旋转 1600ms':`方向过渡 ${duration}ms`}</p></div>
+}

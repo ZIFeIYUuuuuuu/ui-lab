@@ -1,0 +1,66 @@
+{
+  "browser": "158.0.8127.37",
+  "baseURL": "http://127.0.0.1:5174",
+  "results": [
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:42.730Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/recommended.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:49.483Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/avoid.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:51.679Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/comparison.png"
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:58.169Z",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "knowledgeId": "demo-lab",
+      "scenario": "目录、筛选、源码复制与移动布局",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:58.316Z",
+      "detail": null
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "reduced-motion 禁用实际 WAAPI 动画",
+      "status": "PASS",
+      "at": "2026-12-01T08:16:00.712Z",
+      "detail": null
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "触屏按钮、卡片与 Tabs",
+      "status": "PASS",
+      "at": "2026-12-01T08:16:01.077Z",
+      "detail": null
+    }
+  ]
+}

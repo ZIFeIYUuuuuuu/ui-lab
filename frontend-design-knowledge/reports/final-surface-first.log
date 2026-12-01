@@ -1,0 +1,13 @@
+FAIL 悬浮边距覆盖层修复与原操作回归 expect(received).toBeGreaterThan(expected)
+
+Expected: > 0
+Received:   0
+FAIL 完成展开后的真实布局截图 locator.hover: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-sonner-toast][data-front=true]')[22m
+[2m    - locator resolved to <li tabindex="0" data-index="0" data-front="tr
+FAIL 向上拖动停靠与长距离慢放 expect(received).toBeGreaterThan(expected)
+
+Expected: > 240
+Received:   140
+PASS 最终桌面、移动页与静态资产链接

@@ -1,0 +1,150 @@
+{
+  "id": "principle/executable-design-judgment",
+  "name": "把设计判断写成可执行规则",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/agents-with-taste",
+      "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+      "author": "Emil Kowalski",
+      "section": "Transferring taste",
+      "sectionId": "transferring-taste",
+      "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+      "verification": "article",
+      "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "动画词汇表",
+      "sectionId": "动画词汇表",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E5%8A%A8%E7%94%BB%E8%AF%8D%E6%B1%87%E8%A1%A8",
+      "verification": "article",
+      "sectionHash": "afa9cf26073f386506a24baf1940e250b8a3e1e5eb9191960aca11ed92a11321",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "讨论与走查",
+      "sectionId": "讨论与走查",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+      "verification": "article",
+      "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/executable-design-judgment/manifest.json",
+  "rulePath": "knowledge/principles/executable-design-judgment/rule.md",
+  "summary": "Emil 用意图到参数的规则与缓动决策树传递判断。设计垂点把词汇、真实案例和带元素定位的预览走查连起来。",
+  "recommendedExamples": [
+    {
+      "id": "principle/executable-design-judgment/recommended",
+      "knowledgeId": "principle/executable-design-judgment",
+      "variant": "recommended",
+      "path": "knowledge/principles/executable-design-judgment/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/executable-design-judgment/examples/recommended/Demo.jsx",
+      "description": "决策工作台让操作者选择意图、当前和目标状态、元素类型、频率、方向与运动方式，然后运行同一段真实 UI。decideMotion 是可读函数，按条件返回时长、缓动、帧序列、理由和边界。它没有调用模型，更没有用固定回复冒充模型判断。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/executable-design-judgment/avoid",
+      "knowledgeId": "principle/executable-design-judgment",
+      "variant": "avoid",
+      "path": "knowledge/principles/executable-design-judgment/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/executable-design-judgment/examples/avoid/Demo.jsx",
+      "description": "反例让同一任务保留“更高级、更丝滑、更自然”的文本框，但固定使用无关 1100ms 旋转。不是在模拟某个模型一定会犯错，而是在具体展示没有条件映射时，参数与意图之间缺少可审核关系。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/executable-design-judgment/comparison",
+      "knowledgeId": "principle/executable-design-judgment",
+      "variant": "comparison",
+      "path": "knowledge/principles/executable-design-judgment/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/executable-design-judgment/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/executable-design-judgment/implementation/Component.jsx",
+    "knowledge/principles/executable-design-judgment/implementation/styles.css",
+    "knowledge/principles/executable-design-judgment/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/reduced-mobile.png"
+    },
+    {
+      "label": "设计反馈定位到实际 DOM",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/recommended-located.png"
+    }
+  ],
+  "parameters": {
+    "decisionRules": {
+      "immediate": 0,
+      "enter": 220,
+      "exit": 140,
+      "error": 180,
+      "unit": "ms",
+      "source": "local engineering conditions"
+    },
+    "scaleStart": {
+      "value": 0.95,
+      "source": "local engineering"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

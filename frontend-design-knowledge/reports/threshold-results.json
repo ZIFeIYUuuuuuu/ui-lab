@@ -1,0 +1,24 @@
+{
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "无停靠点时 15% 与 65% 距离阈值同距慢拖对照",
+      "status": "PASS",
+      "detail": [
+        {
+          "threshold": 0.15,
+          "dragDistance": 240,
+          "release": "slow ~1320ms",
+          "dialogRemains": false
+        },
+        {
+          "threshold": 0.65,
+          "dragDistance": 240,
+          "release": "slow ~1320ms",
+          "dialogRemains": true
+        }
+      ]
+    }
+  ]
+}

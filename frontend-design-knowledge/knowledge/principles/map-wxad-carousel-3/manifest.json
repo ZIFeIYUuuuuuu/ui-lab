@@ -1,0 +1,136 @@
+{
+  "id": "principle/map-wxad-carousel-3",
+  "name": "释放速度决定惯性距离",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/carousel",
+      "articleUrl": "https://wxad.design/abc/carousel",
+      "author": "Aragakey.",
+      "section": "松开手指后，应该停在哪？",
+      "sectionId": "松开手指后，应该停在哪？",
+      "locator": "https://wxad.design/abc/carousel#%E6%9D%BE%E5%BC%80%E6%89%8B%E6%8C%87%E5%90%8E%EF%BC%8C%E5%BA%94%E8%AF%A5%E5%81%9C%E5%9C%A8%E5%93%AA%EF%BC%9F",
+      "verification": "article",
+      "sectionHash": "de868728bd6239a09f72ac9658c13d5110e17153023fd5d64e0a82630679f9b4",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-carousel-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-carousel-3/rule.md",
+  "summary": "松手时采样速度并乘可调系数，控制惯性距离以兼顾细看和快扫。",
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-carousel-3/recommended",
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-carousel-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/recommended/Demo.jsx",
+      "description": "在最近约 100ms 的真实指针样本中计算角速度，单位统一为 deg/ms，再乘以以 ms 表示的惯性系数得到角距离。预测位置先限幅，再吸附到 30deg 的可选停点。精确选择模式最多额外一项，避免高速跨过多个目标。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-carousel-3/avoid",
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-carousel-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/avoid/Demo.jsx",
+      "description": "反例无论快慢都固定增加 90deg，精确模式也不限制；重抓时主动跳到旧目标。这些差异来自实际算法分支，不是伪造对比数据。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-carousel-3/comparison",
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-carousel-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-carousel-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-carousel-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-carousel-3/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/reduced-mobile.png"
+    },
+    {
+      "label": "速度、距离与预测落点",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/recommended-velocity.png"
+    }
+  ],
+  "parameters": {
+    "power": {
+      "default": 220,
+      "min": 0,
+      "max": 800,
+      "step": 20,
+      "unit": "ms"
+    },
+    "precisionExtraTravel": {
+      "value": 30,
+      "unit": "deg"
+    },
+    "velocityUnit": {
+      "value": "deg/ms"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "implementationDependencies": [
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "files": [
+        "knowledge/patterns/map-wxad-bm-3/implementation/Rotor.jsx",
+        "knowledge/patterns/map-wxad-bm-3/implementation/rotor.css"
+      ],
+      "reason": "共享真实输入、轨迹与中断机制，不合并独立知识 ID。"
+    }
+  ],
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "principle/functional-motion",
+  "name": "动效服务任务",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "dialog",
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/filter-drawer",
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "价值一：服务功能",
+      "sectionId": "价值一：服务功能",
+      "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+      "verification": "article",
+      "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/functional-motion/manifest.json",
+  "rulePath": "knowledge/principles/functional-motion/rule.md",
+  "summary": "用过渡表达任务中状态和步骤之间的联系。",
+  "recommendedExamples": [
+    {
+      "id": "principle/functional-motion/recommended",
+      "knowledgeId": "principle/functional-motion",
+      "variant": "recommended",
+      "path": "knowledge/principles/functional-motion/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/functional-motion/examples/recommended/Demo.jsx",
+      "description": "本地示例把编辑、预览、完成放在同一任务容器中，标题作为同一个状态保留。向前时内容从右侧轻移入，返回时从左侧移入。步骤轨道同步标识当前位置。平移交代前后顺序，透明度帮助切换内容；既不制造假加载，也不等动画结束才接收下一次操作。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/functional-motion/avoid",
+      "knowledgeId": "principle/functional-motion",
+      "variant": "avoid",
+      "path": "knowledge/principles/functional-motion/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/functional-motion/examples/avoid/Demo.jsx",
+      "description": "反例使用 1600ms 旋转和大幅缩放。它仍完成同一任务，但内容在阅读前经历无关轨迹。观察等待感而不是把转圈当作异步业务进度。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/functional-motion/comparison",
+      "knowledgeId": "principle/functional-motion",
+      "variant": "comparison",
+      "path": "knowledge/principles/functional-motion/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/functional-motion/examples/comparison/Demo.jsx",
+      "description": "相同内容和操作入口的推荐/反例并排对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/functional-motion/implementation/Component.jsx",
+    "knowledge/principles/functional-motion/implementation/styles.css",
+    "knowledge/principles/functional-motion/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/principle--functional-motion/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/evidence/principle--functional-motion/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/evidence/principle--functional-motion/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/evidence/principle--functional-motion/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/evidence/principle--functional-motion/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "duration": {
+      "default": 220,
+      "unit": "ms",
+      "scope": "本地示例参数；仅动效/Toast组件使用"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-01"
+}

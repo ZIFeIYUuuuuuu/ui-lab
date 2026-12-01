@@ -1,0 +1,61 @@
+PASS technique/dialog-primitive-focus recommended：真实入口与完整操作
+PASS technique/dialog-primitive-focus avoid：真实入口与完整操作
+PASS technique/dialog-primitive-focus comparison：真实入口与完整操作
+PASS technique/dialog-primitive-focus 无严重浏览器错误
+PASS technique/direct-drawer-transform recommended：真实入口与完整操作
+PASS technique/direct-drawer-transform avoid：真实入口与完整操作
+PASS technique/direct-drawer-transform comparison：真实入口与完整操作
+PASS technique/direct-drawer-transform 无严重浏览器错误
+PASS technique/css-clip-path recommended：真实入口与完整操作
+PASS technique/css-clip-path avoid：真实入口与完整操作
+PASS technique/css-clip-path comparison：真实入口与完整操作
+PASS technique/css-clip-path 无严重浏览器错误
+FAIL pattern/adaptive-popover recommended：真实入口与完整操作 expect(locator).toBeFocused() failed
+
+Locator:  locator('.stage-content').getByRole('button', { name: '打开项目名单' })
+Expected: focused
+Received: inactive
+Timeout:  5000ms
+
+Call log:
+  - Expect "to.be.focused" with timeout 5000ms
+  - waiting for locator('.stage-content').getByRole('button', { name: '打开项目名单' })
+    9 × locator resolved to <button class=
+PASS pattern/adaptive-popover avoid：真实入口与完整操作
+FAIL pattern/adaptive-popover comparison：真实入口与完整操作 expect(locator).toBeFocused() failed
+
+Locator:  locator('.comparison-grid>section').first().getByRole('button', { name: '打开项目名单' })
+Expected: focused
+Received: inactive
+Timeout:  5000ms
+
+Call log:
+  - Expect "to.be.focused" with timeout 5000ms
+  - waiting for locator('.comparison-grid>section').first().getByRole('button', { name: '打开项目名单' })
+    9 
+PASS pattern/adaptive-popover 无严重浏览器错误
+PASS principle/executable-design-judgment recommended：真实入口与完整操作
+PASS principle/executable-design-judgment avoid：真实入口与完整操作
+PASS principle/executable-design-judgment comparison：真实入口与完整操作
+PASS principle/executable-design-judgment 无严重浏览器错误
+PASS principle/map-wxad-2023-5 recommended：真实入口与完整操作
+PASS principle/map-wxad-2023-5 avoid：真实入口与完整操作
+PASS principle/map-wxad-2023-5 comparison：真实入口与完整操作
+PASS principle/map-wxad-2023-5 无严重浏览器错误
+PASS principle/map-wxad-adui-6 recommended：真实入口与完整操作
+PASS principle/map-wxad-adui-6 avoid：真实入口与完整操作
+PASS principle/map-wxad-adui-6 comparison：真实入口与完整操作
+PASS principle/map-wxad-adui-6 无严重浏览器错误
+PASS pattern/map-wxad-bm-3 recommended：真实入口与完整操作
+PASS pattern/map-wxad-bm-3 avoid：真实入口与完整操作
+PASS pattern/map-wxad-bm-3 comparison：真实入口与完整操作
+PASS pattern/map-wxad-bm-3 无严重浏览器错误
+PASS principle/map-wxad-carousel-3 recommended：真实入口与完整操作
+PASS principle/map-wxad-carousel-3 avoid：真实入口与完整操作
+PASS principle/map-wxad-carousel-3 comparison：真实入口与完整操作
+PASS principle/map-wxad-carousel-3 无严重浏览器错误
+FAIL interaction/map-wxad-carousel-5 recommended：真实入口与完整操作 Unexpected token '松', "松手后记录速度、预测"... is not valid JSON
+FAIL interaction/map-wxad-carousel-5 avoid：真实入口与完整操作 Unexpected token '松', "松手后记录速度、预测"... is not valid JSON
+FAIL interaction/map-wxad-carousel-5 comparison：真实入口与完整操作 Unexpected token '松', "松手后记录速度、预测"... is not valid JSON
+PASS interaction/map-wxad-carousel-5 无严重浏览器错误
+RESULT 35 PASS 5 FAIL

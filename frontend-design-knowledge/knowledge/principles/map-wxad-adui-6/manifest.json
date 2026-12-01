@@ -1,0 +1,118 @@
+{
+  "id": "principle/map-wxad-adui-6",
+  "name": "用一致动作为同义状态编码",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "select",
+    "table"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/adui",
+      "articleUrl": "https://wxad.design/abc/adui",
+      "author": "Aragakey.",
+      "section": "2. 核心特质",
+      "sectionId": "2-核心特质",
+      "locator": "https://wxad.design/abc/adui#2-%E6%A0%B8%E5%BF%83%E7%89%B9%E8%B4%A8",
+      "verification": "article",
+      "sectionHash": "9d2ae906b485fc7dfbe2a1c5ab38e6d3f39205e6ac50a23c0f97b6088cb5ee4c",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-adui-6/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-adui-6/rule.md",
+  "summary": "相同操作或含义可共享运动方式，不同语义应有可辨识的反馈。",
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-adui-6/recommended",
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-adui-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/recommended/Demo.jsx",
+      "description": "按 disclosure、selection、error 三种角色组织参数。同类设置面板共享开合动作，Tabs 使用轻量选中反馈，错误保留文字、边线与短横向反馈。不同角色可以共享某些参数，但不强制相同曲线和时长。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-adui-6/avoid",
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-adui-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/avoid/Demo.jsx",
+      "description": "反例对同一组操作统一套 1000ms 的旋转、缩放和回弹。文字仍能说明错误，但运动本身无法区分普通选中与校验提醒，还增加了重复操作的视觉负担。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-adui-6/comparison",
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-adui-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-adui-6/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-adui-6/implementation/styles.css",
+    "knowledge/principles/map-wxad-adui-6/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/principle--map-wxad-adui-6/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-adui-6/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-adui-6/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-adui-6/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/principle--map-wxad-adui-6/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/principle--map-wxad-adui-6/reduced-mobile.png"
+    }
+  ],
+  "parameters": {
+    "semanticRoles": {
+      "disclosure": 180,
+      "selection": 140,
+      "error": 180,
+      "unit": "ms",
+      "source": "local engineering"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,8 @@
+PASS 自动关闭、悬停暂停、动态高度与触屏展开
+PASS 触摸真实输入、滚动、慢速复位、快速关闭与取消
+PASS 焦点陷阱、点击关闭与快速重复
+PASS reduced-motion 保留实际步骤和内容
+PASS reduced-motion 与触屏点击等价路径
+PASS 移动视口、背景点击与焦点归还
+NOT_TESTED 真实标签页隐藏暂停计时 运行环境中前后台页面均报告 visible；另行最小化自有 Chrome 窗口仍为 visible，无法触发真实 document.hidden 分支。未伪造 visibilitychange。
+RESULT 6 PASS 0 FAIL

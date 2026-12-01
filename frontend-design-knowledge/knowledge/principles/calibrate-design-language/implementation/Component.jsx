@@ -1,0 +1,7 @@
+import React,{useState} from 'react';
+import './styles.css';
+export default function DesignLanguage({isolated=false}){
+ const [radius,setRadius]=useState(8),[space,setSpace]=useState(16),[font,setFont]=useState(16),[variant,setVariant]=useState('filled'),[saved,setSaved]=useState(false);
+ const vars={'--product-radius':radius+'px','--product-space':space+'px','--product-font':font+'px'};
+ return <div><div className="token-controls"><label>圆角 {radius}px<input aria-label="圆角" type="range" min="0" max="24" value={radius} onChange={e=>setRadius(+e.target.value)}/></label><label>间距 {space}px<input aria-label="间距" type="range" min="8" max="28" value={space} onChange={e=>setSpace(+e.target.value)}/></label><label>字体 {font}px<input aria-label="字体" type="range" min="16" max="20" value={font} onChange={e=>setFont(+e.target.value)}/></label><label>按钮变体<select value={variant} onChange={e=>setVariant(e.target.value)}><option value="filled">填充</option><option value="outline">描边</option></select></label></div><section className={'token-product '+(isolated?'isolated-product':'')} style={isolated?undefined:vars}><header><h3>项目设置</h3><button className={'token-button '+variant} style={isolated?vars:undefined} onClick={()=>setSaved(true)}>保存设置</button></header><label>项目名称<input defaultValue="设计知识工作台"/></label><div className="token-card"><strong>团队成员</strong><p>设计、工程与内容共同维护。</p><button onClick={()=>setSaved(false)}>编辑成员</button></div><footer role="status">{saved?'设置已保存（本地状态）':isolated?'只有孤立按钮应用 Token，页面没有同步':'同一组 Token 影响按钮、输入框、内容卡片与排版'}</footer></section></div>
+}

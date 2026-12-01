@@ -1,0 +1,107 @@
+{
+  "originalRecord": {
+    "id": "technique/dialog-primitive-focus",
+    "kind": "technique",
+    "name": "用 Dialog Primitive 管理焦点",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "dialog",
+      "drawer"
+    ],
+    "technology": "React / Radix Dialog",
+    "description": "抽屉可复用 Radix Dialog 的打开、内容、遮罩和焦点生命周期，再提供抽屉布局。",
+    "codeReference": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+    "dependencies": [
+      "Radix Dialog"
+    ],
+    "limitations": [
+      "抽屉专属的手势与滚动边界需要单独实现。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Anatomy",
+        "sectionId": "anatomy",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+        "verification": "article",
+        "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "7102330f4c05b3c358abe2b8ad6542edde3642aff2db7c94a8118e9123e63897",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "original": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Anatomy",
+      "sectionId": "anatomy",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+      "verification": "article",
+      "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "thirdPartyLibraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.15",
+      "license": "MIT",
+      "github": "https://github.com/radix-ui/primitives",
+      "documentation": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "repositoryArchived": false,
+      "lastPush": "2026-10-14T21:52:47Z",
+      "checkedAt": "2026-12-01",
+      "status": "INTEGRATED_CHROMIUM_VERIFIED",
+      "licensePath": "libraries/radix-ui-react-dialog/LICENSE",
+      "peerDependencies": {
+        "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "@types/react": "*",
+        "@types/react-dom": "*"
+      },
+      "limitations": "浏览器、输入设备与 reduced-motion 需本地实测；不构成跨浏览器兼容性认证。",
+      "actualUsage": [
+        {
+          "knowledgeId": "principle/frequent-actions",
+          "path": "knowledge/principles/frequent-actions/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/action-hierarchy",
+          "path": "knowledge/principles/action-hierarchy/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/dialog-click-origin",
+          "path": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "technique/dialog-primitive-focus",
+          "path": "knowledge/techniques/dialog-primitive-focus/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "technique/direct-drawer-transform",
+          "path": "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx"
+        }
+      ],
+      "verificationReport": "reports/acceptance-results.json"
+    }
+  ],
+  "engineeringNotes": "原始证据与 review 保留。具体 UI、算法保护边界和验收阈值除明确标注外均为本地工程推导。",
+  "accessNotes": "公开文章及 API/源码核验见 reports/phase-2-source-checks.json。"
+}

@@ -1,0 +1,76 @@
+PASS principle/action-hierarchy recommended 页面与真实交互
+PASS principle/action-hierarchy avoid 页面与真实交互
+PASS principle/action-hierarchy comparison 页面与真实交互
+PASS principle/action-hierarchy 无严重浏览器错误
+PASS principle/functional-motion recommended 页面与真实交互
+PASS principle/functional-motion avoid 页面与真实交互
+PASS principle/functional-motion comparison 页面与真实交互
+PASS principle/functional-motion 无严重浏览器错误
+PASS principle/frequent-actions recommended 页面与真实交互
+PASS principle/frequent-actions avoid 页面与真实交互
+PASS principle/frequent-actions comparison 页面与真实交互
+PASS principle/frequent-actions 无严重浏览器错误
+PASS principle/calibrate-design-language recommended 页面与真实交互
+PASS principle/calibrate-design-language avoid 页面与真实交互
+PASS principle/calibrate-design-language comparison 页面与真实交互
+PASS principle/calibrate-design-language 无严重浏览器错误
+FAIL pattern/floating-drawer recommended 页面与真实交互 expect(received).toBeGreaterThan(expected)
+
+Expected: > 0
+Received:   0
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+FAIL pattern/floating-drawer avoid 页面与真实交互 expect(received).toBeGreaterThan(expected)
+
+Expected: > 0
+Received:   0
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+FAIL pattern/floating-drawer comparison 页面与真实交互 expect(received).toBeGreaterThan(expected)
+
+Expected: > 0
+Received:   0
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+PASS pattern/floating-drawer 无严重浏览器错误
+FAIL pattern/stacked-toast recommended 页面与真实交互 locator.hover: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-sonner-toaster]')[22m
+[2m    - locator resolved to <ol dir="ltr" tabindex="-1" data-x-position="right" data-y-position="bottom" data-sonner-theme="light" data-sonner-toaster="true">…</ol>[22m
+[2m  - attempting hover action[22m
+[2m    2 × waiting for element 
+PASS pattern/stacked-toast avoid 页面与真实交互
+FAIL pattern/stacked-toast comparison 页面与真实交互 locator.hover: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-sonner-toaster]')[22m
+[2m    - locator resolved to <ol dir="ltr" tabindex="-1" data-x-position="right" data-y-position="bottom" data-sonner-theme="light" data-sonner-toaster="true">…</ol>[22m
+[2m  - attempting hover action[22m
+[2m    2 × waiting for element 
+PASS pattern/stacked-toast 无严重浏览器错误
+PASS interaction/hover-fill recommended 页面与真实交互
+PASS interaction/hover-fill avoid 页面与真实交互
+PASS interaction/hover-fill comparison 页面与真实交互
+PASS interaction/hover-fill 无严重浏览器错误
+PASS interaction/drawer-dismiss recommended 页面与真实交互
+PASS interaction/drawer-dismiss avoid 页面与真实交互
+PASS interaction/drawer-dismiss comparison 页面与真实交互
+PASS interaction/drawer-dismiss 无严重浏览器错误
+PASS interaction/dialog-click-origin recommended 页面与真实交互
+PASS interaction/dialog-click-origin avoid 页面与真实交互
+PASS interaction/dialog-click-origin comparison 页面与真实交互
+PASS interaction/dialog-click-origin 无严重浏览器错误
+PASS interaction/css-hover-fill recommended 页面与真实交互
+PASS interaction/css-hover-fill avoid 页面与真实交互
+PASS interaction/css-hover-fill comparison 页面与真实交互
+PASS interaction/css-hover-fill 无严重浏览器错误
+FAIL demo-lab 目录、筛选、源码复制与移动布局 locator.fill: Error: strict mode violation: getByRole('textbox') resolved to 5 elements:
+    1) <input value="" placeholder="名称、ID 或组件…"/> aka getByRole('textbox', { name: '搜索知识' })
+    2) <input value="季度设计回顾"/> aka getByRole('textbox', { name: '文档标题' }).first()
+    3) <input value="季度设计回顾"/> aka getByRole('textbox', { name: '文档标题' }).nth(1)
+    4
+PASS interaction/dialog-click-origin reduced-motion 禁用实际 WAAPI 动画
+PASS interaction/hover-fill 触屏按钮、卡片与 Tabs
+RESULT 37 pass 6 fail

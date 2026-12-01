@@ -1,0 +1,14 @@
+PASS threshold comparison [
+  {
+    threshold: 0.15,
+    dragDistance: 240,
+    release: 'slow ~1320ms',
+    dialogRemains: false
+  },
+  {
+    threshold: 0.65,
+    dragDistance: 240,
+    release: 'slow ~1320ms',
+    dialogRemains: true
+  }
+]

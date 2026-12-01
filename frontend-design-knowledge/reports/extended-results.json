@@ -1,0 +1,58 @@
+{
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "自动关闭、悬停暂停、动态高度与触屏展开",
+      "status": "PASS",
+      "detail": {
+        "measuredCards": [
+          {
+            "h": 73.6875,
+            "y": 754.3125
+          },
+          {
+            "h": 91.875,
+            "y": 648.4375
+          },
+          {
+            "h": 73.6875,
+            "y": 560.75
+          }
+        ]
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "触摸真实输入、滚动、慢速复位、快速关闭与取消",
+      "status": "PASS",
+      "detail": "Chromium CDP 原生触摸输入，未使用 DOM dispatchEvent；不等同真实移动设备。"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "焦点陷阱、点击关闭与快速重复",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "reduced-motion 保留实际步骤和内容",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "reduced-motion 与触屏点击等价路径",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "移动视口、背景点击与焦点归还",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "真实标签页隐藏暂停计时",
+      "status": "NOT_TESTED",
+      "error": "运行环境中前后台页面均报告 visible；另行最小化自有 Chrome 窗口仍为 visible，无法触发真实 document.hidden 分支。未伪造 visibilitychange。"
+    }
+  ]
+}

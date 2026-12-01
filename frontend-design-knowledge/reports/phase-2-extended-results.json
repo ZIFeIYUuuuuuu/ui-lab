@@ -1,0 +1,301 @@
+{
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "technique/css-clip-path",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "窄高视口自动翻转、箭头可见、关闭后停止定位",
+      "status": "PASS",
+      "detail": {
+        "placement": "top-start",
+        "box": {
+          "x": 88,
+          "y": 12,
+          "width": 320,
+          "height": 147.84375
+        },
+        "arrow": {
+          "x": 140.875,
+          "y": 158.84375,
+          "width": 14,
+          "height": 14
+        },
+        "closedCount": "9"
+      }
+    },
+    {
+      "knowledgeId": "principle/map-wxad-adui-6",
+      "scenario": "同类开合参数、快速反向与退出完成时机",
+      "status": "PASS",
+      "detail": [
+        [
+          180
+        ],
+        [
+          180
+        ]
+      ]
+    },
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "即时分支、进入退出参数与缩放原点对应真实DOM",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "原生触摸取消、连续操作与释放清理",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "原生触摸拖动、取消、重抓与再次操作",
+      "status": "PASS",
+      "detail": {
+        "first": {
+          "input": "touch",
+          "cancelled": false,
+          "speedDegPerMs": 0.0796875,
+          "fromAngle": 0,
+          "releaseAngle": 21.25,
+          "inertiaDistance": 17.53125,
+          "predictedAngle": 38.78125,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "28 个实际采样点（图示）"
+        },
+        "cancelled": {
+          "input": "touch",
+          "cancelled": true,
+          "speedDegPerMs": 0,
+          "fromAngle": 30,
+          "releaseAngle": 42.5,
+          "inertiaDistance": 0,
+          "predictedAngle": 42.5,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 30,
+          "angleAfterGrab": 30,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "42 个实际采样点（图示）"
+        }
+      }
+    },
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "原生触摸拖动、取消、重抓与再次操作",
+      "status": "PASS",
+      "detail": {
+        "first": {
+          "input": "touch",
+          "cancelled": false,
+          "speedDegPerMs": 0.07984719439116196,
+          "fromAngle": 0,
+          "releaseAngle": 21.25,
+          "inertiaDistance": 17.566382766055632,
+          "predictedAngle": 38.81638276605563,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "28 个实际采样点（图示）"
+        },
+        "cancelled": {
+          "input": "touch",
+          "cancelled": true,
+          "speedDegPerMs": 0,
+          "fromAngle": 30,
+          "releaseAngle": 42.5,
+          "inertiaDistance": 0,
+          "predictedAngle": 42.5,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 30,
+          "angleAfterGrab": 30,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "42 个实际采样点（图示）"
+        }
+      }
+    },
+    {
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "scenario": "原生触摸拖动、取消、重抓与再次操作",
+      "status": "PASS",
+      "detail": {
+        "first": {
+          "input": "touch",
+          "cancelled": false,
+          "speedDegPerMs": 0.08000753011329997,
+          "fromAngle": 0,
+          "releaseAngle": 21.25,
+          "inertiaDistance": 12.801204818127996,
+          "predictedAngle": 34.051204818128,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 160,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "28 个实际采样点（图示）"
+        },
+        "cancelled": {
+          "input": "touch",
+          "cancelled": true,
+          "speedDegPerMs": 0,
+          "fromAngle": 30,
+          "releaseAngle": 42.5,
+          "inertiaDistance": 0,
+          "predictedAngle": 42.5,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 30,
+          "angleAfterGrab": 30,
+          "parameters": {
+            "power": 160,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "42 个实际采样点（图示）"
+        }
+      }
+    },
+    {
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "scenario": "真实导出轨迹比较无回弹、轻度和过度回弹",
+      "status": "PASS",
+      "detail": [
+        {
+          "mode": "none",
+          "overshoot": 0,
+          "samples": 60,
+          "file": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/none-trajectory.json"
+        },
+        {
+          "mode": "light",
+          "overshoot": 0.11339942837583905,
+          "samples": 46,
+          "file": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/light-trajectory.json"
+        },
+        {
+          "mode": "strong",
+          "overshoot": 6.7314724879026215,
+          "samples": 75,
+          "file": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/strong-trajectory.json"
+        }
+      ]
+    }
+  ]
+}

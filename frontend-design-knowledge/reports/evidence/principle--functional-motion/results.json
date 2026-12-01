@@ -1,0 +1,64 @@
+{
+  "knowledgeId": "principle/functional-motion",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/principles/functional-motion/implementation/Component.jsx": "82f8b98b1f01a58a47f4dd62e067e927635d2374813c882cd5db043319943bce",
+    "knowledge/principles/functional-motion/implementation/styles.css": "74f64c544dbd0758b10e1d982828331411583c10ad8dec7beb7aece9bff9342d",
+    "knowledge/principles/functional-motion/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:35.556Z",
+      "detail": {
+        "path": "knowledge/principles/functional-motion/examples/recommended/index.html",
+        "screenshot": "reports/evidence/principle--functional-motion/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:36.264Z",
+      "detail": {
+        "path": "knowledge/principles/functional-motion/examples/avoid/index.html",
+        "screenshot": "reports/evidence/principle--functional-motion/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:43.660Z",
+      "detail": {
+        "path": "knowledge/principles/functional-motion/examples/comparison/index.html",
+        "screenshot": "reports/evidence/principle--functional-motion/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:45.629Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "reduced-motion 保留实际步骤和内容",
+      "status": "PASS",
+      "sourceReport": "reports/extended-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

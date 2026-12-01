@@ -1,0 +1,50 @@
+{
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "悬浮边距覆盖层修复与原操作回归",
+      "status": "PASS",
+      "detail": "边距命中遮罩，不再被 Vaul ::after 填充。"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "完成展开后的真实布局截图",
+      "status": "PASS",
+      "detail": [
+        {
+          "y": 884.125,
+          "h": 91.875
+        },
+        {
+          "y": 796.4375,
+          "h": 73.6875
+        },
+        {
+          "y": 690.5625,
+          "h": 91.875
+        },
+        {
+          "y": 602.875,
+          "h": 73.6875
+        }
+      ]
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "向上拖动停靠与长距离慢放",
+      "status": "PASS",
+      "detail": {
+        "firstTop": 490,
+        "expandedTop": 140,
+        "afterSlowReleaseTop": 490
+      }
+    },
+    {
+      "knowledgeId": "demo-lab",
+      "scenario": "最终桌面、移动页与静态资产链接",
+      "status": "PASS",
+      "detail": "30 HTML 入口及 10 单元文章、manifest 和实现源码全部 HTTP 200。"
+    }
+  ]
+}

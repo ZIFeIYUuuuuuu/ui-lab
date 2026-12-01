@@ -1,0 +1,105 @@
+{
+  "id": "pattern/floating-drawer",
+  "name": "悬浮抽屉",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/filter-drawer"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "桌面端 Drawer",
+      "sectionId": "桌面端-drawer",
+      "locator": "https://wxad.design/abc/drawer#%E6%A1%8C%E9%9D%A2%E7%AB%AF-drawer",
+      "verification": "article",
+      "sectionHash": "b1324033e9d4ea766a4647f1a801987d61d40f9d12b4eed7327f0ef958a13d7a",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/floating-drawer/manifest.json",
+  "rulePath": "knowledge/patterns/floating-drawer/rule.md",
+  "summary": "带屏幕边距和遮罩的抽屉让独立子页面的承载层更清晰。",
+  "recommendedExamples": [
+    {
+      "id": "pattern/floating-drawer/recommended",
+      "knowledgeId": "pattern/floating-drawer",
+      "variant": "recommended",
+      "path": "knowledge/patterns/floating-drawer/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/floating-drawer/examples/recommended/Demo.jsx",
+      "description": "右侧面板与视口四周保留 16px，面板上方保持清晰边界，遮罩降低背景的竞争而不抹掉上下文。内部使用标题、可滚动正文和固定操作区，让较长设置表单拥有稳定的保存与关闭入口。桌面窄侧栏适合该子流程；移动端保留可用宽度。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/floating-drawer/avoid",
+      "knowledgeId": "pattern/floating-drawer",
+      "variant": "avoid",
+      "path": "knowledge/patterns/floating-drawer/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/floating-drawer/examples/avoid/Demo.jsx",
+      "description": "反例移除间距、遮罩、阴影及边界，让面板贴在原页面上。内容与动作保持一致，可比较空间层级，而不是拿缺功能页面作对照。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/floating-drawer/comparison",
+      "knowledgeId": "pattern/floating-drawer",
+      "variant": "comparison",
+      "path": "knowledge/patterns/floating-drawer/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/floating-drawer/examples/comparison/Demo.jsx",
+      "description": "相同内容和操作入口的推荐/反例并排对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/patterns/floating-drawer/implementation/Component.jsx",
+    "knowledge/patterns/floating-drawer/implementation/styles.css",
+    "knowledge/patterns/floating-drawer/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "vaul",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/pattern--floating-drawer/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/evidence/pattern--floating-drawer/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/evidence/pattern--floating-drawer/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/evidence/pattern--floating-drawer/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/evidence/pattern--floating-drawer/interaction.webm"
+    }
+  ],
+  "parameters": {},
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-01"
+}

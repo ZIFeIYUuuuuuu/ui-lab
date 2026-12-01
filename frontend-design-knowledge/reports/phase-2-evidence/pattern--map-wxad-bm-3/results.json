@@ -1,0 +1,219 @@
+{
+  "knowledgeId": "pattern/map-wxad-bm-3",
+  "browser": "158.0.8127.37",
+  "status": "VERIFIED",
+  "sourceHashes": {
+    "knowledge/patterns/map-wxad-bm-3/implementation/Component.jsx": "9796ab2865d6583e0e5abfbc004c4744b6185b2b7be3ff2148d0b8f7b4edd18a",
+    "knowledge/patterns/map-wxad-bm-3/implementation/styles.css": "7df66dd663288f4575f73ec484f1d90b83d990ca80b2ccc5b613bb581175af12",
+    "knowledge/patterns/map-wxad-bm-3/implementation/usage-example.jsx": "b55cc4a854ed94cf2ea6b0abbd2c80a8bf2a292e3c991397d7dedfe1541c6e5b",
+    "knowledge/patterns/map-wxad-bm-3/implementation/Rotor.jsx": "e613f0957a0f705b51c8b97c130ed75d73fe28e48f79e8d4cfe2cce5b88739fd",
+    "knowledge/patterns/map-wxad-bm-3/implementation/rotor.css": "1f914e9c633fcd024aa7a5e45abc2830242015a23180bc0e8de66fda084b85e2",
+    "knowledge/shared/phase-two.css": "182387e0e64d2a9d5c28f5f452086a83905dddf94d517f326cad53f2958d050f"
+  },
+  "results": [
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "recommended：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/patterns/map-wxad-bm-3/examples/recommended/index.html",
+        "actualTrial": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.045833282470703125,
+          "fromAngle": 0,
+          "releaseAngle": 27.5,
+          "inertiaDistance": 10.083322143554687,
+          "predictedAngle": 37.58332214355469,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 25,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "30 个实际采样点（图示）"
+        },
+        "exportPath": "reports/phase-2-evidence/pattern--map-wxad-bm-3/recommended-trial.json"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "avoid：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/patterns/map-wxad-bm-3/examples/avoid/index.html",
+        "actualTrial": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.0459251327306898,
+          "fromAngle": 0,
+          "releaseAngle": 27.5,
+          "inertiaDistance": 19.288555746889717,
+          "predictedAngle": 46.78855574688971,
+          "snapTarget": 60,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 420,
+            "damping": 8,
+            "maxDistance": 360,
+            "rebound": 0.9,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 60,
+          "finalIndex": 2,
+          "trajectory": "180 个实际采样点（图示）"
+        },
+        "exportPath": "reports/phase-2-evidence/pattern--map-wxad-bm-3/avoid-trial.json"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "comparison：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/patterns/map-wxad-bm-3/examples/comparison/index.html",
+        "actualTrial": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.04565083172895692,
+          "fromAngle": 0,
+          "releaseAngle": 27.5,
+          "inertiaDistance": 10.043182980370522,
+          "predictedAngle": 37.543182980370524,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 25,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "30 个实际采样点（图示）"
+        },
+        "exportPath": "reports/phase-2-evidence/pattern--map-wxad-bm-3/comparison-trial.json"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-extended-results.json"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "原生触摸拖动、取消、重抓与再次操作",
+      "status": "PASS",
+      "detail": {
+        "first": {
+          "input": "touch",
+          "cancelled": false,
+          "speedDegPerMs": 0.0796875,
+          "fromAngle": 0,
+          "releaseAngle": 21.25,
+          "inertiaDistance": 17.53125,
+          "predictedAngle": 38.78125,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "28 个实际采样点（图示）"
+        },
+        "cancelled": {
+          "input": "touch",
+          "cancelled": true,
+          "speedDegPerMs": 0,
+          "fromAngle": 30,
+          "releaseAngle": 42.5,
+          "inertiaDistance": 0,
+          "predictedAngle": 42.5,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 30,
+          "angleAfterGrab": 30,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "42 个实际采样点（图示）"
+        }
+      },
+      "sourceReport": "reports/phase-2-extended-results.json"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "运行记录采用该轮实际参数快照",
+      "status": "PASS",
+      "detail": {
+        "actualParameters": {
+          "power": 220,
+          "damping": 24,
+          "maxDistance": 240,
+          "rebound": 0.2,
+          "sensitivity": 0.25,
+          "precision": false,
+          "fixedDistance": false,
+          "jumpOnRegrab": false
+        },
+        "nextDamping": 40,
+        "file": "reports/phase-2-evidence/pattern--map-wxad-bm-3/parameter-snapshot.json"
+      },
+      "sourceReport": "reports/phase-2-integration-results.json"
+    }
+  ],
+  "scope": "本地真实 Chromium，鼠标/键盘/已执行的原生触摸及减少动态。原始规则仍待人工审核。"
+}

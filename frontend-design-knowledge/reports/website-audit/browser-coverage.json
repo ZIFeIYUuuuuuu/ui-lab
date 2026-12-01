@@ -1,0 +1,464 @@
+{
+  "browser": "158.0.8127.37",
+  "baselineUnitCount": 10,
+  "coverage": [
+    {
+      "name": "首页、分类筛选与搜索",
+      "status": "EXECUTED",
+      "detail": [
+        {
+          "label": "设计原则",
+          "count": 4
+        },
+        {
+          "label": "界面模式",
+          "count": 2
+        },
+        {
+          "label": "交互实践",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "文章、源码、正反切换 principle/action-hierarchy",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/principle/action-hierarchy",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><p><code>recipe/toolbar-button</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><code>recipe/compact-action-card</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><code>recipe/contextual-dialog</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><a href=\"https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886\">Adam Wathan &amp; Steve Schoger · 1. Use color and weight to create hierarchy instead of size</a>，原始核验方式 <code>public-index</code>。</p>\n</li>\n<li><p><a href=\"https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886\">Adam Wathan &amp; Steve Schoger · 7. Not every button needs a background color</a>，原始核验方式 <code>public-index</code>。</p>\n</li>\n</ul>"
+        },
+        "sourceCodeLength": 623
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 principle/functional-motion",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/principle/functional-motion",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><p><code>recipe/filter-drawer</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><code>recipe/contextual-dialog</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD\">Aragakey. · 价值一：服务功能</a>，原始核验方式 <code>article</code>。</p>\n</li>\n</ul>"
+        },
+        "sourceCodeLength": 382
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 principle/frequent-actions",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/principle/frequent-actions",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><p><code>recipe/contextual-dialog</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><a href=\"https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use\">Emil Kowalski · Frequency of use</a>，原始核验方式 <code>article</code>。</p>\n</li>\n</ul>"
+        },
+        "sourceCodeLength": 428
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 principle/calibrate-design-language",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/principle/calibrate-design-language",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><a href=\"https://wxad.design/abc/facing-agents-and-designers#%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E7%BB%B4%E6%8A%A4\">Aragakey. · 设计语言的维护</a>，原始核验方式 <code>article</code>。</li>\n</ul>"
+        },
+        "sourceCodeLength": 1066
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 pattern/floating-drawer",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/pattern/floating-drawer",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><p><code>recipe/filter-drawer</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/drawer#%E6%A1%8C%E9%9D%A2%E7%AB%AF-drawer\">Aragakey. · 桌面端 Drawer</a>，原始核验方式 <code>article</code>。</p>\n</li>\n</ul>"
+        },
+        "sourceCodeLength": 1077
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 pattern/stacked-toast",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/pattern/stacked-toast",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><a href=\"https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts\">Emil Kowalski · Stacking toasts</a>，原始核验方式 <code>article</code>。</li>\n<li><a href=\"https://emilkowal.ski/ui/building-a-toast-component#animations\">Emil Kowalski · Animations</a>，原始核验方式 <code>article</code>。</li>\n<li><a href=\"https://emilkowal.ski/ui/building-a-toast-component#swiping\">Emil Kowalski · Swiping</a>，原始核验方式 <code>article</code>。</li>\n<li><a href=\"https://emilkowal.ski/ui/building-a-toast-component#expanding-toasts\">Emil Kowalski · Expanding toasts</a>，原始核验方式 <code>article</code>。</li>\n<li><a href=\"https://emilkowal.ski/ui/building-a-toast-component#the-big-little-details\">Emil Kowalski · The big little details</a>，原始核验方式 <code>article</code>。</li>\n</ul>"
+        },
+        "sourceCodeLength": 582
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 interaction/hover-fill",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/interaction/hover-fill",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><p><code>recipe/toolbar-button</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><code>recipe/compact-action-card</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill\">Aragakey. · 悬浮填充 HoverFill</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF\">Aragakey. · 共享背景</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87\">Aragakey. · 作为轻量卡片</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86\">Aragakey. · 作为轻量输入框</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs\">Aragakey. · 标签页 Tabs</a>，原始核验方式 <code>article</code>。</p>\n</li>\n</ul>"
+        },
+        "sourceCodeLength": 1384
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 interaction/drawer-dismiss",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/interaction/drawer-dismiss",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><p><code>technique/direct-drawer-transform</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><code>recipe/filter-drawer</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><a href=\"https://emilkowal.ski/ui/building-a-drawer-component#scrolling\">Emil Kowalski · Scrolling</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://emilkowal.ski/ui/building-a-drawer-component#snap-points\">Emil Kowalski · Snap points</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://emilkowal.ski/ui/building-a-drawer-component#background-animation\">Emil Kowalski · Background animation</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture\">Emil Kowalski · Drag gesture</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://emilkowal.ski/ui/building-a-drawer-component#inputs\">Emil Kowalski · Inputs</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92\">Aragakey. · 滑动交互</a>，原始核验方式 <code>article</code>。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/drawer#%E8%BF%9E%E6%8E%A5\">Aragakey. · 连接</a>，原始核验方式 <code>article</code>。</p>\n</li>\n</ul>"
+        },
+        "sourceCodeLength": 711
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 interaction/dialog-click-origin",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/interaction/dialog-click-origin",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><p><code>recipe/contextual-dialog</code>：仅保留原始关联，本批未建设。</p>\n</li>\n<li><p><a href=\"https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7\">Aragakey. · 点击来源放大</a>，原始核验方式 <code>article</code>。</p>\n</li>\n</ul>"
+        },
+        "sourceCodeLength": 559
+      }
+    },
+    {
+      "name": "文章、源码、正反切换 interaction/css-hover-fill",
+      "status": "EXECUTED",
+      "detail": {
+        "route": "http://127.0.0.1:5173/#/knowledge/interaction/css-hover-fill",
+        "related": {
+          "heading": "相关知识与来源",
+          "following": "<ul>\n<li><a href=\"https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L208-L230\">Manoela Ilic · Pan 按钮的悬停填充</a>，原始核验方式 <code>publisher-demo</code>。</li>\n</ul>"
+        },
+        "sourceCodeLength": 962
+      }
+    },
+    {
+      "name": "移动和平板、窄屏首页与全部详情溢出",
+      "status": "EXECUTED",
+      "detail": [
+        {
+          "viewport": 900,
+          "visualFontPx": 9.1,
+          "rect": {
+            "x": 260.6875,
+            "y": 781.6875,
+            "width": 57.875,
+            "height": 27.328125,
+            "top": 781.6875,
+            "right": 318.5625,
+            "bottom": 809.015625,
+            "left": 260.6875
+          },
+          "pageWidth": 900
+        },
+        {
+          "id": "principle/action-hierarchy",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "principle/functional-motion",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "principle/frequent-actions",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "principle/calibrate-design-language",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "pattern/floating-drawer",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "pattern/stacked-toast",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "interaction/hover-fill",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "interaction/drawer-dismiss",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "interaction/dialog-click-origin",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "id": "interaction/css-hover-fill",
+          "width": 900,
+          "scrollWidth": 900
+        },
+        {
+          "viewport": 390,
+          "visualFontPx": 9.1,
+          "rect": {
+            "x": 32.6875,
+            "y": 895.3125,
+            "width": 57.875,
+            "height": 27.328125,
+            "top": 895.3125,
+            "right": 90.5625,
+            "bottom": 922.640625,
+            "left": 32.6875
+          },
+          "pageWidth": 390
+        },
+        {
+          "id": "principle/action-hierarchy",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "principle/functional-motion",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "principle/frequent-actions",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "principle/calibrate-design-language",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "pattern/floating-drawer",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "pattern/stacked-toast",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "interaction/hover-fill",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "interaction/drawer-dismiss",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "interaction/dialog-click-origin",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "id": "interaction/css-hover-fill",
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "viewport": 320,
+          "visualFontPx": 9.1,
+          "rect": {
+            "x": 32.6875,
+            "y": 982.4375,
+            "width": 57.875,
+            "height": 27.328125,
+            "top": 982.4375,
+            "right": 90.5625,
+            "bottom": 1009.765625,
+            "left": 32.6875
+          },
+          "pageWidth": 320
+        },
+        {
+          "id": "principle/action-hierarchy",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "principle/functional-motion",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "principle/frequent-actions",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "principle/calibrate-design-language",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "pattern/floating-drawer",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "pattern/stacked-toast",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "interaction/hover-fill",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "interaction/drawer-dismiss",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "interaction/dialog-click-origin",
+          "width": 320,
+          "scrollWidth": 320
+        },
+        {
+          "id": "interaction/css-hover-fill",
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ]
+    },
+    {
+      "name": "推荐与反例独立入口、Focus 与参数",
+      "status": "EXECUTED",
+      "detail": [
+        {
+          "id": "principle/action-hierarchy",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "principle/action-hierarchy",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "principle/functional-motion",
+          "variant": "recommendedExamples",
+          "focusOutline": "none"
+        },
+        {
+          "id": "principle/functional-motion",
+          "variant": "avoidExamples",
+          "focusOutline": "none"
+        },
+        {
+          "id": "principle/frequent-actions",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "principle/frequent-actions",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "principle/calibrate-design-language",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "principle/calibrate-design-language",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "pattern/floating-drawer",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "pattern/floating-drawer",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "pattern/stacked-toast",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "pattern/stacked-toast",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/hover-fill",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/hover-fill",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/drawer-dismiss",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/drawer-dismiss",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/dialog-click-origin",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/dialog-click-origin",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/css-hover-fill",
+          "variant": "recommendedExamples",
+          "focusOutline": "solid"
+        },
+        {
+          "id": "interaction/css-hover-fill",
+          "variant": "avoidExamples",
+          "focusOutline": "solid"
+        }
+      ]
+    },
+    {
+      "name": "文章阅读定位与相关知识入口",
+      "status": "EXECUTED",
+      "detail": {
+        "sectionLinks": [
+          "规则原文",
+          "机器元数据"
+        ],
+        "headingCount": 8,
+        "relatedCodeCount": 7
+      }
+    }
+  ],
+  "errors": []
+}

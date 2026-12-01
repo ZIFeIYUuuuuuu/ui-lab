@@ -1,0 +1,132 @@
+{
+  "id": "technique/direct-drawer-transform",
+  "name": "拖拽时直接更新抽屉 transform",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "interaction/drawer-dismiss",
+    "recipe/filter-drawer"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/direct-drawer-transform/manifest.json",
+  "rulePath": "knowledge/techniques/direct-drawer-transform/rule.md",
+  "summary": "页面内容较多时，在被拖拽的容器上直接更新位移以减少变量继承引起的样式计算。",
+  "recommendedExamples": [
+    {
+      "id": "technique/direct-drawer-transform/recommended",
+      "knowledgeId": "technique/direct-drawer-transform",
+      "variant": "recommended",
+      "path": "knowledge/techniques/direct-drawer-transform/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/recommended/Demo.jsx",
+      "description": "推荐用 Pointer Events 抓取把手，pointer capture 保持出界释放路径，以 requestAnimationFrame 合并同帧输入，只在目标面板上写 transform。正文独立滚动，不把长内容本身变成拖动区域。两边使用相同条数、DOM 内容、视口与把手，变量实现是针对性反例。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/direct-drawer-transform/avoid",
+      "knowledgeId": "technique/direct-drawer-transform",
+      "variant": "avoid",
+      "path": "knowledge/techniques/direct-drawer-transform/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/avoid/Demo.jsx",
+      "description": "反例把 --p2-drag-y 写到包含整个列表的共同祖先，面板读取变量定位，变量沿后代继承。它仍能拖动和复位；问题是更新作用域，不是必须人为制造卡顿。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/direct-drawer-transform/comparison",
+      "knowledgeId": "technique/direct-drawer-transform",
+      "variant": "comparison",
+      "path": "knowledge/techniques/direct-drawer-transform/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx",
+    "knowledge/techniques/direct-drawer-transform/implementation/styles.css",
+    "knowledge/techniques/direct-drawer-transform/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/reduced-mobile.png"
+    }
+  ],
+  "parameters": {
+    "descendantCount": {
+      "default": 400,
+      "min": 100,
+      "max": 800,
+      "step": 100,
+      "unit": "nodes",
+      "editable": true
+    },
+    "resetDuration": {
+      "value": 180,
+      "unit": "ms",
+      "editable": false
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

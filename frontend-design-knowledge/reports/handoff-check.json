@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "unitCount": 10,
+  "verificationStates": [
+    {
+      "id": "principle/action-hierarchy",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "principle/functional-motion",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "principle/frequent-actions",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "principle/calibrate-design-language",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "pattern/floating-drawer",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "pattern/stacked-toast",
+      "status": "DEMO_VERIFIED"
+    },
+    {
+      "id": "interaction/hover-fill",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "interaction/drawer-dismiss",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "interaction/dialog-click-origin",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "interaction/css-hover-fill",
+      "status": "VERIFIED"
+    }
+  ],
+  "evidenceLinks": "All 54 HTTP 200",
+  "browserErrors": []
+}

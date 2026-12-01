@@ -1,0 +1,490 @@
+[
+  {
+    "id": "principle/action-hierarchy/recommended",
+    "knowledgeId": "principle/action-hierarchy",
+    "variant": "recommended",
+    "path": "knowledge/principles/action-hierarchy/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/action-hierarchy/examples/recommended/Demo.jsx",
+    "description": "在工具栏中把发布作为当前任务的主动作，保存与预览保留文字形态；进入确认对话框后，再将确认发布设为该局部区域的主动作。两个区域处于不同任务阶段，不要求全页面永远只有一个填充按钮。相同字号下，用填充、字重和文字对比建立层级，避免通过夸大字号破坏工具栏节奏。"
+  },
+  {
+    "id": "principle/action-hierarchy/avoid",
+    "knowledgeId": "principle/action-hierarchy",
+    "variant": "avoid",
+    "path": "knowledge/principles/action-hierarchy/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/action-hierarchy/examples/avoid/Demo.jsx",
+    "description": "所有按钮同样填充、同样字重，用户只能逐字阅读才知道区别。反例保持相同文案、操作顺序和实际发布流程，以隔离视觉权重这一变量。"
+  },
+  {
+    "id": "principle/action-hierarchy/comparison",
+    "knowledgeId": "principle/action-hierarchy",
+    "variant": "comparison",
+    "path": "knowledge/principles/action-hierarchy/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/action-hierarchy/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "principle/functional-motion/recommended",
+    "knowledgeId": "principle/functional-motion",
+    "variant": "recommended",
+    "path": "knowledge/principles/functional-motion/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/functional-motion/examples/recommended/Demo.jsx",
+    "description": "本地示例把编辑、预览、完成放在同一任务容器中，标题作为同一个状态保留。向前时内容从右侧轻移入，返回时从左侧移入。步骤轨道同步标识当前位置。平移交代前后顺序，透明度帮助切换内容；既不制造假加载，也不等动画结束才接收下一次操作。"
+  },
+  {
+    "id": "principle/functional-motion/avoid",
+    "knowledgeId": "principle/functional-motion",
+    "variant": "avoid",
+    "path": "knowledge/principles/functional-motion/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/functional-motion/examples/avoid/Demo.jsx",
+    "description": "反例使用 1600ms 旋转和大幅缩放。它仍完成同一任务，但内容在阅读前经历无关轨迹。观察等待感而不是把转圈当作异步业务进度。"
+  },
+  {
+    "id": "principle/functional-motion/comparison",
+    "knowledgeId": "principle/functional-motion",
+    "variant": "comparison",
+    "path": "knowledge/principles/functional-motion/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/functional-motion/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "principle/frequent-actions/recommended",
+    "knowledgeId": "principle/frequent-actions",
+    "variant": "recommended",
+    "path": "knowledge/principles/frequent-actions/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/frequent-actions/examples/recommended/Demo.jsx",
+    "description": "第一次打开用短淡入交代新层，后续打开直接显示，同时保留明确的搜索标题、焦点和关闭路径。即时呈现并不意味着没有反馈：输入框聚焦、结果列表更新、空结果说明都在回应用户。打开次数属于当前组件实例，刷新或重放会重新计算。"
+  },
+  {
+    "id": "principle/frequent-actions/avoid",
+    "knowledgeId": "principle/frequent-actions",
+    "variant": "avoid",
+    "path": "knowledge/principles/frequent-actions/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/frequent-actions/examples/avoid/Demo.jsx",
+    "description": "每次打开都从小尺寸和低透明度开始，耗时 900ms。反例不通过伪造网络请求来制造等待，问题就是重复视觉过渡本身。"
+  },
+  {
+    "id": "principle/frequent-actions/comparison",
+    "knowledgeId": "principle/frequent-actions",
+    "variant": "comparison",
+    "path": "knowledge/principles/frequent-actions/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/frequent-actions/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "principle/calibrate-design-language/recommended",
+    "knowledgeId": "principle/calibrate-design-language",
+    "variant": "recommended",
+    "path": "knowledge/principles/calibrate-design-language/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/calibrate-design-language/examples/recommended/Demo.jsx",
+    "description": "把项目设置作为最小真实页面：有标题、保存动作、名称输入、成员卡片和状态。圆角、间距、字体通过 CSS 变量传给这些对象，按钮变体可在填充和描边间切换。每次只改变一类变量，再观察完整任务路径，而不是同时动所有参数后凭印象判断。"
+  },
+  {
+    "id": "principle/calibrate-design-language/avoid",
+    "knowledgeId": "principle/calibrate-design-language",
+    "variant": "avoid",
+    "path": "knowledge/principles/calibrate-design-language/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/calibrate-design-language/examples/avoid/Demo.jsx",
+    "description": "反例仅让孤立按钮接受 Token，其余输入框和卡片各自使用不同圆角、字体与密度。它并非“随机做丑”，而是具体展示局部调优没有传播到真实页面。"
+  },
+  {
+    "id": "principle/calibrate-design-language/comparison",
+    "knowledgeId": "principle/calibrate-design-language",
+    "variant": "comparison",
+    "path": "knowledge/principles/calibrate-design-language/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/calibrate-design-language/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "pattern/floating-drawer/recommended",
+    "knowledgeId": "pattern/floating-drawer",
+    "variant": "recommended",
+    "path": "knowledge/patterns/floating-drawer/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/floating-drawer/examples/recommended/Demo.jsx",
+    "description": "右侧面板与视口四周保留 16px，面板上方保持清晰边界，遮罩降低背景的竞争而不抹掉上下文。内部使用标题、可滚动正文和固定操作区，让较长设置表单拥有稳定的保存与关闭入口。桌面窄侧栏适合该子流程；移动端保留可用宽度。"
+  },
+  {
+    "id": "pattern/floating-drawer/avoid",
+    "knowledgeId": "pattern/floating-drawer",
+    "variant": "avoid",
+    "path": "knowledge/patterns/floating-drawer/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/floating-drawer/examples/avoid/Demo.jsx",
+    "description": "反例移除间距、遮罩、阴影及边界，让面板贴在原页面上。内容与动作保持一致，可比较空间层级，而不是拿缺功能页面作对照。"
+  },
+  {
+    "id": "pattern/floating-drawer/comparison",
+    "knowledgeId": "pattern/floating-drawer",
+    "variant": "comparison",
+    "path": "knowledge/patterns/floating-drawer/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/floating-drawer/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "pattern/stacked-toast/recommended",
+    "knowledgeId": "pattern/stacked-toast",
+    "variant": "recommended",
+    "path": "knowledge/patterns/stacked-toast/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/stacked-toast/examples/recommended/Demo.jsx",
+    "description": "使用 Sonner 的稳定 ID、堆叠位置与缩放；悬停展开以读取实际高度不同的通知，按钮展开为触屏提供同等路径。每条通知有撤销动作和关闭按钮，可左右拖走。自动关闭不是读完保证：重要信息仍应保留在原任务里。"
+  },
+  {
+    "id": "pattern/stacked-toast/avoid",
+    "knowledgeId": "pattern/stacked-toast",
+    "variant": "avoid",
+    "path": "knowledge/patterns/stacked-toast/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/stacked-toast/examples/avoid/Demo.jsx",
+    "description": "反例把全部通知绝对定位到同一坐标，不按动态高度累计间距，也不给悬停展开与自动退出。连续添加长短文案，可以实际看到遮挡及删除后突然露出旧项。"
+  },
+  {
+    "id": "pattern/stacked-toast/comparison",
+    "knowledgeId": "pattern/stacked-toast",
+    "variant": "comparison",
+    "path": "knowledge/patterns/stacked-toast/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/stacked-toast/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "interaction/hover-fill/recommended",
+    "knowledgeId": "interaction/hover-fill",
+    "variant": "recommended",
+    "path": "knowledge/interactions/hover-fill/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/hover-fill/examples/recommended/Demo.jsx",
+    "description": "显式分组中只放一层共享背景，目标位置变化时移动背景层，按钮本身不改尺寸。初次移入根据左右方向偏移 4px，随后跨项连续移动。按钮与卡片的点击状态保留独立勾选；Tabs 的选中由激活状态决定，悬停另一项不会悄悄切换页面。"
+  },
+  {
+    "id": "interaction/hover-fill/avoid",
+    "knowledgeId": "interaction/hover-fill",
+    "variant": "avoid",
+    "path": "knowledge/interactions/hover-fill/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/hover-fill/examples/avoid/Demo.jsx",
+    "description": "反例对每一项独立重播 500ms 淡入，跨项存在重新出现的断裂。选中标记仍保留，因此可将瞬时 Hover 与持久选中分开观察。"
+  },
+  {
+    "id": "interaction/hover-fill/comparison",
+    "knowledgeId": "interaction/hover-fill",
+    "variant": "comparison",
+    "path": "knowledge/interactions/hover-fill/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/hover-fill/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "interaction/drawer-dismiss/recommended",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "recommended",
+    "path": "knowledge/interactions/drawer-dismiss/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/recommended/Demo.jsx",
+    "description": "采用 Vaul 的滚动仲裁，不重新实现手势识别。正文是独立滚动区，把手是明确的拖动入口；内容未到顶时保持滚动归属。停靠点 .55 与 .9 让面板能在半屏与展开之间稳定落位，同时保留显式关闭按钮。"
+  },
+  {
+    "id": "interaction/drawer-dismiss/avoid",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "avoid",
+    "path": "knowledge/interactions/drawer-dismiss/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/avoid/Demo.jsx",
+    "description": "反例在正文滚动回到 0 或触摸移动时立即关闭，明确制造“滚动被当成退出”的冲突。把手、内容和关闭按钮仍存在，方便对比同一阅读动作。"
+  },
+  {
+    "id": "interaction/drawer-dismiss/comparison",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "comparison",
+    "path": "knowledge/interactions/drawer-dismiss/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "interaction/dialog-click-origin/recommended",
+    "knowledgeId": "interaction/dialog-click-origin",
+    "variant": "recommended",
+    "path": "knowledge/interactions/dialog-click-origin/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/dialog-click-origin/examples/recommended/Demo.jsx",
+    "description": "指针激活时记录 clientX/clientY；键盘激活用触发器矩形中心。打开后测量 Dialog 矩形，将视口坐标减去矩形左上角得到局部 transform-origin。尺寸只测量一次，后续用 transform 和 opacity 插值。关闭时将焦点归还实际入口。"
+  },
+  {
+    "id": "interaction/dialog-click-origin/avoid",
+    "knowledgeId": "interaction/dialog-click-origin",
+    "variant": "avoid",
+    "path": "knowledge/interactions/dialog-click-origin/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/dialog-click-origin/examples/avoid/Demo.jsx",
+    "description": "反例不管点击位置，都从内容中心缩放。内容、对话框最终位置、触发按钮和持续时间保持一致，仅改变空间来源。"
+  },
+  {
+    "id": "interaction/dialog-click-origin/comparison",
+    "knowledgeId": "interaction/dialog-click-origin",
+    "variant": "comparison",
+    "path": "knowledge/interactions/dialog-click-origin/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/dialog-click-origin/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "interaction/css-hover-fill/recommended",
+    "knowledgeId": "interaction/css-hover-fill",
+    "variant": "recommended",
+    "path": "knowledge/interactions/css-hover-fill/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/css-hover-fill/examples/recommended/Demo.jsx",
+    "description": "按钮建立 isolation 上下文，overflow:hidden 裁切背景，::before 作为单独背景层，文字处在可见前景。默认深色背景和白字；悬停或键盘聚焦时背景向上移开，露出浅色底并切换深色文字。用显式预览按钮让触屏也能观察该状态，但原按钮始终可直接激活。"
+  },
+  {
+    "id": "interaction/css-hover-fill/avoid",
+    "knowledgeId": "interaction/css-hover-fill",
+    "variant": "avoid",
+    "path": "knowledge/interactions/css-hover-fill/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/css-hover-fill/examples/avoid/Demo.jsx",
+    "description": "反例把背景置于文字上层，向右移动且改变 padding。结果是局部文字被覆盖、按钮宽高变化推动相邻内容，这些问题可在同一行的前后标签上直接观察。"
+  },
+  {
+    "id": "interaction/css-hover-fill/comparison",
+    "knowledgeId": "interaction/css-hover-fill",
+    "variant": "comparison",
+    "path": "knowledge/interactions/css-hover-fill/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/css-hover-fill/examples/comparison/Demo.jsx",
+    "description": "相同内容和操作入口的推荐/反例并排对照"
+  },
+  {
+    "id": "interaction/drawer-dismiss/comparison-thresholds",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "comparison",
+    "path": "knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/Demo.jsx",
+    "description": "不启用停靠点，以相同慢拖距离比较 .15/.65 关闭阈值；两者均为情境参数，没有把某个比例当成普遍错误。"
+  },
+  {
+    "id": "technique/dialog-primitive-focus/recommended",
+    "knowledgeId": "technique/dialog-primitive-focus",
+    "variant": "recommended",
+    "path": "knowledge/techniques/dialog-primitive-focus/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/recommended/Demo.jsx",
+    "description": "使用现有 Radix Dialog 1.1.15 的 Root、Trigger、Portal、Overlay、Content、Title、Description 和 Close。Portal 将渲染移出裁切祖先；Overlay 表达模态关系；Content 的焦点范围负责 Tab 环绕与 Escape。名称输入通过 onOpenAutoFocus 明确接收初始焦点，取消和保存通过 Close 结束，焦点回到实际 Trigger。"
+  },
+  {
+    "id": "technique/dialog-primitive-focus/avoid",
+    "knowledgeId": "technique/dialog-primitive-focus",
+    "variant": "avoid",
+    "path": "knowledge/techniques/dialog-primitive-focus/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/avoid/Demo.jsx",
+    "description": "反例只 setOpen 控制可见性，既不设初始焦点也不拦截 Tab。背景计数器仍能被键盘命中并激活，Esc 不关闭，手动关闭后失焦。这些是可操作的输入缺陷，而不是外观差异。"
+  },
+  {
+    "id": "technique/dialog-primitive-focus/comparison",
+    "knowledgeId": "technique/dialog-primitive-focus",
+    "variant": "comparison",
+    "path": "knowledge/techniques/dialog-primitive-focus/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "technique/direct-drawer-transform/recommended",
+    "knowledgeId": "technique/direct-drawer-transform",
+    "variant": "recommended",
+    "path": "knowledge/techniques/direct-drawer-transform/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/recommended/Demo.jsx",
+    "description": "推荐用 Pointer Events 抓取把手，pointer capture 保持出界释放路径，以 requestAnimationFrame 合并同帧输入，只在目标面板上写 transform。正文独立滚动，不把长内容本身变成拖动区域。两边使用相同条数、DOM 内容、视口与把手，变量实现是针对性反例。"
+  },
+  {
+    "id": "technique/direct-drawer-transform/avoid",
+    "knowledgeId": "technique/direct-drawer-transform",
+    "variant": "avoid",
+    "path": "knowledge/techniques/direct-drawer-transform/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/avoid/Demo.jsx",
+    "description": "反例把 --p2-drag-y 写到包含整个列表的共同祖先，面板读取变量定位，变量沿后代继承。它仍能拖动和复位；问题是更新作用域，不是必须人为制造卡顿。"
+  },
+  {
+    "id": "technique/direct-drawer-transform/comparison",
+    "knowledgeId": "technique/direct-drawer-transform",
+    "variant": "comparison",
+    "path": "knowledge/techniques/direct-drawer-transform/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "technique/css-clip-path/recommended",
+    "knowledgeId": "technique/css-clip-path",
+    "variant": "recommended",
+    "path": "knowledge/techniques/css-clip-path/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/css-clip-path/examples/recommended/Demo.jsx",
+    "description": "在按钮内部创建不拥有指针的装饰伪元素，用 clip-path 裁剪该层。四顶点多边形保持相同点数与对应顺序，从左、从右或从上展开；按钮宽高、文字和点击区域保持固定。不同顶点数量不是同一条连续插值路径。"
+  },
+  {
+    "id": "technique/css-clip-path/avoid",
+    "knowledgeId": "technique/css-clip-path",
+    "variant": "avoid",
+    "path": "knowledge/techniques/css-clip-path/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/css-clip-path/examples/avoid/Demo.jsx",
+    "description": "反例在相同按钮上改变 padding 与边框厚度。它确实影响相邻标签的位置和自身命中矩形，可以通过前后边界框测量观察。"
+  },
+  {
+    "id": "technique/css-clip-path/comparison",
+    "knowledgeId": "technique/css-clip-path",
+    "variant": "comparison",
+    "path": "knowledge/techniques/css-clip-path/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/css-clip-path/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "pattern/adaptive-popover/recommended",
+    "knowledgeId": "pattern/adaptive-popover",
+    "variant": "recommended",
+    "path": "knowledge/patterns/adaptive-popover/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/adaptive-popover/examples/recommended/Demo.jsx",
+    "description": "本地采用真实 @floating-ui/react 0.27.16：FloatingPortal 处理渲染层，useFloating 管坐标，offset、flip、shift、arrow、size 分别处理距离、翻转、横移、箭头和可用尺寸。autoUpdate 只在浮层与入口同时挂载时注册，关闭后清理。"
+  },
+  {
+    "id": "pattern/adaptive-popover/avoid",
+    "knowledgeId": "pattern/adaptive-popover",
+    "variant": "avoid",
+    "path": "knowledge/patterns/adaptive-popover/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/adaptive-popover/examples/avoid/Demo.jsx",
+    "description": "反例把固定 absolute 坐标放在裁切容器内，不监听滚动，也不处理碰撞。打开后移动锚点或缩窄窗口，会实际暴露相对位置和裁切问题。"
+  },
+  {
+    "id": "pattern/adaptive-popover/comparison",
+    "knowledgeId": "pattern/adaptive-popover",
+    "variant": "comparison",
+    "path": "knowledge/patterns/adaptive-popover/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/adaptive-popover/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "principle/executable-design-judgment/recommended",
+    "knowledgeId": "principle/executable-design-judgment",
+    "variant": "recommended",
+    "path": "knowledge/principles/executable-design-judgment/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/executable-design-judgment/examples/recommended/Demo.jsx",
+    "description": "决策工作台让操作者选择意图、当前和目标状态、元素类型、频率、方向与运动方式，然后运行同一段真实 UI。decideMotion 是可读函数，按条件返回时长、缓动、帧序列、理由和边界。它没有调用模型，更没有用固定回复冒充模型判断。"
+  },
+  {
+    "id": "principle/executable-design-judgment/avoid",
+    "knowledgeId": "principle/executable-design-judgment",
+    "variant": "avoid",
+    "path": "knowledge/principles/executable-design-judgment/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/executable-design-judgment/examples/avoid/Demo.jsx",
+    "description": "反例让同一任务保留“更高级、更丝滑、更自然”的文本框，但固定使用无关 1100ms 旋转。不是在模拟某个模型一定会犯错，而是在具体展示没有条件映射时，参数与意图之间缺少可审核关系。"
+  },
+  {
+    "id": "principle/executable-design-judgment/comparison",
+    "knowledgeId": "principle/executable-design-judgment",
+    "variant": "comparison",
+    "path": "knowledge/principles/executable-design-judgment/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/executable-design-judgment/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "principle/map-wxad-2023-5/recommended",
+    "knowledgeId": "principle/map-wxad-2023-5",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-2023-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/recommended/Demo.jsx",
+    "description": "先把静态稿拆成不随环境改变的约束：文档标题可读、保存可达、项目导航能找到、正文独立承载长内容。示例附本项目自绘 SVG 参考稿，不分发外部设计稿。随后用同一套真实 HTML 重建响应式设置页。"
+  },
+  {
+    "id": "principle/map-wxad-2023-5/avoid",
+    "knowledgeId": "principle/map-wxad-2023-5",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-2023-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/avoid/Demo.jsx",
+    "description": "反例把子页面固定在 760px，宽标题和保存按钮维持横排，再让窄容器裁切。相同内容与输入路径下，触屏用户看不到右侧主要操作；键盘可能触发隐式滚动，不能据此声称触屏也同样可达。"
+  },
+  {
+    "id": "principle/map-wxad-2023-5/comparison",
+    "knowledgeId": "principle/map-wxad-2023-5",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-2023-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "principle/map-wxad-adui-6/recommended",
+    "knowledgeId": "principle/map-wxad-adui-6",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-adui-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/recommended/Demo.jsx",
+    "description": "按 disclosure、selection、error 三种角色组织参数。同类设置面板共享开合动作，Tabs 使用轻量选中反馈，错误保留文字、边线与短横向反馈。不同角色可以共享某些参数，但不强制相同曲线和时长。"
+  },
+  {
+    "id": "principle/map-wxad-adui-6/avoid",
+    "knowledgeId": "principle/map-wxad-adui-6",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-adui-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/avoid/Demo.jsx",
+    "description": "反例对同一组操作统一套 1000ms 的旋转、缩放和回弹。文字仍能说明错误，但运动本身无法区分普通选中与校验提醒，还增加了重复操作的视觉负担。"
+  },
+  {
+    "id": "principle/map-wxad-adui-6/comparison",
+    "knowledgeId": "principle/map-wxad-adui-6",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-adui-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "pattern/map-wxad-bm-3/recommended",
+    "knowledgeId": "pattern/map-wxad-bm-3",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-wxad-bm-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/recommended/Demo.jsx",
+    "description": "这里提供真实可拖动转盘和单变量参数面板。选定本轮变量后，其余参数恢复基准；先保存基准，再以相同方向与速度操作，对照预测落点、最终选中和实际轨迹。变量切换不会偷偷保留其他未记录的改动。"
+  },
+  {
+    "id": "pattern/map-wxad-bm-3/avoid",
+    "knowledgeId": "pattern/map-wxad-bm-3",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-wxad-bm-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/avoid/Demo.jsx",
+    "description": "反例提供“同时改变多个参数”，一键改变动量、阻尼、最大距离和回弹，显示变化字段。转盘确实受这些新值影响，但单次结果不能支持某个参数改善体验的结论。"
+  },
+  {
+    "id": "pattern/map-wxad-bm-3/comparison",
+    "knowledgeId": "pattern/map-wxad-bm-3",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-wxad-bm-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "principle/map-wxad-carousel-3/recommended",
+    "knowledgeId": "principle/map-wxad-carousel-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-carousel-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/recommended/Demo.jsx",
+    "description": "在最近约 100ms 的真实指针样本中计算角速度，单位统一为 deg/ms，再乘以以 ms 表示的惯性系数得到角距离。预测位置先限幅，再吸附到 30deg 的可选停点。精确选择模式最多额外一项，避免高速跨过多个目标。"
+  },
+  {
+    "id": "principle/map-wxad-carousel-3/avoid",
+    "knowledgeId": "principle/map-wxad-carousel-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-carousel-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/avoid/Demo.jsx",
+    "description": "反例无论快慢都固定增加 90deg，精确模式也不限制；重抓时主动跳到旧目标。这些差异来自实际算法分支，不是伪造对比数据。"
+  },
+  {
+    "id": "principle/map-wxad-carousel-3/comparison",
+    "knowledgeId": "principle/map-wxad-carousel-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-carousel-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  },
+  {
+    "id": "interaction/map-wxad-carousel-5/recommended",
+    "knowledgeId": "interaction/map-wxad-carousel-5",
+    "variant": "recommended",
+    "path": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/Demo.jsx",
+    "description": "提供无回弹、轻度回弹与强回弹实验，另外选择单次或快速连续使用。推荐的高频分支将回弹设为零，仍然吸附到明确停点。轻度确认用小幅欠阻尼收尾，入口与键盘操作始终不禁用。"
+  },
+  {
+    "id": "interaction/map-wxad-carousel-5/avoid",
+    "knowledgeId": "interaction/map-wxad-carousel-5",
+    "variant": "avoid",
+    "path": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/Demo.jsx",
+    "description": "反例将阻尼降到 9、回弹置 1，在高频模式仍保持大幅摆动。快速点击后可以观察更长的收尾轨迹；但本例也不把按钮锁死，明确区分“视觉拖沓”与“输入无法继续”。"
+  },
+  {
+    "id": "interaction/map-wxad-carousel-5/comparison",
+    "knowledgeId": "interaction/map-wxad-carousel-5",
+    "variant": "comparison",
+    "path": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/Demo.jsx",
+    "description": "相同任务、内容与输入方式的实际对照"
+  }
+]

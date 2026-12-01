@@ -1,0 +1,32 @@
+.p2-judgment-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.p2-judgment-panel {
+  min-height: 150px;
+  padding: 24px;
+  background: white;
+  border: 1px solid #cbd9d0;
+  border-radius: 12px;
+}
+.p2-judgment-panel.is-reviewed {
+  outline: 3px solid #b77a20;
+  outline-offset: 4px;
+}
+.p2-judgment .p2-metrics code {
+  white-space: pre-wrap;
+  display: block;
+}
+.p2-judgment textarea {
+  margin: 12px 0;
+}
+.p2-judgment .p2-metrics p {
+  margin: 10px 0;
+}
+@media (max-width: 420px) {
+  .p2-judgment-fields {
+    grid-template-columns: 1fr;
+  }
+}

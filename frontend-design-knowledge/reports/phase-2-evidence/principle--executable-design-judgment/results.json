@@ -1,0 +1,62 @@
+{
+  "knowledgeId": "principle/executable-design-judgment",
+  "browser": "158.0.8127.37",
+  "status": "VERIFIED",
+  "sourceHashes": {
+    "knowledge/principles/executable-design-judgment/implementation/Component.jsx": "327660b4ab2cbb4d7f13724e14551a39cde3b23ee3b7493e48a707ae88179573",
+    "knowledge/principles/executable-design-judgment/implementation/styles.css": "55d5c701e49be7c9a902c3dacd4c7a9cebe7ee156bbea38bccf9197474d4f4f5",
+    "knowledge/principles/executable-design-judgment/implementation/usage-example.jsx": "b55cc4a854ed94cf2ea6b0abbd2c80a8bf2a292e3c991397d7dedfe1541c6e5b",
+    "knowledge/shared/phase-two.css": "182387e0e64d2a9d5c28f5f452086a83905dddf94d517f326cad53f2958d050f"
+  },
+  "results": [
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "recommended：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/executable-design-judgment/examples/recommended/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "avoid：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/executable-design-judgment/examples/avoid/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "comparison：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/executable-design-judgment/examples/comparison/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-extended-results.json"
+    },
+    {
+      "knowledgeId": "principle/executable-design-judgment",
+      "scenario": "即时分支、进入退出参数与缩放原点对应真实DOM",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-extended-results.json"
+    }
+  ],
+  "scope": "本地真实 Chromium，鼠标/键盘/已执行的原生触摸及减少动态。原始规则仍待人工审核。"
+}

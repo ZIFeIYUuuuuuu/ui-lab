@@ -1,0 +1,19 @@
+PASS technique/dialog-primitive-focus reduced-motion、键盘入口与390px布局
+PASS technique/direct-drawer-transform reduced-motion、键盘入口与390px布局
+PASS technique/css-clip-path reduced-motion、键盘入口与390px布局
+PASS pattern/adaptive-popover reduced-motion、键盘入口与390px布局
+PASS principle/executable-design-judgment reduced-motion、键盘入口与390px布局
+PASS principle/map-wxad-2023-5 reduced-motion、键盘入口与390px布局
+PASS principle/map-wxad-adui-6 reduced-motion、键盘入口与390px布局
+PASS pattern/map-wxad-bm-3 reduced-motion、键盘入口与390px布局
+PASS principle/map-wxad-carousel-3 reduced-motion、键盘入口与390px布局
+PASS interaction/map-wxad-carousel-5 reduced-motion、键盘入口与390px布局
+PASS pattern/adaptive-popover 窄高视口自动翻转、箭头可见、关闭后停止定位
+PASS principle/map-wxad-adui-6 同类开合参数、快速反向与退出完成时机
+PASS principle/executable-design-judgment 即时分支、进入退出参数与缩放原点对应真实DOM
+PASS technique/direct-drawer-transform 原生触摸取消、连续操作与释放清理
+PASS pattern/map-wxad-bm-3 原生触摸拖动、取消、重抓与再次操作
+PASS principle/map-wxad-carousel-3 原生触摸拖动、取消、重抓与再次操作
+PASS interaction/map-wxad-carousel-5 原生触摸拖动、取消、重抓与再次操作
+PASS interaction/map-wxad-carousel-5 真实导出轨迹比较无回弹、轻度和过度回弹
+RESULT 18 PASS 0 FAIL

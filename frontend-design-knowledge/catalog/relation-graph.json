@@ -1,0 +1,2788 @@
+[
+  {
+    "from": "principle/action-hierarchy",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/functional-motion",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/functional-motion",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/frequent-actions",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/frequent-actions",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/floating-drawer",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/stacked-toast",
+    "to": "component-type:toast",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/hover-fill",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/hover-fill",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/hover-fill",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/drawer-dismiss",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/drawer-dismiss",
+    "to": "technique/direct-drawer-transform",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "该交互可使用关联的实现技术。"
+  },
+  {
+    "from": "interaction/dialog-click-origin",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/css-hover-fill",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "technique/dialog-primitive-focus",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "technique/dialog-primitive-focus",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "technique/direct-drawer-transform",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "technique/css-clip-path",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/adaptive-popover",
+    "to": "component-type:popover",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-adui-6",
+    "to": "component-type:select",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-adui-6",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/map-wxad-carousel-5",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-conic-gradient-6",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-designing-depth-10",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-designing-depth-10",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-wxad-drawer-6",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-wxad-drawer-6",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-facing-agents-and-designers-6",
+    "to": "component-type:select",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-wxad-functional-motion-4",
+    "to": "component-type:tooltip",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-wxad-functional-motion-4",
+    "to": "component-type:slider",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-functional-motion-3",
+    "to": "component-type:popover",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-functional-motion-3",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/map-wxad-functional-motion-5",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/map-wxad-functional-motion-5",
+    "to": "component-type:checkbox",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-making-fluid-interfaces-3",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-making-fun-interfaces-4",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-quality-of-ui-4",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-shadcn-3",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-small-p-3",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-wxad-springen-16",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-wxad-springen-16",
+    "to": "component-type:tooltip",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-spross-4",
+    "to": "component-type:popover",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "technique/map-wxad-svg-liquid-glass-5",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-wxad-wxad-21",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-you-dont-need-animations-3",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-you-dont-need-animations-3",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-agents-with-taste-2",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-agents-with-taste-2",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-agents-with-taste-2",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-agents-with-taste-2",
+    "to": "component-type:popover",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-agents-with-taste-2",
+    "to": "component-type:tooltip",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-agents-with-taste-2",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-emil-building-a-toast-component-4",
+    "to": "component-type:toast",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "technique/map-emil-the-magic-of-clip-path-4",
+    "to": "component-type:slider",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/map-emil-7-practical-animation-tips-4",
+    "to": "component-type:tooltip",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/map-emil-7-practical-animation-tips-2",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "interaction/map-emil-7-practical-animation-tips-2",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "technique/map-emil-building-a-drawer-component-4",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-emil-building-a-drawer-component-10",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/map-emil-building-a-drawer-component-10",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-good-vs-great-animations-2",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-good-vs-great-animations-2",
+    "to": "component-type:popover",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/map-emil-good-vs-great-animations-3",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/toolbar-button",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/toolbar-button",
+    "to": "principle/action-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/toolbar-button",
+    "to": "interaction/hover-fill",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/compact-action-card",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/compact-action-card",
+    "to": "principle/action-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/compact-action-card",
+    "to": "interaction/hover-fill",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/filter-drawer",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/filter-drawer",
+    "to": "principle/functional-motion",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/filter-drawer",
+    "to": "pattern/floating-drawer",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/filter-drawer",
+    "to": "interaction/drawer-dismiss",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/filter-drawer",
+    "to": "technique/dialog-primitive-focus",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/filter-drawer",
+    "to": "technique/direct-drawer-transform",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/contextual-dialog",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/contextual-dialog",
+    "to": "principle/action-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/contextual-dialog",
+    "to": "principle/functional-motion",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/contextual-dialog",
+    "to": "principle/frequent-actions",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/contextual-dialog",
+    "to": "interaction/dialog-click-origin",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/contextual-dialog",
+    "to": "technique/dialog-primitive-focus",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "principle/book-feature-first",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-feature-first",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-personality",
+    "to": "component-type:design-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-limit-choices",
+    "to": "component-type:design-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-importance",
+    "to": "component-type:dashboard",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-importance",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-importance",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-size-weight",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-size-weight",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-size-weight",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-colored-bg",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-colored-bg",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-deemphasis",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-deemphasis",
+    "to": "component-type:tabs",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-deemphasis",
+    "to": "component-type:sidebar",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-labels",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-labels",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-labels",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-labels",
+    "to": "component-type:dashboard",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-semantic-structure",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-semantic-structure",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-weight-contrast",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-weight-contrast",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-weight-contrast",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-action-semantics",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-action-semantics",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-start-spacious",
+    "to": "component-type:dashboard",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-start-spacious",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-start-spacious",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-spacing-scale",
+    "to": "component-type:design-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-spacing-scale",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-spacing-scale",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-fit-content",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-fit-content",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-fit-content",
+    "to": "component-type:dashboard",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-grid-width",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-grid-width",
+    "to": "component-type:sidebar",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-grid-width",
+    "to": "component-type:grid",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-independent-sizing",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-independent-sizing",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-independent-sizing",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-spacing-group",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-spacing-group",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-spacing-group",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-spacing-group",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-type-scale",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-type-scale",
+    "to": "component-type:design-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-choose-fonts",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-line-length",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-line-length",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-baseline",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-baseline",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-line-height",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-link-emphasis",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-link-emphasis",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-readable-alignment",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-readable-alignment",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-readable-alignment",
+    "to": "component-type:data-display",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-letter-spacing",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-hsl-control",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-hsl-control",
+    "to": "component-type:design-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-palette-families",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-predefine-shades",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-predefine-shades",
+    "to": "component-type:design-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-preserve-chroma",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-neutral-temperature",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-contrast",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-contrast",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-redundant-state",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-redundant-state",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-redundant-state",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-redundant-state",
+    "to": "component-type:dashboard",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-light-direction",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-light-direction",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-light-direction",
+    "to": "component-type:checkbox",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-elevation",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-elevation",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-elevation",
+    "to": "component-type:dropdown",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-elevation",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-elevation",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-two-shadows",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-two-shadows",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-two-shadows",
+    "to": "component-type:dropdown",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-flat-depth",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-flat-depth",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-flat-depth",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-overlap",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-overlap",
+    "to": "component-type:gallery",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-overlap",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-photo-quality",
+    "to": "component-type:hero",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-photo-quality",
+    "to": "component-type:product-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-photo-quality",
+    "to": "component-type:gallery",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-image-contrast",
+    "to": "component-type:image-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-image-contrast",
+    "to": "component-type:hero",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-asset-size",
+    "to": "component-type:image-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-asset-size",
+    "to": "component-type:empty-state",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-asset-size",
+    "to": "component-type:gallery",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-user-media",
+    "to": "component-type:avatar",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-user-media",
+    "to": "component-type:product-card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-user-media",
+    "to": "component-type:gallery",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-enrich-defaults",
+    "to": "component-type:radio",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-enrich-defaults",
+    "to": "component-type:checkbox",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-enrich-defaults",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-accent-border",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-accent-border",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-background-treatment",
+    "to": "component-type:hero",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-background-treatment",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-empty-state",
+    "to": "component-type:empty-state",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-empty-state",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-fewer-borders",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-fewer-borders",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-fewer-borders",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "principle/book-rethink-components",
+    "to": "component-type:dropdown",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-rethink-components",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-rethink-components",
+    "to": "component-type:radio",
+    "kind": "component-type",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "原书直接展示或讨论此通用组件。"
+  },
+  {
+    "from": "principle/book-rethink-components",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-hierarchy",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-hierarchy",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-hierarchy",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-hierarchy",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-hierarchy",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-spacing-groups",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-spacing-groups",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-spacing-groups",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-spacing-groups",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-width-fit",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-width-fit",
+    "to": "component-type:sidebar",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-width-fit",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-baseline",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-baseline",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-baseline",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-palette",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-palette",
+    "to": "component-type:design-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-light-profile",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-light-profile",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-light-profile",
+    "to": "component-type:checkbox",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "component-type:tooltip",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "component-type:dropdown",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "component-type:select",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-layered",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-layered",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-layered",
+    "to": "component-type:gallery",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-image-surface",
+    "to": "component-type:image-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-image-surface",
+    "to": "component-type:hero",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-image-surface",
+    "to": "component-type:product-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-image-surface",
+    "to": "component-type:avatar",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-accent",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-accent",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-accent",
+    "to": "component-type:hero",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-accent",
+    "to": "component-type:tabs",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-empty",
+    "to": "component-type:empty-state",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-empty",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-empty",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-quiet-separation",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-quiet-separation",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "pattern/book-quiet-separation",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-action-weight",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-action-weight",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-group-spacing",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-group-spacing",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-group-spacing",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-responsive-width",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-responsive-width",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-responsive-width",
+    "to": "component-type:sidebar",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-text-rhythm",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-text-rhythm",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-text-rhythm",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-theme-contrast",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-theme-contrast",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-theme-contrast",
+    "to": "component-type:image-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-theme-contrast",
+    "to": "component-type:empty-state",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-role-colors",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-role-colors",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-role-colors",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-depth-scale",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-depth-scale",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-depth-scale",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-depth-scale",
+    "to": "component-type:dropdown",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-field-inset",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-field-inset",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-media-crop",
+    "to": "component-type:image-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-media-crop",
+    "to": "component-type:hero",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-media-crop",
+    "to": "component-type:product-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-media-crop",
+    "to": "component-type:avatar",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-empty-path",
+    "to": "component-type:empty-state",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-empty-path",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-active-nav",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-active-nav",
+    "to": "component-type:tabs",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "quality-rule/book-table-scan",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "component-type:button",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "principle/book-action-semantics",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "principle/book-importance",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "principle/book-weight-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "pattern/book-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "quality-rule/book-action-weight",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "quality-rule/book-theme-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "component-type:card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "principle/book-grid-width",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "principle/book-independent-sizing",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "principle/book-spacing-group",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "principle/book-baseline",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "principle/book-flat-depth",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "principle/book-fewer-borders",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "pattern/book-width-fit",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "pattern/book-spacing-groups",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "pattern/book-elevation",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "pattern/book-baseline",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "quality-rule/book-responsive-width",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "quality-rule/book-group-spacing",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "quality-rule/book-text-rhythm",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "component-type:dialog",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "principle/book-elevation",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "principle/book-two-shadows",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "principle/book-action-semantics",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "pattern/book-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "pattern/book-elevation",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "quality-rule/book-depth-scale",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "quality-rule/book-action-weight",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "component-type:drawer",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "principle/book-elevation",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "principle/book-overlap",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "principle/book-flat-depth",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "pattern/book-elevation",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "pattern/book-layered",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "quality-rule/book-depth-scale",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-drawer-layering",
+    "to": "quality-rule/book-responsive-width",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "principle/book-light-direction",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "principle/book-flat-depth",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "principle/book-spacing-group",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "pattern/book-light-profile",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "pattern/book-spacing-groups",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "quality-rule/book-field-inset",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "quality-rule/book-theme-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "component-type:form",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "component-type:input",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "principle/book-spacing-scale",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "principle/book-spacing-group",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "principle/book-fit-content",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "pattern/book-spacing-groups",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "pattern/book-width-fit",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "quality-rule/book-group-spacing",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "quality-rule/book-responsive-width",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "component-type:typography",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "principle/book-type-scale",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "principle/book-baseline",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "principle/book-line-length",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "principle/book-line-height",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "principle/book-size-weight",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "pattern/book-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "pattern/book-baseline",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "quality-rule/book-text-rhythm",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-type-hierarchy",
+    "to": "quality-rule/book-theme-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "component-type:color-system",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "principle/book-limit-choices",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "principle/book-palette-families",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "principle/book-predefine-shades",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "principle/book-neutral-temperature",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "principle/book-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "principle/book-redundant-state",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "pattern/book-palette",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "quality-rule/book-role-colors",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-color-scale",
+    "to": "quality-rule/book-theme-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-image-contrast",
+    "to": "component-type:image-card",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-image-contrast",
+    "to": "principle/book-image-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-image-contrast",
+    "to": "principle/book-user-media",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-image-contrast",
+    "to": "principle/book-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-image-contrast",
+    "to": "pattern/book-image-surface",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-image-contrast",
+    "to": "quality-rule/book-media-crop",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-image-contrast",
+    "to": "quality-rule/book-theme-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "component-type:empty-state",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "principle/book-empty-state",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "principle/book-enrich-defaults",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "principle/book-importance",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "pattern/book-empty",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "pattern/book-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "quality-rule/book-empty-path",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-empty-state",
+    "to": "quality-rule/book-theme-contrast",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "component-type:navigation",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "component-type:tabs",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "principle/book-deemphasis",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "principle/book-link-emphasis",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "principle/book-accent-border",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "principle/book-redundant-state",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "pattern/book-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "pattern/book-accent",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "quality-rule/book-active-nav",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "quality-rule/book-role-colors",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "component-type:table",
+    "kind": "component-type",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "适用的通用组件类型。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "principle/book-importance",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "principle/book-labels",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "principle/book-readable-alignment",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "principle/book-rethink-components",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "principle/book-fewer-borders",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "pattern/book-hierarchy",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "pattern/book-quiet-separation",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "quality-rule/book-table-scan",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "recipe/book-table-hierarchy",
+    "to": "quality-rule/book-role-colors",
+    "kind": "references",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方组合了这条经过校验的知识。"
+  },
+  {
+    "from": "principle/action-hierarchy",
+    "to": "shadcn-ui/button",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "按钮变体提供按视觉权重实现主次操作的入口。"
+  },
+  {
+    "from": "recipe/toolbar-button",
+    "to": "base-ui/button",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "同类按钮原语可用于实现配方，悬停过渡需要额外实现。"
+  },
+  {
+    "from": "recipe/compact-action-card",
+    "to": "shadcn-ui/card",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "同类卡片可承载标题和辅助信息，共享背景由调用方实现。"
+  },
+  {
+    "from": "technique/dialog-primitive-focus",
+    "to": "radix-ui/dialog",
+    "kind": "registry-example",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "reason": "Emil 的抽屉实现明确引用了这一原语。"
+  },
+  {
+    "from": "recipe/filter-drawer",
+    "to": "radix-ui/dialog",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "配方复用已由原文验证的 Dialog 原语作为抽屉基础。"
+  },
+  {
+    "from": "recipe/contextual-dialog",
+    "to": "radix-ui/dialog",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "Dialog 原语处理焦点和弹层生命周期，位置动画由调用方提供。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "shadcn-ui/button",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "recipe/book-button-hierarchy",
+    "to": "base-ui/button",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "recipe/book-card-spacing-depth",
+    "to": "shadcn-ui/card",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "radix-ui/dialog",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "recipe/book-dialog-elevation",
+    "to": "base-ui/dialog",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "recipe/book-input-inset",
+    "to": "shadcn-ui/input",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "recipe/book-form-spacing",
+    "to": "shadcn-ui/input",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "recipe/book-navigation-emphasis",
+    "to": "radix-ui/tabs",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  },
+  {
+    "from": "pattern/book-elevation",
+    "to": "radix-ui/tooltip",
+    "kind": "registry-example",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "reason": "将书籍设计原则迁移到 Registry 中的实际原语。"
+  }
+]

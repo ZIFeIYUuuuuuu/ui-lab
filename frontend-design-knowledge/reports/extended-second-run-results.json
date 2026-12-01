@@ -1,0 +1,44 @@
+{
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "自动关闭、悬停暂停、动态高度与触屏展开",
+      "status": "FAIL",
+      "error": "locator.hover: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-sonner-toast]')\u001b[22m\n\u001b[2m    - locator resolved to <li tabindex=\"0\" data-index=\"0\" data-front=\"true\" data-styled=\"true\" data-mounted=\"true\" data-swiped=\"false\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-removed=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m    - element is not stable\u001b[22m\n\u001b[2m  - retrying hover action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "触摸真实输入、滚动、慢速复位、快速关闭与取消",
+      "status": "FAIL",
+      "error": "locator.boundingBox: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-vaul-handle]').first()\u001b[22m\n"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "焦点陷阱、点击关闭与快速重复",
+      "status": "FAIL",
+      "error": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '关闭对话框' })\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" class=\"primary\">关闭对话框</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n\u001b[2m    - waiting for\" http://127.0.0.1:5173/knowledge/interactions/dialog-click-origin/examples/recommended/index.html\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"http://127.0.0.1:5173/knowledge/interactions/dialog-click-origin/examples/recommended/index.html\"\u001b[22m\n"
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "reduced-motion 保留实际步骤和内容",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "reduced-motion 与触屏点击等价路径",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "移动视口、背景点击与焦点归还",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "真实标签页隐藏暂停计时",
+      "status": "NOT_TESTED",
+      "error": "运行环境中前后台页面均报告 visible；另行最小化自有 Chrome 窗口仍为 visible，无法触发真实 document.hidden 分支。未伪造 visibilitychange。"
+    }
+  ]
+}

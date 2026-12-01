@@ -1,0 +1,15 @@
+Motion decision — 2026-12-01
+
+User goal: choose a smoother loading treatment while preserving the established final 2077 palette, composition, controls, and four-second loop.
+
+Change: replace the quantized five-burst reveal with a continuous radial signal-acquisition front. Pixel-space radius keeps the origin centered across aspect ratios. Low-amplitude coherent contour noise and 9x5px fragment noise preserve the digital character without large ring-shaped cuts. Quadratic ease-out drives a 1.8s acquisition after 120ms quiet; the complete scene holds until 3.78s, followed by a 220ms smooth fade into the next cycle.
+
+Final-state contract: at loadProgress >= .9999, the shader selects the original palette-mapped finalColor directly. The loading edge contribution is entirely removed; while settled, visibility is exactly 1. No UI layout, fonts, assets, geometry or base glitch timing changes.
+
+Interaction: pause freezes the acquisition clock; replay restarts it. Existing close, keyboard and links remain. Reduced motion bypasses acquisition and decay, showing the final scene directly. No new dependencies or model/supplier calls.
+
+Rejected: quantized radial bursts (the user observed image-like hard cuts); vertical sweep (wrong origin); smooth global opacity-only fade (loses the center-out relationship).
+
+Source: existing local shader and scene implementation, user feedback, local knowledge/principles/functional-motion/rule.md for continuity/interruption principles. This aesthetic is an implementation choice, not an attributed author recommendation. Skill-referenced docs/ files are absent from this checkout and local skill installations; no source content was invented.
+
+Verification: production build passed. Parent real-browser inspection sampled continuous progress through 12–100%, observed the center-out front at 57%, confirmed pause holds at 57%, resumed successfully, and found no console errors. Separate CODE_ONLY review confirmed the exact settled-color branch and identified a pause discontinuity in the original tear effect; the effect now derives from the frozen elapsed clock. Independent temporal browser review was unavailable in the child session. This is an artistic background sequence, not a progress indicator for a remote task.

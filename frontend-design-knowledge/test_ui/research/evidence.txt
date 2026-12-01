@@ -1,0 +1,10 @@
+Reference: https://denofwolves.com/en
+Inspected: 2026-12-01
+Scope: Full glitch scene at the bottom of the home page, as shown in the supplied screenshot.
+
+Observed: monochrome WebGL background; fixed MESSAGE window; XERO reveal in 6 steps with 0.1s delay; Enter goes to /en/districts; close exits the message scene.
+Source: public scene bundle 03zulpxt9_8zm.js, preset in 1t1_fs3amc3o4.js, Home / Window / Footer CSS. Original shader strings are isolated in assets/shaders.json. Public textures, splitplane geometry and fonts are retained as local assets.
+
+Full glitch preset: timescale .87; verticalPixelSmudgeAmount 17; up/down 10/31; ASCII .66, 16px; posterize 48, gamma .86; scanlines 1; plane block noise .29 at .33; quad offset .71 / 0 / .01, random color .005, saturation 0.
+
+Standalone adaptations: open directly into the screenshot scene; logo replays window entrance; close leaves a MESSAGE button to reopen; the bottom-right original cookie control is repurposed as an animation pause control; reduced-motion starts with a still background. No remote tracking, application APIs, or form submissions. Window entrance uses a stepped CSS approximation of the original app animation; no pixel-perfect temporal identity claimed. The background has randomized geometry colors, as does the reference.

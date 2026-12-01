@@ -1,0 +1,128 @@
+{
+  "id": "technique/dialog-primitive-focus",
+  "name": "用 Dialog Primitive 管理焦点",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "dialog",
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/filter-drawer",
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Anatomy",
+      "sectionId": "anatomy",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+      "verification": "article",
+      "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/dialog-primitive-focus/manifest.json",
+  "rulePath": "knowledge/techniques/dialog-primitive-focus/rule.md",
+  "summary": "抽屉可复用 Radix Dialog 的打开、内容、遮罩和焦点生命周期，再提供抽屉布局。",
+  "recommendedExamples": [
+    {
+      "id": "technique/dialog-primitive-focus/recommended",
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "variant": "recommended",
+      "path": "knowledge/techniques/dialog-primitive-focus/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/recommended/Demo.jsx",
+      "description": "使用现有 Radix Dialog 1.1.15 的 Root、Trigger、Portal、Overlay、Content、Title、Description 和 Close。Portal 将渲染移出裁切祖先；Overlay 表达模态关系；Content 的焦点范围负责 Tab 环绕与 Escape。名称输入通过 onOpenAutoFocus 明确接收初始焦点，取消和保存通过 Close 结束，焦点回到实际 Trigger。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/dialog-primitive-focus/avoid",
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "variant": "avoid",
+      "path": "knowledge/techniques/dialog-primitive-focus/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/avoid/Demo.jsx",
+      "description": "反例只 setOpen 控制可见性，既不设初始焦点也不拦截 Tab。背景计数器仍能被键盘命中并激活，Esc 不关闭，手动关闭后失焦。这些是可操作的输入缺陷，而不是外观差异。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/dialog-primitive-focus/comparison",
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "variant": "comparison",
+      "path": "knowledge/techniques/dialog-primitive-focus/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/techniques/dialog-primitive-focus/implementation/Component.jsx",
+    "knowledge/techniques/dialog-primitive-focus/implementation/styles.css",
+    "knowledge/techniques/dialog-primitive-focus/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/reduced-mobile.png"
+    }
+  ],
+  "parameters": {
+    "initialFocus": {
+      "value": "name input",
+      "source": "local implementation"
+    },
+    "restoreFocus": {
+      "value": "actual trigger",
+      "source": "Radix Dialog lifecycle"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

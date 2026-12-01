@@ -1,0 +1,59 @@
+.p2-long-scope {
+  --p2-drag-y: 0px;
+  position: fixed;
+  inset: 0;
+  z-index: 121;
+  pointer-events: none;
+}
+.p2-direct-panel {
+  pointer-events: auto;
+  position: absolute;
+  left: 50%;
+  top: 8vh;
+  transform: translate3d(-50%, 0, 0);
+  width: min(560px, calc(100vw - 32px));
+  height: 82vh;
+  padding: 24px;
+  background: white;
+  border: 1px solid #cbd9d0;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  outline: none;
+}
+.p2-inherited-scope .p2-direct-panel {
+  transform: translate3d(-50%, var(--p2-drag-y), 0);
+}
+.p2-direct-panel h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+.p2-direct-handle {
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  border: 1px dashed #9cb9a7;
+  padding: 14px;
+  text-align: center;
+  font-size: 0.875rem;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.p2-direct-handle:active {
+  cursor: grabbing;
+}
+.p2-long-list {
+  overflow: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+  min-height: 0;
+  margin: 16px 0;
+}
+.p2-long-list p {
+  padding: 8px;
+  border-bottom: 1px solid #e2e9e4;
+  font-size: 0.875rem;
+}
+.p2-direct-demo output {
+  display: block;
+}

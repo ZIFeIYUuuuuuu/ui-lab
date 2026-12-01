@@ -1,0 +1,103 @@
+{
+  "id": "interaction/css-hover-fill",
+  "name": "CSS 伪元素悬停过渡",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "codrops",
+      "articleId": "codrops/button-hover-animations",
+      "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+      "author": "Manoela Ilic",
+      "section": "Pan 按钮的悬停填充",
+      "sectionId": "hover-fill-demo",
+      "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L208-L230",
+      "verification": "publisher-demo",
+      "sectionHash": "35feea4a3c19e90c3973c0ff72259e533c3c80a843d36b2a8f33672ec05b60aa",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/css-hover-fill/manifest.json",
+  "rulePath": "knowledge/interactions/css-hover-fill/rule.md",
+  "summary": "伪元素填充层向上移开，按钮文本与变化中的背景保持区分。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/css-hover-fill/recommended",
+      "knowledgeId": "interaction/css-hover-fill",
+      "variant": "recommended",
+      "path": "knowledge/interactions/css-hover-fill/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/css-hover-fill/examples/recommended/Demo.jsx",
+      "description": "按钮建立 isolation 上下文，overflow:hidden 裁切背景，::before 作为单独背景层，文字处在可见前景。默认深色背景和白字；悬停或键盘聚焦时背景向上移开，露出浅色底并切换深色文字。用显式预览按钮让触屏也能观察该状态，但原按钮始终可直接激活。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/css-hover-fill/avoid",
+      "knowledgeId": "interaction/css-hover-fill",
+      "variant": "avoid",
+      "path": "knowledge/interactions/css-hover-fill/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/css-hover-fill/examples/avoid/Demo.jsx",
+      "description": "反例把背景置于文字上层，向右移动且改变 padding。结果是局部文字被覆盖、按钮宽高变化推动相邻内容，这些问题可在同一行的前后标签上直接观察。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/css-hover-fill/comparison",
+      "knowledgeId": "interaction/css-hover-fill",
+      "variant": "comparison",
+      "path": "knowledge/interactions/css-hover-fill/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/css-hover-fill/examples/comparison/Demo.jsx",
+      "description": "相同内容和操作入口的推荐/反例并排对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/css-hover-fill/implementation/Component.jsx",
+    "knowledge/interactions/css-hover-fill/implementation/styles.css",
+    "knowledge/interactions/css-hover-fill/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/interaction--css-hover-fill/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/evidence/interaction--css-hover-fill/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/evidence/interaction--css-hover-fill/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/evidence/interaction--css-hover-fill/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/evidence/interaction--css-hover-fill/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "duration": {
+      "default": 300,
+      "unit": "ms",
+      "scope": "本地示例参数；仅动效/Toast组件使用"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-01"
+}

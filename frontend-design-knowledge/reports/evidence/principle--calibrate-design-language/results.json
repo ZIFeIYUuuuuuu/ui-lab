@@ -1,0 +1,58 @@
+{
+  "knowledgeId": "principle/calibrate-design-language",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/principles/calibrate-design-language/implementation/Component.jsx": "76cfe582cd02dd44d56edd6c00d1bd17e9dc21a3353b51692b35e5435d0ed65f",
+    "knowledge/principles/calibrate-design-language/implementation/styles.css": "6abf8064768407d3d442c5fc9ed4d16a44c1b70a6d8bcb02c6c9fc7e9931f020",
+    "knowledge/principles/calibrate-design-language/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:48.939Z",
+      "detail": {
+        "path": "knowledge/principles/calibrate-design-language/examples/recommended/index.html",
+        "screenshot": "reports/evidence/principle--calibrate-design-language/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:49.603Z",
+      "detail": {
+        "path": "knowledge/principles/calibrate-design-language/examples/avoid/index.html",
+        "screenshot": "reports/evidence/principle--calibrate-design-language/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:50.155Z",
+      "detail": {
+        "path": "knowledge/principles/calibrate-design-language/examples/comparison/index.html",
+        "screenshot": "reports/evidence/principle--calibrate-design-language/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:50.724Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

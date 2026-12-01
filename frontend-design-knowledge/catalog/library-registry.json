@@ -1,0 +1,145 @@
+[
+  {
+    "name": "@radix-ui/react-dialog",
+    "version": "1.1.15",
+    "license": "MIT",
+    "github": "https://github.com/radix-ui/primitives",
+    "documentation": "https://www.radix-ui.com/primitives/docs/components/dialog",
+    "repositoryArchived": false,
+    "lastPush": "2026-10-14T21:52:47Z",
+    "checkedAt": "2026-12-01",
+    "status": "INTEGRATED_CHROMIUM_VERIFIED",
+    "licensePath": "libraries/radix-ui-react-dialog/LICENSE",
+    "peerDependencies": {
+      "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+      "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+      "@types/react": "*",
+      "@types/react-dom": "*"
+    },
+    "limitations": "浏览器、输入设备与 reduced-motion 需本地实测；不构成跨浏览器兼容性认证。",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/frequent-actions",
+        "path": "knowledge/principles/frequent-actions/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/action-hierarchy",
+        "path": "knowledge/principles/action-hierarchy/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "interaction/dialog-click-origin",
+        "path": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "technique/dialog-primitive-focus",
+        "path": "knowledge/techniques/dialog-primitive-focus/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "technique/direct-drawer-transform",
+        "path": "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx"
+      }
+    ],
+    "verificationReport": "reports/acceptance-results.json"
+  },
+  {
+    "name": "vaul",
+    "version": "1.1.2",
+    "license": "MIT",
+    "github": "https://github.com/emilkowalski/vaul",
+    "documentation": "https://vaul.emilkowal.ski",
+    "checkedAt": "2026-12-01",
+    "status": "INTEGRATED_CHROMIUM_VERIFIED",
+    "licensePath": "libraries/vaul/LICENSE",
+    "peerDependencies": {
+      "react": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc",
+      "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc"
+    },
+    "maintenanceNote": "不再积极维护（官方 README）；固定版本作为历史实践参考。",
+    "checks": [
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE.md",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/README.md",
+        "httpStatus": 200
+      }
+    ],
+    "limitations": "仅验收 Chromium；真实 iOS 软键盘、读屏与其他浏览器未验证。",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/floating-drawer",
+        "path": "knowledge/patterns/floating-drawer/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "interaction/drawer-dismiss",
+        "path": "knowledge/interactions/drawer-dismiss/implementation/Component.jsx"
+      }
+    ],
+    "verificationReport": "reports/acceptance-results.json"
+  },
+  {
+    "name": "sonner",
+    "version": "2.0.7",
+    "license": "MIT",
+    "github": "https://github.com/emilkowalski/sonner",
+    "documentation": "https://sonner.emilkowal.ski",
+    "checkedAt": "2026-12-01",
+    "status": "INTEGRATED_CHROMIUM_VERIFIED_WITH_GAP",
+    "licensePath": "libraries/sonner/LICENSE",
+    "peerDependencies": {
+      "react": "^18.0.0 || ^19.0.0 || ^19.0.0-rc",
+      "react-dom": "^18.0.0 || ^19.0.0 || ^19.0.0-rc"
+    },
+    "maintenanceNote": "官方 README 已核对；GitHub API 受 rate limit 限制，无法核实最新提交日期。",
+    "checks": [
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/LICENSE.md",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/LICENSE",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/README.md",
+        "httpStatus": 200
+      }
+    ],
+    "limitations": "仅验收 Chromium；真实 iOS 软键盘、读屏与其他浏览器未验证。",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/stacked-toast",
+        "path": "knowledge/patterns/stacked-toast/implementation/Component.jsx"
+      }
+    ],
+    "verificationReport": "reports/acceptance-results.json"
+  },
+  {
+    "name": "@floating-ui/react",
+    "version": "0.27.16",
+    "license": "MIT",
+    "licensePath": "libraries/floating-ui-react/LICENSE",
+    "github": "https://github.com/floating-ui/floating-ui",
+    "documentation": "https://floating-ui.com/docs/react",
+    "checkedAt": "2026-12-01",
+    "status": "INTEGRATED_CHROMIUM_VERIFIED",
+    "maintenanceNote": "官方仓库与文档可访问；固定实际安装版本，未将发布时间或 star 数当作维护保证。",
+    "peerDependencies": {
+      "react": ">=17.0.0",
+      "react-dom": ">=17.0.0"
+    },
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/adaptive-popover",
+        "path": "knowledge/patterns/adaptive-popover/implementation/Component.jsx"
+      }
+    ],
+    "limitations": "本批仅真实 Chromium；浏览器矩形、可滚动边界与焦点策略仍需按目标产品验证。",
+    "verificationReport": "reports/phase-2-acceptance-results.json"
+  }
+]

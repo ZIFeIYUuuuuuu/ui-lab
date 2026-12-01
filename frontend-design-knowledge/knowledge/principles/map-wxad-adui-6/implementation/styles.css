@@ -1,0 +1,39 @@
+.p2-semantic .p2-grid > section {
+  background: #fff;
+  border: 1px solid #dce5de;
+  border-radius: 10px;
+  padding: 16px;
+}
+.p2-semantic-disclosure {
+  padding-top: 16px;
+}
+.p2-semantic-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 24px 0 16px;
+}
+.p2-semantic-tabs [aria-selected="true"] {
+  border-color: #146451;
+  background: #dcebe4;
+  box-shadow: inset 0 -2px #146451;
+}
+.p2-semantic [role="tabpanel"] {
+  padding: 18px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #dce5de;
+}
+.p2-semantic form {
+  margin: 24px 0;
+}
+.p2-semantic form > button {
+  margin-top: 12px;
+}
+.p2-semantic-error {
+  color: #a1463d;
+  border-left: 3px solid #a1463d;
+  padding: 12px;
+  background: #f9efed;
+  margin: 12px 0;
+}

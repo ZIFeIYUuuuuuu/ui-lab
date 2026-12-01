@@ -1,0 +1,120 @@
+{
+  "id": "principle/action-hierarchy",
+  "name": "操作的视觉层级",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [
+    "recipe/toolbar-button",
+    "recipe/compact-action-card",
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "1. Use color and weight to create hierarchy instead of size",
+      "sectionId": "hierarchy",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "7. Not every button needs a background color",
+      "sectionId": "actions",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/action-hierarchy/manifest.json",
+  "rulePath": "knowledge/principles/action-hierarchy/rule.md",
+  "summary": "用字重、对比和填充强度表现主次操作。",
+  "recommendedExamples": [
+    {
+      "id": "principle/action-hierarchy/recommended",
+      "knowledgeId": "principle/action-hierarchy",
+      "variant": "recommended",
+      "path": "knowledge/principles/action-hierarchy/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/action-hierarchy/examples/recommended/Demo.jsx",
+      "description": "在工具栏中把发布作为当前任务的主动作，保存与预览保留文字形态；进入确认对话框后，再将确认发布设为该局部区域的主动作。两个区域处于不同任务阶段，不要求全页面永远只有一个填充按钮。相同字号下，用填充、字重和文字对比建立层级，避免通过夸大字号破坏工具栏节奏。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/action-hierarchy/avoid",
+      "knowledgeId": "principle/action-hierarchy",
+      "variant": "avoid",
+      "path": "knowledge/principles/action-hierarchy/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/action-hierarchy/examples/avoid/Demo.jsx",
+      "description": "所有按钮同样填充、同样字重，用户只能逐字阅读才知道区别。反例保持相同文案、操作顺序和实际发布流程，以隔离视觉权重这一变量。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/action-hierarchy/comparison",
+      "knowledgeId": "principle/action-hierarchy",
+      "variant": "comparison",
+      "path": "knowledge/principles/action-hierarchy/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/action-hierarchy/examples/comparison/Demo.jsx",
+      "description": "相同内容和操作入口的推荐/反例并排对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/action-hierarchy/implementation/Component.jsx",
+    "knowledge/principles/action-hierarchy/implementation/styles.css",
+    "knowledge/principles/action-hierarchy/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/principle--action-hierarchy/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/evidence/principle--action-hierarchy/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/evidence/principle--action-hierarchy/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/evidence/principle--action-hierarchy/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/evidence/principle--action-hierarchy/interaction.webm"
+    }
+  ],
+  "parameters": {},
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-01"
+}

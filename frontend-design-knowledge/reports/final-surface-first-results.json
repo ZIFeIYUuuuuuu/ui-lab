@@ -1,0 +1,29 @@
+{
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "悬浮边距覆盖层修复与原操作回归",
+      "status": "FAIL",
+      "error": "expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0"
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "完成展开后的真实布局截图",
+      "status": "FAIL",
+      "error": "locator.hover: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-sonner-toast][data-front=true]')\u001b[22m\n\u001b[2m    - locator resolved to <li tabindex=\"0\" data-index=\"0\" data-front=\"true\" data-styled=\"true\" data-mounted=\"true\" data-swiped=\"false\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-removed=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m    - element is not stable\u001b[22m\n\u001b[2m  8 × retrying hover action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"\" data-title=\"\">项目更新 4</div> from <li tabindex=\"0\" data-index=\"0\" data-front=\"true\" data-styled=\"true\" data-mounted=\"true\" data-swiped=\"false\" data-visible=\"true\" data-type=\"success\" data-sonner-toast=\"\" data-promise=\"false\" data-removed=\"false\" data-swiping=\"false\" data-expanded=\"false\" data-swipe-out=\"false\" class=\"knowledge-toast\" data-x-position=\"right\" data-dismissible=\"true\" data-y-position=\"bottom\">…</li> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying hover action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m    - element is not stable\u001b[22m\n\u001b[2m  - retrying hover action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "向上拖动停靠与长距离慢放",
+      "status": "FAIL",
+      "error": "expect(received).toBeGreaterThan(expected)\n\nExpected: > 240\nReceived:   140"
+    },
+    {
+      "knowledgeId": "demo-lab",
+      "scenario": "最终桌面、移动页与静态资产链接",
+      "status": "PASS",
+      "detail": "30 HTML 入口及 10 单元文章、manifest 和实现源码全部 HTTP 200。"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "scenario": "Tab与Shift+Tab跨边界环绕及关闭归还",
+      "status": "PASS"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "真实名单筛选、空结果、选择与焦点归还",
+      "status": "FAIL",
+      "error": "expect(locator).toContainText(expected) failed\n\nLocator: getByRole('status')\nExpected substring: \"没有匹配\"\nError: strict mode violation: getByRole('status') resolved to 2 elements:\n    1) <output class=\"p2-metrics\">…</output> aka getByText('暂无选择 · 定位次数快照 0 · bottom-start')\n    2) <p role=\"status\">没有匹配项目</p> aka getByText('没有匹配项目')\n\nCall log:\n  - Expect \"to.have.text\" with timeout 5000ms\n  - waiting for getByRole('status')\n"
+    },
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "scenario": "运行记录采用该轮实际参数快照",
+      "status": "PASS",
+      "detail": {
+        "actualParameters": {
+          "power": 220,
+          "damping": 24,
+          "maxDistance": 240,
+          "rebound": 0.2,
+          "sensitivity": 0.25,
+          "precision": false,
+          "fixedDistance": false,
+          "jumpOnRegrab": false
+        },
+        "nextDamping": 40,
+        "file": "reports/phase-2-evidence/pattern--map-wxad-bm-3/parameter-snapshot.json"
+      }
+    },
+    {
+      "knowledgeId": "principle/action-hierarchy",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "principle/functional-motion",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "principle/calibrate-design-language",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "pattern/stacked-toast",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "第二批接入后的第一批入口与源码回归",
+      "status": "PASS",
+      "detail": {
+        "viewports": [
+          1440,
+          390
+        ],
+        "sourceMatchesFile": true
+      }
+    },
+    {
+      "knowledgeId": "demo-lab",
+      "scenario": "20条目录、新分类入口、全部新文章及静态资源路径",
+      "status": "PASS",
+      "detail": {
+        "checkedPaths": 126,
+        "browserErrors": []
+      }
+    }
+  ]
+}

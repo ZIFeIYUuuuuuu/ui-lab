@@ -1,0 +1,109 @@
+{
+  "original": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/you-dont-need-animations",
+      "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+      "author": "Emil Kowalski",
+      "section": "Frequency of use",
+      "sectionId": "frequency-of-use",
+      "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+      "verification": "article",
+      "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "principle/frequent-actions",
+    "kind": "principle",
+    "name": "高频入口减少过渡",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "dialog",
+      "button"
+    ],
+    "relatedComponents": [
+      "dialog",
+      "button"
+    ],
+    "description": "高频打开的界面可以即时呈现，避免重复播放进入动效。",
+    "rationale": "单次可接受的时长在每天重复触发时也会累积摩擦。",
+    "applicableScenarios": [
+      "快捷搜索",
+      "经常反复打开的工作台控件"
+    ],
+    "unsuitableScenarios": [
+      "状态变化缺少其他明确提示的操作"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/you-dont-need-animations",
+        "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+        "author": "Emil Kowalski",
+        "section": "Frequency of use",
+        "sectionId": "frequency-of-use",
+        "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+        "verification": "article",
+        "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "d4a03988282e5ec03e39380232659fed317489b0fa27ed9f1cd488feaa0fda1b",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.15",
+      "license": "MIT",
+      "github": "https://github.com/radix-ui/primitives",
+      "documentation": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "repositoryArchived": false,
+      "lastPush": "2026-10-14T21:52:47Z",
+      "checkedAt": "2026-12-01",
+      "status": "INTEGRATED_CHROMIUM_VERIFIED",
+      "licensePath": "libraries/radix-ui-react-dialog/LICENSE",
+      "peerDependencies": {
+        "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "@types/react": "*",
+        "@types/react-dom": "*"
+      },
+      "limitations": "浏览器、输入设备与 reduced-motion 需本地实测；不构成跨浏览器兼容性认证。",
+      "actualUsage": [
+        {
+          "knowledgeId": "principle/frequent-actions",
+          "path": "knowledge/principles/frequent-actions/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/action-hierarchy",
+          "path": "knowledge/principles/action-hierarchy/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/dialog-click-origin",
+          "path": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx"
+        }
+      ],
+      "verificationReport": "reports/acceptance-results.json"
+    }
+  ],
+  "currentAccessChecks": [
+    {
+      "url": "https://emilkowal.ski/ui/you-dont-need-animations",
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "knowledgeId": "technique/direct-drawer-transform",
+  "browser": "158.0.8127.37",
+  "status": "VERIFIED",
+  "sourceHashes": {
+    "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx": "fad769664a83d35450a9222535226161cdcb314e66ac8d7a63c93aacfbcc5395",
+    "knowledge/techniques/direct-drawer-transform/implementation/styles.css": "74b04220c5a9121ee04500e86ce734a6400b131a5bd9e038799b9489d1d6c56b",
+    "knowledge/techniques/direct-drawer-transform/implementation/usage-example.jsx": "b55cc4a854ed94cf2ea6b0abbd2c80a8bf2a292e3c991397d7dedfe1541c6e5b",
+    "knowledge/shared/phase-two.css": "182387e0e64d2a9d5c28f5f452086a83905dddf94d517f326cad53f2958d050f"
+  },
+  "results": [
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "recommended：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/techniques/direct-drawer-transform/examples/recommended/index.html",
+        "during": {
+          "inline": "translate3d(-50%, 110px, 0px)",
+          "ancestorVariable": ""
+        },
+        "performance": {
+          "RecalcStyleCount": 22,
+          "RecalcStyleDuration": 0.001203,
+          "LayoutCount": 1,
+          "LayoutDuration": 0.000165
+        },
+        "performanceConclusion": "一次真实运行记录，包含测量与截图开销，不作统计或跨设备优劣结论"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "avoid：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/techniques/direct-drawer-transform/examples/avoid/index.html",
+        "during": {
+          "inline": "",
+          "ancestorVariable": "110px"
+        },
+        "performance": {
+          "RecalcStyleCount": 22,
+          "RecalcStyleDuration": 0.014974,
+          "LayoutCount": 1,
+          "LayoutDuration": 0.000144
+        },
+        "performanceConclusion": "一次真实运行记录，包含测量与截图开销，不作统计或跨设备优劣结论"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "comparison：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/techniques/direct-drawer-transform/examples/comparison/index.html",
+        "during": {
+          "inline": "translate3d(-50%, 110px, 0px)",
+          "ancestorVariable": ""
+        },
+        "performance": {
+          "RecalcStyleCount": 22,
+          "RecalcStyleDuration": 0.001027,
+          "LayoutCount": 1,
+          "LayoutDuration": 0.000136
+        },
+        "performanceConclusion": "一次真实运行记录，包含测量与截图开销，不作统计或跨设备优劣结论"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-extended-results.json"
+    },
+    {
+      "knowledgeId": "technique/direct-drawer-transform",
+      "scenario": "原生触摸取消、连续操作与释放清理",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-extended-results.json"
+    }
+  ],
+  "scope": "本地真实 Chromium，鼠标/键盘/已执行的原生触摸及减少动态。原始规则仍待人工审核。"
+}

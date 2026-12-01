@@ -1,0 +1,126 @@
+{
+  "id": "technique/css-clip-path",
+  "name": "CSS Clip Path 轮廓过渡",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "codrops",
+      "articleId": "codrops/button-hover-animations",
+      "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+      "author": "Manoela Ilic",
+      "section": "按钮的 clip-path 过渡",
+      "sectionId": "clip-path-demo",
+      "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L423-L443",
+      "verification": "publisher-demo",
+      "sectionHash": "8bf3d8e87e4d7a3cf8a20420f02d5164915c33323bbdae47d351c35e189a0c2f",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/css-clip-path/manifest.json",
+  "rulePath": "knowledge/techniques/css-clip-path/rule.md",
+  "summary": "在兼容的路径之间过渡装饰层轮廓，保持按钮的布局和操作区稳定。",
+  "recommendedExamples": [
+    {
+      "id": "technique/css-clip-path/recommended",
+      "knowledgeId": "technique/css-clip-path",
+      "variant": "recommended",
+      "path": "knowledge/techniques/css-clip-path/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/css-clip-path/examples/recommended/Demo.jsx",
+      "description": "在按钮内部创建不拥有指针的装饰伪元素，用 clip-path 裁剪该层。四顶点多边形保持相同点数与对应顺序，从左、从右或从上展开；按钮宽高、文字和点击区域保持固定。不同顶点数量不是同一条连续插值路径。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/css-clip-path/avoid",
+      "knowledgeId": "technique/css-clip-path",
+      "variant": "avoid",
+      "path": "knowledge/techniques/css-clip-path/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/css-clip-path/examples/avoid/Demo.jsx",
+      "description": "反例在相同按钮上改变 padding 与边框厚度。它确实影响相邻标签的位置和自身命中矩形，可以通过前后边界框测量观察。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/css-clip-path/comparison",
+      "knowledgeId": "technique/css-clip-path",
+      "variant": "comparison",
+      "path": "knowledge/techniques/css-clip-path/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/css-clip-path/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/techniques/css-clip-path/implementation/Component.jsx",
+    "knowledge/techniques/css-clip-path/implementation/styles.css",
+    "knowledge/techniques/css-clip-path/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/reduced-mobile.png"
+    },
+    {
+      "label": "触屏轮廓与稳定命中区",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/touch.png"
+    }
+  ],
+  "parameters": {
+    "contourDuration": {
+      "value": 360,
+      "unit": "ms",
+      "editable": false
+    },
+    "polygonVertexCount": {
+      "values": [
+        4,
+        3
+      ],
+      "note": "4点兼容插值；3点分支静态切换"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

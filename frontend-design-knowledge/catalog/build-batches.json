@@ -1,0 +1,34 @@
+[
+  {
+    "id": "phase-1",
+    "knowledgeIds": [
+      "principle/action-hierarchy",
+      "principle/functional-motion",
+      "principle/frequent-actions",
+      "principle/calibrate-design-language",
+      "pattern/floating-drawer",
+      "pattern/stacked-toast",
+      "interaction/hover-fill",
+      "interaction/drawer-dismiss",
+      "interaction/dialog-click-origin",
+      "interaction/css-hover-fill"
+    ],
+    "authorization": "reports/source-audit.json"
+  },
+  {
+    "id": "phase-2",
+    "knowledgeIds": [
+      "technique/dialog-primitive-focus",
+      "technique/direct-drawer-transform",
+      "technique/css-clip-path",
+      "pattern/adaptive-popover",
+      "principle/executable-design-judgment",
+      "principle/map-wxad-2023-5",
+      "principle/map-wxad-adui-6",
+      "pattern/map-wxad-bm-3",
+      "principle/map-wxad-carousel-3",
+      "interaction/map-wxad-carousel-5"
+    ],
+    "authorization": "reports/phase-2-baseline.json"
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "originalRecord": {
+    "id": "principle/executable-design-judgment",
+    "kind": "principle",
+    "name": "把设计判断写成可执行规则",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [],
+    "relatedComponents": [],
+    "description": "Emil 用意图到参数的规则与缓动决策树传递判断。设计垂点把词汇、真实案例和带元素定位的预览走查连起来。",
+    "rationale": "说明观感差异对应的具体原因，帮助设计师与 Agent 对同一交互作出可描述的选择。",
+    "applicableScenarios": [
+      "可重复观察的交互动效和产品用例。"
+    ],
+    "unsuitableScenarios": [
+      "没有真实任务、使用情境或反例可评审。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "形容词和数值孤立出现时，Agent 难以判定在新情境中该用哪条规则。",
+        "designReasoning": "先写意图和状态变化，再给有边界的参数、反例及观察得到的验收标准。",
+        "expectedOutcome": "同一规则既能指导执行，也能解释何时应当走静态回退。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "可对同一交互做 A/B 走查，评审结论可以回写。"
+        ],
+        "disadvantages": [
+          "模板过细会把样例参数固化。"
+        ],
+        "implementationCost": "维护规则条件、正反例、预览和版本记录。",
+        "structuralConstraints": [
+          "把产品的决定与平台可移植规则分开。"
+        ],
+        "performanceRisks": [
+          "把 will-change 通用化会给渲染资源带来压力。"
+        ],
+        "accessibilityRisks": [
+          "动效规则需要相应的触屏、键盘和减弱动效验收。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "可以重复评估的交互与设计语言。"
+        ],
+        "unsuitableScenarios": [
+          "团队尚未形成判断，且缺少真实任务反馈。"
+        ],
+        "prerequisites": [
+          "说明项目目标、当前基线和评审人。"
+        ],
+        "componentTypes": [],
+        "projectConstraints": [
+          "高频和低频、进入和离开、展示和操作分别取样。"
+        ]
+      }
+    },
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/agents-with-taste",
+        "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+        "author": "Emil Kowalski",
+        "section": "Transferring taste",
+        "sectionId": "transferring-taste",
+        "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+        "verification": "article",
+        "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/facing-agents-and-designers",
+        "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+        "author": "Aragakey.",
+        "section": "动画词汇表",
+        "sectionId": "动画词汇表",
+        "locator": "https://wxad.design/abc/facing-agents-and-designers#%E5%8A%A8%E7%94%BB%E8%AF%8D%E6%B1%87%E8%A1%A8",
+        "verification": "article",
+        "sectionHash": "afa9cf26073f386506a24baf1940e250b8a3e1e5eb9191960aca11ed92a11321",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/facing-agents-and-designers",
+        "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+        "author": "Aragakey.",
+        "section": "讨论与走查",
+        "sectionId": "讨论与走查",
+        "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+        "verification": "article",
+        "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "ec7d20618652364a8685a113ff740f7ab71cd80f8885332892caf580653bf9e5",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "original": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/agents-with-taste",
+      "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+      "author": "Emil Kowalski",
+      "section": "Transferring taste",
+      "sectionId": "transferring-taste",
+      "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+      "verification": "article",
+      "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "动画词汇表",
+      "sectionId": "动画词汇表",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E5%8A%A8%E7%94%BB%E8%AF%8D%E6%B1%87%E8%A1%A8",
+      "verification": "article",
+      "sectionHash": "afa9cf26073f386506a24baf1940e250b8a3e1e5eb9191960aca11ed92a11321",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "讨论与走查",
+      "sectionId": "讨论与走查",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+      "verification": "article",
+      "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "thirdPartyLibraries": [],
+  "engineeringNotes": "原始证据与 review 保留。具体 UI、算法保护边界和验收阈值除明确标注外均为本地工程推导。",
+  "accessNotes": "本次已打开对应公开文章或官方源码。facing-agents-and-designers 本次仍无可读取全文，保留原定位并注明待复核。"
+}

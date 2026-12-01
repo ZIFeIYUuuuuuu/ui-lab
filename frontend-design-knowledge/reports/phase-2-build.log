@@ -1,0 +1,88 @@
+$ node scripts/build.mjs
+vite v7.2.4 building client environment for production...
+transforming...
+node_modules/.pnpm/sonner@2.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/sonner/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/sonner@2.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/sonner/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-dialog@1.1.15_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dialog/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-dialog@1.1.15_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dialog/dist/index.mjs" was ignored.
+node_modules/.pnpm/vaul@1.1.2_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/vaul/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/vaul@1.1.2_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/vaul/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-dismissable-layer@1.1.11_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-dismissable-layer@1.1.11_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-focus-scope@1.1.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-focus-scope/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-focus-scope@1.1.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-focus-scope/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-presence@1.1.5_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-presence/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-presence@1.1.5_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-presence/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-portal@1.1.9_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-portal/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-portal@1.1.9_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/@radix-ui/react-portal/dist/index.mjs" was ignored.
+node_modules/.pnpm/@radix-ui+react-focus-guards@1.1.3_react@19.2.0/node_modules/@radix-ui/react-focus-guards/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/.pnpm/@radix-ui+react-focus-guards@1.1.3_react@19.2.0/node_modules/@radix-ui/react-focus-guards/dist/index.mjs" was ignored.
+✓ 468 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/demo-lab/index.html                                                                  0.47 kB │ gzip:   0.30 kB
+dist/knowledge/patterns/stacked-toast/examples/avoid/index.html                           0.54 kB │ gzip:   0.35 kB
+dist/knowledge/patterns/floating-drawer/examples/avoid/index.html                         0.54 kB │ gzip:   0.36 kB
+dist/knowledge/patterns/stacked-toast/examples/comparison/index.html                      0.55 kB │ gzip:   0.36 kB
+dist/knowledge/interactions/hover-fill/examples/avoid/index.html                          0.55 kB │ gzip:   0.36 kB
+dist/knowledge/patterns/adaptive-popover/examples/avoid/index.html                        0.55 kB │ gzip:   0.38 kB
+dist/knowledge/principles/functional-motion/examples/avoid/index.html                     0.55 kB │ gzip:   0.37 kB
+dist/knowledge/patterns/floating-drawer/examples/comparison/index.html                    0.55 kB │ gzip:   0.36 kB
+dist/knowledge/patterns/stacked-toast/examples/recommended/index.html                     0.55 kB │ gzip:   0.36 kB
+dist/knowledge/principles/action-hierarchy/examples/avoid/index.html                      0.55 kB │ gzip:   0.38 kB
+dist/knowledge/patterns/floating-drawer/examples/recommended/index.html                   0.55 kB │ gzip:   0.37 kB
+dist/knowledge/techniques/css-clip-path/examples/avoid/index.html                         0.55 kB │ gzip:   0.37 kB
+dist/knowledge/principles/frequent-actions/examples/avoid/index.html                      0.56 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/css-hover-fill/examples/avoid/index.html                      0.56 kB │ gzip:   0.38 kB
+dist/knowledge/principles/map-wxad-2023-5/examples/avoid/index.html                       0.56 kB │ gzip:   0.39 kB
+dist/knowledge/interactions/drawer-dismiss/examples/avoid/index.html                      0.56 kB │ gzip:   0.38 kB
+dist/knowledge/patterns/map-wxad-bm-3/examples/avoid/index.html                           0.56 kB │ gzip:   0.39 kB
+dist/knowledge/interactions/hover-fill/examples/comparison/index.html                     0.56 kB │ gzip:   0.37 kB
+dist/knowledge/patterns/adaptive-popover/examples/comparison/index.html                   0.56 kB │ gzip:   0.38 kB
+dist/knowledge/principles/functional-motion/examples/comparison/index.html                0.56 kB │ gzip:   0.38 kB
+dist/knowledge/patterns/adaptive-popover/examples/recommended/index.html                  0.56 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/hover-fill/examples/recommended/index.html                    0.56 kB │ gzip:   0.37 kB
+dist/knowledge/principles/functional-motion/examples/recommended/index.html               0.56 kB │ gzip:   0.37 kB
+dist/knowledge/principles/action-hierarchy/examples/comparison/index.html                 0.56 kB │ gzip:   0.38 kB
+dist/knowledge/techniques/css-clip-path/examples/comparison/index.html                    0.56 kB │ gzip:   0.38 kB
+dist/knowledge/principles/map-wxad-carousel-3/examples/avoid/index.html                   0.56 kB │ gzip:   0.39 kB
+dist/knowledge/principles/action-hierarchy/examples/recommended/index.html                0.56 kB │ gzip:   0.38 kB
+dist/knowledge/principles/frequent-actions/examples/comparison/index.html                 0.57 kB │ gzip:   0.38 kB
+dist/knowledge/techniques/css-clip-path/examples/recommended/index.html                   0.57 kB │ gzip:   0.38 kB
+dist/knowledge/principles/map-wxad-adui-6/examples/avoid/index.html                       0.57 kB │ gzip:   0.40 kB
+dist/knowledge/interactions/map-wxad-carousel-5/examples/avoid/index.html                 0.57 kB │ gzip:   0.39 kB
+dist/knowledge/interactions/css-hover-fill/examples/comparison/index.html                 0.57 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/dialog-click-origin/examples/avoid/index.html                 0.57 kB │ gzip:   0.39 kB
+dist/knowledge/principles/map-wxad-2023-5/examples/comparison/index.html                  0.57 kB │ gzip:   0.39 kB
+dist/knowledge/principles/frequent-actions/examples/recommended/index.html                0.57 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/css-hover-fill/examples/recommended/index.html                0.57 kB │ gzip:   0.39 kB
+dist/knowledge/interactions/drawer-dismiss/examples/comparison/index.html                 0.57 kB │ gzip:   0.39 kB
+dist/knowledge/principles/map-wxad-2023-5/examples/recommended/index.html                 0.57 kB │ gzip:   0.39 kB
+dist/knowledge/patterns/map-wxad-bm-3/examples/comparison/index.html                      0.57 kB │ gzip:   0.39 kB
+dist/knowledge/techniques/dialog-primitive-focus/examples/avoid/index.html                0.57 kB │ gzip:   0.38 kB
+dist/knowledge/interactions/drawer-dismiss/examples/recommended/index.html                0.57 kB │ gzip:   0.39 kB
+dist/knowledge/patterns/map-wxad-bm-3/examples/recommended/index.html                     0.57 kB │ gzip:   0.40 kB
+dist/knowledge/principles/map-wxad-carousel-3/examples/comparison/index.html              0.57 kB │ gzip:   0.40 kB
+dist/knowledge/techniques/direct-drawer-transform/examples/avoid/index.html               0.57 kB │ gzip:   0.39 kB
+dist/knowledge/principles/map-wxad-adui-6/examples/comparison/index.html                  0.58 kB │ gzip:   0.40 kB
+dist/knowledge/principles/map-wxad-carousel-3/examples/recommended/index.html             0.58 kB │ gzip:   0.40 kB
+dist/knowledge/interactions/map-wxad-carousel-5/examples/comparison/index.html            0.58 kB │ gzip:   0.40 kB
+dist/knowledge/principles/calibrate-design-language/examples/avoid/index.html             0.58 kB │ gzip:   0.40 kB
+dist/knowledge/interactions/dialog-click-origin/examples/comparison/index.html            0.58 kB │ gzip:   0.39 kB
+dist/knowledge/principles/executable-design-judgment/examples/avoid/index.html            0.58 kB │ gzip:   0.40 kB
+dist/knowledge/principles/map-wxad-adui-6/examples/recommended/index.html                 0.58 kB │ gzip:   0.40 kB
+dist/knowledge/interactions/map-wxad-carousel-5/examples/recommended/index.html           0.58 kB │ gzip:   0.40 kB
+dist/knowledge/interactions/dialog-click-origin/examples/recommended/index.html           0.58 kB │ gzip:   0.40 kB
+dist/knowledge/techniques/dialog-primitive-focus/examples/comparison/index.html           0.58 kB │ gzip:   0.38 kB
+dist/knowledge/techniques/dialog-primitive-focus/examples/recommended/index.html          0.58 kB │ gzip:   0.38 kB
+dist/knowledge/techniques/direct-drawer-transform/examples/comparison/index.html          0.58 kB │ gzip:   0.39 kB
+dist/knowledge/principles/calibrate-design-language/examples/comparison/index.html        0.59 kB │ gzip:   0.40 kB
+dist/knowledge/techniques/direct-drawer-transform/examples/recommended/index.html         0.59 kB │ gzip:   0.39 kB
+dist/knowledge/principles/executable-design-judgment/examples/comparison/index.html       0.59 kB │ gzip:   0.41 kB
+dist/index.html                                                                           0.59 kB │ gzip:   0.39 kB
+dist/knowledge/principles/calibrate-design-language/examples/recommended/index.html       0.59 kB │ gzip:   0.40 kB
+dist/knowledge/principles/executable-design-judgment/examples/recommended/index.html      0.59 kB │ gzip:   0.41 kB
+dist/knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/index.html      0.62 kB │ gzip:   0.40 kB
+dist/assets/styles-DDxzOSJi.css                                                          28.39 kB │ gzip:   6.86 kB
+dist/assets/example-vNEjq4Rk.js                                                           0.86 kB │ gzip:   0.56 kB
+dist/assets/main-BzKHqW-4.js                                                             48.85 kB │ gzip:  15.52 kB
+dist/assets/styles-D-Hzbi4Q.js                                                        1,264.02 kB │ gzip: 279.33 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 9.11s
+Static artifact includes rule articles, manifests, sources, library licenses and browser evidence.

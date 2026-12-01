@@ -1,0 +1,12 @@
+AFTER 0 settling 松手后记录速度、预测落点、最终选中与重抓状态。
+AFTER 60 settling 松手后记录速度、预测落点、最终选中与重抓状态。
+AFTER 1500 idle {
+  "input": "step",
+  "speedDegPerMs": 0,
+  "inertiaDistance": 0,
+  "predictedAngle": 30,
+  "snapTarget": 30,
+  "regrab": false,
+
+FOCUS beforeEsc 移动锚点
+FOCUS afterEsc 移动锚点

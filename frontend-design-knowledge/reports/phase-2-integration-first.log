@@ -1,0 +1,21 @@
+PASS technique/dialog-primitive-focus Tab与Shift+Tab跨边界环绕及关闭归还
+FAIL pattern/adaptive-popover 真实名单筛选、空结果、选择与焦点归还 expect(locator).toContainText(expected) failed
+
+Locator: getByRole('status')
+Expected substring: "没有匹配"
+Error: strict mode violation: getByRole('status') resolved to 2 elements:
+    1) <output class="p2-metrics">…</output> aka getByText('暂无选择 · 定位次数快照 0 · bottom-start')
+    2) <p role="status">没有匹配项
+PASS pattern/map-wxad-bm-3 运行记录采用该轮实际参数快照
+PASS principle/action-hierarchy 第二批接入后的第一批入口与源码回归
+PASS principle/functional-motion 第二批接入后的第一批入口与源码回归
+PASS principle/frequent-actions 第二批接入后的第一批入口与源码回归
+PASS principle/calibrate-design-language 第二批接入后的第一批入口与源码回归
+PASS pattern/floating-drawer 第二批接入后的第一批入口与源码回归
+PASS pattern/stacked-toast 第二批接入后的第一批入口与源码回归
+PASS interaction/hover-fill 第二批接入后的第一批入口与源码回归
+PASS interaction/drawer-dismiss 第二批接入后的第一批入口与源码回归
+PASS interaction/dialog-click-origin 第二批接入后的第一批入口与源码回归
+PASS interaction/css-hover-fill 第二批接入后的第一批入口与源码回归
+PASS demo-lab 20条目录、新分类入口、全部新文章及静态资源路径
+RESULT 13 PASS 1 FAIL

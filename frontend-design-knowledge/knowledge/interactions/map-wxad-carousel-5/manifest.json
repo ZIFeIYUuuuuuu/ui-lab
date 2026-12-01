@@ -1,0 +1,155 @@
+{
+  "id": "interaction/map-wxad-carousel-5",
+  "name": "使用回弹表达落点确认",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/carousel",
+      "articleUrl": "https://wxad.design/abc/carousel",
+      "author": "Aragakey.",
+      "section": "是否需要回弹？",
+      "sectionId": "是否需要回弹？",
+      "locator": "https://wxad.design/abc/carousel#%E6%98%AF%E5%90%A6%E9%9C%80%E8%A6%81%E5%9B%9E%E5%BC%B9%EF%BC%9F",
+      "verification": "article",
+      "sectionHash": "5d811b5ef5acedbd6bf6a3a93522b73bfb94b0a128773a8a943f34eac0343070",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/map-wxad-carousel-5/manifest.json",
+  "rulePath": "knowledge/interactions/map-wxad-carousel-5/rule.md",
+  "summary": "作者给无物理边界的转盘加入轻度回弹，用于强化选中落定。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/map-wxad-carousel-5/recommended",
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "variant": "recommended",
+      "path": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/Demo.jsx",
+      "description": "提供无回弹、轻度回弹与强回弹实验，另外选择单次或快速连续使用。推荐的高频分支将回弹设为零，仍然吸附到明确停点。轻度确认用小幅欠阻尼收尾，入口与键盘操作始终不禁用。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/map-wxad-carousel-5/avoid",
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "variant": "avoid",
+      "path": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/Demo.jsx",
+      "description": "反例将阻尼降到 9、回弹置 1，在高频模式仍保持大幅摆动。快速点击后可以观察更长的收尾轨迹；但本例也不把按钮锁死，明确区分“视觉拖沓”与“输入无法继续”。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/map-wxad-carousel-5/comparison",
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "variant": "comparison",
+      "path": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/Demo.jsx",
+      "description": "相同任务、内容与输入方式的实际对照"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/map-wxad-carousel-5/implementation/Component.jsx",
+    "knowledge/interactions/map-wxad-carousel-5/implementation/styles.css",
+    "knowledge/interactions/map-wxad-carousel-5/implementation/usage-example.jsx"
+  ],
+  "libraries": [],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/results.json"
+    },
+    {
+      "label": "recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/recommended.png"
+    },
+    {
+      "label": "avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/avoid.png"
+    },
+    {
+      "label": "comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/comparison.png"
+    },
+    {
+      "label": "真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/interaction.webm"
+    },
+    {
+      "label": "390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/reduced-mobile.png"
+    },
+    {
+      "label": "无回弹真实轨迹",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/none-trajectory.json"
+    },
+    {
+      "label": "轻度回弹真实轨迹",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/light-trajectory.json"
+    },
+    {
+      "label": "强回弹真实轨迹",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/strong-trajectory.json"
+    }
+  ],
+  "parameters": {
+    "strength": {
+      "values": [
+        "none",
+        "light",
+        "strong"
+      ]
+    },
+    "frequency": {
+      "values": [
+        "single",
+        "frequent"
+      ]
+    },
+    "rebound": {
+      "light": 0.2,
+      "strong": 0.9,
+      "frequent": 0,
+      "source": "local engineering"
+    },
+    "stiffness": {
+      "value": 180,
+      "source": "local normalized spring"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "implementationDependencies": [
+    {
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "files": [
+        "knowledge/patterns/map-wxad-bm-3/implementation/Rotor.jsx",
+        "knowledge/patterns/map-wxad-bm-3/implementation/rotor.css"
+      ],
+      "reason": "共享真实输入、轨迹与中断机制，不合并独立知识 ID。"
+    }
+  ],
+  "sharedStyleDependencies": [
+    "knowledge/shared/phase-two.css"
+  ],
+  "stateModel": {
+    "interactionEvidence": "reports/phase-2-browser-results.json",
+    "originalReviewStatus": "pending",
+    "parameterEvidence": "Local engineering values unless explicitly attributed in rule.md"
+  },
+  "lastVerifiedAt": "2026-12-01"
+}

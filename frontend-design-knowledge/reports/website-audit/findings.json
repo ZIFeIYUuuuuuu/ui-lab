@@ -1,0 +1,87 @@
+[
+  {
+    "id": "W01",
+    "priority": "P2",
+    "title": "首页可操作预览压缩了真实命中与阅读尺寸",
+    "location": "首页 .inline-preview，900/390/320px",
+    "observation": "预览仍是可聚焦、可点击的真实组件，但 zoom=.65；实际按钮视觉字号 9.1px，首个按钮高度约 27.3px。小预览没有明确区分“概览”与“完整操作区”。",
+    "impact": "用户可能在首页就尝试精细参数或触屏操作，阅读和点击成本增大。",
+    "relatedKnowledge": [
+      "principle/calibrate-design-language",
+      "principle/action-hierarchy"
+    ],
+    "classification": "EXISTING_RULE_APPLICATION",
+    "suggestion": "未来评估将缩略预览设为概览并提供明确完整体验入口，或保留真实操作尺寸。当前不修改。",
+    "screenshot": "screenshots/home-390.png",
+    "candidate": "candidate-preview-operating-scale.md",
+    "duplicateRisk": "已有真实页面校准原则能够指导检查，暂不建议创建独立正式规则。",
+    "status": "PENDING_USER_REVIEW",
+    "rootCauseConfidence": "HIGH",
+    "evidenceType": "REAL_CHROMIUM_OBSERVATION",
+    "applied": false,
+    "originalCatalogPotentialOverlap": [
+      "principle/book-choose-fonts"
+    ]
+  },
+  {
+    "id": "W02",
+    "priority": "P2",
+    "title": "长文章没有章节入口与阅读位置线索",
+    "location": "HoverFill 详情的 .article 与 .reading-aside，其他同模板文章",
+    "observation": "实测文章有 8 个二级标题，右栏仅“规则原文”和“机器元数据”；滚动到验收或来源后没有章节目录和当前章节标识。",
+    "impact": "返回参数、边界或验收段需要重新滚动搜索；操作 Demo 后回文章的位置难找。",
+    "relatedKnowledge": [],
+    "classification": "NEW_RULE_CANDIDATE",
+    "suggestion": "未来评估标题锚点、轻量章节导航与当前阅读位置；移动端用折叠目录。当前不修改。",
+    "screenshot": "screenshots/article-related.png",
+    "candidate": "candidate-article-section-navigation.md",
+    "duplicateRisk": "第一批正式规则未覆盖文章阅读定位；可能与后续原始排版/导航知识重叠，需用户裁定。 原始索引已有 quality-rule/book-active-nav（未建设），只覆盖当前项状态的一部分，不直接等同于文章章节导航。",
+    "status": "PENDING_USER_REVIEW",
+    "rootCauseConfidence": "HIGH",
+    "evidenceType": "REAL_CHROMIUM_OBSERVATION",
+    "applied": false,
+    "originalCatalogPotentialOverlap": [
+      "quality-rule/book-active-nav"
+    ]
+  },
+  {
+    "id": "W03",
+    "priority": "P2",
+    "title": "源码超长行让窄屏阅读失去局部上下文",
+    "location": "HoverFill 详情 / 把实现带走 / Component.jsx",
+    "observation": "390px 视口下代码区 clientWidth=350px、scrollWidth=10465px；文件只有 12 行，最长一行 1314 字符。页面本身没有横向溢出，但代码内部需要大量横向平移。",
+    "impact": "阅读事件分支和对应 JSX 时容易失去行内上下文；复制可用并不能代替阅读体验。",
+    "relatedKnowledge": [],
+    "classification": "NEW_RULE_CANDIDATE",
+    "suggestion": "未来保留完整源码，并比较格式化分行、折行切换与局部段落定位；不在本任务格式化第一批源码。",
+    "screenshot": "screenshots/code-mobile.png",
+    "candidate": "candidate-source-reading-granularity.md",
+    "duplicateRisk": "不等同于“禁止水平滚动”，代码本身可以有水平滚动；规则应约束可阅读粒度而非强制断所有行。 原始索引已有 principle/book-line-length（未建设），主要针对正文行长，不能直接强加为代码最大行长。",
+    "status": "PENDING_USER_REVIEW",
+    "rootCauseConfidence": "HIGH",
+    "evidenceType": "REAL_CHROMIUM_OBSERVATION",
+    "applied": false,
+    "originalCatalogPotentialOverlap": [
+      "principle/book-line-length"
+    ]
+  },
+  {
+    "id": "W04",
+    "priority": "P3",
+    "title": "组件关键词命中没有说明匹配依据",
+    "location": "首页搜索 drawer",
+    "observation": "搜索实际返回动效服务任务、悬浮抽屉、抽屉滚动与拖拽仲裁三条；第一条因 componentTypes 包含 drawer 而命中，但结果中不显示组件标签或命中字段。",
+    "impact": "用户可能不理解一个没有 drawer 文案的规则为何出现在结果里，关联检索能力不易被发现。",
+    "relatedKnowledge": [],
+    "classification": "NEW_RULE_CANDIDATE",
+    "suggestion": "未来比较简洁组件标签或匹配原因提示，不以增加整屏元数据作为默认解法。当前不修改。",
+    "screenshot": "screenshots/search-drawer.png",
+    "candidate": "candidate-search-match-explanation.md",
+    "duplicateRisk": "第一批没有搜索结果规则；需与后续信息架构知识核对。",
+    "status": "PENDING_USER_REVIEW",
+    "rootCauseConfidence": "HIGH",
+    "evidenceType": "REAL_CHROMIUM_OBSERVATION",
+    "applied": false,
+    "originalCatalogPotentialOverlap": []
+  }
+]
