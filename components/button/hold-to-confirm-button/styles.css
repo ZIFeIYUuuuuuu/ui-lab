@@ -1,0 +1,46 @@
+.primary {
+  background: var(--ui-accent);
+  color: var(--ui-accent-fg);
+  border: 0;
+  border-radius: var(--ui-radius-md);
+  padding: 14px 24px;
+  font: 600 15px var(--ui-font-sans);
+  cursor: pointer;
+}
+.hold {
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  transition: transform 0.14s;
+}
+.hold:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--ui-danger);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.13s ease-out;
+}
+.hold[data-holding="true"] {
+  transform: scale(0.97);
+}
+.hold[data-holding="true"]:before {
+  transform: scaleX(1);
+  transition: transform 1.1s linear;
+}
+.hold span {
+  position: relative;
+}
+.hold:disabled {
+  opacity: 0.7;
+}
+@media (prefers-reduced-motion: reduce) {
+  .async i,
+  .snack,
+  .hold {
+    animation: none !important;
+    transition: none !important;
+  }
+}

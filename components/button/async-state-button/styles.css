@@ -1,0 +1,45 @@
+.primary {
+  background: var(--ui-accent);
+  color: var(--ui-accent-fg);
+  border: 0;
+  border-radius: var(--ui-radius-md);
+  padding: 14px 24px;
+  font: 600 15px var(--ui-font-sans);
+  cursor: pointer;
+}
+.async {
+  position: relative;
+}
+.async span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+.async i {
+  font-style: normal;
+}
+.async[data-state="saving"] i {
+  width: 14px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+.async[data-state="saved"] i {
+  color: #57cb8a;
+}
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .async i,
+  .snack,
+  .hold {
+    animation: none !important;
+    transition: none !important;
+  }
+}

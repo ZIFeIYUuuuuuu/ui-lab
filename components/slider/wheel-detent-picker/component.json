@@ -1,0 +1,51 @@
+{
+  "id": "slider/wheel-detent-picker",
+  "category": "slider",
+  "secondaryCategories": [
+    "gesture-physics"
+  ],
+  "name": "Wheel Detent Picker",
+  "zhName": "采集帧率",
+  "summary": "拖动滚轮设置视频采集帧率。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "iOS wheel picker",
+    "license": "独立实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "惯性滑行 Momentum scrolling",
+      "吸附停点 Snap point"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "拖动滚轮设置视频采集帧率。",
+      "检查键盘交互与卡片预览边界。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

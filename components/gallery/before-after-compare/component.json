@@ -1,0 +1,51 @@
+{
+  "id": "gallery/before-after-compare",
+  "category": "gallery",
+  "secondaryCategories": [
+    "gesture-physics"
+  ],
+  "name": "Before After Compare",
+  "zhName": "建筑线稿与成稿",
+  "summary": "点击或拖动画面改变分界，方向键每次调整 5%。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Image comparison slider",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/book-image-surface"
+    ],
+    "motionTerms": [
+      "跟手位移 Direct manipulation"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "点击或拖动画面改变分界，方向键每次调整 5%。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

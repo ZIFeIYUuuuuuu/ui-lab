@@ -1,0 +1,53 @@
+{
+  "id": "card/expandable-pricing-toggle",
+  "category": "card",
+  "secondaryCategories": [
+    "tabs"
+  ],
+  "name": "Expandable Pricing Toggle",
+  "zhName": "工作室订阅方案",
+  "summary": "切换年付并核对每月折算与年度总价。",
+  "tier": "production",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/action-hierarchy",
+      "principle/book-deemphasis"
+    ],
+    "motionTerms": [
+      "计数反馈 Counter feedback",
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "切换年付并核对每月折算与年度总价。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

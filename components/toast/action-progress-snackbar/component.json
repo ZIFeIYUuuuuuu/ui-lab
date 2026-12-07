@@ -1,0 +1,36 @@
+{
+  "id": "toast/action-progress-snackbar",
+  "category": "toast",
+  "name": "Action Progress Snackbar",
+  "zhName": "限时撤销",
+  "summary": "归档后可在四秒内撤销，悬停与聚焦暂停倒计时。",
+  "tier": "production",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "项目源码许可"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react"],
+    "tokens": ["--ui-accent", "--ui-accent-fg", "--ui-radius-md"]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "demo.jsx", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": ["pattern/stacked-toast"],
+    "motionTerms": [
+      "任务反馈 Task feedback",
+      "帧率独立运动 Frame-rate independence"
+    ]
+  },
+  "acceptance": {
+    "checks": ["归档后可在四秒内撤销，悬停与聚焦暂停倒计时。"],
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

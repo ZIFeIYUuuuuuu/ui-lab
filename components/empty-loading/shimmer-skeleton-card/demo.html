@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>馆藏预览</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--ui-surface);
+        color: var(--ui-fg);
+        font: 15px var(--ui-font-sans);
+      }
+      header {
+        height: 54px;
+        border-bottom: 1px solid var(--ui-border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+      }
+      button {
+        cursor: pointer;
+        background: var(--ui-bg);
+        color: inherit;
+        border: 1px solid var(--ui-border);
+        padding: 7px 14px;
+        border-radius: 99px;
+      }
+      main {
+        min-height: calc(100dvh - 54px);
+        display: grid;
+        place-items: center;
+        padding: 12px;
+      }
+      .compact header {
+        display: none;
+      }
+      .compact main {
+        min-height: 100dvh;
+      }
+      .panel {
+        width: min(100%, 440px);
+        padding: 20px;
+        border-radius: var(--ui-radius-lg);
+        background: var(--ui-bg);
+        box-shadow: var(--ui-shadow-md);
+      }
+      h1 {
+        font-size: 16px;
+        margin: 0 0 14px;
+      }
+      h2 {
+        margin: 8px 0;
+      }
+      p,
+      small {
+        color: var(--ui-fg-muted);
+      }
+      p {
+        font-size: 13px;
+        margin: 6px 0;
+      }
+      small {
+        font: 12px var(--ui-font-mono);
+      }
+      .compact .panel {
+        padding: 12px;
+      }
+      .compact main {
+        padding: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <header><b>UI Lab</b><button id="theme">深色模式</button></header>
+    <main>
+      <div class="panel">
+        <h1>馆藏预览</h1>
+        <div id="component"></div>
+      </div>
+    </main>
+    <script type="module">
+      import { mount } from "./index.js";
+      const params = new URLSearchParams(location.search);
+      document.body.classList.toggle(
+        "compact",
+        params.get("embed") === "1" || params.get("preview") === "card",
+      );
+      theme.onclick = () => {
+        const dark = document.documentElement.dataset.uiTheme !== "dark";
+        document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
+        theme.textContent = dark ? "浅色模式" : "深色模式";
+      };
+      mount(document.querySelector("#component"));
+    </script>
+  </body>
+</html>

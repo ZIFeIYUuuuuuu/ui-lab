@@ -1,0 +1,38 @@
+{
+  "id": "drawer/vaul-snap-sheet",
+  "category": "drawer",
+  "name": "Vaul Snap Sheet",
+  "zhName": "多停点目录抽屉",
+  "summary": "拖动目录面板或切换三个停点查看章节。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "vaul",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "vaul"],
+    "tokens": ["--ui-bg", "--ui-fg", "--ui-border"]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html", "demo.jsx"]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/map-emil-building-a-drawer-component-10",
+      "interaction/drawer-dismiss"
+    ],
+    "motionTerms": ["吸附停点 Snap point", "跟手位移 Direct manipulation"]
+  },
+  "acceptance": {
+    "checks": ["拖动和按钮切换三个停点，Esc 后焦点返回入口。"],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": ["gesture-physics"]
+}

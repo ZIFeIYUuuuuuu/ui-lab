@@ -1,0 +1,34 @@
+{
+  "id": "dialog/nested-confirm-dialog",
+  "category": "dialog",
+  "name": "Nested Confirm Dialog",
+  "zhName": "嵌套发布确认",
+  "summary": "在发布表单上确认删除，取消后保留编辑内容。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "@radix-ui/react-dialog",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "@radix-ui/react-dialog"],
+    "tokens": ["--ui-bg", "--ui-fg", "--ui-border"]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html", "demo.jsx"]
+  },
+  "knowledgeRefs": {
+    "rules": ["technique/dialog-primitive-focus", "principle/action-hierarchy"],
+    "motionTerms": ["焦点归还 Focus restoration", "任务反馈 Task feedback"]
+  },
+  "acceptance": {
+    "checks": ["取消二次确认，保留表单输入并归还焦点。"],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

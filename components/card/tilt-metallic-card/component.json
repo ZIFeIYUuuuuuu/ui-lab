@@ -1,0 +1,52 @@
+{
+  "id": "card/tilt-metallic-card",
+  "category": "card",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ],
+  "name": "Tilt Metallic Card",
+  "zhName": "拉丝金属会员卡",
+  "summary": "指针移动改变高光与倾角，离开后回正。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Holographic foil card",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/book-light-direction"
+    ],
+    "motionTerms": [
+      "手感校准 Motion tuning",
+      "弹簧回弹 Spring-back"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "指针移动改变高光与倾角，离开后回正。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "button/async-state-button",
+  "category": "button",
+  "name": "Async State Button",
+  "zhName": "异步保存",
+  "summary": "切换模拟结果后保存，检查成功与失败重试。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion"],
+    "tokens": ["--ui-accent", "--ui-accent-fg", "--ui-radius-md"]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "demo.jsx", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": ["principle/functional-motion"],
+    "motionTerms": ["任务反馈 Task feedback", "状态动效语义 Motion semantics"]
+  },
+  "acceptance": {
+    "checks": ["切换模拟结果后保存，检查成功与失败重试。"],
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": ["shared-transition"]
+}

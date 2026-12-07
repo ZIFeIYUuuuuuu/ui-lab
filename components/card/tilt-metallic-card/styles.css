@@ -1,0 +1,8 @@
+tilt-metallic-card{display:block;width:min(88%,388px);perspective:850px}
+tilt-metallic-card article{position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;aspect-ratio:1.83;border-radius:18px;border:1px solid #aaa;color:#222322;box-shadow:0 10px 22px #1112,inset 0 1px #fff;background:repeating-linear-gradient(2deg,#fff2 0 1px,transparent 1px 3px),linear-gradient(115deg,#9d9d99,#e6e5df var(--light,40%),#a6a7a3 84%,#d3d3ce);padding:7%;transition:transform 550ms cubic-bezier(.18,1.48,.35,1)}
+tilt-metallic-card:hover article{transition:transform 90ms ease-out}
+tilt-metallic-card svg{position:absolute;z-index:-1;width:62%;right:-8%;top:-9%;color:#40433e;opacity:.8}
+tilt-metallic-card small,tilt-metallic-card footer{font:10px var(--ui-font-mono);letter-spacing:.1em}
+tilt-metallic-card h2{font:italic clamp(38px,8vw,68px)/1 Georgia,serif;letter-spacing:-.07em;margin:9% 0}
+tilt-metallic-card footer{position:absolute;bottom:11%;left:7%;right:7%;border-top:1px solid #5558;padding-top:9px;display:flex;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){tilt-metallic-card article{transform:none!important;transition:none!important}}

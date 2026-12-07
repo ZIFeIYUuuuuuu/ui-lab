@@ -1,0 +1,70 @@
+@scope (.shimmer-skeleton-card) {
+  article {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    border: 1px solid var(--ui-border);
+    border-radius: 12px;
+  }
+  .cover {
+    width: 86px;
+    height: 100px;
+    background: linear-gradient(
+      135deg,
+      #222 32%,
+      #aaa 32% 37%,
+      #eee 37% 53%,
+      #555 53% 68%,
+      #bbb 68%
+    );
+    border-radius: 6px;
+  }
+  article small,
+  article h2,
+  article p,
+  .cover {
+    position: relative;
+  }
+  article :is(small, h2, p, .cover)::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 4px;
+    background: linear-gradient(
+      100deg,
+      var(--ui-surface) 30%,
+      var(--ui-bg),
+      var(--ui-surface) 70%
+    );
+    background-size: 240%;
+    opacity: 0;
+    transition: opacity 0.24s;
+  }
+  article[aria-busy="true"] :is(small, h2, p, .cover)::after {
+    opacity: 1;
+    animation: shine 1.7s linear infinite;
+  }
+  @keyframes shine {
+    to {
+      background-position: -240%;
+    }
+  }
+  footer {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  footer [aria-pressed="true"] {
+    background: var(--ui-fg);
+    color: var(--ui-bg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

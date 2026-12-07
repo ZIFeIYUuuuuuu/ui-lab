@@ -1,0 +1,49 @@
+{
+  "id": "empty-loading/shimmer-skeleton-card",
+  "category": "empty-loading",
+  "secondaryCategories": [],
+  "name": "Shimmer Skeleton Card",
+  "zhName": "馆藏预览",
+  "summary": "骨架占位与摄影集预览等高切换。",
+  "tier": "production",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "独立实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "入场淡显 Fade in",
+      "退场淡隐 Fade out"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "骨架占位与摄影集预览等高切换。",
+      "检查键盘交互与卡片预览边界。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

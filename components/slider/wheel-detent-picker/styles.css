@@ -1,0 +1,45 @@
+@scope (.wheel-detent-picker) {
+  section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border: 1px solid var(--ui-border);
+    border-radius: 14px;
+    background: var(--ui-surface);
+  }
+  .wheel {
+    position: relative;
+    width: 42%;
+    height: 162px;
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+    cursor: ns-resize;
+    perspective: 300px;
+  }
+  .wheel:before {
+    content: "";
+    position: absolute;
+    inset: calc(50% - 18px) 0;
+    background: var(--ui-bg);
+    border-block: 1px solid var(--ui-border);
+  }
+  .wheel span {
+    position: absolute;
+    top: calc(50% - 18px);
+    height: 36px;
+    line-height: 36px;
+    width: 100%;
+    text-align: center;
+    font: 600 26px/36px var(--ui-font-mono);
+    pointer-events: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

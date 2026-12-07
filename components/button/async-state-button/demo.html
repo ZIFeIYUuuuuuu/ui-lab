@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>异步保存</title
+  ><link rel="icon" href="data:," /><link
+    rel="stylesheet"
+    href="../../tokens.css"
+  /><link rel="stylesheet" href="./styles.css" /><style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      background: var(--ui-surface);
+      color: var(--ui-fg);
+      font: 15px var(--ui-font-sans);
+    }
+    header {
+      position: absolute;
+      inset: 0 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 5%;
+      border-bottom: 1px solid var(--ui-border);
+    }
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+    button:not(.primary):not(.snack button) {
+      padding: 7px 14px;
+      border: 1px solid var(--ui-border);
+      border-radius: 99px;
+      background: var(--ui-bg);
+      color: inherit;
+    }
+    main {
+      width: min(390px, 92vw);
+      padding: 24px;
+      background: var(--ui-bg);
+      border: 1px solid var(--ui-border);
+      border-radius: var(--ui-radius-lg);
+      box-shadow: var(--ui-shadow-sm);
+    }
+    h2 {
+      margin: 0 0 12px;
+      letter-spacing: -0.04em;
+    }
+    p {
+      font-size: 14px;
+      color: var(--ui-fg-muted);
+      margin: 0 0 22px;
+    }
+    .modes {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 18px;
+    }
+    .modes button[aria-pressed="true"] {
+      background: var(--ui-accent) !important;
+      color: var(--ui-accent-fg) !important;
+    }
+    html[data-mini] header {
+      display: none;
+    }
+    html[data-mini] .snack {
+      bottom: 6px;
+    }
+  </style>
+  <script>
+    let q = new URLSearchParams(location.search);
+    if (q.get("embed") === "1" || q.get("preview") === "card")
+      document.documentElement.dataset.mini = "";
+  </script>
+  <header>
+    <b>UI Lab　/　异步保存</b
+    ><button id="theme" aria-pressed="false">深色模式</button>
+  </header>
+  <main></main>
+  <script>
+    theme.onclick = () => {
+      let dark = theme.getAttribute("aria-pressed") === "false";
+      theme.setAttribute("aria-pressed", dark);
+      document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
+    };
+  </script>
+  <script type="module" src="./demo.jsx"></script>
+</html>

@@ -1,0 +1,53 @@
+{
+  "id": "toggle/tactile-card-radio",
+  "category": "toggle",
+  "secondaryCategories": [
+    "card"
+  ],
+  "name": "Tactile Card Radio",
+  "zhName": "部署区域",
+  "summary": "通过互斥卡片选择部署地区。",
+  "tier": "production",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "独立实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "interaction/map-wxad-functional-motion-5"
+    ],
+    "motionTerms": [
+      "按压预反馈 Press feedback",
+      "提交态 Committed selection"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "通过互斥卡片选择部署地区。",
+      "检查键盘交互与卡片预览边界。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}
