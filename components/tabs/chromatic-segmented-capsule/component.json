@@ -1,0 +1,53 @@
+{
+  "id": "tabs/chromatic-segmented-capsule",
+  "category": "tabs",
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "name": "Chromatic Segmented Capsule",
+  "zhName": "色散分段胶囊",
+  "summary": "点击或用方向键切换折射滑块。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · 03-segmented-capsule",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/03-segmented-capsule",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-webgl2",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "手感校准 Motion tuning",
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "点击或用方向键切换折射滑块。",
+      "切换三种光学底纹。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

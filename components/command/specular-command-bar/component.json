@@ -1,0 +1,54 @@
+{
+  "id": "command/specular-command-bar",
+  "category": "command",
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "name": "Specular Command Bar",
+  "zhName": "镜面高光命令栏",
+  "summary": "输入关键词或点击快捷命令切换光学底纹。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · 02-specular-command",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/02-specular-command",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "手感校准 Motion tuning"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "输入关键词或点击快捷命令切换光学底纹。",
+      "切换三种光学底纹。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

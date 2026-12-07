@@ -1,0 +1,65 @@
+{
+  "id": "slider/dual-range-histogram",
+  "category": "slider",
+  "name": "Dual Range Histogram",
+  "zhName": "价格区间",
+  "summary": "拖动上下限筛选每晚价格。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "noUiSlider",
+    "upstreamUrl": "https://github.com/leongersen/noUiSlider",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "nouislider"
+    ],
+    "tokens": [
+      "--ui-accent",
+      "--ui-accent-fg",
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-fg-muted",
+      "--ui-font-mono",
+      "--ui-font-sans",
+      "--ui-radius-lg",
+      "--ui-shadow-md",
+      "--ui-shadow-sm",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "vendor/nouislider.min.js",
+      "vendor/nouislider.min.css",
+      "LICENSE.md"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/map-wxad-functional-motion-4"
+    ],
+    "motionTerms": [
+      "重合提示 Merged tooltip",
+      "跟手位移 Direct manipulation"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "拖动上下限筛选每晚价格。",
+      "检查键盘、深色主题和卡片预览。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

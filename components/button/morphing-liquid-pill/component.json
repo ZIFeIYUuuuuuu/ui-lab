@@ -1,0 +1,54 @@
+{
+  "id": "button/morphing-liquid-pill",
+  "category": "button",
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "name": "Morphing Liquid Pill",
+  "zhName": "液态确认按钮",
+  "summary": "点击确认，再次点击复原。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · Morphing Liquid Pill",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/11-liquid-pill",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-radius-lg",
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "按压预反馈 Press feedback",
+      "手感校准 Motion tuning"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "点击确认，再次点击复原。",
+      "切换三种底纹。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

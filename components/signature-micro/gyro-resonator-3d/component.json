@@ -1,0 +1,54 @@
+{
+  "id": "signature-micro/gyro-resonator-3d",
+  "category": "signature-micro",
+  "secondaryCategories": [
+    "gesture-physics"
+  ],
+  "name": "Gyro Resonator 3D",
+  "zhName": "陀螺共振器",
+  "summary": "移动或拖动指针，观察三层环体的倾角与回正。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · Gyro Resonator 3D",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/10-gyro-resonator",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": [
+      "--ui-radius-lg",
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "手感校准 Motion tuning",
+      "惯性衰减 Inertial decay"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "移动或拖动指针，观察三层环体的倾角与回正。",
+      "切换三种底纹。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": false
+  },
+  "status": "implemented"
+}

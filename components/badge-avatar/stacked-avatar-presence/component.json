@@ -1,0 +1,56 @@
+{
+  "id": "badge-avatar/stacked-avatar-presence",
+  "category": "badge-avatar",
+  "name": "Stacked Avatar Presence",
+  "zhName": "在线成员",
+  "summary": "查看成员身份与在线状态。",
+  "tier": "production",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "Original"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-accent",
+      "--ui-accent-fg",
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-font-sans",
+      "--ui-radius-lg",
+      "--ui-shadow-md",
+      "--ui-success",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": [
+      "错落编排 Staggered arrangement"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "查看成员身份与在线状态。",
+      "检查键盘、深色主题和卡片预览。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "liquid-glass/dual-droplet-lens",
+  "category": "liquid-glass",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ],
+  "name": "Dual Droplet Lens",
+  "zhName": "双水滴光学透镜",
+  "summary": "移动指针控制双滴的融合与分离。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · 07-dual-droplet",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/07-dual-droplet",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-webgl2",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "跟手位移 Direct manipulation",
+      "手感校准 Motion tuning"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "移动指针控制双滴的融合与分离。",
+      "切换三种光学底纹。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": false
+  },
+  "status": "implemented"
+}

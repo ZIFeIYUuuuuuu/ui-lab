@@ -1,0 +1,59 @@
+{
+  "id": "badge-avatar/editable-tag-input",
+  "category": "badge-avatar",
+  "name": "Editable Tag Input",
+  "zhName": "编辑标签",
+  "summary": "输入后按回车或逗号添加标签。",
+  "tier": "production",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "Original"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-accent",
+      "--ui-accent-fg",
+      "--ui-bg",
+      "--ui-border",
+      "--ui-border-strong",
+      "--ui-fg",
+      "--ui-fg-muted",
+      "--ui-font-sans",
+      "--ui-radius-lg",
+      "--ui-shadow-md",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "入场淡显 Fade in",
+      "任务反馈 Task feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "输入后按回车或逗号添加标签。",
+      "检查键盘、深色主题和卡片预览。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "input"
+  ]
+}

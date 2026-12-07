@@ -1,0 +1,52 @@
+{
+  "id": "input/ai-prompt-composer",
+  "category": "input",
+  "name": "Ai Prompt Composer",
+  "zhName": "AI 对话输入框",
+  "summary": "添加附件并通过快捷键提交消息。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "ChatGPT composer interaction",
+    "license": "Independent implementation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-surface",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/action-hierarchy"
+    ],
+    "motionTerms": [
+      "任务反馈 Task feedback",
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "添加附件并通过快捷键提交消息。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "toolbar"
+  ]
+}

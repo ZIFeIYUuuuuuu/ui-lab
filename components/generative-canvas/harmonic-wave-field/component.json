@@ -1,0 +1,54 @@
+{
+  "id": "generative-canvas/harmonic-wave-field",
+  "category": "generative-canvas",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ],
+  "name": "Harmonic Wave Field",
+  "zhName": "谐波点阵",
+  "summary": "划过点阵改变波面，点击激起涟漪。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · Harmonic Wave Field",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/12-harmonic-wave",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": [
+      "--ui-radius-lg",
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "帧率独立运动 Frame-rate independence",
+      "跟手位移 Direct manipulation"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "划过点阵改变波面，点击激起涟漪。",
+      "切换三种底纹。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": false
+  },
+  "status": "implemented"
+}

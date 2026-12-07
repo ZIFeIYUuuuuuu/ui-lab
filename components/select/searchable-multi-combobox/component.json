@@ -1,0 +1,48 @@
+{
+  "id": "select/searchable-multi-combobox",
+  "category": "select",
+  "name": "Searchable Multi Combobox",
+  "zhName": "可搜索多选框",
+  "summary": "搜索后使用方向键与回车选择标签，退格删除。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "WAI-ARIA APG combobox pattern",
+    "license": "Independent implementation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-surface",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/adaptive-popover"
+    ],
+    "motionTerms": [
+      "锚定浮层 Anchored popover"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "搜索后使用方向键与回车选择标签，退格删除。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}
