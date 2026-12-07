@@ -1,0 +1,91 @@
+.virtual-filter-table {
+  box-sizing: border-box;
+  width: min(100%, 520px);
+  margin: auto;
+  padding: 14px 18px;
+  border: 1px solid var(--ui-border-strong);
+  border-radius: var(--ui-radius-lg);
+  background: var(--ui-surface-elevated);
+  color: var(--ui-fg);
+  font: 14px var(--ui-font-sans);
+  box-shadow: 0 5px 20px #00000008;
+}
+.virtual-filter-table * {
+  box-sizing: border-box;
+}
+.virtual-filter-table h2 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0 0 10px;
+  font:
+    600 21px Georgia,
+    serif;
+}
+.virtual-filter-table small,
+.virtual-filter-table code {
+  color: var(--ui-fg-muted);
+  font: 11px var(--ui-font-mono);
+}
+.virtual-filter-table button,
+.virtual-filter-table select,
+.virtual-filter-table input {
+  font: inherit;
+  color: inherit;
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 6px;
+  padding: 4px 7px;
+}
+.virtual-filter-table button {
+  cursor: pointer;
+}
+.virtual-filter-table .line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  border-top: 1px solid var(--ui-border);
+  background: var(--ui-surface-elevated);
+}
+.virtual-filter-table .line strong {
+  flex: 1;
+}
+.virtual-filter-table :focus-visible {
+  outline: 2px solid var(--ui-fg);
+  outline-offset: -2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .virtual-filter-table * {
+    transition: none !important;
+  }
+}
+.virtual-filter-table .grid {
+  display: grid;
+  grid-template-columns: 22% 1fr 20%;
+  align-items: center;
+  height: 30px;
+}
+.virtual-filter-table .record {
+  position: absolute;
+  inset: 0 0 auto;
+  border-top: 1px solid var(--ui-border);
+}
+.virtual-filter-table .grid button {
+  padding: 0;
+  background: none;
+  border: 0;
+  font-size: 12px;
+}
+.virtual-filter-table .filters {
+  display: flex;
+  gap: 8px;
+}
+.virtual-filter-table input {
+  min-width: 0;
+  flex: 1;
+}
+.virtual-filter-table .record span:first-child {
+  font-family: var(--ui-font-mono);
+  color: var(--ui-fg-muted);
+}

@@ -1,0 +1,58 @@
+{
+  "id": "toolbar/floating-selection-toolbar",
+  "category": "toolbar",
+  "name": "Floating Selection Toolbar",
+  "zhName": "选区格式工具条",
+  "summary": "选择文稿中的文字以修改格式、添加批注或复制。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Floating UI",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "@floating-ui/react"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-fg-muted",
+      "--ui-shadow-md",
+      "--ui-shadow-sm"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/adaptive-popover"
+    ],
+    "motionTerms": [
+      "锚定浮层 Anchored popover",
+      "原点展开 Origin-aware expansion"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "选择文稿中的文字以修改格式、添加批注或复制。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "popover-menu"
+  ]
+}

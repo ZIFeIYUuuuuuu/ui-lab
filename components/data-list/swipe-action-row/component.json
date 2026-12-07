@@ -1,0 +1,53 @@
+{
+  "id": "data-list/swipe-action-row",
+  "category": "data-list",
+  "name": "Swipe Action Row",
+  "zhName": "编辑收件箱",
+  "summary": "左滑展开操作，长滑归档来稿。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "邮件列表滑动操作",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react"
+    ],
+    "tokens": [
+      "--ui-surface-elevated",
+      "--ui-fg",
+      "--ui-border-strong"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "跟手位移 Direct manipulation",
+      "弹簧回弹 Spring-back"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "左滑展开操作，长滑归档来稿。",
+      "恢复按钮重置列表。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "gesture-physics"
+  ]
+}

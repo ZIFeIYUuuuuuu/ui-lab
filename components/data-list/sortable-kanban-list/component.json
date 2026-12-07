@@ -1,0 +1,55 @@
+{
+  "id": "data-list/sortable-kanban-list",
+  "category": "data-list",
+  "name": "Sortable Kanban List",
+  "zhName": "任务优先级",
+  "summary": "拖动任务手柄或使用键盘调整优先级。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "dnd kit",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "@dnd-kit/core",
+      "@dnd-kit/sortable"
+    ],
+    "tokens": [
+      "--ui-surface-elevated",
+      "--ui-fg",
+      "--ui-border-strong"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "跟手位移 Direct manipulation",
+      "落点确认 Settle feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "拖动任务手柄或使用键盘调整优先级。",
+      "序号随排序更新。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "gesture-physics"
+  ]
+}

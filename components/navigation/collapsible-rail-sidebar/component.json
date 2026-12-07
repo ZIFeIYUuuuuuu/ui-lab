@@ -1,0 +1,53 @@
+{
+  "id": "navigation/collapsible-rail-sidebar",
+  "category": "navigation",
+  "name": "Collapsible Rail Sidebar",
+  "zhName": "可折叠工作区侧栏",
+  "summary": "按 [ 折叠侧栏，切换分组和当前页面。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Linear",
+    "license": "独立实现"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-fg-muted",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "quality-rule/book-active-nav"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition",
+      "面板展开 Panel expansion"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "按 [ 折叠侧栏，切换分组和当前页面。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

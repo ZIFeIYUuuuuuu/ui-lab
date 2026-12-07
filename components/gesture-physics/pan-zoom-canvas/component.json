@@ -1,0 +1,48 @@
+{
+  "id": "gesture-physics/pan-zoom-canvas",
+  "category": "gesture-physics",
+  "name": "Pan Zoom Canvas",
+  "zhName": "字形研究画布",
+  "summary": "平移与缩放检查字形版面。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Figma canvas interaction",
+    "license": "独立实现"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react"
+    ],
+    "tokens": [
+      "--ui-fg",
+      "--ui-bg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "跟手位移 Direct manipulation",
+      "手感校准 Motion tuning"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "平移与缩放检查字形版面。",
+      "检查紧凑预览、键盘操作与深色模式。"
+    ]
+  },
+  "status": "implemented"
+}

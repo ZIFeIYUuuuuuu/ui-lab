@@ -1,0 +1,35 @@
+{
+  "id": "scroll-reveal/staggered-viewport-reveal",
+  "category": "scroll-reveal",
+  "name": "Staggered Viewport Reveal",
+  "zhName": "几何版画选集",
+  "summary": "滚动浏览版画，再重播首组入场。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/motiondivision/motion"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": ["motion"],
+    "tokens": ["--ui-bg", "--ui-fg", "--ui-border"]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.js", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": ["principle/map-wxad-designing-depth-10"],
+    "motionTerms": ["错落编排 Staggered arrangement", "入场淡显 Fade in"]
+  },
+  "acceptance": {
+    "checks": ["滚动浏览版画，再重播首组入场。"],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

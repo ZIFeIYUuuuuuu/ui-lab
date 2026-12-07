@@ -1,0 +1,86 @@
+.swipe-action-row {
+  box-sizing: border-box;
+  width: min(100%, 520px);
+  margin: auto;
+  padding: 14px 18px;
+  border: 1px solid var(--ui-border-strong);
+  border-radius: var(--ui-radius-lg);
+  background: var(--ui-surface-elevated);
+  color: var(--ui-fg);
+  font: 14px var(--ui-font-sans);
+  box-shadow: 0 5px 20px #00000008;
+}
+.swipe-action-row * {
+  box-sizing: border-box;
+}
+.swipe-action-row h2 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0 0 10px;
+  font:
+    600 21px Georgia,
+    serif;
+}
+.swipe-action-row small,
+.swipe-action-row code {
+  color: var(--ui-fg-muted);
+  font: 11px var(--ui-font-mono);
+}
+.swipe-action-row button,
+.swipe-action-row select,
+.swipe-action-row input {
+  font: inherit;
+  color: inherit;
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 6px;
+  padding: 4px 7px;
+}
+.swipe-action-row button {
+  cursor: pointer;
+}
+.swipe-action-row .line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  border-top: 1px solid var(--ui-border);
+  background: var(--ui-surface-elevated);
+}
+.swipe-action-row .line strong {
+  flex: 1;
+}
+.swipe-action-row :focus-visible {
+  outline: 2px solid var(--ui-fg);
+  outline-offset: -2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .swipe-action-row * {
+    transition: none !important;
+  }
+}
+.swipe-action-row .message {
+  position: relative;
+  overflow: hidden;
+  background: var(--ui-surface);
+}
+.swipe-action-row .actions {
+  position: absolute;
+  inset: 0 0 0 auto;
+  display: flex;
+}
+.swipe-action-row .actions button {
+  width: 50px;
+  border-radius: 0;
+}
+.swipe-action-row .line {
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+  transition: transform 0.28s cubic-bezier(0.18, 0.88, 0.23, 1.08);
+  padding: 0 5px;
+}
+.swipe-action-row h2 button {
+  font: 12px var(--ui-font-sans);
+}

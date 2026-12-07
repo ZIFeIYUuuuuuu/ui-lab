@@ -1,0 +1,54 @@
+{
+  "id": "shared-transition/expandable-card-morph",
+  "category": "shared-transition",
+  "name": "Expandable Card Morph",
+  "zhName": "可展开的纸样索引",
+  "summary": "点击纸样展开工艺说明并收藏。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "motion"
+    ],
+    "tokens": [
+      "--ui-fg",
+      "--ui-bg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-making-fluid-interfaces-3"
+    ],
+    "motionTerms": [
+      "可中断过渡 Interruptible transition",
+      "面板展开 Panel expansion"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "点击纸样展开工艺说明并收藏。",
+      "检查紧凑预览、键盘操作与深色模式。"
+    ]
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "card"
+  ]
+}

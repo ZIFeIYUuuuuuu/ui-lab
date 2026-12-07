@@ -1,0 +1,64 @@
+.margin-page {
+  position: relative;
+  padding: 22px 8%;
+  border: 1px solid var(--ui-border);
+  border-radius: 16px;
+  background: var(--ui-bg);
+  box-shadow: var(--ui-shadow-sm);
+}
+.margin-page small {
+  font: 11px monospace;
+  letter-spacing: 0.12em;
+  color: var(--ui-fg-muted);
+}
+.margin-page h2 {
+  font: 32px serif;
+  margin: 12px 0;
+}
+.margin-page p {
+  font: 18px/1.5 serif;
+  margin: 10px 0;
+}
+.margin-page button {
+  cursor: pointer;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 6px;
+}
+.margin-page > button {
+  border-bottom: 1px solid var(--ui-border);
+}
+.margin-tools {
+  z-index: 2;
+  display: flex;
+  border-radius: 9px;
+  padding: 3px;
+  background: var(--ui-fg);
+  color: var(--ui-bg);
+  box-shadow: var(--ui-shadow-md);
+  animation: margin-show 0.16s ease-out;
+}
+.margin-tools button {
+  min-width: 30px;
+  font-size: 17px;
+}
+.margin-tools button:hover {
+  background: #8885;
+}
+.margin-page output {
+  display: block;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+@keyframes margin-show {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .margin-tools {
+    animation: none;
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "data-list/virtual-filter-table",
+  "category": "data-list",
+  "name": "Virtual Filter Table",
+  "zhName": "稿件目录",
+  "summary": "检索、筛选和排序千行虚拟化稿件目录。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "TanStack",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "@tanstack/react-table",
+      "@tanstack/react-virtual"
+    ],
+    "tokens": [
+      "--ui-surface-elevated",
+      "--ui-fg",
+      "--ui-border-strong"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "检索、筛选和排序千行虚拟化稿件目录。",
+      "滚动时仅挂载可见行及缓冲行。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "navigation/morphing-glass-navbar",
+  "category": "navigation",
+  "name": "Morphing Glass Navbar",
+  "zhName": "滚动玻璃导航",
+  "summary": "滚动文集时收起导航，停止滚动后恢复。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Floating glass navigation",
+    "license": "独立实现"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg-muted",
+      "--ui-shadow-sm",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-functional-motion-3"
+    ],
+    "motionTerms": [
+      "持久浮层 Persistent overlay"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "滚动文集时收起导航，停止滚动后恢复。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "scroll-reveal"
+  ]
+}

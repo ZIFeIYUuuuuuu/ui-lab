@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>编辑收件箱 · UI Lab</title
+  ><link rel="stylesheet" href="../../tokens.css" /><link
+    rel="stylesheet"
+    href="./styles.css"
+  /><style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--ui-surface);
+      color: var(--ui-fg);
+      font-family: var(--ui-font-sans);
+    }
+    header {
+      height: 58px;
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--ui-border);
+    }
+    main {
+      min-height: calc(100dvh - 58px);
+      display: grid;
+      align-items: center;
+      padding: 10px;
+    }
+    html.compact header {
+      display: none;
+    }
+    html.compact main {
+      min-height: 100dvh;
+    }
+    header button {
+      border-radius: 99px;
+      background: var(--ui-surface-elevated);
+      color: inherit;
+      padding: 6px 12px;
+      border: 1px solid var(--ui-border-strong);
+    }
+  </style>
+  <script>
+    const q = new URLSearchParams(location.search);
+    if (q.get("embed") === "1" || q.get("preview") === "card")
+      document.documentElement.className = "compact";
+  </script>
+  <header><b>UI Lab</b><button id="theme">深色模式</button></header>
+  <main id="root"></main>
+  <script type="module">
+    import React from "react";
+    import { createRoot } from "react-dom/client";
+    import Demo from "./index.jsx";
+    createRoot(document.querySelector("#root")).render(
+      React.createElement(Demo),
+    );
+    document.querySelector("#theme").onclick = (e) => {
+      const dark = document.documentElement.dataset.uiTheme !== "dark";
+      document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
+      e.target.textContent = dark ? "浅色模式" : "深色模式";
+    };
+  </script>
+</html>
