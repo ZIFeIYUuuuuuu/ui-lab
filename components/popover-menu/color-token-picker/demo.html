@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>色彩 Token 编辑器</title
+  ><link rel="stylesheet" href="../../tokens.css" /><style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100dvh;
+      margin: 0;
+      background: var(--ui-surface);
+      color: var(--ui-fg);
+      font: 15px var(--ui-font-sans);
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 5vw;
+      border-bottom: 1px solid var(--ui-border);
+    }
+    header button {
+      border-radius: 99px;
+      padding: 7px 14px;
+      background: var(--ui-bg);
+      color: inherit;
+      border: 1px solid var(--ui-border);
+    }
+    main {
+      flex: 1;
+      display: grid;
+      place-items: center;
+    }
+    .compact header {
+      display: none;
+    }
+    .compact main {
+      min-height: 100dvh;
+    }
+  </style>
+  <header>
+    <strong>UI Lab　/　色彩 Token 编辑器</strong
+    ><button id="theme">深色模式</button>
+  </header>
+  <main id="root"></main>
+  <script type="module">
+    import React from "react";
+    import { createRoot } from "react-dom/client";
+    import Component from "./index.jsx";
+    const params = new URLSearchParams(location.search),
+      preview = params.get("preview") === "card";
+    document.documentElement.classList.toggle(
+      "compact",
+      preview || params.get("embed") === "1",
+    );
+    theme.onclick = () => {
+      const dark = document.documentElement.dataset.uiTheme !== "dark";
+      document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
+      theme.textContent = dark ? "浅色模式" : "深色模式";
+    };
+    createRoot(root).render(React.createElement(Component, { preview }));
+  </script>
+</html>

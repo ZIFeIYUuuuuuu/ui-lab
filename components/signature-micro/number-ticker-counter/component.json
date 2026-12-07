@@ -1,0 +1,48 @@
+{
+  "id": "signature-micro/number-ticker-counter",
+  "category": "signature-micro",
+  "secondaryCategories": [],
+  "name": "Number Ticker Counter",
+  "zhName": "逐位弹簧计数器",
+  "summary": "选择预设格式，增加或减少数值并观察逐位滚动。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Mechanical odometer",
+    "license": "Original implementation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "计数反馈 Counter feedback",
+      "落点确认 Settle feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "选择预设格式，增加或减少数值并观察逐位滚动。",
+      "在卡片模式操作并检查边界。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

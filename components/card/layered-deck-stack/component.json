@@ -1,0 +1,57 @@
+{
+  "id": "card/layered-deck-stack",
+  "category": "card",
+  "name": "Layered Deck Stack",
+  "zhName": "纸样收藏册",
+  "summary": "左右拖动翻阅层叠纸样。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Book Layered",
+    "license": "Project source"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "motion"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-fg-muted",
+      "--ui-font-mono"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/book-layered"
+    ],
+    "motionTerms": [
+      "跟手位移 Direct manipulation",
+      "弹簧回弹 Spring-back"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "左右拖动翻阅层叠纸样。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "gesture-physics"
+  ]
+}

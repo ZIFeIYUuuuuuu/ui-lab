@@ -1,0 +1,53 @@
+{
+  "id": "shared-transition/step-wizard-flow",
+  "category": "shared-transition",
+  "name": "Step Wizard Flow",
+  "zhName": "新建项目",
+  "summary": "设置项目名称与共享范围，确认后生成项目配置。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "motion"
+    ],
+    "tokens": [
+      "--ui-fg",
+      "--ui-bg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/functional-motion"
+    ],
+    "motionTerms": [
+      "内容切换 Content replacement",
+      "面板展开 Panel expansion"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "设置项目名称与共享范围，确认后生成项目配置。"
+    ]
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "card"
+  ]
+}

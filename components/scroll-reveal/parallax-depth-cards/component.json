@@ -1,0 +1,49 @@
+{
+  "id": "scroll-reveal/parallax-depth-cards",
+  "category": "scroll-reveal",
+  "name": "Parallax Depth Cards",
+  "zhName": "形态图录",
+  "summary": "滚动浏览三张几何形态研究。",
+  "tier": "production",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-bg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/book-layered"
+    ],
+    "motionTerms": [
+      "帧率独立运动 Frame-rate independence"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "滚动浏览三张几何形态研究。"
+    ]
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "card"
+  ]
+}

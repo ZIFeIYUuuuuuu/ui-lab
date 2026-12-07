@@ -1,0 +1,46 @@
+{
+  "id": "tooltip/rich-hover-preview-card",
+  "category": "tooltip",
+  "name": "Rich Hover Preview Card",
+  "zhName": "成员预览卡",
+  "summary": "悬停成员后进入卡片并切换关注状态。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "@radix-ui/react-hover-card",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "@radix-ui/react-hover-card"],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-ease-out",
+      "--ui-fg",
+      "--ui-font-sans",
+      "--ui-shadow-md",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": ["pattern/map-wxad-springen-16"],
+    "motionTerms": [
+      "提示宽限 Tooltip grace period",
+      "锚定浮层 Anchored popover"
+    ]
+  },
+  "acceptance": {
+    "checks": ["悬停成员后进入卡片并切换关注状态。"],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": ["popover-menu"]
+}

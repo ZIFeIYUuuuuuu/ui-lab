@@ -1,0 +1,18 @@
+#root {background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:16px;overflow:hidden;box-shadow:0 14px 42px #1818180c}
+.bar, .actions {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.bar {padding:13px 20px;border-bottom:1px solid var(--ui-border)}
+small,time {font:11px var(--ui-font-mono);color:var(--ui-fg-muted);letter-spacing:.06em}
+button,input,select {font:inherit;color:inherit;background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:8px;padding:7px 12px}
+button {cursor:pointer}
+button:disabled {opacity:.45;cursor:default}
+h2 {font-size:24px;margin:0 0 10px}
+.gallery {height:min(44svh,320px);overflow:auto;overscroll-behavior:contain;padding:10px}
+.compact .gallery {height:min(72svh,320px)}
+article {position:relative;isolation:isolate;overflow:hidden;border-radius:9px;background:#202022;color:white;padding:24px;height:155px;display:flex;align-items:end;margin-bottom:8px}
+article i {position:absolute;z-index:-1;right:-5%;top:-45%;width:65%;aspect-ratio:1;background:repeating-radial-gradient(circle,#bababa 0 1px,transparent 2px 9px);transform:translateY(var(--back));border-radius:50%}
+article:nth-child(2) i {background:repeating-linear-gradient(45deg,#999 0 4px,transparent 5px 11px)}
+article:nth-child(3) i {border-radius:16%;transform:translateY(var(--back)) scaleX(1.5)}
+article div {transform:translateY(var(--front))}
+article small {color:#ddd}
+article h2 {margin:5px 0}
+@media(prefers-reduced-motion:reduce){article i,article div,article:nth-child(3) i{transform:none}}

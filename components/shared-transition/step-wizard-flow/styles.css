@@ -1,0 +1,8 @@
+#root {background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:16px;overflow:hidden;box-shadow:0 14px 42px #1818180c}
+.bar, .actions {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.bar {padding:13px 20px;border-bottom:1px solid var(--ui-border)}
+small,time {font:11px var(--ui-font-mono);color:var(--ui-fg-muted);letter-spacing:.06em}
+button,input,select {font:inherit;color:inherit;background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:8px;padding:7px 12px}
+button {cursor:pointer}
+button:disabled {opacity:.45;cursor:default}
+h2 {font-size:24px;margin:0 0 10px}

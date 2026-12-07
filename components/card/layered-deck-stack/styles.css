@@ -1,0 +1,88 @@
+.w5 button {
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 99px;
+  padding: 5px 12px;
+}
+.w5 button[aria-pressed="true"] {
+  color: var(--ui-bg);
+  background: var(--ui-fg);
+}
+.w5 nav {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  font-size: 12px;
+}
+.w5 {
+  font-family: var(--ui-font-sans);
+  position: relative;
+}
+.w5 * {
+  box-sizing: border-box;
+}
+.deck {
+  overflow: hidden;
+  padding: 30px 10px 5px;
+}
+.stack {
+  width: min(78%, 340px);
+  height: clamp(138px, 35vh, 205px);
+  position: relative;
+  margin: auto;
+}
+.leaf {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #92918c;
+  background: #dcd9ce;
+  color: #272721;
+  box-shadow: 0 4px 10px #0002;
+  padding: 17px;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+}
+.leaf:after {
+  content: "";
+  position: absolute;
+  right: -15%;
+  bottom: -35%;
+  width: 65%;
+  height: 140%;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    ellipse,
+    #30332c 0 1px,
+    transparent 2px 5px
+  );
+  transform: rotate(35deg);
+}
+.leaf1 {
+  background: #bbbbb3;
+}
+.leaf2 {
+  background: #e8e4d8;
+}
+.leaf3 {
+  background: #a4a99d;
+}
+.leaf small {
+  font: 11px var(--ui-font-mono);
+}
+.leaf strong {
+  position: absolute;
+  bottom: 12px;
+  left: 16px;
+  font: italic 38px Georgia;
+}
+.deck nav {
+  justify-content: space-between;
+  width: min(78%, 340px);
+  margin: 12px auto 0;
+}

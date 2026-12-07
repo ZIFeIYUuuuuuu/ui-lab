@@ -1,0 +1,50 @@
+{
+  "id": "liquid-glass/refractive-card-overlay",
+  "category": "liquid-glass",
+  "secondaryCategories": [
+    "card"
+  ],
+  "name": "Refractive Card Overlay",
+  "zhName": "折射信息浮卡",
+  "summary": "拖动镜片，或用方向键移动，观察下方字形折射。",
+  "tier": "craft-study",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "Original implementation"
+  },
+  "runtime": {
+    "framework": "vanilla-webgl2",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "跟手位移 Direct manipulation",
+      "手感校准 Motion tuning"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "拖动镜片，或用方向键移动，观察下方字形折射。",
+      "在卡片模式操作并检查边界。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}
