@@ -21,9 +21,10 @@ function preview(item) {
   iframe.onload = () => iframe.contentWindow.addEventListener("keydown", event => {
     if (event.key === "Escape" && !event.defaultPrevented && !iframe.contentDocument.querySelector('[role="dialog"],dialog[open]')) dialog.close();
   });
-  iframe.src = url;
+  iframe.src = url + "?embed=1";
   $("#stage").replaceChildren(iframe);
   $("#refs").replaceChildren();
+  $("#refs").append(element("p",item.summary),element("p",[item.name,item.source.upstreamName,item.source.license].join(" · ")));
   for (const [label, entries] of [["知识规则",item.knowledgeRefs.rules],["动效词条",item.knowledgeRefs.motionTerms],["源码文件",item.files.files]]) {
     $("#refs").append(element("p", label + " · " + (entries.join("、") || "暂无")));
   }
@@ -43,6 +44,16 @@ async function init() {
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
   let active = "";
+  const observer = new IntersectionObserver(entries => {
+    for (const {target,isIntersecting} of entries) {
+      if (!isIntersecting) continue;
+      const frame = document.createElement("iframe");
+      frame.title = target.dataset.title;
+      frame.src = target.dataset.url;
+      target.append(frame);
+      observer.unobserve(target);
+    }
+  }, {rootMargin:"240px"});
   function render() {
     const query = $("#query").value.trim().toLowerCase();
     const source = $("#source").value;
@@ -53,11 +64,18 @@ async function init() {
         (!source || source === item.source.type || source === item.tier) && words.join(" ").toLowerCase().includes(query);
     });
     $("#count").textContent = groups.length+" 个板块 · "+categories.length+" 个品类　/　"+matches.length+" 个组件";
+    observer.disconnect();
     $("#grid").replaceChildren(...matches.map(item => {
-      const card = element("button","","card");
-      const cats = shelves(item).map(id => names.get(id).zhLabel);
-      card.append(element("small",item.name),element("strong",item.zhName),element("span",item.summary,"summary"),element("small",cats.join(" / ")),element("span",item.tier+" · "+sources[item.source.type]+" · "+item.source.license,"meta"),element("small",item.source.upstreamName),element("small","规则 "+item.knowledgeRefs.rules.length+" · 动效 "+item.knowledgeRefs.motionTerms.length));
-      card.onclick = () => preview(item);
+      const card = element("article","","card");
+      const stage = element("div","","mini-stage");
+      stage.dataset.url = "./"+item.id+"/"+item.files.demo+"?preview=card";
+      stage.dataset.title = item.zhName;
+      observer.observe(stage);
+      const footer = element("footer");
+      const expand = element("button","放大体验");
+      expand.onclick = () => preview(item);
+      footer.append(element("strong",item.zhName),element("small",names.get(item.category).zhLabel),expand);
+      card.append(stage,footer);
       return card;
     }));
     if (!matches.length) $("#grid").append(element("p","当前条件下没有组件。"));
@@ -70,14 +88,25 @@ async function init() {
     button.onclick = () => { active = id; render(); };
     $("nav").append(button);
   }
+  let all = false;
+  function renderNav() {
+    $("nav").replaceChildren();
+    const toggle = element("button",all ? "仅看已有 ("+items.length+")" : "全部 "+categories.length+" 品类");
+    toggle.setAttribute("aria-expanded", String(all));
+    toggle.onclick = () => { all = !all; active = ""; renderNav(); render(); };
+    $("nav").append(toggle);
   navButton("","全部组件","",items.length);
   for (const group of groups) {
+    if (!all && !items.some(item => shelves(item).some(id => names.get(id).group === group.id))) continue;
     navButton(group.id,group.zhLabel,"group");
     for (const cat of categories.filter(c => c.group === group.id)) {
       const count = items.filter(item => shelves(item).includes(cat.id)).length;
+      if (!all && !count) continue;
       navButton(cat.id,cat.zhLabel,count ? "stocked" : "empty",count);
     }
   }
+  }
+  renderNav();
   $("#query").oninput = $("#source").onchange = render;
   render();
 }

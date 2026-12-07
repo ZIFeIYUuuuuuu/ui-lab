@@ -45,7 +45,6 @@
       dpr = 1,
       frame = 0,
       lastFrame = 0,
-      cool = false,
       readValue = null;
     const height = 94;
     function publish() {
@@ -65,17 +64,16 @@
         mid = 43;
       const first = Math.max(0, Math.floor(position - cx / spacing) - 1);
       const end = Math.min(steps, Math.ceil(position + cx / spacing) + 1);
-      ink.font = "10px monospace";
-      ink.textAlign = "center";
+      const labels = [];
       for (let i = first; i <= end; i++) {
         const dx = (i - position) * spacing;
         const gauss = Math.exp((-dx * dx) / (2 * 46 * 46));
         const x = cx + dx + Math.sign(dx) * gauss * (1 - gauss) * 7.5;
         const major = i % 10 === 0,
           half = (major ? 14 : i % 5 === 0 ? 10 : 6) + gauss * 4;
-        ink.fillStyle = major ? "#c1d4d3" : "#819398";
+        ink.fillStyle = major ? "#fff" : "#999";
         ink.fillRect(x - 0.7, mid - half, 1.4, half * 2);
-        if (major) ink.fillText(String(min + i / 10), x, mid + 29);
+        if (major) labels.push({ value: String(min + i / 10), x });
       }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, width, height);
@@ -85,7 +83,7 @@
       ctx.beginPath();
       ctx.roundRect(cx - 32, 9, 64, 77, 16);
       ctx.clip();
-      ctx.fillStyle = "#192629";
+      ctx.fillStyle = "#18191b";
       ctx.fillRect(cx - 32, 9, 64, 77);
       ctx.translate(cx, mid);
       ctx.scale(1.58, 1.15);
@@ -93,19 +91,28 @@
       ctx.drawImage(ticks, 0, 0, width, height);
       ctx.restore();
       const glaze = ctx.createLinearGradient(cx - 32, 9, cx + 32, 86);
-      glaze.addColorStop(0, "rgba(224,251,255,.53)");
-      glaze.addColorStop(0.22, "rgba(158,223,234,.12)");
-      glaze.addColorStop(0.67, "rgba(112,179,203,.05)");
-      glaze.addColorStop(1, "rgba(180,225,253,.36)");
+      glaze.addColorStop(0, "rgba(245,245,245,.53)");
+      glaze.addColorStop(0.22, "rgba(245,245,245,.12)");
+      glaze.addColorStop(0.67, "rgba(245,245,245,.05)");
+      glaze.addColorStop(1, "rgba(245,245,245,.36)");
       ctx.beginPath();
       ctx.roundRect(cx - 32, 9, 64, 77, 16);
       ctx.fillStyle = glaze;
       ctx.fill();
-      ctx.strokeStyle = "rgba(221,247,250,.72)";
+      ctx.strokeStyle = "rgba(245,245,245,.72)";
       ctx.lineWidth = 1;
       ctx.stroke();
-      ctx.fillStyle = cool ? "#aff3ff" : "#ffac72";
+      ctx.fillStyle = "#ff5c28";
       ctx.fillRect(cx - 1, 4, 2, 58);
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#fff";
+      for (const label of labels) {
+        const proximity = Math.max(0, 1 - Math.abs(label.x - cx) / 40);
+        ctx.font = (10 + 3 * proximity) + "px monospace";
+        const inset = ctx.measureText(label.value).width / 2 + 2;
+        if (label.x >= inset && label.x <= width - inset)
+          ctx.fillText(label.value, label.x, mid + 29);
+      }
     }
     function resize() {
       width = canvas.clientWidth;
@@ -242,8 +249,7 @@
         return Number(readValue);
       },
       setTheme(v) {
-        cool = !!v;
-        stage.dataset.cool = String(cool);
+        stage.dataset.theme = v === true ? "light" : v;
         draw();
       },
       destroy() {

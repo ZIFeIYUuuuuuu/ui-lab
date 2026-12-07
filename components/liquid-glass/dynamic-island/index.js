@@ -107,32 +107,18 @@
   function drawPrint(canvas, width, height, alternate) {
     const ctx = canvas.getContext("2d");
     ctx.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
-    const ink = alternate
-      ? ["#1c2735", "#29485f", "#5a8b9f", "#afc8bd", "#ead9b6"]
-      : ["#251f3c", "#67314c", "#b04c58", "#ed8966", "#f7c890"];
-    ctx.fillStyle = ink[0];
-    ctx.fillRect(0, 0, width, height);
-    const bands = 145;
-    for (let i = 0; i < bands; i++) {
-      const t = i / (bands - 1);
-      ctx.beginPath();
-      for (let x = -2; x <= width + 8; x += 6) {
-        const u = x / width;
-        const wave =
-          0.2 * Math.sin(5.8 * u + 2.7 * t) +
-          0.12 * Math.cos(7.8 * u - 3.6 * t);
-        const y = height * (-0.64 + 2.3 * t + wave);
-        if (x === -2) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
-      }
-      ctx.lineTo(width + 8, height * 2);
-      ctx.lineTo(-2, height * 2);
-      ctx.closePath();
-      ctx.fillStyle = ink[Math.floor(i / 9) % ink.length];
-      ctx.fill();
-      ctx.strokeStyle = "rgba(252,234,216,.21)";
-      ctx.lineWidth = 0.7;
-      ctx.stroke();
+    const light = alternate === "light";
+    const glow = ctx.createRadialGradient(width*.32,height*.23,0,width*.32,height*.23,Math.max(width,height)*.75);
+    glow.addColorStop(0, light ? "#ffffff" : alternate === "plain" ? "#242529" : "#393b41");
+    glow.addColorStop(1, light ? "#f2f3f5" : "#0d0e11");
+    ctx.fillStyle = glow;
+    ctx.fillRect(0,0,width,height);
+    if (alternate === "plain") return;
+    ctx.fillStyle = light ? "#32343812" : "#d4d6da29";
+    for (let x=0;x<width;x+=16) ctx.fillRect(x,0,light ? .65 : 0,height);
+    for (let y=0;y<height;y+=16) {
+      if (light) ctx.fillRect(0,y,width,.65);
+      else for (let x=0;x<width;x+=16) ctx.fillRect(x,y,1.2,1.2);
     }
   }
   function advance(s, target, dt, reduced) {
@@ -146,7 +132,7 @@
     return true;
   }
 
-  function mountDynamicIsland(host) {
+  function mountDynamicIsland(host, { onStateChange } = {}) {
     const stage = document.createElement("div");
     stage.className = "dynamic-island-stage";
     const canvas = document.createElement("canvas");
@@ -160,7 +146,7 @@
     let glass = createGlass(canvas);
     let width = 1,
       height = 1,
-      alternate = true,
+      alternate = "dark",
       frame = 0,
       last = 0;
     function schedule() {
@@ -200,7 +186,7 @@
       if (render(dt)) schedule();
     }
     function setTheme(cool) {
-      alternate = !!cool;
+      alternate = cool === true ? "light" : cool;
       paints();
     }
     function destroy() {
@@ -235,15 +221,22 @@
         gap: 38,
       },
     };
-    const info = document.createElement("div");
+    const info = document.createElement("button");
     info.className = "island-info";
-    info.setAttribute("role", "status");
+    info.type = "button";
+    info.title = "点击切换通知状态";
+    on(info,"click",cycle);
+    function cycle() {
+      const keys = Object.keys(states);
+      setState(keys[(keys.indexOf(state)+1)%keys.length]);
+    }
     const title = document.createElement("strong"),
       detail = document.createElement("small");
     info.append(title, detail);
     const orb = document.createElement("span");
     orb.className = "island-orb";
     orb.ariaHidden = "true";
+    on(orb,"click",cycle);
     stage.append(info, orb);
     let state = "idle";
     const half = { x: 58, v: 0 },
@@ -252,6 +245,7 @@
       if (!Object.hasOwn(states, key)) throw RangeError("Unknown island state");
       const next = states[key];
       state = key;
+      onStateChange?.(key);
       title.textContent = next.title;
       detail.textContent = next.detail;
       orb.textContent = next.icon;

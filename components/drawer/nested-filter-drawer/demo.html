@@ -24,6 +24,20 @@
     .demo-field input,.demo-field textarea { font:inherit; width:100%; padding:10px; border-radius:var(--ui-radius-md); background:var(--ui-bg); color:var(--ui-fg); border:1px solid var(--ui-border-strong); }
     :focus-visible { outline:2px solid var(--ui-fg); outline-offset:2px; }
   </style>
+<script>
+    const params = new URLSearchParams(location.search);
+    if (params.get("preview") === "card") document.documentElement.dataset.view = "card";
+    else if (params.get("embed") === "1") document.documentElement.dataset.view = "embed";
+  </script>
+  <style>
+    html[data-view] body {box-sizing:border-box;min-height:100dvh;display:grid;align-content:center;padding:12px}
+    html[data-view] body > header, html[data-view] main > h1, html[data-view] .demo-meta {display:none}
+    html[data-view] main {width:min(100%,38rem);margin:0 auto;min-width:0}
+    html[data-view=card] main {max-width:27rem}
+    html[data-view=card] :is(#root:not(main),.demo-card) {padding:14px}
+    html[data-view=embed] .demo-card {max-height:calc(100dvh - 32px);overflow:auto}
+    @scope (html[data-view=card]) {.demo-row:nth-child(n+5){display:none}}
+  </style>
 </head>
 <body>
   <header class="demo-bar"><b>UI Lab</b><button class="demo-btn" id="theme" aria-pressed="false">深色模式</button></header>

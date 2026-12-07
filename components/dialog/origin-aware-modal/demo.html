@@ -69,7 +69,20 @@
       #root {padding:clamp(16px,4vw,32px);background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:18px;box-shadow:var(--ui-shadow-sm)}
       kbd {cursor:default;padding:3px 8px;border-radius:6px;box-shadow:0 2px 0 var(--ui-border);font:13px var(--ui-font-mono)}
     </style>
-  </head>
+  <script>
+    const params = new URLSearchParams(location.search);
+    if (params.get("preview") === "card") document.documentElement.dataset.view = "card";
+    else if (params.get("embed") === "1") document.documentElement.dataset.view = "embed";
+  </script>
+  <style>
+    html[data-view] body {box-sizing:border-box;min-height:100dvh;display:grid;align-content:center;padding:12px}
+    html[data-view] body > header, html[data-view] main > h1, html[data-view] .demo-meta {display:none}
+    html[data-view] main {width:min(100%,38rem);margin:0 auto;min-width:0}
+    html[data-view=card] main {max-width:27rem}
+    html[data-view=card] :is(#root:not(main),.demo-card) {padding:14px}
+    @scope (html[data-view=card]) {.board{min-height:9rem}}
+  </style>
+</head>
   <body>
     <header>
       <strong>UI Lab　/　组件演示</strong><button id="theme">深色模式</button>

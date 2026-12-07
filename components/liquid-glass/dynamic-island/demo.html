@@ -82,26 +82,44 @@
         font-size: 14px;
       }
     </style>
-  </head>
+  <script>
+      const query = new URLSearchParams(location.search);
+      document.documentElement.dataset.mode = query.get("preview") === "card" ? "card" : query.get("embed") === "1" ? "embed" : "page";
+    </script>
+    <style>
+      body {background:#f2f3f5;color:#202126}
+      main {padding-block:clamp(12px,3vh,36px)}
+      #study {position:relative}
+      html:is([data-mode=embed],[data-mode=card]) main {position:relative;width:100%;max-width:none;height:100dvh;padding:0;overflow:hidden;--study-height:100dvh}
+      html:is([data-mode=embed],[data-mode=card]) :is(header,footer) {display:none}
+      html:is([data-mode=embed],[data-mode=card]) #study {margin:0}
+      html:is([data-mode=embed],[data-mode=card]) #study > div {border-radius:0}
+      [data-mode=embed] .controls {position:absolute;bottom:12px;right:12px;background:#202126;color:white;border-radius:24px;padding:5px 10px}
+      [data-mode=embed] .controls select {color:#202126}
+      [data-mode=embed] .controls :is(output,span), [data-mode=card] .controls {display:none}
+      #study .switches {z-index:2;position:absolute;bottom:14px;left:50%;transform:translateX(-50%);width:max-content;max-width:96%;justify-content:center;gap:3px;background:#202126ed;padding:4px;border-radius:20px}
+      #study .switches button {cursor:pointer;border:0;border-radius:16px;background:transparent;color:#d4d5d8;padding:6px 10px}
+      #study .switches button[aria-pressed=true] {color:#151619;background:#f2f3f5}
+      [data-mode=card] #study .switches {display:none}
+      @media(max-width:650px){[data-mode=embed] .controls {bottom:auto;top:8px}}
+    </style></head>
   <body>
     <main>
       <header>
         <h1>液态状态岛</h1>
         <p lang="en">Dynamic Island</p>
       </header>
-      <div id="study"></div>
-      <div class="controls">
-        <div class="switches" role="group" aria-label="通知状态">
+      <div id="study">        <div class="switches" role="group" aria-label="通知状态">
           <button data-state="idle" aria-pressed="true">收起</button
           ><button data-state="music" aria-pressed="false">音乐播放</button
           ><button data-state="timer" aria-pressed="false">计时器</button
           ><button data-state="call" aria-pressed="false">来电通知</button>
-        </div>
+        </div></div>
+      <div class="controls">
+
         <label
           >底纹<select id="palette">
-            <option value="warm">暖砂</option>
-            <option value="cool" selected>冰蓝</option>
-          </select></label
+            <option value="dark">深色微光</option><option value="light">浅灰网格</option><option value="plain">极简纯色</option></select></label
         >
       </div>
       <footer>切换通知状态，观察水滴颈部的连接、收窄与分离。</footer>
@@ -109,17 +127,16 @@
     <script src="index.js"></script>
     <script>
       const host = document.querySelector("#study");
-      const study = mountDynamicIsland(host);
+      const study = mountDynamicIsland(host, { onStateChange(state) {
+        document.querySelectorAll("[data-state]").forEach(button =>
+          button.setAttribute("aria-pressed", String(button.dataset.state === state)));
+      }});
       document.querySelector("#palette").onchange = (e) =>
-        study.setTheme(e.target.value === "cool");
+        study.setTheme(e.target.value);
       for (const button of document.querySelectorAll("[data-state]")) {
         button.onclick = () => {
           study.setState(button.dataset.state);
-          document
-            .querySelectorAll("[data-state]")
-            .forEach((el) =>
-              el.setAttribute("aria-pressed", String(el === button)),
-            );
+
         };
       }
     </script>
