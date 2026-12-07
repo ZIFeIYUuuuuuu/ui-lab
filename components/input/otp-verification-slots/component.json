@@ -1,0 +1,48 @@
+{
+  "id": "input/otp-verification-slots",
+  "category": "input",
+  "name": "Otp Verification Slots",
+  "zhName": "六位验证码",
+  "summary": "输入或粘贴六位数字并查看验证结果。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Stripe / Linear 登录交互",
+    "license": "Independent implementation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-surface",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "demo.html",
+      "demo.jsx",
+      "index.jsx",
+      "styles.css"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "任务反馈 Task feedback",
+      "状态动效语义 Motion semantics"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "输入或粘贴六位数字并查看验证结果。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cursor-pointer/spotlight-text-reveal",
+  "category": "cursor-pointer",
+  "name": "Spotlight Text Reveal",
+  "zhName": "光束排版探查",
+  "summary": "光束排版探查",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "共享悬停面 Shared hover surface",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "共享悬停面 Shared hover surface",
+      "手感校准 Motion tuning"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "光束排版探查的指针与键盘交互可用。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

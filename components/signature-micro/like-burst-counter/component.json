@@ -1,0 +1,50 @@
+{
+  "id": "signature-micro/like-burst-counter",
+  "category": "signature-micro",
+  "name": "Like Burst Counter",
+  "zhName": "点赞滚轮计数",
+  "summary": "点赞滚轮计数",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "粒子反馈 Particle feedback",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "粒子反馈 Particle feedback",
+      "计数反馈 Counter feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "点赞滚轮计数的指针与键盘交互可用。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "button"
+  ]
+}

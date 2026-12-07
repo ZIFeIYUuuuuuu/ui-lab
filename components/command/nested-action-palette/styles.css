@@ -1,0 +1,81 @@
+@import "../../tokens.css";
+.nested-action-palette {
+  background: var(--ui-bg);
+  color: var(--ui-fg);
+  border: 1px solid var(--ui-border);
+  border-radius: 16px;
+  box-shadow: 0 6px 22px #1618210c;
+  font: 14px/1.5 system-ui;
+}
+.nested-action-palette header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--ui-border);
+  font-weight: 600;
+}
+.nested-action-palette output {
+  margin-left: auto;
+  font: 12px monospace;
+  color: var(--ui-fg-muted);
+}
+.nested-action-palette article {
+  padding: 14px 18px;
+}
+.nested-action-palette small {
+  color: var(--ui-fg-muted);
+}
+.nested-action-palette h2 {
+  font:
+    600 25px/1.2 Georgia,
+    serif;
+  margin: 7px 0;
+}
+.nested-action-palette p {
+  line-height: 1.8;
+  margin: 8px 0;
+}
+.nested-action-palette button {
+  border: 0;
+  color: inherit;
+  background: var(--ui-surface);
+  border-radius: 8px;
+  padding: 4px 9px;
+  cursor: pointer;
+}
+.nested-action-palette input {
+  width: 100%;
+  padding: 12px 18px;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-bottom: 1px solid var(--ui-border);
+  font: inherit;
+}
+.nested-action-palette [cmdk-list] {
+  padding: 5px;
+  animation: appear 0.14s ease-out;
+}
+.nested-action-palette [cmdk-item] {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.nested-action-palette [cmdk-item][data-selected="true"] {
+  background: var(--ui-fg);
+  color: var(--ui-bg);
+}
+@keyframes appear {
+  from {
+    opacity: 0.4;
+    transform: translateX(3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nested-action-palette [cmdk-list] {
+    animation: none;
+  }
+}

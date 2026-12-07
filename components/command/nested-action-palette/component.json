@@ -1,0 +1,44 @@
+{
+  "id": "command/nested-action-palette",
+  "category": "command",
+  "name": "Nested Action Palette",
+  "zhName": "多级命令面板",
+  "summary": "回车进入命令分组，空输入时按退格返回。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "cmdk",
+    "upstreamUrl": "https://github.com/pacocoursey/cmdk",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "cmdk"],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border",
+      "--ui-surface",
+      "--ui-fg-muted"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": ["principle/frequent-actions"],
+    "motionTerms": [
+      "即时切换 Instant transition",
+      "内容切换 Content replacement"
+    ]
+  },
+  "acceptance": {
+    "checks": ["回车进入命令分组，空输入时按退格返回。"],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

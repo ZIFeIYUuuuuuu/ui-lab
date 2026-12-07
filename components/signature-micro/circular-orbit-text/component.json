@@ -1,0 +1,48 @@
+{
+  "id": "signature-micro/circular-orbit-text",
+  "category": "signature-micro",
+  "name": "Circular Orbit Text",
+  "zhName": "环形排字",
+  "summary": "编辑环绕文字，悬停徽章可减速。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "UI Lab · 弧形排字研究",
+    "license": "Project license"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-conic-gradient-6"
+    ],
+    "motionTerms": [
+      "弧形排字 Text on path",
+      "轨道变速 Orbital speed"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "编辑环绕文字，悬停徽章可减速。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

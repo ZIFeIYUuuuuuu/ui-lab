@@ -1,0 +1,50 @@
+{
+  "id": "cursor-pointer/magnetic-pull-button",
+  "category": "cursor-pointer",
+  "name": "Magnetic Pull Button",
+  "zhName": "磁吸排版按钮组",
+  "summary": "磁吸排版按钮组",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "弹簧回弹 Spring-back",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "弹簧回弹 Spring-back",
+      "跟手位移 Direct manipulation"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "磁吸排版按钮组的指针与键盘交互可用。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "button"
+  ]
+}

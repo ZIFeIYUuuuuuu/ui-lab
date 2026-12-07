@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>多级命令面板</title>
+  <script>
+    const q = new URLSearchParams(location.search);
+    if (q.get("embed") === "1" || q.get("preview") === "card")
+      document.documentElement.className = "embedded";
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--ui-surface);
+      color: var(--ui-fg);
+      font: 14px system-ui;
+    }
+    body > header {
+      height: 54px;
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--ui-border);
+    }
+    #theme {
+      border: 1px solid var(--ui-border);
+      background: var(--ui-bg);
+      color: inherit;
+      border-radius: 22px;
+      padding: 7px 14px;
+    }
+    main {
+      min-height: calc(100dvh - 54px);
+      display: grid;
+      place-items: center;
+      padding: 12px;
+    }
+    .embedded body > header {
+      display: none;
+    }
+    .embedded main {
+      min-height: 100dvh;
+    }
+    #root {
+      width: min(100%, 560px);
+    }
+  </style>
+  <header>
+    <strong>多级命令面板</strong><button id="theme">深色模式</button>
+  </header>
+  <main><div id="root"></div></main>
+  <script type="module">
+    import React from "react";
+    import { createRoot } from "react-dom/client";
+    import Component from "./index.jsx";
+    const theme = document.querySelector("#theme");
+    function apply(dark) {
+      document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
+      theme.textContent = dark ? "浅色模式" : "深色模式";
+    }
+    theme.onclick = () =>
+      apply(document.documentElement.dataset.uiTheme !== "dark");
+    createRoot(document.querySelector("#root")).render(
+      React.createElement(Component, {
+        onExecute(group, value) {
+          if (group === "切换主题") apply(value === "深色");
+          if (group === "导出格式") {
+            const a = document.createElement("a");
+            a.href =
+              "data:text/plain;charset=utf-8," +
+              encodeURIComponent("工作区文稿");
+            a.download = "工作区文稿." + (value === "Markdown" ? "md" : "txt");
+            a.click();
+          }
+        },
+      }),
+    );
+  </script>
+</html>

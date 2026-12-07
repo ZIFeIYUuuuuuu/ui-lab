@@ -1,0 +1,41 @@
+{
+  "id": "toolbar/split-resizable-workbench",
+  "category": "toolbar",
+  "name": "Split Resizable Workbench",
+  "zhName": "可调宽度工作区",
+  "summary": "拖动或按方向键调整宽度，双击复位。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "react-resizable-panels",
+    "upstreamUrl": "https://github.com/bvaughn/react-resizable-panels",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "react-resizable-panels"],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border",
+      "--ui-surface",
+      "--ui-fg-muted"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": ["跟手位移 Direct manipulation", "落点确认 Settle feedback"]
+  },
+  "acceptance": {
+    "checks": ["拖动或按方向键调整宽度，双击复位。"],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

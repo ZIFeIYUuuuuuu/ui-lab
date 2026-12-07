@@ -1,0 +1,56 @@
+{
+  "id": "select/command-combobox-select",
+  "category": "select",
+  "name": "Command Combobox Select",
+  "zhName": "搜索选择器",
+  "summary": "按城市检索并选择项目时区。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Floating UI / cmdk",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@floating-ui/react",
+      "cmdk"
+    ],
+    "tokens": [
+      "--ui-fg",
+      "--ui-surface",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "demo.html",
+      "demo.jsx",
+      "index.jsx",
+      "styles.css"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/adaptive-popover"
+    ],
+    "motionTerms": [
+      "锚定浮层 Anchored popover",
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "按城市检索并选择项目时区。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "command"
+  ]
+}

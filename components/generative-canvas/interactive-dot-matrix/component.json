@@ -1,0 +1,49 @@
+{
+  "id": "generative-canvas/interactive-dot-matrix",
+  "category": "generative-canvas",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ],
+  "name": "Interactive Dot Matrix",
+  "zhName": "受力点阵",
+  "summary": "划过波面，观察点阵受力与回弹。",
+  "tier": "craft-study",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "Project license"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "帧率独立运动 Frame-rate independence",
+      "手感校准 Motion tuning"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "划过波面，观察点阵受力与回弹。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": false
+  },
+  "status": "implemented"
+}

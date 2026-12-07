@@ -1,0 +1,62 @@
+@import "../../tokens.css";
+.split-resizable-workbench {
+  background: var(--ui-bg);
+  color: var(--ui-fg);
+  border: 1px solid var(--ui-border);
+  border-radius: 16px;
+  box-shadow: 0 6px 22px #1618210c;
+  font: 14px/1.5 system-ui;
+}
+.split-resizable-workbench header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--ui-border);
+  font-weight: 600;
+}
+.split-resizable-workbench output {
+  margin-left: auto;
+  font: 12px monospace;
+  color: var(--ui-fg-muted);
+}
+.split-resizable-workbench article {
+  padding: 14px 18px;
+}
+.split-resizable-workbench small {
+  color: var(--ui-fg-muted);
+}
+.split-resizable-workbench h2 {
+  font:
+    600 25px/1.2 Georgia,
+    serif;
+  margin: 7px 0;
+}
+.split-resizable-workbench p {
+  line-height: 1.8;
+  margin: 8px 0;
+}
+.split-resizable-workbench button {
+  border: 0;
+  color: inherit;
+  background: var(--ui-surface);
+  border-radius: 8px;
+  padding: 4px 9px;
+  cursor: pointer;
+}
+.split-resizable-workbench [role="separator"] {
+  width: 7px;
+  background: linear-gradient(
+    to right,
+    transparent 3px,
+    var(--ui-border) 3px 4px,
+    transparent 4px
+  );
+}
+.split-resizable-workbench
+  [role="separator"]:is(:hover, :focus-visible, :active) {
+  background: var(--ui-border-strong);
+}
+.split-resizable-workbench [role="separator"]:active {
+  background: var(--ui-fg-muted);
+}

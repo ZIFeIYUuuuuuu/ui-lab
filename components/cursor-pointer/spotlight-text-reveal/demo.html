@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>光束排版探查</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="styles.css"><header>光束排版探查<button id="theme">深色模式</button></header><main><article></article></main><script type="module">
+import {mount} from './index.js';
+const params=new URLSearchParams(location.search);
+if(params.get('embed')==='1'||params.get('preview')==='card')document.body.classList.add('compact');
+theme.onclick=()=>{const dark=document.documentElement.dataset.uiTheme!=='dark';document.documentElement.dataset.uiTheme=dark?'dark':'light';theme.textContent=dark?'浅色模式':'深色模式'};
+mount(document.querySelector('article'));
+</script></html>

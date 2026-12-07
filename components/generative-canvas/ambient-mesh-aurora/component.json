@@ -1,0 +1,47 @@
+{
+  "id": "generative-canvas/ambient-mesh-aurora",
+  "category": "generative-canvas",
+  "name": "Ambient Mesh Aurora",
+  "zhName": "环境光晕",
+  "summary": "切换色温，预览缓慢流动的环境光。",
+  "tier": "craft-study",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "Project license"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/book-background-treatment"
+    ],
+    "motionTerms": [
+      "帧率独立运动 Frame-rate independence"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "切换色温，预览缓慢流动的环境光。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}
