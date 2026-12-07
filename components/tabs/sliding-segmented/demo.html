@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN" data-ui-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>排版速查 · UI Lab</title>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <style>
+      body {
+        margin: 0;
+        padding: var(--ui-space-4);
+        background: var(--ui-bg);
+        color: var(--ui-fg);
+        font: var(--ui-text-md)/1.5 var(--ui-font-sans);
+      }
+      header,
+      main {
+        width: min(100%, 38rem);
+        margin-inline: auto;
+      }
+      header {
+        display: flex;
+        justify-content: flex-end;
+      }
+      label {
+        display: flex;
+        gap: var(--ui-space-2);
+        align-items: center;
+        min-height: 44px;
+        font-size: var(--ui-text-sm);
+      }
+      h1 {
+        font-size: clamp(1.8rem, 5vw, 3rem);
+        letter-spacing: -0.04em;
+        margin: clamp(2rem, 10vh, 7rem) 0 var(--ui-space-5);
+      }
+      [role="tabpanel"] {
+        padding: var(--ui-space-5);
+        border-left: 2px solid var(--ui-border-strong);
+      }
+      h2 {
+        font-size: var(--ui-text-lg);
+        margin: 0;
+      }
+      [role="tabpanel"] p {
+        color: var(--ui-fg-muted);
+        line-height: 1.7;
+        margin-bottom: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <label><input type="checkbox" role="switch" id="theme" />深色模式</label>
+    </header>
+    <main>
+      <h1>排版速查</h1>
+      <div id="root"></div>
+    </main>
+    <script type="module">
+      import React, { createElement as h } from "react";
+      import { createRoot } from "react-dom/client";
+      import SlidingSegmented from "./index.jsx";
+      const sections = [
+        [
+          "type",
+          "字体",
+          "正文",
+          "优先选用系统字体，让笔画在小字号下保持清楚。",
+        ],
+        [
+          "space",
+          "间距",
+          "段落间距",
+          "段间留白应大于行间留白，帮助读者区分段落。",
+        ],
+        [
+          "measure",
+          "行宽",
+          "阅读宽度",
+          "调整文本栏宽度，让读者换行时容易找到下一行行首。",
+        ],
+      ];
+      function App() {
+        return h(SlidingSegmented, {
+          label: "排版主题",
+          items: sections.map(([id, label, title, text]) => ({
+            id,
+            label,
+            content: h(
+              React.Fragment,
+              null,
+              h("h2", null, title),
+              h("p", null, text),
+            ),
+          })),
+        });
+      }
+      document.getElementById("theme").addEventListener("change", (event) => {
+        document.documentElement.dataset.uiTheme = event.target.checked
+          ? "dark"
+          : "light";
+      });
+      createRoot(document.getElementById("root")).render(h(App));
+    </script>
+  </body>
+</html>

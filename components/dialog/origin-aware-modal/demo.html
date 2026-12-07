@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN" data-ui-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>画板快捷键 · UI Lab</title>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <style>
+      body {
+        margin: 0;
+        padding: var(--ui-space-4);
+        background: var(--ui-bg);
+        color: var(--ui-fg);
+        font: var(--ui-text-md)/1.5 var(--ui-font-sans);
+      }
+      header,
+      main {
+        width: min(100%, 38rem);
+        margin-inline: auto;
+      }
+      header {
+        display: flex;
+        justify-content: flex-end;
+      }
+      label {
+        display: flex;
+        gap: var(--ui-space-2);
+        align-items: center;
+        min-height: 44px;
+        font-size: var(--ui-text-sm);
+      }
+      h1 {
+        font-size: clamp(1.8rem, 5vw, 3rem);
+        letter-spacing: -0.04em;
+        margin: clamp(2rem, 10vh, 7rem) 0 var(--ui-space-5);
+      }
+      .board {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-content: space-between;
+        justify-items: start;
+        min-height: clamp(12rem, 40vh, 22rem);
+        padding: var(--ui-space-4);
+        gap: var(--ui-space-2);
+        border: 1px solid var(--ui-border);
+        border-radius: var(--ui-radius-lg);
+        background: radial-gradient(
+            var(--ui-border-strong) 1px,
+            transparent 1px
+          )
+          0 0/16px 16px var(--ui-surface);
+      }
+      .corner-1,
+      .corner-3 {
+        justify-self: end;
+      }
+      dl {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: var(--ui-space-3);
+        margin: 0 0 var(--ui-space-5);
+      }
+      dd {
+        font-family: var(--ui-font-mono);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <label><input type="checkbox" role="switch" id="theme" />深色模式</label>
+    </header>
+    <main>
+      <h1>画板快捷键</h1>
+      <div id="root"></div>
+    </main>
+    <script type="module">
+      import React, { createElement as h } from "react";
+      import { createRoot } from "react-dom/client";
+      import OriginAwareModal from "./index.jsx";
+      function App() {
+        const triggers = ["左上", "右上", "左下", "右下"].map(
+          (corner, index) => ({
+            id: corner,
+            label: corner + " · 快捷键",
+            className: "corner-" + index,
+          }),
+        );
+        return h(
+          "div",
+          { className: "board" },
+          h(
+            OriginAwareModal,
+            {
+              triggers,
+              title: "画板快捷键",
+              description: "在画板上查看帮助时，可使用以下键盘操作。",
+            },
+            h(
+              "dl",
+              null,
+              h("dt", null, "切换焦点"),
+              h("dd", null, "Tab"),
+              h("dt", null, "关闭帮助"),
+              h("dd", null, "Esc"),
+            ),
+          ),
+        );
+      }
+      document.getElementById("theme").addEventListener("change", (event) => {
+        document.documentElement.dataset.uiTheme = event.target.checked
+          ? "dark"
+          : "light";
+      });
+      createRoot(document.getElementById("root")).render(h(App));
+    </script>
+  </body>
+</html>

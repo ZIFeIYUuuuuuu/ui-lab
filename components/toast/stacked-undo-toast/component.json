@@ -1,0 +1,57 @@
+{
+  "id": "toast/stacked-undo-toast",
+  "category": "toast",
+  "name": "Stacked Undo Toast",
+  "zhName": "堆叠可撤销通知",
+  "summary": "收拢连续操作的反馈，展开后按操作身份撤销其中一条。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Sonner",
+    "upstreamUrl": "https://github.com/emilkowalski/sonner",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "sonner"
+    ],
+    "tokens": [
+      "--ui-surface-elevated",
+      "--ui-fg",
+      "--ui-border-strong"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/stacked-toast",
+      "pattern/map-emil-building-a-toast-component-4"
+    ],
+    "motionTerms": [
+      "通知堆叠 Toast stack",
+      "任务反馈 Task feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "连续归档四条笔记后通知自动堆叠。",
+      "悬浮或键盘聚焦时展开，撤销中间条目只恢复该笔记。",
+      "关闭提示保留归档记录，深色主题跟随 Token。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

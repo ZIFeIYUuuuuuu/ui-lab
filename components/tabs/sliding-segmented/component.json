@@ -1,0 +1,70 @@
+{
+  "id": "tabs/sliding-segmented",
+  "category": "tabs",
+  "secondaryCategories": [
+    "shared-transition"
+  ],
+  "name": "Sliding Segmented",
+  "zhName": "共享滑块分段切换",
+  "summary": "在排版主题之间切换，胶囊跟随当前选项并保留各面板的状态。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion",
+    "upstreamUrl": "https://github.com/motiondivision/motion",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "motion"
+    ],
+    "tokens": [
+      "--ui-space-1",
+      "--ui-radius-pill",
+      "--ui-surface",
+      "--ui-border",
+      "--ui-space-2",
+      "--ui-space-4",
+      "--ui-fg-muted",
+      "--ui-text-sm",
+      "--ui-font-sans",
+      "--ui-fg",
+      "--ui-surface-elevated",
+      "--ui-shadow-sm",
+      "--ui-accent",
+      "--ui-space-5"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "quality-rule/book-active-nav",
+      "recipe/book-navigation-emphasis"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition",
+      "任务反馈 Task feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "连续切换并反向点击，检查弹簧滑块最终对齐。",
+      "检查方向键循环与 Home、End、Tab，核对选项与面板关联。",
+      "减少动态时直接显示选中背景。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

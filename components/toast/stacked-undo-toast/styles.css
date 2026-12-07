@@ -1,0 +1,21 @@
+@import "../../tokens.css";
+[data-sonner-toaster].sut-queue {
+  --normal-bg: var(--ui-surface-elevated);
+  --normal-text: var(--ui-fg);
+  --normal-border: var(--ui-border-strong);
+  font-family: var(--ui-font-sans);
+}
+.sut-queue [data-sonner-toast].sut-card {
+  color: var(--ui-fg);
+  background: var(--ui-surface-elevated);
+  border-color: var(--ui-border-strong);
+  border-radius: var(--ui-radius-lg);
+  box-shadow: var(--ui-shadow-md);
+  padding: var(--ui-space-4);
+}
+.sut-queue .sut-card [data-content] { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.sut-queue .sut-card [data-title] { font-size: var(--ui-text-sm); font-weight: 650; }
+.sut-queue .sut-card [data-description] { color: var(--ui-fg-muted); margin-top: var(--ui-space-1); }
+.sut-queue .sut-card [data-button] { background: var(--ui-accent); color: var(--ui-accent-fg); height: 32px; border-radius: var(--ui-radius-sm); }
+.sut-queue .sut-card [data-close-button] { background: var(--ui-surface-elevated); color: var(--ui-fg); border-color: var(--ui-border-strong); }
+@media (prefers-reduced-motion: reduce) { .sut-queue [data-sonner-toast].sut-card { transition: none; animation: none; } }

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>悬浮工具坞 · UI Lab</title>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f5f3ed;
+        color: #232921;
+        font-family: var(--ui-font-sans, system-ui);
+      }
+      main {
+        max-width: 980px;
+        margin: auto;
+        padding: clamp(24px, 6vw, 76px) clamp(18px, 5vw, 56px);
+      }
+      header,
+      .controls {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(32px, 5vw, 58px);
+        font-weight: 570;
+        letter-spacing: -0.045em;
+      }
+      header p {
+        margin: 0 0 5px;
+        font:
+          italic clamp(19px, 3vw, 31px) Georgia,
+          serif;
+        color: #64695f;
+      }
+      #study {
+        margin: 22px 0;
+      }
+      .controls {
+        align-items: center;
+      }
+      .switches {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .controls button,
+      .controls select {
+        font: inherit;
+        color: inherit;
+        border: 1px solid #a9aca2;
+        background: #faf9f4;
+        border-radius: 99px;
+        padding: 8px 12px;
+        cursor: pointer;
+      }
+      .controls button[aria-pressed="true"] {
+        background: #283229;
+        color: white;
+      }
+      label,
+      output {
+        font-size: 14px;
+      }
+      label select {
+        margin-left: 6px;
+      }
+      footer {
+        border-top: 1px solid #c7c9be;
+        padding-top: 14px;
+        margin-top: 21px;
+        color: #52594f;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>悬浮工具坞</h1>
+        <p lang="en">Floating Dock</p>
+      </header>
+      <div id="study"></div>
+      <div class="controls">
+        <output id="selection">当前工具 · 探索</output>
+        <label
+          >底纹<select id="palette">
+            <option value="warm" selected>暖砂</option>
+            <option value="cool">冰蓝</option>
+          </select></label
+        >
+      </div>
+      <footer>掠过图标观察放大与折射。点击或使用 Tab、Enter 选择工具。</footer>
+    </main>
+    <script src="index.js"></script>
+    <script>
+      const host = document.querySelector("#study");
+      const study = mountFloatingDock(host, {
+        onSelect(index, label) {
+          document.querySelector("#selection").textContent =
+            "当前工具 · " + label;
+        },
+      });
+      document.querySelector("#palette").onchange = (e) =>
+        study.setTheme(e.target.value === "cool");
+    </script>
+  </body>
+</html>

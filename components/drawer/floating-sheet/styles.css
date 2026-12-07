@@ -1,0 +1,25 @@
+@import "../../tokens.css";
+
+.fs-veil { position: fixed; inset: 0; z-index: 90; background: color-mix(in srgb, var(--ui-overlay) 72%, transparent); backdrop-filter: blur(2px); }
+.fs-frame { --dx: calc(100% + 16px); --dy: 0px; position: fixed; z-index: 91; inset: 16px 16px 16px auto; width: min(480px, calc(100vw - 32px)); outline: none; }
+.fs-surface { box-sizing: border-box; height: 100%; display: flex; flex-direction: column; overflow: hidden; color: var(--ui-fg); background: var(--ui-surface-elevated); border: 1px solid var(--ui-border); border-radius: 20px; box-shadow: var(--ui-shadow-lg); font-family: var(--ui-font-sans); }
+.fs-heading, .fs-actions { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--ui-space-4); padding: var(--ui-space-5); }
+.fs-heading { border-bottom: 1px solid var(--ui-border); }
+.fs-heading h2 { margin: 0; font-size: 1.35rem; }
+.fs-heading p { margin: var(--ui-space-2) 0 0; color: var(--ui-fg-muted); font-size: var(--ui-text-sm); }
+.fs-close { min-width: 36px; height: 36px; background: var(--ui-surface); color: var(--ui-fg); border: 1px solid var(--ui-border); border-radius: 50%; font-size: 22px; cursor: pointer; }
+.fs-body { padding: var(--ui-space-5); overflow: auto; overscroll-behavior: contain; flex: 1; }
+.fs-actions { justify-content: flex-end; border-top: 1px solid var(--ui-border); padding-bottom: max(var(--ui-space-5), env(safe-area-inset-bottom)); }
+.fs-frame[data-state=open] { animation: fs-slide var(--ui-duration-normal) var(--ui-ease-out); }
+.fs-frame[data-state=closed] { animation: fs-out var(--ui-duration-fast) ease-in both; }
+.fs-veil[data-state=open] { animation: fs-fade-in var(--ui-duration-normal); }
+.fs-veil[data-state=closed] { animation: fs-fade-out var(--ui-duration-fast) both; }
+@keyframes fs-slide { from { transform: translate(var(--dx),var(--dy)); } }
+@keyframes fs-out { to { transform: translate(var(--dx),var(--dy)); } }
+@keyframes fs-fade-in { from { opacity: 0; } }
+@keyframes fs-fade-out { to { opacity: 0; } }
+@media (max-width: 640px) {
+  .fs-frame { --dx: 0px; --dy: 100%; inset: auto 0 0; width: 100%; height: min(84dvh, 680px); }
+  .fs-surface { border-radius: 20px 20px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { .fs-frame[data-state], .fs-veil[data-state] { animation: none; } }

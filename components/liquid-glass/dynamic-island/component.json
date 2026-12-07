@@ -1,0 +1,41 @@
+{
+  "id": "liquid-glass/dynamic-island",
+  "category": "liquid-glass",
+  "secondaryCategories": ["toast"],
+  "name": "Dynamic Island",
+  "zhName": "Metaball 融合液态岛",
+  "summary": "切换通知状态，观察水滴颈部的连接、收窄与分离。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · Dynamic Island",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/06-dynamic-island",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-webgl2",
+    "dependencies": [],
+    "tokens": ["--ui-radius-lg", "--ui-font-sans"]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.js", "styles.css", "demo.html", "LICENSE"]
+  },
+  "knowledgeRefs": {
+    "rules": ["pattern/stacked-toast"],
+    "motionTerms": ["状态动效语义 Motion semantics", "手感校准 Motion tuning"]
+  },
+  "acceptance": {
+    "checks": [
+      "切换通知状态，观察水滴颈部的连接、收窄与分离。",
+      "切换底纹与四个状态，检查细颈折射和状态按钮键盘激活。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

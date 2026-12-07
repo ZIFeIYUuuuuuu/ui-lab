@@ -1,0 +1,78 @@
+{
+  "id": "dialog/origin-aware-modal",
+  "category": "dialog",
+  "secondaryCategories": [
+    "shared-transition"
+  ],
+  "name": "Origin Aware Modal",
+  "zhName": "点击原点弹窗",
+  "summary": "从多个入口打开居中的同一弹窗，沿激活坐标展开、收回并归还焦点。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Radix Dialog",
+    "upstreamUrl": "https://github.com/radix-ui/primitives",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "@radix-ui/react-dialog"
+    ],
+    "tokens": [
+      "--ui-space-2",
+      "--ui-space-4",
+      "--ui-border-strong",
+      "--ui-radius-md",
+      "--ui-text-sm",
+      "--ui-font-sans",
+      "--ui-fg",
+      "--ui-surface-elevated",
+      "--ui-accent",
+      "--ui-overlay",
+      "--ui-duration-normal",
+      "--ui-duration-fast",
+      "--ui-space-6",
+      "--ui-border",
+      "--ui-radius-lg",
+      "--ui-shadow-lg",
+      "--ui-text-lg",
+      "--ui-space-3",
+      "--ui-space-5",
+      "--ui-fg-muted",
+      "--ui-accent-fg",
+      "--ui-ease-out"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "interaction/dialog-click-origin",
+      "technique/dialog-primitive-focus"
+    ],
+    "motionTerms": [
+      "原点展开 Origin-aware expansion",
+      "焦点归还 Focus restoration"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "从四角偏离中心的位置打开，核对打开、关闭的局部原点。",
+      "使用 Enter 和 Space 打开，检查触发器中心、Tab 焦点约束、Esc 归还。",
+      "减少动态时检查无缩放，切换深色主题检查弹窗表面。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

@@ -34,5 +34,42 @@
       "@tanstack/react-virtual"
     ]
   },
-  "items": []
+  "items": [
+    {
+      "id": "drawer/floating-sheet",
+      "manifest": "components/drawer/floating-sheet/component.json"
+    },
+    {
+      "id": "drawer/nested-filter-drawer",
+      "manifest": "components/drawer/nested-filter-drawer/component.json"
+    },
+    {
+      "id": "toast/stacked-undo-toast",
+      "manifest": "components/toast/stacked-undo-toast/component.json"
+    },
+    {
+      "id": "button/hover-fill-action",
+      "manifest": "components/button/hover-fill-action/component.json"
+    },
+    {
+      "id": "tabs/sliding-segmented",
+      "manifest": "components/tabs/sliding-segmented/component.json"
+    },
+    {
+      "id": "dialog/origin-aware-modal",
+      "manifest": "components/dialog/origin-aware-modal/component.json"
+    },
+    {
+      "id": "liquid-glass/floating-dock",
+      "manifest": "components/liquid-glass/floating-dock/component.json"
+    },
+    {
+      "id": "liquid-glass/dynamic-island",
+      "manifest": "components/liquid-glass/dynamic-island/component.json"
+    },
+    {
+      "id": "slider/magnetic-vernier-scrubber",
+      "manifest": "components/slider/magnetic-vernier-scrubber/component.json"
+    }
+  ]
 }

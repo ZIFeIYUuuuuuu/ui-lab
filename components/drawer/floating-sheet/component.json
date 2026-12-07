@@ -1,0 +1,58 @@
+{
+  "id": "drawer/floating-sheet",
+  "category": "drawer",
+  "name": "Floating Sheet",
+  "zhName": "桌面悬浮圆角抽屉",
+  "summary": "桌面项目设置保留周边上下文，窄屏使用底部面板，正文独立滚动。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Radix Dialog + Motion",
+    "upstreamUrl": "https://www.radix-ui.com/primitives/docs/components/dialog",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "@radix-ui/react-dialog",
+      "motion"
+    ],
+    "tokens": [
+      "--ui-surface-elevated",
+      "--ui-fg",
+      "--ui-border-strong"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/floating-drawer",
+      "technique/dialog-primitive-focus"
+    ],
+    "motionTerms": [
+      "悬浮抽屉 Floating drawer",
+      "焦点归还 Focus restoration"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "桌面边距 16px，390px 宽时贴合视口底边。",
+      "Tab 循环在面板内，保存或 Esc 关闭后焦点归还原按钮。",
+      "减少动态时取消进出场位移。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

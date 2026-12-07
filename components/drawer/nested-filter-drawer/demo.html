@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN" data-ui-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>资料筛选 · UI Lab</title>
+  <link rel="stylesheet" href="../../tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--ui-surface); color: var(--ui-fg); font: var(--ui-text-md)/1.55 var(--ui-font-sans); }
+    [data-ui-theme=dark] { color-scheme: dark; }
+    .demo-bar { display:flex; justify-content:space-between; align-items:center; padding: 16px clamp(16px,5vw,76px); border-bottom:1px solid var(--ui-border); }
+    .demo-bar b { letter-spacing: -.04em; font-size: 19px; }
+    main { width:min(660px,calc(100% - 32px)); margin:clamp(36px,11vh,110px) auto; }
+    h1 { font-size:clamp(32px,6vw,52px); line-height:1.12; letter-spacing:-.045em; margin:0 0 16px; overflow-wrap:anywhere; }
+    .demo-meta { font-family:var(--ui-font-mono); color:var(--ui-fg-muted); }
+    .demo-card { background:var(--ui-surface-elevated); border:1px solid var(--ui-border); border-radius:var(--ui-radius-lg); padding:clamp(16px,4vw,28px); box-shadow:var(--ui-shadow-sm); }
+    .demo-btn { font:inherit; cursor:pointer; color:var(--ui-fg); border:1px solid var(--ui-border-strong); border-radius:var(--ui-radius-md); background:var(--ui-bg); padding:7px 14px; }
+    .demo-primary { color:var(--ui-accent-fg); background:var(--ui-accent); }
+    .demo-row { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid var(--ui-border); }
+    .demo-row:last-child { border-bottom:0; }
+    .demo-muted { color:var(--ui-fg-muted); }
+    .demo-field { display:grid; gap:6px; margin-bottom:22px; }
+    .demo-field input,.demo-field textarea { font:inherit; width:100%; padding:10px; border-radius:var(--ui-radius-md); background:var(--ui-bg); color:var(--ui-fg); border:1px solid var(--ui-border-strong); }
+    :focus-visible { outline:2px solid var(--ui-fg); outline-offset:2px; }
+  </style>
+</head>
+<body>
+  <header class="demo-bar"><b>UI Lab</b><button class="demo-btn" id="theme" aria-pressed="false">深色模式</button></header>
+  <main id="root"></main>
+  <script type="module">
+    import './demo.jsx';
+    const button = document.getElementById('theme');
+    button.onclick = () => {
+      const dark = document.documentElement.dataset.uiTheme !== 'dark';
+      document.documentElement.dataset.uiTheme = dark ? 'dark' : 'light';
+      button.setAttribute('aria-pressed', String(dark));
+    };
+  </script>
+</body>
+</html>

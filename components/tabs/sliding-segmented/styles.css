@@ -1,0 +1,50 @@
+.ss-list {
+  display: inline-flex;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  padding: var(--ui-space-1);
+  gap: var(--ui-space-1);
+  isolation: isolate;
+  border-radius: var(--ui-radius-pill);
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+}
+.ss-tab {
+  position: relative;
+  min-height: 44px;
+  flex: 0 0 auto;
+  padding: var(--ui-space-2) var(--ui-space-4);
+  background: transparent;
+  border: 0;
+  color: var(--ui-fg-muted);
+  cursor: pointer;
+  border-radius: var(--ui-radius-pill);
+  font: 550 var(--ui-text-sm)/1.2 var(--ui-font-sans);
+}
+.ss-tab[aria-selected="true"] {
+  color: var(--ui-fg);
+}
+.ss-pill {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--ui-surface-elevated);
+  box-shadow: var(--ui-shadow-sm);
+  border: 1px solid var(--ui-border);
+  border-radius: inherit;
+}
+.ss-label {
+  position: relative;
+  z-index: 1;
+}
+.ss-tab:focus-visible,
+.ss-panel:focus-visible {
+  outline: 2px solid var(--ui-accent);
+  outline-offset: 1px;
+  z-index: 2;
+}
+.ss-panel {
+  margin-top: var(--ui-space-5);
+  color: var(--ui-fg);
+}

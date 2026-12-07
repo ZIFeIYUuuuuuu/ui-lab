@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN" data-ui-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>编辑便签 · UI Lab</title>
+    <link rel="stylesheet" href="../../tokens.css" />
+    <style>
+      body {
+        margin: 0;
+        padding: var(--ui-space-4);
+        background: var(--ui-bg);
+        color: var(--ui-fg);
+        font: var(--ui-text-md)/1.5 var(--ui-font-sans);
+      }
+      header,
+      main {
+        width: min(100%, 38rem);
+        margin-inline: auto;
+      }
+      header {
+        display: flex;
+        justify-content: flex-end;
+      }
+      label {
+        display: flex;
+        gap: var(--ui-space-2);
+        align-items: center;
+        min-height: 44px;
+        font-size: var(--ui-text-sm);
+      }
+      h1 {
+        font-size: clamp(1.8rem, 5vw, 3rem);
+        letter-spacing: -0.04em;
+        margin: clamp(2rem, 10vh, 7rem) 0 var(--ui-space-5);
+      }
+      textarea,
+      .preview {
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 7rem;
+        padding: var(--ui-space-4);
+        margin: 0 0 var(--ui-space-4);
+        background: var(--ui-surface);
+        border: 1px solid var(--ui-border);
+        border-radius: var(--ui-radius-md);
+        color: var(--ui-fg);
+        font: inherit;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+      textarea {
+        resize: vertical;
+      }
+      [role="status"] {
+        min-height: 1.5em;
+        color: var(--ui-fg-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <label><input type="checkbox" role="switch" id="theme" />深色模式</label>
+    </header>
+    <main>
+      <h1>编辑便签</h1>
+      <div id="root"></div>
+    </main>
+    <script type="module">
+      import React, { createElement as h } from "react";
+      import { createRoot } from "react-dom/client";
+      import HoverFillGroup from "./index.jsx";
+      function App() {
+        const [draft, setDraft] = React.useState("周五整理本周的设计记录。");
+        const [saved, setSaved] = React.useState(draft);
+        const [preview, setPreview] = React.useState(false);
+        const [status, setStatus] = React.useState("");
+        return h(
+          React.Fragment,
+          null,
+          preview
+            ? h("p", { className: "preview" }, draft || "空白便签")
+            : h("textarea", {
+                "aria-label": "便签内容",
+                value: draft,
+                onChange: (e) => {
+                  setDraft(e.target.value);
+                  setStatus("");
+                },
+              }),
+          h(HoverFillGroup, {
+            label: "便签操作",
+            actions: [
+              {
+                id: "clear",
+                label: "清空",
+                variant: "danger",
+                onClick: () => {
+                  setDraft("");
+                  setPreview(false);
+                  setStatus("内容已清空，可还原至上次保存。");
+                },
+              },
+              {
+                id: "revert",
+                label: "还原",
+                variant: "ghost",
+                onClick: () => {
+                  setDraft(saved);
+                  setStatus("已还原至上次保存。");
+                },
+              },
+              {
+                id: "preview",
+                label: preview ? "编辑" : "预览",
+                variant: "secondary",
+                onClick: () => setPreview(!preview),
+              },
+            ],
+            primary: {
+              label: "保存便签",
+              onClick: () => {
+                setSaved(draft);
+                setStatus("便签已保存在本页。");
+              },
+            },
+          }),
+          h("p", { role: "status" }, status),
+        );
+      }
+      document.getElementById("theme").addEventListener("change", (event) => {
+        document.documentElement.dataset.uiTheme = event.target.checked
+          ? "dark"
+          : "light";
+      });
+      createRoot(document.getElementById("root")).render(h(App));
+    </script>
+  </body>
+</html>

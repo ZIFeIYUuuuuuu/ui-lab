@@ -1,0 +1,41 @@
+{
+  "id": "liquid-glass/floating-dock",
+  "category": "liquid-glass",
+  "secondaryCategories": ["navigation", "cursor-pointer"],
+  "name": "Floating Dock",
+  "zhName": "液态玻璃悬浮 Dock",
+  "summary": "掠过图标观察放大与折射。点击或使用 Tab、Enter 选择工具。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · Floating Dock",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/01-liquid-dock",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-webgl2",
+    "dependencies": [],
+    "tokens": ["--ui-radius-lg", "--ui-font-sans"]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.js", "styles.css", "demo.html", "LICENSE"]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": ["手感校准 Motion tuning", "跟手位移 Direct manipulation"]
+  },
+  "acceptance": {
+    "checks": [
+      "掠过图标观察放大与折射。点击或使用 Tab、Enter 选择工具。",
+      "切换底纹检查 RGB 色散，无 WebGL2 时仍可选择工具。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}
