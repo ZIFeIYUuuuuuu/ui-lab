@@ -1,0 +1,41 @@
+{
+  "id": "signature-micro/damped-tactile-dial",
+  "category": "signature-micro",
+  "secondaryCategories": ["slider", "gesture-physics"],
+  "name": "Damped Tactile Dial",
+  "zhName": "物理阻尼旋钮表盘",
+  "summary": "拖动表盘旋转，滚轮或方向键可逐格调节。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · Damped Tactile Dial",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/04-damped-dial",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": ["--ui-radius-lg", "--ui-font-sans"]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.js", "styles.css", "demo.html", "LICENSE"]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": ["手感校准 Motion tuning", "惯性衰减 Inertial decay"]
+  },
+  "acceptance": {
+    "checks": [
+      "拖动表盘旋转，滚轮或方向键可逐格调节。",
+      "在展厅模式切换底纹并操作。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

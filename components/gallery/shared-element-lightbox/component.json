@@ -1,0 +1,59 @@
+{
+  "id": "gallery/shared-element-lightbox",
+  "category": "gallery",
+  "name": "Shared Element Lightbox",
+  "zhName": "共享元素展开图册",
+  "summary": "建筑形态版画图集",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/motiondivision/motion"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "motion"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-fg-muted",
+      "--ui-font-mono"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-wxad-21",
+      "principle/map-wxad-making-fluid-interfaces-3"
+    ],
+    "motionTerms": [
+      "可中断过渡 Interruptible transition",
+      "面板展开 Panel expansion"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "展开中按 Esc 或点击背景并确认焦点归位。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "shared-transition"
+  ]
+}

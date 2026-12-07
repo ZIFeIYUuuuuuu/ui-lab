@@ -1,0 +1,55 @@
+{
+  "id": "card/spotlight-bento-card",
+  "category": "card",
+  "name": "Spotlight Bento Card",
+  "zhName": "聚光灯微光 Bento 卡片组",
+  "summary": "出版馆藏统计",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Linear / Vercel",
+    "license": "原创实现"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-fg-muted"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": [
+      "共享悬停面 Shared hover surface",
+      "错落编排 Staggered arrangement"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "跨越卡片边界并移出，检查微光跟随与消退。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ]
+}

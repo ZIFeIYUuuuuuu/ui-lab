@@ -1,0 +1,41 @@
+{
+  "id": "toggle/fluid-glass-switch",
+  "category": "toggle",
+  "secondaryCategories": ["liquid-glass"],
+  "name": "Fluid Glass Switch",
+  "zhName": "流体液态玻璃开关",
+  "summary": "点击或拖动滑块切换，键盘可用空格或 Enter。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Dinggao UI · Fluid Glass Switch",
+    "upstreamUrl": "https://github.com/VaneAi888/dinggao-ui/tree/2e40511bdd1ecd35f1777efdffe5926946b95c52/components/09-fluid-toggle",
+    "license": "MIT",
+    "notes": "基于上游公开示例适配，完整授权见 LICENSE。"
+  },
+  "runtime": {
+    "framework": "vanilla-webgl2",
+    "dependencies": [],
+    "tokens": ["--ui-radius-lg", "--ui-font-sans"]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.js", "styles.css", "demo.html", "LICENSE"]
+  },
+  "knowledgeRefs": {
+    "rules": ["interaction/map-wxad-functional-motion-5"],
+    "motionTerms": ["按压预反馈 Press feedback", "提交态 Committed selection"]
+  },
+  "acceptance": {
+    "checks": [
+      "点击或拖动滑块切换，键盘可用空格或 Enter。",
+      "在展厅模式切换底纹并操作。"
+    ],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "tooltip/shared-grace-tooltip",
+  "category": "tooltip",
+  "name": "Shared Grace Tooltip",
+  "zhName": "共享宽限工具提示",
+  "summary": "沿工具栏移动时，同一提示层跟随当前工具。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "@floating-ui/react",
+    "upstreamUrl": "https://github.com/floating-ui/floating-ui",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "@floating-ui/react"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-ease-out",
+      "--ui-fg",
+      "--ui-font-sans",
+      "--ui-shadow-md",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/map-wxad-springen-16",
+      "interaction/map-emil-7-practical-animation-tips-4"
+    ],
+    "motionTerms": [
+      "提示宽限 Tooltip grace period",
+      "持久浮层 Persistent overlay"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "首次悬停等待提示，随后划向相邻按钮。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,77 @@
+.qp {
+  width: min(100%, 420px);
+  margin: auto;
+}
+.qp-launch,
+.qp-panel {
+  box-sizing: border-box;
+  width: 100%;
+  background: var(--ui-bg);
+  color: var(--ui-fg);
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius-lg);
+  box-shadow: var(--ui-shadow-md);
+}
+.qp-launch {
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: inherit;
+  cursor: pointer;
+}
+.qp dialog {
+  padding: 0;
+  border: none;
+  background: transparent;
+  width: min(420px, 90vw);
+  overflow: visible;
+}
+.qp dialog::backdrop {
+  background: var(--ui-overlay);
+}
+.qp-panel {
+  padding: 8px;
+}
+.qp-panel input {
+  box-sizing: border-box;
+  padding: 9px;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--ui-border);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.qp-panel [cmdk-group-heading] {
+  font-size: 11px;
+  color: var(--ui-fg-muted);
+  padding: 5px 8px 2px;
+}
+.qp-panel [cmdk-item] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 9px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.qp-panel [aria-selected="true"] {
+  background: var(--ui-fg);
+  color: var(--ui-bg);
+}
+.qp-panel small {
+  margin-left: auto;
+  opacity: 0.72;
+}
+.qp-panel b {
+  width: 18px;
+  text-align: center;
+}
+.qp output {
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  line-height: 20px;
+}

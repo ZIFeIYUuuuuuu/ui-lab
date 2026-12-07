@@ -1,0 +1,57 @@
+{
+  "id": "command/quick-command-palette",
+  "category": "command",
+  "name": "Quick Command Palette",
+  "zhName": "快捷命令面板",
+  "summary": "搜索并执行画布与外观命令。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "cmdk",
+    "upstreamUrl": "https://github.com/pacocoursey/cmdk",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "cmdk"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-fg",
+      "--ui-fg-muted",
+      "--ui-overlay",
+      "--ui-radius-lg",
+      "--ui-shadow-md"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition",
+      "任务反馈 Task feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "按 Ctrl+K 后立即输入并用方向键和回车执行。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "popover-menu/adaptive-anchor-popover",
+  "category": "popover-menu",
+  "name": "Adaptive Anchor Popover",
+  "zhName": "防溢出锚定弹层",
+  "summary": "在画布的四角打开图层操作。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "@floating-ui/react",
+    "upstreamUrl": "https://github.com/floating-ui/floating-ui",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "@floating-ui/react"
+    ],
+    "tokens": [
+      "--ui-bg",
+      "--ui-border",
+      "--ui-ease-out",
+      "--ui-fg-muted",
+      "--ui-font-mono",
+      "--ui-font-sans",
+      "--ui-shadow-md",
+      "--ui-surface"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "pattern/adaptive-popover",
+      "principle/map-wxad-spross-4",
+      "principle/map-emil-good-vs-great-animations-2"
+    ],
+    "motionTerms": [
+      "锚定浮层 Anchored popover",
+      "原点展开 Origin-aware expansion"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "点击四角，检查翻转方向和 Esc 关闭后的焦点。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

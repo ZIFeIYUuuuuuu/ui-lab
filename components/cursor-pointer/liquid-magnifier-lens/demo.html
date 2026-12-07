@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>液态光学放大镜</title
+  ><link rel="stylesheet" href="../../tokens.css" /><link
+    rel="stylesheet"
+    href="styles.css"
+  />
+  <script>
+    const q = new URLSearchParams(location.search);
+    document.documentElement.dataset.mode =
+      q.get("preview") === "card"
+        ? "card"
+        : q.get("embed") === "1"
+          ? "embed"
+          : "page";
+  </script>
+  <main>
+    <header>
+      <h1>液态光学放大镜</h1>
+      <i>Liquid Magnifier Lens</i>
+    </header>
+    <section
+      class="cell"
+      id="cell-4"
+      tabindex="0"
+      role="group"
+      aria-label="液态光学放大镜"
+    >
+      <canvas id="canvas-4"></canvas>
+    </section>
+    <label
+      >底纹
+      <select>
+        <option value="dark">深色微光</option>
+        <option value="light">浅灰网格</option>
+        <option value="plain">极简纯色</option>
+      </select></label
+    >
+    <footer>移动指针或拖动镜片查看局部折射，方向键移动焦点。</footer>
+  </main>
+  <script src="index.js"></script>
+</html>

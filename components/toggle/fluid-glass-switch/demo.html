@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>流体液态玻璃开关</title
+  ><link rel="stylesheet" href="../../tokens.css" /><link
+    rel="stylesheet"
+    href="styles.css"
+  />
+  <script>
+    const q = new URLSearchParams(location.search);
+    document.documentElement.dataset.mode =
+      q.get("preview") === "card"
+        ? "card"
+        : q.get("embed") === "1"
+          ? "embed"
+          : "page";
+  </script>
+  <main>
+    <header>
+      <h1>流体液态玻璃开关</h1>
+      <i>Fluid Glass Switch</i>
+    </header>
+    <section
+      class="cell"
+      id="cell-5"
+      tabindex="0"
+      role="switch"
+      aria-checked="false"
+      aria-label="流体液态玻璃开关"
+    >
+      <canvas id="canvas-5"></canvas>
+    </section>
+    <label
+      >底纹
+      <select>
+        <option value="dark">深色微光</option>
+        <option value="light">浅灰网格</option>
+        <option value="plain">极简纯色</option>
+      </select></label
+    >
+    <footer>点击或拖动滑块切换，键盘可用空格或 Enter。</footer>
+  </main>
+  <script src="index.js"></script>
+</html>
