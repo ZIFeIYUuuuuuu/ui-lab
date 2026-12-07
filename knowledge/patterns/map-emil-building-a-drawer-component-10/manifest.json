@@ -1,0 +1,161 @@
+{
+  "id": "pattern/map-emil-building-a-drawer-component-10",
+  "name": "抽屉停点提供稳定的层级位置",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "drawer",
+    "input"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Snap points",
+      "sectionId": "snap-points",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+      "verification": "article",
+      "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-emil-building-a-drawer-component-10/manifest.json",
+  "rulePath": "knowledge/patterns/map-emil-building-a-drawer-component-10/rule.md",
+  "summary": "作者说明抽屉可固定于多个可操作高度，而释放行为受拖拽位置和速度影响。",
+  "implementationFiles": [
+    "knowledge/patterns/map-emil-building-a-drawer-component-10/implementation/Component.jsx",
+    "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/recommended/Demo.jsx",
+    "knowledge/patterns/map-emil-building-a-drawer-component-10/implementation/styles.css",
+    "knowledge/patterns/map-emil-building-a-drawer-component-10/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-modal-sheet",
+      "version": "5.7.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "打开说明并拖动底页或切换停点，展开正文后核对相同停靠位置。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-emil-building-a-drawer-component-10/recommended",
+      "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/recommended/Demo.jsx",
+      "description": "打开说明并拖动底页或切换停点，展开正文后核对相同停靠位置。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-emil-building-a-drawer-component-10/avoid",
+      "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/avoid/Demo.jsx",
+      "description": "展开长说明会改变中间停点高度。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-emil-building-a-drawer-component-10/comparison",
+      "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/comparison/Demo.jsx",
+      "description": "打开说明并拖动底页或切换停点，展开正文后核对相同停靠位置。 对照观察：展开长说明会改变中间停点高度。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-modal-sheet": "5.7.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-drawer-component-10/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-drawer-component-10/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-drawer-component-10/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-drawer-component-10/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-drawer-component-10/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-drawer-component-10/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可停靠阅读底页",
+    "operation": "打开说明并拖动底页或切换停点，展开正文后核对相同停靠位置。",
+    "avoid": "展开长说明会改变中间停点高度。",
+    "libraryBindings": [
+      "react-modal-sheet#Sheet",
+      "react-modal-sheet#Sheet.Backdrop",
+      "react-modal-sheet#Sheet.Container",
+      "react-modal-sheet#Sheet.Content",
+      "react-modal-sheet#Sheet.Header"
+    ],
+    "stock": "react-modal-sheet#Sheet",
+    "stockEvidence": "Sheet 自带触摸拖动、吸附、snapTo 和遮罩。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/map-emil-building-a-drawer-component-10/implementation/Component.jsx#ReadingStops",
+    "report": "reports/component-interactions/index.html#rule-60",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

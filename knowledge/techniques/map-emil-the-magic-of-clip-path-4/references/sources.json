@@ -1,0 +1,66 @@
+{
+  "originalRecord": {
+    "id": "technique/map-emil-the-magic-of-clip-path-4",
+    "name": "比较图保持像素空间一致",
+    "componentTypes": [
+      "slider"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "前后对照需要共享同一个坐标系时",
+      "implementation": "重合相同比例的媒体层，让滑块值控制裁切而语义仍由独立值表达。",
+      "tradeOff": "重叠要求图片配准，也会新增绘制与辅助输入设计。",
+      "counterexample": "两张来源图的取景不同却允许用户把位移解读为真实变化。"
+    },
+    "kind": "technique",
+    "description": "作者使用裁切改变比较图的可见比例，避免上下图各自缩放或重新排版。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "重叠要求图片配准，也会新增绘制与辅助输入设计。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/the-magic-of-clip-path",
+        "articleUrl": "https://emilkowal.ski/ui/the-magic-of-clip-path",
+        "author": "Emil Kowalski",
+        "section": "Comparison Sliders",
+        "sectionId": "comparison-sliders",
+        "locator": "https://emilkowal.ski/ui/the-magic-of-clip-path#comparison-sliders",
+        "verification": "article",
+        "sectionHash": "e546f3321231951da14610c71fc098b83d370e0ac8b893f648a85edd04e62d9a",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "7578ee583ba9ed8e3e987209ec65473386f8543a83ded01ead1efdbcd65c743c",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/the-magic-of-clip-path",
+      "articleUrl": "https://emilkowal.ski/ui/the-magic-of-clip-path",
+      "author": "Emil Kowalski",
+      "section": "Comparison Sliders",
+      "sectionId": "comparison-sliders",
+      "locator": "https://emilkowal.ski/ui/the-magic-of-clip-path#comparison-sliders",
+      "verification": "article",
+      "sectionHash": "e546f3321231951da14610c71fc098b83d370e0ac8b893f648a85edd04e62d9a",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "originalRecord": {
+    "id": "recipe/book-input-inset",
+    "name": "Input 凹入处理",
+    "kind": "recipe",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "input"
+    ],
+    "targetComponent": "input",
+    "targetScenario": "需要让可编辑区域与外层面板和前景按钮不同。",
+    "principles": [
+      "principle/book-light-direction",
+      "principle/book-flat-depth",
+      "principle/book-spacing-group"
+    ],
+    "patterns": [
+      "pattern/book-light-profile",
+      "pattern/book-spacing-groups"
+    ],
+    "interactions": [],
+    "techniques": [],
+    "qualityRules": [
+      "quality-rule/book-field-inset",
+      "quality-rule/book-theme-contrast"
+    ],
+    "confidence": "medium",
+    "constraints": [
+      "阴影太重会在浅色主题变得发脏，深色主题更难判断。"
+    ],
+    "accessibilityRules": [
+      "持续可读的 label、错误信息和可见焦点。"
+    ],
+    "implementationHints": [
+      "只在输入区域内部应用弱 inset，分别在明暗主题校准；用外圈或其他可识别状态表达焦点与错误。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "输入区在平面上和静态内容接近。",
+        "designReasoning": "用内顶暗边及微亮下沿表明内凹，可辅以相邻色面。",
+        "expectedOutcome": "编辑区可识别，同时不过度强调。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "编辑区可识别，同时不过度强调。"
+        ],
+        "disadvantages": [
+          "阴影太重会在浅色主题变得发脏，深色主题更难判断。"
+        ],
+        "implementationCost": "复用现有组件原语并检查真实状态和宽度。",
+        "structuralConstraints": [
+          "定义主题、背景和交互状态。"
+        ],
+        "performanceRisks": [],
+        "accessibilityRisks": [
+          "持续可读的 label、错误信息和可见焦点。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "需要让可编辑区域与外层面板和前景按钮不同。"
+        ],
+        "unsuitableScenarios": [
+          "已靠清晰边界和布局分出输入功能时可省略装饰。"
+        ],
+        "prerequisites": [
+          "定义主题、背景和交互状态。"
+        ],
+        "componentTypes": [
+          "input"
+        ],
+        "projectConstraints": [
+          "完成配方中的 2 项质量复核。"
+        ]
+      }
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 150,
+        "pdfPage": 164,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=164",
+        "evidenceReference": "light-direction",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 155,
+        "pdfPage": 169,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=169",
+        "evidenceReference": "visual/raised-button",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 157,
+        "pdfPage": 171,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=171",
+        "evidenceReference": "visual/inset-well",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 167,
+        "pdfPage": 182,
+        "sectionTitle": "即使是平面设计也可以有深度",
+        "locator": "local-book:refactoring-ui-book#page=182",
+        "evidenceReference": "flat-depth",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 168,
+        "pdfPage": 183,
+        "sectionTitle": "即使是平面设计也可以有深度",
+        "locator": "local-book:refactoring-ui-book#page=183",
+        "evidenceReference": "visual/flat-surface",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 83,
+        "pdfPage": 92,
+        "sectionTitle": "避免模棱两可的间距",
+        "locator": "local-book:refactoring-ui-book#page=92",
+        "evidenceReference": "spacing-group",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 84,
+        "pdfPage": 93,
+        "sectionTitle": "避免模棱两可的间距",
+        "locator": "local-book:refactoring-ui-book#page=93",
+        "evidenceReference": "visual/form-gaps",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 60,
+        "pdfPage": 66,
+        "sectionTitle": "建立间距和尺寸系统",
+        "locator": "local-book:refactoring-ui-book#page=66",
+        "evidenceReference": "spacing-scale",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 64,
+        "pdfPage": 70,
+        "sectionTitle": "建立间距和尺寸系统",
+        "locator": "local-book:refactoring-ui-book#page=70",
+        "evidenceReference": "visual/spacing-scale",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 142,
+        "pdfPage": 156,
+        "sectionTitle": "无障碍并不一定意味着丑陋",
+        "locator": "local-book:refactoring-ui-book#page=156",
+        "evidenceReference": "contrast",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch5",
+        "printedPage": 142,
+        "pdfPage": 156,
+        "sectionTitle": "无障碍并不一定意味着丑陋",
+        "locator": "local-book:refactoring-ui-book#page=156",
+        "evidenceReference": "visual/contrast-rows",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 176,
+        "pdfPage": 191,
+        "sectionTitle": "文字需要一致的对比度",
+        "locator": "local-book:refactoring-ui-book#page=191",
+        "evidenceReference": "image-contrast",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 177,
+        "pdfPage": 193,
+        "sectionTitle": "文字需要一致的对比度",
+        "locator": "local-book:refactoring-ui-book#page=193",
+        "evidenceReference": "visual/image-overlay",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 179,
+        "pdfPage": 195,
+        "sectionTitle": "文字需要一致的对比度",
+        "locator": "local-book:refactoring-ui-book#page=195",
+        "evidenceReference": "visual/image-tint",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "4fd27004a64a51bd441b8e5f945ba3bf45c2e3b8d824672d3aee15c442fbd334",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 150,
+      "pdfPage": 164,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=164",
+      "evidenceReference": "light-direction",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 155,
+      "pdfPage": 169,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=169",
+      "evidenceReference": "visual/raised-button",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 157,
+      "pdfPage": 171,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=171",
+      "evidenceReference": "visual/inset-well",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 83,
+      "pdfPage": 92,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=92",
+      "evidenceReference": "spacing-group",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 84,
+      "pdfPage": 93,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=93",
+      "evidenceReference": "visual/form-gaps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

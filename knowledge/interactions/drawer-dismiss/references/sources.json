@@ -1,0 +1,320 @@
+{
+  "original": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Scrolling",
+      "sectionId": "scrolling",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#scrolling",
+      "verification": "article",
+      "sectionHash": "53b503cd0a0d1dfdf7c2cf1d7c2b204ac5df3d92836bfa398181674a84790a43",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Snap points",
+      "sectionId": "snap-points",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+      "verification": "article",
+      "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Background animation",
+      "sectionId": "background-animation",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#background-animation",
+      "verification": "article",
+      "sectionHash": "289e9ae6401d6bd4fa943420976367c01b699d1d846b0a1180cbff4530f401d6",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Inputs",
+      "sectionId": "inputs",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#inputs",
+      "verification": "article",
+      "sectionHash": "00444102fdb1879a348c8b3d53d2fe5f9ad9756fb62120b768385366490f868d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "滑动交互",
+      "sectionId": "滑动交互",
+      "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+      "verification": "article",
+      "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "连接",
+      "sectionId": "连接",
+      "locator": "https://wxad.design/abc/drawer#%E8%BF%9E%E6%8E%A5",
+      "verification": "article",
+      "sectionHash": "15379975504a0f4502e4e1a17120130f9338105d5827b77d9a0c7348317d3ab7",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "interaction/drawer-dismiss",
+    "kind": "interaction",
+    "name": "抽屉滚动与拖拽仲裁",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "drawer"
+    ],
+    "trigger": "用户在可滚动抽屉中向下拖动。",
+    "behavior": "Vaul 先让内容滚动，到顶后短暂阻止拖动，避免惯性意外关层。可选停靠点和快速甩动决定释放去向。设计垂点另外从越界和释放方向理解拖动分支。",
+    "animation": null,
+    "timing": null,
+    "easing": null,
+    "implementationTechniques": [
+      "technique/direct-drawer-transform"
+    ],
+    "accessibility": [
+      "提供可聚焦的关闭按钮和键盘关闭路径。"
+    ],
+    "performanceConstraints": [
+      "长列表与高速度滚动时复验拖拽交接。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "一条下拉手势可能意味着继续滚动，也可能意味着拖动面板。",
+        "designReasoning": "用滚动边界和短暂冷却交接手势；用距离及释放速度区分复位、停靠和关闭。",
+        "expectedOutcome": "避免惯性滚动到顶就误关，仍保留熟悉的甩动关闭路径。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "保留自然滚动和下拉退出。"
+        ],
+        "disadvantages": [
+          "冷却对极快的刻意下拉有延迟。"
+        ],
+        "implementationCost": "处理滚动祖先、阈值、速度、取消、输入键盘以及焦点。",
+        "structuralConstraints": [
+          "内容滚动与面板位移是独立层。"
+        ],
+        "performanceRisks": [
+          "在长内容上每帧修改继承性变量可能触发后代重算。"
+        ],
+        "accessibilityRisks": [
+          "保留明确关闭控件，拖动或动画不可成为唯一途径。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "移动端需要原生感的表单或分档浏览。"
+        ],
+        "unsuitableScenarios": [
+          "主要交互本身依赖纵向手势，或误关会丢数据。"
+        ],
+        "prerequisites": [
+          "按目标设备测量滚动与指针冲突。"
+        ],
+        "componentTypes": [
+          "drawer"
+        ],
+        "projectConstraints": [
+          "关闭阈值由项目实测；背景缩放可省略以满足动效和性能约束。"
+        ]
+      }
+    },
+    "fieldEvidenceLevels": {
+      "accessibility": "PRINCIPLE_DERIVED",
+      "performanceConstraints": "PRINCIPLE_DERIVED",
+      "implementationTechniques": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Scrolling",
+        "sectionId": "scrolling",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#scrolling",
+        "verification": "article",
+        "sectionHash": "53b503cd0a0d1dfdf7c2cf1d7c2b204ac5df3d92836bfa398181674a84790a43",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Snap points",
+        "sectionId": "snap-points",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+        "verification": "article",
+        "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Background animation",
+        "sectionId": "background-animation",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#background-animation",
+        "verification": "article",
+        "sectionHash": "289e9ae6401d6bd4fa943420976367c01b699d1d846b0a1180cbff4530f401d6",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Drag gesture",
+        "sectionId": "drag-gesture",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+        "verification": "article",
+        "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "emil",
+        "articleId": "emil/building-a-drawer-component",
+        "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+        "author": "Emil Kowalski",
+        "section": "Inputs",
+        "sectionId": "inputs",
+        "locator": "https://emilkowal.ski/ui/building-a-drawer-component#inputs",
+        "verification": "article",
+        "sectionHash": "00444102fdb1879a348c8b3d53d2fe5f9ad9756fb62120b768385366490f868d",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/drawer",
+        "articleUrl": "https://wxad.design/abc/drawer",
+        "author": "Aragakey.",
+        "section": "滑动交互",
+        "sectionId": "滑动交互",
+        "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+        "verification": "article",
+        "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/drawer",
+        "articleUrl": "https://wxad.design/abc/drawer",
+        "author": "Aragakey.",
+        "section": "连接",
+        "sectionId": "连接",
+        "locator": "https://wxad.design/abc/drawer#%E8%BF%9E%E6%8E%A5",
+        "verification": "article",
+        "sectionHash": "15379975504a0f4502e4e1a17120130f9338105d5827b77d9a0c7348317d3ab7",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "6cc915cfa0cca6ba6fe6982f89237e94538072c5030033e968a0071f08f10174",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [
+    {
+      "name": "vaul",
+      "version": "1.1.2",
+      "license": "MIT",
+      "github": "https://github.com/emilkowalski/vaul",
+      "documentation": "https://vaul.emilkowal.ski",
+      "checkedAt": "2026-12-01",
+      "status": "INTEGRATED_CHROMIUM_VERIFIED",
+      "licensePath": "libraries/vaul/LICENSE",
+      "peerDependencies": {
+        "react": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc",
+        "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc"
+      },
+      "maintenanceNote": "不再积极维护（官方 README）；固定版本作为历史实践参考。",
+      "checks": [
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE.md",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/README.md",
+          "httpStatus": 200
+        }
+      ],
+      "limitations": "仅验收 Chromium；真实 iOS 软键盘、读屏与其他浏览器未验证。",
+      "actualUsage": [
+        {
+          "knowledgeId": "pattern/floating-drawer",
+          "path": "knowledge/patterns/floating-drawer/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/drawer-dismiss",
+          "path": "knowledge/interactions/drawer-dismiss/implementation/Component.jsx"
+        }
+      ],
+      "verificationReport": "reports/acceptance-results.json"
+    }
+  ],
+  "currentAccessChecks": [
+    {
+      "url": "https://wxad.design/abc/drawer",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

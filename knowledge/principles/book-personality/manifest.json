@@ -1,0 +1,171 @@
+{
+  "id": "principle/book-personality",
+  "name": "以字体、色彩、圆角和语气形成一致个性",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "design-system"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 17,
+      "pdfPage": 20,
+      "sectionTitle": "选择个性",
+      "locator": "local-book:refactoring-ui-book#page=20",
+      "evidenceReference": "personality",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 18,
+      "pdfPage": 21,
+      "sectionTitle": "选择个性",
+      "locator": "local-book:refactoring-ui-book#page=21",
+      "evidenceReference": "visual/font-personality",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-personality/manifest.json",
+  "rulePath": "knowledge/principles/book-personality/rule.md",
+  "summary": "用上述四种信号共同表达产品气质，参考其他领域的设计。",
+  "implementationFiles": [
+    "knowledge/principles/book-personality/implementation/Component.jsx",
+    "knowledge/principles/book-personality/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-personality/implementation/styles.css",
+    "knowledge/principles/book-personality/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换编辑室与制版间，比较版式、字体与文案是否传达一致语气。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-personality/recommended",
+      "knowledgeId": "principle/book-personality",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-personality/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-personality/examples/recommended/Demo.jsx",
+      "description": "切换编辑室与制版间，比较版式、字体与文案是否传达一致语气。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-personality/avoid",
+      "knowledgeId": "principle/book-personality",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-personality/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-personality/examples/avoid/Demo.jsx",
+      "description": "两套样式都使用相同的制版措辞。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-personality/comparison",
+      "knowledgeId": "principle/book-personality",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-personality/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-personality/examples/comparison/Demo.jsx",
+      "description": "切换编辑室与制版间，比较版式、字体与文案是否传达一致语气。 对照观察：两套样式都使用相同的制版措辞。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-personality/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-personality/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-personality/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-personality/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-personality/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-personality/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "编辑工作室分栏样卡",
+    "operation": "切换编辑室与制版间，比较版式、字体与文案是否传达一致语气。",
+    "avoid": "两套样式都使用相同的制版措辞。",
+    "libraryBindings": [
+      "antd#Card"
+    ],
+    "stock": "antd#Card",
+    "stockEvidence": "Ant Card 的 tabList 原生处理内容栏目切换。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-personality/implementation/Component.jsx#HouseStyleCard",
+    "report": "reports/component-interactions/index.html#rule-74",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

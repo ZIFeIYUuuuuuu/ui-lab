@@ -1,0 +1,11 @@
+import { spawn } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { homedir } from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = fileURLToPath(new URL('../', import.meta.url));
+const bundled = path.join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node');
+const runtime = process.platform === 'darwin' && process.execPath.includes('/ChatGPT.app/') && existsSync(bundled) ? bundled : process.execPath;
+const child = spawn(runtime, [path.join(root, 'node_modules/vite/bin/vite.js'), ...process.argv.slice(2)], { cwd: root, stdio: 'inherit' });
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => child.kill(signal));
+child.on('exit', code => process.exit(code ?? 1));

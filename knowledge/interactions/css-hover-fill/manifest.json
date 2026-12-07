@@ -1,0 +1,152 @@
+{
+  "id": "interaction/css-hover-fill",
+  "name": "CSS 伪元素悬停过渡",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "codrops",
+      "articleId": "codrops/button-hover-animations",
+      "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+      "author": "Manoela Ilic",
+      "section": "Pan 按钮的悬停填充",
+      "sectionId": "hover-fill-demo",
+      "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L208-L230",
+      "verification": "publisher-demo",
+      "sectionHash": "35feea4a3c19e90c3973c0ff72259e533c3c80a843d36b2a8f33672ec05b60aa",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/css-hover-fill/manifest.json",
+  "rulePath": "knowledge/interactions/css-hover-fill/rule.md",
+  "summary": "伪元素填充层向上移开，按钮文本与变化中的背景保持区分。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/css-hover-fill/recommended",
+      "knowledgeId": "interaction/css-hover-fill",
+      "variant": "recommended",
+      "path": "knowledge/interactions/css-hover-fill/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/css-hover-fill/examples/recommended/Demo.jsx",
+      "description": "鼠标悬停或键盘聚焦下载按钮，激活后核对下载与邻近行的位置。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/css-hover-fill/avoid",
+      "knowledgeId": "interaction/css-hover-fill",
+      "variant": "avoid",
+      "path": "knowledge/interactions/css-hover-fill/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/css-hover-fill/examples/avoid/Demo.jsx",
+      "description": "采用更长的按钮过渡，动作释放后仍需等待外观复原。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/css-hover-fill/comparison",
+      "knowledgeId": "interaction/css-hover-fill",
+      "variant": "comparison",
+      "path": "knowledge/interactions/css-hover-fill/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/css-hover-fill/examples/comparison/Demo.jsx",
+      "description": "鼠标悬停或键盘聚焦下载按钮，激活后核对下载与邻近行的位置。 对照观察：采用更长的按钮过渡，动作释放后仍需等待外观复原。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/css-hover-fill/implementation/Component.jsx",
+    "knowledge/interactions/css-hover-fill/examples/recommended/Demo.jsx",
+    "knowledge/interactions/css-hover-fill/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/interaction--css-hover-fill/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/evidence/interaction--css-hover-fill/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/evidence/interaction--css-hover-fill/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/evidence/interaction--css-hover-fill/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/evidence/interaction--css-hover-fill/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "operation": "鼠标悬停或键盘聚焦下载按钮，激活后核对下载与邻近行的位置。",
+    "duration": {
+      "default": 300,
+      "unit": "ms",
+      "scope": "本地示例参数；仅动效/Toast组件使用"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "规则索引下载键",
+    "operation": "鼠标悬停或键盘聚焦下载按钮，激活后核对下载与邻近行的位置。",
+    "avoid": "采用更长的按钮过渡，动作释放后仍需等待外观复原。",
+    "libraryBindings": [
+      "@mui/material/Fab#Fab",
+      "virtual:fieldnotes-catalog#rules.length"
+    ],
+    "stock": "@mui/material/Fab#Fab",
+    "stockEvidence": "MUI Fab 提供悬停、键盘聚焦、涟漪与激活，下载内容来自知识目录。"
+  },
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/interactions/css-hover-fill/implementation/Component.jsx#RuleDownload",
+    "report": "reports/component-interactions/index.html#rule-10",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

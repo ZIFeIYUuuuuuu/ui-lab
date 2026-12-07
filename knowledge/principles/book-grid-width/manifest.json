@@ -1,0 +1,179 @@
+{
+  "id": "principle/book-grid-width",
+  "name": "固定、限宽和流体按内容选用",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "sidebar",
+    "grid"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 72,
+      "pdfPage": 79,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=79",
+      "evidenceReference": "grid-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 78,
+      "pdfPage": 86,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=86",
+      "evidenceReference": "visual/card-max",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-grid-width/manifest.json",
+  "rulePath": "knowledge/principles/book-grid-width/rule.md",
+  "summary": "侧栏可在合理条件下固定宽度，由主区吸收剩余空间；登录卡按内容设上限，小屏再收缩。",
+  "implementationFiles": [
+    "knowledge/principles/book-grid-width/implementation/Component.jsx",
+    "knowledge/principles/book-grid-width/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-grid-width/implementation/styles.css",
+    "knowledge/principles/book-grid-width/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/Spacing.jsx",
+    "knowledge/shared/quality-book/spacing.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-resizable-panels",
+      "version": "4.27.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动工作区分隔柄并切换交付记录，检查固定栏与流体栏。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-grid-width/recommended",
+      "knowledgeId": "principle/book-grid-width",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-grid-width/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-grid-width/examples/recommended/Demo.jsx",
+      "description": "拖动工作区分隔柄并切换交付记录，检查固定栏与流体栏。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-grid-width/avoid",
+      "knowledgeId": "principle/book-grid-width",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-grid-width/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-grid-width/examples/avoid/Demo.jsx",
+      "description": "固定比例导致窄栏溢出。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-grid-width/comparison",
+      "knowledgeId": "principle/book-grid-width",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-grid-width/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-grid-width/examples/comparison/Demo.jsx",
+      "description": "拖动工作区分隔柄并切换交付记录，检查固定栏与流体栏。 对照观察：固定比例导致窄栏溢出。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-resizable-panels": "4.27.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-grid-width/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-grid-width/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-grid-width/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-grid-width/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-grid-width/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-grid-width/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "固定与流体列工作区",
+    "operation": "拖动工作区分隔柄并切换交付记录，检查固定栏与流体栏。",
+    "avoid": "固定比例导致窄栏溢出。",
+    "libraryBindings": [
+      "react-resizable-panels#Group",
+      "react-resizable-panels#Panel",
+      "react-resizable-panels#Separator"
+    ],
+    "stock": "react-resizable-panels#Group",
+    "stockEvidence": "react-resizable-panels"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/Spacing.jsx#ColumnModes",
+    "report": "reports/component-interactions/index.html#rule-87",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "technique/direct-drawer-transform",
+  "name": "拖拽时直接更新抽屉 transform",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "interaction/drawer-dismiss",
+    "recipe/filter-drawer"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/direct-drawer-transform/manifest.json",
+  "rulePath": "knowledge/techniques/direct-drawer-transform/rule.md",
+  "summary": "页面内容较多时，在被拖拽的容器上直接更新位移以减少变量继承引起的样式计算。",
+  "recommendedExamples": [
+    {
+      "id": "technique/direct-drawer-transform/recommended",
+      "knowledgeId": "technique/direct-drawer-transform",
+      "variant": "recommended",
+      "path": "knowledge/techniques/direct-drawer-transform/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/recommended/Demo.jsx",
+      "description": "打开装订索引，观察开合时菜单本体与文稿表面的实际位移，并比较两者的移动范围。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/direct-drawer-transform/avoid",
+      "knowledgeId": "technique/direct-drawer-transform",
+      "variant": "avoid",
+      "path": "knowledge/techniques/direct-drawer-transform/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/avoid/Demo.jsx",
+      "description": "推挤模式同时移动主文稿，扩大受影响的区域。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/direct-drawer-transform/comparison",
+      "knowledgeId": "technique/direct-drawer-transform",
+      "variant": "comparison",
+      "path": "knowledge/techniques/direct-drawer-transform/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/comparison/Demo.jsx",
+      "description": "打开装订索引，观察开合时菜单本体与文稿表面的实际位移，并比较两者的移动范围。 对照观察：推挤模式同时移动主文稿，扩大受影响的区域。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx",
+    "knowledge/techniques/direct-drawer-transform/examples/recommended/Demo.jsx",
+    "knowledge/techniques/direct-drawer-transform/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@ionic/react",
+      "version": "9.0.14",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/technique--direct-drawer-transform/reduced-mobile.png"
+    }
+  ],
+  "parameters": {
+    "operation": "打开装订索引，观察开合时菜单本体与文稿表面的实际位移，并比较两者的移动范围。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "抽屉位移观测台",
+    "operation": "打开装订索引，观察开合时菜单本体与文稿表面的实际位移，并比较两者的移动范围。",
+    "avoid": "推挤模式同时移动主文稿，扩大受影响的区域。",
+    "libraryBindings": [
+      "@ionic/react#IonMenu"
+    ],
+    "stock": "@ionic/react#IonMenu",
+    "stockEvidence": "IonMenu 自带边缘拖动、打开关闭和 compositor 动画。项目只读取浏览器计算样式。"
+  },
+  "runtimeVersions": {
+    "@ionic/react": "9.0.14",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx#PanelTravel",
+    "report": "reports/component-interactions/index.html#rule-12",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

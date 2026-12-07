@@ -1,0 +1,224 @@
+{
+  "id": "quality-rule/book-empty-path",
+  "name": "空状态下一步",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "empty-state",
+    "table"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-empty-state"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 203,
+      "pdfPage": 219,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=219",
+      "evidenceReference": "empty-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 204,
+      "pdfPage": 220,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=220",
+      "evidenceReference": "visual/first-use",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 205,
+      "pdfPage": 221,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=221",
+      "evidenceReference": "visual/empty-filters",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "enrich-defaults",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "visual/icon-default",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-empty-path/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-empty-path/rule.md",
+  "summary": "分别加载首次空数据、搜索无结果、错误和权限场景，验证说明、可用动作和键盘顺序。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-empty-path/implementation/Component.jsx",
+    "knowledge/quality-rules/book-empty-path/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-empty-path/implementation/styles.css",
+    "knowledge/quality-rules/book-empty-path/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@uppy/core",
+      "version": "6.3.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "@uppy/react",
+      "version": "6.1.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换查看权限，编辑时将知识目录 JSON 导入收件台，再筛选校样。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-empty-path/recommended",
+      "knowledgeId": "quality-rule/book-empty-path",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-empty-path/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-empty-path/examples/recommended/Demo.jsx",
+      "description": "切换查看权限，编辑时将知识目录 JSON 导入收件台，再筛选校样。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-empty-path/avoid",
+      "knowledgeId": "quality-rule/book-empty-path",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-empty-path/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-empty-path/examples/avoid/Demo.jsx",
+      "description": "只读、首次使用与无结果采用泛化提示。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-empty-path/comparison",
+      "knowledgeId": "quality-rule/book-empty-path",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-empty-path/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-empty-path/examples/comparison/Demo.jsx",
+      "description": "切换查看权限，编辑时将知识目录 JSON 导入收件台，再筛选校样。 对照观察：只读、首次使用与无结果采用泛化提示。"
+    }
+  ],
+  "runtimeVersions": {
+    "@uppy/core": "6.3.2",
+    "@uppy/react": "6.1.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-empty-path/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-empty-path/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-empty-path/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-empty-path/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-empty-path/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-empty-path/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "带权限和恢复路径的文件收件台",
+    "operation": "切换查看权限，编辑时将知识目录 JSON 导入收件台，再筛选校样。",
+    "avoid": "只读、首次使用与无结果采用泛化提示。",
+    "libraryBindings": [
+      "@uppy/core#Uppy",
+      "@uppy/react/dashboard#Dashboard"
+    ],
+    "stock": "@uppy/react/dashboard#Dashboard",
+    "stockEvidence": "Uppy Dashboard 接管文件选择、拖放、限制与文件队列，业务只处理权限和真实 JSON 导入。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-empty-path/implementation/Component.jsx#ImportWorkspace",
+    "report": "reports/component-interactions/index.html#rule-142",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

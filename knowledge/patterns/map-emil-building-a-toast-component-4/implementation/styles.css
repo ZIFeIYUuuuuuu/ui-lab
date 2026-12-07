@@ -1,0 +1,10 @@
+@import "../../../shared/fieldnotes/styles.css";
+.qe-toast-frame { position:relative; min-height:210px; }
+.qe-toast-index[data-expanded=true] .qe-toast-frame { min-height:300px; }
+.qe-toast-index [data-sonner-toaster] { position:absolute!important; bottom:0!important; right:0!important; width:min(100%,340px); }
+.qe-toast-index[data-overlap=true][data-expanded=true] [data-sonner-toast][data-mounted=true][data-removed=false] { transform:none!important; }
+@media (prefers-reduced-motion: reduce) {
+  .qe-toast-index [data-sonner-toast] { transition-duration:.01ms!important; }
+}
+
+.stock-notices .ant-notification{position:absolute!important;max-width:calc(100% - 16px);inset-inline-end:8px!important}.stock-notices .ant-notification-notice-wrapper{max-width:100%}

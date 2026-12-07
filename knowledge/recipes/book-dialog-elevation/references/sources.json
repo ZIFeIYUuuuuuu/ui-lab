@@ -1,0 +1,568 @@
+{
+  "originalRecord": {
+    "id": "recipe/book-dialog-elevation",
+    "name": "Dialog 高程",
+    "kind": "recipe",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "dialog"
+    ],
+    "targetComponent": "dialog",
+    "targetScenario": "模态确认看起来和普通页面块一样。",
+    "principles": [
+      "principle/book-elevation",
+      "principle/book-two-shadows",
+      "principle/book-action-semantics"
+    ],
+    "patterns": [
+      "pattern/book-hierarchy",
+      "pattern/book-elevation"
+    ],
+    "interactions": [],
+    "techniques": [],
+    "qualityRules": [
+      "quality-rule/book-depth-scale",
+      "quality-rule/book-action-weight"
+    ],
+    "confidence": "medium",
+    "constraints": [
+      "遮罩会弱化上下文，大模糊在部分设备有成本。"
+    ],
+    "accessibilityRules": [
+      "模态标题、适当初始焦点、Escape 和关闭后焦点回归独立于视觉层。"
+    ],
+    "implementationHints": [
+      "对照现有 modal 原语，把遮罩、surface 和阴影 token 分开；浅、暗主题分别检查接触影与扩散影。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "后台任务与前景确认争夺注意。",
+        "designReasoning": "以可辨的表面和高程分隔任务焦点，避免仅堆大阴影。",
+        "expectedOutcome": "打开后清晰识别当前阻断流程。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "打开后清晰识别当前阻断流程。"
+        ],
+        "disadvantages": [
+          "遮罩会弱化上下文，大模糊在部分设备有成本。"
+        ],
+        "implementationCost": "复用现有组件原语并检查真实状态和宽度。",
+        "structuralConstraints": [
+          "先确认业务真的需阻断。"
+        ],
+        "performanceRisks": [
+          "在目标设备确认遮罩和大范围模糊的渲染开销。"
+        ],
+        "accessibilityRisks": [
+          "模态标题、适当初始焦点、Escape 和关闭后焦点回归独立于视觉层。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "模态确认看起来和普通页面块一样。"
+        ],
+        "unsuitableScenarios": [
+          "短暂非模态提示不必占据页面最高注意力。"
+        ],
+        "prerequisites": [
+          "先确认业务真的需阻断。"
+        ],
+        "componentTypes": [
+          "dialog"
+        ],
+        "projectConstraints": [
+          "完成配方中的 2 项质量复核。"
+        ]
+      }
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 158,
+        "pdfPage": 173,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=173",
+        "evidenceReference": "elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 159,
+        "pdfPage": 174,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=174",
+        "evidenceReference": "visual/menu-elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 160,
+        "pdfPage": 175,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=175",
+        "evidenceReference": "visual/dialog-elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 163,
+        "pdfPage": 178,
+        "sectionTitle": "阴影有两个部分",
+        "locator": "local-book:refactoring-ui-book#page=178",
+        "evidenceReference": "two-shadows",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 164,
+        "pdfPage": 179,
+        "sectionTitle": "阴影有两个部分",
+        "locator": "local-book:refactoring-ui-book#page=179",
+        "evidenceReference": "visual/dual-shadows",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 166,
+        "pdfPage": 181,
+        "sectionTitle": "阴影有两个部分",
+        "locator": "local-book:refactoring-ui-book#page=181",
+        "evidenceReference": "visual/shadow-scale",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 52,
+        "pdfPage": 58,
+        "sectionTitle": "语义是次要的",
+        "locator": "local-book:refactoring-ui-book#page=58",
+        "evidenceReference": "action-semantics",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 54,
+        "pdfPage": 60,
+        "sectionTitle": "语义是次要的",
+        "locator": "local-book:refactoring-ui-book#page=60",
+        "evidenceReference": "visual/destructive-levels",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 30,
+        "pdfPage": 34,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=34",
+        "evidenceReference": "importance",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 30,
+        "pdfPage": 34,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=34",
+        "evidenceReference": "visual/dashboard-before",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 31,
+        "pdfPage": 35,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=35",
+        "evidenceReference": "visual/dashboard-after",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 32,
+        "pdfPage": 36,
+        "sectionTitle": "尺寸并不代表一切",
+        "locator": "local-book:refactoring-ui-book#page=36",
+        "evidenceReference": "size-weight",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 33,
+        "pdfPage": 37,
+        "sectionTitle": "尺寸并不代表一切",
+        "locator": "local-book:refactoring-ui-book#page=37",
+        "evidenceReference": "visual/weight-color",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 167,
+        "pdfPage": 182,
+        "sectionTitle": "即使是平面设计也可以有深度",
+        "locator": "local-book:refactoring-ui-book#page=182",
+        "evidenceReference": "flat-depth",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 168,
+        "pdfPage": 183,
+        "sectionTitle": "即使是平面设计也可以有深度",
+        "locator": "local-book:refactoring-ui-book#page=183",
+        "evidenceReference": "visual/flat-surface",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 170,
+        "pdfPage": 185,
+        "sectionTitle": "重叠元素创建图层",
+        "locator": "local-book:refactoring-ui-book#page=185",
+        "evidenceReference": "overlap",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 171,
+        "pdfPage": 186,
+        "sectionTitle": "重叠元素创建图层",
+        "locator": "local-book:refactoring-ui-book#page=186",
+        "evidenceReference": "visual/overlap-card",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:12:26.276Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "9208fa8d9b2d7ec474446bb63510c2ae5b75e797796df0cefc4fb0d40dd3d3b8",
+    "version": 3,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 163,
+      "pdfPage": 178,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=178",
+      "evidenceReference": "two-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 164,
+      "pdfPage": 179,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=179",
+      "evidenceReference": "visual/dual-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 166,
+      "pdfPage": 181,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=181",
+      "evidenceReference": "visual/shadow-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 170,
+      "pdfPage": 185,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=185",
+      "evidenceReference": "overlap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 171,
+      "pdfPage": 186,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=186",
+      "evidenceReference": "visual/overlap-card",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:12:26.276Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

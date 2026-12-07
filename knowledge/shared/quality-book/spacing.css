@@ -1,0 +1,27 @@
+.qspace-jobs { display: grid; margin-top: 8px; }
+.qspace-jobs button { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; }
+.qspace-jobs button > span { font-size: .85em; }
+.fn-lab .qspace-form { display: grid; margin-top: 8px; }
+.qspace-form label, .qspace-form > div { display: grid; min-width: 0; }
+.qspace-facts { display: grid; margin-top: 8px; }
+.qspace-facts div { display: grid; }
+.qspace-facts dt, .qspace-facts dd { margin: 0; }
+.qspace-facts dt { font-weight: 650; }
+.qspace-facts [data-selected=true] { border-inline-start: 3px solid #3c6e57; padding-inline-start: 6px; }
+.qspace-fieldset { border: 0; padding-inline: 0; margin: 0; }
+.qspace-fieldset legend { font-weight: 700; }
+.fn-lab .qspace-fieldset p { color: #486156; margin-top: 3px; font-size: .85em; }
+.qspace-shipping { gap: 19px; }
+.qspace-shipping > div { gap: 4px; }
+.qspace-shipping[data-dense=true] { gap: 7px; }
+.qspace-shipping[data-dense=true] > div { gap: 7px; }
+.qspace-shipping [aria-invalid=true] { border-color: #a34141; }
+.qspace-form small { min-height: 1.5em; font-size: .82em; }
+.qspace-stage { max-width: 100%; overflow: auto; margin-top: 8px; border: 1px dashed #98b39c; }
+.qspace-grid { display: grid; grid-template-columns: minmax(90px, .42fr) minmax(110px, 1fr); gap: 6px; }
+.qspace-grid[data-fixed=true] { grid-template-columns: 176px 244px; }
+.qspace-grid nav { display: grid; align-content: start; gap: 4px; min-width: 0; }
+.qspace-pattern { width: min(100%, 31em); margin-inline: auto; }
+.qspace-pattern[data-rigid=true] { width: 370px; }
+.qspace-width-test[data-rigid=true] { width: 400px; }
+.qspace-width-test label { display: block; }

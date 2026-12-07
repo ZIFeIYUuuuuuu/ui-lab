@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "interaction/map-wxad-functional-motion-5",
+    "name": "区分按下预反馈和真实选中",
+    "componentTypes": [
+      "button",
+      "checkbox"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "micro-interactions",
+      "applicability": "需要让按钮、开关的即时反馈和提交结果独立时",
+      "implementation": "视觉按压随按下与松手切换，状态更新遵循激活或取消规则。",
+      "tradeOff": "强烈按压会被误认成操作已经完成。",
+      "counterexample": "请求还在等待时用成功色永久标记选中。"
+    },
+    "kind": "interaction",
+    "trigger": "需要让按钮、开关的即时反馈和提交结果独立时",
+    "behavior": "案例将手指或指针仍按住时的局部变化与最终控件状态区分。",
+    "animation": null,
+    "timing": null,
+    "easing": null,
+    "implementationTechniques": [],
+    "accessibility": [],
+    "performanceConstraints": [],
+    "fieldEvidenceLevels": {
+      "trigger": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/functional-motion",
+        "articleUrl": "https://wxad.design/abc/functional-motion",
+        "author": "Aragakey.",
+        "section": "细致的交互反馈：Checkbox / Switch",
+        "sectionId": "细致的交互反馈：checkbox-/-switch",
+        "locator": "https://wxad.design/abc/functional-motion#%E7%BB%86%E8%87%B4%E7%9A%84%E4%BA%A4%E4%BA%92%E5%8F%8D%E9%A6%88%EF%BC%9Acheckbox-%2F-switch",
+        "verification": "article",
+        "sectionHash": "f549f0b902d705e0a766c4c4c2173d679e6eecd988d43b257cc6a9852f57466f",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "47ca1f6b0ab1a811caabe844642b80559ed98d4449c0571c5706b329b1d77e5d",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "细致的交互反馈：Checkbox / Switch",
+      "sectionId": "细致的交互反馈：checkbox-/-switch",
+      "locator": "https://wxad.design/abc/functional-motion#%E7%BB%86%E8%87%B4%E7%9A%84%E4%BA%A4%E4%BA%92%E5%8F%8D%E9%A6%88%EF%BC%9Acheckbox-%2F-switch",
+      "verification": "article",
+      "sectionHash": "f549f0b902d705e0a766c4c4c2173d679e6eecd988d43b257cc6a9852f57466f",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

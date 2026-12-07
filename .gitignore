@@ -1,0 +1,56 @@
+# Package installs, builds and tooling caches at any depth.
+node_modules/
+dist/
+.vite/
+.pnpm-store/
+.ui-lab-build-*/
+__pycache__/
+
+# Machine settings, credentials and logs.
+.DS_Store
+.env
+.env.*
+*.log
+
+# Workbench state and per-job generated pages.
+/workbench/.local/
+/workbench/motion/results/
+
+# Reports are opt-in. Keep authored reports, verification scripts, and
+# summaries used by the knowledge catalog; raw recordings and traces stay local.
+/reports/**/*
+!/reports/**/
+!/reports/**/*.md
+!/reports/**/*.mjs
+!/reports/source-*.json
+!/reports/*-source-checks.json
+!/reports/*-baseline.json
+!/reports/browser-results.json
+!/reports/acceptance-results.json
+!/reports/phase-2-acceptance-results.json
+!/reports/remaining-acceptance.json
+!/reports/component-interactions/*.json
+!/reports/component-interactions/index.html
+!/reports/component-similarity/index.html
+!/reports/component-similarity/*.json
+!/reports/component-similarity/entry-comparison.png
+!/reports/quality-evolution/routes-independent-components-*.json
+!/reports/evidence/*/results.json
+!/reports/phase-2-evidence/*/*.json
+!/reports/remaining-evidence/*/results.json
+
+# Browser handoff input and the standalone motion studies' source assets.
+!/reports/quality-evolution/evidence/iteration-1-motion/map-wxad-wxad-21--recommended.png
+!/reports/workbench-motion-studies/**/*.html
+!/reports/workbench-motion-studies/**/*.js
+!/reports/workbench-motion-studies/**/*.jsx
+!/reports/workbench-motion-studies/**/*.css
+!/reports/workbench-motion-studies/assets/*.png
+!/reports/workbench-motion-studies/assets/*.webp
+!/reports/workbench-motion-studies/assets/*.json
+!/reports/workbench-motion-studies/assets/*.rle
+
+# Never pick up per-run prompts or files from these scratch directories.
+/reports/workbench-runs/
+/reports/workbench-motion/*/
+/reports/workbench-frontend-audit-*/evidence/

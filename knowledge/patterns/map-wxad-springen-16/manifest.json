@@ -1,0 +1,157 @@
+{
+  "id": "pattern/map-wxad-springen-16",
+  "name": "相邻工具共享提示层和短宽限",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "button",
+    "tooltip"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "工具提示 Tooltip",
+      "sectionId": "工具提示-tooltip",
+      "locator": "https://wxad.design/abc/springen#%E5%B7%A5%E5%85%B7%E6%8F%90%E7%A4%BA-tooltip",
+      "verification": "article",
+      "sectionHash": "716518a2d474559ae617b9300d6c614ed7e5b1bf7c845ce37df122e5ea96f819",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-springen-16/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-springen-16/rule.md",
+  "summary": "示例保留离开后的短窗口，移入相邻按钮时沿用浮层和位置反馈。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-springen-16/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-springen-16/examples/recommended/Demo.jsx",
+    "knowledge/patterns/map-wxad-springen-16/implementation/styles.css",
+    "knowledge/patterns/map-wxad-springen-16/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-tooltip",
+      "version": "6.0.13",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "从原寸滑向放大或用 Tab 切换，观察复用的浮层和关闭宽限。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-springen-16/recommended",
+      "knowledgeId": "pattern/map-wxad-springen-16",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-springen-16/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/recommended/Demo.jsx",
+      "description": "从原寸滑向放大或用 Tab 切换，观察复用的浮层和关闭宽限。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-springen-16/avoid",
+      "knowledgeId": "pattern/map-wxad-springen-16",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-springen-16/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/avoid/Demo.jsx",
+      "description": "各工具使用独立说明层并立即关闭。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-springen-16/comparison",
+      "knowledgeId": "pattern/map-wxad-springen-16",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-springen-16/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/comparison/Demo.jsx",
+      "description": "从原寸滑向放大或用 Tab 切换，观察复用的浮层和关闭宽限。 对照观察：各工具使用独立说明层并立即关闭。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-tooltip": "6.0.13",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-16/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "共享锚点工具提示",
+    "operation": "从原寸滑向放大或用 Tab 切换，观察复用的浮层和关闭宽限。",
+    "avoid": "各工具使用独立说明层并立即关闭。",
+    "libraryBindings": [
+      "react-tooltip#Tooltip"
+    ],
+    "stock": "react-tooltip#Tooltip",
+    "stockEvidence": "ReactTooltip 直接持有锚点事件、浮层、定位及延时。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/map-wxad-springen-16/implementation/Component.jsx#SharedToolbarTip",
+    "report": "reports/component-interactions/index.html#rule-43",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

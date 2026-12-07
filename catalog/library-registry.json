@@ -1,0 +1,1713 @@
+[
+  {
+    "name": "@radix-ui/react-dialog",
+    "version": "1.1.15",
+    "license": "MIT",
+    "github": "https://github.com/radix-ui/primitives",
+    "documentation": "https://radix-ui.com/primitives",
+    "repositoryArchived": false,
+    "lastPush": "2026-10-14T21:52:47Z",
+    "checkedAt": "2026-12-01",
+    "status": "INTEGRATED",
+    "licensePath": "libraries/radix-ui-react-dialog/LICENSE",
+    "peerDependencies": {
+      "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+      "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+      "@types/react": "*",
+      "@types/react-dom": "*"
+    },
+    "limitations": "浏览器、输入设备与 reduced-motion 需本地实测；不构成跨浏览器兼容性认证。",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/dialog-primitive-focus",
+        "path": "knowledge/techniques/dialog-primitive-focus/implementation/Component.jsx"
+      }
+    ],
+    "verificationReport": "reports/acceptance-results.json",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "vaul",
+    "version": "1.1.2",
+    "license": "MIT",
+    "github": "https://github.com/emilkowalski/vaul",
+    "documentation": "https://vaul.emilkowal.ski/",
+    "checkedAt": "2026-12-01",
+    "status": "INTEGRATED",
+    "licensePath": "libraries/vaul/LICENSE",
+    "peerDependencies": {
+      "react": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc",
+      "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc"
+    },
+    "maintenanceNote": "不再积极维护（官方 README）；固定版本作为历史实践参考。",
+    "checks": [
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE.md",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/README.md",
+        "httpStatus": 200
+      }
+    ],
+    "limitations": "仅验收 Chromium；真实 iOS 软键盘、读屏与其他浏览器未验证。",
+    "actualUsage": [
+      {
+        "knowledgeId": "interaction/drawer-dismiss",
+        "path": "knowledge/interactions/drawer-dismiss/implementation/Component.jsx"
+      }
+    ],
+    "verificationReport": "reports/acceptance-results.json",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "sonner",
+    "version": "2.0.7",
+    "license": "MIT",
+    "github": "https://github.com/emilkowalski/sonner",
+    "documentation": "https://sonner.emilkowal.ski/",
+    "checkedAt": "2026-12-01",
+    "status": "INTEGRATED",
+    "licensePath": "libraries/sonner/LICENSE",
+    "peerDependencies": {
+      "react": "^18.0.0 || ^19.0.0 || ^19.0.0-rc",
+      "react-dom": "^18.0.0 || ^19.0.0 || ^19.0.0-rc"
+    },
+    "maintenanceNote": "官方 README 已核对；GitHub API 受 rate limit 限制，无法核实最新提交日期。",
+    "checks": [
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/LICENSE.md",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/LICENSE",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/emilkowalski/sonner/main/README.md",
+        "httpStatus": 200
+      }
+    ],
+    "limitations": "仅验收 Chromium；真实 iOS 软键盘、读屏与其他浏览器未验证。",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/stacked-toast",
+        "path": "knowledge/patterns/stacked-toast/implementation/Component.jsx"
+      }
+    ],
+    "verificationReport": "reports/acceptance-results.json",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@floating-ui/react",
+    "version": "0.27.16",
+    "license": "MIT",
+    "licensePath": "libraries/floating-ui-react/LICENSE",
+    "github": "https://github.com/floating-ui/floating-ui",
+    "documentation": "https://floating-ui.com/docs/react",
+    "checkedAt": "2026-12-01",
+    "status": "AVAILABLE",
+    "maintenanceNote": "官方仓库与文档可访问；固定实际安装版本，未将发布时间或 star 数当作维护保证。",
+    "peerDependencies": {
+      "react": ">=17.0.0",
+      "react-dom": ">=17.0.0"
+    },
+    "actualUsage": [],
+    "limitations": "本批仅真实 Chromium；浏览器矩形、可滚动边界与焦点策略仍需按目标产品验证。",
+    "verificationReport": "reports/phase-2-acceptance-results.json",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "motion",
+    "version": "14.14.0",
+    "license": "MIT",
+    "github": "https://github.com/motiondivision/motion",
+    "documentation": "https://motion.dev/docs/react",
+    "licensePath": "libraries/motion/LICENSE.md",
+    "status": "AVAILABLE",
+    "peerDependencies": {
+      "react": "^18.0.0 || ^19.0.0",
+      "react-dom": "^18.0.0 || ^19.0.0",
+      "remix": "^3.1.0"
+    },
+    "actualUsage": [],
+    "verificationReport": "reports/quality-evolution/motion-quality-report.md",
+    "limitations": "局部物理反馈、轨道反向与共享图像。原生语义负责焦点、激活和可访问状态。",
+    "verificationReports": [
+      "reports/quality-evolution/evidence/iteration-1-motion/results.json",
+      "reports/quality-evolution/evidence/publication-v3-retest/publication-checks.json"
+    ],
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@mui/material",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/action-hierarchy",
+        "path": "knowledge/principles/action-hierarchy/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/functional-motion",
+        "path": "knowledge/principles/functional-motion/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "interaction/css-hover-fill",
+        "path": "knowledge/interactions/css-hover-fill/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/adaptive-popover",
+        "path": "knowledge/patterns/adaptive-popover/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+        "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/map-wxad-springen-6",
+        "path": "knowledge/patterns/map-wxad-springen-6/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+        "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-emil-train-your-judgement-9",
+        "path": "knowledge/principles/map-emil-train-your-judgement-9/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/compact-action-card",
+        "path": "knowledge/recipes/compact-action-card/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-weight-contrast",
+        "path": "knowledge/principles/book-weight-contrast/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-choose-fonts",
+        "path": "knowledge/principles/book-choose-fonts/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-elevation",
+        "path": "knowledge/principles/book-elevation/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-flat-depth",
+        "path": "knowledge/principles/book-flat-depth/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-dialog-elevation",
+        "path": "knowledge/recipes/book-dialog-elevation/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-drawer-layering",
+        "path": "knowledge/recipes/book-drawer-layering/implementation/Component.jsx"
+      }
+    ],
+    "version": "9.6.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://mui.com/material-ui/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "cmdk",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/frequent-actions",
+        "path": "knowledge/principles/frequent-actions/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.1.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/pacocoursey/cmdk#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@mantine/core",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/calibrate-design-language",
+        "path": "knowledge/principles/calibrate-design-language/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/floating-drawer",
+        "path": "knowledge/patterns/floating-drawer/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "interaction/map-emil-7-practical-animation-tips-2",
+        "path": "knowledge/interactions/map-emil-7-practical-animation-tips-2/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-emil-good-vs-great-animations-2",
+        "path": "knowledge/principles/map-emil-good-vs-great-animations-2/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-feature-first",
+        "path": "knowledge/principles/book-feature-first/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-build-iterate",
+        "path": "knowledge/principles/book-build-iterate/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-importance",
+        "path": "knowledge/principles/book-importance/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-labels",
+        "path": "knowledge/principles/book-labels/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-semantic-structure",
+        "path": "knowledge/principles/book-semantic-structure/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-fit-content",
+        "path": "knowledge/principles/book-fit-content/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-independent-sizing",
+        "path": "knowledge/principles/book-independent-sizing/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-palette-families",
+        "path": "knowledge/principles/book-palette-families/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-neutral-temperature",
+        "path": "knowledge/principles/book-neutral-temperature/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-light-direction",
+        "path": "knowledge/principles/book-light-direction/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-photo-quality",
+        "path": "knowledge/principles/book-photo-quality/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-background-treatment",
+        "path": "knowledge/principles/book-background-treatment/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-empty-state",
+        "path": "knowledge/principles/book-empty-state/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-hierarchy",
+        "path": "knowledge/patterns/book-hierarchy/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-palette",
+        "path": "knowledge/patterns/book-palette/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-accent",
+        "path": "knowledge/patterns/book-accent/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-quiet-separation",
+        "path": "knowledge/patterns/book-quiet-separation/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-theme-contrast",
+        "path": "knowledge/quality-rules/book-theme-contrast/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-input-inset",
+        "path": "knowledge/recipes/book-input-inset/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-color-scale",
+        "path": "knowledge/recipes/book-color-scale/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-empty-state",
+        "path": "knowledge/recipes/book-empty-state/implementation/Component.jsx"
+      }
+    ],
+    "version": "9.8.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://mantine.dev/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-aria-components",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-small-p-3",
+        "path": "knowledge/principles/map-wxad-small-p-3/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-colored-bg",
+        "path": "knowledge/principles/book-colored-bg/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-spacing-scale",
+        "path": "knowledge/principles/book-spacing-scale/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-spacing-group",
+        "path": "knowledge/principles/book-spacing-group/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-hsl-control",
+        "path": "knowledge/principles/book-hsl-control/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-predefine-shades",
+        "path": "knowledge/principles/book-predefine-shades/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-preserve-chroma",
+        "path": "knowledge/principles/book-preserve-chroma/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-rethink-components",
+        "path": "knowledge/principles/book-rethink-components/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-spacing-groups",
+        "path": "knowledge/patterns/book-spacing-groups/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-baseline",
+        "path": "knowledge/patterns/book-baseline/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-light-profile",
+        "path": "knowledge/patterns/book-light-profile/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-action-weight",
+        "path": "knowledge/quality-rules/book-action-weight/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-group-spacing",
+        "path": "knowledge/quality-rules/book-group-spacing/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-role-colors",
+        "path": "knowledge/quality-rules/book-role-colors/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-field-inset",
+        "path": "knowledge/quality-rules/book-field-inset/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-active-nav",
+        "path": "knowledge/quality-rules/book-active-nav/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-table-hierarchy",
+        "path": "knowledge/recipes/book-table-hierarchy/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.22.1",
+    "license": "Apache-2.0",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@ariakit/react",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-emil-you-dont-need-animations-3",
+        "path": "knowledge/principles/map-emil-you-dont-need-animations-3/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-action-semantics",
+        "path": "knowledge/principles/book-action-semantics/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-elevation",
+        "path": "knowledge/patterns/book-elevation/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-empty",
+        "path": "knowledge/patterns/book-empty/implementation/Component.jsx"
+      }
+    ],
+    "version": "0.4.44",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://ariakit.com",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@use-gesture/react",
+    "actualUsage": [],
+    "version": "10.3.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://use-gesture.netlify.app",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-toggle",
+    "actualUsage": [],
+    "version": "1.2.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@uiw/react-codemirror",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/executable-design-judgment",
+        "path": "knowledge/principles/executable-design-judgment/implementation/Component.jsx"
+      }
+    ],
+    "version": "4.25.13",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://uiwjs.github.io/react-codemirror",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@xyflow/react",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-2023-5",
+        "path": "knowledge/principles/map-wxad-2023-5/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-defer-detail",
+        "path": "knowledge/principles/book-defer-detail/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/book-width-fit",
+        "path": "knowledge/patterns/book-width-fit/implementation/Component.jsx"
+      }
+    ],
+    "version": "13.0.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://reactflow.dev",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-switch",
+    "actualUsage": [],
+    "version": "1.4.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "d3-drag",
+    "actualUsage": [],
+    "version": "3.0.1",
+    "license": "ISC",
+    "status": "AVAILABLE",
+    "documentation": "https://d3js.org/d3-drag/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "d3-selection",
+    "actualUsage": [],
+    "version": "3.0.1",
+    "license": "ISC",
+    "status": "AVAILABLE",
+    "documentation": "https://d3js.org/d3-selection/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "embla-carousel-react",
+    "actualUsage": [],
+    "version": "8.6.0",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://www.embla-carousel.com",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@react-spring/web",
+    "actualUsage": [],
+    "version": "10.1.2",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://github.com/pmndrs/react-spring#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-dropzone",
+    "actualUsage": [],
+    "version": "20.2.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://github.com/react-dropzone/react-dropzone",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@dnd-kit/core",
+    "actualUsage": [],
+    "version": "6.3.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@dnd-kit/sortable",
+    "actualUsage": [],
+    "version": "10.0.0",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "xstate",
+    "actualUsage": [],
+    "version": "5.33.4",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://github.com/statelyai/xstate/tree/main/packages/core#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-rnd",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-figma-make-5",
+        "path": "knowledge/principles/map-wxad-figma-make-5/implementation/Component.jsx"
+      }
+    ],
+    "version": "10.5.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/bokuweb/react-rnd",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@lexical/react",
+    "actualUsage": [],
+    "version": "0.53.0",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-navigation-menu",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-functional-motion-3",
+        "path": "knowledge/principles/map-wxad-functional-motion-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.4.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@headlessui/react",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-deemphasis",
+        "path": "knowledge/principles/book-deemphasis/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-letter-spacing",
+        "path": "knowledge/principles/book-letter-spacing/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-fewer-borders",
+        "path": "knowledge/principles/book-fewer-borders/implementation/Component.jsx"
+      }
+    ],
+    "version": "2.2.10",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-toggle-group",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-figma-make-5",
+        "path": "knowledge/principles/map-wxad-figma-make-5/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-quality-of-ui-4",
+        "path": "knowledge/principles/map-wxad-quality-of-ui-4/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@tanstack/react-virtual",
+    "actualUsage": [],
+    "version": "3.14.31",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://tanstack.com/virtual",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@codemirror/merge",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-shadcn-3",
+        "path": "knowledge/principles/map-wxad-shadcn-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "6.13.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@codemirror/view",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-shadcn-3",
+        "path": "knowledge/principles/map-wxad-shadcn-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "6.44.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-accordion",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-springen2-4",
+        "path": "knowledge/principles/map-wxad-springen2-4/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.3.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "keen-slider",
+    "actualUsage": [],
+    "version": "6.8.6",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://keen-slider.io",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-compare-slider",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-emil-agents-with-taste-2",
+        "path": "knowledge/principles/map-emil-agents-with-taste-2/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.1.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://react-compare-slider.vercel.app",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-toast",
+    "actualUsage": [],
+    "version": "1.3.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-tooltip",
+    "actualUsage": [
+      {
+        "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+        "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.4.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-hover-card",
+    "actualUsage": [],
+    "version": "1.2.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "recharts",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-emil-great-animations-6",
+        "path": "knowledge/techniques/map-emil-great-animations-6/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-media-crop",
+        "path": "knowledge/quality-rules/book-media-crop/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.11.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/recharts/recharts",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-toolbar",
+    "actualUsage": [
+      {
+        "knowledgeId": "recipe/toolbar-button",
+        "path": "knowledge/recipes/toolbar-button/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-alert-dialog",
+    "actualUsage": [
+      {
+        "knowledgeId": "recipe/contextual-dialog",
+        "path": "knowledge/recipes/contextual-dialog/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-select",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-limit-choices",
+        "path": "knowledge/principles/book-limit-choices/implementation/Component.jsx"
+      }
+    ],
+    "version": "2.4.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@mantine/spotlight",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-importance",
+        "path": "knowledge/principles/book-importance/implementation/Component.jsx"
+      }
+    ],
+    "version": "9.8.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://mantine.dev",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@tiptap/react",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-semantic-structure",
+        "path": "knowledge/principles/book-semantic-structure/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.35.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://tiptap.dev",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@tiptap/starter-kit",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-semantic-structure",
+        "path": "knowledge/principles/book-semantic-structure/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.35.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://tiptap.dev",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-resizable-panels",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-grid-width",
+        "path": "knowledge/principles/book-grid-width/implementation/Component.jsx"
+      }
+    ],
+    "version": "4.27.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://react-resizable-panels.vercel.app/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@tanstack/react-table",
+    "actualUsage": [],
+    "version": "8.21.3",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://tanstack.com/table",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-slider",
+    "actualUsage": [],
+    "version": "1.6.1",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-zoom-pan-pinch",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-asset-size",
+        "path": "knowledge/principles/book-asset-size/implementation/Component.jsx"
+      }
+    ],
+    "version": "4.4.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-easy-crop",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-user-media",
+        "path": "knowledge/principles/book-user-media/implementation/Component.jsx"
+      }
+    ],
+    "version": "6.2.5",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://ValentinH.github.io/react-easy-crop/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-checkbox",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-enrich-defaults",
+        "path": "knowledge/principles/book-enrich-defaults/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.4.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@mantine/dropzone",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-empty-state",
+        "path": "knowledge/principles/book-empty-state/implementation/Component.jsx"
+      }
+    ],
+    "version": "9.8.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://mantine.dev/x/dropzone/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "use-undo",
+    "actualUsage": [],
+    "version": "1.2.0",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://github.com/homerchen19/use-undo#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "swiper",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/book-image-surface",
+        "path": "knowledge/patterns/book-image-surface/implementation/Component.jsx"
+      }
+    ],
+    "version": "14.5.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://swiperjs.com",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-collapsible",
+    "actualUsage": [
+      {
+        "knowledgeId": "recipe/book-card-spacing-depth",
+        "path": "knowledge/recipes/book-card-spacing-depth/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@mantine/form",
+    "actualUsage": [],
+    "version": "9.8.3",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": "https://mantine.dev",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "slate",
+    "actualUsage": [],
+    "version": "0.147.4",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "slate-history",
+    "actualUsage": [],
+    "version": "0.144.0",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "slate-react",
+    "actualUsage": [],
+    "version": "0.147.6",
+    "license": "MIT",
+    "status": "AVAILABLE",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@radix-ui/react-menubar",
+    "actualUsage": [
+      {
+        "knowledgeId": "recipe/book-navigation-emphasis",
+        "path": "knowledge/recipes/book-navigation-emphasis/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://radix-ui.com/primitives",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "antd",
+    "actualUsage": [
+      {
+        "knowledgeId": "interaction/hover-fill",
+        "path": "knowledge/interactions/hover-fill/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "interaction/dialog-click-origin",
+        "path": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-adui-6",
+        "path": "knowledge/principles/map-wxad-adui-6/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-deng-4",
+        "path": "knowledge/principles/map-wxad-deng-4/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-facing-agents-and-designers-6",
+        "path": "knowledge/principles/map-wxad-facing-agents-and-designers-6/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-functional-motion-6",
+        "path": "knowledge/principles/map-wxad-functional-motion-6/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+        "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-making-fun-interfaces-4",
+        "path": "knowledge/principles/map-wxad-making-fun-interfaces-4/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-spross-4",
+        "path": "knowledge/principles/map-wxad-spross-4/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+        "path": "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-emil-developing-taste-3",
+        "path": "knowledge/principles/map-emil-developing-taste-3/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-emil-train-your-judgement-9",
+        "path": "knowledge/principles/map-emil-train-your-judgement-9/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/filter-drawer",
+        "path": "knowledge/recipes/filter-drawer/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-personality",
+        "path": "knowledge/principles/book-personality/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-size-weight",
+        "path": "knowledge/principles/book-size-weight/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-start-spacious",
+        "path": "knowledge/principles/book-start-spacious/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-type-scale",
+        "path": "knowledge/principles/book-type-scale/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-line-length",
+        "path": "knowledge/principles/book-line-length/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-baseline",
+        "path": "knowledge/principles/book-baseline/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-link-emphasis",
+        "path": "knowledge/principles/book-link-emphasis/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-readable-alignment",
+        "path": "knowledge/principles/book-readable-alignment/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-contrast",
+        "path": "knowledge/principles/book-contrast/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-redundant-state",
+        "path": "knowledge/principles/book-redundant-state/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-two-shadows",
+        "path": "knowledge/principles/book-two-shadows/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/book-accent-border",
+        "path": "knowledge/principles/book-accent-border/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-responsive-width",
+        "path": "knowledge/quality-rules/book-responsive-width/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "quality-rule/book-depth-scale",
+        "path": "knowledge/quality-rules/book-depth-scale/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-button-hierarchy",
+        "path": "knowledge/recipes/book-button-hierarchy/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "recipe/book-form-spacing",
+        "path": "knowledge/recipes/book-form-spacing/implementation/Component.jsx"
+      }
+    ],
+    "version": "6.7.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://ant.design",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@ionic/react",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/direct-drawer-transform",
+        "path": "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-wxad-designing-depth-10",
+        "path": "knowledge/principles/map-wxad-designing-depth-10/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "pattern/map-wxad-drawer-6",
+        "path": "knowledge/patterns/map-wxad-drawer-6/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "interaction/map-wxad-functional-motion-5",
+        "path": "knowledge/interactions/map-wxad-functional-motion-5/implementation/Component.jsx"
+      }
+    ],
+    "version": "9.0.14",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-circular-reveal",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/css-clip-path",
+        "path": "knowledge/techniques/css-clip-path/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "http://nosachamos.github.com/react-circular-reveal",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "spin-wheel",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/map-wxad-bm-3",
+        "path": "knowledge/patterns/map-wxad-bm-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "5.0.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/CrazyTim/spin-wheel#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@egjs/react-flicking",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-carousel-3",
+        "path": "knowledge/principles/map-wxad-carousel-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "4.17.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://naver.github.io/egjs-flicking",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@ncdai/react-wheel-picker",
+    "actualUsage": [
+      {
+        "knowledgeId": "interaction/map-wxad-carousel-5",
+        "path": "knowledge/interactions/map-wxad-carousel-5/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://react-wheel-picker.chanhdai.com",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-curved-text",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-wxad-circular-text-3",
+        "path": "knowledge/techniques/map-wxad-circular-text-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.0.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://obss.github.io/react-curved-text",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-spinners",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-conic-gradient-6",
+        "path": "knowledge/principles/map-wxad-conic-gradient-6/implementation/Component.jsx"
+      }
+    ],
+    "version": "0.17.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://www.davidhu.io/react-spinners/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-simple-wysiwyg",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-font-family-8",
+        "path": "knowledge/principles/map-wxad-font-family-8/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.4.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/megahertz/react-simple-wysiwyg#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "ion-rangeslider",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/map-wxad-functional-motion-4",
+        "path": "knowledge/patterns/map-wxad-functional-motion-4/implementation/Component.jsx"
+      }
+    ],
+    "version": "2.3.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "http://ionden.com/a/plugins/ion.rangeSlider/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "jquery",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/map-wxad-functional-motion-4",
+        "path": "knowledge/patterns/map-wxad-functional-motion-4/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.7.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://jquery.com",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "boring-avatars",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-generative-6",
+        "path": "knowledge/principles/map-wxad-generative-6/implementation/Component.jsx"
+      }
+    ],
+    "version": "2.0.4",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://boringavatars.com/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-confetti-explosion",
+    "actualUsage": [
+      {
+        "knowledgeId": "interaction/map-wxad-likes-3",
+        "path": "knowledge/interactions/map-wxad-likes-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.0.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/herrethan/react-confetti-explosion",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-indiana-drag-scroll",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-wxad-scroll-mock-6",
+        "path": "knowledge/techniques/map-wxad-scroll-mock-6/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.0.4-alpha",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-tooltip",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/map-wxad-springen-16",
+        "path": "knowledge/patterns/map-wxad-springen-16/implementation/Component.jsx"
+      }
+    ],
+    "version": "6.0.13",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/ReactTooltip/react-tooltip#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "liquid-glass-react",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+        "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.1.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "cursor-effects",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-trail-3",
+        "path": "knowledge/principles/map-wxad-trail-3/implementation/Component.jsx"
+      },
+      {
+        "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+        "path": "knowledge/principles/map-emil-good-vs-great-animations-5/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.0.18",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/tholman/cursor-effects#readme",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-photo-view",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-wxad-21",
+        "path": "knowledge/principles/map-wxad-wxad-21/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.2.7",
+    "license": "Apache-2.0",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-image-gallery",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-wxad-wxad11-5",
+        "path": "knowledge/techniques/map-wxad-wxad11-5/implementation/Component.jsx"
+      }
+    ],
+    "version": "2.1.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/xiaolin/react-image-gallery",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "yet-another-react-lightbox",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-wxad-wxad12-3",
+        "path": "knowledge/principles/map-wxad-wxad12-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.33.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://yet-another-react-lightbox.com",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@img-comparison-slider/react",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+        "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/Component.jsx"
+      }
+    ],
+    "version": "8.0.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://img-comparison-slider.sneas.io",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-draggable",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+        "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/Component.jsx"
+      }
+    ],
+    "version": "4.7.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/react-grid-layout/react-draggable",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-modal-sheet",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+        "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/implementation/Component.jsx"
+      }
+    ],
+    "version": "5.7.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://temzasse.github.io/react-modal-sheet",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@splidejs/react-splide",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/map-emil-good-vs-great-animations-3",
+        "path": "knowledge/principles/map-emil-good-vs-great-animations-3/implementation/Component.jsx"
+      }
+    ],
+    "version": "0.7.12",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "hamburger-react",
+    "actualUsage": [
+      {
+        "knowledgeId": "technique/map-emil-great-animations-7",
+        "path": "knowledge/techniques/map-emil-great-animations-7/implementation/Component.jsx"
+      }
+    ],
+    "version": "2.5.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://hamburger-react.netlify.app",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@mantine/tiptap",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-semantic-structure",
+        "path": "knowledge/principles/book-semantic-structure/implementation/Component.jsx"
+      }
+    ],
+    "version": "9.8.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://mantine.dev/x/tiptap",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@uiw/react-md-editor",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-line-height",
+        "path": "knowledge/principles/book-line-height/implementation/Component.jsx"
+      }
+    ],
+    "version": "4.2.6",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://uiwjs.github.io/react-md-editor/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-filepond",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-overlap",
+        "path": "knowledge/principles/book-overlap/implementation/Component.jsx"
+      }
+    ],
+    "version": "7.1.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://pqina.nl/filepond",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-image-crop",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-photo-quality",
+        "path": "knowledge/principles/book-photo-quality/implementation/Component.jsx"
+      }
+    ],
+    "version": "11.1.2",
+    "license": "ISC",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-avatar-editor",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-image-contrast",
+        "path": "knowledge/principles/book-image-contrast/implementation/Component.jsx"
+      }
+    ],
+    "version": "16.0.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-ace",
+    "actualUsage": [
+      {
+        "knowledgeId": "principle/book-level-up",
+        "path": "knowledge/principles/book-level-up/implementation/Component.jsx"
+      }
+    ],
+    "version": "15.0.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-swipeable-list",
+    "actualUsage": [
+      {
+        "knowledgeId": "pattern/book-layered",
+        "path": "knowledge/patterns/book-layered/implementation/Component.jsx"
+      }
+    ],
+    "version": "1.10.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": null,
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-resizable",
+    "actualUsage": [
+      {
+        "knowledgeId": "quality-rule/book-text-rhythm",
+        "path": "knowledge/quality-rules/book-text-rhythm/implementation/Component.jsx"
+      }
+    ],
+    "version": "4.0.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/react-grid-layout/react-resizable",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-colorful",
+    "actualUsage": [
+      {
+        "knowledgeId": "quality-rule/book-theme-contrast",
+        "path": "knowledge/quality-rules/book-theme-contrast/implementation/Component.jsx"
+      }
+    ],
+    "version": "5.8.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://react-colorful.com",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@uppy/core",
+    "actualUsage": [
+      {
+        "knowledgeId": "quality-rule/book-empty-path",
+        "path": "knowledge/quality-rules/book-empty-path/implementation/Component.jsx"
+      }
+    ],
+    "version": "6.3.2",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://uppy.io",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@uppy/react",
+    "actualUsage": [
+      {
+        "knowledgeId": "quality-rule/book-empty-path",
+        "path": "knowledge/quality-rules/book-empty-path/implementation/Component.jsx"
+      }
+    ],
+    "version": "6.1.1",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://uppy.io",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "@mui/x-data-grid",
+    "actualUsage": [
+      {
+        "knowledgeId": "quality-rule/book-table-scan",
+        "path": "knowledge/quality-rules/book-table-scan/implementation/Component.jsx"
+      }
+    ],
+    "version": "9.18.0",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://mui.com/x/react-data-grid/",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-quill-new",
+    "actualUsage": [
+      {
+        "knowledgeId": "recipe/book-type-hierarchy",
+        "path": "knowledge/recipes/book-type-hierarchy/implementation/Component.jsx"
+      }
+    ],
+    "version": "3.8.3",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://github.com/VaguelySerious/react-quill",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  },
+  {
+    "name": "react-konva",
+    "actualUsage": [
+      {
+        "knowledgeId": "recipe/book-image-contrast",
+        "path": "knowledge/recipes/book-image-contrast/implementation/Component.jsx"
+      }
+    ],
+    "version": "19.2.7",
+    "license": "MIT",
+    "status": "INTEGRATED",
+    "documentation": "https://konvajs.org/docs/react/index.html",
+    "bundledLicensePath": "libraries/bundled-licenses.md"
+  }
+]

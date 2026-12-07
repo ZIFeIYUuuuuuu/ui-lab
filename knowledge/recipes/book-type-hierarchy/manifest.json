@@ -1,0 +1,447 @@
+{
+  "id": "recipe/book-type-hierarchy",
+  "name": "Typography 层级",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "typography"
+  ],
+  "relatedKnowledge": [
+    "principle/book-type-scale",
+    "principle/book-baseline",
+    "principle/book-line-length",
+    "principle/book-line-height",
+    "principle/book-size-weight",
+    "pattern/book-hierarchy",
+    "pattern/book-baseline",
+    "quality-rule/book-text-rhythm",
+    "quality-rule/book-theme-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 88,
+      "pdfPage": 97,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=97",
+      "evidenceReference": "type-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 93,
+      "pdfPage": 102,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=102",
+      "evidenceReference": "visual/type-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 102,
+      "pdfPage": 114,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=114",
+      "evidenceReference": "baseline",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 103,
+      "pdfPage": 115,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=115",
+      "evidenceReference": "visual/baseline-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 104,
+      "pdfPage": 116,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=116",
+      "evidenceReference": "visual/baseline-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 99,
+      "pdfPage": 111,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=111",
+      "evidenceReference": "line-length",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 101,
+      "pdfPage": 113,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=113",
+      "evidenceReference": "visual/line-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 105,
+      "pdfPage": 117,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=117",
+      "evidenceReference": "line-height",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 106,
+      "pdfPage": 119,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=119",
+      "evidenceReference": "visual/leading-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/book-type-hierarchy/manifest.json",
+  "rulePath": "knowledge/recipes/book-type-hierarchy/rule.md",
+  "summary": "产品标题、正文和状态信息字号过多且阅读不稳。",
+  "implementationFiles": [
+    "knowledge/recipes/book-type-hierarchy/implementation/Component.jsx",
+    "knowledge/recipes/book-type-hierarchy/examples/recommended/Demo.jsx",
+    "knowledge/recipes/book-type-hierarchy/implementation/styles.css",
+    "knowledge/recipes/book-type-hierarchy/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-quill-new",
+      "version": "3.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在富文本编辑器中输入或选中段落，通过工具栏应用标题或引语，检查印样。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/book-type-hierarchy/recommended",
+      "knowledgeId": "recipe/book-type-hierarchy",
+      "variant": "recommended",
+      "path": "knowledge/recipes/book-type-hierarchy/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/book-type-hierarchy/examples/recommended/Demo.jsx",
+      "description": "在富文本编辑器中输入或选中段落，通过工具栏应用标题或引语，检查印样。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/book-type-hierarchy/avoid",
+      "knowledgeId": "recipe/book-type-hierarchy",
+      "variant": "avoid",
+      "path": "knowledge/recipes/book-type-hierarchy/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/book-type-hierarchy/examples/avoid/Demo.jsx",
+      "description": "印样用同一字号和字重呈现各级标题与正文。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/book-type-hierarchy/comparison",
+      "knowledgeId": "recipe/book-type-hierarchy",
+      "variant": "comparison",
+      "path": "knowledge/recipes/book-type-hierarchy/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/book-type-hierarchy/examples/comparison/Demo.jsx",
+      "description": "在富文本编辑器中输入或选中段落，通过工具栏应用标题或引语，检查印样。 对照观察：印样用同一字号和字重呈现各级标题与正文。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-quill-new": "3.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/recipe--book-type-hierarchy/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/recipe--book-type-hierarchy/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/recipe--book-type-hierarchy/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/recipe--book-type-hierarchy/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/recipe--book-type-hierarchy/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/recipe--book-type-hierarchy/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "带印样预览的语义文稿编辑器",
+    "operation": "在富文本编辑器中输入或选中段落，通过工具栏应用标题或引语，检查印样。",
+    "avoid": "印样用同一字号和字重呈现各级标题与正文。",
+    "libraryBindings": [
+      "react-quill-new#ReactQuill"
+    ],
+    "stock": "react-quill-new#ReactQuill",
+    "stockEvidence": "Quill 完整编辑器持有选区、格式命令、键盘行为和撤销历史。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/recipes/book-type-hierarchy/implementation/Component.jsx#SemanticManuscript",
+    "report": "reports/component-interactions/index.html#rule-151",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

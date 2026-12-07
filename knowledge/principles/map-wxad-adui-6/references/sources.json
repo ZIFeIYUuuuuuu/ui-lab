@@ -1,0 +1,74 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-adui-6",
+    "name": "用一致动作为同义状态编码",
+    "componentTypes": [
+      "select",
+      "table"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "组件系统要统一同类开合和选中动画时",
+      "implementation": "先按对象与状态归并过渡角色，再给属性、时间和减弱动态定义默认值。",
+      "tradeOff": "规范若只固定时长，会掩盖对象大小和使用频率的差异。",
+      "counterexample": "通知错误和普通选中都以相同弹跳表现，用户分不清紧急程度。"
+    },
+    "kind": "principle",
+    "description": "相同操作或含义可共享运动方式，不同语义应有可辨识的反馈。",
+    "rationale": "先按对象与状态归并过渡角色，再给属性、时间和减弱动态定义默认值。",
+    "applicableScenarios": [
+      "组件系统要统一同类开合和选中动画时"
+    ],
+    "unsuitableScenarios": [
+      "通知错误和普通选中都以相同弹跳表现，用户分不清紧急程度。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/adui",
+        "articleUrl": "https://wxad.design/abc/adui",
+        "author": "Aragakey.",
+        "section": "2. 核心特质",
+        "sectionId": "2-核心特质",
+        "locator": "https://wxad.design/abc/adui#2-%E6%A0%B8%E5%BF%83%E7%89%B9%E8%B4%A8",
+        "verification": "article",
+        "sectionHash": "9d2ae906b485fc7dfbe2a1c5ab38e6d3f39205e6ac50a23c0f97b6088cb5ee4c",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "ae13d4e7ca55e510a127f00c98e8ceaa3d647c3ec01861aa5aa582c4d989d846",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "original": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/adui",
+      "articleUrl": "https://wxad.design/abc/adui",
+      "author": "Aragakey.",
+      "section": "2. 核心特质",
+      "sectionId": "2-核心特质",
+      "locator": "https://wxad.design/abc/adui#2-%E6%A0%B8%E5%BF%83%E7%89%B9%E8%B4%A8",
+      "verification": "article",
+      "sectionHash": "9d2ae906b485fc7dfbe2a1c5ab38e6d3f39205e6ac50a23c0f97b6088cb5ee4c",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "thirdPartyLibraries": [],
+  "engineeringNotes": "原始证据与 review 保留。具体 UI、算法保护边界和验收阈值除明确标注外均为本地工程推导。",
+  "accessNotes": "公开文章及 API/源码核验见 reports/phase-2-source-checks.json。"
+}

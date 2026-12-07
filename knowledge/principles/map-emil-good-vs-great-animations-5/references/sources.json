@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-good-vs-great-animations-5",
+    "name": "装饰性指针反馈可以用弹簧插值",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "指针让装饰表面渐近调整时",
+      "implementation": "将原始指针和表现层弹簧分离；重新移动时从当前值和速度继续。",
+      "tradeOff": "弹簧有追随延迟；用户在读精确坐标时不能加同样滞后。",
+      "counterexample": "用装饰弹簧对实际交易读数插值。"
+    },
+    "kind": "principle",
+    "description": "作者在装饰图形比较直接跟随与弹簧插值，说明功能性读数仍可能需要即时。",
+    "rationale": "将原始指针和表现层弹簧分离；重新移动时从当前值和速度继续。",
+    "applicableScenarios": [
+      "指针让装饰表面渐近调整时"
+    ],
+    "unsuitableScenarios": [
+      "用装饰弹簧对实际交易读数插值。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/good-vs-great-animations",
+        "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+        "author": "Emil Kowalski",
+        "section": "Spring-based interactions",
+        "sectionId": "spring-based-interactions",
+        "locator": "https://emilkowal.ski/ui/good-vs-great-animations#spring-based-interactions",
+        "verification": "article",
+        "sectionHash": "dbb6e26a862cd01b78aeea4b8025234e69683761dfdb6024b1798763b6f8bcf1",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "f483ec3145e1f4f18c96619bd2dc58586bd71fe9bf439848f33250a3b1cd2c2e",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/good-vs-great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+      "author": "Emil Kowalski",
+      "section": "Spring-based interactions",
+      "sectionId": "spring-based-interactions",
+      "locator": "https://emilkowal.ski/ui/good-vs-great-animations#spring-based-interactions",
+      "verification": "article",
+      "sectionHash": "dbb6e26a862cd01b78aeea4b8025234e69683761dfdb6024b1798763b6f8bcf1",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "originalRecord": {
+    "id": "pattern/book-spacing-groups",
+    "name": "间距分组",
+    "kind": "pattern",
+    "patternDomain": "visual",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "card",
+      "form",
+      "input",
+      "table"
+    ],
+    "description": "相邻信息的组内间距应明显小于分组外间距。",
+    "visualCharacteristics": [
+      "相邻信息的组内间距应明显小于分组外间距。"
+    ],
+    "interactionCharacteristics": [],
+    "applicableScenarios": [
+      "核对 card、form、input、table 的视觉分组及表面关系。"
+    ],
+    "constraints": [
+      "过密界面不能牺牲目标大小和错误提示。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 60,
+        "pdfPage": 66,
+        "sectionTitle": "建立间距和尺寸系统",
+        "locator": "local-book:refactoring-ui-book#page=66",
+        "evidenceReference": "spacing-scale",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 64,
+        "pdfPage": 70,
+        "sectionTitle": "建立间距和尺寸系统",
+        "locator": "local-book:refactoring-ui-book#page=70",
+        "evidenceReference": "visual/spacing-scale",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 83,
+        "pdfPage": 92,
+        "sectionTitle": "避免模棱两可的间距",
+        "locator": "local-book:refactoring-ui-book#page=92",
+        "evidenceReference": "spacing-group",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 84,
+        "pdfPage": 93,
+        "sectionTitle": "避免模棱两可的间距",
+        "locator": "local-book:refactoring-ui-book#page=93",
+        "evidenceReference": "visual/form-gaps",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "c43f3a305cd10545d6ade72a5d4e282ef093a8f7670f85d57166e80229e12fdb",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 83,
+      "pdfPage": 92,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=92",
+      "evidenceReference": "spacing-group",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 84,
+      "pdfPage": 93,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=93",
+      "evidenceReference": "visual/form-gaps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

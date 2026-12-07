@@ -1,0 +1,65 @@
+{
+  "originalRecord": {
+    "id": "interaction/map-wxad-likes-3",
+    "name": "投票粒子与计数要有因果关系",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "micro-interactions",
+      "applicability": "低频、用户重视的投票或提交确认",
+      "implementation": "先让控件有按压反馈；结果真实确认后再更新计数和装饰动画。",
+      "tradeOff": "庆祝动效可能抢占内容，避免让数据更新依赖装饰完成。",
+      "counterexample": "网络失败仍播放成功汇聚并先加票。"
+    },
+    "kind": "interaction",
+    "trigger": "低频、用户重视的投票或提交确认",
+    "behavior": "点亮粒子最终汇聚到票数附近，随后数字变化，用空间和时序连接投票动作与结果。",
+    "animation": null,
+    "timing": null,
+    "easing": null,
+    "implementationTechniques": [],
+    "accessibility": [],
+    "performanceConstraints": [],
+    "fieldEvidenceLevels": {
+      "trigger": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/likes",
+        "articleUrl": "https://wxad.design/abc/likes",
+        "author": "Aragakey.",
+        "section": "评选 24",
+        "sectionId": "评选-24",
+        "locator": "https://wxad.design/abc/likes#%E8%AF%84%E9%80%89-24",
+        "verification": "article",
+        "sectionHash": "e780db0674f4cccf4cce0194052ad65c37cd52fbd58d42f97326a45ee350a0cd",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "d5a892bfb859177df6ae5a02638ecffd64afb20ab77a29ee5d41a3c209855dbe",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/likes",
+      "articleUrl": "https://wxad.design/abc/likes",
+      "author": "Aragakey.",
+      "section": "评选 24",
+      "sectionId": "评选-24",
+      "locator": "https://wxad.design/abc/likes#%E8%AF%84%E9%80%89-24",
+      "verification": "article",
+      "sectionHash": "e780db0674f4cccf4cce0194052ad65c37cd52fbd58d42f97326a45ee350a0cd",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

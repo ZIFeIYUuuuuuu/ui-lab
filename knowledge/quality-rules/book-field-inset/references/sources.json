@@ -1,0 +1,168 @@
+{
+  "originalRecord": {
+    "id": "quality-rule/book-field-inset",
+    "name": "嵌入控件边界与状态",
+    "kind": "quality-rule",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "input",
+      "form"
+    ],
+    "mode": "inspection",
+    "check": "在两种主题和焦点、禁用、错误等状态下确认输入区域及交互提示清楚。",
+    "limitations": [
+      "装饰性内影变化不能代替状态语义。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 150,
+        "pdfPage": 164,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=164",
+        "evidenceReference": "light-direction",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 155,
+        "pdfPage": 169,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=169",
+        "evidenceReference": "visual/raised-button",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 157,
+        "pdfPage": 171,
+        "sectionTitle": "模拟光源",
+        "locator": "local-book:refactoring-ui-book#page=171",
+        "evidenceReference": "visual/inset-well",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 167,
+        "pdfPage": 182,
+        "sectionTitle": "即使是平面设计也可以有深度",
+        "locator": "local-book:refactoring-ui-book#page=182",
+        "evidenceReference": "flat-depth",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 168,
+        "pdfPage": 183,
+        "sectionTitle": "即使是平面设计也可以有深度",
+        "locator": "local-book:refactoring-ui-book#page=183",
+        "evidenceReference": "visual/flat-surface",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "13c3e3e04b52d2e1221855341df57e22bd0eb3113f33a41d4bbba9cdf8fbc380",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 150,
+      "pdfPage": 164,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=164",
+      "evidenceReference": "light-direction",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 155,
+      "pdfPage": 169,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=169",
+      "evidenceReference": "visual/raised-button",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 157,
+      "pdfPage": 171,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=171",
+      "evidenceReference": "visual/inset-well",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

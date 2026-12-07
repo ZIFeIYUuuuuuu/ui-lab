@@ -1,0 +1,6 @@
+@import "../../../shared/fieldnotes/styles.css";
+.pointer-lens { min-height: 156px; position: relative; margin-top: 8px; border-radius: 12px; overflow: hidden; background: #1f3c32; touch-action: none; }
+.pointer-lens-grid { position: absolute; inset: 0; background-image: linear-gradient(#ffffff20 1px, transparent 1px), linear-gradient(90deg, #ffffff20 1px, transparent 1px); background-size: 16px 16px; pointer-events: none; }
+.pointer-lens-glow, .pointer-lens-reticle { position: absolute; top: 0; left: 0; display: block; pointer-events: none; }
+.pointer-lens-glow { margin: -48px; width: 96px; height: 96px; background: radial-gradient(circle, #d9fbab 0%, #c5dfac26 58%, transparent 70%); }
+.pointer-lens-reticle { margin: -6px; width: 12px; height: 12px; border: 1px solid white; border-radius: 50%; }

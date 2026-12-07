@@ -1,0 +1,153 @@
+{
+  "id": "principle/map-wxad-carousel-3",
+  "name": "释放速度决定惯性距离",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/carousel",
+      "articleUrl": "https://wxad.design/abc/carousel",
+      "author": "Aragakey.",
+      "section": "松开手指后，应该停在哪？",
+      "sectionId": "松开手指后，应该停在哪？",
+      "locator": "https://wxad.design/abc/carousel#%E6%9D%BE%E5%BC%80%E6%89%8B%E6%8C%87%E5%90%8E%EF%BC%8C%E5%BA%94%E8%AF%A5%E5%81%9C%E5%9C%A8%E5%93%AA%EF%BC%9F",
+      "verification": "article",
+      "sectionHash": "de868728bd6239a09f72ac9658c13d5110e17153023fd5d64e0a82630679f9b4",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-carousel-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-carousel-3/rule.md",
+  "summary": "松手时采样速度并乘可调系数，控制惯性距离以兼顾细看和快扫。",
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-carousel-3/recommended",
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-carousel-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/recommended/Demo.jsx",
+      "description": "沿规则胶片横向快甩或慢放，读取手指释放后的实际行程。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-carousel-3/avoid",
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-carousel-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/avoid/Demo.jsx",
+      "description": "停点吸附替代自由滑行，固定的页边改变释放结果。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-carousel-3/comparison",
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-carousel-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/comparison/Demo.jsx",
+      "description": "沿规则胶片横向快甩或慢放，读取手指释放后的实际行程。 对照观察：停点吸附替代自由滑行，固定的页边改变释放结果。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-carousel-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-carousel-3/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-carousel-3/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@egjs/react-flicking",
+      "version": "4.17.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/reduced-mobile.png"
+    },
+    {
+      "label": "早期版本 · 速度、距离与预测落点",
+      "path": "reports/phase-2-evidence/principle--map-wxad-carousel-3/recommended-velocity.png"
+    }
+  ],
+  "parameters": {
+    "operation": "沿规则胶片横向快甩或慢放，读取手指释放后的实际行程。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "自由滑行选片带",
+    "operation": "沿规则胶片横向快甩或慢放，读取手指释放后的实际行程。",
+    "avoid": "停点吸附替代自由滑行，固定的页边改变释放结果。",
+    "libraryBindings": [
+      "@egjs/react-flicking#Flicking",
+      "virtual:fieldnotes-catalog#rules.slice"
+    ],
+    "stock": "@egjs/react-flicking#Flicking",
+    "stockEvidence": "Flicking 生成相机轨道，自带持握、移动、释放及 FreeScroll/Snap 控制器。"
+  },
+  "runtimeVersions": {
+    "@egjs/react-flicking": "4.17.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-carousel-3/implementation/Component.jsx#ReleaseFilmstrip",
+    "report": "reports/component-interactions/index.html#rule-19",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

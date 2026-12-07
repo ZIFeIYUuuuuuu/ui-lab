@@ -1,0 +1,105 @@
+{
+  "originalRecord": {
+    "id": "principle/book-rethink-components",
+    "name": "按任务重新组织已有组件的外观",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "dropdown",
+      "table",
+      "radio",
+      "card"
+    ],
+    "sourceComponentTypes": [
+      "dropdown",
+      "table",
+      "radio"
+    ],
+    "description": "下拉可容纳丰富内容；无需排序的相关表格字段可合并，重要单选项可用可选卡。",
+    "rationale": "传统皮肤并不限制内容结构。",
+    "applicableScenarios": [
+      "菜单需说明、表格列太碎、关键套餐选择"
+    ],
+    "unsuitableScenarios": [
+      "独立排序、扫描和键盘操作仍要保留"
+    ],
+    "relatedComponents": [
+      "dropdown",
+      "table",
+      "radio",
+      "card"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 210,
+        "pdfPage": 226,
+        "sectionTitle": "换位思考",
+        "locator": "local-book:refactoring-ui-book#page=226",
+        "evidenceReference": "rethink-components",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 212,
+        "pdfPage": 228,
+        "sectionTitle": "换位思考",
+        "locator": "local-book:refactoring-ui-book#page=228",
+        "evidenceReference": "visual/table-columns",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "393dbf14a76b81d726103a47f7096c985565af2209db568365f0f1bc21403aaa",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 210,
+      "pdfPage": 226,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=226",
+      "evidenceReference": "rethink-components",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 212,
+      "pdfPage": 228,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=228",
+      "evidenceReference": "visual/table-columns",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

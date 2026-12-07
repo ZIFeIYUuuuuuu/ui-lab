@@ -1,0 +1,246 @@
+{
+  "id": "quality-rule/book-text-rhythm",
+  "name": "文本宽度与基线",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "typography",
+    "table",
+    "card"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 102,
+      "pdfPage": 114,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=114",
+      "evidenceReference": "baseline",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 103,
+      "pdfPage": 115,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=115",
+      "evidenceReference": "visual/baseline-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 104,
+      "pdfPage": 116,
+      "sectionTitle": "基线，非中心",
+      "locator": "local-book:refactoring-ui-book#page=116",
+      "evidenceReference": "visual/baseline-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 105,
+      "pdfPage": 117,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=117",
+      "evidenceReference": "line-height",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 106,
+      "pdfPage": 119,
+      "sectionTitle": "线高成正比",
+      "locator": "local-book:refactoring-ui-book#page=119",
+      "evidenceReference": "visual/leading-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 99,
+      "pdfPage": 111,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=111",
+      "evidenceReference": "line-length",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 101,
+      "pdfPage": 113,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=113",
+      "evidenceReference": "visual/line-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-text-rhythm/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-text-rhythm/rule.md",
+  "summary": "用长短真实内容和字体放大检查回行、基线和字面间距。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-text-rhythm/implementation/Component.jsx",
+    "knowledge/quality-rules/book-text-rhythm/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-text-rhythm/implementation/styles.css",
+    "knowledge/quality-rules/book-text-rhythm/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-resizable",
+      "version": "4.0.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖印样右侧尺寸柄或切换栏宽，编辑文稿并读取浏览器实际行数。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-text-rhythm/recommended",
+      "knowledgeId": "quality-rule/book-text-rhythm",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-text-rhythm/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-text-rhythm/examples/recommended/Demo.jsx",
+      "description": "拖印样右侧尺寸柄或切换栏宽，编辑文稿并读取浏览器实际行数。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-text-rhythm/avoid",
+      "knowledgeId": "quality-rule/book-text-rhythm",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-text-rhythm/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-text-rhythm/examples/avoid/Demo.jsx",
+      "description": "相同文稿与栏宽下压缩行高，影响节奏。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-text-rhythm/comparison",
+      "knowledgeId": "quality-rule/book-text-rhythm",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-text-rhythm/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-text-rhythm/examples/comparison/Demo.jsx",
+      "description": "拖印样右侧尺寸柄或切换栏宽，编辑文稿并读取浏览器实际行数。 对照观察：相同文稿与栏宽下压缩行高，影响节奏。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-resizable": "4.0.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-text-rhythm/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-text-rhythm/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-text-rhythm/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-text-rhythm/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-text-rhythm/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-text-rhythm/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "实测行数的可拉伸印样栏",
+    "operation": "拖印样右侧尺寸柄或切换栏宽，编辑文稿并读取浏览器实际行数。",
+    "avoid": "相同文稿与栏宽下压缩行高，影响节奏。",
+    "libraryBindings": [
+      "react-resizable#ResizableBox"
+    ],
+    "stock": "react-resizable#ResizableBox",
+    "stockEvidence": "ResizableBox 处理拖柄命中、约束与尺寸更新；浏览器 Range 负责行数读数。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-text-rhythm/implementation/Component.jsx#MeasureColumn",
+    "report": "reports/component-interactions/index.html#rule-136",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

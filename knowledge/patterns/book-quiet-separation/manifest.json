@@ -1,0 +1,236 @@
+{
+  "id": "pattern/book-quiet-separation",
+  "name": "减少边框与信息分层",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "table",
+    "card",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 206,
+      "pdfPage": 222,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=222",
+      "evidenceReference": "fewer-borders",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 209,
+      "pdfPage": 225,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=225",
+      "evidenceReference": "visual/border-alternatives",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 210,
+      "pdfPage": 226,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=226",
+      "evidenceReference": "rethink-components",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 212,
+      "pdfPage": 228,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=228",
+      "evidenceReference": "visual/table-columns",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 111,
+      "pdfPage": 124,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=124",
+      "evidenceReference": "readable-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 113,
+      "pdfPage": 126,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=126",
+      "evidenceReference": "visual/table-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-quiet-separation/manifest.json",
+  "rulePath": "knowledge/patterns/book-quiet-separation/rule.md",
+  "summary": "用间距、背景或吸收同类次信息减少重复分隔。",
+  "implementationFiles": [
+    "knowledge/patterns/book-quiet-separation/implementation/Component.jsx",
+    "knowledge/patterns/book-quiet-separation/examples/recommended/Demo.jsx",
+    "knowledge/patterns/book-quiet-separation/implementation/styles.css",
+    "knowledge/patterns/book-quiet-separation/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "展开指定账单，核对总额、材料和加工明细的层次。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-quiet-separation/recommended",
+      "knowledgeId": "pattern/book-quiet-separation",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-quiet-separation/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-quiet-separation/examples/recommended/Demo.jsx",
+      "description": "展开指定账单，核对总额、材料和加工明细的层次。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-quiet-separation/avoid",
+      "knowledgeId": "pattern/book-quiet-separation",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-quiet-separation/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-quiet-separation/examples/avoid/Demo.jsx",
+      "description": "每账单都套上明显边框。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-quiet-separation/comparison",
+      "knowledgeId": "pattern/book-quiet-separation",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-quiet-separation/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-quiet-separation/examples/comparison/Demo.jsx",
+      "description": "展开指定账单，核对总额、材料和加工明细的层次。 对照观察：每账单都套上明显边框。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--book-quiet-separation/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-quiet-separation/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-quiet-separation/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--book-quiet-separation/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--book-quiet-separation/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--book-quiet-separation/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "无边框账单分层清单",
+    "operation": "展开指定账单，核对总额、材料和加工明细的层次。",
+    "avoid": "每账单都套上明显边框。",
+    "libraryBindings": [
+      "@mantine/core#Accordion",
+      "@mantine/core#Accordion.Control",
+      "@mantine/core#Accordion.Item",
+      "@mantine/core#Accordion.Panel",
+      "@mantine/core#MantineProvider"
+    ],
+    "stock": "@mantine/core#Accordion",
+    "stockEvidence": "Mantine Accordion"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/book-quiet-separation/implementation/Component.jsx#BillSeparation",
+    "report": "reports/component-interactions/index.html#rule-132",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

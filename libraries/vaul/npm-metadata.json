@@ -1,0 +1,101 @@
+{
+  "bugs": {
+    "url": "https://github.com/emilkowalski/vaul/issues"
+  },
+  "dist": {
+    "shasum": "c959f8b9dc2ed4f7d99366caee433fbef91f5ba9",
+    "tarball": "https://registry.npmjs.org/vaul/-/vaul-1.1.2.tgz",
+    "fileCount": 8,
+    "integrity": "sha512-ZFkClGpWyI2WUQjdLJ/BaGuV6AVQiJ3uELGk3OYtP+B6yCO7Cmn9vPFXVJkRaGkOJu3m8bQMgtyzNHixULceQA==",
+    "signatures": [
+      {
+        "sig": "MEUCIQCcEZtGv+aQAHZpvGkReD4GBO0bVgGrS0P3ry4Zvy7t+gIgY2dVDQeJiUg52IVn1Ghla28VkfuLWv4YwV3vMJ+10Nw=",
+        "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+      }
+    ],
+    "unpackedSize": 184301
+  },
+  "main": "./dist/index.js",
+  "name": "vaul",
+  "types": "./dist/index.d.ts",
+  "author": {
+    "name": "Emil Kowalski",
+    "email": "e@emilkowal.ski"
+  },
+  "module": "./dist/index.mjs",
+  "exports": {
+    "import": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    },
+    "require": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "gitHead": "6ba4c44ad99fdfec7def4fa47cabd229fc261965",
+  "license": "MIT",
+  "scripts": {
+    "dev": "bunchee --watch",
+    "test": "playwright test",
+    "build": "pnpm type-check && bunchee && pnpm copy-assets",
+    "format": "prettier --write .",
+    "dev:test": "turbo run dev --filter=test...",
+    "type-check": "tsc --noEmit",
+    "copy-assets": "cp -r ./src/style.css ./style.css"
+  },
+  "_npmUser": {
+    "name": "emilkowalski",
+    "email": "e@emilkowal.ski"
+  },
+  "homepage": "https://vaul.emilkowal.ski/",
+  "keywords": [
+    "react",
+    "drawer",
+    "dialog",
+    "modal"
+  ],
+  "repository": {
+    "url": "git+https://github.com/emilkowalski/vaul.git",
+    "type": "git"
+  },
+  "_npmVersion": "10.8.2",
+  "description": "Drawer component for React.",
+  "directories": {},
+  "maintainers": [
+    {
+      "name": "emilkowalski",
+      "email": "e@emilkowal.ski"
+    }
+  ],
+  "_nodeVersion": "20.17.0",
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.1"
+  },
+  "_hasShrinkwrap": false,
+  "packageManager": "pnpm@8.8.0",
+  "devDependencies": {
+    "react": "^18.2.0",
+    "turbo": "1.6",
+    "eslint": "^7.32.0",
+    "bunchee": "^5.1.5",
+    "prettier": "^2.5.1",
+    "react-dom": "^18.2.0",
+    "typescript": "5.2.2",
+    "@types/node": "20.5.7",
+    "@types/react": "18.2.55",
+    "@playwright/test": "^1.37.1",
+    "@types/react-dom": "18.2.18",
+    "@radix-ui/react-dialog": "^1.0.4"
+  },
+  "peerDependencies": {
+    "react": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc",
+    "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc"
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/vaul_1.1.2_1734137760625_0.21178084632634353",
+    "host": "s3://npm-registry-packages-npm-production"
+  },
+  "_id": "vaul@1.1.2",
+  "version": "1.1.2"
+}

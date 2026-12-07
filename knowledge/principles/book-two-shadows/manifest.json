@@ -1,0 +1,189 @@
+{
+  "id": "principle/book-two-shadows",
+  "name": "分别调节接触阴影和扩散投影",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "dialog",
+    "dropdown"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-dialog-elevation"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 163,
+      "pdfPage": 178,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=178",
+      "evidenceReference": "two-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 164,
+      "pdfPage": 179,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=179",
+      "evidenceReference": "visual/dual-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 166,
+      "pdfPage": 181,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=181",
+      "evidenceReference": "visual/shadow-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-two-shadows/manifest.json",
+  "rulePath": "knowledge/principles/book-two-shadows/rule.md",
+  "summary": "近边较暗较紧，较远投影更柔和；高层表面可减弱甚至省去紧层。",
+  "implementationFiles": [
+    "knowledge/principles/book-two-shadows/implementation/Component.jsx",
+    "knowledge/principles/book-two-shadows/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-two-shadows/implementation/styles.css",
+    "knowledge/principles/book-two-shadows/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在可用阴影中选中扩散阴影，移入已叠加，再移出接触阴影，比较实际投影。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-two-shadows/recommended",
+      "knowledgeId": "principle/book-two-shadows",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-two-shadows/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-two-shadows/examples/recommended/Demo.jsx",
+      "description": "在可用阴影中选中扩散阴影，移入已叠加，再移出接触阴影，比较实际投影。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-two-shadows/avoid",
+      "knowledgeId": "principle/book-two-shadows",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-two-shadows/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-two-shadows/examples/avoid/Demo.jsx",
+      "description": "两种阴影都使用近似的扩散半径。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-two-shadows/comparison",
+      "knowledgeId": "principle/book-two-shadows",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-two-shadows/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-two-shadows/examples/comparison/Demo.jsx",
+      "description": "在可用阴影中选中扩散阴影，移入已叠加，再移出接触阴影，比较实际投影。 对照观察：两种阴影都使用近似的扩散半径。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-two-shadows/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-two-shadows/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-two-shadows/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-two-shadows/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-two-shadows/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-two-shadows/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "接触与扩散阴影叠加清单",
+    "operation": "在可用阴影中选中扩散阴影，移入已叠加，再移出接触阴影，比较实际投影。",
+    "avoid": "两种阴影都使用近似的扩散半径。",
+    "libraryBindings": [
+      "antd#Transfer"
+    ],
+    "stock": "antd#Transfer",
+    "stockEvidence": "Transfer 直接负责左右两列、多选、移入移出和键盘焦点，CSS 投影消费目标列的键。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-two-shadows/implementation/Component.jsx#ShadowLayerTransfer",
+    "report": "reports/component-interactions/index.html#rule-107",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

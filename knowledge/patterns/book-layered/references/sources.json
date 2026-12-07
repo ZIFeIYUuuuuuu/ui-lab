@@ -1,0 +1,176 @@
+{
+  "originalRecord": {
+    "id": "pattern/book-layered",
+    "name": "重叠与前后层",
+    "kind": "pattern",
+    "patternDomain": "visual",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "card",
+      "drawer",
+      "gallery"
+    ],
+    "description": "可让表面跨越背景分区，借遮罩和重叠保持层级。",
+    "visualCharacteristics": [
+      "可让表面跨越背景分区，借遮罩和重叠保持层级。"
+    ],
+    "interactionCharacteristics": [],
+    "applicableScenarios": [
+      "核对 card、drawer、gallery 的视觉分组及表面关系。"
+    ],
+    "constraints": [
+      "焦点、点击区和关键内容仍需完整。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 170,
+        "pdfPage": 185,
+        "sectionTitle": "重叠元素创建图层",
+        "locator": "local-book:refactoring-ui-book#page=185",
+        "evidenceReference": "overlap",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 171,
+        "pdfPage": 186,
+        "sectionTitle": "重叠元素创建图层",
+        "locator": "local-book:refactoring-ui-book#page=186",
+        "evidenceReference": "visual/overlap-card",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 158,
+        "pdfPage": 173,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=173",
+        "evidenceReference": "elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 159,
+        "pdfPage": 174,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=174",
+        "evidenceReference": "visual/menu-elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 160,
+        "pdfPage": 175,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=175",
+        "evidenceReference": "visual/dialog-elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "59274831d141a51e5b40c2364b6d4d21823457a944fe56b7fd8e717335c31e01",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 170,
+      "pdfPage": 185,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=185",
+      "evidenceReference": "overlap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 171,
+      "pdfPage": 186,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=186",
+      "evidenceReference": "visual/overlap-card",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

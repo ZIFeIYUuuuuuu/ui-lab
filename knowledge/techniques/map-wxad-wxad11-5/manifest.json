@@ -1,0 +1,149 @@
+{
+  "id": "technique/map-wxad-wxad11-5",
+  "name": "同一索引共享运动面",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/wxad11",
+      "articleUrl": "https://wxad.design/abc/wxad11",
+      "author": "Aragakey.",
+      "section": "多个转盘",
+      "sectionId": "多个转盘",
+      "locator": "https://wxad.design/abc/wxad11#%E5%A4%9A%E4%B8%AA%E8%BD%AC%E7%9B%98",
+      "verification": "article",
+      "sectionHash": "9b1672fabe5b8c1fefd06e63f0e50171e6ea9835979d4d93e51426faab3aab29",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-wxad-wxad11-5/manifest.json",
+  "rulePath": "knowledge/techniques/map-wxad-wxad11-5/rule.md",
+  "summary": "案例按相同字符索引组织同心轨道，减少需要单独运动的元素数量。",
+  "implementationFiles": [
+    "knowledge/techniques/map-wxad-wxad11-5/implementation/Component.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/techniques/map-wxad-wxad11-5/examples/recommended/Demo.jsx",
+    "knowledge/techniques/map-wxad-wxad11-5/implementation/styles.css",
+    "knowledge/techniques/map-wxad-wxad11-5/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "react-image-gallery",
+      "version": "2.1.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "点击目录缩略图，再滑动主图，核对当前图和缩略索引。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-wxad-wxad11-5/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-wxad11-5/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-wxad11-5/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/technique--map-wxad-wxad11-5/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-wxad-wxad11-5/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-wxad-wxad11-5/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-wxad-wxad11-5/recommended",
+      "knowledgeId": "technique/map-wxad-wxad11-5",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-wxad-wxad11-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-wxad11-5/examples/recommended/Demo.jsx",
+      "description": "点击目录缩略图，再滑动主图，核对当前图和缩略索引。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-wxad-wxad11-5/avoid",
+      "knowledgeId": "technique/map-wxad-wxad11-5",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-wxad-wxad11-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-wxad11-5/examples/avoid/Demo.jsx",
+      "description": "禁用滑动转场使索引的变化直接跳变。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-wxad-wxad11-5/comparison",
+      "knowledgeId": "technique/map-wxad-wxad11-5",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-wxad-wxad11-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-wxad11-5/examples/comparison/Demo.jsx",
+      "description": "点击目录缩略图，再滑动主图，核对当前图和缩略索引。 对照观察：禁用滑动转场使索引的变化直接跳变。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-image-gallery": "2.1.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "印张缩略图画廊",
+    "operation": "点击目录缩略图，再滑动主图，核对当前图和缩略索引。",
+    "avoid": "禁用滑动转场使索引的变化直接跳变。",
+    "libraryBindings": [
+      "react-image-gallery#ImageGallery"
+    ],
+    "stock": "react-image-gallery#ImageGallery",
+    "stockEvidence": "ImageGallery 自带缩略图轨、滑动、索引及图像过渡。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/map-wxad-wxad11-5/implementation/Component.jsx#PlateGallery",
+    "report": "reports/component-interactions/index.html#rule-49",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

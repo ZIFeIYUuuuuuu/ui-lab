@@ -1,0 +1,220 @@
+{
+  "id": "quality-rule/book-field-inset",
+  "name": "嵌入控件边界与状态",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "input",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-input-inset"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 150,
+      "pdfPage": 164,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=164",
+      "evidenceReference": "light-direction",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 155,
+      "pdfPage": 169,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=169",
+      "evidenceReference": "visual/raised-button",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 157,
+      "pdfPage": 171,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=171",
+      "evidenceReference": "visual/inset-well",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-field-inset/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-field-inset/rule.md",
+  "summary": "在两种主题和焦点、禁用、错误等状态下确认输入区域及交互提示清楚。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-field-inset/implementation/Component.jsx",
+    "knowledge/quality-rules/book-field-inset/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-field-inset/implementation/styles.css",
+    "knowledge/quality-rules/book-field-inset/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "输入、清空并锁定查询槽，检查边界与状态。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-field-inset/recommended",
+      "knowledgeId": "quality-rule/book-field-inset",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-field-inset/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-field-inset/examples/recommended/Demo.jsx",
+      "description": "输入、清空并锁定查询槽，检查边界与状态。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-field-inset/avoid",
+      "knowledgeId": "quality-rule/book-field-inset",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-field-inset/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-field-inset/examples/avoid/Demo.jsx",
+      "description": "嵌入字段缺少向内的边界。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-field-inset/comparison",
+      "knowledgeId": "quality-rule/book-field-inset",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-field-inset/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-field-inset/examples/comparison/Demo.jsx",
+      "description": "输入、清空并锁定查询槽，检查边界与状态。 对照观察：嵌入字段缺少向内的边界。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-field-inset/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-field-inset/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-field-inset/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-field-inset/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-field-inset/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-field-inset/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "内嵌搜索槽状态检验器",
+    "operation": "输入、清空并锁定查询槽，检查边界与状态。",
+    "avoid": "嵌入字段缺少向内的边界。",
+    "libraryBindings": [
+      "react-aria-components#Button",
+      "react-aria-components#Group",
+      "react-aria-components#Input",
+      "react-aria-components#Label",
+      "react-aria-components#SearchField"
+    ],
+    "stock": "react-aria-components#SearchField",
+    "stockEvidence": "React Aria SearchField"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-field-inset/implementation/Component.jsx#InsetSearch",
+    "report": "reports/component-interactions/index.html#rule-140",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

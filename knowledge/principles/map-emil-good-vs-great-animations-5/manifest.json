@@ -1,0 +1,154 @@
+{
+  "id": "principle/map-emil-good-vs-great-animations-5",
+  "name": "装饰性指针反馈可以用弹簧插值",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/good-vs-great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+      "author": "Emil Kowalski",
+      "section": "Spring-based interactions",
+      "sectionId": "spring-based-interactions",
+      "locator": "https://emilkowal.ski/ui/good-vs-great-animations#spring-based-interactions",
+      "verification": "article",
+      "sectionHash": "dbb6e26a862cd01b78aeea4b8025234e69683761dfdb6024b1798763b6f8bcf1",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-good-vs-great-animations-5/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-good-vs-great-animations-5/rule.md",
+  "summary": "作者在装饰图形比较直接跟随与弹簧插值，说明功能性读数仍可能需要即时。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-good-vs-great-animations-5/implementation/Component.jsx",
+    "knowledge/principles/map-emil-good-vs-great-animations-5/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-emil-good-vs-great-animations-5/implementation/styles.css",
+    "knowledge/principles/map-emil-good-vs-great-animations-5/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "cursor-effects",
+      "version": "1.0.18",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "沿稿纸移动星形指针，逐行勾选已核字段。暂停并恢复反馈，比较停笔时的弹性收尾。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-5/recommended",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/recommended/Demo.jsx",
+      "description": "沿稿纸移动星形指针，逐行勾选已核字段。暂停并恢复反馈，比较停笔时的弹性收尾。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-5/avoid",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/avoid/Demo.jsx",
+      "description": "相同星标直接跟随系统指针，没有弹性收尾。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-5/comparison",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/comparison/Demo.jsx",
+      "description": "沿稿纸移动星形指针，逐行勾选已核字段。暂停并恢复反馈，比较停笔时的弹性收尾。 对照观察：相同星标直接跟随系统指针，没有弹性收尾。"
+    }
+  ],
+  "runtimeVersions": {
+    "cursor-effects": "1.0.18",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-5/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-5/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-5/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-5/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-5/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-5/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "弹性校对标记",
+    "operation": "沿稿纸移动星形指针，逐行勾选已核字段。暂停并恢复反馈，比较停笔时的弹性收尾。",
+    "avoid": "相同星标直接跟随系统指针，没有弹性收尾。",
+    "libraryBindings": [
+      "cursor-effects#springyEmojiCursor"
+    ],
+    "stock": "cursor-effects#springyEmojiCursor",
+    "stockEvidence": "springyEmojiCursor 自行管理画布、跟随物理与输入监听。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-emil-good-vs-great-animations-5/implementation/Component.jsx#SpringMarker",
+    "report": "reports/component-interactions/index.html#rule-63",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

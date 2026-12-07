@@ -1,0 +1,74 @@
+{
+  "original": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "价值一：服务功能",
+      "sectionId": "价值一：服务功能",
+      "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+      "verification": "article",
+      "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "principle/functional-motion",
+    "kind": "principle",
+    "name": "动效服务任务",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "dialog",
+      "drawer"
+    ],
+    "relatedComponents": [
+      "dialog",
+      "drawer"
+    ],
+    "description": "用过渡表达任务中状态和步骤之间的联系。",
+    "rationale": "让视觉变化把注意力引向下一步，保留用户对当前状态的理解。",
+    "applicableScenarios": [
+      "前后步骤属于同一任务",
+      "弹层出现时需要交代界面变化"
+    ],
+    "unsuitableScenarios": [
+      "重复操作中只增加等待的装饰动画"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/functional-motion",
+        "articleUrl": "https://wxad.design/abc/functional-motion",
+        "author": "Aragakey.",
+        "section": "价值一：服务功能",
+        "sectionId": "价值一：服务功能",
+        "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+        "verification": "article",
+        "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "3f12ad79449e62474cea6c6fd77592dee38980ed84182f8bbe79e63fd32cbe6d",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [],
+  "currentAccessChecks": [
+    {
+      "url": "https://wxad.design/abc/functional-motion",
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

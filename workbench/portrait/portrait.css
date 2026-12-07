@@ -1,0 +1,20 @@
+:root { color-scheme: light; color: #211f1c; background: #f3f1ec; font-family: "Helvetica Neue", "PingFang SC", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 clamp(24px, 6vw, 110px); }
+.masthead, .portrait-spread { max-width: 1520px; margin-inline: auto; }
+.masthead { padding-block: 28px 20px; border-bottom: 1px solid #a49f95; display: flex; align-items: baseline; justify-content: space-between; }
+.masthead b { font-size: 19px; }
+.masthead span, .years, figcaption { font: 13px/1.5 ui-monospace, Menlo, monospace; }
+.portrait-spread { display: grid; grid-template-columns: 1.1fr 1fr; gap: 7vw; align-items: center; min-height: calc(100svh - 78px); padding-block: 38px 56px; }
+.years { letter-spacing: .12em; margin: 0 0 1.5em; }
+h1 { font: normal clamp(70px, 10.5vw, 188px)/.84 Baskerville, "Times New Roman", serif; letter-spacing: -.065em; margin: 0 0 .32em; }
+h1 span { color: #827c70; }
+h2 { font-size: 23px; margin: 0 0 .6em; font-weight: 520; }
+.bio { font-size: 15px; line-height: 1.9; max-width: 25em; margin: 0; }
+figure { margin: 0; width: min(100%, 52svh); justify-self: center; }
+.portrait-card { display: grid; width: 100%; padding: 0; background: #fbfaf7; border: 0; cursor: zoom-in; font: inherit; color: inherit; text-align: left; }
+.portrait-image { display: block; width: 100%; height: auto; max-height: 61svh; object-fit: cover; object-position: center 26%; }
+.portrait-caption { font: italic 19px Baskerville, Georgia, serif; }
+figcaption { display: flex; justify-content: space-between; gap: 12px; padding-top: 12px; margin-top: 10px; border-top: 1px solid #b5afa3; color: #58554f; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media(max-width: 700px) { .portrait-spread { grid-template-columns: 1fr; gap: 30px; } figure { width: min(100%, 420px); } }

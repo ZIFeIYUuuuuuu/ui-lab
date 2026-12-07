@@ -1,0 +1,157 @@
+{
+  "id": "pattern/map-emil-building-a-toast-component-4",
+  "name": "通知堆用索引表达前后层级",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "toast"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-toast-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-toast-component",
+      "author": "Emil Kowalski",
+      "section": "Stacking toasts",
+      "sectionId": "stacking-toasts",
+      "locator": "https://emilkowal.ski/ui/building-a-toast-component#stacking-toasts",
+      "verification": "article",
+      "sectionHash": "724813041acc132d82d7e36477806d59e1141bb276c458aa7c4b1e7d1da2a22c",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-emil-building-a-toast-component-4/manifest.json",
+  "rulePath": "knowledge/patterns/map-emil-building-a-toast-component-4/rule.md",
+  "summary": "作者按堆叠顺序计算间距与缩放，较前通知决定堆叠的视觉基准。",
+  "implementationFiles": [
+    "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/Component.jsx",
+    "knowledge/patterns/map-emil-building-a-toast-component-4/examples/recommended/Demo.jsx",
+    "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/styles.css",
+    "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "添加多条更新，悬停展开通知栈，移走中间项，再核对数量与位置。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-emil-building-a-toast-component-4/recommended",
+      "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/recommended/Demo.jsx",
+      "description": "添加多条更新，悬停展开通知栈，移走中间项，再核对数量与位置。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-emil-building-a-toast-component-4/avoid",
+      "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/avoid/Demo.jsx",
+      "description": "关闭库的堆叠模式，通知占用独立行。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-emil-building-a-toast-component-4/comparison",
+      "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/comparison/Demo.jsx",
+      "description": "添加多条更新，悬停展开通知栈，移走中间项，再核对数量与位置。 对照观察：关闭库的堆叠模式，通知占用独立行。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--map-emil-building-a-toast-component-4/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "交付通知栈",
+    "operation": "添加多条更新，悬停展开通知栈，移走中间项，再核对数量与位置。",
+    "avoid": "关闭库的堆叠模式，通知占用独立行。",
+    "libraryBindings": [
+      "antd#notification",
+      "antd#notification.useNotification"
+    ],
+    "stock": "antd#notification",
+    "stockEvidence": "Ant Design notification 内置稳定 key、堆叠、悬停展开和移除重排。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/Component.jsx#JobNoticeStack",
+    "report": "reports/component-interactions/index.html#rule-53",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

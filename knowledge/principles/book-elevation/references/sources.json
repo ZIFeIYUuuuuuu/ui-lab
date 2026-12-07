@@ -1,0 +1,135 @@
+{
+  "originalRecord": {
+    "id": "principle/book-elevation",
+    "name": "阴影要与相对高程一致",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "button",
+      "dialog",
+      "dropdown",
+      "card",
+      "drawer"
+    ],
+    "sourceComponentTypes": [
+      "button",
+      "dialog",
+      "dropdown"
+    ],
+    "description": "按钮、Dropdown、模态和拖起条目采用不同的层次，按下可降层。",
+    "rationale": "阴影帮助表达谁在前面以及状态变化。",
+    "applicableScenarios": [
+      "多个表面及浮层同时存在"
+    ],
+    "unsuitableScenarios": [
+      "书中五级是示例；视觉高程不自动改变 z-index 和语义"
+    ],
+    "relatedComponents": [
+      "button",
+      "dialog",
+      "dropdown",
+      "card",
+      "drawer"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 158,
+        "pdfPage": 173,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=173",
+        "evidenceReference": "elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 159,
+        "pdfPage": 174,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=174",
+        "evidenceReference": "visual/menu-elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 160,
+        "pdfPage": 175,
+        "sectionTitle": "利用阴影表达海拔高度",
+        "locator": "local-book:refactoring-ui-book#page=175",
+        "evidenceReference": "visual/dialog-elevation",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "830132f3d560364021d966d1673eb754be96426c3d7fa08ab3068837f7fc2be1",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

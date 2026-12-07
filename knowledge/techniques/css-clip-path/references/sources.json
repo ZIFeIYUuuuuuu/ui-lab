@@ -1,0 +1,61 @@
+{
+  "originalRecord": {
+    "id": "technique/css-clip-path",
+    "kind": "technique",
+    "name": "CSS Clip Path 轮廓过渡",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "button"
+    ],
+    "technology": "CSS clip-path",
+    "description": "在兼容的路径之间过渡装饰层轮廓，保持按钮的布局和操作区稳定。",
+    "codeReference": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L423-L443",
+    "dependencies": [],
+    "limitations": [
+      "先验证路径插值和目标浏览器。保持静态回退。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "codrops",
+        "articleId": "codrops/button-hover-animations",
+        "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+        "author": "Manoela Ilic",
+        "section": "按钮的 clip-path 过渡",
+        "sectionId": "clip-path-demo",
+        "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L423-L443",
+        "verification": "publisher-demo",
+        "sectionHash": "8bf3d8e87e4d7a3cf8a20420f02d5164915c33323bbdae47d351c35e189a0c2f",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "483d29cad880fde2c990e90b9d6fc0e37e11f40a676aeb48f2fb390575670033",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "original": [
+    {
+      "sourceId": "codrops",
+      "articleId": "codrops/button-hover-animations",
+      "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+      "author": "Manoela Ilic",
+      "section": "按钮的 clip-path 过渡",
+      "sectionId": "clip-path-demo",
+      "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L423-L443",
+      "verification": "publisher-demo",
+      "sectionHash": "8bf3d8e87e4d7a3cf8a20420f02d5164915c33323bbdae47d351c35e189a0c2f",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "thirdPartyLibraries": [],
+  "engineeringNotes": "原始证据与 review 保留。具体 UI、算法保护边界和验收阈值除明确标注外均为本地工程推导。",
+  "accessNotes": "公开文章及 API/源码核验见 reports/phase-2-source-checks.json。"
+}

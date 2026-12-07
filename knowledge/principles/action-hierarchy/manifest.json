@@ -1,0 +1,165 @@
+{
+  "id": "principle/action-hierarchy",
+  "name": "操作的视觉层级",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [
+    "recipe/toolbar-button",
+    "recipe/compact-action-card",
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "1. Use color and weight to create hierarchy instead of size",
+      "sectionId": "hierarchy",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "7. Not every button needs a background color",
+      "sectionId": "actions",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/action-hierarchy/manifest.json",
+  "rulePath": "knowledge/principles/action-hierarchy/rule.md",
+  "summary": "用字重、对比和填充强度表现主次操作。",
+  "recommendedExamples": [
+    {
+      "id": "principle/action-hierarchy/recommended",
+      "knowledgeId": "principle/action-hierarchy",
+      "variant": "recommended",
+      "path": "knowledge/principles/action-hierarchy/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/action-hierarchy/examples/recommended/Demo.jsx",
+      "description": "编辑稿名，用次级按钮预览和存稿，最后用主要操作交付并锁定版本。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/action-hierarchy/avoid",
+      "knowledgeId": "principle/action-hierarchy",
+      "variant": "avoid",
+      "path": "knowledge/principles/action-hierarchy/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/action-hierarchy/examples/avoid/Demo.jsx",
+      "description": "三种动作都采用相同的填充权重。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/action-hierarchy/comparison",
+      "knowledgeId": "principle/action-hierarchy",
+      "variant": "comparison",
+      "path": "knowledge/principles/action-hierarchy/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/action-hierarchy/examples/comparison/Demo.jsx",
+      "description": "编辑稿名，用次级按钮预览和存稿，最后用主要操作交付并锁定版本。 对照观察：三种动作都采用相同的填充权重。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/action-hierarchy/implementation/Component.jsx",
+    "knowledge/principles/action-hierarchy/examples/recommended/Demo.jsx",
+    "knowledge/principles/action-hierarchy/implementation/styles.css",
+    "knowledge/principles/action-hierarchy/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/principle--action-hierarchy/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/evidence/principle--action-hierarchy/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/evidence/principle--action-hierarchy/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/evidence/principle--action-hierarchy/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/evidence/principle--action-hierarchy/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "operation": "编辑稿名，用次级按钮预览和存稿，最后用主要操作交付并锁定版本。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "稿件交付操作组",
+    "operation": "编辑稿名，用次级按钮预览和存稿，最后用主要操作交付并锁定版本。",
+    "avoid": "三种动作都采用相同的填充权重。",
+    "libraryBindings": [
+      "@mui/material/Button#Button",
+      "@mui/material/ButtonGroup#ButtonGroup"
+    ],
+    "stock": "@mui/material/ButtonGroup#ButtonGroup",
+    "stockEvidence": "MUI ButtonGroup 与 Button 自带整组交互及变体。项目仅处理稿名、草稿和交付业务。"
+  },
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/action-hierarchy/implementation/Component.jsx#DeliveryActions",
+    "report": "reports/component-interactions/index.html#rule-1",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

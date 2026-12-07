@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-functional-motion-6",
+    "name": "添加与退出使用不同透明度时机",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "少量、可以追踪位置的条目增删",
+      "implementation": "用占位或布局过渡处理邻项位移，让退出对象减弱后从列表流程撤下。",
+      "tradeOff": "大量行逐项停顿会打断扫读，批量更新可直接落位。",
+      "counterexample": "同时移除几十条消息却等每行淡出后才允许下一次操作。"
+    },
+    "kind": "principle",
+    "description": "作者保留增删项自身尺寸，先移动再显现，退出时先降低透明度，并克制批量逐项动效。",
+    "rationale": "用占位或布局过渡处理邻项位移，让退出对象减弱后从列表流程撤下。",
+    "applicableScenarios": [
+      "少量、可以追踪位置的条目增删"
+    ],
+    "unsuitableScenarios": [
+      "同时移除几十条消息却等每行淡出后才允许下一次操作。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/functional-motion",
+        "articleUrl": "https://wxad.design/abc/functional-motion",
+        "author": "Aragakey.",
+        "section": "添加和删除的细节：Alert / Tag",
+        "sectionId": "添加和删除的细节：alert-/-tag",
+        "locator": "https://wxad.design/abc/functional-motion#%E6%B7%BB%E5%8A%A0%E5%92%8C%E5%88%A0%E9%99%A4%E7%9A%84%E7%BB%86%E8%8A%82%EF%BC%9Aalert-%2F-tag",
+        "verification": "article",
+        "sectionHash": "87e99c62484df1e0aeaf1ddfd4133f2bfa8ce232d4adfee73497d3396311dfbc",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "04a9f0708511a32f2b6100721d5908ed0afc4b4a997d954af9f0fa78b2875dbd",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "添加和删除的细节：Alert / Tag",
+      "sectionId": "添加和删除的细节：alert-/-tag",
+      "locator": "https://wxad.design/abc/functional-motion#%E6%B7%BB%E5%8A%A0%E5%92%8C%E5%88%A0%E9%99%A4%E7%9A%84%E7%BB%86%E8%8A%82%EF%BC%9Aalert-%2F-tag",
+      "verification": "article",
+      "sectionHash": "87e99c62484df1e0aeaf1ddfd4133f2bfa8ce232d4adfee73497d3396311dfbc",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

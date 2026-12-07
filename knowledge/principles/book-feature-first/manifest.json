@@ -1,0 +1,175 @@
+{
+  "id": "principle/book-feature-first",
+  "name": "从真实任务起步",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "form",
+    "navigation"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 7,
+      "pdfPage": 7,
+      "sectionTitle": "从功能开始，而不是从布局开始",
+      "locator": "local-book:refactoring-ui-book#page=7",
+      "evidenceReference": "feature-first",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 9,
+      "pdfPage": 9,
+      "sectionTitle": "从功能开始，而不是从布局开始",
+      "locator": "local-book:refactoring-ui-book#page=9",
+      "evidenceReference": "visual/task-form",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-feature-first/manifest.json",
+  "rulePath": "knowledge/principles/book-feature-first/rule.md",
+  "summary": "先画一个能够完成任务的功能，再决定整体外壳。",
+  "implementationFiles": [
+    "knowledge/principles/book-feature-first/implementation/Component.jsx",
+    "knowledge/principles/book-feature-first/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-feature-first/implementation/styles.css",
+    "knowledge/principles/book-feature-first/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "用自己的需求搜索真实规则并打开结果；检查无匹配时的提示。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-feature-first/recommended",
+      "knowledgeId": "principle/book-feature-first",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-feature-first/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-feature-first/examples/recommended/Demo.jsx",
+      "description": "用自己的需求搜索真实规则并打开结果；检查无匹配时的提示。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-feature-first/avoid",
+      "knowledgeId": "principle/book-feature-first",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-feature-first/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-feature-first/examples/avoid/Demo.jsx",
+      "description": "任务入口旁出现抢占注意力的概览。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-feature-first/comparison",
+      "knowledgeId": "principle/book-feature-first",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-feature-first/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-feature-first/examples/comparison/Demo.jsx",
+      "description": "用自己的需求搜索真实规则并打开结果；检查无匹配时的提示。 对照观察：任务入口旁出现抢占注意力的概览。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-feature-first/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-feature-first/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-feature-first/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-feature-first/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-feature-first/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-feature-first/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "任务起步的规则检索框",
+    "operation": "用自己的需求搜索真实规则并打开结果；检查无匹配时的提示。",
+    "avoid": "任务入口旁出现抢占注意力的概览。",
+    "libraryBindings": [
+      "@mantine/core#Autocomplete",
+      "@mantine/core#MantineProvider",
+      "virtual:fieldnotes-catalog#entries.filter"
+    ],
+    "stock": "@mantine/core#Autocomplete",
+    "stockEvidence": "Mantine Autocomplete"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-feature-first/implementation/Component.jsx#TaskLookup",
+    "report": "reports/component-interactions/index.html#rule-71",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

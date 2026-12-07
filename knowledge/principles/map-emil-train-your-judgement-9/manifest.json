@@ -1,0 +1,157 @@
+{
+  "id": "principle/map-emil-train-your-judgement-9",
+  "name": "用快速往返动作评审 A/B",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/train-your-judgement",
+      "articleUrl": "https://emilkowal.ski/ui/train-your-judgement",
+      "author": "Emil Kowalski",
+      "section": "Handling interruptions",
+      "sectionId": "handling-interruptions",
+      "locator": "https://emilkowal.ski/ui/train-your-judgement#handling-interruptions",
+      "verification": "article",
+      "sectionHash": "790139c6a7c743d4f1ad36bc3d3ceaafdc3f78834035d8e305b5fada64678607",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-train-your-judgement-9/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-train-your-judgement-9/rule.md",
+  "summary": "练习要求迅速开关两份菜单并比较中断表现。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-train-your-judgement-9/implementation/Component.jsx",
+    "knowledge/principles/map-emil-train-your-judgement-9/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-emil-train-your-judgement-9/implementation/styles.css",
+    "knowledge/principles/map-emil-train-your-judgement-9/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "来回切换 A、B，观察同一内容以两种速度出现，再揭晓。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-train-your-judgement-9/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-train-your-judgement-9/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-train-your-judgement-9/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-train-your-judgement-9/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-train-your-judgement-9/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-train-your-judgement-9/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-train-your-judgement-9/recommended",
+      "knowledgeId": "principle/map-emil-train-your-judgement-9",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-train-your-judgement-9/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-train-your-judgement-9/examples/recommended/Demo.jsx",
+      "description": "来回切换 A、B，观察同一内容以两种速度出现，再揭晓。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-train-your-judgement-9/avoid",
+      "knowledgeId": "principle/map-emil-train-your-judgement-9",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-train-your-judgement-9/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-train-your-judgement-9/examples/avoid/Demo.jsx",
+      "description": "评审以前已显示两组速度，会干扰盲评。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-train-your-judgement-9/comparison",
+      "knowledgeId": "principle/map-emil-train-your-judgement-9",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-train-your-judgement-9/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-train-your-judgement-9/examples/comparison/Demo.jsx",
+      "description": "来回切换 A、B，观察同一内容以两种速度出现，再揭晓。 对照观察：评审以前已显示两组速度，会干扰盲评。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "双版本动效盲评控制台",
+    "operation": "来回切换 A、B，观察同一内容以两种速度出现，再揭晓。",
+    "avoid": "评审以前已显示两组速度，会干扰盲评。",
+    "libraryBindings": [
+      "@mui/material/Fade#Fade",
+      "antd#Segmented"
+    ],
+    "stock": "antd#Segmented",
+    "stockEvidence": "Ant Segmented 负责互斥选择和键盘输入，MUI Fade 管理切换过渡。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-emil-train-your-judgement-9/implementation/Component.jsx#TimingBlindReview",
+    "report": "reports/component-interactions/index.html#rule-66",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

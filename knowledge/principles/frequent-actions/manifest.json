@@ -1,0 +1,156 @@
+{
+  "id": "principle/frequent-actions",
+  "name": "高频入口减少过渡",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "dialog",
+    "button"
+  ],
+  "relatedKnowledge": [
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/you-dont-need-animations",
+      "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+      "author": "Emil Kowalski",
+      "section": "Frequency of use",
+      "sectionId": "frequency-of-use",
+      "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+      "verification": "article",
+      "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/frequent-actions/manifest.json",
+  "rulePath": "knowledge/principles/frequent-actions/rule.md",
+  "summary": "高频打开的界面可以即时呈现，避免重复播放进入动效。",
+  "recommendedExamples": [
+    {
+      "id": "principle/frequent-actions/recommended",
+      "knowledgeId": "principle/frequent-actions",
+      "variant": "recommended",
+      "path": "knowledge/principles/frequent-actions/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/frequent-actions/examples/recommended/Demo.jsx",
+      "description": "输入关键词并用方向键选中规则，连续打开比较进入时间。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/frequent-actions/avoid",
+      "knowledgeId": "principle/frequent-actions",
+      "variant": "avoid",
+      "path": "knowledge/principles/frequent-actions/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/frequent-actions/examples/avoid/Demo.jsx",
+      "description": "每次打开都播放较长的进入过渡。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/frequent-actions/comparison",
+      "knowledgeId": "principle/frequent-actions",
+      "variant": "comparison",
+      "path": "knowledge/principles/frequent-actions/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/frequent-actions/examples/comparison/Demo.jsx",
+      "description": "输入关键词并用方向键选中规则，连续打开比较进入时间。 对照观察：每次打开都播放较长的进入过渡。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/frequent-actions/implementation/Component.jsx",
+    "knowledge/principles/frequent-actions/examples/recommended/Demo.jsx",
+    "knowledge/principles/frequent-actions/implementation/styles.css",
+    "knowledge/principles/frequent-actions/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "cmdk",
+      "version": "1.1.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/principle--frequent-actions/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/evidence/principle--frequent-actions/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/evidence/principle--frequent-actions/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/evidence/principle--frequent-actions/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/evidence/principle--frequent-actions/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "operation": "输入关键词并用方向键选中规则，连续打开比较进入时间。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "快捷规则检索器",
+    "operation": "输入关键词并用方向键选中规则，连续打开比较进入时间。",
+    "avoid": "每次打开都播放较长的进入过渡。",
+    "libraryBindings": [
+      "cmdk#Command",
+      "cmdk#Command.Dialog",
+      "cmdk#Command.Empty",
+      "cmdk#Command.Input",
+      "cmdk#Command.Item",
+      "cmdk#Command.List",
+      "virtual:fieldnotes-catalog#entries.map"
+    ],
+    "stock": "cmdk#Command",
+    "stockEvidence": "cmdk Command"
+  },
+  "runtimeVersions": {
+    "cmdk": "1.1.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/frequent-actions/implementation/Component.jsx#RuleCommand",
+    "report": "reports/component-interactions/index.html#rule-3",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

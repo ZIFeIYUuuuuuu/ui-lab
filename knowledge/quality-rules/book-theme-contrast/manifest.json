@@ -1,0 +1,233 @@
+{
+  "id": "quality-rule/book-theme-contrast",
+  "name": "真实界面文字对比",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "color-system",
+    "typography",
+    "image-card",
+    "empty-state"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-button-hierarchy",
+    "recipe/book-input-inset",
+    "recipe/book-type-hierarchy",
+    "recipe/book-color-scale",
+    "recipe/book-image-contrast",
+    "recipe/book-empty-state"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-theme-contrast/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-theme-contrast/rule.md",
+  "summary": "按 WCAG 2.2 AA 的适用文本定义检查实际前景和背景；普通字参考 4.5:1，大字参考 3:1。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-theme-contrast/implementation/Component.jsx",
+    "knowledge/quality-rules/book-theme-contrast/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-theme-contrast/implementation/styles.css",
+    "knowledge/quality-rules/book-theme-contrast/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "react-colorful",
+      "version": "5.8.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换实际主题并编辑前景色，检查计算样式的对比读数。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-theme-contrast/recommended",
+      "knowledgeId": "quality-rule/book-theme-contrast",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-theme-contrast/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/recommended/Demo.jsx",
+      "description": "切换实际主题并编辑前景色，检查计算样式的对比读数。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-theme-contrast/avoid",
+      "knowledgeId": "quality-rule/book-theme-contrast",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-theme-contrast/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/avoid/Demo.jsx",
+      "description": "暗色模式也按白色背景计算。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-theme-contrast/comparison",
+      "knowledgeId": "quality-rule/book-theme-contrast",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-theme-contrast/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/comparison/Demo.jsx",
+      "description": "切换实际主题并编辑前景色，检查计算样式的对比读数。 对照观察：暗色模式也按白色背景计算。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react-colorful": "5.8.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-theme-contrast/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "真实主题采样检查台",
+    "operation": "切换实际主题并编辑前景色，检查计算样式的对比读数。",
+    "avoid": "暗色模式也按白色背景计算。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/core#Switch",
+      "react-colorful#HexColorPicker"
+    ],
+    "stock": "react-colorful#HexColorPicker",
+    "stockEvidence": "HexColorPicker 成品接管二维取样与色相轨交互，业务读取当前文字和主题背景对比。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-theme-contrast/implementation/Component.jsx#ThemeContrastInspection",
+    "report": "reports/component-interactions/index.html#rule-137",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

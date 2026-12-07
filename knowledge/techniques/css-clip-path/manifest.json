@@ -1,0 +1,154 @@
+{
+  "id": "technique/css-clip-path",
+  "name": "CSS Clip Path 轮廓过渡",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "codrops",
+      "articleId": "codrops/button-hover-animations",
+      "articleUrl": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+      "author": "Manoela Ilic",
+      "section": "按钮的 clip-path 过渡",
+      "sectionId": "clip-path-demo",
+      "locator": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css#L423-L443",
+      "verification": "publisher-demo",
+      "sectionHash": "8bf3d8e87e4d7a3cf8a20420f02d5164915c33323bbdae47d351c35e189a0c2f",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/css-clip-path/manifest.json",
+  "rulePath": "knowledge/techniques/css-clip-path/rule.md",
+  "summary": "在兼容的路径之间过渡装饰层轮廓，保持按钮的布局和操作区稳定。",
+  "recommendedExamples": [
+    {
+      "id": "technique/css-clip-path/recommended",
+      "knowledgeId": "technique/css-clip-path",
+      "variant": "recommended",
+      "path": "knowledge/techniques/css-clip-path/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/css-clip-path/examples/recommended/Demo.jsx",
+      "description": "点击印章作废或恢复，观察圆形揭示过程与下方签发栏的位置。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/css-clip-path/avoid",
+      "knowledgeId": "technique/css-clip-path",
+      "variant": "avoid",
+      "path": "knowledge/techniques/css-clip-path/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/css-clip-path/examples/avoid/Demo.jsx",
+      "description": "切换印章时改变外层占位高度，导致签发栏移位。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/css-clip-path/comparison",
+      "knowledgeId": "technique/css-clip-path",
+      "variant": "comparison",
+      "path": "knowledge/techniques/css-clip-path/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/css-clip-path/examples/comparison/Demo.jsx",
+      "description": "点击印章作废或恢复，观察圆形揭示过程与下方签发栏的位置。 对照观察：切换印章时改变外层占位高度，导致签发栏移位。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/techniques/css-clip-path/implementation/Component.jsx",
+    "knowledge/techniques/css-clip-path/examples/recommended/Demo.jsx",
+    "knowledge/techniques/css-clip-path/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "react-circular-reveal",
+      "version": "1.2.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/reduced-mobile.png"
+    },
+    {
+      "label": "早期版本 · 触屏轮廓与稳定命中区",
+      "path": "reports/phase-2-evidence/technique--css-clip-path/touch.png"
+    }
+  ],
+  "parameters": {
+    "operation": "点击印章作废或恢复，观察圆形揭示过程与下方签发栏的位置。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "定幅印章圆形揭示",
+    "operation": "点击印章作废或恢复，观察圆形揭示过程与下方签发栏的位置。",
+    "avoid": "切换印章时改变外层占位高度，导致签发栏移位。",
+    "libraryBindings": [
+      "react-circular-reveal#CircularRevealPanel"
+    ],
+    "stock": "react-circular-reveal#CircularRevealPanel",
+    "stockEvidence": "CircularRevealPanel 提供双层内容、裁切动画与圆心追踪。项目传入印章内容及业务状态。"
+  },
+  "runtimeVersions": {
+    "react-circular-reveal": "1.2.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/css-clip-path/implementation/Component.jsx#ProofStamp",
+    "report": "reports/component-interactions/index.html#rule-13",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

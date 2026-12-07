@@ -1,0 +1,101 @@
+{
+  "originalRecord": {
+    "id": "principle/book-readable-alignment",
+    "name": "按内容类型对齐",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "table",
+      "typography",
+      "data-display"
+    ],
+    "sourceComponentTypes": [
+      "table"
+    ],
+    "description": "长文本贴阅读起始边；同类数字右对齐，保证小数精度一致后更便于比较。",
+    "rationale": "固定起点帮助读段落和比较量级。",
+    "applicableScenarios": [
+      "表格数字、段落和指标"
+    ],
+    "unsuitableScenarios": [
+      "文本方向和不同计量单位需单独处理"
+    ],
+    "relatedComponents": [
+      "table",
+      "typography",
+      "data-display"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 111,
+        "pdfPage": 124,
+        "sectionTitle": "考虑可读性",
+        "locator": "local-book:refactoring-ui-book#page=124",
+        "evidenceReference": "readable-alignment",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 113,
+        "pdfPage": 126,
+        "sectionTitle": "考虑可读性",
+        "locator": "local-book:refactoring-ui-book#page=126",
+        "evidenceReference": "visual/table-alignment",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "568980b34a5939851a386dbb362f6dd7dc4a4e02bd7b7b3d33d93b1161648294",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 111,
+      "pdfPage": 124,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=124",
+      "evidenceReference": "readable-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 113,
+      "pdfPage": 126,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=126",
+      "evidenceReference": "visual/table-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

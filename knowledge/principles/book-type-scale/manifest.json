@@ -1,0 +1,176 @@
+{
+  "id": "principle/book-type-scale",
+  "name": "为文字角色手选字号尺度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "design-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 88,
+      "pdfPage": 97,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=97",
+      "evidenceReference": "type-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 93,
+      "pdfPage": 102,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=102",
+      "evidenceReference": "visual/type-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-type-scale/manifest.json",
+  "rulePath": "knowledge/principles/book-type-scale/rule.md",
+  "summary": "为 UI 考虑手选值，避免用嵌套 em 意外产生超出尺度的字号。",
+  "implementationFiles": [
+    "knowledge/principles/book-type-scale/implementation/Component.jsx",
+    "knowledge/principles/book-type-scale/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-type-scale/implementation/styles.css",
+    "knowledge/principles/book-type-scale/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "打开排印角色树，从正文改选章节标题，查看选中角色实际赋予样张的字号。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-type-scale/recommended",
+      "knowledgeId": "principle/book-type-scale",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-type-scale/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-type-scale/examples/recommended/Demo.jsx",
+      "description": "打开排印角色树，从正文改选章节标题，查看选中角色实际赋予样张的字号。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-type-scale/avoid",
+      "knowledgeId": "principle/book-type-scale",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-type-scale/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-type-scale/examples/avoid/Demo.jsx",
+      "description": "不同语义角色都使用 18px。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-type-scale/comparison",
+      "knowledgeId": "principle/book-type-scale",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-type-scale/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-type-scale/examples/comparison/Demo.jsx",
+      "description": "打开排印角色树，从正文改选章节标题，查看选中角色实际赋予样张的字号。 对照观察：不同语义角色都使用 18px。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-type-scale/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-type-scale/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-type-scale/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-type-scale/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-type-scale/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-type-scale/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "版面角色树与字号样张",
+    "operation": "打开排印角色树，从正文改选章节标题，查看选中角色实际赋予样张的字号。",
+    "avoid": "不同语义角色都使用 18px。",
+    "libraryBindings": [
+      "antd#TreeSelect",
+      "antd#Typography",
+      "antd#Typography.Paragraph"
+    ],
+    "stock": "antd#TreeSelect",
+    "stockEvidence": "TreeSelect 承担树形角色导航、展开、选中和键盘搜索；项目将角色映射到排印值。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-type-scale/implementation/Component.jsx#PressRoleTree",
+    "report": "reports/component-interactions/index.html#rule-90",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

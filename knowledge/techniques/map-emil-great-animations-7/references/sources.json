@@ -1,0 +1,64 @@
+{
+  "originalRecord": {
+    "id": "technique/map-emil-great-animations-7",
+    "name": "过渡允许即时反向输入",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "菜单、抽屉和浮层需要快速反向切换时",
+      "implementation": "为正在关闭和重新打开提供有效事件，从当前画面采样进度，不依赖动画结束释放操作。",
+      "tradeOff": "业务提交与过渡中断应使用不同生命周期。",
+      "counterexample": "快速按下 Escape 后弹窗仍过一秒才开始关闭。"
+    },
+    "kind": "technique",
+    "description": "作者用连续开合演示可打断动画，并指出 CSS transition 能从中途重新定目标。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "业务提交与过渡中断应使用不同生命周期。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/great-animations",
+        "articleUrl": "https://emilkowal.ski/ui/great-animations",
+        "author": "Emil Kowalski",
+        "section": "Great animations are interruptible",
+        "sectionId": "great-animations-are-interruptible",
+        "locator": "https://emilkowal.ski/ui/great-animations#great-animations-are-interruptible",
+        "verification": "article",
+        "sectionHash": "219d202af498504e85363334a2ff372149435bec7268bc1a02be2dda6b6612df",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "48eb12717c481dbeff912691f8bb6bceb1720e40faa3fb639a21b62b97dd5e0d",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/great-animations",
+      "author": "Emil Kowalski",
+      "section": "Great animations are interruptible",
+      "sectionId": "great-animations-are-interruptible",
+      "locator": "https://emilkowal.ski/ui/great-animations#great-animations-are-interruptible",
+      "verification": "article",
+      "sectionHash": "219d202af498504e85363334a2ff372149435bec7268bc1a02be2dda6b6612df",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "principle/book-size-weight",
+  "name": "同时调节字号、字重与对比度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "card",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-size-weight/manifest.json",
+  "rulePath": "knowledge/principles/book-size-weight/rule.md",
+  "summary": "用正文可读字号、少量字重与适当对比度表达主次。",
+  "implementationFiles": [
+    "knowledge/principles/book-size-weight/implementation/Component.jsx",
+    "knowledge/principles/book-size-weight/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-size-weight/implementation/styles.css",
+    "knowledge/principles/book-size-weight/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "输入或选择文字角色，查看该角色在内容中实际使用的字号和字重。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-size-weight/recommended",
+      "knowledgeId": "principle/book-size-weight",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-size-weight/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-size-weight/examples/recommended/Demo.jsx",
+      "description": "输入或选择文字角色，查看该角色在内容中实际使用的字号和字重。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-size-weight/avoid",
+      "knowledgeId": "principle/book-size-weight",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-size-weight/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-size-weight/examples/avoid/Demo.jsx",
+      "description": "所有角色共用字号和字重。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-size-weight/comparison",
+      "knowledgeId": "principle/book-size-weight",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-size-weight/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-size-weight/examples/comparison/Demo.jsx",
+      "description": "输入或选择文字角色，查看该角色在内容中实际使用的字号和字重。 对照观察：所有角色共用字号和字重。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-size-weight/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-size-weight/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-size-weight/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-size-weight/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-size-weight/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-size-weight/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "文字角色排样输入框",
+    "operation": "输入或选择文字角色，查看该角色在内容中实际使用的字号和字重。",
+    "avoid": "所有角色共用字号和字重。",
+    "libraryBindings": [
+      "antd#AutoComplete"
+    ],
+    "stock": "antd#AutoComplete",
+    "stockEvidence": "Ant AutoComplete 原生处理候选、键盘选项及自由录入。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-size-weight/implementation/Component.jsx#TypeRoleProof",
+    "report": "reports/component-interactions/index.html#rule-77",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

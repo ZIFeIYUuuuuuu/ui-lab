@@ -1,0 +1,168 @@
+{
+  "originalRecord": {
+    "id": "quality-rule/book-action-weight",
+    "name": "主要操作辨识",
+    "kind": "quality-rule",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "button",
+      "dialog"
+    ],
+    "mode": "inspection",
+    "check": "用无色或缩略视图确认每个任务的主动作先于次动作，并保留风险文字。",
+    "limitations": [
+      "同阶段的等价选项可以同等强调。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 52,
+        "pdfPage": 58,
+        "sectionTitle": "语义是次要的",
+        "locator": "local-book:refactoring-ui-book#page=58",
+        "evidenceReference": "action-semantics",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 54,
+        "pdfPage": 60,
+        "sectionTitle": "语义是次要的",
+        "locator": "local-book:refactoring-ui-book#page=60",
+        "evidenceReference": "visual/destructive-levels",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 30,
+        "pdfPage": 34,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=34",
+        "evidenceReference": "importance",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 30,
+        "pdfPage": 34,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=34",
+        "evidenceReference": "visual/dashboard-before",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 31,
+        "pdfPage": 35,
+        "sectionTitle": "并非所有元素都一样",
+        "locator": "local-book:refactoring-ui-book#page=35",
+        "evidenceReference": "visual/dashboard-after",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "cc96c5a08815856c230b9ef3d92c58a205427cc406af62beea774153a92b742e",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

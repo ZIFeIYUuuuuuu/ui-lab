@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "interaction/map-emil-7-practical-animation-tips-2",
+    "name": "按下即时响应，业务结果另行反馈",
+    "componentTypes": [
+      "button",
+      "form"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "micro-interactions",
+      "applicability": "有明确激活行为、且即时反馈能降低不确定性时",
+      "implementation": "将 pointer active 与提交状态拆开，触控、键盘和减少动态时仍提供可见反馈。",
+      "tradeOff": "图标或触区过小，明显缩放会削弱阅读或目标稳定性。",
+      "counterexample": "按钮在服务器失败后还继续显示已保存。"
+    },
+    "kind": "interaction",
+    "trigger": "有明确激活行为、且即时反馈能降低不确定性时",
+    "behavior": "作者以按钮缩放和其它即时线索说明界面应及时承接操作。",
+    "animation": null,
+    "timing": null,
+    "easing": null,
+    "implementationTechniques": [],
+    "accessibility": [],
+    "performanceConstraints": [],
+    "fieldEvidenceLevels": {
+      "trigger": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/7-practical-animation-tips",
+        "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+        "author": "Emil Kowalski",
+        "section": "1. Scale your buttons",
+        "sectionId": "1.-scale-your-buttons",
+        "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#1.-scale-your-buttons",
+        "verification": "article",
+        "sectionHash": "0edc4726f826a41f9671ab53c3fecb30134d59691f9d22d253104285b7d64255",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "72702a1bdb952ef73617cae86b6169d611e2aecb8ef211d8178491253a69a68d",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/7-practical-animation-tips",
+      "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+      "author": "Emil Kowalski",
+      "section": "1. Scale your buttons",
+      "sectionId": "1.-scale-your-buttons",
+      "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#1.-scale-your-buttons",
+      "verification": "article",
+      "sectionHash": "0edc4726f826a41f9671ab53c3fecb30134d59691f9d22d253104285b7d64255",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

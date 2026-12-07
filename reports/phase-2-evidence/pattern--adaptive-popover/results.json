@@ -1,0 +1,97 @@
+{
+  "knowledgeId": "pattern/adaptive-popover",
+  "browser": "158.0.8127.37",
+  "status": "VERIFIED",
+  "sourceHashes": {
+    "knowledge/patterns/adaptive-popover/implementation/Component.jsx": "2707634ad214de959e41298f4d48d888e26c02b975f5ce6837f1c42048ac8e58",
+    "knowledge/patterns/adaptive-popover/implementation/styles.css": "a07c3d84aee381ed23b7849ef9a77f044728945374169992e9ba6b7a3a55ea96",
+    "knowledge/patterns/adaptive-popover/implementation/usage-example.jsx": "b55cc4a854ed94cf2ea6b0abbd2c80a8bf2a292e3c991397d7dedfe1541c6e5b",
+    "knowledge/shared/phase-two.css": "182387e0e64d2a9d5c28f5f452086a83905dddf94d517f326cad53f2958d050f"
+  },
+  "results": [
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "recommended：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/patterns/adaptive-popover/examples/recommended/index.html",
+        "closedMeasurementCount": {
+          "before": "47",
+          "after": "47"
+        }
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "avoid：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/patterns/adaptive-popover/examples/avoid/index.html",
+        "clipping": {
+          "height": 320,
+          "visibleHeight": 77.609375,
+          "left": 191
+        }
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "comparison：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/patterns/adaptive-popover/examples/comparison/index.html",
+        "closedMeasurementCount": {
+          "before": "47",
+          "after": "47"
+        }
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-popover-evidence-results.json"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "窄高视口自动翻转、箭头可见、关闭后停止定位",
+      "status": "PASS",
+      "detail": {
+        "placement": "top-start",
+        "box": {
+          "x": 88,
+          "y": 12,
+          "width": 320,
+          "height": 147.84375
+        },
+        "arrow": {
+          "x": 140.875,
+          "y": 158.84375,
+          "width": 14,
+          "height": 14
+        },
+        "closedCount": "4"
+      },
+      "sourceReport": "reports/phase-2-popover-evidence-results.json"
+    },
+    {
+      "knowledgeId": "pattern/adaptive-popover",
+      "scenario": "真实名单筛选、空结果、选择与焦点归还",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-search-regression-results.json"
+    }
+  ],
+  "scope": "本地真实 Chromium，鼠标/键盘/已执行的原生触摸及减少动态。原始规则仍待人工审核。"
+}

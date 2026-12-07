@@ -1,0 +1,127 @@
+{
+  "originalRecord": {
+    "id": "principle/book-empty-state",
+    "name": "为首次无数据建立独立路径",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "empty-state",
+      "table"
+    ],
+    "sourceComponentTypes": [
+      "empty-state"
+    ],
+    "description": "说明内容空缺，给明确下一步，斟酌隐藏尚无作用的过滤和标签。",
+    "rationale": "空态是首次互动的一部分，用户还需要知道如何成功开始。",
+    "applicableScenarios": [
+      "首次创建和首次进入列表"
+    ],
+    "unsuitableScenarios": [
+      "加载、错误、权限和无结果要用不同状态"
+    ],
+    "relatedComponents": [
+      "empty-state",
+      "table"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 203,
+        "pdfPage": 219,
+        "sectionTitle": "不要忽视空白状态",
+        "locator": "local-book:refactoring-ui-book#page=219",
+        "evidenceReference": "empty-state",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 204,
+        "pdfPage": 220,
+        "sectionTitle": "不要忽视空白状态",
+        "locator": "local-book:refactoring-ui-book#page=220",
+        "evidenceReference": "visual/first-use",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 205,
+        "pdfPage": 221,
+        "sectionTitle": "不要忽视空白状态",
+        "locator": "local-book:refactoring-ui-book#page=221",
+        "evidenceReference": "visual/empty-filters",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "b62e216e2820610dbe9cf182e6d5dbca6d78a307b7adffae415791b1ec9b2f1b",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 203,
+      "pdfPage": 219,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=219",
+      "evidenceReference": "empty-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 204,
+      "pdfPage": 220,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=220",
+      "evidenceReference": "visual/first-use",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 205,
+      "pdfPage": 221,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=221",
+      "evidenceReference": "visual/empty-filters",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

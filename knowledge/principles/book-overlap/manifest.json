@@ -1,0 +1,175 @@
+{
+  "id": "principle/book-overlap",
+  "name": "让需要连接的视觉层跨过边界",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "gallery",
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-drawer-layering"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 170,
+      "pdfPage": 185,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=185",
+      "evidenceReference": "overlap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 171,
+      "pdfPage": 186,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=186",
+      "evidenceReference": "visual/overlap-card",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-overlap/manifest.json",
+  "rulePath": "knowledge/principles/book-overlap/rule.md",
+  "summary": "卡片或媒体跨过相邻背景区域，两张图片重叠时可保留边界间隔。",
+  "implementationFiles": [
+    "knowledge/principles/book-overlap/implementation/Component.jsx",
+    "knowledge/principles/book-overlap/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-overlap/implementation/styles.css",
+    "knowledge/principles/book-overlap/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-filepond",
+      "version": "7.1.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖入或选择真实封面，在托盘内查看图片预览，再移除封面。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-overlap/recommended",
+      "knowledgeId": "principle/book-overlap",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-overlap/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-overlap/examples/recommended/Demo.jsx",
+      "description": "拖入或选择真实封面，在托盘内查看图片预览，再移除封面。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-overlap/avoid",
+      "knowledgeId": "principle/book-overlap",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-overlap/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-overlap/examples/avoid/Demo.jsx",
+      "description": "整张封面沉入正文一侧，两个区域失去联系。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-overlap/comparison",
+      "knowledgeId": "principle/book-overlap",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-overlap/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-overlap/examples/comparison/Demo.jsx",
+      "description": "拖入或选择真实封面，在托盘内查看图片预览，再移除封面。 对照观察：整张封面沉入正文一侧，两个区域失去联系。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-filepond": "7.1.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-overlap/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-overlap/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-overlap/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-overlap/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-overlap/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-overlap/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "跨界封面文件托盘",
+    "operation": "拖入或选择真实封面，在托盘内查看图片预览，再移除封面。",
+    "avoid": "整张封面沉入正文一侧，两个区域失去联系。",
+    "libraryBindings": [
+      "react-filepond#FilePond"
+    ],
+    "stock": "react-filepond#FilePond",
+    "stockEvidence": "FilePond 负责文件投放、读取、预览、移除与可访问性；项目只接收文件清单并设置托盘版面。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-overlap/implementation/Component.jsx#CoverDropBoundary",
+    "report": "reports/component-interactions/index.html#rule-109",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

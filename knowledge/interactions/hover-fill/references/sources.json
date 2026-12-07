@@ -1,0 +1,224 @@
+{
+  "original": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "悬浮填充 HoverFill",
+      "sectionId": "悬浮填充-hoverfill",
+      "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
+      "verification": "article",
+      "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "共享背景",
+      "sectionId": "共享背景",
+      "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+      "verification": "article",
+      "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量卡片",
+      "sectionId": "作为轻量卡片",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
+      "verification": "article",
+      "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量输入框",
+      "sectionId": "作为轻量输入框",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+      "verification": "article",
+      "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "标签页 Tabs",
+      "sectionId": "标签页-tabs",
+      "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+      "verification": "article",
+      "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "interaction/hover-fill",
+    "kind": "interaction",
+    "name": "HoverFill 悬浮填充",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "button",
+      "card",
+      "input"
+    ],
+    "trigger": "指针进入可悬停条目，或在共享容器内移到相邻条目。",
+    "behavior": "指针进入时以轻微缩放和中心偏移回应方向。同一父元素内相邻条目移动共享底色。Tabs 案例移动的是选中指示器和文字裁切层。",
+    "animation": "平移和缩放，较大的卡片需要更轻的幅度。",
+    "timing": null,
+    "easing": null,
+    "implementationTechniques": [],
+    "accessibility": [
+      "底色为增强效果。保留键盘焦点和触屏路径。"
+    ],
+    "performanceConstraints": [
+      "把连续更新限制在背景层，避免重排内容。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "连续掠过一组同级控件时，各自显隐的底色割裂控件之间的关系。",
+        "designReasoning": "短距离移动共享背景，使反馈跟着指针从一个目标转至另一个目标。初次进入的轻微偏移交代方向。",
+        "expectedOutcome": "用户仍能识别当前目标，同时感到这些操作属于一组。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "一次只显示一层连续反馈。"
+        ],
+        "disadvantages": [
+          "隐式按 DOM 父级分组可能覆盖无关控件。"
+        ],
+        "implementationCost": "需要管理进入、跨项、出组、取消，并处理目标几何变化。",
+        "structuralConstraints": [
+          "同父级且语义同组，或另行设计显式分组。"
+        ],
+        "performanceRisks": [
+          "高频重新测量目标可能引发布局开销。"
+        ],
+        "accessibilityRisks": [
+          "背景层不可接管焦点、指针或触屏反馈。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "相邻同级按钮、等价卡片或轻量输入控件。"
+        ],
+        "unsuitableScenarios": [
+          "主次或危险操作混排、独立卡片、无悬停输入。"
+        ],
+        "prerequisites": [
+          "独立的焦点和选中状态。"
+        ],
+        "componentTypes": [
+          "button",
+          "card",
+          "input"
+        ],
+        "projectConstraints": [
+          "Tabs 可迁移共享几何的思路，选中指示器由激活状态驱动。"
+        ]
+      }
+    },
+    "fieldEvidenceLevels": {
+      "accessibility": "PRINCIPLE_DERIVED",
+      "performanceConstraints": "PRINCIPLE_DERIVED",
+      "implementationTechniques": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "悬浮填充 HoverFill",
+        "sectionId": "悬浮填充-hoverfill",
+        "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
+        "verification": "article",
+        "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "共享背景",
+        "sectionId": "共享背景",
+        "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+        "verification": "article",
+        "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "作为轻量卡片",
+        "sectionId": "作为轻量卡片",
+        "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
+        "verification": "article",
+        "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "作为轻量输入框",
+        "sectionId": "作为轻量输入框",
+        "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+        "verification": "article",
+        "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "标签页 Tabs",
+        "sectionId": "标签页-tabs",
+        "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+        "verification": "article",
+        "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "b4f6c5ad6cc1bf0d9b4f0983777e8e9f1a9541b28ee724f11061d2649b563cfa",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [],
+  "currentAccessChecks": [
+    {
+      "url": "https://wxad.design/abc/springen",
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

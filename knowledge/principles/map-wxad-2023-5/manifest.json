@@ -1,0 +1,156 @@
+{
+  "id": "principle/map-wxad-2023-5",
+  "name": "把还原当作设计重建",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/2023",
+      "articleUrl": "https://wxad.design/abc/2023",
+      "author": "Aragakey.",
+      "section": "0723：如何理解重构（设计稿还原）的工作？",
+      "sectionId": "0723：如何理解重构（设计稿还原）的工作？",
+      "locator": "https://wxad.design/abc/2023#0723%EF%BC%9A%E5%A6%82%E4%BD%95%E7%90%86%E8%A7%A3%E9%87%8D%E6%9E%84%EF%BC%88%E8%AE%BE%E8%AE%A1%E7%A8%BF%E8%BF%98%E5%8E%9F%EF%BC%89%E7%9A%84%E5%B7%A5%E4%BD%9C%EF%BC%9F",
+      "verification": "article",
+      "sectionHash": "5ba1c25d93274285a16736fe49db5d57d7fa5d90156863c7852612641213e9c6",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-2023-5/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-2023-5/rule.md",
+  "summary": "重新实践界面能暴露原稿中没有写出的细节与取舍。",
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-2023-5/recommended",
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-2023-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/recommended/Demo.jsx",
+      "description": "在结构图中拖动节点并建立标题、正文与动作的关联。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-2023-5/avoid",
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-2023-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/avoid/Demo.jsx",
+      "description": "只记录外观坐标，缺少可复用的结构关系。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-2023-5/comparison",
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-2023-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/comparison/Demo.jsx",
+      "description": "在结构图中拖动节点并建立标题、正文与动作的关联。 对照观察：只记录外观坐标，缺少可复用的结构关系。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-2023-5/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-2023-5/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-2023-5/implementation/styles.css",
+    "knowledge/principles/map-wxad-2023-5/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@xyflow/react",
+      "version": "13.0.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/principle--map-wxad-2023-5/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-2023-5/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-2023-5/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--map-wxad-2023-5/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/principle--map-wxad-2023-5/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/principle--map-wxad-2023-5/reduced-mobile.png"
+    },
+    {
+      "label": "早期版本 · 320px 原生触屏操作",
+      "path": "reports/phase-2-evidence/principle--map-wxad-2023-5/touch-320.png"
+    }
+  ],
+  "parameters": {
+    "operation": "在结构图中拖动节点并建立标题、正文与动作的关联。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "参考布局重建图",
+    "operation": "在结构图中拖动节点并建立标题、正文与动作的关联。",
+    "avoid": "只记录外观坐标，缺少可复用的结构关系。",
+    "libraryBindings": [
+      "@xyflow/react#Background",
+      "@xyflow/react#ReactFlow",
+      "@xyflow/react#addEdge",
+      "@xyflow/react#useNodesState"
+    ],
+    "stock": "@xyflow/react#ReactFlow",
+    "stockEvidence": "React Flow"
+  },
+  "runtimeVersions": {
+    "@xyflow/react": "13.0.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-2023-5/implementation/Component.jsx#ReconstructionGraph",
+    "report": "reports/component-interactions/index.html#rule-16",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

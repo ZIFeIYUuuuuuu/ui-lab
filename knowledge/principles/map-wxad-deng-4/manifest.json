@@ -1,0 +1,148 @@
+{
+  "id": "principle/map-wxad-deng-4",
+  "name": "用真实产出判断界面工作匹配",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/deng",
+      "articleUrl": "https://wxad.design/abc/deng",
+      "author": "Aragakey.",
+      "section": "适合很难，适合足矣",
+      "sectionId": "适合很难，适合足矣",
+      "locator": "https://wxad.design/abc/deng#%E9%80%82%E5%90%88%E5%BE%88%E9%9A%BE%EF%BC%8C%E9%80%82%E5%90%88%E8%B6%B3%E7%9F%A3",
+      "verification": "article",
+      "sectionHash": "7e9219276e61981ada64d8d614d5f9dd830e436e6f6a868ee523007f5dd315f8",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-deng-4/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-deng-4/rule.md",
+  "summary": "作者以团队经验说明，通用能力和适合细做 UI 的工作方式是不同判断。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-deng-4/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-deng-4/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-deng-4/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "从磁盘载入作品，打开成品画廊放大核对，选中实际作品后留存意见。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-deng-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-deng-4/recommended",
+      "knowledgeId": "principle/map-wxad-deng-4",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-deng-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/recommended/Demo.jsx",
+      "description": "从磁盘载入作品，打开成品画廊放大核对，选中实际作品后留存意见。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-deng-4/avoid",
+      "knowledgeId": "principle/map-wxad-deng-4",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-deng-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/avoid/Demo.jsx",
+      "description": "列表只展示文件名称，进入预览前缺少作品图。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-deng-4/comparison",
+      "knowledgeId": "principle/map-wxad-deng-4",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-deng-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/comparison/Demo.jsx",
+      "description": "从磁盘载入作品，打开成品画廊放大核对，选中实际作品后留存意见。 对照观察：列表只展示文件名称，进入预览前缺少作品图。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "原稿作品评阅画廊",
+    "operation": "从磁盘载入作品，打开成品画廊放大核对，选中实际作品后留存意见。",
+    "avoid": "列表只展示文件名称，进入预览前缺少作品图。",
+    "libraryBindings": [
+      "antd#Image",
+      "antd#Image.PreviewGroup"
+    ],
+    "stock": "antd#Image.PreviewGroup",
+    "stockEvidence": "Image.PreviewGroup 负责大图预览、缩放、切换和关闭。项目只接浏览器文件、文件名与评语。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-deng-4/implementation/Component.jsx#OriginalWorkGallery",
+    "report": "reports/component-interactions/index.html#rule-23",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

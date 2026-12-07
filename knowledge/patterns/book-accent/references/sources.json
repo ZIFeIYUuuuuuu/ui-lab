@@ -1,0 +1,205 @@
+{
+  "originalRecord": {
+    "id": "pattern/book-accent",
+    "name": "强调边与弱装饰",
+    "kind": "pattern",
+    "patternDomain": "visual",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "navigation",
+      "card",
+      "hero",
+      "tabs"
+    ],
+    "description": "以少量色边、背景差或低对比图案表达当前和分区。",
+    "visualCharacteristics": [
+      "以少量色边、背景差或低对比图案表达当前和分区。"
+    ],
+    "interactionCharacteristics": [],
+    "applicableScenarios": [
+      "核对 navigation、card、hero、tabs 的视觉分组及表面关系。"
+    ],
+    "constraints": [
+      "同步提供文字、形状或状态语义。"
+    ],
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 195,
+        "pdfPage": 211,
+        "sectionTitle": "用重点边框增添色彩",
+        "locator": "local-book:refactoring-ui-book#page=211",
+        "evidenceReference": "accent-border",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 196,
+        "pdfPage": 212,
+        "sectionTitle": "用重点边框增添色彩",
+        "locator": "local-book:refactoring-ui-book#page=212",
+        "evidenceReference": "visual/nav-accent",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 198,
+        "pdfPage": 214,
+        "sectionTitle": "装饰您的背景",
+        "locator": "local-book:refactoring-ui-book#page=214",
+        "evidenceReference": "background-treatment",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 199,
+        "pdfPage": 215,
+        "sectionTitle": "装饰您的背景",
+        "locator": "local-book:refactoring-ui-book#page=215",
+        "evidenceReference": "visual/quiet-background",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 39,
+        "pdfPage": 43,
+        "sectionTitle": "通过取消强调来强调",
+        "locator": "local-book:refactoring-ui-book#page=43",
+        "evidenceReference": "deemphasis",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 39,
+        "pdfPage": 43,
+        "sectionTitle": "通过取消强调来强调",
+        "locator": "local-book:refactoring-ui-book#page=43",
+        "evidenceReference": "visual/quiet-nav",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "cd1e466862a6db3e19b98efefdc448b97585676e3e6f10ad19a73852389df1b3",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 195,
+      "pdfPage": 211,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=211",
+      "evidenceReference": "accent-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 196,
+      "pdfPage": 212,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=212",
+      "evidenceReference": "visual/nav-accent",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 198,
+      "pdfPage": 214,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=214",
+      "evidenceReference": "background-treatment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 199,
+      "pdfPage": 215,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=215",
+      "evidenceReference": "visual/quiet-background",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "deemphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "visual/quiet-nav",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

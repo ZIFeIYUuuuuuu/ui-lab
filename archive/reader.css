@@ -1,0 +1,345 @@
+.document {
+  min-width: 0;
+}
+.doc-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 32%;
+  align-items: stretch;
+  min-height: clamp(136px, 12vw, 183px);
+  position: relative;
+  overflow: hidden;
+  background: var(--lime);
+  color: #15150c;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 17px),
+    calc(100% - 17px) 100%,
+    0 100%
+  );
+}
+.cover-copy {
+  align-self: center;
+  min-width: 0;
+  padding: 21px 0 22px clamp(17px, 2.1vw, 33px);
+}
+.cover-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.cover-meta span {
+  font: 600 12px/1.4 var(--body);
+}
+.cover-meta code {
+  font: 11px/1.4 var(--mono);
+  overflow-wrap: anywhere;
+}
+.doc-cover h1 {
+  margin: 10px 0 0;
+  padding: 0 0.1em 0 0;
+  font: 400 clamp(40px, 4.1vw, 68px)/1.14 var(--display);
+  letter-spacing: -0.018em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.doc-cover h1:focus {
+  outline: none;
+}
+.cover-print {
+  position: relative;
+  min-width: 0;
+}
+.cover-print canvas {
+  position: absolute;
+  inset: 0;
+}
+.doc-deck {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #514858;
+}
+.doc-deck p {
+  margin: 0;
+  max-width: 46em;
+  font: 15px/1.7 var(--body);
+  color: #c8c0cb;
+}
+.save {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  border: 1px solid #52495a;
+  font-size: 12px;
+  color: #ded7e3;
+}
+.save[aria-pressed="true"] {
+  color: var(--lime);
+  border-color: #8e933a;
+}
+.save:hover {
+  border-color: var(--ink);
+}
+.reading-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 154px;
+  gap: clamp(20px, 3vw, 52px);
+  margin: 26px 0;
+}
+.manuscript {
+  max-width: 46rem;
+  min-width: 0;
+}
+.chapter + .chapter {
+  margin-top: 30px;
+}
+.chapter h2 {
+  margin: 0 0 10px;
+  scroll-margin-block-start: 82px;
+  font: 400 clamp(21px, 1.7vw, 27px)/1.45 var(--display);
+  color: #f1edf3;
+  overflow-wrap: anywhere;
+}
+.chapter h2:focus {
+  outline: none;
+}
+.article-text {
+  font: 16px/1.85 var(--body);
+  color: #d0cbd4;
+  overflow-wrap: anywhere;
+}
+.article-text p {
+  margin: 0 0 12px;
+}
+.article-text > :last-child {
+  margin-bottom: 0;
+}
+.manuscript > .article-text {
+  margin: 0 0 24px;
+}
+.article-text :is(ul, ol) {
+  padding-left: 1.5em;
+}
+.article-text :is(h3, h4) {
+  margin: 18px 0 8px;
+  font-size: 17px;
+  color: var(--ink);
+}
+.article-text :is(a, a code),
+.sources a {
+  color: #a4e8df;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.article-text code {
+  font: 0.85em/1.5 var(--mono);
+  color: #decaee;
+}
+.article-text pre {
+  overflow: auto;
+  padding: 12px;
+  background: #1b181f;
+}
+.article-text blockquote {
+  margin: 8px 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--violet);
+}
+.article-text img {
+  max-width: 100%;
+  height: auto;
+}
+.article-text table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+.article-text :is(th, td) {
+  border-bottom: 1px solid var(--line);
+  padding: 6px 10px;
+  text-align: left;
+}
+.practice {
+  border-top: 1px solid #52485a;
+  padding-top: 15px;
+}
+.practice h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.practice h2::before {
+  content: "";
+  width: 6px;
+  height: 1em;
+  transform: skew(-12deg);
+  background: var(--violet);
+  flex: none;
+}
+.original-links,
+.sources {
+  margin-top: 12px;
+  color: #ada4b3;
+  font-size: 13px;
+}
+.original-links summary,
+.sources summary {
+  width: fit-content;
+  padding-block: 6px;
+  cursor: pointer;
+}
+.original-links[open] .article-text,
+.sources .article-text {
+  margin-top: 8px;
+  font-size: 14px;
+}
+.sources {
+  margin-top: 36px;
+  padding-top: 12px;
+  border-top: 1px solid #514858;
+  line-height: 1.7;
+}
+.sources ul {
+  padding-inline-start: 20px;
+}
+.outline {
+  position: sticky;
+  top: 81px;
+  align-self: start;
+  max-height: calc(100dvh - 100px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.outline-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  border-bottom: 1px solid #4a434e;
+  padding-bottom: 8px;
+}
+.outline h2 {
+  font: 400 16px/1.25 var(--display);
+  margin: 0;
+
+  color: #dcd6e0;
+}
+.outline nav {
+  margin: 9px 0 14px;
+}
+.outline nav button,
+.compact-nav nav button {
+  display: block;
+  width: 100%;
+  padding: 5px 8px;
+  text-align: left;
+  font: 12px/1.5 var(--body);
+  border-left: 2px solid transparent;
+  color: #b9b0c0;
+}
+.outline nav button:hover,
+.compact-nav nav button:hover {
+  color: var(--ink);
+}
+.outline nav button[aria-current],
+.compact-nav nav button[aria-current] {
+  border-color: var(--violet);
+  color: #dec3fd;
+}
+.try-link,
+.compact-nav > button,
+.doc-notice button {
+  font-size: 13px;
+  color: var(--cyan);
+  padding: 6px 1px;
+}
+.try-link {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.compact-nav {
+  display: none;
+}
+.doc-notice {
+  color: var(--muted);
+  padding: 20px 0;
+}
+@media (max-width: 1200px) {
+  .reading-grid {
+    display: block;
+    margin-top: 20px;
+  }
+  .manuscript {
+    max-width: 48rem;
+  }
+  .outline {
+    display: none;
+  }
+  .compact-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 8px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .compact-nav details {
+    flex: 1;
+  }
+  .compact-nav summary {
+    cursor: pointer;
+    width: fit-content;
+    font-size: 13px;
+    padding: 6px 0;
+  }
+  .compact-nav nav {
+    margin: 4px 0 10px;
+  }
+}
+@media (max-width: 759px) {
+  .doc-cover {
+    min-height: 112px;
+    grid-template-columns: minmax(0, 1fr) 20%;
+  }
+  .cover-copy {
+    padding: 15px 0 16px 13px;
+  }
+  .cover-meta {
+    gap: 3px 6px;
+  }
+  .cover-meta code {
+    font-size: 9px;
+  }
+  .doc-cover h1 {
+    font-size: clamp(31px, 7.6vw, 46px);
+    margin-top: 7px;
+  }
+  .cover-print canvas {
+    width: 180% !important;
+    left: -15%;
+  }
+  .doc-deck {
+    gap: 8px;
+    padding: 10px 0;
+  }
+  .doc-deck p {
+    font-size: 14px;
+  }
+  .article-text {
+    font-size: 15px;
+  }
+  .chapter h2 {
+    scroll-margin-top: 69px;
+  }
+  .chapter + .chapter {
+    margin-top: 23px;
+  }
+}

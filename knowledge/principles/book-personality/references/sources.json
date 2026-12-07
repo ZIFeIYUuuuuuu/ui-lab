@@ -1,0 +1,95 @@
+{
+  "originalRecord": {
+    "id": "principle/book-personality",
+    "name": "以字体、色彩、圆角和语气形成一致个性",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "design-system"
+    ],
+    "sourceComponentTypes": [],
+    "description": "用上述四种信号共同表达产品气质，参考其他领域的设计。",
+    "rationale": "一致的视觉和语言给同一任务传达连贯预期。",
+    "applicableScenarios": [
+      "品牌语言探索和设计系统重整"
+    ],
+    "unsuitableScenarios": [
+      "对严格品牌规则直接套用任意个性；文化关联不是固定公式"
+    ],
+    "relatedComponents": [
+      "design-system"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 17,
+        "pdfPage": 20,
+        "sectionTitle": "选择个性",
+        "locator": "local-book:refactoring-ui-book#page=20",
+        "evidenceReference": "personality",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 18,
+        "pdfPage": 21,
+        "sectionTitle": "选择个性",
+        "locator": "local-book:refactoring-ui-book#page=21",
+        "evidenceReference": "visual/font-personality",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "6a4c3c54d1620e46e6dd40b4110d09eac251f81dd9d20475060ccfee7785e7fc",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 17,
+      "pdfPage": 20,
+      "sectionTitle": "选择个性",
+      "locator": "local-book:refactoring-ui-book#page=20",
+      "evidenceReference": "personality",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 18,
+      "pdfPage": 21,
+      "sectionTitle": "选择个性",
+      "locator": "local-book:refactoring-ui-book#page=21",
+      "evidenceReference": "visual/font-personality",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

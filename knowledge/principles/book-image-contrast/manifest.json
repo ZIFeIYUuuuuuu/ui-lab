@@ -1,0 +1,194 @@
+{
+  "id": "principle/book-image-contrast",
+  "name": "统一文字背后的局部对比",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "image-card",
+    "hero"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-image-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-image-contrast/manifest.json",
+  "rulePath": "knowledge/principles/book-image-contrast/rule.md",
+  "summary": "可尝试遮罩、减小图片亮暗跨度、乘法着色，必要时用文字阴影补偿。",
+  "implementationFiles": [
+    "knowledge/principles/book-image-contrast/implementation/Component.jsx",
+    "knowledge/principles/book-image-contrast/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-image-contrast/implementation/styles.css",
+    "knowledge/principles/book-image-contrast/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-avatar-editor",
+      "version": "16.0.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动照片通过明暗区域，或用方向键微调高度，核对同一行题签是否保持可读。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-image-contrast/recommended",
+      "knowledgeId": "principle/book-image-contrast",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-image-contrast/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-image-contrast/examples/recommended/Demo.jsx",
+      "description": "拖动照片通过明暗区域，或用方向键微调高度，核对同一行题签是否保持可读。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-image-contrast/avoid",
+      "knowledgeId": "principle/book-image-contrast",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-image-contrast/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-image-contrast/examples/avoid/Demo.jsx",
+      "description": "题签底衬完全透明。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-image-contrast/comparison",
+      "knowledgeId": "principle/book-image-contrast",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-image-contrast/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-image-contrast/examples/comparison/Demo.jsx",
+      "description": "拖动照片通过明暗区域，或用方向键微调高度，核对同一行题签是否保持可读。 对照观察：题签底衬完全透明。"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react-avatar-editor": "16.0.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-image-contrast/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-image-contrast/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-image-contrast/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-image-contrast/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-image-contrast/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-image-contrast/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "带题签的照片焦点编辑器",
+    "operation": "拖动照片通过明暗区域，或用方向键微调高度，核对同一行题签是否保持可读。",
+    "avoid": "题签底衬完全透明。",
+    "libraryBindings": [
+      "react-avatar-editor#AvatarEditor"
+    ],
+    "stock": "react-avatar-editor#AvatarEditor",
+    "stockEvidence": "AvatarEditor 直接提供照片解码、Canvas 渲染、拖动、边界限制和 position 事件。应用仅接收焦点与渲染题签。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-image-contrast/implementation/Component.jsx#ImageFocusCaption",
+    "report": "reports/component-interactions/index.html#rule-111",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

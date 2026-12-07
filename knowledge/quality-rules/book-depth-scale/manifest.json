@@ -1,0 +1,261 @@
+{
+  "id": "quality-rule/book-depth-scale",
+  "name": "高程和接触关系",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "dialog",
+    "drawer",
+    "card",
+    "dropdown"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-dialog-elevation",
+    "recipe/book-drawer-layering"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 163,
+      "pdfPage": 178,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=178",
+      "evidenceReference": "two-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 164,
+      "pdfPage": 179,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=179",
+      "evidenceReference": "visual/dual-shadows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 166,
+      "pdfPage": 181,
+      "sectionTitle": "阴影有两个部分",
+      "locator": "local-book:refactoring-ui-book#page=181",
+      "evidenceReference": "visual/shadow-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 170,
+      "pdfPage": 185,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=185",
+      "evidenceReference": "overlap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 171,
+      "pdfPage": 186,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=186",
+      "evidenceReference": "visual/overlap-card",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-depth-scale/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-depth-scale/rule.md",
+  "summary": "比较前景与后景、近影与散影，验证真正的层叠与焦点管理。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-depth-scale/implementation/Component.jsx",
+    "knowledge/quality-rules/book-depth-scale/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-depth-scale/implementation/styles.css",
+    "knowledge/quality-rules/book-depth-scale/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "沿承托面、卡片、悬浮命令选择父子层，核对当前表面的实际投影。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-depth-scale/recommended",
+      "knowledgeId": "quality-rule/book-depth-scale",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-depth-scale/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-depth-scale/examples/recommended/Demo.jsx",
+      "description": "沿承托面、卡片、悬浮命令选择父子层，核对当前表面的实际投影。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-depth-scale/avoid",
+      "knowledgeId": "quality-rule/book-depth-scale",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-depth-scale/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-depth-scale/examples/avoid/Demo.jsx",
+      "description": "所有层均失去区别高程的投影。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-depth-scale/comparison",
+      "knowledgeId": "quality-rule/book-depth-scale",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-depth-scale/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-depth-scale/examples/comparison/Demo.jsx",
+      "description": "沿承托面、卡片、悬浮命令选择父子层，核对当前表面的实际投影。 对照观察：所有层均失去区别高程的投影。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-depth-scale/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-depth-scale/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-depth-scale/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-depth-scale/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-depth-scale/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-depth-scale/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "表面堆叠巡检探针",
+    "operation": "沿承托面、卡片、悬浮命令选择父子层，核对当前表面的实际投影。",
+    "avoid": "所有层均失去区别高程的投影。",
+    "libraryBindings": [
+      "antd#Cascader"
+    ],
+    "stock": "antd#Cascader",
+    "stockEvidence": "Cascader 接管层级路径、逐列展开和键盘选择；业务读取所选表面投影。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-depth-scale/implementation/Component.jsx#DepthProbe",
+    "report": "reports/component-interactions/index.html#rule-139",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

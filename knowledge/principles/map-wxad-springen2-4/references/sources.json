@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-springen2-4",
+    "name": "用边界显明折叠面板的展开",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "spatial-relationships",
+      "applicability": "低密度内容面板需要快速辨别当前打开项时",
+      "implementation": "在同一状态下改变容器边界和留白，正文可按可读节奏入场。",
+      "tradeOff": "放大间距有助理解组关系，也会导致下方内容位移。",
+      "counterexample": "高密度后台每次展开都大幅推开浏览位置。"
+    },
+    "kind": "principle",
+    "description": "示例让展开行获得自己的轮廓和上下间距，突出它已脱离紧密的折叠列表。",
+    "rationale": "在同一状态下改变容器边界和留白，正文可按可读节奏入场。",
+    "applicableScenarios": [
+      "低密度内容面板需要快速辨别当前打开项时"
+    ],
+    "unsuitableScenarios": [
+      "高密度后台每次展开都大幅推开浏览位置。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen2",
+        "articleUrl": "https://wxad.design/abc/springen2",
+        "author": "Aragakey.",
+        "section": "折叠面板 Collapse",
+        "sectionId": "折叠面板-collapse",
+        "locator": "https://wxad.design/abc/springen2#%E6%8A%98%E5%8F%A0%E9%9D%A2%E6%9D%BF-collapse",
+        "verification": "article",
+        "sectionHash": "4053e844295f9c9033e3aed20051c7b50d671a8958e66aa5df6361332be3eccf",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "2450cea121fb662b8d8c5f75e0453e213d7330b37b04bbcbf8de6fc6cab3040c",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen2",
+      "articleUrl": "https://wxad.design/abc/springen2",
+      "author": "Aragakey.",
+      "section": "折叠面板 Collapse",
+      "sectionId": "折叠面板-collapse",
+      "locator": "https://wxad.design/abc/springen2#%E6%8A%98%E5%8F%A0%E9%9D%A2%E6%9D%BF-collapse",
+      "verification": "article",
+      "sectionHash": "4053e844295f9c9033e3aed20051c7b50d671a8958e66aa5df6361332be3eccf",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "knowledgeId": "principle/map-wxad-2023-5",
+  "browser": "158.0.8127.37",
+  "status": "VERIFIED",
+  "sourceHashes": {
+    "knowledge/principles/map-wxad-2023-5/implementation/Component.jsx": "ef0a72387e9483a36358fee8a88531ca6aeb60e896473b9b1cca9dc922e0598f",
+    "knowledge/principles/map-wxad-2023-5/implementation/styles.css": "e0395b2c2d7aff73a1adeae3d1b7f2a4e9db9ce4b15d3c148fe8fdbb13713bf4",
+    "knowledge/principles/map-wxad-2023-5/implementation/usage-example.jsx": "b55cc4a854ed94cf2ea6b0abbd2c80a8bf2a292e3c991397d7dedfe1541c6e5b",
+    "knowledge/shared/phase-two.css": "182387e0e64d2a9d5c28f5f452086a83905dddf94d517f326cad53f2958d050f"
+  },
+  "results": [
+    {
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "scenario": "recommended：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-2023-5/examples/recommended/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "scenario": "avoid：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-2023-5/examples/avoid/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "scenario": "comparison：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-2023-5/examples/comparison/index.html"
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/phase-2-browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-rebuild-touch-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-2023-5",
+      "scenario": "390与320px原生触屏保存、导航和长内容滚动",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-rebuild-touch-results.json"
+    }
+  ],
+  "scope": "本地真实 Chromium，鼠标/键盘/已执行的原生触摸及减少动态。原始规则仍待人工审核。"
+}

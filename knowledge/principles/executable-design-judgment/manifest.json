@@ -1,0 +1,179 @@
+{
+  "id": "principle/executable-design-judgment",
+  "name": "把设计判断写成可执行规则",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/agents-with-taste",
+      "articleUrl": "https://emilkowal.ski/ui/agents-with-taste",
+      "author": "Emil Kowalski",
+      "section": "Transferring taste",
+      "sectionId": "transferring-taste",
+      "locator": "https://emilkowal.ski/ui/agents-with-taste#transferring-taste",
+      "verification": "article",
+      "sectionHash": "a851e4d9d85e7d910e969337dc4e4bdb9483826ee5c448144377b803721f3f5d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "动画词汇表",
+      "sectionId": "动画词汇表",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E5%8A%A8%E7%94%BB%E8%AF%8D%E6%B1%87%E8%A1%A8",
+      "verification": "article",
+      "sectionHash": "afa9cf26073f386506a24baf1940e250b8a3e1e5eb9191960aca11ed92a11321",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "讨论与走查",
+      "sectionId": "讨论与走查",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+      "verification": "article",
+      "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/executable-design-judgment/manifest.json",
+  "rulePath": "knowledge/principles/executable-design-judgment/rule.md",
+  "summary": "Emil 用意图到参数的规则与缓动决策树传递判断。设计垂点把词汇、真实案例和带元素定位的预览走查连起来。",
+  "recommendedExamples": [
+    {
+      "id": "principle/executable-design-judgment/recommended",
+      "knowledgeId": "principle/executable-design-judgment",
+      "variant": "recommended",
+      "path": "knowledge/principles/executable-design-judgment/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/executable-design-judgment/examples/recommended/Demo.jsx",
+      "description": "编辑“宽度 < 320”，改变容器宽度，核对布局与表达式解析结果。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/executable-design-judgment/avoid",
+      "knowledgeId": "principle/executable-design-judgment",
+      "variant": "avoid",
+      "path": "knowledge/principles/executable-design-judgment/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/executable-design-judgment/examples/avoid/Demo.jsx",
+      "description": "只返回模糊建议，命中后没有相应布局行为。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/executable-design-judgment/comparison",
+      "knowledgeId": "principle/executable-design-judgment",
+      "variant": "comparison",
+      "path": "knowledge/principles/executable-design-judgment/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/executable-design-judgment/examples/comparison/Demo.jsx",
+      "description": "编辑“宽度 < 320”，改变容器宽度，核对布局与表达式解析结果。 对照观察：只返回模糊建议，命中后没有相应布局行为。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/executable-design-judgment/implementation/Component.jsx",
+    "knowledge/principles/executable-design-judgment/examples/recommended/Demo.jsx",
+    "knowledge/principles/executable-design-judgment/implementation/styles.css",
+    "knowledge/principles/executable-design-judgment/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@uiw/react-codemirror",
+      "version": "4.25.13",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/reduced-mobile.png"
+    },
+    {
+      "label": "早期版本 · 设计反馈定位到实际 DOM",
+      "path": "reports/phase-2-evidence/principle--executable-design-judgment/recommended-located.png"
+    }
+  ],
+  "parameters": {
+    "operation": "编辑“宽度 < 320”，改变容器宽度，核对布局与表达式解析结果。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "布局规则表达式编辑器",
+    "operation": "编辑“宽度 < 320”，改变容器宽度，核对布局与表达式解析结果。",
+    "avoid": "只返回模糊建议，命中后没有相应布局行为。",
+    "libraryBindings": [
+      "@uiw/react-codemirror#CodeMirror"
+    ],
+    "stock": "@uiw/react-codemirror#CodeMirror",
+    "stockEvidence": "CodeMirror"
+  },
+  "runtimeVersions": {
+    "@uiw/react-codemirror": "4.25.13",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/executable-design-judgment/implementation/Component.jsx#RuleInterpreter",
+    "report": "reports/component-interactions/index.html#rule-15",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

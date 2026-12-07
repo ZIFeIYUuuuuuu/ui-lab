@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "recommended",
+    "sameNode": true,
+    "samples": [
+      {
+        "tool": "原寸",
+        "waitMs": 355
+      },
+      {
+        "tool": "放大",
+        "waitMs": 1
+      }
+    ]
+  },
+  {
+    "variant": "avoid",
+    "sameNode": false,
+    "samples": [
+      {
+        "tool": "原寸",
+        "waitMs": 353
+      },
+      {
+        "tool": "放大",
+        "waitMs": 352
+      }
+    ]
+  }
+]

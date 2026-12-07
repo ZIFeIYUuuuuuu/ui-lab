@@ -1,0 +1,261 @@
+{
+  "id": "interaction/drawer-dismiss",
+  "name": "抽屉滚动与拖拽仲裁",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "technique/direct-drawer-transform",
+    "recipe/filter-drawer"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Scrolling",
+      "sectionId": "scrolling",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#scrolling",
+      "verification": "article",
+      "sectionHash": "53b503cd0a0d1dfdf7c2cf1d7c2b204ac5df3d92836bfa398181674a84790a43",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Snap points",
+      "sectionId": "snap-points",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#snap-points",
+      "verification": "article",
+      "sectionHash": "12452bee63bf0c6d89688cff69b73995f1f44a4ad5a17268945346a72d394423",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Background animation",
+      "sectionId": "background-animation",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#background-animation",
+      "verification": "article",
+      "sectionHash": "289e9ae6401d6bd4fa943420976367c01b699d1d846b0a1180cbff4530f401d6",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Inputs",
+      "sectionId": "inputs",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#inputs",
+      "verification": "article",
+      "sectionHash": "00444102fdb1879a348c8b3d53d2fe5f9ad9756fb62120b768385366490f868d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "滑动交互",
+      "sectionId": "滑动交互",
+      "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+      "verification": "article",
+      "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "连接",
+      "sectionId": "连接",
+      "locator": "https://wxad.design/abc/drawer#%E8%BF%9E%E6%8E%A5",
+      "verification": "article",
+      "sectionHash": "15379975504a0f4502e4e1a17120130f9338105d5827b77d9a0c7348317d3ab7",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/drawer-dismiss/manifest.json",
+  "rulePath": "knowledge/interactions/drawer-dismiss/rule.md",
+  "summary": "Vaul 先让内容滚动，到顶后短暂阻止拖动，避免惯性意外关层。可选停靠点和快速甩动决定释放去向。设计垂点另外从越界和释放方向理解拖动分支。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/drawer-dismiss/recommended",
+      "knowledgeId": "interaction/drawer-dismiss",
+      "variant": "recommended",
+      "path": "knowledge/interactions/drawer-dismiss/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/drawer-dismiss/examples/recommended/Demo.jsx",
+      "description": "先滚动正文，再从把手下拖。核对停点、滚动与关闭的优先级。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/drawer-dismiss/avoid",
+      "knowledgeId": "interaction/drawer-dismiss",
+      "variant": "avoid",
+      "path": "knowledge/interactions/drawer-dismiss/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/drawer-dismiss/examples/avoid/Demo.jsx",
+      "description": "不当阈值会抢走正文滚动或过早关闭。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/drawer-dismiss/comparison",
+      "knowledgeId": "interaction/drawer-dismiss",
+      "variant": "comparison",
+      "path": "knowledge/interactions/drawer-dismiss/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/drawer-dismiss/examples/comparison/Demo.jsx",
+      "description": "先滚动正文，再从把手下拖。核对停点、滚动与关闭的优先级。 对照观察：不当阈值会抢走正文滚动或过早关闭。"
+    },
+    {
+      "id": "interaction/drawer-dismiss/comparison-thresholds",
+      "knowledgeId": "interaction/drawer-dismiss",
+      "variant": "comparison",
+      "path": "knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/index.html",
+      "sourcePath": "knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/Demo.jsx",
+      "description": "不启用停靠点，以相同慢拖距离比较 .15/.65 关闭阈值；两者均为情境参数，没有把某个比例当成普遍错误。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/drawer-dismiss/implementation/Component.jsx",
+    "knowledge/interactions/drawer-dismiss/examples/recommended/Demo.jsx",
+    "knowledge/interactions/drawer-dismiss/implementation/styles.css",
+    "knowledge/interactions/drawer-dismiss/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "vaul",
+      "version": "1.1.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/interaction--drawer-dismiss/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/evidence/interaction--drawer-dismiss/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/evidence/interaction--drawer-dismiss/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/evidence/interaction--drawer-dismiss/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/evidence/interaction--drawer-dismiss/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 独立距离阈值对照",
+      "path": "reports/evidence/interaction--drawer-dismiss/comparison-thresholds.png"
+    },
+    {
+      "label": "早期版本 · 15% 阈值慢拖后的关闭状态",
+      "path": "reports/evidence/interaction--drawer-dismiss/threshold-15.png"
+    },
+    {
+      "label": "早期版本 · 65% 阈值慢拖后的复位状态",
+      "path": "reports/evidence/interaction--drawer-dismiss/threshold-65.png"
+    },
+    {
+      "label": "早期版本 · 距离阈值真实操作录屏",
+      "path": "reports/evidence/interaction--drawer-dismiss/thresholds.webm"
+    }
+  ],
+  "parameters": {
+    "operation": "先滚动正文，再从把手下拖。核对停点、滚动与关闭的优先级。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "可滚动批注底单",
+    "operation": "先滚动正文，再从把手下拖。核对停点、滚动与关闭的优先级。",
+    "avoid": "不当阈值会抢走正文滚动或过早关闭。",
+    "libraryBindings": [
+      "vaul#Drawer",
+      "vaul#Drawer.Close",
+      "vaul#Drawer.Content",
+      "vaul#Drawer.Description",
+      "vaul#Drawer.Handle",
+      "vaul#Drawer.Overlay",
+      "vaul#Drawer.Portal",
+      "vaul#Drawer.Root",
+      "vaul#Drawer.Title",
+      "vaul#Drawer.Trigger"
+    ],
+    "stock": "vaul#Drawer.Root",
+    "stockEvidence": "Vaul Drawer"
+  },
+  "runtimeVersions": {
+    "vaul": "1.1.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/interactions/drawer-dismiss/implementation/Component.jsx#ScrollDrawer",
+    "report": "reports/component-interactions/index.html#rule-8",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

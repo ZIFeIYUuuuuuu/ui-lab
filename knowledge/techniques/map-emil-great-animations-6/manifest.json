@@ -1,0 +1,154 @@
+{
+  "id": "technique/map-emil-great-animations-6",
+  "name": "用实际帧数据检查布局与绘制",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/great-animations",
+      "author": "Emil Kowalski",
+      "section": "Great animations are performant",
+      "sectionId": "great-animations-are-performant",
+      "locator": "https://emilkowal.ski/ui/great-animations#great-animations-are-performant",
+      "verification": "article",
+      "sectionHash": "2a9e0f5cfac3b724780462d23ac8b2a6a79e56ee40a05102b048a4e781a7241f",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-emil-great-animations-6/manifest.json",
+  "rulePath": "knowledge/techniques/map-emil-great-animations-6/rule.md",
+  "summary": "作者讨论 transform、opacity 与掉帧案例，指出页面繁重时必须考虑主线程负载。",
+  "implementationFiles": [
+    "knowledge/techniques/map-emil-great-animations-6/implementation/Component.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/techniques/map-emil-great-animations-6/examples/recommended/Demo.jsx",
+    "knowledge/techniques/map-emil-great-animations-6/implementation/styles.css",
+    "knowledge/techniques/map-emil-great-animations-6/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "recharts",
+      "version": "3.11.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "记录一秒帧间隔并检查曲线尖峰，比较布局位移与合成位移。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-emil-great-animations-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-emil-great-animations-6/recommended",
+      "knowledgeId": "technique/map-emil-great-animations-6",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-emil-great-animations-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/recommended/Demo.jsx",
+      "description": "记录一秒帧间隔并检查曲线尖峰，比较布局位移与合成位移。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-emil-great-animations-6/avoid",
+      "knowledgeId": "technique/map-emil-great-animations-6",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-emil-great-animations-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/avoid/Demo.jsx",
+      "description": "逐帧改布局并强制读取几何信息。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-emil-great-animations-6/comparison",
+      "knowledgeId": "technique/map-emil-great-animations-6",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-emil-great-animations-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/comparison/Demo.jsx",
+      "description": "记录一秒帧间隔并检查曲线尖峰，比较布局位移与合成位移。 对照观察：逐帧改布局并强制读取几何信息。"
+    }
+  ],
+  "runtimeVersions": {
+    "recharts": "3.11.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "逐帧采样曲线",
+    "operation": "记录一秒帧间隔并检查曲线尖峰，比较布局位移与合成位移。",
+    "avoid": "逐帧改布局并强制读取几何信息。",
+    "libraryBindings": [
+      "recharts#Line",
+      "recharts#LineChart",
+      "recharts#ResponsiveContainer",
+      "recharts#Tooltip",
+      "recharts#XAxis",
+      "recharts#YAxis"
+    ],
+    "stock": "recharts#LineChart",
+    "stockEvidence": "Recharts 提供完整的测量数据折线图、坐标轴及悬停提示；采集帧间隔是数据来源。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/map-emil-great-animations-6/implementation/Component.jsx#FrameTrace",
+    "report": "reports/component-interactions/index.html#rule-65",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "knowledgeId": "principle/map-wxad-carousel-3",
+  "browser": "158.0.8127.37",
+  "status": "VERIFIED",
+  "sourceHashes": {
+    "knowledge/principles/map-wxad-carousel-3/implementation/Component.jsx": "747ec042254a00810fea79c8e5195982e7412d5a60cfe92e3765a31e7e959f45",
+    "knowledge/principles/map-wxad-carousel-3/implementation/styles.css": "befd4504336002dff59649f498a1d6404c315e9ea53f837f3d9d44ea31cf361c",
+    "knowledge/principles/map-wxad-carousel-3/implementation/usage-example.jsx": "b55cc4a854ed94cf2ea6b0abbd2c80a8bf2a292e3c991397d7dedfe1541c6e5b",
+    "knowledge/shared/phase-two.css": "182387e0e64d2a9d5c28f5f452086a83905dddf94d517f326cad53f2958d050f",
+    "knowledge/patterns/map-wxad-bm-3/implementation/Rotor.jsx": "e613f0957a0f705b51c8b97c130ed75d73fe28e48f79e8d4cfe2cce5b88739fd",
+    "knowledge/patterns/map-wxad-bm-3/implementation/rotor.css": "1f914e9c633fcd024aa7a5e45abc2830242015a23180bc0e8de66fda084b85e2"
+  },
+  "results": [
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "recommended：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-carousel-3/examples/recommended/index.html",
+        "slow": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.043859649122807015,
+          "fromAngle": 0,
+          "releaseAngle": 30,
+          "inertiaDistance": 9.649122807017543,
+          "predictedAngle": 39.64912280701754,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "3 个实际采样点（图示）"
+        },
+        "fast": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.15,
+          "fromAngle": 0,
+          "releaseAngle": 30,
+          "inertiaDistance": 33,
+          "predictedAngle": 63,
+          "snapTarget": 60,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 60,
+          "finalIndex": 2,
+          "trajectory": "45 个实际采样点（图示）"
+        },
+        "precision": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.15015015016358807,
+          "fromAngle": 60,
+          "releaseAngle": 90,
+          "inertiaDistance": 30,
+          "predictedAngle": 120,
+          "snapTarget": 120,
+          "regrab": false,
+          "displayedBeforeGrab": 60,
+          "angleAfterGrab": 60,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": true,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 120,
+          "finalIndex": 4,
+          "trajectory": "45 个实际采样点（图示）"
+        },
+        "regrab": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0,
+          "fromAngle": 167.05237258959494,
+          "releaseAngle": 167.05237258959494,
+          "inertiaDistance": 0,
+          "predictedAngle": 167.05237258959494,
+          "snapTarget": 180,
+          "regrab": true,
+          "displayedBeforeGrab": 167.05237258959494,
+          "angleAfterGrab": 167.05237258959494,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 180,
+          "finalIndex": 6,
+          "trajectory": "42 个实际采样点（图示）"
+        }
+      },
+      "sourceReport": "reports/phase-2-inertia-regression-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "avoid：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-carousel-3/examples/avoid/index.html",
+        "slow": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.04201680672268908,
+          "fromAngle": 0,
+          "releaseAngle": 30,
+          "inertiaDistance": 90,
+          "predictedAngle": 120,
+          "snapTarget": 120,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": true,
+            "jumpOnRegrab": true
+          },
+          "finalAngle": 120,
+          "finalIndex": 4,
+          "trajectory": "49 个实际采样点（图示）"
+        },
+        "fast": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.15006002398812898,
+          "fromAngle": 0,
+          "releaseAngle": 30,
+          "inertiaDistance": 90,
+          "predictedAngle": 120,
+          "snapTarget": 120,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": true,
+            "jumpOnRegrab": true
+          },
+          "finalAngle": 120,
+          "finalIndex": 4,
+          "trajectory": "49 个实际采样点（图示）"
+        },
+        "precision": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.15,
+          "fromAngle": 120,
+          "releaseAngle": 150,
+          "inertiaDistance": 90,
+          "predictedAngle": 240,
+          "snapTarget": 240,
+          "regrab": false,
+          "displayedBeforeGrab": 120,
+          "angleAfterGrab": 120,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": true,
+            "fixedDistance": true,
+            "jumpOnRegrab": true
+          },
+          "finalAngle": 240,
+          "finalIndex": 8,
+          "trajectory": "49 个实际采样点（图示）"
+        },
+        "regrab": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0,
+          "fromAngle": 360,
+          "releaseAngle": 360,
+          "inertiaDistance": 90,
+          "predictedAngle": 450,
+          "snapTarget": 450,
+          "regrab": true,
+          "displayedBeforeGrab": 315.265198347216,
+          "angleAfterGrab": 360,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": true,
+            "jumpOnRegrab": true
+          },
+          "finalAngle": 450,
+          "finalIndex": 3,
+          "trajectory": "49 个实际采样点（图示）"
+        }
+      },
+      "sourceReport": "reports/phase-2-inertia-regression-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "comparison：真实入口与完整操作",
+      "status": "PASS",
+      "detail": {
+        "entry": "knowledge/principles/map-wxad-carousel-3/examples/comparison/index.html",
+        "slow": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.04266211604529498,
+          "fromAngle": 0,
+          "releaseAngle": 30,
+          "inertiaDistance": 9.385665529964896,
+          "predictedAngle": 39.385665529964896,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "3 个实际采样点（图示）"
+        },
+        "fast": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.15,
+          "fromAngle": 0,
+          "releaseAngle": 30,
+          "inertiaDistance": 33,
+          "predictedAngle": 63,
+          "snapTarget": 60,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 60,
+          "finalIndex": 2,
+          "trajectory": "45 个实际采样点（图示）"
+        },
+        "precision": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0.1404494382022472,
+          "fromAngle": 60,
+          "releaseAngle": 90,
+          "inertiaDistance": 30,
+          "predictedAngle": 120,
+          "snapTarget": 120,
+          "regrab": false,
+          "displayedBeforeGrab": 60,
+          "angleAfterGrab": 60,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": true,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 120,
+          "finalIndex": 4,
+          "trajectory": "46 个实际采样点（图示）"
+        },
+        "regrab": {
+          "input": "mouse",
+          "cancelled": false,
+          "speedDegPerMs": 0,
+          "fromAngle": 169.38398685241438,
+          "releaseAngle": 169.38398685241438,
+          "inertiaDistance": 0,
+          "predictedAngle": 169.38398685241438,
+          "snapTarget": 180,
+          "regrab": true,
+          "displayedBeforeGrab": 169.38398685241438,
+          "angleAfterGrab": 169.38398685241438,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 180,
+          "finalIndex": 6,
+          "trajectory": "28 个实际采样点（图示）"
+        }
+      },
+      "sourceReport": "reports/phase-2-inertia-regression-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/phase-2-inertia-regression-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "reduced-motion、键盘入口与390px布局",
+      "status": "PASS",
+      "sourceReport": "reports/phase-2-extended-results.json"
+    },
+    {
+      "knowledgeId": "principle/map-wxad-carousel-3",
+      "scenario": "原生触摸拖动、取消、重抓与再次操作",
+      "status": "PASS",
+      "detail": {
+        "first": {
+          "input": "touch",
+          "cancelled": false,
+          "speedDegPerMs": 0.07984719439116196,
+          "fromAngle": 0,
+          "releaseAngle": 21.25,
+          "inertiaDistance": 17.566382766055632,
+          "predictedAngle": 38.81638276605563,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 0,
+          "angleAfterGrab": 0,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "28 个实际采样点（图示）"
+        },
+        "cancelled": {
+          "input": "touch",
+          "cancelled": true,
+          "speedDegPerMs": 0,
+          "fromAngle": 30,
+          "releaseAngle": 42.5,
+          "inertiaDistance": 0,
+          "predictedAngle": 42.5,
+          "snapTarget": 30,
+          "regrab": false,
+          "displayedBeforeGrab": 30,
+          "angleAfterGrab": 30,
+          "parameters": {
+            "power": 220,
+            "damping": 24,
+            "maxDistance": 240,
+            "rebound": 0.2,
+            "sensitivity": 0.25,
+            "precision": false,
+            "fixedDistance": false,
+            "jumpOnRegrab": false
+          },
+          "finalAngle": 30,
+          "finalIndex": 1,
+          "trajectory": "42 个实际采样点（图示）"
+        }
+      },
+      "sourceReport": "reports/phase-2-extended-results.json"
+    }
+  ],
+  "scope": "本地真实 Chromium，鼠标/键盘/已执行的原生触摸及减少动态。原始规则仍待人工审核。"
+}

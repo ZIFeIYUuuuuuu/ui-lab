@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-7-practical-animation-tips-7",
+    "name": "时长由任务频率和对象决定",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "普通产品界面的局部状态变更",
+      "implementation": "用实际输入事件到可见反馈的间隔验收，分开反馈和形状收尾时间。",
+      "tradeOff": "给复杂大对象套同一短时长会出现视觉跳变。",
+      "counterexample": "为所有动效统一极短或极长值，忽略用途与行程。"
+    },
+    "kind": "principle",
+    "description": "作者强调交互动效应保持短促，通过比较快慢判断等待感。",
+    "rationale": "用实际输入事件到可见反馈的间隔验收，分开反馈和形状收尾时间。",
+    "applicableScenarios": [
+      "普通产品界面的局部状态变更"
+    ],
+    "unsuitableScenarios": [
+      "为所有动效统一极短或极长值，忽略用途与行程。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/7-practical-animation-tips",
+        "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+        "author": "Emil Kowalski",
+        "section": "6. Keep your animations fast",
+        "sectionId": "6.-keep-your-animations-fast",
+        "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#6.-keep-your-animations-fast",
+        "verification": "article",
+        "sectionHash": "4b327e8f288d5b38172593552b576a379c51e9ff90c5b2f8bf566b3b2bd73589",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "7d70b5cfbdb5c0a76170d58680aa4e0b925d0aedef812a7af5356a152b482051",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/7-practical-animation-tips",
+      "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+      "author": "Emil Kowalski",
+      "section": "6. Keep your animations fast",
+      "sectionId": "6.-keep-your-animations-fast",
+      "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#6.-keep-your-animations-fast",
+      "verification": "article",
+      "sectionHash": "4b327e8f288d5b38172593552b576a379c51e9ff90c5b2f8bf566b3b2bd73589",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

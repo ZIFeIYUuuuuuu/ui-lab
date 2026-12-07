@@ -1,0 +1,175 @@
+{
+  "id": "principle/book-limit-choices",
+  "name": "先定义有限的设计选项",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "design-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "limit-choices",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 24,
+      "pdfPage": 27,
+      "sectionTitle": "限制你的选择",
+      "locator": "local-book:refactoring-ui-book#page=27",
+      "evidenceReference": "visual/limited-palette",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-limit-choices/manifest.json",
+  "rulePath": "knowledge/principles/book-limit-choices/rule.md",
+  "summary": "为颜色、排版、间距等常见决策建立只含可区分选项的尺度。",
+  "implementationFiles": [
+    "knowledge/principles/book-limit-choices/implementation/Component.jsx",
+    "knowledge/principles/book-limit-choices/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-limit-choices/implementation/styles.css",
+    "knowledge/principles/book-limit-choices/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-select",
+      "version": "2.4.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "从尺度列表选内距，核对真实版面和可选项总数。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-limit-choices/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-limit-choices/recommended",
+      "knowledgeId": "principle/book-limit-choices",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-limit-choices/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-limit-choices/examples/recommended/Demo.jsx",
+      "description": "从尺度列表选内距，核对真实版面和可选项总数。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-limit-choices/avoid",
+      "knowledgeId": "principle/book-limit-choices",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-limit-choices/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-limit-choices/examples/avoid/Demo.jsx",
+      "description": "连续列出大量相近数值。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-limit-choices/comparison",
+      "knowledgeId": "principle/book-limit-choices",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-limit-choices/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-limit-choices/examples/comparison/Demo.jsx",
+      "description": "从尺度列表选内距，核对真实版面和可选项总数。 对照观察：连续列出大量相近数值。"
+    }
+  ],
+  "runtimeVersions": {
+    "@radix-ui/react-select": "2.4.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "有限令牌选择器",
+    "operation": "从尺度列表选内距，核对真实版面和可选项总数。",
+    "avoid": "连续列出大量相近数值。",
+    "libraryBindings": [
+      "@radix-ui/react-select#Content",
+      "@radix-ui/react-select#Item",
+      "@radix-ui/react-select#ItemText",
+      "@radix-ui/react-select#Portal",
+      "@radix-ui/react-select#Root",
+      "@radix-ui/react-select#Trigger",
+      "@radix-ui/react-select#Value",
+      "@radix-ui/react-select#Viewport"
+    ],
+    "stock": "@radix-ui/react-select#Root",
+    "stockEvidence": "Radix Select"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-limit-choices/implementation/Component.jsx#SpacingTokenSelect",
+    "report": "reports/component-interactions/index.html#rule-75",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

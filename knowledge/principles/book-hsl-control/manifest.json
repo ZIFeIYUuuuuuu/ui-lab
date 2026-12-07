@@ -1,0 +1,178 @@
+{
+  "id": "principle/book-hsl-control",
+  "name": "选择能解释色相、饱和度和明度的表示",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "color-system",
+    "design-system"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 119,
+      "pdfPage": 132,
+      "sectionTitle": "摒弃十六进制，采用 HSL",
+      "locator": "local-book:refactoring-ui-book#page=132",
+      "evidenceReference": "hsl-control",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 120,
+      "pdfPage": 133,
+      "sectionTitle": "摒弃十六进制，采用 HSL",
+      "locator": "local-book:refactoring-ui-book#page=133",
+      "evidenceReference": "visual/hsl-dimensions",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-hsl-control/manifest.json",
+  "rulePath": "knowledge/principles/book-hsl-control/rule.md",
+  "summary": "HSL 适合表达变体调节，但相等 L 未必等感知亮度。",
+  "implementationFiles": [
+    "knowledge/principles/book-hsl-control/implementation/Component.jsx",
+    "knowledge/principles/book-hsl-control/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-hsl-control/implementation/styles.css",
+    "knowledge/principles/book-hsl-control/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/Color.jsx",
+    "knowledge/shared/quality-book/color.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择 HSL 单一坐标并移动色彩推杆，检查颜色表达式。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-hsl-control/recommended",
+      "knowledgeId": "principle/book-hsl-control",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-hsl-control/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-hsl-control/examples/recommended/Demo.jsx",
+      "description": "选择 HSL 单一坐标并移动色彩推杆，检查颜色表达式。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-hsl-control/avoid",
+      "knowledgeId": "principle/book-hsl-control",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-hsl-control/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-hsl-control/examples/avoid/Demo.jsx",
+      "description": "使用对应 RGB 通道时难以解释视觉变化。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-hsl-control/comparison",
+      "knowledgeId": "principle/book-hsl-control",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-hsl-control/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-hsl-control/examples/comparison/Demo.jsx",
+      "description": "选择 HSL 单一坐标并移动色彩推杆，检查颜色表达式。 对照观察：使用对应 RGB 通道时难以解释视觉变化。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-hsl-control/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-hsl-control/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-hsl-control/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-hsl-control/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-hsl-control/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-hsl-control/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "HSL 单通道调色杆",
+    "operation": "选择 HSL 单一坐标并移动色彩推杆，检查颜色表达式。",
+    "avoid": "使用对应 RGB 通道时难以解释视觉变化。",
+    "libraryBindings": [
+      "react-aria-components#ColorSlider",
+      "react-aria-components#ColorThumb",
+      "react-aria-components#Label",
+      "react-aria-components#SliderTrack",
+      "react-aria-components#parseColor"
+    ],
+    "stock": "react-aria-components#ColorSlider",
+    "stockEvidence": "React Aria ColorSlider"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/Color.jsx#ColorCoordinates",
+    "report": "reports/component-interactions/index.html#rule-98",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

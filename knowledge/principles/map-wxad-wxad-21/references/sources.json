@@ -1,0 +1,70 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-wxad-21",
+    "name": "卡片到详情保持图像身份",
+    "componentTypes": [
+      "card"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "spatial-relationships",
+      "applicability": "图片卡片变成详情且起止有可靠几何位置时",
+      "implementation": "测量裁切、位移和比例，分离视觉层和交互焦点，关闭时也检查归位。",
+      "tradeOff": "多层几何运算增加维护成本，视口变化或源项卸载要有回退。",
+      "counterexample": "过滤掉原卡片后仍用旧矩形当作关闭目标。"
+    },
+    "kind": "principle",
+    "description": "案例分别变换背景、图片容器、图片和蒙版，让不同裁切比例的缩略图仍能连续过渡。",
+    "rationale": "测量裁切、位移和比例，分离视觉层和交互焦点，关闭时也检查归位。",
+    "applicableScenarios": [
+      "图片卡片变成详情且起止有可靠几何位置时"
+    ],
+    "unsuitableScenarios": [
+      "过滤掉原卡片后仍用旧矩形当作关闭目标。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/wxad",
+        "articleUrl": "https://wxad.design/abc/wxad",
+        "author": "Aragakey.",
+        "section": "容器放大",
+        "sectionId": "容器放大",
+        "locator": "https://wxad.design/abc/wxad#%E5%AE%B9%E5%99%A8%E6%94%BE%E5%A4%A7",
+        "verification": "article",
+        "sectionHash": "991d312bfef57ca5ac01f75e30586a9dc5401d3a22c1f0ef1b71d406900572e5",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "09d47decc1604bb50ddcd44db972f3db346731513befd35536a053ba15a25416",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/wxad",
+      "articleUrl": "https://wxad.design/abc/wxad",
+      "author": "Aragakey.",
+      "section": "容器放大",
+      "sectionId": "容器放大",
+      "locator": "https://wxad.design/abc/wxad#%E5%AE%B9%E5%99%A8%E6%94%BE%E5%A4%A7",
+      "verification": "article",
+      "sectionHash": "991d312bfef57ca5ac01f75e30586a9dc5401d3a22c1f0ef1b71d406900572e5",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

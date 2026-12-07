@@ -1,0 +1,234 @@
+{
+  "id": "pattern/book-width-fit",
+  "name": "内容限宽与独立比例",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "card",
+    "sidebar",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 65,
+      "pdfPage": 72,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=72",
+      "evidenceReference": "fit-content",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 70,
+      "pdfPage": 77,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=77",
+      "evidenceReference": "visual/form-column",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 72,
+      "pdfPage": 79,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=79",
+      "evidenceReference": "grid-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 78,
+      "pdfPage": 86,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=86",
+      "evidenceReference": "visual/card-max",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 79,
+      "pdfPage": 87,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=87",
+      "evidenceReference": "independent-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 82,
+      "pdfPage": 91,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=91",
+      "evidenceReference": "visual/button-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-width-fit/manifest.json",
+  "rulePath": "knowledge/patterns/book-width-fit/rule.md",
+  "summary": "使用内容上限与流体下限，按宽度分别调布局及内距。",
+  "implementationFiles": [
+    "knowledge/patterns/book-width-fit/implementation/Component.jsx",
+    "knowledge/patterns/book-width-fit/examples/recommended/Demo.jsx",
+    "knowledge/patterns/book-width-fit/implementation/styles.css",
+    "knowledge/patterns/book-width-fit/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@xyflow/react",
+      "version": "13.0.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在画布定位节点，展开长说明，观察检查栏与总览的占宽。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-width-fit/recommended",
+      "knowledgeId": "pattern/book-width-fit",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-width-fit/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-width-fit/examples/recommended/Demo.jsx",
+      "description": "在画布定位节点，展开长说明，观察检查栏与总览的占宽。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-width-fit/avoid",
+      "knowledgeId": "pattern/book-width-fit",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-width-fit/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-width-fit/examples/avoid/Demo.jsx",
+      "description": "两栏固定平分宽度。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-width-fit/comparison",
+      "knowledgeId": "pattern/book-width-fit",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-width-fit/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-width-fit/examples/comparison/Demo.jsx",
+      "description": "在画布定位节点，展开长说明，观察检查栏与总览的占宽。 对照观察：两栏固定平分宽度。"
+    }
+  ],
+  "runtimeVersions": {
+    "@xyflow/react": "13.0.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--book-width-fit/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-width-fit/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-width-fit/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--book-width-fit/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--book-width-fit/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--book-width-fit/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "带总览图的排版检查栏",
+    "operation": "在画布定位节点，展开长说明，观察检查栏与总览的占宽。",
+    "avoid": "两栏固定平分宽度。",
+    "libraryBindings": [
+      "@xyflow/react#Background",
+      "@xyflow/react#MiniMap",
+      "@xyflow/react#ReactFlow"
+    ],
+    "stock": "@xyflow/react#MiniMap",
+    "stockEvidence": "React Flow MiniMap"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/book-width-fit/implementation/Component.jsx#WidthOverview",
+    "report": "reports/component-interactions/index.html#rule-123",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

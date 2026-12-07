@@ -1,0 +1,163 @@
+{
+  "id": "interaction/map-wxad-carousel-5",
+  "name": "使用回弹表达落点确认",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/carousel",
+      "articleUrl": "https://wxad.design/abc/carousel",
+      "author": "Aragakey.",
+      "section": "是否需要回弹？",
+      "sectionId": "是否需要回弹？",
+      "locator": "https://wxad.design/abc/carousel#%E6%98%AF%E5%90%A6%E9%9C%80%E8%A6%81%E5%9B%9E%E5%BC%B9%EF%BC%9F",
+      "verification": "article",
+      "sectionHash": "5d811b5ef5acedbd6bf6a3a93522b73bfb94b0a128773a8a943f34eac0343070",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/map-wxad-carousel-5/manifest.json",
+  "rulePath": "knowledge/interactions/map-wxad-carousel-5/rule.md",
+  "summary": "作者给无物理边界的转盘加入轻度回弹，用于强化选中落定。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/map-wxad-carousel-5/recommended",
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "variant": "recommended",
+      "path": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/Demo.jsx",
+      "description": "滚动、轻甩或按方向键选档，观察选轮的捕捉位置及自上次输入的实际耗时。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/map-wxad-carousel-5/avoid",
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "variant": "avoid",
+      "path": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/Demo.jsx",
+      "description": "调高拖动灵敏度，轻推便会跨越更多档位。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/map-wxad-carousel-5/comparison",
+      "knowledgeId": "interaction/map-wxad-carousel-5",
+      "variant": "comparison",
+      "path": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/Demo.jsx",
+      "description": "滚动、轻甩或按方向键选档，观察选轮的捕捉位置及自上次输入的实际耗时。 对照观察：调高拖动灵敏度，轻推便会跨越更多档位。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/map-wxad-carousel-5/implementation/Component.jsx",
+    "knowledge/interactions/map-wxad-carousel-5/examples/recommended/Demo.jsx",
+    "knowledge/interactions/map-wxad-carousel-5/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@ncdai/react-wheel-picker",
+      "version": "1.2.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/reduced-mobile.png"
+    },
+    {
+      "label": "早期版本 · 无回弹真实轨迹",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/none-trajectory.json"
+    },
+    {
+      "label": "早期版本 · 轻度回弹真实轨迹",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/light-trajectory.json"
+    },
+    {
+      "label": "早期版本 · 强回弹真实轨迹",
+      "path": "reports/phase-2-evidence/interaction--map-wxad-carousel-5/strong-trajectory.json"
+    }
+  ],
+  "parameters": {
+    "operation": "滚动、轻甩或按方向键选档，观察选轮的捕捉位置及自上次输入的实际耗时。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "签发档位选轮",
+    "operation": "滚动、轻甩或按方向键选档，观察选轮的捕捉位置及自上次输入的实际耗时。",
+    "avoid": "调高拖动灵敏度，轻推便会跨越更多档位。",
+    "libraryBindings": [
+      "@ncdai/react-wheel-picker#WheelPicker",
+      "@ncdai/react-wheel-picker#WheelPickerWrapper"
+    ],
+    "stock": "@ncdai/react-wheel-picker#WheelPicker",
+    "stockEvidence": "WheelPicker 负责完整盘面、输入、惯性、捕捉和方向键。业务回调只记录新档位。"
+  },
+  "runtimeVersions": {
+    "@ncdai/react-wheel-picker": "1.2.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/interactions/map-wxad-carousel-5/implementation/Component.jsx#DetentSelector",
+    "report": "reports/component-interactions/index.html#rule-20",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

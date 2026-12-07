@@ -1,0 +1,5 @@
+@import "../../../shared/fieldnotes/styles.css";
+.vote-row { position: relative; }
+.vote-row output { margin: 0; }
+.vote-particles { position: absolute; left: 4ch; top: 11px; pointer-events: none; }
+.vote-particles i { position: absolute; inset: 0 auto auto 0; width: 6px; height: 6px; background: #347556; border-radius: 2px; }

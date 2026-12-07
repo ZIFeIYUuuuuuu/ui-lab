@@ -1,0 +1,166 @@
+{
+  "id": "principle/book-build-iterate",
+  "name": "用真实功能暴露边缘情况",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 13,
+      "pdfPage": 15,
+      "sectionTitle": "不要设计太多",
+      "locator": "local-book:refactoring-ui-book#page=15",
+      "evidenceReference": "build-iterate",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 16,
+      "pdfPage": 18,
+      "sectionTitle": "不要设计太多",
+      "locator": "local-book:refactoring-ui-book#page=18",
+      "evidenceReference": "visual/working-cycle",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-build-iterate/manifest.json",
+  "rulePath": "knowledge/principles/book-build-iterate/rule.md",
+  "summary": "做出最小可用版本，在真实输入下逐项迭代。",
+  "implementationFiles": [
+    "knowledge/principles/book-build-iterate/implementation/Component.jsx",
+    "knowledge/principles/book-build-iterate/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-build-iterate/implementation/styles.css",
+    "knowledge/principles/book-build-iterate/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在文件字段选择或清空文稿，再登记真实文件，尝试空文件和重复登记。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-build-iterate/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-build-iterate/recommended",
+      "knowledgeId": "principle/book-build-iterate",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-build-iterate/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-build-iterate/examples/recommended/Demo.jsx",
+      "description": "在文件字段选择或清空文稿，再登记真实文件，尝试空文件和重复登记。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-build-iterate/avoid",
+      "knowledgeId": "principle/book-build-iterate",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-build-iterate/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-build-iterate/examples/avoid/Demo.jsx",
+      "description": "允许空文稿或重复文稿进入登记清单。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-build-iterate/comparison",
+      "knowledgeId": "principle/book-build-iterate",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-build-iterate/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-build-iterate/examples/comparison/Demo.jsx",
+      "description": "在文件字段选择或清空文稿，再登记真实文件，尝试空文件和重复登记。 对照观察：允许空文稿或重复文稿进入登记清单。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "校样文稿收件台",
+    "operation": "在文件字段选择或清空文稿，再登记真实文件，尝试空文件和重复登记。",
+    "avoid": "允许空文稿或重复文稿进入登记清单。",
+    "libraryBindings": [
+      "@mantine/core#FileInput",
+      "@mantine/core#MantineProvider"
+    ],
+    "stock": "@mantine/core#FileInput",
+    "stockEvidence": "Mantine FileInput 持有文件选择、名称显示、键盘与清空；本地只解析并登记文稿。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-build-iterate/implementation/Component.jsx#DocumentImporter",
+    "report": "reports/component-interactions/index.html#rule-73",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "principle/book-empty-state",
+  "name": "为首次无数据建立独立路径",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "empty-state",
+    "table"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-empty-state"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 203,
+      "pdfPage": 219,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=219",
+      "evidenceReference": "empty-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 204,
+      "pdfPage": 220,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=220",
+      "evidenceReference": "visual/first-use",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 205,
+      "pdfPage": 221,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=221",
+      "evidenceReference": "visual/empty-filters",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-empty-state/manifest.json",
+  "rulePath": "knowledge/principles/book-empty-state/rule.md",
+  "summary": "说明内容空缺，给明确下一步，斟酌隐藏尚无作用的过滤和标签。",
+  "implementationFiles": [
+    "knowledge/principles/book-empty-state/implementation/Component.jsx",
+    "knowledge/principles/book-empty-state/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-empty-state/implementation/styles.css",
+    "knowledge/principles/book-empty-state/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "@mantine/dropzone",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "从空架导入真实文件，检查资料名称是否进入清单。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-empty-state/recommended",
+      "knowledgeId": "principle/book-empty-state",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-empty-state/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-empty-state/examples/recommended/Demo.jsx",
+      "description": "从空架导入真实文件，检查资料名称是否进入清单。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-empty-state/avoid",
+      "knowledgeId": "principle/book-empty-state",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-empty-state/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-empty-state/examples/avoid/Demo.jsx",
+      "description": "空状态只显示泛化操作。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-empty-state/comparison",
+      "knowledgeId": "principle/book-empty-state",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-empty-state/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-empty-state/examples/comparison/Demo.jsx",
+      "description": "从空架导入真实文件，检查资料名称是否进入清单。 对照观察：空状态只显示泛化操作。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "@mantine/dropzone": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-empty-state/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-empty-state/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-empty-state/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-empty-state/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-empty-state/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-empty-state/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "首次导入资料架",
+    "operation": "从空架导入真实文件，检查资料名称是否进入清单。",
+    "avoid": "空状态只显示泛化操作。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/dropzone#Dropzone"
+    ],
+    "stock": "@mantine/dropzone#Dropzone",
+    "stockEvidence": "Mantine Dropzone"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-empty-state/implementation/Component.jsx#FirstMediaShelf",
+    "report": "reports/component-interactions/index.html#rule-117",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

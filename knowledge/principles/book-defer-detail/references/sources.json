@@ -1,0 +1,91 @@
+{
+  "originalRecord": {
+    "id": "principle/book-defer-detail",
+    "name": "用低保真先定结构",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [],
+    "sourceComponentTypes": [],
+    "description": "用粗稿和灰度区分结构与重量，把品牌细节留到构图成立之后。",
+    "rationale": "减少字体和颜色的干扰，先判断哪个元素必须突出。",
+    "applicableScenarios": [
+      "探索未知布局或任务"
+    ],
+    "unsuitableScenarios": [
+      "品牌素材本身决定内容结构的场景"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 10,
+        "pdfPage": 11,
+        "sectionTitle": "细节在后",
+        "locator": "local-book:refactoring-ui-book#page=11",
+        "evidenceReference": "defer-detail",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 11,
+        "pdfPage": 13,
+        "sectionTitle": "细节在后",
+        "locator": "local-book:refactoring-ui-book#page=13",
+        "evidenceReference": "visual/grayscale-structure",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "c1efb1a4a3deaad7c07a86ba693723b1973cd04fbfda705b11cf9eef7dd4dd68",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 10,
+      "pdfPage": 11,
+      "sectionTitle": "细节在后",
+      "locator": "local-book:refactoring-ui-book#page=11",
+      "evidenceReference": "defer-detail",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 11,
+      "pdfPage": 13,
+      "sectionTitle": "细节在后",
+      "locator": "local-book:refactoring-ui-book#page=13",
+      "evidenceReference": "visual/grayscale-structure",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

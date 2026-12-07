@@ -1,0 +1,58 @@
+{
+  "knowledgeId": "principle/frequent-actions",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/principles/frequent-actions/implementation/Component.jsx": "5eaad8f9f5084b2ae23b9c9da25f2fe088d447451405011bbb7644acc8a0a2ce",
+    "knowledge/principles/frequent-actions/implementation/styles.css": "c7571ba1d85c2aefb4e553b2493465d451f6f0121a978ec5e3b89db77d988655",
+    "knowledge/principles/frequent-actions/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:45.880Z",
+      "detail": {
+        "path": "knowledge/principles/frequent-actions/examples/recommended/index.html",
+        "screenshot": "reports/evidence/principle--frequent-actions/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:46.849Z",
+      "detail": {
+        "path": "knowledge/principles/frequent-actions/examples/avoid/index.html",
+        "screenshot": "reports/evidence/principle--frequent-actions/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:47.738Z",
+      "detail": {
+        "path": "knowledge/principles/frequent-actions/examples/comparison/index.html",
+        "screenshot": "reports/evidence/principle--frequent-actions/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "principle/frequent-actions",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:48.706Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

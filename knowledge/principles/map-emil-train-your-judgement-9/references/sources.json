@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-train-your-judgement-9",
+    "name": "用快速往返动作评审 A/B",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "候选方案终态一致但过程手感不同",
+      "implementation": "用相同步骤、输入节奏和计量口径观察两种实现，记录是否能接手与是否跳帧。",
+      "tradeOff": "单次动作不能代表持续使用，结果受设备与动作节奏影响。",
+      "counterexample": "仅以静态截图相似度选出所谓更流畅的打开动画。"
+    },
+    "kind": "principle",
+    "description": "练习要求迅速开关两份菜单并比较中断表现。",
+    "rationale": "用相同步骤、输入节奏和计量口径观察两种实现，记录是否能接手与是否跳帧。",
+    "applicableScenarios": [
+      "候选方案终态一致但过程手感不同"
+    ],
+    "unsuitableScenarios": [
+      "仅以静态截图相似度选出所谓更流畅的打开动画。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/train-your-judgement",
+        "articleUrl": "https://emilkowal.ski/ui/train-your-judgement",
+        "author": "Emil Kowalski",
+        "section": "Handling interruptions",
+        "sectionId": "handling-interruptions",
+        "locator": "https://emilkowal.ski/ui/train-your-judgement#handling-interruptions",
+        "verification": "article",
+        "sectionHash": "790139c6a7c743d4f1ad36bc3d3ceaafdc3f78834035d8e305b5fada64678607",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "08ee5d2954201032bc0497bccd5dcf9f49b542a5a8bce662b220ab33c858ace4",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/train-your-judgement",
+      "articleUrl": "https://emilkowal.ski/ui/train-your-judgement",
+      "author": "Emil Kowalski",
+      "section": "Handling interruptions",
+      "sectionId": "handling-interruptions",
+      "locator": "https://emilkowal.ski/ui/train-your-judgement#handling-interruptions",
+      "verification": "article",
+      "sectionHash": "790139c6a7c743d4f1ad36bc3d3ceaafdc3f78834035d8e305b5fada64678607",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

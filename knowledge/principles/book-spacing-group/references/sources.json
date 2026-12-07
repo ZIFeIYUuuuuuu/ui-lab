@@ -1,0 +1,104 @@
+{
+  "originalRecord": {
+    "id": "principle/book-spacing-group",
+    "name": "组间距大于组内距",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "form",
+      "input",
+      "card",
+      "table"
+    ],
+    "sourceComponentTypes": [
+      "form",
+      "input"
+    ],
+    "description": "让标签与所属字段靠近，组与组之间适当留出更大的空间。",
+    "rationale": "距离传达配对关系，减少错误归属。",
+    "applicableScenarios": [
+      "表单、列表、标题与正文"
+    ],
+    "unsuitableScenarios": [
+      "空间不足时可辅以纹理、边界或其他明确分组"
+    ],
+    "relatedComponents": [
+      "form",
+      "input",
+      "card",
+      "table"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 83,
+        "pdfPage": 92,
+        "sectionTitle": "避免模棱两可的间距",
+        "locator": "local-book:refactoring-ui-book#page=92",
+        "evidenceReference": "spacing-group",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch3",
+        "printedPage": 84,
+        "pdfPage": 93,
+        "sectionTitle": "避免模棱两可的间距",
+        "locator": "local-book:refactoring-ui-book#page=93",
+        "evidenceReference": "visual/form-gaps",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "859388b742d270da9405e3910f94a504097f4cfd5f7a82aa17072fabb994d2ec",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 83,
+      "pdfPage": 92,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=92",
+      "evidenceReference": "spacing-group",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 84,
+      "pdfPage": 93,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=93",
+      "evidenceReference": "visual/form-gaps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "interaction/map-emil-7-practical-animation-tips-4",
+  "name": "相邻工具提示首次延迟、后续立即",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "tooltip"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/7-practical-animation-tips",
+      "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+      "author": "Emil Kowalski",
+      "section": "3. Don’t delay subsequent tooltips",
+      "sectionId": "3.-don’t-delay-subsequent-tooltips",
+      "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#3.-don%E2%80%99t-delay-subsequent-tooltips",
+      "verification": "article",
+      "sectionHash": "875aa2c16190d1188a709ecf82aff5fca24cd130a5e4f60e7a57f0d655816b4a",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/manifest.json",
+  "rulePath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/rule.md",
+  "summary": "作者建议首个 tooltip 延迟防误触，之后在已经开启的组内即时显示。",
+  "implementationFiles": [
+    "knowledge/interactions/map-emil-7-practical-animation-tips-4/implementation/Component.jsx",
+    "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/recommended/Demo.jsx",
+    "knowledge/interactions/map-emil-7-practical-animation-tips-4/implementation/styles.css",
+    "knowledge/interactions/map-emil-7-practical-animation-tips-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-tooltip",
+      "version": "1.4.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "第一次悬停，再迅速进入相邻工具，读出两次等待时间。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "interaction/map-emil-7-practical-animation-tips-4/recommended",
+      "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+      "variant": "recommended",
+      "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/recommended/Demo.jsx",
+      "description": "第一次悬停，再迅速进入相邻工具，读出两次等待时间。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/map-emil-7-practical-animation-tips-4/avoid",
+      "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+      "variant": "avoid",
+      "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/avoid/Demo.jsx",
+      "description": "每次换工具都要重新等待完整延迟。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/map-emil-7-practical-animation-tips-4/comparison",
+      "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+      "variant": "comparison",
+      "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/comparison/Demo.jsx",
+      "description": "第一次悬停，再迅速进入相邻工具，读出两次等待时间。 对照观察：每次换工具都要重新等待完整延迟。"
+    }
+  ],
+  "runtimeVersions": {
+    "@radix-ui/react-tooltip": "1.4.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-4/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-4/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-4/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-4/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-4/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/interaction--map-emil-7-practical-animation-tips-4/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "延时工具提示条",
+    "operation": "第一次悬停，再迅速进入相邻工具，读出两次等待时间。",
+    "avoid": "每次换工具都要重新等待完整延迟。",
+    "libraryBindings": [
+      "@radix-ui/react-tooltip#Content",
+      "@radix-ui/react-tooltip#Portal",
+      "@radix-ui/react-tooltip#Provider",
+      "@radix-ui/react-tooltip#Root",
+      "@radix-ui/react-tooltip#Trigger"
+    ],
+    "stock": "@radix-ui/react-tooltip#Root",
+    "stockEvidence": "Radix Tooltip"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/interactions/map-emil-7-practical-animation-tips-4/implementation/Component.jsx#ToolDelayRail",
+    "report": "reports/component-interactions/index.html#rule-56",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "id": "recipe/book-table-hierarchy",
+  "name": "Table 信息层级",
+  "kind": "recipe",
+  "category": "recipes",
+  "componentTypes": [
+    "table"
+  ],
+  "relatedKnowledge": [
+    "principle/book-importance",
+    "principle/book-labels",
+    "principle/book-readable-alignment",
+    "principle/book-rethink-components",
+    "principle/book-fewer-borders",
+    "pattern/book-hierarchy",
+    "pattern/book-quiet-separation",
+    "quality-rule/book-table-scan",
+    "quality-rule/book-role-colors"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 41,
+      "pdfPage": 46,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=46",
+      "evidenceReference": "labels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 43,
+      "pdfPage": 49,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=49",
+      "evidenceReference": "visual/label-in-value",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 111,
+      "pdfPage": 124,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=124",
+      "evidenceReference": "readable-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 113,
+      "pdfPage": 126,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=126",
+      "evidenceReference": "visual/table-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 210,
+      "pdfPage": 226,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=226",
+      "evidenceReference": "rethink-components",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 212,
+      "pdfPage": 228,
+      "sectionTitle": "换位思考",
+      "locator": "local-book:refactoring-ui-book#page=228",
+      "evidenceReference": "visual/table-columns",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 206,
+      "pdfPage": 222,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=222",
+      "evidenceReference": "fewer-borders",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 209,
+      "pdfPage": 225,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=225",
+      "evidenceReference": "visual/border-alternatives",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 32,
+      "pdfPage": 36,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=36",
+      "evidenceReference": "size-weight",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 33,
+      "pdfPage": 37,
+      "sectionTitle": "尺寸并不代表一切",
+      "locator": "local-book:refactoring-ui-book#page=37",
+      "evidenceReference": "visual/weight-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 146,
+      "pdfPage": 160,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=160",
+      "evidenceReference": "redundant-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 147,
+      "pdfPage": 161,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=161",
+      "evidenceReference": "visual/non-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/recipes/book-table-hierarchy/manifest.json",
+  "rulePath": "knowledge/recipes/book-table-hierarchy/rule.md",
+  "summary": "表格列太多，每项都在高对比竞争。",
+  "implementationFiles": [
+    "knowledge/recipes/book-table-hierarchy/implementation/Component.jsx",
+    "knowledge/recipes/book-table-hierarchy/examples/recommended/Demo.jsx",
+    "knowledge/recipes/book-table-hierarchy/implementation/styles.css",
+    "knowledge/recipes/book-table-hierarchy/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "将库存表排序并选择具体记录，核对排序后的明细归属。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "recipe/book-table-hierarchy/recommended",
+      "knowledgeId": "recipe/book-table-hierarchy",
+      "variant": "recommended",
+      "path": "knowledge/recipes/book-table-hierarchy/examples/recommended/index.html",
+      "sourcePath": "knowledge/recipes/book-table-hierarchy/examples/recommended/Demo.jsx",
+      "description": "将库存表排序并选择具体记录，核对排序后的明细归属。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "recipe/book-table-hierarchy/avoid",
+      "knowledgeId": "recipe/book-table-hierarchy",
+      "variant": "avoid",
+      "path": "knowledge/recipes/book-table-hierarchy/examples/avoid/index.html",
+      "sourcePath": "knowledge/recipes/book-table-hierarchy/examples/avoid/Demo.jsx",
+      "description": "数字和次要单位缺少层级与尾对齐。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "recipe/book-table-hierarchy/comparison",
+      "knowledgeId": "recipe/book-table-hierarchy",
+      "variant": "comparison",
+      "path": "knowledge/recipes/book-table-hierarchy/examples/comparison/index.html",
+      "sourcePath": "knowledge/recipes/book-table-hierarchy/examples/comparison/Demo.jsx",
+      "description": "将库存表排序并选择具体记录，核对排序后的明细归属。 对照观察：数字和次要单位缺少层级与尾对齐。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/recipe--book-table-hierarchy/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/recipe--book-table-hierarchy/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/recipe--book-table-hierarchy/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/recipe--book-table-hierarchy/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/recipe--book-table-hierarchy/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/recipe--book-table-hierarchy/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可展开比较的库存表",
+    "operation": "将库存表排序并选择具体记录，核对排序后的明细归属。",
+    "avoid": "数字和次要单位缺少层级与尾对齐。",
+    "libraryBindings": [
+      "react-aria-components#Cell",
+      "react-aria-components#Column",
+      "react-aria-components#Row",
+      "react-aria-components#Table",
+      "react-aria-components#TableBody",
+      "react-aria-components#TableHeader"
+    ],
+    "stock": "react-aria-components#Table",
+    "stockEvidence": "React Aria Table"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/recipes/book-table-hierarchy/implementation/Component.jsx#InventoryHierarchy",
+    "report": "reports/component-interactions/index.html#rule-156",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

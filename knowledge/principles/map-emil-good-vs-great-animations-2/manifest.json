@@ -1,0 +1,156 @@
+{
+  "id": "principle/map-emil-good-vs-great-animations-2",
+  "name": "浮层从真实触发位置生长",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "popover"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/good-vs-great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+      "author": "Emil Kowalski",
+      "section": "Origin-aware animations",
+      "sectionId": "origin-aware-animations",
+      "locator": "https://emilkowal.ski/ui/good-vs-great-animations#origin-aware-animations",
+      "verification": "article",
+      "sectionHash": "64c941c01ecd42e100277e5480ba87e95fde29c208038b98ef7b672156fb4775",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-good-vs-great-animations-2/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-good-vs-great-animations-2/rule.md",
+  "summary": "作者以菜单与触发按钮的关系说明缩放锚点应指向来源，并指出中间起始点会削弱联系。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-good-vs-great-animations-2/implementation/Component.jsx",
+    "knowledge/principles/map-emil-good-vs-great-animations-2/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-emil-good-vs-great-animations-2/implementation/styles.css",
+    "knowledge/principles/map-emil-good-vs-great-animations-2/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "从左右两个批注入口悬停打开卡片，比较展开原点。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-2/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-2/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-2/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-2/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-2/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-2/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-2/recommended",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-2",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/recommended/Demo.jsx",
+      "description": "从左右两个批注入口悬停打开卡片，比较展开原点。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-2/avoid",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-2",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/avoid/Demo.jsx",
+      "description": "两个触发器都使用远离触点的底部原点。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-2/comparison",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-2",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/comparison/Demo.jsx",
+      "description": "从左右两个批注入口悬停打开卡片，比较展开原点。 对照观察：两个触发器都使用远离触点的底部原点。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "触点生长批注卡",
+    "operation": "从左右两个批注入口悬停打开卡片，比较展开原点。",
+    "avoid": "两个触发器都使用远离触点的底部原点。",
+    "libraryBindings": [
+      "@mantine/core#HoverCard",
+      "@mantine/core#HoverCard.Dropdown",
+      "@mantine/core#HoverCard.Target",
+      "@mantine/core#MantineProvider"
+    ],
+    "stock": "@mantine/core#HoverCard",
+    "stockEvidence": "Mantine HoverCard 负责锚点、箭头、开关、延迟及内置 pop 转场。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-emil-good-vs-great-animations-2/implementation/Component.jsx#EdgeProvenance",
+    "report": "reports/component-interactions/index.html#rule-61",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

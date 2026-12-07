@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>接入本地网页 · UI Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <a href="/workbench/studio/">← 抽卡工作台</a>
+      <h1>接入本地网页</h1>
+      <p>
+        选择源码所在的目录，再打开你平时使用的网页。接入后可以在原页上抽卡、比较和留批注。
+      </p>
+      <form>
+        <fieldset>
+          <legend>项目目录</legend>
+          <label for="directory">工作区内的路径</label>
+          <div class="row">
+            <input
+              id="directory"
+              required
+              value="."
+              autocomplete="off"
+            /><button type="button" id="browse">浏览目录</button>
+          </div>
+          <div id="picker" hidden>
+            <p id="crumb"></p>
+            <div id="folders"></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>宿主网页</legend>
+          <label for="address">本地预览地址</label
+          ><input
+            id="address"
+            required
+            placeholder="/项目目录/index.html"
+          /><small>支持当前工作台服务中的 HTML、查询参数和页面锚点。</small
+          ><label for="name">项目名称（可选）</label
+          ><input id="name" maxlength="90" placeholder="默认使用网页标题" />
+        </fieldset>
+        <p class="hint">
+          接入会在该网页旁创建独立的主题 CSS，并由本地 Vite 服务加载走查工具。
+        </p>
+        <button class="primary" type="submit">接入并打开工作台</button>
+        <p role="status" id="notice"></p>
+      </form>
+    </main>
+    <script type="module" src="./connect.js"></script>
+  </body>
+</html>

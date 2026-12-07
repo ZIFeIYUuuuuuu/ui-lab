@@ -1,0 +1,15 @@
+.hover-fill-actions { position: relative; display: inline-flex; align-items: center; gap: 0; isolation: isolate; }
+.hover-fill-actions > :is(button,a) {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 40px; margin: 0; padding: 0 13px; white-space: nowrap;
+  border: 0; border-radius: 6px; background: transparent; color: #292929;
+  font: 550 14px/1 system-ui, sans-serif; text-decoration: none;
+}
+.hover-fill-actions a span { font-size: 13px; }
+.hover-fill-actions > :is(a,button):active { background: rgb(0 0 0 / .06); }
+.hover-fill-surface { position: absolute; left: 0; top: 0; bottom: 0; z-index: -1; pointer-events: none; border-radius: 6px; background: rgb(0 0 0 / .085); opacity: 0; transition: transform 180ms cubic-bezier(.22,.8,.2,1), width 180ms cubic-bezier(.22,.8,.2,1), opacity 110ms linear; }
+.hover-fill-surface.visible { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hover-fill-surface { transition: none; }
+}

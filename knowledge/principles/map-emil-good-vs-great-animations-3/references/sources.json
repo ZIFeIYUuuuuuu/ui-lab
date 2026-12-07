@@ -1,0 +1,70 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-good-vs-great-animations-3",
+    "name": "曲线要匹配进入和在场移动",
+    "componentTypes": [
+      "button"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "需要为元素进入、退出和屏内位移定义不同曲线",
+      "implementation": "对比同距离与时长下的起步时间和落点感，减少动态偏好下移除位移。",
+      "tradeOff": "强曲线会让长距离对象速度突变；具体形状还需可视验证。",
+      "counterexample": "在用户点击后用迟缓起步曲线让短菜单感觉没有响应。"
+    },
+    "kind": "principle",
+    "description": "作者用已在画面的对象解释加速然后减速，常见的进入场景则优先考虑快速响应。",
+    "rationale": "对比同距离与时长下的起步时间和落点感，减少动态偏好下移除位移。",
+    "applicableScenarios": [
+      "需要为元素进入、退出和屏内位移定义不同曲线"
+    ],
+    "unsuitableScenarios": [
+      "在用户点击后用迟缓起步曲线让短菜单感觉没有响应。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/good-vs-great-animations",
+        "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+        "author": "Emil Kowalski",
+        "section": "Use the right easing",
+        "sectionId": "use-the-right-easing",
+        "locator": "https://emilkowal.ski/ui/good-vs-great-animations#use-the-right-easing",
+        "verification": "article",
+        "sectionHash": "40fee6ad537924eaed041bb6f2afe039817b857d954c2b8802b963bae74598c7",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "c6f7430009ca1c5a2b4156db8f4241cf6a7b29f6b7b5fd79cbdbac9632542387",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/good-vs-great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+      "author": "Emil Kowalski",
+      "section": "Use the right easing",
+      "sectionId": "use-the-right-easing",
+      "locator": "https://emilkowal.ski/ui/good-vs-great-animations#use-the-right-easing",
+      "verification": "article",
+      "sectionHash": "40fee6ad537924eaed041bb6f2afe039817b857d954c2b8802b963bae74598c7",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

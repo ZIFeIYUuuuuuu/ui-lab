@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-deng-4",
+    "name": "用真实产出判断界面工作匹配",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "团队分配需要长期打磨的界面任务时",
+      "implementation": "用包含边界状态、复验和反馈迭代的小项目观察真实协作。",
+      "tradeOff": "判断依赖实际任务和环境，单个练习能提供的证据有限。",
+      "counterexample": "把某次框架知识问答成绩当作动效和视觉设计能力的替代。"
+    },
+    "kind": "principle",
+    "description": "作者以团队经验说明，通用能力和适合细做 UI 的工作方式是不同判断。",
+    "rationale": "用包含边界状态、复验和反馈迭代的小项目观察真实协作。",
+    "applicableScenarios": [
+      "团队分配需要长期打磨的界面任务时"
+    ],
+    "unsuitableScenarios": [
+      "把某次框架知识问答成绩当作动效和视觉设计能力的替代。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/deng",
+        "articleUrl": "https://wxad.design/abc/deng",
+        "author": "Aragakey.",
+        "section": "适合很难，适合足矣",
+        "sectionId": "适合很难，适合足矣",
+        "locator": "https://wxad.design/abc/deng#%E9%80%82%E5%90%88%E5%BE%88%E9%9A%BE%EF%BC%8C%E9%80%82%E5%90%88%E8%B6%B3%E7%9F%A3",
+        "verification": "article",
+        "sectionHash": "7e9219276e61981ada64d8d614d5f9dd830e436e6f6a868ee523007f5dd315f8",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "03775d05064955e2f2f9eb793058a631c85b7853de0b4558e32b826dd0426993",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/deng",
+      "articleUrl": "https://wxad.design/abc/deng",
+      "author": "Aragakey.",
+      "section": "适合很难，适合足矣",
+      "sectionId": "适合很难，适合足矣",
+      "locator": "https://wxad.design/abc/deng#%E9%80%82%E5%90%88%E5%BE%88%E9%9A%BE%EF%BC%8C%E9%80%82%E5%90%88%E8%B6%B3%E7%9F%A3",
+      "verification": "article",
+      "sectionHash": "7e9219276e61981ada64d8d614d5f9dd830e436e6f6a868ee523007f5dd315f8",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

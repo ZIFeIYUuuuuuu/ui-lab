@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="../mark.png" />
+    <title>项目库 · UI Lab</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/workbench/"
+        ><img src="../mark.png" width="28" height="28" alt="" />UI Lab</a
+      >
+      <nav>
+        <a href="/workbench/terms/">知识库 ↗</a
+        ><span aria-current="page">项目库</span>
+      </nav>
+    </header>
+    <main>
+      <div class="lead">
+        <h1>项目库</h1>
+        <div class="connection">
+          <span id="signal"></span
+          ><span id="status" role="status">读取连接状态…</span
+          ><button id="toggle" disabled>连接 Codex</button>
+        </div>
+      </div>
+      <p id="error" role="alert" hidden></p>
+      <section>
+        <h2>最近打开</h2>
+        <div class="recent" id="history"></div>
+      </section>
+      <section id="existing-panel" hidden>
+        <h2>已有设计记录</h2>
+        <div class="recent" id="existing"></div>
+      </section>
+      <section>
+        <div class="heading">
+          <h2>从 Codex 导入</h2>
+          <button id="refresh" hidden>刷新列表</button>
+        </div>
+        <div id="projects" class="list"></div>
+        <p id="local-link">
+          <a href="/workbench/connect/">从本地目录接入网页 →</a>
+        </p>
+      </section>
+    </main>
+    <dialog id="import">
+      <form>
+        <div class="heading">
+          <h2>打开项目</h2>
+          <button id="close" aria-label="关闭对话框" type="button">×</button>
+        </div>
+        <h3 id="project-name"></h3>
+        <label for="root">Codex 根目录</label
+        ><select id="root"></select>
+        <p id="scope"></p>
+        <div id="access-mode" hidden>
+          <label for="permission">本次访问</label
+          ><select id="permission">
+            <option value="read">只读打开</option>
+            <option value="write">连接已授权写入的网页</option>
+          </select>
+        </div>
+        <div id="fields">
+          <label for="page">宿主网页</label
+          ><select id="page"></select>
+          <div id="manual">
+            <label for="address">网页的本地预览地址</label
+            ><input id="address" placeholder="/archive/index.html" />
+          </div>
+          <div id="native" hidden>
+            <label for="native-entry">HTML 源码相对路径</label
+            ><input id="native-entry" placeholder="例如 index.html" /><label
+              ><input type="checkbox" style="width: auto" id="grant" /> 授权在此
+              HTML 接入 SDK，并在相邻目录保存主题和接入文件</label
+            >
+          </div>
+          <p id="preview"></p>
+        </div>
+        <p id="problem" role="alert" hidden></p>
+        <section id="readonly" hidden>
+          <details id="grant-help">
+            <summary>如何授权此项目进行设计写入？</summary>
+            <p>
+              若拥有此项目的写入权限，在 UI Lab
+              目录按以下命令重新启动工作台。返回后仍可选择只读打开。
+            </p>
+            <code id="grant-command"></code>
+          </details>
+          <button type="button" id="allow-read">选择只读网页</button>
+          <div id="read-fields" hidden>
+            <label for="read-kind">预览方式</label
+            ><select id="read-kind">
+              <option value="static">从 HTML 启动只读预览</option>
+              <option value="running">打开项目已运行的本地服务</option>
+            </select>
+            <label for="read-entry" id="read-label"
+              >相对于所选根目录的 HTML 路径</label
+            ><input
+              id="read-entry"
+              list="read-pages"
+              placeholder="例如 index.html"
+            /><datalist id="read-pages"></datalist>
+            <p>
+              只读打开会保留外部项目的全部源码与配置。该项目使用自己的页面与端口，设计写入工具将保持关闭。
+            </p>
+          </div>
+        </section>
+        <div class="actions">
+          <button type="button" id="copy">复制根目录</button
+          ><button type="submit" class="primary" id="open">导入并打开</button>
+        </div>
+      </form>
+    </dialog>
+    <script type="module" src="./projects.js"></script>
+  </body>
+</html>

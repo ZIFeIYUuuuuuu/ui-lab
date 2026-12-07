@@ -1,0 +1,242 @@
+{
+  "id": "quality-rule/book-media-crop",
+  "name": "图片比例与最差局部对比",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "image-card",
+    "hero",
+    "product-card",
+    "avatar"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-image-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 176,
+      "pdfPage": 191,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=191",
+      "evidenceReference": "image-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 177,
+      "pdfPage": 193,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=193",
+      "evidenceReference": "visual/image-overlay",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 179,
+      "pdfPage": 195,
+      "sectionTitle": "文字需要一致的对比度",
+      "locator": "local-book:refactoring-ui-book#page=195",
+      "evidenceReference": "visual/image-tint",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 187,
+      "pdfPage": 203,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=203",
+      "evidenceReference": "user-media",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 188,
+      "pdfPage": 204,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=204",
+      "evidenceReference": "visual/media-cover",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 189,
+      "pdfPage": 205,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=205",
+      "evidenceReference": "visual/avatar-edge",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-media-crop/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-media-crop/rule.md",
+  "summary": "试横图、竖图及高反差图；核对裁切、焦点主体和文字最不利区域。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-media-crop/implementation/Component.jsx",
+    "knowledge/quality-rules/book-media-crop/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-media-crop/implementation/styles.css",
+    "knowledge/quality-rules/book-media-crop/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/Media.jsx",
+    "knowledge/shared/quality-book/media.css"
+  ],
+  "libraries": [
+    {
+      "name": "recharts",
+      "version": "3.11.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动采样带改变焦点，切换裁切比例并读取真实图像的最差对比。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-media-crop/recommended",
+      "knowledgeId": "quality-rule/book-media-crop",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-media-crop/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-media-crop/examples/recommended/Demo.jsx",
+      "description": "拖动采样带改变焦点，切换裁切比例并读取真实图像的最差对比。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-media-crop/avoid",
+      "knowledgeId": "quality-rule/book-media-crop",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-media-crop/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-media-crop/examples/avoid/Demo.jsx",
+      "description": "文字底衬过薄，最亮局部的对比不足。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-media-crop/comparison",
+      "knowledgeId": "quality-rule/book-media-crop",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-media-crop/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-media-crop/examples/comparison/Demo.jsx",
+      "description": "拖动采样带改变焦点，切换裁切比例并读取真实图像的最差对比。 对照观察：文字底衬过薄，最亮局部的对比不足。"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "recharts": "3.11.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-media-crop/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-media-crop/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-media-crop/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-media-crop/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-media-crop/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-media-crop/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "裁切焦点与底纹采样带",
+    "operation": "拖动采样带改变焦点，切换裁切比例并读取真实图像的最差对比。",
+    "avoid": "文字底衬过薄，最亮局部的对比不足。",
+    "libraryBindings": [
+      "recharts#Brush",
+      "recharts#Line",
+      "recharts#LineChart"
+    ],
+    "stock": "recharts#Brush",
+    "stockEvidence": "Brush 成品处理采样轴上游标的拖移与位置，项目读取对应图像像素。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/Media.jsx#MediaCropInspection",
+    "report": "reports/component-interactions/index.html#rule-141",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

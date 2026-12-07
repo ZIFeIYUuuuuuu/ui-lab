@@ -1,0 +1,176 @@
+{
+  "id": "principle/book-link-emphasis",
+  "name": "按语境决定链接强调程度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "navigation",
+    "typography"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "link-emphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "visual/link-context",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-link-emphasis/manifest.json",
+  "rulePath": "knowledge/principles/book-link-emphasis/rule.md",
+  "summary": "正文里的链接明确可辨，链接密集 UI 可以用字重、较深前景或定位线索来控制重量。",
+  "implementationFiles": [
+    "knowledge/principles/book-link-emphasis/implementation/Component.jsx",
+    "knowledge/principles/book-link-emphasis/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-link-emphasis/implementation/styles.css",
+    "knowledge/principles/book-link-emphasis/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在目录打开校样注记，再回到引用段落，比较正文里的内文链接是否醒目。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-link-emphasis/recommended",
+      "knowledgeId": "principle/book-link-emphasis",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-link-emphasis/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-link-emphasis/examples/recommended/Demo.jsx",
+      "description": "在目录打开校样注记，再回到引用段落，比较正文里的内文链接是否醒目。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-link-emphasis/avoid",
+      "knowledgeId": "principle/book-link-emphasis",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-link-emphasis/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-link-emphasis/examples/avoid/Demo.jsx",
+      "description": "正文链接继承普通文字颜色并移除下划线。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-link-emphasis/comparison",
+      "knowledgeId": "principle/book-link-emphasis",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-link-emphasis/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-link-emphasis/examples/comparison/Demo.jsx",
+      "description": "在目录打开校样注记，再回到引用段落，比较正文里的内文链接是否醒目。 对照观察：正文链接继承普通文字颜色并移除下划线。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-link-emphasis/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-link-emphasis/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-link-emphasis/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-link-emphasis/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-link-emphasis/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-link-emphasis/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "版面目录与页内校样注记",
+    "operation": "在目录打开校样注记，再回到引用段落，比较正文里的内文链接是否醒目。",
+    "avoid": "正文链接继承普通文字颜色并移除下划线。",
+    "libraryBindings": [
+      "antd#Anchor",
+      "antd#Typography",
+      "antd#Typography.Link"
+    ],
+    "stock": "antd#Anchor",
+    "stockEvidence": "Anchor 提供目录选中、滚动容器跟踪和锚点定位，项目提供段落与业务引用。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-link-emphasis/implementation/Component.jsx#ProofFootnotes",
+    "report": "reports/component-interactions/index.html#rule-95",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

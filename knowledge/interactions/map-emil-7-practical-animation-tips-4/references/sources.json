@@ -1,0 +1,67 @@
+{
+  "originalRecord": {
+    "id": "interaction/map-emil-7-practical-animation-tips-4",
+    "name": "相邻工具提示首次延迟、后续立即",
+    "componentTypes": [
+      "tooltip"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "micro-interactions",
+      "applicability": "密集工具栏的连续浏览",
+      "implementation": "为组保留状态和短宽限，键盘焦点能触发提示并用 Escape 关闭。",
+      "tradeOff": "把宽限跨组共用会出现不相关内容；触屏不能只靠悬停。",
+      "counterexample": "每个提示都重复完整入场，用户连续横扫看不到任何描述。"
+    },
+    "kind": "interaction",
+    "trigger": "密集工具栏的连续浏览",
+    "behavior": "作者建议首个 tooltip 延迟防误触，之后在已经开启的组内即时显示。",
+    "animation": null,
+    "timing": null,
+    "easing": null,
+    "implementationTechniques": [],
+    "accessibility": [],
+    "performanceConstraints": [],
+    "fieldEvidenceLevels": {
+      "trigger": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/7-practical-animation-tips",
+        "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+        "author": "Emil Kowalski",
+        "section": "3. Don’t delay subsequent tooltips",
+        "sectionId": "3.-don’t-delay-subsequent-tooltips",
+        "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#3.-don%E2%80%99t-delay-subsequent-tooltips",
+        "verification": "article",
+        "sectionHash": "875aa2c16190d1188a709ecf82aff5fca24cd130a5e4f60e7a57f0d655816b4a",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "31046cc9d40649a6910e977434f6e206264cd121253caff137486ea01859e3cc",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/7-practical-animation-tips",
+      "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+      "author": "Emil Kowalski",
+      "section": "3. Don’t delay subsequent tooltips",
+      "sectionId": "3.-don’t-delay-subsequent-tooltips",
+      "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#3.-don%E2%80%99t-delay-subsequent-tooltips",
+      "verification": "article",
+      "sectionHash": "875aa2c16190d1188a709ecf82aff5fca24cd130a5e4f60e7a57f0d655816b4a",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

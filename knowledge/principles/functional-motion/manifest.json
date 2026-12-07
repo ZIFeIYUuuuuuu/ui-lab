@@ -1,0 +1,158 @@
+{
+  "id": "principle/functional-motion",
+  "name": "动效服务任务",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "dialog",
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/filter-drawer",
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "价值一：服务功能",
+      "sectionId": "价值一：服务功能",
+      "locator": "https://wxad.design/abc/functional-motion#%E4%BB%B7%E5%80%BC%E4%B8%80%EF%BC%9A%E6%9C%8D%E5%8A%A1%E5%8A%9F%E8%83%BD",
+      "verification": "article",
+      "sectionHash": "cbdb37eccf53d5232547dd0a5a2d855bdeeb727373b4c0e529ff0fbcf68264a9",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/functional-motion/manifest.json",
+  "rulePath": "knowledge/principles/functional-motion/rule.md",
+  "summary": "用过渡表达任务中状态和步骤之间的联系。",
+  "recommendedExamples": [
+    {
+      "id": "principle/functional-motion/recommended",
+      "knowledgeId": "principle/functional-motion",
+      "variant": "recommended",
+      "path": "knowledge/principles/functional-motion/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/functional-motion/examples/recommended/Demo.jsx",
+      "description": "编辑标题、推进到预览并签发，观察步骤内容随任务阶段的展开。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/functional-motion/avoid",
+      "knowledgeId": "principle/functional-motion",
+      "variant": "avoid",
+      "path": "knowledge/principles/functional-motion/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/functional-motion/examples/avoid/Demo.jsx",
+      "description": "将同一步骤过渡延长，使频繁推进被拖慢。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/functional-motion/comparison",
+      "knowledgeId": "principle/functional-motion",
+      "variant": "comparison",
+      "path": "knowledge/principles/functional-motion/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/functional-motion/examples/comparison/Demo.jsx",
+      "description": "编辑标题、推进到预览并签发，观察步骤内容随任务阶段的展开。 对照观察：将同一步骤过渡延长，使频繁推进被拖慢。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/principles/functional-motion/implementation/Component.jsx",
+    "knowledge/principles/functional-motion/examples/recommended/Demo.jsx",
+    "knowledge/principles/functional-motion/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/principle--functional-motion/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/evidence/principle--functional-motion/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/evidence/principle--functional-motion/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/evidence/principle--functional-motion/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/evidence/principle--functional-motion/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "operation": "编辑标题、推进到预览并签发，观察步骤内容随任务阶段的展开。",
+    "duration": {
+      "default": 220,
+      "unit": "ms",
+      "scope": "本地示例参数；仅动效/Toast组件使用"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "文稿签发步骤轨",
+    "operation": "编辑标题、推进到预览并签发，观察步骤内容随任务阶段的展开。",
+    "avoid": "将同一步骤过渡延长，使频繁推进被拖慢。",
+    "libraryBindings": [
+      "@mui/material/Step#Step",
+      "@mui/material/StepContent#StepContent",
+      "@mui/material/StepLabel#StepLabel",
+      "@mui/material/Stepper#Stepper"
+    ],
+    "stock": "@mui/material/StepContent#StepContent",
+    "stockEvidence": "MUI Stepper 和 StepContent 原生管理当前步骤及内容 Collapse 动画，项目接入标题与阶段。"
+  },
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/functional-motion/implementation/Component.jsx#IssueSteps",
+    "report": "reports/component-interactions/index.html#rule-2",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

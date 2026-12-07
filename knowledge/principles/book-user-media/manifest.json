@@ -1,0 +1,195 @@
+{
+  "id": "principle/book-user-media",
+  "name": "用固定比例和裁切管理不确定图片",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "avatar",
+    "product-card",
+    "gallery"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-image-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 187,
+      "pdfPage": 203,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=203",
+      "evidenceReference": "user-media",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 188,
+      "pdfPage": 204,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=204",
+      "evidenceReference": "visual/media-cover",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 189,
+      "pdfPage": 205,
+      "sectionTitle": "小心用户上传的内容",
+      "locator": "local-book:refactoring-ui-book#page=205",
+      "evidenceReference": "visual/avatar-edge",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-user-media/manifest.json",
+  "rulePath": "knowledge/principles/book-user-media/rule.md",
+  "summary": "以稳定的媒体框容纳上传图，按比例裁切。与背景相融时可考虑细弱 inset 或半透明边界。",
+  "implementationFiles": [
+    "knowledge/principles/book-user-media/implementation/Component.jsx",
+    "knowledge/principles/book-user-media/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-user-media/implementation/styles.css",
+    "knowledge/principles/book-user-media/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-easy-crop",
+      "version": "6.2.5",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "上传横图或竖图，在裁切器中平移、缩放并切换比例。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-user-media/recommended",
+      "knowledgeId": "principle/book-user-media",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-user-media/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-user-media/examples/recommended/Demo.jsx",
+      "description": "上传横图或竖图，在裁切器中平移、缩放并切换比例。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-user-media/avoid",
+      "knowledgeId": "principle/book-user-media",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-user-media/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-user-media/examples/avoid/Demo.jsx",
+      "description": "选择不同画幅仍强制使用单一比例。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-user-media/comparison",
+      "knowledgeId": "principle/book-user-media",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-user-media/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-user-media/examples/comparison/Demo.jsx",
+      "description": "上传横图或竖图，在裁切器中平移、缩放并切换比例。 对照观察：选择不同画幅仍强制使用单一比例。"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "react-easy-crop": "6.2.5",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-user-media/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-user-media/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-user-media/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-user-media/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-user-media/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-user-media/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "用户照片焦点裁切器",
+    "operation": "上传横图或竖图，在裁切器中平移、缩放并切换比例。",
+    "avoid": "选择不同画幅仍强制使用单一比例。",
+    "libraryBindings": [
+      "react-easy-crop#Cropper"
+    ],
+    "stock": "react-easy-crop#Cropper",
+    "stockEvidence": "react-easy-crop Cropper"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-user-media/implementation/Component.jsx#FocalCropper",
+    "report": "reports/component-interactions/index.html#rule-113",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

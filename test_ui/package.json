@@ -1,0 +1,17 @@
+{
+  "name": "den-of-wolves-recreation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/run.mjs",
+    "build": "node scripts/run.mjs build",
+    "preview": "node scripts/run.mjs preview"
+  },
+  "dependencies": {
+    "three": "0.181.2"
+  },
+  "devDependencies": {
+    "vite": "7.2.4"
+  }
+}

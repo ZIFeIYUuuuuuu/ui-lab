@@ -1,0 +1,151 @@
+{
+  "id": "technique/map-wxad-svg-liquid-glass-5",
+  "name": "在采用复杂滤镜前评估回退",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/svg-liquid-glass",
+      "articleUrl": "https://wxad.design/abc/svg-liquid-glass",
+      "author": "Aragakey.",
+      "section": "相关问题",
+      "sectionId": "相关问题",
+      "locator": "https://wxad.design/abc/svg-liquid-glass#%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98",
+      "verification": "article",
+      "sectionHash": "4511f9abce6dff61beb031ea139d1080be0bb5f46b866a5f1892be88fbe3eae2",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/manifest.json",
+  "rulePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/rule.md",
+  "summary": "作者记录 SVG 折射模拟的兼容、像素锯齿和尺寸变化计算成本。",
+  "implementationFiles": [
+    "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/Component.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/recommended/Demo.jsx",
+    "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/styles.css",
+    "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "liquid-glass-react",
+      "version": "1.1.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "移动指针观察玻璃折射，关闭滤镜后检查同一条签收状态。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-wxad-svg-liquid-glass-5/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-wxad-svg-liquid-glass-5/recommended",
+      "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/recommended/Demo.jsx",
+      "description": "移动指针观察玻璃折射，关闭滤镜后检查同一条签收状态。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-wxad-svg-liquid-glass-5/avoid",
+      "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/avoid/Demo.jsx",
+      "description": "静态回退缺少承托面，文案与背景接近。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-wxad-svg-liquid-glass-5/comparison",
+      "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/comparison/Demo.jsx",
+      "description": "移动指针观察玻璃折射，关闭滤镜后检查同一条签收状态。 对照观察：静态回退缺少承托面，文案与背景接近。"
+    }
+  ],
+  "runtimeVersions": {
+    "liquid-glass-react": "1.1.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "玻璃表面回退校样",
+    "operation": "移动指针观察玻璃折射，关闭滤镜后检查同一条签收状态。",
+    "avoid": "静态回退缺少承托面，文案与背景接近。",
+    "libraryBindings": [
+      "liquid-glass-react#LiquidGlass"
+    ],
+    "stock": "liquid-glass-react#LiquidGlass",
+    "stockEvidence": "LiquidGlass 提供折射滤镜、鼠标跟踪及玻璃材质。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/map-wxad-svg-liquid-glass-5/implementation/Component.jsx#GlassInspection",
+    "report": "reports/component-interactions/index.html#rule-46",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

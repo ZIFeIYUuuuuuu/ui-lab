@@ -1,0 +1,20 @@
+{
+  "id": "U",
+  "label": "U",
+  "css": "/* 工作台将选中的规则应用到这里。 */\n\n.portrait-card { gap: 16px !important; }\n.portrait-caption { padding: 18px !important; }\n.portrait-caption { font-weight: 650 !important; }\n.portrait-caption { color: #303c72 !important; }\n.portrait-card { border-radius: 16px !important; }\n\n[data-studio-id=portrait-caption-motion] { font-size: 22px !important; }\n",
+  "locks": [
+    "crop"
+  ],
+  "source": "tune",
+  "changes": [
+    "[data-studio-id=portrait-caption-motion] { font-size: 22px !important; }"
+  ],
+  "baseline": "001acb061c5f4888c475d70acca19972dbfeff9297b3ddb2b21a6fe95a67606a",
+  "parent": "B",
+  "favorite": false,
+  "created": "2026-12-02T15:57:13.842Z",
+  "amount": 42,
+  "scope": "[data-studio-id=portrait-caption-motion]",
+  "intent": "保留照片裁切，图注周围留一点空间",
+  "sourceHash": "9d0fafee35c4bc9a92ec6baa64cf1d0b0b4cbbcaa1c163515ff105f22e14f150"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "principle/book-fit-content",
+  "name": "按内容限制有效宽度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "form",
+    "card",
+    "dashboard"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 65,
+      "pdfPage": 72,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=72",
+      "evidenceReference": "fit-content",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 70,
+      "pdfPage": 77,
+      "sectionTitle": "不必填满整个屏幕",
+      "locator": "local-book:refactoring-ui-book#page=77",
+      "evidenceReference": "visual/form-column",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-fit-content/manifest.json",
+  "rulePath": "knowledge/principles/book-fit-content/rule.md",
+  "summary": "内容可以独立限宽；宽屏可把说明拆到旁栏，而保持表单宽度。",
+  "implementationFiles": [
+    "knowledge/principles/book-fit-content/implementation/Component.jsx",
+    "knowledge/principles/book-fit-content/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-fit-content/implementation/styles.css",
+    "knowledge/principles/book-fit-content/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖宽阅读舱，核对实际正文宽度何时停止增长，再按编号查询。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-fit-content/recommended",
+      "knowledgeId": "principle/book-fit-content",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-fit-content/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-fit-content/examples/recommended/Demo.jsx",
+      "description": "拖宽阅读舱，核对实际正文宽度何时停止增长，再按编号查询。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-fit-content/avoid",
+      "knowledgeId": "principle/book-fit-content",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-fit-content/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-fit-content/examples/avoid/Demo.jsx",
+      "description": "字段与容器一起无限拉宽。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-fit-content/comparison",
+      "knowledgeId": "principle/book-fit-content",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-fit-content/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-fit-content/examples/comparison/Demo.jsx",
+      "description": "拖宽阅读舱，核对实际正文宽度何时停止增长，再按编号查询。 对照观察：字段与容器一起无限拉宽。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-fit-content/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-fit-content/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-fit-content/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-fit-content/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-fit-content/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-fit-content/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "限宽校样分栏舱",
+    "operation": "拖宽阅读舱，核对实际正文宽度何时停止增长，再按编号查询。",
+    "avoid": "字段与容器一起无限拉宽。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/core#Splitter",
+      "@mantine/core#Splitter.Pane",
+      "@mantine/core#TextInput"
+    ],
+    "stock": "@mantine/core#Splitter",
+    "stockEvidence": "Mantine Splitter"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-fit-content/implementation/Component.jsx#BoundedReadingPane",
+    "report": "reports/component-interactions/index.html#rule-86",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

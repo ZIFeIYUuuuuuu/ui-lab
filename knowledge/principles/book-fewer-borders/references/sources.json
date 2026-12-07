@@ -1,0 +1,99 @@
+{
+  "originalRecord": {
+    "id": "principle/book-fewer-borders",
+    "name": "先试间距、背景差和阴影做分隔",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "card",
+      "table",
+      "dialog"
+    ],
+    "sourceComponentTypes": [],
+    "description": "共同的表面差异和适当间距可代替重复边线；边界仍不清晰时保留必要线条。",
+    "rationale": "边框过多会把所有区域赋予相近的视觉重量。",
+    "applicableScenarios": [
+      "列表、卡片和已有背景分区"
+    ],
+    "unsuitableScenarios": [
+      "输入边界、复杂表格可仍需明确线索"
+    ],
+    "relatedComponents": [
+      "card",
+      "table",
+      "dialog"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 206,
+        "pdfPage": 222,
+        "sectionTitle": "减少边框",
+        "locator": "local-book:refactoring-ui-book#page=222",
+        "evidenceReference": "fewer-borders",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch8",
+        "printedPage": 209,
+        "pdfPage": 225,
+        "sectionTitle": "减少边框",
+        "locator": "local-book:refactoring-ui-book#page=225",
+        "evidenceReference": "visual/border-alternatives",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "10f1b13545717dc26272cae0eb6d933b9a023f2f8c03a7e0bacad7d09e5c9bb2",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 206,
+      "pdfPage": 222,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=222",
+      "evidenceReference": "fewer-borders",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 209,
+      "pdfPage": 225,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=225",
+      "evidenceReference": "visual/border-alternatives",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

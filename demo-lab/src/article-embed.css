@@ -1,0 +1,116 @@
+/* Only the article owns the surrounding title, instructions and version switch. */
+html.article-sample,
+.article-sample body {
+  background: transparent;
+}
+.article-sample .standalone {
+  max-width: none;
+  padding: 0;
+}
+.article-sample .example-stage {
+  margin: 0;
+  background: #f2f3ee;
+  border: 0;
+  border-radius: 0;
+}
+.article-sample .stage-content {
+  padding: clamp(12px, 2.5vw, 20px);
+}
+.article-sample .comparison-grid {
+  gap: 14px;
+}
+.article-sample .comparison-grid > section > h2 {
+  font-size: 13px;
+  margin: 0 0 10px;
+  padding: 0 0 6px;
+}
+@media (min-width: 600px) {
+  .article-sample .comparison-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.article-sample body:has([role="dialog"]) #root {
+  min-height: 320px;
+}
+
+/* The drawer is demonstrated on the dossier's own project row. The original
+   Drawer still controls the offset, radius, overlay, focus and form state. */
+.article-sample [data-unit="pattern/floating-drawer"] .example-stage {
+  background: #211f26;
+  color: #e9e6ec;
+}
+.article-sample [data-unit="pattern/floating-drawer"] .stage-content {
+  padding: 0;
+}
+.article-sample [data-unit="pattern/floating-drawer"] .drawer-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 26px 19px;
+  min-height: 98px;
+  background: #211f26;
+  border: 0;
+}
+.article-sample .drawer-context h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.article-sample [data-unit="pattern/floating-drawer"] .mantine-Button-root {
+  background: #203331;
+  border: 1px solid #6cb5ad;
+  color: #a4f2e9;
+  border-radius: 2px;
+}
+.article-sample
+  [data-unit="pattern/floating-drawer"]
+  :is(.mantine-Drawer-content, .mantine-Drawer-header) {
+  background: #29272e;
+  color: #eae5ef;
+}
+.article-sample
+  [data-unit="pattern/floating-drawer"]
+  :is(.mantine-Drawer-close, .mantine-InputWrapper-label) {
+  color: #eeeaf1;
+}
+.article-sample [data-unit="pattern/floating-drawer"] .mantine-Input-input {
+  background: #18171d;
+  color: #f3eef4;
+  border-color: #6d6570;
+}
+.article-sample [data-unit="pattern/floating-drawer"] .comparison-grid {
+  padding: 12px;
+}
+.article-sample
+  [data-unit="pattern/floating-drawer"]
+  .comparison-grid
+  > section
+  > h2 {
+  color: #9ce5d8;
+}
+.article-sample
+  [data-unit="pattern/floating-drawer"]
+  .comparison-grid
+  > section
+  + section
+  > h2 {
+  color: #ddb7ce;
+}
+
+/* The glossary supplies its own title and replay control. */
+html.terms-sample {
+  color: #242424;
+  background: #fafafa;
+  accent-color: #383838;
+}
+.terms-sample .standalone { max-width: none; padding: 0; }
+.terms-sample .example-stage { margin: 0; border: 0; border-radius: 0; background: transparent; }
+.terms-sample .stage-content { padding: clamp(14px, 3vw, 28px); }
+.terms-sample .stage-content p[role="status"] { color: #666; }
+.terms-sample .duration-label { color: #555; background: #f5f5f5; border-color: #ddd; }
+.terms-sample .duration-label input[type="range"] { accent-color: #383838; }
+.terms-sample button { color: #292929; border-color: #ccc; }
+.terms-sample button:hover { border-color: #777; }
+.terms-sample button.primary { color: #fff; background: #292929; border-color: #292929; }
+.terms-sample :focus-visible { outline-color: #555; }

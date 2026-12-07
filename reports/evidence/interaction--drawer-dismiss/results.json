@@ -1,0 +1,96 @@
+{
+  "knowledgeId": "interaction/drawer-dismiss",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/interactions/drawer-dismiss/implementation/Component.jsx": "1c87ee2e5f6d8177ab891911119fca727c5cd84b11a94dfebdf0650980ade1b8",
+    "knowledge/interactions/drawer-dismiss/implementation/styles.css": "bc4e53b6f0add00ab18dd305df8460eb7c3590c32fed517aed5945cfa6c6ffb1",
+    "knowledge/interactions/drawer-dismiss/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:42.730Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/recommended.png"
+      },
+      "sourceReport": "reports/drawer-regression-results.json"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:49.483Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/avoid.png"
+      },
+      "sourceReport": "reports/drawer-regression-results.json"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:51.679Z",
+      "detail": {
+        "path": "knowledge/interactions/drawer-dismiss/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--drawer-dismiss/comparison.png"
+      },
+      "sourceReport": "reports/drawer-regression-results.json"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:15:58.169Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/drawer-regression-results.json"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "触摸真实输入、滚动、慢速复位、快速关闭与取消",
+      "status": "PASS",
+      "detail": "Chromium CDP 原生触摸输入，未使用 DOM dispatchEvent；不等同真实移动设备。",
+      "sourceReport": "reports/extended-results.json"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "向上拖动停靠与长距离慢放",
+      "status": "PASS",
+      "detail": {
+        "firstTop": 490,
+        "expandedTop": 140,
+        "afterSlowReleaseTop": 490
+      },
+      "sourceReport": "reports/final-surface-results.json"
+    },
+    {
+      "knowledgeId": "interaction/drawer-dismiss",
+      "scenario": "无停靠点时 15% 与 65% 距离阈值同距慢拖对照",
+      "status": "PASS",
+      "detail": [
+        {
+          "threshold": 0.15,
+          "dragDistance": 240,
+          "release": "slow ~1320ms",
+          "dialogRemains": false
+        },
+        {
+          "threshold": 0.65,
+          "dragDistance": 240,
+          "release": "slow ~1320ms",
+          "dialogRemains": true
+        }
+      ],
+      "sourceReport": "reports/threshold-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

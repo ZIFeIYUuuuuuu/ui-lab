@@ -1,0 +1,179 @@
+{
+  "id": "principle/book-predefine-shades",
+  "name": "用真实角色锚定色阶",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "color-system",
+    "design-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-predefine-shades/manifest.json",
+  "rulePath": "knowledge/principles/book-predefine-shades/rule.md",
+  "summary": "先定基色和两端；中性阶从深文字和浅背景出发，再补中间，最后在 UI 中校正。",
+  "implementationFiles": [
+    "knowledge/principles/book-predefine-shades/implementation/Component.jsx",
+    "knowledge/principles/book-predefine-shades/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-predefine-shades/implementation/styles.css",
+    "knowledge/principles/book-predefine-shades/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/Color.jsx",
+    "knowledge/shared/quality-book/color.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "移动参照角色、选择色相样本，核对正文、表面、边框的映射。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-predefine-shades/recommended",
+      "knowledgeId": "principle/book-predefine-shades",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-predefine-shades/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-predefine-shades/examples/recommended/Demo.jsx",
+      "description": "移动参照角色、选择色相样本，核对正文、表面、边框的映射。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-predefine-shades/avoid",
+      "knowledgeId": "principle/book-predefine-shades",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-predefine-shades/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-predefine-shades/examples/avoid/Demo.jsx",
+      "description": "整条色阶固定，不跟产品色相变化。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-predefine-shades/comparison",
+      "knowledgeId": "principle/book-predefine-shades",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-predefine-shades/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-predefine-shades/examples/comparison/Demo.jsx",
+      "description": "移动参照角色、选择色相样本，核对正文、表面、边框的映射。 对照观察：整条色阶固定，不跟产品色相变化。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-predefine-shades/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-predefine-shades/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-predefine-shades/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-predefine-shades/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-predefine-shades/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-predefine-shades/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "角色色阶锚点板",
+    "operation": "移动参照角色、选择色相样本，核对正文、表面、边框的映射。",
+    "avoid": "整条色阶固定，不跟产品色相变化。",
+    "libraryBindings": [
+      "react-aria-components#ColorSwatch",
+      "react-aria-components#ColorSwatchPicker",
+      "react-aria-components#ColorSwatchPickerItem",
+      "react-aria-components#parseColor"
+    ],
+    "stock": "react-aria-components#ColorSwatchPicker",
+    "stockEvidence": "React Aria ColorSwatchPicker"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/Color.jsx#RoleAnchors",
+    "report": "reports/component-interactions/index.html#rule-100",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

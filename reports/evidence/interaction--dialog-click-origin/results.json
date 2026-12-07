@@ -1,0 +1,72 @@
+{
+  "knowledgeId": "interaction/dialog-click-origin",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/interactions/dialog-click-origin/implementation/Component.jsx": "8d88b728822418ea76ec8dc8fca53cfd94993d4f40b78e107e6427f696786251",
+    "knowledge/interactions/dialog-click-origin/implementation/styles.css": "13dd3aa6acfe26ff18c214a9571f0e8554e125719688be5f9c60e52ccbb14b88",
+    "knowledge/interactions/dialog-click-origin/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:29.912Z",
+      "detail": {
+        "path": "knowledge/interactions/dialog-click-origin/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--dialog-click-origin/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:30.847Z",
+      "detail": {
+        "path": "knowledge/interactions/dialog-click-origin/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--dialog-click-origin/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:31.717Z",
+      "detail": {
+        "path": "knowledge/interactions/dialog-click-origin/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--dialog-click-origin/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:32.667Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "reduced-motion 禁用实际 WAAPI 动画",
+      "status": "PASS",
+      "at": "2026-12-01T08:16:00.712Z",
+      "detail": null,
+      "sourceReport": "reports/drawer-regression-results.json"
+    },
+    {
+      "knowledgeId": "interaction/dialog-click-origin",
+      "scenario": "焦点陷阱、点击关闭与快速重复",
+      "status": "PASS",
+      "sourceReport": "reports/extended-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

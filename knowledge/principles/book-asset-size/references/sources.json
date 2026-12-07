@@ -1,0 +1,99 @@
+{
+  "originalRecord": {
+    "id": "principle/book-asset-size",
+    "name": "按目标展示尺寸选图标和截图",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "image-card",
+      "empty-state",
+      "gallery"
+    ],
+    "sourceComponentTypes": [],
+    "description": "大图标用专门绘制版或给小图标配容器；细小截图在窄画布重截图或局部裁切。",
+    "rationale": "放大或缩小仍会改变细节比例和辨识。",
+    "applicableScenarios": [
+      "图标、产品截图与小标志"
+    ],
+    "unsuitableScenarios": [
+      "不得用放大矢量无损来代替视觉检查"
+    ],
+    "relatedComponents": [
+      "image-card",
+      "empty-state",
+      "gallery"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 181,
+        "pdfPage": 197,
+        "sectionTitle": "万物皆有预定尺寸",
+        "locator": "local-book:refactoring-ui-book#page=197",
+        "evidenceReference": "asset-size",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 182,
+        "pdfPage": 198,
+        "sectionTitle": "万物皆有预定尺寸",
+        "locator": "local-book:refactoring-ui-book#page=198",
+        "evidenceReference": "visual/icons-at-size",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "732eee6f152638ba51456aad2a2b03f812a45d75f6e88c1c30853d9c0ebb317d",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 181,
+      "pdfPage": 197,
+      "sectionTitle": "万物皆有预定尺寸",
+      "locator": "local-book:refactoring-ui-book#page=197",
+      "evidenceReference": "asset-size",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 182,
+      "pdfPage": 198,
+      "sectionTitle": "万物皆有预定尺寸",
+      "locator": "local-book:refactoring-ui-book#page=198",
+      "evidenceReference": "visual/icons-at-size",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

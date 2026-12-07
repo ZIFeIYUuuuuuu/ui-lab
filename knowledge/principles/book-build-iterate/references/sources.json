@@ -1,0 +1,91 @@
+{
+  "originalRecord": {
+    "id": "principle/book-build-iterate",
+    "name": "用真实功能暴露边缘情况",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [],
+    "sourceComponentTypes": [],
+    "description": "做出最小可用版本，在真实输入下逐项迭代。",
+    "rationale": "日历冲突、字段尺寸等问题从实际交互中更容易识别。",
+    "applicableScenarios": [
+      "暂未掌握数据形态的新功能"
+    ],
+    "unsuitableScenarios": [
+      "有安全、数据迁移或无障碍硬约束的工作需提前验证"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 13,
+        "pdfPage": 15,
+        "sectionTitle": "不要设计太多",
+        "locator": "local-book:refactoring-ui-book#page=15",
+        "evidenceReference": "build-iterate",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch1",
+        "printedPage": 16,
+        "pdfPage": 18,
+        "sectionTitle": "不要设计太多",
+        "locator": "local-book:refactoring-ui-book#page=18",
+        "evidenceReference": "visual/working-cycle",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "51d379d63d54ddb52eb1e8ab936fc80a0c60fcfb41efbb2760d02ec39fd95f83",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 13,
+      "pdfPage": 15,
+      "sectionTitle": "不要设计太多",
+      "locator": "local-book:refactoring-ui-book#page=15",
+      "evidenceReference": "build-iterate",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch1",
+      "printedPage": 16,
+      "pdfPage": 18,
+      "sectionTitle": "不要设计太多",
+      "locator": "local-book:refactoring-ui-book#page=18",
+      "evidenceReference": "visual/working-cycle",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

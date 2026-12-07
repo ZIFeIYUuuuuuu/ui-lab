@@ -1,0 +1,232 @@
+{
+  "id": "pattern/book-palette",
+  "name": "中性与品牌色阶",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "color-system",
+    "design-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 123,
+      "pdfPage": 136,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=136",
+      "evidenceReference": "palette-families",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 124,
+      "pdfPage": 137,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=137",
+      "evidenceReference": "visual/palette-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-palette/manifest.json",
+  "rulePath": "knowledge/patterns/book-palette/rule.md",
+  "summary": "按用途选浅深端点，补必要的中间色阶并统一色温。",
+  "implementationFiles": [
+    "knowledge/patterns/book-palette/implementation/Component.jsx",
+    "knowledge/patterns/book-palette/examples/recommended/Demo.jsx",
+    "knowledge/patterns/book-palette/implementation/styles.css",
+    "knowledge/patterns/book-palette/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "编辑品牌或中性色，核对实际校样文字及行动色。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-palette/recommended",
+      "knowledgeId": "pattern/book-palette",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-palette/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-palette/examples/recommended/Demo.jsx",
+      "description": "编辑品牌或中性色，核对实际校样文字及行动色。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-palette/avoid",
+      "knowledgeId": "pattern/book-palette",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-palette/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-palette/examples/avoid/Demo.jsx",
+      "description": "文档文字也映射到品牌色。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-palette/comparison",
+      "knowledgeId": "pattern/book-palette",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-palette/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-palette/examples/comparison/Demo.jsx",
+      "description": "编辑品牌或中性色，核对实际校样文字及行动色。 对照观察：文档文字也映射到品牌色。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--book-palette/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-palette/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-palette/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--book-palette/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--book-palette/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--book-palette/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "品牌与中性主题配色器",
+    "operation": "编辑品牌或中性色，核对实际校样文字及行动色。",
+    "avoid": "文档文字也映射到品牌色。",
+    "libraryBindings": [
+      "@mantine/core#ColorInput",
+      "@mantine/core#MantineProvider"
+    ],
+    "stock": "@mantine/core#ColorInput",
+    "stockEvidence": "Mantine ColorInput"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/book-palette/implementation/Component.jsx#ThemePalette",
+    "report": "reports/component-interactions/index.html#rule-125",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

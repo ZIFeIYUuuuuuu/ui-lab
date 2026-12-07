@@ -1,0 +1,64 @@
+{
+  "originalRecord": {
+    "id": "technique/map-emil-great-animations-6",
+    "name": "用实际帧数据检查布局与绘制",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "animation-engineering",
+      "applicability": "同时发生页面加载或多个可见预览时",
+      "implementation": "先测长任务和帧间隔，再减小布局读写范围，针对硬件与浏览器验证。",
+      "tradeOff": "仅修改属性名不保证合成，复杂裁切仍可能带来绘制开销。",
+      "counterexample": "计算样式出现 transform 就把流畅度标记为通过。"
+    },
+    "kind": "technique",
+    "description": "作者讨论 transform、opacity 与掉帧案例，指出页面繁重时必须考虑主线程负载。",
+    "technology": "交互工程",
+    "codeReference": null,
+    "dependencies": null,
+    "limitations": [
+      "仅修改属性名不保证合成，复杂裁切仍可能带来绘制开销。"
+    ],
+    "fieldEvidenceLevels": {
+      "limitations": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/great-animations",
+        "articleUrl": "https://emilkowal.ski/ui/great-animations",
+        "author": "Emil Kowalski",
+        "section": "Great animations are performant",
+        "sectionId": "great-animations-are-performant",
+        "locator": "https://emilkowal.ski/ui/great-animations#great-animations-are-performant",
+        "verification": "article",
+        "sectionHash": "2a9e0f5cfac3b724780462d23ac8b2a6a79e56ee40a05102b048a4e781a7241f",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "320658af199a7720afbd9508a69e645e7d426014941508c70655ff29266e447f",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/great-animations",
+      "author": "Emil Kowalski",
+      "section": "Great animations are performant",
+      "sectionId": "great-animations-are-performant",
+      "locator": "https://emilkowal.ski/ui/great-animations#great-animations-are-performant",
+      "verification": "article",
+      "sectionHash": "2a9e0f5cfac3b724780462d23ac8b2a6a79e56ee40a05102b048a4e781a7241f",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

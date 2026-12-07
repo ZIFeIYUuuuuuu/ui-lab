@@ -1,0 +1,152 @@
+{
+  "id": "technique/map-wxad-interactive-design-in-ai-13",
+  "name": "用慢放定位状态衔接失败",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/interactive-design-in-ai",
+      "articleUrl": "https://wxad.design/abc/interactive-design-in-ai",
+      "author": "Aragakey.",
+      "section": "1. 用录屏的方式调试",
+      "sectionId": "1-用录屏的方式调试",
+      "locator": "https://wxad.design/abc/interactive-design-in-ai#1-%E7%94%A8%E5%BD%95%E5%B1%8F%E7%9A%84%E6%96%B9%E5%BC%8F%E8%B0%83%E8%AF%95",
+      "verification": "article",
+      "sectionHash": "339882e61ef9fbb77e7414021a73673aca17e63239a97aeed194a3e89ce1c557",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/manifest.json",
+  "rulePath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/rule.md",
+  "summary": "作者以录屏慢放找出跳帧、时序错位和关键帧的状态断层。",
+  "implementationFiles": [
+    "knowledge/techniques/map-wxad-interactive-design-in-ai-13/implementation/Component.jsx",
+    "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/recommended/Demo.jsx",
+    "knowledge/techniques/map-wxad-interactive-design-in-ai-13/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在检查板进出过程中迅速反向切换，并打开慢放；读取浏览器中面板移动的样本。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-wxad-interactive-design-in-ai-13/recommended",
+      "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/recommended/Demo.jsx",
+      "description": "在检查板进出过程中迅速反向切换，并打开慢放；读取浏览器中面板移动的样本。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-wxad-interactive-design-in-ai-13/avoid",
+      "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/avoid/Demo.jsx",
+      "description": "反向操作重新挂载检查板，导致未完成的行程回到起始位置。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-wxad-interactive-design-in-ai-13/comparison",
+      "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/comparison/Demo.jsx",
+      "description": "在检查板进出过程中迅速反向切换，并打开慢放；读取浏览器中面板移动的样本。 对照观察：反向操作重新挂载检查板，导致未完成的行程回到起始位置。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/technique--map-wxad-interactive-design-in-ai-13/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/technique--map-wxad-interactive-design-in-ai-13/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/technique--map-wxad-interactive-design-in-ai-13/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/technique--map-wxad-interactive-design-in-ai-13/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/technique--map-wxad-interactive-design-in-ai-13/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/technique--map-wxad-interactive-design-in-ai-13/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "慢放运动检查板",
+    "operation": "在检查板进出过程中迅速反向切换，并打开慢放；读取浏览器中面板移动的样本。",
+    "avoid": "反向操作重新挂载检查板，导致未完成的行程回到起始位置。",
+    "libraryBindings": [
+      "@mui/material/Slide#Slide"
+    ],
+    "stock": "@mui/material/Slide#Slide",
+    "stockEvidence": "MUI Slide 负责过渡、方向、开始与退出。项目按 RAF 读取几何位置来记录证据，不写入位移。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/implementation/Component.jsx#ReversalInspect",
+    "report": "reports/component-interactions/index.html#rule-34",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

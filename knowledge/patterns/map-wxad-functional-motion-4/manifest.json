@@ -1,0 +1,160 @@
+{
+  "id": "pattern/map-wxad-functional-motion-4",
+  "name": "值重叠时合并范围提示",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "tooltip",
+    "slider"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "状态合并：Slider",
+      "sectionId": "状态合并：slider",
+      "locator": "https://wxad.design/abc/functional-motion#%E7%8A%B6%E6%80%81%E5%90%88%E5%B9%B6%EF%BC%9Aslider",
+      "verification": "article",
+      "sectionHash": "ac76bf7db71c0a737a7c74b88989241ff646ba703261c828854debe729013dc3",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-functional-motion-4/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-functional-motion-4/rule.md",
+  "summary": "当双滑块的两个提示挤到一起时，用一个提示呈现完整区间，空间足够再分开。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-functional-motion-4/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-functional-motion-4/examples/recommended/Demo.jsx",
+    "knowledge/patterns/map-wxad-functional-motion-4/implementation/styles.css",
+    "knowledge/patterns/map-wxad-functional-motion-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "ion-rangeslider",
+      "version": "2.3.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "jquery",
+      "version": "3.7.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "移动标价区间两个手柄，相互靠近时检查标签能否合为一个范围。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/pattern--map-wxad-functional-motion-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-functional-motion-4/recommended",
+      "knowledgeId": "pattern/map-wxad-functional-motion-4",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/recommended/Demo.jsx",
+      "description": "移动标价区间两个手柄，相互靠近时检查标签能否合为一个范围。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-functional-motion-4/avoid",
+      "knowledgeId": "pattern/map-wxad-functional-motion-4",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/avoid/Demo.jsx",
+      "description": "强制显示原来的两个标签，使接近值的文字发生覆盖。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-functional-motion-4/comparison",
+      "knowledgeId": "pattern/map-wxad-functional-motion-4",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/comparison/Demo.jsx",
+      "description": "移动标价区间两个手柄，相互靠近时检查标签能否合为一个范围。 对照观察：强制显示原来的两个标签，使接近值的文字发生覆盖。"
+    }
+  ],
+  "runtimeVersions": {
+    "ion-rangeslider": "2.3.1",
+    "jquery": "3.7.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "碰撞合并区间标价尺",
+    "operation": "移动标价区间两个手柄，相互靠近时检查标签能否合为一个范围。",
+    "avoid": "强制显示原来的两个标签，使接近值的文字发生覆盖。",
+    "libraryBindings": [
+      "ion-rangeslider#ionRangeSlider",
+      "jquery#$"
+    ],
+    "stock": "ion-rangeslider#ionRangeSlider",
+    "stockEvidence": "Ion.RangeSlider 创建整个轨道、双手柄、键盘控制与标签碰撞合并。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/map-wxad-functional-motion-4/implementation/Component.jsx#PriceBand",
+    "report": "reports/component-interactions/index.html#rule-29",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

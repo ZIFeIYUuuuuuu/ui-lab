@@ -1,0 +1,177 @@
+{
+  "id": "principle/book-contrast",
+  "name": "保证实际前景背景对比",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "color-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale",
+    "recipe/book-image-contrast"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 142,
+      "pdfPage": 156,
+      "sectionTitle": "无障碍并不一定意味着丑陋",
+      "locator": "local-book:refactoring-ui-book#page=156",
+      "evidenceReference": "visual/contrast-rows",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-contrast/manifest.json",
+  "rulePath": "knowledge/principles/book-contrast/rule.md",
+  "summary": "彩色弱提示可尝试浅底深字，保留色彩又满足可读性。",
+  "implementationFiles": [
+    "knowledge/principles/book-contrast/implementation/Component.jsx",
+    "knowledge/principles/book-contrast/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-contrast/implementation/styles.css",
+    "knowledge/principles/book-contrast/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在颜色面板选择一个含透明度的校样色，切换深浅承托底板，核对真实合成对比。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-contrast/recommended",
+      "knowledgeId": "principle/book-contrast",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-contrast/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-contrast/examples/recommended/Demo.jsx",
+      "description": "在颜色面板选择一个含透明度的校样色，切换深浅承托底板，核对真实合成对比。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-contrast/avoid",
+      "knowledgeId": "principle/book-contrast",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-contrast/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-contrast/examples/avoid/Demo.jsx",
+      "description": "提示文字使用低对比灰色。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-contrast/comparison",
+      "knowledgeId": "principle/book-contrast",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-contrast/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-contrast/examples/comparison/Demo.jsx",
+      "description": "在颜色面板选择一个含透明度的校样色，切换深浅承托底板，核对真实合成对比。 对照观察：提示文字使用低对比灰色。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-contrast/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-contrast/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-contrast/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-contrast/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-contrast/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-contrast/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "带透明通道的合成背景对比仪",
+    "operation": "在颜色面板选择一个含透明度的校样色，切换深浅承托底板，核对真实合成对比。",
+    "avoid": "提示文字使用低对比灰色。",
+    "libraryBindings": [
+      "antd#Button",
+      "antd#ColorPicker",
+      "antd#Switch"
+    ],
+    "stock": "antd#ColorPicker",
+    "stockEvidence": "成品 ColorPicker 负责颜色、透明通道、预设和面板交互。应用只根据实际 CSS 颜色计算对比。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-contrast/implementation/Component.jsx#CompositeContrastLab",
+    "report": "reports/component-interactions/index.html#rule-103",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

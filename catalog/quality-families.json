@@ -1,0 +1,520 @@
+{
+  "scope": "editorial discovery and comparison. Original relations and evidence remain authoritative.",
+  "families": [
+    {
+      "family": "frequent-entry",
+      "startHere": "principle/frequent-actions",
+      "decision": "时长原则、频率实验及即时反馈各有独立证据。",
+      "companionKnowledge": [
+        {
+          "id": "principle/map-emil-you-dont-need-animations-3",
+          "distinctReview": "观察开关重入的导航反馈；与高频入口原则建立关系，勿复制同一任务。"
+        },
+        {
+          "id": "principle/map-emil-7-practical-animation-tips-7",
+          "distinctReview": "通过任务类型、频率和对象条件比较动作时间。"
+        }
+      ]
+    },
+    {
+      "family": "drawer-gesture",
+      "startHere": "interaction/drawer-dismiss",
+      "decision": "用仲裁、停点及更新开销区分手势、层级和实现技术。",
+      "companionKnowledge": [
+        {
+          "id": "technique/direct-drawer-transform",
+          "distinctReview": "用大量后代与独立运动层比较高频更新范围。"
+        },
+        {
+          "id": "pattern/map-wxad-drawer-6",
+          "distinctReview": "与停点模式共用拖拽原语，独立覆盖正文滚动、反向和取消分支。"
+        },
+        {
+          "id": "technique/map-emil-building-a-drawer-component-4",
+          "distinctReview": "验证 drag 更新不随列表节点数增长，和具体 transform 写入案例互链。"
+        },
+        {
+          "id": "pattern/map-emil-building-a-drawer-component-10",
+          "distinctReview": "验证有序停点可重复到达，触屏把手与键盘入口同等可用。"
+        },
+        {
+          "id": "recipe/filter-drawer",
+          "distinctReview": "筛选草稿、应用和取消要产生可核验结果，关闭后回原列表。"
+        }
+      ]
+    },
+    {
+      "family": "drawer-presentation",
+      "startHere": "pattern/floating-drawer",
+      "decision": "悬浮抽屉模式可复用。分层配方单独检查主题、遮挡和焦点。",
+      "companionKnowledge": [
+        {
+          "id": "recipe/book-drawer-layering",
+          "distinctReview": "在小屏测试抽屉遮挡关系、内容滚动和关闭。"
+        }
+      ]
+    },
+    {
+      "family": "anchored-overlay",
+      "startHere": "pattern/adaptive-popover",
+      "decision": "几何定位、展开原点和确认对象分别需要独立检查。",
+      "companionKnowledge": [
+        {
+          "id": "interaction/dialog-click-origin",
+          "distinctReview": "多处触发确认层时以触发元素中心为参考，补翻转和布局变化。"
+        },
+        {
+          "id": "principle/map-wxad-functional-motion-3",
+          "distinctReview": "切换一级导航只更新浮层内部，焦点和 Esc 仍有明确归属。"
+        },
+        {
+          "id": "principle/map-wxad-spross-4",
+          "distinctReview": "聚焦边缘场景及容器溢出，别继承位置正确但原点错的假设。"
+        },
+        {
+          "id": "principle/map-emil-good-vs-great-animations-2",
+          "distinctReview": "原点以实际落点计算，测试两侧和边缘翻转。"
+        },
+        {
+          "id": "recipe/contextual-dialog",
+          "distinctReview": "确认不同条目应显示正确对象，取消回原触发处。"
+        }
+      ]
+    },
+    {
+      "family": "toast-stack",
+      "startHere": "pattern/stacked-toast",
+      "decision": "组件模式检查队列、生命周期与交互；索引模式聚焦移除和叠层。",
+      "companionKnowledge": [
+        {
+          "id": "pattern/map-emil-building-a-toast-component-4",
+          "distinctReview": "比较堆叠与展开索引，测试关闭中间项时的后继位置。"
+        }
+      ]
+    },
+    {
+      "family": "shared-hover",
+      "startHere": "interaction/hover-fill",
+      "decision": "动画实现、决策方法与工具栏实际语义分开。",
+      "companionKnowledge": [
+        {
+          "id": "interaction/css-hover-fill",
+          "distinctReview": "检查伪元素侵占文字层、焦点状态和离开时清理。"
+        },
+        {
+          "id": "principle/map-wxad-quality-of-ui-4",
+          "distinctReview": "同一手法要覆盖共享组和例外组，并明确何时选普通 hover。"
+        },
+        {
+          "id": "pattern/map-wxad-springen-6",
+          "distinctReview": "比较组内跟随与组外焦点，保持唯一背景层。"
+        },
+        {
+          "id": "recipe/toolbar-button",
+          "distinctReview": "在窄工具栏上保持主命令独立且稳定，边界内才出现共用底层。"
+        }
+      ]
+    },
+    {
+      "family": "interruption",
+      "startHere": "principle/map-wxad-making-fluid-interfaces-3",
+      "decision": "可继续操作、反向连续性及复验方法不同。",
+      "companionKnowledge": [
+        {
+          "id": "technique/map-wxad-interactive-design-in-ai-13",
+          "distinctReview": "慢放要看到状态承接失败的位置，明确捕获输入时间与实际样式。"
+        },
+        {
+          "id": "technique/map-emil-great-animations-7",
+          "distinctReview": "用极短间隔反向并测实际位置跳动，不仅验证终态。"
+        },
+        {
+          "id": "principle/map-emil-train-your-judgement-9",
+          "distinctReview": "快速往返一次只能做现场发现，配相同输入节奏与直接可见的差异。"
+        }
+      ]
+    },
+    {
+      "family": "pointer-follow",
+      "startHere": "principle/map-wxad-trail-3",
+      "decision": "两端响应差异与弹簧阻尼是不同变量。",
+      "companionKnowledge": [
+        {
+          "id": "principle/map-emil-good-vs-great-animations-5",
+          "distinctReview": "可独立调整弹簧阻尼，确认装饰层不阻滞真实指针。"
+        }
+      ]
+    },
+    {
+      "family": "image-identity",
+      "startHere": "principle/map-wxad-wxad-21",
+      "decision": "资产的空间身份和放大对象的输入方式分别检查。",
+      "companionKnowledge": [
+        {
+          "id": "principle/map-wxad-wxad12-3",
+          "distinctReview": "放大后的同一对象仍能用原操作缩回，测试快速反向。"
+        }
+      ]
+    },
+    {
+      "family": "business-feedback",
+      "startHere": "interaction/map-wxad-functional-motion-5",
+      "decision": "取消激活、成功庆祝和异步结果分别验证。",
+      "companionKnowledge": [
+        {
+          "id": "interaction/map-wxad-likes-3",
+          "distinctReview": "粒子的成功路径应跟随确认计数，辨析取消与失败时没有粒子。"
+        },
+        {
+          "id": "interaction/map-emil-7-practical-animation-tips-2",
+          "distinctReview": "为业务失败提供反馈路径，不能把本地投票开关等同真实提交。"
+        }
+      ]
+    },
+    {
+      "family": "tooltip-group",
+      "startHere": "pattern/map-wxad-springen-16",
+      "decision": "共享提示层的锚定与延迟策略为同一基础上的不同实验。",
+      "companionKnowledge": [
+        {
+          "id": "interaction/map-emil-7-practical-animation-tips-4",
+          "distinctReview": "首入和后续等待时间必须实测，和共享提示容器的职责区分。"
+        }
+      ]
+    },
+    {
+      "family": "action-weight",
+      "startHere": "principle/action-hierarchy",
+      "decision": "任务显著性、字体权重、分组层级和危险动作均有独立判断。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-importance",
+          "distinctReview": "显著性随任务对象改变，别只复用删除确认状态。"
+        },
+        {
+          "id": "principle/book-size-weight",
+          "distinctReview": "分开大小、粗细与对比三个因素做可控制实验。"
+        },
+        {
+          "id": "principle/book-deemphasis",
+          "distinctReview": "先降低竞争元素的重量，再观察主内容是否被突出。"
+        },
+        {
+          "id": "principle/book-action-semantics",
+          "distinctReview": "风险、频率和阶段共同决定按钮外观，更换任务时重算主动作。"
+        },
+        {
+          "id": "pattern/book-hierarchy",
+          "distinctReview": "主次层级要能跨多个控件与信息层级呈现，确认弹窗不足。"
+        },
+        {
+          "id": "quality-rule/book-action-weight",
+          "distinctReview": "检查每个编辑阶段第一眼主操作及聚焦顺序。"
+        },
+        {
+          "id": "recipe/book-button-hierarchy",
+          "distinctReview": "落地按钮视觉令牌与业务含义，覆盖禁用、等待和替代操作。"
+        }
+      ]
+    },
+    {
+      "family": "readable-layout",
+      "startHere": "principle/book-type-scale",
+      "decision": "字阶、选字、行长、基线和行高以不同观测量验收。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-choose-fonts",
+          "distinctReview": "按实际小字号和调整后的行高试字形，区分字体实践与宿主继承。"
+        },
+        {
+          "id": "principle/book-line-length",
+          "distinctReview": "改变文本长度与排版宽度观察一行字符数和换行。"
+        },
+        {
+          "id": "principle/book-baseline",
+          "distinctReview": "同一行混字号和图标时查对照，单独观察基线。"
+        },
+        {
+          "id": "principle/book-line-height",
+          "distinctReview": "保持内容相同，用窄宽和字号交叉检查行高。"
+        },
+        {
+          "id": "principle/book-link-emphasis",
+          "distinctReview": "比较正文行内与高密度导航链接，强化在语境中变化。"
+        },
+        {
+          "id": "pattern/book-baseline",
+          "distinctReview": "长行阅读和行内基线要作为两个检查分别观察。"
+        },
+        {
+          "id": "quality-rule/book-text-rhythm",
+          "distinctReview": "记录单行基线和实际段落宽度，包含语言长度变化。"
+        },
+        {
+          "id": "recipe/book-type-hierarchy",
+          "distinctReview": "以角色标注标题、正文和元信息，验证断点后继续区分。"
+        }
+      ]
+    },
+    {
+      "family": "form-rhythm",
+      "startHere": "principle/book-spacing-group",
+      "decision": "共享间距令牌与表单语义，但分别观察密度、比例及错误归属。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-limit-choices",
+          "distinctReview": "限定少量阶梯能力，同时演示两个不同区域应用同组 token。"
+        },
+        {
+          "id": "principle/book-start-spacious",
+          "distinctReview": "在密度拉高前先观察实际内容与命中区域。"
+        },
+        {
+          "id": "principle/book-spacing-scale",
+          "distinctReview": "暴露阶梯 token 的具体距离比例和变化，不复用仅切密度的案例。"
+        },
+        {
+          "id": "pattern/book-spacing-groups",
+          "distinctReview": "测关系和分区，避免单纯换所有空白。"
+        },
+        {
+          "id": "quality-rule/book-group-spacing",
+          "distinctReview": "让用户识别相邻字段帮助文本归属，补错误和条件字段。"
+        },
+        {
+          "id": "recipe/book-form-spacing",
+          "distinctReview": "表单组使用明确的大小节奏，并独立验证错误状态。"
+        }
+      ]
+    },
+    {
+      "family": "bounded-width",
+      "startHere": "principle/book-fit-content",
+      "decision": "宽度策略、组件内边距和命中面积独立控制。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-grid-width",
+          "distinctReview": "区分固定、限宽、流式控件，明确布局条件。"
+        },
+        {
+          "id": "principle/book-independent-sizing",
+          "distinctReview": "文字变化和命中范围变化保持独立。"
+        },
+        {
+          "id": "pattern/book-width-fit",
+          "distinctReview": "限宽和独立比例需有两个独立控制量的观测。"
+        },
+        {
+          "id": "quality-rule/book-responsive-width",
+          "distinctReview": "检查短长标签与极窄宽度，记录溢出和控制分布。"
+        },
+        {
+          "id": "recipe/book-card-spacing-depth",
+          "distinctReview": "给卡片不同密度和暗主题的间距、表面参数。"
+        }
+      ]
+    },
+    {
+      "family": "color-tokens",
+      "startHere": "principle/book-palette-families",
+      "decision": "角色、明度、饱和及对比计算承担不同决策。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-colored-bg",
+          "distinctReview": "次级文字受底色影响，需要同时读数和体验实际表面。"
+        },
+        {
+          "id": "principle/book-hsl-control",
+          "distinctReview": "实际界面改变 H/S/L 中某个量，讲清局部可预测范围。"
+        },
+        {
+          "id": "principle/book-predefine-shades",
+          "distinctReview": "先锚定表面、文字和边界角色，再补中间阶。"
+        },
+        {
+          "id": "principle/book-preserve-chroma",
+          "distinctReview": "调明度后对比饱和补偿，观察色样同一视觉家族的读感。"
+        },
+        {
+          "id": "principle/book-neutral-temperature",
+          "distinctReview": "以邻接面板比较暖灰和冷灰温度一致性。"
+        },
+        {
+          "id": "principle/book-contrast",
+          "distinctReview": "测真实前景和实际背景，文字面积或字号不能替代对比读数。"
+        },
+        {
+          "id": "pattern/book-palette",
+          "distinctReview": "中性和品牌色是模式组合，跨两种状态检验。"
+        },
+        {
+          "id": "quality-rule/book-theme-contrast",
+          "distinctReview": "使用可追溯对比读数，明确字号、字重和状态要求。"
+        },
+        {
+          "id": "recipe/book-color-scale",
+          "distinctReview": "给出品牌、表面和语义 token 关系及其应用任务。"
+        }
+      ]
+    },
+    {
+      "family": "surface-depth",
+      "startHere": "principle/book-light-direction",
+      "decision": "凸凹方向、相对高程、双层阴影和遮挡是不同受控实验。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-elevation",
+          "distinctReview": "同一对象在不同高程需有相应近远程度，按层级验证。"
+        },
+        {
+          "id": "principle/book-two-shadows",
+          "distinctReview": "独立调节接触影和扩散影，必要时分别测阴影参数。"
+        },
+        {
+          "id": "principle/book-flat-depth",
+          "distinctReview": "通过邻接色面或明确硬边表达深度，在弱设备也清楚。"
+        },
+        {
+          "id": "principle/book-overlap",
+          "distinctReview": "跨区卡片是前后关系的一部分，使用时检查不会挡住其他内容。"
+        },
+        {
+          "id": "pattern/book-light-profile",
+          "distinctReview": "剖面同时呈现凸边与内陷，不能只给抬升样例。"
+        },
+        {
+          "id": "pattern/book-elevation",
+          "distinctReview": "相对高程以多个同屏对象作为参照。"
+        },
+        {
+          "id": "pattern/book-layered",
+          "distinctReview": "从前后遮挡判断重叠，交互命中边界也要独立验证。"
+        },
+        {
+          "id": "quality-rule/book-depth-scale",
+          "distinctReview": "对照不同层级的接触影和扩散范围，用相邻对象验证。"
+        },
+        {
+          "id": "recipe/book-dialog-elevation",
+          "distinctReview": "两主题验证对话框与遮罩的分层和交互焦点。"
+        }
+      ]
+    },
+    {
+      "family": "media-legibility",
+      "startHere": "principle/book-image-contrast",
+      "decision": "素材、真实显示尺度、裁切和最差局部对比拆开验证。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-photo-quality",
+          "distinctReview": "替换成近交付尺寸、主体位置与质感的图，再检验构图决定。"
+        },
+        {
+          "id": "principle/book-asset-size",
+          "distinctReview": "按实际最终展示尺寸检查细节，不照原始素材尺寸。"
+        },
+        {
+          "id": "principle/book-user-media",
+          "distinctReview": "展示宽高比不同的用户素材，分别检查容器和主体裁切。"
+        },
+        {
+          "id": "pattern/book-image-surface",
+          "distinctReview": "同屏同时暴露图片裁切和文字对比，分别切换输入。"
+        },
+        {
+          "id": "quality-rule/book-media-crop",
+          "distinctReview": "同时试极端比率和最差局部光照，分别记录裁切与对比。"
+        },
+        {
+          "id": "recipe/book-image-contrast",
+          "distinctReview": "覆盖图上字在暗部、亮部和不定素材的可读性。"
+        }
+      ]
+    },
+    {
+      "family": "state-signals",
+      "startHere": "principle/book-redundant-state",
+      "decision": "颜色之外的状态、控件强化、分区和导航语义各有任务。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-enrich-defaults",
+          "distinctReview": "提升现有校对控件边界或可读标记，别引入额外装饰。"
+        },
+        {
+          "id": "principle/book-accent-border",
+          "distinctReview": "测一条强调边能否使重点可辨，避免所有区块都加同样标记。"
+        },
+        {
+          "id": "principle/book-background-treatment",
+          "distinctReview": "对背景图案和文本同时降噪，体现在跨区环境。"
+        },
+        {
+          "id": "principle/book-fewer-borders",
+          "distinctReview": "按组距离优先查边界，再比较边框一刀切带来的噪声。"
+        },
+        {
+          "id": "pattern/book-accent",
+          "distinctReview": "强调边、色面和暗饰按信息角色分配，不能一次同时全换。"
+        },
+        {
+          "id": "pattern/book-quiet-separation",
+          "distinctReview": "减少边框后依然能区分信息层级，补长字段和窄窗口核对。"
+        },
+        {
+          "id": "quality-rule/book-role-colors",
+          "distinctReview": "分别核对色阶角色及去除颜色后的状态指示。"
+        },
+        {
+          "id": "quality-rule/book-active-nav",
+          "distinctReview": "核对键盘浏览导航及灰阶时当前项可辨。"
+        },
+        {
+          "id": "recipe/book-navigation-emphasis",
+          "distinctReview": "当前项、焦点和 hover 相互独立，图形和语义同步。"
+        }
+      ]
+    },
+    {
+      "family": "empty-state",
+      "startHere": "principle/book-empty-state",
+      "decision": "任务起步、首建、筛选零结果与真实导入错误分别复验。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-feature-first",
+          "distinctReview": "先完整走通提交的真实任务，再补外围控制；不要把首页空态等同项目切入。"
+        },
+        {
+          "id": "pattern/book-empty",
+          "distinctReview": "比较首次创建和已有数据的零结果，首要动作不同。"
+        },
+        {
+          "id": "quality-rule/book-empty-path",
+          "distinctReview": "区分首次、筛选、错误和恢复，不用一个通用零状态。"
+        },
+        {
+          "id": "recipe/book-empty-state",
+          "distinctReview": "新用户可立刻开始实际任务，补导入失败与筛选恢复。"
+        }
+      ]
+    },
+    {
+      "family": "tabular-content",
+      "startHere": "principle/book-readable-alignment",
+      "decision": "不同形态内容的对齐、表头关系和表格扫描顺序区别对待。",
+      "companionKnowledge": [
+        {
+          "id": "principle/book-labels",
+          "distinctReview": "用真实列表数据判断哪些标签能省略、哪些上下文必须补回。"
+        },
+        {
+          "id": "quality-rule/book-table-scan",
+          "distinctReview": "按数字列完成真实比较，补表头关联和窄屏。"
+        },
+        {
+          "id": "recipe/book-table-hierarchy",
+          "distinctReview": "表格需兼顾先扫关键列和精确比较，数据变化后继续成立。"
+        }
+      ]
+    }
+  ]
+}

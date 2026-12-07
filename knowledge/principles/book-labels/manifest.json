@@ -1,0 +1,173 @@
+{
+  "id": "principle/book-labels",
+  "name": "按上下文决定标签密度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "table",
+    "form",
+    "card",
+    "dashboard"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 41,
+      "pdfPage": 46,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=46",
+      "evidenceReference": "labels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 43,
+      "pdfPage": 49,
+      "sectionTitle": "标签是最后的手段",
+      "locator": "local-book:refactoring-ui-book#page=49",
+      "evidenceReference": "visual/label-in-value",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-labels/manifest.json",
+  "rulePath": "knowledge/principles/book-labels/rule.md",
+  "summary": "用格式、位置或自然语言说明展示值；重复的可比较值仍可配标签。",
+  "implementationFiles": [
+    "knowledge/principles/book-labels/implementation/Component.jsx",
+    "knowledge/principles/book-labels/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-labels/implementation/styles.css",
+    "knowledge/principles/book-labels/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "输入新标签并按回车，核对哪些信息已由上下文说明。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-labels/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-labels/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-labels/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-labels/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-labels/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-labels/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-labels/recommended",
+      "knowledgeId": "principle/book-labels",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-labels/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-labels/examples/recommended/Demo.jsx",
+      "description": "输入新标签并按回车，核对哪些信息已由上下文说明。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-labels/avoid",
+      "knowledgeId": "principle/book-labels",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-labels/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-labels/examples/avoid/Demo.jsx",
+      "description": "给每个值附上冗余字段名。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-labels/comparison",
+      "knowledgeId": "principle/book-labels",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-labels/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-labels/examples/comparison/Demo.jsx",
+      "description": "输入新标签并按回车，核对哪些信息已由上下文说明。 对照观察：给每个值附上冗余字段名。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "上下文标签录入框",
+    "operation": "输入新标签并按回车，核对哪些信息已由上下文说明。",
+    "avoid": "给每个值附上冗余字段名。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/core#TagsInput"
+    ],
+    "stock": "@mantine/core#TagsInput",
+    "stockEvidence": "Mantine TagsInput"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-labels/implementation/Component.jsx#MetadataTags",
+    "report": "reports/component-interactions/index.html#rule-80",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-font-family-8",
+    "name": "内容字体与宿主环境保持关联",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "visual-hierarchy",
+      "applicability": "阅读或工具型内容嵌在原生容器中时",
+      "implementation": "先从目标平台系统栈出发，检查中文、英语和数字混排，再为品牌页面单独定排版。",
+      "tradeOff": "平台一致会牺牲跨设备字宽完全一致，也有品牌表达取舍。",
+      "counterexample": "为数据密集的 WebView 强制使用适合活动页的窄标题体。"
+    },
+    "kind": "principle",
+    "description": "作者选择系统字体，使业务 WebView 内容和原生标题及状态栏产生连续的视觉体验。",
+    "rationale": "先从目标平台系统栈出发，检查中文、英语和数字混排，再为品牌页面单独定排版。",
+    "applicableScenarios": [
+      "阅读或工具型内容嵌在原生容器中时"
+    ],
+    "unsuitableScenarios": [
+      "为数据密集的 WebView 强制使用适合活动页的窄标题体。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/font-family",
+        "articleUrl": "https://wxad.design/abc/font-family",
+        "author": "Aragakey.",
+        "section": "3. 内容与 UI 强联结",
+        "sectionId": "3-内容与-ui-强联结",
+        "locator": "https://wxad.design/abc/font-family#3-%E5%86%85%E5%AE%B9%E4%B8%8E-ui-%E5%BC%BA%E8%81%94%E7%BB%93",
+        "verification": "article",
+        "sectionHash": "fed6dc1ba0203a755c1a01167b2f47ab32fc155b44dbe4441472747fb48ee167",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "6bc328edfa714895b0aca800f85ae52fc03dc515a910531684065a5fedbeaabf",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/font-family",
+      "articleUrl": "https://wxad.design/abc/font-family",
+      "author": "Aragakey.",
+      "section": "3. 内容与 UI 强联结",
+      "sectionId": "3-内容与-ui-强联结",
+      "locator": "https://wxad.design/abc/font-family#3-%E5%86%85%E5%AE%B9%E4%B8%8E-ui-%E5%BC%BA%E8%81%94%E7%BB%93",
+      "verification": "article",
+      "sectionHash": "fed6dc1ba0203a755c1a01167b2f47ab32fc155b44dbe4441472747fb48ee167",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

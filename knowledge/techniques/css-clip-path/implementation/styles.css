@@ -1,0 +1,64 @@
+.p2-clip-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  min-height: 150px;
+}
+.p2-clip-button {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: white;
+  border: 1px solid #146451;
+  padding: 18px 28px;
+  color: #146451;
+  min-height: 52px;
+}
+.p2-clip-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #d2e8db;
+  z-index: -1;
+  clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+  transition: clip-path 360ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.p2-clip-button.right::before {
+  clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+}
+.p2-clip-button.top::before {
+  clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+}
+.p2-clip-button:is(:hover, :focus-visible, .is-on)::before {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+.p2-clip-button.triangle::before {
+  clip-path: polygon(0 100%, 50% 100%, 100% 100%);
+  transition: none;
+}
+.p2-clip-button.triangle:is(:hover, :focus-visible, .is-on)::before {
+  clip-path: polygon(0 100%, 50% 0, 100% 100%);
+}
+.p2-clip-button.p2-static::before {
+  transition: none;
+}
+.p2-clip-button.p2-layout-shift:is(:hover, :focus-visible, .is-on) {
+  padding: 30px 45px;
+  border-width: 4px;
+}
+.p2-clip-button span {
+  position: relative;
+  z-index: 1;
+}
+@supports not (clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%)) {
+  .p2-clip-button::before {
+    clip-path: none;
+    opacity: 0.25;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .p2-clip-button::before {
+    transition: none;
+  }
+}

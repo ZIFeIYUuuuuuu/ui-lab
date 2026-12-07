@@ -1,0 +1,176 @@
+{
+  "id": "principle/book-start-spacious",
+  "name": "从宽裕留白逐步收紧",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "dashboard",
+    "card",
+    "form"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 56,
+      "pdfPage": 62,
+      "sectionTitle": "开始时留白过多",
+      "locator": "local-book:refactoring-ui-book#page=62",
+      "evidenceReference": "start-spacious",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 58,
+      "pdfPage": 64,
+      "sectionTitle": "开始时留白过多",
+      "locator": "local-book:refactoring-ui-book#page=64",
+      "evidenceReference": "visual/air-then-trim",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-start-spacious/manifest.json",
+  "rulePath": "knowledge/principles/book-start-spacious/rule.md",
+  "summary": "先让元素有空间，再按实际内容和信息密度收紧。",
+  "implementationFiles": [
+    "knowledge/principles/book-start-spacious/implementation/Component.jsx",
+    "knowledge/principles/book-start-spacious/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-start-spacious/implementation/styles.css",
+    "knowledge/principles/book-start-spacious/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换密度并展开封面色样，观察不同留白下的摘要和操作空间。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-start-spacious/recommended",
+      "knowledgeId": "principle/book-start-spacious",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-start-spacious/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-start-spacious/examples/recommended/Demo.jsx",
+      "description": "切换密度并展开封面色样，观察不同留白下的摘要和操作空间。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-start-spacious/avoid",
+      "knowledgeId": "principle/book-start-spacious",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-start-spacious/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-start-spacious/examples/avoid/Demo.jsx",
+      "description": "紧凑档将工单内边距压缩至 1px。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-start-spacious/comparison",
+      "knowledgeId": "principle/book-start-spacious",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-start-spacious/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-start-spacious/examples/comparison/Demo.jsx",
+      "description": "切换密度并展开封面色样，观察不同留白下的摘要和操作空间。 对照观察：紧凑档将工单内边距压缩至 1px。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-start-spacious/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-start-spacious/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-start-spacious/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-start-spacious/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-start-spacious/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-start-spacious/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可压缩留白的工单目录树",
+    "operation": "切换密度并展开封面色样，观察不同留白下的摘要和操作空间。",
+    "avoid": "紧凑档将工单内边距压缩至 1px。",
+    "libraryBindings": [
+      "antd#ConfigProvider",
+      "antd#Segmented",
+      "antd#Tree",
+      "antd#Tree.DirectoryTree"
+    ],
+    "stock": "antd#Tree.DirectoryTree",
+    "stockEvidence": "DirectoryTree 直接负责树节点、子工单、展开点击与键盘树导航，行高由组件主题令牌按密度变化。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-start-spacious/implementation/Component.jsx#WorkOrderFolders",
+    "report": "reports/component-interactions/index.html#rule-84",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

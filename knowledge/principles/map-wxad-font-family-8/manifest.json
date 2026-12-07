@@ -1,0 +1,152 @@
+{
+  "id": "principle/map-wxad-font-family-8",
+  "name": "内容字体与宿主环境保持关联",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/font-family",
+      "articleUrl": "https://wxad.design/abc/font-family",
+      "author": "Aragakey.",
+      "section": "3. 内容与 UI 强联结",
+      "sectionId": "3-内容与-ui-强联结",
+      "locator": "https://wxad.design/abc/font-family#3-%E5%86%85%E5%AE%B9%E4%B8%8E-ui-%E5%BC%BA%E8%81%94%E7%BB%93",
+      "verification": "article",
+      "sectionHash": "fed6dc1ba0203a755c1a01167b2f47ab32fc155b44dbe4441472747fb48ee167",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-font-family-8/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-font-family-8/rule.md",
+  "summary": "作者选择系统字体，使业务 WebView 内容和原生标题及状态栏产生连续的视觉体验。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-font-family-8/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-font-family-8/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-font-family-8/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "react-simple-wysiwyg",
+      "version": "3.4.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换宿主字体并编辑正文，使用编辑器自带的加粗、撤销等工具。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-font-family-8/recommended",
+      "knowledgeId": "principle/map-wxad-font-family-8",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-font-family-8/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/recommended/Demo.jsx",
+      "description": "切换宿主字体并编辑正文，使用编辑器自带的加粗、撤销等工具。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-font-family-8/avoid",
+      "knowledgeId": "principle/map-wxad-font-family-8",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-font-family-8/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/avoid/Demo.jsx",
+      "description": "编辑表面强制使用固定等宽字体。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-font-family-8/comparison",
+      "knowledgeId": "principle/map-wxad-font-family-8",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-font-family-8/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/comparison/Demo.jsx",
+      "description": "切换宿主字体并编辑正文，使用编辑器自带的加粗、撤销等工具。 对照观察：编辑表面强制使用固定等宽字体。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-simple-wysiwyg": "3.4.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--map-wxad-font-family-8/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "宿主字体文稿编辑器",
+    "operation": "切换宿主字体并编辑正文，使用编辑器自带的加粗、撤销等工具。",
+    "avoid": "编辑表面强制使用固定等宽字体。",
+    "libraryBindings": [
+      "react-simple-wysiwyg#Editor"
+    ],
+    "stock": "react-simple-wysiwyg#Editor",
+    "stockEvidence": "React Simple WYSIWYG 渲染完整 contentEditable 编辑器和工具栏。项目只接 HTML 值、阅读主题与字体样式。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-font-family-8/implementation/Component.jsx#BookEditor",
+    "report": "reports/component-interactions/index.html#rule-28",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

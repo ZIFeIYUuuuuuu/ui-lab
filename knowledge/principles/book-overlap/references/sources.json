@@ -1,0 +1,102 @@
+{
+  "originalRecord": {
+    "id": "principle/book-overlap",
+    "name": "让需要连接的视觉层跨过边界",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "card",
+      "gallery",
+      "drawer"
+    ],
+    "sourceComponentTypes": [
+      "card",
+      "gallery"
+    ],
+    "description": "卡片或媒体跨过相邻背景区域，两张图片重叠时可保留边界间隔。",
+    "rationale": "重叠表达前后及视觉联系。",
+    "applicableScenarios": [
+      "静态营销卡片、画廊与局部浮层"
+    ],
+    "unsuitableScenarios": [
+      "不得遮住文字、点击区或焦点环"
+    ],
+    "relatedComponents": [
+      "card",
+      "gallery",
+      "drawer"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 170,
+        "pdfPage": 185,
+        "sectionTitle": "重叠元素创建图层",
+        "locator": "local-book:refactoring-ui-book#page=185",
+        "evidenceReference": "overlap",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch6",
+        "printedPage": 171,
+        "pdfPage": 186,
+        "sectionTitle": "重叠元素创建图层",
+        "locator": "local-book:refactoring-ui-book#page=186",
+        "evidenceReference": "visual/overlap-card",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "0b98925ef79fd48f86326a8f5bb0aa7a7c34e6e30408bf814fcdd424d9019840",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 170,
+      "pdfPage": 185,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=185",
+      "evidenceReference": "overlap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 171,
+      "pdfPage": 186,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=186",
+      "evidenceReference": "visual/overlap-card",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

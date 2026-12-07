@@ -1,0 +1,179 @@
+{
+  "id": "principle/book-accent-border",
+  "name": "用少量强调边表达重点",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "navigation"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 195,
+      "pdfPage": 211,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=211",
+      "evidenceReference": "accent-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 196,
+      "pdfPage": 212,
+      "sectionTitle": "用重点边框增添色彩",
+      "locator": "local-book:refactoring-ui-book#page=212",
+      "evidenceReference": "visual/nav-accent",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-accent-border/manifest.json",
+  "rulePath": "knowledge/principles/book-accent-border/rule.md",
+  "summary": "可将短色边置于卡片、当前导航或提示的起始边。",
+  "implementationFiles": [
+    "knowledge/principles/book-accent-border/implementation/Component.jsx",
+    "knowledge/principles/book-accent-border/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-accent-border/implementation/styles.css",
+    "knowledge/principles/book-accent-border/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "提交空编号，再在分格输入中填入六位真实编号并提交，观察告警强调边及恢复状态。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-accent-border/recommended",
+      "knowledgeId": "principle/book-accent-border",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-accent-border/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-accent-border/examples/recommended/Demo.jsx",
+      "description": "提交空编号，再在分格输入中填入六位真实编号并提交，观察告警强调边及恢复状态。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-accent-border/avoid",
+      "knowledgeId": "principle/book-accent-border",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-accent-border/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-accent-border/examples/avoid/Demo.jsx",
+      "description": "成功或普通状态仍持续显示粗强调边。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-accent-border/comparison",
+      "knowledgeId": "principle/book-accent-border",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-accent-border/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-accent-border/examples/comparison/Demo.jsx",
+      "description": "提交空编号，再在分格输入中填入六位真实编号并提交，观察告警强调边及恢复状态。 对照观察：成功或普通状态仍持续显示粗强调边。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-accent-border/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-accent-border/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-accent-border/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-accent-border/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-accent-border/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-accent-border/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "六位印样编号校验栏",
+    "operation": "提交空编号，再在分格输入中填入六位真实编号并提交，观察告警强调边及恢复状态。",
+    "avoid": "成功或普通状态仍持续显示粗强调边。",
+    "libraryBindings": [
+      "antd#Alert",
+      "antd#Button",
+      "antd#Form",
+      "antd#Form.Item",
+      "antd#Input",
+      "antd#Input.OTP"
+    ],
+    "stock": "antd#Input.OTP",
+    "stockEvidence": "Input.OTP 承担多格编辑、粘贴、自动移焦；Ant Form 承担规则验证与失败焦点。项目只消费提交结果。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-accent-border/implementation/Component.jsx#ProofNumberVerification",
+    "report": "reports/component-interactions/index.html#rule-115",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

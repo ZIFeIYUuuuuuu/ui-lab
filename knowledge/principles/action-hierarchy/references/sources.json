@@ -1,0 +1,134 @@
+{
+  "original": [
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "1. Use color and weight to create hierarchy instead of size",
+      "sectionId": "hierarchy",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "7. Not every button needs a background color",
+      "sectionId": "actions",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "principle/action-hierarchy",
+    "kind": "principle",
+    "name": "操作的视觉层级",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "button"
+    ],
+    "relatedComponents": [
+      "button"
+    ],
+    "description": "用字重、对比和填充强度表现主次操作。",
+    "rationale": "将最强视觉权重留给当前任务的主要动作，帮助用户更快找到下一步。",
+    "applicableScenarios": [
+      "工具栏中的主次操作",
+      "确认对话框的操作区"
+    ],
+    "unsuitableScenarios": [
+      "各选项同等重要且无需推荐其中之一"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "refactoring-ui",
+        "articleId": "refactoring-ui/7-practical-tips",
+        "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "author": "Adam Wathan & Steve Schoger",
+        "section": "1. Use color and weight to create hierarchy instead of size",
+        "sectionId": "hierarchy",
+        "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "verification": "public-index",
+        "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceId": "refactoring-ui",
+        "articleId": "refactoring-ui/7-practical-tips",
+        "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "author": "Adam Wathan & Steve Schoger",
+        "section": "7. Not every button needs a background color",
+        "sectionId": "actions",
+        "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "verification": "public-index",
+        "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "243d607dfda715a5c3ea4fa9715744b10cbbad85cf8973d759e9ef7d0586bea7",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.15",
+      "license": "MIT",
+      "github": "https://github.com/radix-ui/primitives",
+      "documentation": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "repositoryArchived": false,
+      "lastPush": "2026-10-14T21:52:47Z",
+      "checkedAt": "2026-12-01",
+      "status": "INTEGRATED_CHROMIUM_VERIFIED",
+      "licensePath": "libraries/radix-ui-react-dialog/LICENSE",
+      "peerDependencies": {
+        "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+        "@types/react": "*",
+        "@types/react-dom": "*"
+      },
+      "limitations": "浏览器、输入设备与 reduced-motion 需本地实测；不构成跨浏览器兼容性认证。",
+      "actualUsage": [
+        {
+          "knowledgeId": "principle/frequent-actions",
+          "path": "knowledge/principles/frequent-actions/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/action-hierarchy",
+          "path": "knowledge/principles/action-hierarchy/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/dialog-click-origin",
+          "path": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx"
+        }
+      ],
+      "verificationReport": "reports/acceptance-results.json"
+    }
+  ],
+  "currentAccessChecks": [
+    {
+      "url": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "status": "ACCESSIBLE",
+      "note": "本次可读取层级与按钮背景章节。原始记录的 public-index 与历史 HTTP 403 保持不变。"
+    }
+  ]
+}

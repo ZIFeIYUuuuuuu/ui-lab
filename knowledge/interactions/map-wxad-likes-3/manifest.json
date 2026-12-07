@@ -1,0 +1,152 @@
+{
+  "id": "interaction/map-wxad-likes-3",
+  "name": "投票粒子与计数要有因果关系",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/likes",
+      "articleUrl": "https://wxad.design/abc/likes",
+      "author": "Aragakey.",
+      "section": "评选 24",
+      "sectionId": "评选-24",
+      "locator": "https://wxad.design/abc/likes#%E8%AF%84%E9%80%89-24",
+      "verification": "article",
+      "sectionHash": "e780db0674f4cccf4cce0194052ad65c37cd52fbd58d42f97326a45ee350a0cd",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/map-wxad-likes-3/manifest.json",
+  "rulePath": "knowledge/interactions/map-wxad-likes-3/rule.md",
+  "summary": "点亮粒子最终汇聚到票数附近，随后数字变化，用空间和时序连接投票动作与结果。",
+  "implementationFiles": [
+    "knowledge/interactions/map-wxad-likes-3/implementation/Component.jsx",
+    "knowledge/interactions/map-wxad-likes-3/examples/recommended/Demo.jsx",
+    "knowledge/interactions/map-wxad-likes-3/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "react-confetti-explosion",
+      "version": "3.0.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "赞同后撤回，核对票数和仍然可见的投票粒子。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "interaction/map-wxad-likes-3/recommended",
+      "knowledgeId": "interaction/map-wxad-likes-3",
+      "variant": "recommended",
+      "path": "knowledge/interactions/map-wxad-likes-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-likes-3/examples/recommended/Demo.jsx",
+      "description": "赞同后撤回，核对票数和仍然可见的投票粒子。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/map-wxad-likes-3/avoid",
+      "knowledgeId": "interaction/map-wxad-likes-3",
+      "variant": "avoid",
+      "path": "knowledge/interactions/map-wxad-likes-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-likes-3/examples/avoid/Demo.jsx",
+      "description": "撤回后保留本次粒子，视觉结果与业务状态发生脱节。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/map-wxad-likes-3/comparison",
+      "knowledgeId": "interaction/map-wxad-likes-3",
+      "variant": "comparison",
+      "path": "knowledge/interactions/map-wxad-likes-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/map-wxad-likes-3/examples/comparison/Demo.jsx",
+      "description": "赞同后撤回，核对票数和仍然可见的投票粒子。 对照观察：撤回后保留本次粒子，视觉结果与业务状态发生脱节。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-confetti-explosion": "3.0.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/interaction--map-wxad-likes-3/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/interaction--map-wxad-likes-3/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/interaction--map-wxad-likes-3/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/interaction--map-wxad-likes-3/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/interaction--map-wxad-likes-3/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/interaction--map-wxad-likes-3/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可撤回的投票庆祝器",
+    "operation": "赞同后撤回，核对票数和仍然可见的投票粒子。",
+    "avoid": "撤回后保留本次粒子，视觉结果与业务状态发生脱节。",
+    "libraryBindings": [
+      "react-confetti-explosion#ConfettiExplosion"
+    ],
+    "stock": "react-confetti-explosion#ConfettiExplosion",
+    "stockEvidence": "ConfettiExplosion 自带粒子运动、随机分布与动画生命周期，只由真实投票结果控制挂载。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/interactions/map-wxad-likes-3/implementation/Component.jsx#BallotCelebration",
+    "report": "reports/component-interactions/index.html#rule-35",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

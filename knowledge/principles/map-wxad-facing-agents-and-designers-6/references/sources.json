@@ -1,0 +1,70 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-facing-agents-and-designers-6",
+    "name": "给走查意见附上 DOM 锚点",
+    "componentTypes": [
+      "select"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "多个角色在可运行预览上共同检查时",
+      "implementation": "走查报告记下可复现步骤、元素与期望终态，再限定修改范围。",
+      "tradeOff": "界面迭代可能使选择器失效，需要稳定定位和描述共存。",
+      "counterexample": "只把没有状态或元素位置的批注截图交给实现者。"
+    },
+    "kind": "principle",
+    "description": "作者的协作案例将评论与具体元素绑定，从预览中导出可定位的修改意见。",
+    "rationale": "走查报告记下可复现步骤、元素与期望终态，再限定修改范围。",
+    "applicableScenarios": [
+      "多个角色在可运行预览上共同检查时"
+    ],
+    "unsuitableScenarios": [
+      "只把没有状态或元素位置的批注截图交给实现者。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/facing-agents-and-designers",
+        "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+        "author": "Aragakey.",
+        "section": "讨论与走查",
+        "sectionId": "讨论与走查",
+        "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+        "verification": "article",
+        "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "9ad89e1126d7836f48c0ebba61fd9c05693ba172890f025f141a467d4cb2abae",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/facing-agents-and-designers",
+      "articleUrl": "https://wxad.design/abc/facing-agents-and-designers",
+      "author": "Aragakey.",
+      "section": "讨论与走查",
+      "sectionId": "讨论与走查",
+      "locator": "https://wxad.design/abc/facing-agents-and-designers#%E8%AE%A8%E8%AE%BA%E4%B8%8E%E8%B5%B0%E6%9F%A5",
+      "verification": "article",
+      "sectionHash": "719fa0998fd100ea8a8a178d78bbbb9c45bc3e9c379e56ec9c1c984e207d78c5",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

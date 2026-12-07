@@ -1,0 +1,97 @@
+{
+  "originalRecord": {
+    "id": "principle/book-semantic-structure",
+    "name": "独立选择 HTML 语义与视觉样式",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "typography",
+      "navigation"
+    ],
+    "sourceComponentTypes": [],
+    "description": "保留正确的标题和文档层级，按实际重要性设置标题样式。",
+    "rationale": "语义元素默认字号不能替代页面注意力设计。",
+    "applicableScenarios": [
+      "多个区块和辅助分组标题"
+    ],
+    "unsuitableScenarios": [
+      "视觉调整不能改变辅助技术获得的结构"
+    ],
+    "relatedComponents": [
+      "typography",
+      "navigation"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 46,
+        "pdfPage": 52,
+        "sectionTitle": "将视觉层次结构与文件层次结构分开",
+        "locator": "local-book:refactoring-ui-book#page=52",
+        "evidenceReference": "semantic-structure",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch2",
+        "printedPage": 47,
+        "pdfPage": 53,
+        "sectionTitle": "将视觉层次结构与文件层次结构分开",
+        "locator": "local-book:refactoring-ui-book#page=53",
+        "evidenceReference": "visual/quiet-heading",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "3750393770bcd1206e05b37d639de0471fe4c80cdbe9407369ff835f64462988",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 46,
+      "pdfPage": 52,
+      "sectionTitle": "将视觉层次结构与文件层次结构分开",
+      "locator": "local-book:refactoring-ui-book#page=52",
+      "evidenceReference": "semantic-structure",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 47,
+      "pdfPage": 53,
+      "sectionTitle": "将视觉层次结构与文件层次结构分开",
+      "locator": "local-book:refactoring-ui-book#page=53",
+      "evidenceReference": "visual/quiet-heading",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

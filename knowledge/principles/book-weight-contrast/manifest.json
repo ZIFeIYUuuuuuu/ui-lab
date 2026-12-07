@@ -1,0 +1,170 @@
+{
+  "id": "principle/book-weight-contrast",
+  "name": "用面积和对比度平衡视觉重量",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "card",
+    "table"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-button-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 48,
+      "pdfPage": 54,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=54",
+      "evidenceReference": "weight-contrast",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 51,
+      "pdfPage": 57,
+      "sectionTitle": "平衡重量和对比度",
+      "locator": "local-book:refactoring-ui-book#page=57",
+      "evidenceReference": "visual/soft-heavy-border",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-weight-contrast/manifest.json",
+  "rulePath": "knowledge/principles/book-weight-contrast/rule.md",
+  "summary": "对重图标减对比，太浅的细边可适当增宽而非一律加深。",
+  "implementationFiles": [
+    "knowledge/principles/book-weight-contrast/implementation/Component.jsx",
+    "knowledge/principles/book-weight-contrast/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-weight-contrast/implementation/styles.css",
+    "knowledge/principles/book-weight-contrast/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在星级组件中选取印件评分，比较星形面积、颜色和正文的视觉重量。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-weight-contrast/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-weight-contrast/recommended",
+      "knowledgeId": "principle/book-weight-contrast",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-weight-contrast/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-weight-contrast/examples/recommended/Demo.jsx",
+      "description": "在星级组件中选取印件评分，比较星形面积、颜色和正文的视觉重量。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-weight-contrast/avoid",
+      "knowledgeId": "principle/book-weight-contrast",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-weight-contrast/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-weight-contrast/examples/avoid/Demo.jsx",
+      "description": "相同尺寸的星标与正文使用近黑色，亮度差异消失。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-weight-contrast/comparison",
+      "knowledgeId": "principle/book-weight-contrast",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-weight-contrast/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-weight-contrast/examples/comparison/Demo.jsx",
+      "description": "在星级组件中选取印件评分，比较星形面积、颜色和正文的视觉重量。 对照观察：相同尺寸的星标与正文使用近黑色，亮度差异消失。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "印件适配评分器",
+    "operation": "在星级组件中选取印件评分，比较星形面积、颜色和正文的视觉重量。",
+    "avoid": "相同尺寸的星标与正文使用近黑色，亮度差异消失。",
+    "libraryBindings": [
+      "@mui/material/Rating#Rating"
+    ],
+    "stock": "@mui/material/Rating#Rating",
+    "stockEvidence": "MUI Rating 的星形即被检查的实际对象；库实现指针预选、键盘选择及受控评分。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-weight-contrast/implementation/Component.jsx#QualityWeightVote",
+    "report": "reports/component-interactions/index.html#rule-82",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "knowledgeId": "interaction/hover-fill",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/interactions/hover-fill/implementation/Component.jsx": "4b540c676685b128f5a019c163f1ac50c72f60da95b7953023e40b95c2d38dbe",
+    "knowledge/interactions/hover-fill/implementation/styles.css": "17b25f3666c9e66e462f5b4b136db900df2801837f00c788ea28d5cc63e51525",
+    "knowledge/interactions/hover-fill/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:10.268Z",
+      "detail": {
+        "path": "knowledge/interactions/hover-fill/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--hover-fill/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:11.551Z",
+      "detail": {
+        "path": "knowledge/interactions/hover-fill/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--hover-fill/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:12.872Z",
+      "detail": {
+        "path": "knowledge/interactions/hover-fill/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--hover-fill/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:14.133Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/hover-fill",
+      "scenario": "触屏按钮、卡片与 Tabs",
+      "status": "PASS",
+      "at": "2026-12-01T08:16:01.077Z",
+      "detail": null,
+      "sourceReport": "reports/drawer-regression-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

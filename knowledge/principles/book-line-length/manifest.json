@@ -1,0 +1,175 @@
+{
+  "id": "principle/book-line-length",
+  "name": "按阅读体验限制段落长度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "card"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-type-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 99,
+      "pdfPage": 111,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=111",
+      "evidenceReference": "line-length",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 101,
+      "pdfPage": 113,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=113",
+      "evidenceReference": "visual/line-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-line-length/manifest.json",
+  "rulePath": "knowledge/principles/book-line-length/rule.md",
+  "summary": "英文正文每行约 45–75 个字符是书中参考，可让长文本和大媒体不同宽。",
+  "implementationFiles": [
+    "knowledge/principles/book-line-length/implementation/Component.jsx",
+    "knowledge/principles/book-line-length/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-line-length/implementation/styles.css",
+    "knowledge/principles/book-line-length/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动阅读栏和标注栏之间的分隔线，在真实印张文字上读取换行和首行字数。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-line-length/recommended",
+      "knowledgeId": "principle/book-line-length",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-line-length/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-line-length/examples/recommended/Demo.jsx",
+      "description": "拖动阅读栏和标注栏之间的分隔线，在真实印张文字上读取换行和首行字数。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-line-length/avoid",
+      "knowledgeId": "principle/book-line-length",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-line-length/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-line-length/examples/avoid/Demo.jsx",
+      "description": "阅读正文完全填满可用空间，超宽时仍继续增长。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-line-length/comparison",
+      "knowledgeId": "principle/book-line-length",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-line-length/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-line-length/examples/comparison/Demo.jsx",
+      "description": "拖动阅读栏和标注栏之间的分隔线，在真实印张文字上读取换行和首行字数。 对照观察：阅读正文完全填满可用空间，超宽时仍继续增长。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-line-length/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-line-length/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-line-length/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-line-length/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-line-length/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-line-length/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可拖拽的印张阅读栏",
+    "operation": "拖动阅读栏和标注栏之间的分隔线，在真实印张文字上读取换行和首行字数。",
+    "avoid": "阅读正文完全填满可用空间，超宽时仍继续增长。",
+    "libraryBindings": [
+      "antd#Splitter",
+      "antd#Splitter.Panel"
+    ],
+    "stock": "antd#Splitter",
+    "stockEvidence": "Ant Design Splitter 负责分栏尺寸、指针拖动和约束，Range 只测量实际阅读结果。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-line-length/implementation/Component.jsx#ReadingMeasureDock",
+    "report": "reports/component-interactions/index.html#rule-92",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

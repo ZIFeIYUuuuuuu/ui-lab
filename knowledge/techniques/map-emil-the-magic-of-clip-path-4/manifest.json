@@ -1,0 +1,157 @@
+{
+  "id": "technique/map-emil-the-magic-of-clip-path-4",
+  "name": "比较图保持像素空间一致",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "slider"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/the-magic-of-clip-path",
+      "articleUrl": "https://emilkowal.ski/ui/the-magic-of-clip-path",
+      "author": "Emil Kowalski",
+      "section": "Comparison Sliders",
+      "sectionId": "comparison-sliders",
+      "locator": "https://emilkowal.ski/ui/the-magic-of-clip-path#comparison-sliders",
+      "verification": "article",
+      "sectionHash": "e546f3321231951da14610c71fc098b83d370e0ac8b893f648a85edd04e62d9a",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/manifest.json",
+  "rulePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/rule.md",
+  "summary": "作者使用裁切改变比较图的可见比例，避免上下图各自缩放或重新排版。",
+  "implementationFiles": [
+    "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/Component.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/recommended/Demo.jsx",
+    "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/styles.css",
+    "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@img-comparison-slider/react",
+      "version": "8.0.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动图像中线或使用方向键，对照原片和灰度校样的同一像素。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-emil-the-magic-of-clip-path-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-emil-the-magic-of-clip-path-4/recommended",
+      "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/recommended/Demo.jsx",
+      "description": "拖动图像中线或使用方向键，对照原片和灰度校样的同一像素。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-emil-the-magic-of-clip-path-4/avoid",
+      "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/avoid/Demo.jsx",
+      "description": "两侧图像的裁切焦点不一致。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-emil-the-magic-of-clip-path-4/comparison",
+      "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/comparison/Demo.jsx",
+      "description": "拖动图像中线或使用方向键，对照原片和灰度校样的同一像素。 对照观察：两侧图像的裁切焦点不一致。"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "@img-comparison-slider/react": "8.0.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "同像素印样对比滑块",
+    "operation": "拖动图像中线或使用方向键，对照原片和灰度校样的同一像素。",
+    "avoid": "两侧图像的裁切焦点不一致。",
+    "libraryBindings": [
+      "@img-comparison-slider/react#ImgComparisonSlider"
+    ],
+    "stock": "@img-comparison-slider/react#ImgComparisonSlider",
+    "stockEvidence": "成品 img-comparison-slider 管理阴影 DOM、键盘、拖动和双图裁切。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/implementation/Component.jsx#SameCoordinateProof",
+    "report": "reports/component-interactions/index.html#rule-55",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "principle/map-wxad-making-fun-interfaces-4",
+  "name": "让确认页的视觉重点回到动作",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/making-fun-interfaces",
+      "articleUrl": "https://wxad.design/abc/making-fun-interfaces",
+      "author": "Aragakey.",
+      "section": "确认",
+      "sectionId": "确认",
+      "locator": "https://wxad.design/abc/making-fun-interfaces#%E7%A1%AE%E8%AE%A4",
+      "verification": "article",
+      "sectionHash": "631552e6a8810946de0355752fde01b28e1604af0fa2a584fdb5d3e564c9a853",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-making-fun-interfaces-4/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-making-fun-interfaces-4/rule.md",
+  "summary": "作者减弱投票确认气泡的色彩和高亮，让底部按钮成为下一步入口。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-making-fun-interfaces-4/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-making-fun-interfaces-4/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "修改稿名、预览送印摘要并确认签发，核对最终签发对象。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fun-interfaces-4/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fun-interfaces-4/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fun-interfaces-4/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fun-interfaces-4/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fun-interfaces-4/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-making-fun-interfaces-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-making-fun-interfaces-4/recommended",
+      "knowledgeId": "principle/map-wxad-making-fun-interfaces-4",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/recommended/Demo.jsx",
+      "description": "修改稿名、预览送印摘要并确认签发，核对最终签发对象。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-making-fun-interfaces-4/avoid",
+      "knowledgeId": "principle/map-wxad-making-fun-interfaces-4",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/avoid/Demo.jsx",
+      "description": "让取消动作承担主要视觉权重，签发入口被压低。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-making-fun-interfaces-4/comparison",
+      "knowledgeId": "principle/map-wxad-making-fun-interfaces-4",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/comparison/Demo.jsx",
+      "description": "修改稿名、预览送印摘要并确认签发，核对最终签发对象。 对照观察：让取消动作承担主要视觉权重，签发入口被压低。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "稿件签发就地确认器",
+    "operation": "修改稿名、预览送印摘要并确认签发，核对最终签发对象。",
+    "avoid": "让取消动作承担主要视觉权重，签发入口被压低。",
+    "libraryBindings": [
+      "antd#Popconfirm"
+    ],
+    "stock": "antd#Popconfirm",
+    "stockEvidence": "Popconfirm 负责就地摘要、弹层定位、取消及确认按钮，项目只存稿名与签发记录。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-making-fun-interfaces-4/implementation/Component.jsx#IssueSignoff",
+    "report": "reports/component-interactions/index.html#rule-37",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

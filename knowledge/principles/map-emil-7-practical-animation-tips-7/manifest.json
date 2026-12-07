@@ -1,0 +1,151 @@
+{
+  "id": "principle/map-emil-7-practical-animation-tips-7",
+  "name": "时长由任务频率和对象决定",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/7-practical-animation-tips",
+      "articleUrl": "https://emilkowal.ski/ui/7-practical-animation-tips",
+      "author": "Emil Kowalski",
+      "section": "6. Keep your animations fast",
+      "sectionId": "6.-keep-your-animations-fast",
+      "locator": "https://emilkowal.ski/ui/7-practical-animation-tips#6.-keep-your-animations-fast",
+      "verification": "article",
+      "sectionHash": "4b327e8f288d5b38172593552b576a379c51e9ff90c5b2f8bf566b3b2bd73589",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-7-practical-animation-tips-7/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-7-practical-animation-tips-7/rule.md",
+  "summary": "作者强调交互动效应保持短促，通过比较快慢判断等待感。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-7-practical-animation-tips-7/implementation/Component.jsx",
+    "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-emil-7-practical-animation-tips-7/implementation/styles.css",
+    "knowledge/principles/map-emil-7-practical-animation-tips-7/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择快速浏览或首次展开，开合工单参数并读取真实经过时间。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-7-practical-animation-tips-7/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-7-practical-animation-tips-7/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-7-practical-animation-tips-7/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-7-practical-animation-tips-7/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-7-practical-animation-tips-7/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-7-practical-animation-tips-7/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-7-practical-animation-tips-7/recommended",
+      "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/recommended/Demo.jsx",
+      "description": "选择快速浏览或首次展开，开合工单参数并读取真实经过时间。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-7-practical-animation-tips-7/avoid",
+      "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/avoid/Demo.jsx",
+      "description": "两类任务均使用较长展开时间。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-7-practical-animation-tips-7/comparison",
+      "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/comparison/Demo.jsx",
+      "description": "选择快速浏览或首次展开，开合工单参数并读取真实经过时间。 对照观察：两类任务均使用较长展开时间。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "工单参数开合计时器",
+    "operation": "选择快速浏览或首次展开，开合工单参数并读取真实经过时间。",
+    "avoid": "两类任务均使用较长展开时间。",
+    "libraryBindings": [
+      "@mui/material/Accordion#Accordion",
+      "@mui/material/AccordionDetails#AccordionDetails",
+      "@mui/material/AccordionSummary#AccordionSummary"
+    ],
+    "stock": "@mui/material/Accordion#Accordion",
+    "stockEvidence": "MUI Accordion 的 Collapse 内置开合、可访问性及结束回调；应用只计时。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-emil-7-practical-animation-tips-7/implementation/Component.jsx#ProofTiming",
+    "report": "reports/component-interactions/index.html#rule-58",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

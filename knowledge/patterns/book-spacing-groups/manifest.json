@@ -1,0 +1,209 @@
+{
+  "id": "pattern/book-spacing-groups",
+  "name": "间距分组",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "card",
+    "form",
+    "input",
+    "table"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-input-inset",
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 83,
+      "pdfPage": 92,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=92",
+      "evidenceReference": "spacing-group",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 84,
+      "pdfPage": 93,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=93",
+      "evidenceReference": "visual/form-gaps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-spacing-groups/manifest.json",
+  "rulePath": "knowledge/patterns/book-spacing-groups/rule.md",
+  "summary": "相邻信息的组内间距应明显小于分组外间距。",
+  "implementationFiles": [
+    "knowledge/patterns/book-spacing-groups/implementation/Component.jsx",
+    "knowledge/patterns/book-spacing-groups/examples/recommended/Demo.jsx",
+    "knowledge/patterns/book-spacing-groups/implementation/styles.css",
+    "knowledge/patterns/book-spacing-groups/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在设置树中打开通知与导出分支，选择其中具体子项。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-spacing-groups/recommended",
+      "knowledgeId": "pattern/book-spacing-groups",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-spacing-groups/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-spacing-groups/examples/recommended/Demo.jsx",
+      "description": "在设置树中打开通知与导出分支，选择其中具体子项。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-spacing-groups/avoid",
+      "knowledgeId": "pattern/book-spacing-groups",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-spacing-groups/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-spacing-groups/examples/avoid/Demo.jsx",
+      "description": "子项缺少体现归属的缩进。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-spacing-groups/comparison",
+      "knowledgeId": "pattern/book-spacing-groups",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-spacing-groups/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-spacing-groups/examples/comparison/Demo.jsx",
+      "description": "在设置树中打开通知与导出分支，选择其中具体子项。 对照观察：子项缺少体现归属的缩进。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--book-spacing-groups/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-spacing-groups/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-spacing-groups/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--book-spacing-groups/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--book-spacing-groups/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--book-spacing-groups/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可展开设置分组树",
+    "operation": "在设置树中打开通知与导出分支，选择其中具体子项。",
+    "avoid": "子项缺少体现归属的缩进。",
+    "libraryBindings": [
+      "react-aria-components#Button",
+      "react-aria-components#Tree",
+      "react-aria-components#TreeItem",
+      "react-aria-components#TreeItemContent"
+    ],
+    "stock": "react-aria-components#Tree",
+    "stockEvidence": "React Aria Tree"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/book-spacing-groups/implementation/Component.jsx#SettingsTree",
+    "report": "reports/component-interactions/index.html#rule-122",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "principle/book-level-up",
+  "name": "观察意外的决定并重建验证",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch9",
+      "printedPage": 216,
+      "pdfPage": 232,
+      "sectionTitle": "提升等级",
+      "locator": "local-book:refactoring-ui-book#page=232",
+      "evidenceReference": "level-up",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch9",
+      "printedPage": 218,
+      "pdfPage": 235,
+      "sectionTitle": "提升等级",
+      "locator": "local-book:refactoring-ui-book#page=235",
+      "evidenceReference": "visual/rebuild-details",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-level-up/manifest.json",
+  "rulePath": "knowledge/principles/book-level-up/rule.md",
+  "summary": "遇到优秀设计时找自己想不到的决定，独立重建一小段，再比较线高、裁切、阴影和字距。",
+  "implementationFiles": [
+    "knowledge/principles/book-level-up/implementation/Component.jsx",
+    "knowledge/principles/book-level-up/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-level-up/implementation/styles.css",
+    "knowledge/principles/book-level-up/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-ace",
+      "version": "15.0.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "编辑字距声明或试排预设，撤销再重做，并对照真实排印稿。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-level-up/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-level-up/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-level-up/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-level-up/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-level-up/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-level-up/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-level-up/recommended",
+      "knowledgeId": "principle/book-level-up",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-level-up/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-level-up/examples/recommended/Demo.jsx",
+      "description": "编辑字距声明或试排预设，撤销再重做，并对照真实排印稿。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-level-up/avoid",
+      "knowledgeId": "principle/book-level-up",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-level-up/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-level-up/examples/avoid/Demo.jsx",
+      "description": "声明改变，样张仍保持默认字距。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-level-up/comparison",
+      "knowledgeId": "principle/book-level-up",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-level-up/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-level-up/examples/comparison/Demo.jsx",
+      "description": "编辑字距声明或试排预设，撤销再重做，并对照真实排印稿。 对照观察：声明改变，样张仍保持默认字距。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-ace": "15.0.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "可回放的样张样式编辑器",
+    "operation": "编辑字距声明或试排预设，撤销再重做，并对照真实排印稿。",
+    "avoid": "声明改变，样张仍保持默认字距。",
+    "libraryBindings": [
+      "react-ace#AceEditor"
+    ],
+    "stock": "react-ace#AceEditor",
+    "stockEvidence": "Ace 的编辑器和 UndoManager 记录、撤销和重做实际编辑。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-level-up/implementation/Component.jsx#TypeStyleHistory",
+    "report": "reports/component-interactions/index.html#rule-120",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

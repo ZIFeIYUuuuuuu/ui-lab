@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UI Lab · 动态研究</title><link rel="icon" href="/workbench/mark.png"><link rel="stylesheet" href="./style.css?edition=studio-fast"></head>
+<body><header><a class="brand" href="/workbench/"><img src="/workbench/mark.png" alt="">UI Lab</a><span class="series">Motion studies</span><nav aria-label="选择演示"><button id="life-tab" aria-pressed="true">01　生命游戏</button><button id="layers-tab" aria-pressed="false">02　网页图层</button></nav></header>
+<main><section class="intro"><div><p class="eyebrow" id="super"></p><h1 id="heading"></h1><p class="description" id="description"></p></div><div class="readout"><span class="eyebrow" id="metric-label"></span><strong id="metric"></strong><small id="metric-sub"></small></div></section>
+<section class="instrument" aria-label="动态演示"><div class="screen" id="screen"><canvas id="life" aria-label="康威生命游戏的逐代演算"></canvas><div id="layers" hidden><div id="mount"><div id="plane">
+<div class="atlas-sheet">
+  <div class="atlas-head"><div class="site-nav"><a class="site-brand" href="/workbench/" target="_blank"><img src="/workbench/mark.png" alt=""> UI Lab</a><a href="/workbench/projects/?connect=1" target="_blank">立即使用 ↗</a><a href="/workbench/terms/" target="_blank">知识库</a><a href="/workbench/projects/" target="_blank" aria-current="page">项目库</a></div></div>
+  <div class="atlas-title"><div><small>UI LAB　/　PROJECTS</small><h2>项目库</h2></div></div>
+  <div class="atlas-index"><span>本地项目</span><span>03 / PROJECTS</span></div>
+  <div class="atlas-list">
+    <a class="atlas-row" href="/workbench/studio/?project=signal" target="_blank"><img src="assets/signal-thumb.webp" alt=""><div><small>WEBGL　/　场景</small><h3>MESSAGE</h3><p>Den of Wolves</p></div><b>↗</b></a>
+    <a class="atlas-row" href="/workbench/terms/" target="_blank"><img src="assets/terms-thumb.webp" alt=""><div><small>MOTION　/　知识库</small><h3>动效词库</h3><p>查词与交互案例</p></div><b>↗</b></a>
+  </div>
+  <div class="atlas-foot"><span>UI Lab</span><a href="/workbench/projects/" target="_blank">进入项目库　↗</a></div>
+</div>
+<div id="socket"></div><article id="object" aria-label="选中的肖像图册项目卡"><div id="art"><img id="portrait-photo" src="assets/portrait.webp" alt="Grace Hopper 肖像"></div><span id="type">PORTRAIT　/　001</span><h3 id="name">肖像图册</h3><span id="author">Grace Hopper</span><span id="period" aria-hidden="true">GH</span><a id="unit" href="/workbench/studio/?project=portrait" target="_blank">打开项目　↗</a></article>
+</div></div></div>
+<div class="stage-title"><i></i><span id="stage-label"></span></div><div class="stage-detail" id="stage-detail"></div></div>
+<label id="timeline" hidden><span>运镜进度</span><input id="scrub" type="range" min="0" max="696" step="1" value="0" aria-label="拖动预览整页拆解"></label><div class="transport"><div class="playback"><button id="play">暂停</button><button id="next"></button><button id="reset" aria-label="从头重播" title="从头重播">↺</button></div><div class="instrument-value" id="instrument-value"></div><button id="switch"></button></div></section>
+<footer><div id="credit"></div><a href="#sources" id="open-sources">素材与出处 ↗</a></footer></main>
+<dialog id="sources"><form method="dialog"><button aria-label="关闭">×</button></form><h2>素材与出处</h2><p>第一幕读取公开 RLE 图案，按康威生命游戏规则在浏览器中演算。滑翔机每四代平移一格，滑翔机枪每三十代发射一台滑翔机。</p><p><a href="https://copy.sh/life/examples/glider.rle" target="_blank" rel="noreferrer">Richard K. Guy · Glider ↗</a><br><a href="https://copy.sh/life/examples/gosperglidergun.rle" target="_blank" rel="noreferrer">Bill Gosper · Gosper glider gun ↗</a></p><p>第二幕是 UI Lab 项目库风格的演示页。标志、首页点阵取景、Grace Hopper 照片和两个项目缩略图均取自本机 UI Lab。六种卡片排版专为这次动效制作。</p><p><a href="/workbench/studio/?project=portrait" target="_blank">打开真实肖像项目 ↗</a><br><a href="https://wxad.design/abc/" target="_blank" rel="noreferrer">节奏参考 · 设计垂点首篇封面 ↗</a></p></dialog>
+<script type="module" src="./demo.js?edition=studio-fast"></script></body></html>

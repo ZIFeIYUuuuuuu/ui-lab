@@ -1,0 +1,152 @@
+{
+  "id": "principle/map-emil-good-vs-great-animations-3",
+  "name": "曲线要匹配进入和在场移动",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/good-vs-great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+      "author": "Emil Kowalski",
+      "section": "Use the right easing",
+      "sectionId": "use-the-right-easing",
+      "locator": "https://emilkowal.ski/ui/good-vs-great-animations#use-the-right-easing",
+      "verification": "article",
+      "sectionHash": "40fee6ad537924eaed041bb6f2afe039817b857d954c2b8802b963bae74598c7",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-good-vs-great-animations-3/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-good-vs-great-animations-3/rule.md",
+  "summary": "作者用已在画面的对象解释加速然后减速，常见的进入场景则优先考虑快速响应。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-good-vs-great-animations-3/implementation/Component.jsx",
+    "knowledge/principles/map-emil-good-vs-great-animations-3/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-emil-good-vs-great-animations-3/implementation/styles.css",
+    "knowledge/principles/map-emil-good-vs-great-animations-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@splidejs/react-splide",
+      "version": "0.7.12",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换进入与在场移动，往返查看印张并比较曲线减速。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-3/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-3/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-3/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-3/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-3/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-good-vs-great-animations-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-3/recommended",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/recommended/Demo.jsx",
+      "description": "切换进入与在场移动，往返查看印张并比较曲线减速。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-3/avoid",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/avoid/Demo.jsx",
+      "description": "两种动作都使用匀速。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-good-vs-great-animations-3/comparison",
+      "knowledgeId": "principle/map-emil-good-vs-great-animations-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/comparison/Demo.jsx",
+      "description": "切换进入与在场移动，往返查看印张并比较曲线减速。 对照观察：两种动作都使用匀速。"
+    }
+  ],
+  "runtimeVersions": {
+    "@splidejs/react-splide": "0.7.12",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "印张移动曲线校样",
+    "operation": "切换进入与在场移动，往返查看印张并比较曲线减速。",
+    "avoid": "两种动作都使用匀速。",
+    "libraryBindings": [
+      "@splidejs/react-splide#Splide",
+      "@splidejs/react-splide#SplideSlide"
+    ],
+    "stock": "@splidejs/react-splide#Splide",
+    "stockEvidence": "Splide 自带渐入、横向滑动、曲线插值、位置约束与完成回调。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-emil-good-vs-great-animations-3/implementation/Component.jsx#PlateMotion",
+    "report": "reports/component-interactions/index.html#rule-62",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-good-vs-great-animations-2",
+    "name": "浮层从真实触发位置生长",
+    "componentTypes": [
+      "button",
+      "popover"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "spatial-relationships",
+      "applicability": "触发器旁的弹出元素有明确定点时",
+      "implementation": "根据实际放置侧和箭头位置设置 transform-origin，翻转后同步更新。",
+      "tradeOff": "远程触发、无固定锚点或边界翻转需要回退。",
+      "counterexample": "菜单在按钮上方翻转后，动画仍从离按钮最远的上边生长。"
+    },
+    "kind": "principle",
+    "description": "作者以菜单与触发按钮的关系说明缩放锚点应指向来源，并指出中间起始点会削弱联系。",
+    "rationale": "根据实际放置侧和箭头位置设置 transform-origin，翻转后同步更新。",
+    "applicableScenarios": [
+      "触发器旁的弹出元素有明确定点时"
+    ],
+    "unsuitableScenarios": [
+      "菜单在按钮上方翻转后，动画仍从离按钮最远的上边生长。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/good-vs-great-animations",
+        "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+        "author": "Emil Kowalski",
+        "section": "Origin-aware animations",
+        "sectionId": "origin-aware-animations",
+        "locator": "https://emilkowal.ski/ui/good-vs-great-animations#origin-aware-animations",
+        "verification": "article",
+        "sectionHash": "64c941c01ecd42e100277e5480ba87e95fde29c208038b98ef7b672156fb4775",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "bf1d8c8be06ab3727ed1ac82bfa3b73d4c45297f9067c9906b0f7827ab6ce37b",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/good-vs-great-animations",
+      "articleUrl": "https://emilkowal.ski/ui/good-vs-great-animations",
+      "author": "Emil Kowalski",
+      "section": "Origin-aware animations",
+      "sectionId": "origin-aware-animations",
+      "locator": "https://emilkowal.ski/ui/good-vs-great-animations#origin-aware-animations",
+      "verification": "article",
+      "sectionHash": "64c941c01ecd42e100277e5480ba87e95fde29c208038b98ef7b672156fb4775",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

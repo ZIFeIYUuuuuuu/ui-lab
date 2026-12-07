@@ -1,0 +1,117 @@
+{
+  "original": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "桌面端 Drawer",
+      "sectionId": "桌面端-drawer",
+      "locator": "https://wxad.design/abc/drawer#%E6%A1%8C%E9%9D%A2%E7%AB%AF-drawer",
+      "verification": "article",
+      "sectionHash": "b1324033e9d4ea766a4647f1a801987d61d40f9d12b4eed7327f0ef958a13d7a",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "originalRecord": {
+    "id": "pattern/floating-drawer",
+    "kind": "pattern",
+    "name": "悬浮抽屉",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "drawer"
+    ],
+    "description": "带屏幕边距和遮罩的抽屉让独立子页面的承载层更清晰。",
+    "visualCharacteristics": [
+      "面板和窗口边缘保留间隙",
+      "遮罩与面板形成层级"
+    ],
+    "interactionCharacteristics": [
+      "原页面在抽屉后保持上下文"
+    ],
+    "applicableScenarios": [
+      "独立内容",
+      "相对完整的子流程"
+    ],
+    "constraints": [
+      "临时反馈和简单操作优先衡量是否需要独立承载层"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "constraints": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/drawer",
+        "articleUrl": "https://wxad.design/abc/drawer",
+        "author": "Aragakey.",
+        "section": "桌面端 Drawer",
+        "sectionId": "桌面端-drawer",
+        "locator": "https://wxad.design/abc/drawer#%E6%A1%8C%E9%9D%A2%E7%AB%AF-drawer",
+        "verification": "article",
+        "sectionHash": "b1324033e9d4ea766a4647f1a801987d61d40f9d12b4eed7327f0ef958a13d7a",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "a5b171071e95b0c8a150f93561d00988c6d14670f37c7c828103de85ebda587c",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "engineeringNotes": "rule.md 中实现、约束和参数若无明确原始定位，均为本次工程推导；不改写原始审核等级。",
+  "thirdPartyLibraries": [
+    {
+      "name": "vaul",
+      "version": "1.1.2",
+      "license": "MIT",
+      "github": "https://github.com/emilkowalski/vaul",
+      "documentation": "https://vaul.emilkowal.ski",
+      "checkedAt": "2026-12-01",
+      "status": "INTEGRATED_CHROMIUM_VERIFIED",
+      "licensePath": "libraries/vaul/LICENSE",
+      "peerDependencies": {
+        "react": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc",
+        "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc"
+      },
+      "maintenanceNote": "不再积极维护（官方 README）；固定版本作为历史实践参考。",
+      "checks": [
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE.md",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/LICENSE",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/emilkowalski/vaul/main/README.md",
+          "httpStatus": 200
+        }
+      ],
+      "limitations": "仅验收 Chromium；真实 iOS 软键盘、读屏与其他浏览器未验证。",
+      "actualUsage": [
+        {
+          "knowledgeId": "pattern/floating-drawer",
+          "path": "knowledge/patterns/floating-drawer/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/drawer-dismiss",
+          "path": "knowledge/interactions/drawer-dismiss/implementation/Component.jsx"
+        }
+      ],
+      "verificationReport": "reports/acceptance-results.json"
+    }
+  ],
+  "currentAccessChecks": [
+    {
+      "url": "https://wxad.design/abc/drawer",
+      "status": "ACCESSIBLE"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "technique/map-emil-building-a-drawer-component-4",
+  "name": "拖拽高频更新走小范围渲染",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "drawer"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Drag gesture",
+      "sectionId": "drag-gesture",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#drag-gesture",
+      "verification": "article",
+      "sectionHash": "122b54e7ca07c8e8d1e5fe73180023adbc6291d0cf8cc4947f6f3f650e4b82ca",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-emil-building-a-drawer-component-4/manifest.json",
+  "rulePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/rule.md",
+  "summary": "作者在较长列表中观察拖拽卡顿，通过避免大量内容随手势更新减轻开销。",
+  "implementationFiles": [
+    "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/Component.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/recommended/Demo.jsx",
+    "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/styles.css",
+    "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "react-draggable",
+      "version": "4.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "打开工单并横拖把手，松开后比较指针更新与真实列表提交。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/technique--map-emil-building-a-drawer-component-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-emil-building-a-drawer-component-4/recommended",
+      "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/recommended/Demo.jsx",
+      "description": "打开工单并横拖把手，松开后比较指针更新与真实列表提交。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-emil-building-a-drawer-component-4/avoid",
+      "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/avoid/Demo.jsx",
+      "description": "每一步拖动都更新父组件并重新提交列表。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-emil-building-a-drawer-component-4/comparison",
+      "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/comparison/Demo.jsx",
+      "description": "打开工单并横拖把手，松开后比较指针更新与真实列表提交。 对照观察：每一步拖动都更新父组件并重新提交列表。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-draggable": "4.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "装订工单拖动提交仪",
+    "operation": "打开工单并横拖把手，松开后比较指针更新与真实列表提交。",
+    "avoid": "每一步拖动都更新父组件并重新提交列表。",
+    "libraryBindings": [
+      "react-draggable#Draggable",
+      "virtual:fieldnotes-catalog#entries.length",
+      "virtual:fieldnotes-catalog#entries.map",
+      "virtual:fieldnotes-catalog#entries.slice"
+    ],
+    "stock": "react-draggable#Draggable",
+    "stockEvidence": "Draggable 完整托管鼠标、触摸、位移和边界；React 生命周期只统计提交。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/Component.jsx#WorkOrderTrack",
+    "report": "reports/component-interactions/index.html#rule-59",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

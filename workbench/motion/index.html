@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>动效实验室</title
+  ><link rel="stylesheet" href="../terms/style.css" />
+  <header>
+    <a href="/workbench/">← UI Lab 首页</a><a href="../terms/">查动效词</a>
+  </header>
+  <main>
+    <h1>动效实验室</h1>
+    <form>
+      <label
+        >任务
+        <select id="mode">
+          <option>复刻</option>
+          <option>优化</option>
+          <option>补动效</option>
+        </select></label
+      >
+      <p>
+        <label
+          >参考案例
+          <select id="term" style="max-width: 100%"></select
+        ></label>
+        <a id="demo">操作参考 ↗</a>
+      </p>
+      <p>
+        <label
+          >自己的参考素材（可选）<input
+            type="file"
+            accept="image/*,video/*"
+            id="file"
+        /></label>
+      </p>
+      <div id="media"></div>
+      <label id="source" hidden
+        >已有页面
+        <select id="parent"></select
+      ></label>
+      <p>
+        <label
+          >你希望发生什么？<textarea
+            id="intent"
+            required
+            rows="3"
+            placeholder="点开肖像时跟着照片展开，按 Esc 回到同一张图。"
+          ></textarea>
+        </label>
+      </p>
+      <button>交给 Codex</button
+      ><button value="handoff">在已有 Codex 对话执行</button>
+    </form>
+    <p id="message" role="status"></p>
+    <h2>本地结果</h2>
+    <div id="jobs"></div>
+  </main>
+  <script type="module" src="./motion.js"></script>
+</html>

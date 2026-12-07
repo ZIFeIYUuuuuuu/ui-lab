@@ -1,0 +1,182 @@
+{
+  "id": "principle/book-fewer-borders",
+  "name": "先试间距、背景差和阴影做分隔",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card",
+    "table",
+    "dialog"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 206,
+      "pdfPage": 222,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=222",
+      "evidenceReference": "fewer-borders",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 209,
+      "pdfPage": 225,
+      "sectionTitle": "减少边框",
+      "locator": "local-book:refactoring-ui-book#page=225",
+      "evidenceReference": "visual/border-alternatives",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-fewer-borders/manifest.json",
+  "rulePath": "knowledge/principles/book-fewer-borders/rule.md",
+  "summary": "共同的表面差异和适当间距可代替重复边线；边界仍不清晰时保留必要线条。",
+  "implementationFiles": [
+    "knowledge/principles/book-fewer-borders/implementation/Component.jsx",
+    "knowledge/principles/book-fewer-borders/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-fewer-borders/implementation/styles.css",
+    "knowledge/principles/book-fewer-borders/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/Details.jsx",
+    "knowledge/shared/quality-book/details.css"
+  ],
+  "libraries": [
+    {
+      "name": "@headlessui/react",
+      "version": "2.2.10",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在当前稿和历史版本间切换，观察分区如何保持可读。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-fewer-borders/recommended",
+      "knowledgeId": "principle/book-fewer-borders",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-fewer-borders/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-fewer-borders/examples/recommended/Demo.jsx",
+      "description": "在当前稿和历史版本间切换，观察分区如何保持可读。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-fewer-borders/avoid",
+      "knowledgeId": "principle/book-fewer-borders",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-fewer-borders/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-fewer-borders/examples/avoid/Demo.jsx",
+      "description": "大量边框与内容争夺视觉重量。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-fewer-borders/comparison",
+      "knowledgeId": "principle/book-fewer-borders",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-fewer-borders/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-fewer-borders/examples/comparison/Demo.jsx",
+      "description": "在当前稿和历史版本间切换，观察分区如何保持可读。 对照观察：大量边框与内容争夺视觉重量。"
+    }
+  ],
+  "runtimeVersions": {
+    "@headlessui/react": "2.2.10",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-fewer-borders/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-fewer-borders/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-fewer-borders/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-fewer-borders/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-fewer-borders/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-fewer-borders/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "低边框分栏阅读器",
+    "operation": "在当前稿和历史版本间切换，观察分区如何保持可读。",
+    "avoid": "大量边框与内容争夺视觉重量。",
+    "libraryBindings": [
+      "@headlessui/react#Tab",
+      "@headlessui/react#TabGroup",
+      "@headlessui/react#TabList",
+      "@headlessui/react#TabPanel",
+      "@headlessui/react#TabPanels"
+    ],
+    "stock": "@headlessui/react#TabGroup",
+    "stockEvidence": "Headless UI TabGroup"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/Details.jsx#ReducedBorders",
+    "report": "reports/component-interactions/index.html#rule-118",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

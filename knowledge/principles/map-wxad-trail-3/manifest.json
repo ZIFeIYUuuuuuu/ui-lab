@@ -1,0 +1,154 @@
+{
+  "id": "principle/map-wxad-trail-3",
+  "name": "用不同响应速度表现拖尾",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/trail",
+      "articleUrl": "https://wxad.design/abc/trail",
+      "author": "Aragakey.",
+      "section": "不是 2 个元素，而是同个元素的 2 个端点",
+      "sectionId": "不是-2-个元素，而是同个元素的-2-个端点",
+      "locator": "https://wxad.design/abc/trail#%E4%B8%8D%E6%98%AF-2-%E4%B8%AA%E5%85%83%E7%B4%A0%EF%BC%8C%E8%80%8C%E6%98%AF%E5%90%8C%E4%B8%AA%E5%85%83%E7%B4%A0%E7%9A%84-2-%E4%B8%AA%E7%AB%AF%E7%82%B9",
+      "verification": "article",
+      "sectionHash": "90b36fe9df96d2de04074bbd3f45b77de37c99709935867edcb37ad5084edea4",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-trail-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-trail-3/rule.md",
+  "summary": "示例以快速近端和迟缓远端塑造同一本体的惯性拉伸。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-trail-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-trail-3/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-trail-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-trail-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "cursor-effects",
+      "version": "1.0.18",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "快速折返比较光标与拖尾，再停笔并重新启用。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-trail-3/recommended",
+      "knowledgeId": "principle/map-wxad-trail-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-trail-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/recommended/Demo.jsx",
+      "description": "快速折返比较光标与拖尾，再停笔并重新启用。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-trail-3/avoid",
+      "knowledgeId": "principle/map-wxad-trail-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-trail-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/avoid/Demo.jsx",
+      "description": "减少跟随节点并让它们贴近输入，拖尾几乎消失。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-trail-3/comparison",
+      "knowledgeId": "principle/map-wxad-trail-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-trail-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/comparison/Demo.jsx",
+      "description": "快速折返比较光标与拖尾，再停笔并重新启用。 对照观察：减少跟随节点并让它们贴近输入，拖尾几乎消失。"
+    }
+  ],
+  "runtimeVersions": {
+    "cursor-effects": "1.0.18",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--map-wxad-trail-3/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-wxad-trail-3/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-wxad-trail-3/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--map-wxad-trail-3/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--map-wxad-trail-3/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--map-wxad-trail-3/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "书写拖尾纸面",
+    "operation": "快速折返比较光标与拖尾，再停笔并重新启用。",
+    "avoid": "减少跟随节点并让它们贴近输入，拖尾几乎消失。",
+    "libraryBindings": [
+      "cursor-effects#trailingCursor"
+    ],
+    "stock": "cursor-effects#trailingCursor",
+    "stockEvidence": "trailingCursor 自行监听输入、绘制画布、推进粒子及销毁。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-trail-3/implementation/Component.jsx#TrailProof",
+    "report": "reports/component-interactions/index.html#rule-47",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

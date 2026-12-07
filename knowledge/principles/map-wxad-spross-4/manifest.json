@@ -1,0 +1,151 @@
+{
+  "id": "principle/map-wxad-spross-4",
+  "name": "浮层避让容器边界",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "popover"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "自动翻转与偏移",
+      "sectionId": "自动翻转与偏移",
+      "locator": "https://wxad.design/abc/spross#%E8%87%AA%E5%8A%A8%E7%BF%BB%E8%BD%AC%E4%B8%8E%E5%81%8F%E7%A7%BB",
+      "verification": "article",
+      "sectionHash": "ed87c409e9f4379a624079801e7c916f63c97fde1efbba01832f377000d3a0f8",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-spross-4/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-spross-4/rule.md",
+  "summary": "作者显示浮层翻转主轴、沿另一轴偏移，箭头同步回指目标。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-spross-4/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-spross-4/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-spross-4/implementation/styles.css",
+    "knowledge/principles/map-wxad-spross-4/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "把触发器移到右下角再打开菜单，观察标签列表能否避开容器边界。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-spross-4/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-spross-4/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-spross-4/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-spross-4/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-spross-4/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-spross-4/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-spross-4/recommended",
+      "knowledgeId": "principle/map-wxad-spross-4",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-spross-4/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-spross-4/examples/recommended/Demo.jsx",
+      "description": "把触发器移到右下角再打开菜单，观察标签列表能否避开容器边界。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-spross-4/avoid",
+      "knowledgeId": "principle/map-wxad-spross-4",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-spross-4/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-spross-4/examples/avoid/Demo.jsx",
+      "description": "取消自动避让，边缘处的菜单被裁切。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-spross-4/comparison",
+      "knowledgeId": "principle/map-wxad-spross-4",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-spross-4/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-spross-4/examples/comparison/Demo.jsx",
+      "description": "把触发器移到右下角再打开菜单，观察标签列表能否避开容器边界。 对照观察：取消自动避让，边缘处的菜单被裁切。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "受限画布标签菜单",
+    "operation": "把触发器移到右下角再打开菜单，观察标签列表能否避开容器边界。",
+    "avoid": "取消自动避让，边缘处的菜单被裁切。",
+    "libraryBindings": [
+      "antd#Dropdown"
+    ],
+    "stock": "antd#Dropdown",
+    "stockEvidence": "Ant Dropdown 负责受限容器里的择边、箭头、开关与菜单选项。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-spross-4/implementation/Component.jsx#EdgeLabelMenu",
+    "report": "reports/component-interactions/index.html#rule-45",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

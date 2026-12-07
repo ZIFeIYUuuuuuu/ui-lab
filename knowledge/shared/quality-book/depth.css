@@ -1,0 +1,22 @@
+.qdepth-board { margin-top: 9px; background: #dbe7db; border-radius: 9px; min-height: 95px; padding: 19px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.qdepth-board[data-dark=true] { background: #314638; }
+.qdepth-lip, .qdepth-well, .qdepth-folio, .qdepth-flier { border-radius: 7px; padding: 8px 11px; color: #214736; }
+.qdepth-lip { background: #e7f1e4; box-shadow: inset calc(-1px * var(--light-x)) 1px #fff9, calc(4px * var(--light-x)) 5px 9px #20382d42; }
+.qdepth-well { background: #d2e2d3; box-shadow: inset calc(3px * var(--recess-x)) 4px 6px #223b2e44, inset calc(-1px * var(--recess-x)) -1px #fff8; }
+.qdepth-folio, .qdepth-flier { background: #f5f9f0; }
+.qdepth-height { position: relative; min-height: 113px; }
+.qdepth-base { color: #537365; }
+.qdepth-flier { position: absolute; right: 20px; top: 28px; }
+.fn-lab .qdepth-push { background: #e8f1e7; box-shadow: inset 0 1px #fff, 0 6px 8px #233d3150; }
+.fn-lab .qdepth-push[aria-pressed=true] { background: #d8e6d9; box-shadow: inset 0 3px 7px #283d3460; }
+.fn-lab .qdepth-push[data-fixed=true] { box-shadow: 0 3px 6px #233d3140; }
+.qdepth-overlay { background: #f8fcf7; padding: 9px; border-radius: 7px; position: relative; }
+.qdepth-overlay[data-separation=true] { box-shadow: 0 2px 3px #253f3240, 0 12px 20px #253f3244; }
+.qdepth-cross { margin-top: 8px; background: #eef3ec; min-height: 100px; border-radius: 8px; overflow: hidden; }
+.qdepth-banner { background: #2e563f; color: #fff; padding: 17px 12px; }
+.qdepth-badge { width: fit-content; position: relative; margin-block: 10px; margin-inline: 13px; padding: 6px 12px; background: #f7fbf5; border: 1px solid #759985; border-radius: 5px; }
+.qdepth-cross[data-joined=true] .qdepth-badge { margin-block-start: -15px; }
+.qdepth-card-layout { position: relative; display: grid; min-height: 90px; gap: 6px; background: #e7efe3; margin-top: 9px; padding: 12px; border-radius: 7px; }
+.qdepth-card-layout .qdepth-folio { align-self: center; max-width: 230px; padding-bottom: 28px; }
+.qdepth-ticket { position: absolute; left: 26px; bottom: 4px; background: #3d6a55; color: #fff; border-radius: 4px; padding: 5px 10px; box-shadow: 0 3px 7px #213c2f60; }
+.qdepth-card-layout[data-disjoint=true] .qdepth-ticket { position: static; width: fit-content; }

@@ -1,0 +1,158 @@
+{
+  "id": "principle/map-wxad-functional-motion-3",
+  "name": "切换顶级导航时保留浮层外壳",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "popover",
+    "navigation"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/functional-motion",
+      "articleUrl": "https://wxad.design/abc/functional-motion",
+      "author": "Aragakey.",
+      "section": "优雅的下拉导航：NavigationMenu",
+      "sectionId": "优雅的下拉导航：navigationmenu",
+      "locator": "https://wxad.design/abc/functional-motion#%E4%BC%98%E9%9B%85%E7%9A%84%E4%B8%8B%E6%8B%89%E5%AF%BC%E8%88%AA%EF%BC%9Anavigationmenu",
+      "verification": "article",
+      "sectionHash": "a6ff1012e03192650c53c407292659b41bb3f5872fba35fce38ee73aaaceef34",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-functional-motion-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-functional-motion-3/rule.md",
+  "summary": "相邻导航项之间可延续同一浮层并换内容，以维持浏览连续性。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-functional-motion-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-functional-motion-3/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-functional-motion-3/implementation/styles.css",
+    "knowledge/principles/map-wxad-functional-motion-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-navigation-menu",
+      "version": "1.4.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在文档、工具、团队之间切换，检查菜单面板外壳是否延续。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-functional-motion-3/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-functional-motion-3/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-functional-motion-3/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-functional-motion-3/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-functional-motion-3/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-functional-motion-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-functional-motion-3/recommended",
+      "knowledgeId": "principle/map-wxad-functional-motion-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-functional-motion-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-functional-motion-3/examples/recommended/Demo.jsx",
+      "description": "在文档、工具、团队之间切换，检查菜单面板外壳是否延续。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-functional-motion-3/avoid",
+      "knowledgeId": "principle/map-wxad-functional-motion-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-functional-motion-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-functional-motion-3/examples/avoid/Demo.jsx",
+      "description": "切换栏目时重建外壳。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-functional-motion-3/comparison",
+      "knowledgeId": "principle/map-wxad-functional-motion-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-functional-motion-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-functional-motion-3/examples/comparison/Demo.jsx",
+      "description": "在文档、工具、团队之间切换，检查菜单面板外壳是否延续。 对照观察：切换栏目时重建外壳。"
+    }
+  ],
+  "runtimeVersions": {
+    "@radix-ui/react-navigation-menu": "1.4.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "跨栏目共壳导航",
+    "operation": "在文档、工具、团队之间切换，检查菜单面板外壳是否延续。",
+    "avoid": "切换栏目时重建外壳。",
+    "libraryBindings": [
+      "@radix-ui/react-navigation-menu#Content",
+      "@radix-ui/react-navigation-menu#Item",
+      "@radix-ui/react-navigation-menu#Link",
+      "@radix-ui/react-navigation-menu#List",
+      "@radix-ui/react-navigation-menu#Root",
+      "@radix-ui/react-navigation-menu#Trigger",
+      "@radix-ui/react-navigation-menu#Viewport"
+    ],
+    "stock": "@radix-ui/react-navigation-menu#Root",
+    "stockEvidence": "Radix NavigationMenu"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-functional-motion-3/implementation/Component.jsx#SharedNavShell",
+    "report": "reports/component-interactions/index.html#rule-31",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

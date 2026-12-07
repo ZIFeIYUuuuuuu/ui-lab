@@ -1,0 +1,33 @@
+import {chromium} from '@playwright/test';
+import fs from 'node:fs';
+const dir='reports/workbench-application',base='http://127.0.0.1:5783',url=base+'/workbench/?project=portrait';
+const browser=await chromium.launch({channel:'chrome'}),ctx=await browser.newContext({viewport:{width:1440,height:960},recordVideo:{dir,size:{width:1440,height:960}}});
+const page=await ctx.newPage();
+page.setDefaultTimeout(20000);
+const button=name=>page.getByRole('button',{name,exact:true});
+const route='/knowledge/principles/map-wxad-wxad-21/examples/comparison/index.html';
+try{
+await page.goto(base+route);
+await page.locator('.portrait-caption').first().waitFor();
+await page.screenshot({path:dir+'/before.png'});
+await page.goto(url);
+await page.getByLabel('照片裁切').check();
+await page.getByPlaceholder('例如，让图注更容易读').fill('保留照片裁切，图注周围留一点空间');
+await button('抽一个版本').click();
+await page.getByRole('heading',{name:'正在看 B',exact:true}).waitFor();
+await button('留批注').click();
+await page.frameLocator('iframe').first().locator('[data-studio-id=portrait-caption-motion]').click();
+await page.getByPlaceholder('指出想修改的地方').fill('只把这个图注的文字颜色改为深紫色 #573488，其他位置保持 B。');
+await button('保存批注').click();
+await page.getByText('只把这个图注的文字颜色改为深紫色 #573488，其他位置保持 B。',{exact:true}).first().waitFor();
+await button('抽 UI').click();
+await button('抽一个版本').click();
+await page.getByRole('heading',{name:'正在看 C',exact:true}).waitFor();
+await page.locator('button.version').filter({has:page.locator('b',{hasText:/^B$/})}).click();
+await button('应用').click();
+await button('应用到项目').click();
+await page.getByText('apply · B',{exact:true}).first().waitFor();
+await button('应用到项目').click();
+await page.screenshot({path:dir+'/selected.png'});
+await page.getByText('apply · B',{exact:true}).first().waitFor();
+} finally {await ctx.close();await browser.close();await page.video().saveAs(dir+'/select-and-apply.webm')}

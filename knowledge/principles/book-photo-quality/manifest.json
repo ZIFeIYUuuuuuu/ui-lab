@@ -1,0 +1,184 @@
+{
+  "id": "principle/book-photo-quality",
+  "name": "用接近交付的图像设计",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "hero",
+    "product-card",
+    "gallery"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 174,
+      "pdfPage": 189,
+      "sectionTitle": "使用好照片",
+      "locator": "local-book:refactoring-ui-book#page=189",
+      "evidenceReference": "photo-quality",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 174,
+      "pdfPage": 189,
+      "sectionTitle": "使用好照片",
+      "locator": "local-book:refactoring-ui-book#page=189",
+      "evidenceReference": "visual/photo-swap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-photo-quality/manifest.json",
+  "rulePath": "knowledge/principles/book-photo-quality/rule.md",
+  "summary": "尽早使用质量和内容接近最终版的照片，必要时委托摄影或选择适当的图库。",
+  "implementationFiles": [
+    "knowledge/principles/book-photo-quality/implementation/Component.jsx",
+    "knowledge/principles/book-photo-quality/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-photo-quality/implementation/styles.css",
+    "knowledge/principles/book-photo-quality/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "react-image-crop",
+      "version": "11.1.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "导入真实照片，分别拖动裁切选区和尺寸柄，确认使用的照片范围。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-photo-quality/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-photo-quality/recommended",
+      "knowledgeId": "principle/book-photo-quality",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-photo-quality/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-photo-quality/examples/recommended/Demo.jsx",
+      "description": "导入真实照片，分别拖动裁切选区和尺寸柄，确认使用的照片范围。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-photo-quality/avoid",
+      "knowledgeId": "principle/book-photo-quality",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-photo-quality/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-photo-quality/examples/avoid/Demo.jsx",
+      "description": "开始时只有占位块，允许在放入照片之前确认构图。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-photo-quality/comparison",
+      "knowledgeId": "principle/book-photo-quality",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-photo-quality/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-photo-quality/examples/comparison/Demo.jsx",
+      "description": "导入真实照片，分别拖动裁切选区和尺寸柄，确认使用的照片范围。 对照观察：开始时只有占位块，允许在放入照片之前确认构图。"
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/grace-hopper.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react-image-crop": "11.1.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "交付照片裁切验版单",
+    "operation": "导入真实照片，分别拖动裁切选区和尺寸柄，确认使用的照片范围。",
+    "avoid": "开始时只有占位块，允许在放入照片之前确认构图。",
+    "libraryBindings": [
+      "@mantine/core#FileInput",
+      "@mantine/core#MantineProvider",
+      "react-image-crop#ReactCrop"
+    ],
+    "stock": "react-image-crop#ReactCrop",
+    "stockEvidence": "ReactCrop 直接管理选区、拖动、八向缩放和键盘调节；应用保存确认后的裁切值。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-photo-quality/implementation/Component.jsx#DeliveryCropSheet",
+    "report": "reports/component-interactions/index.html#rule-110",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

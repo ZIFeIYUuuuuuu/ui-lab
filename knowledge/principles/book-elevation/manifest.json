@@ -1,0 +1,195 @@
+{
+  "id": "principle/book-elevation",
+  "name": "阴影要与相对高程一致",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "dialog",
+    "dropdown",
+    "card",
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-dialog-elevation",
+    "recipe/book-drawer-layering"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-elevation/manifest.json",
+  "rulePath": "knowledge/principles/book-elevation/rule.md",
+  "summary": "按钮、Dropdown、模态和拖起条目采用不同的层次，按下可降层。",
+  "implementationFiles": [
+    "knowledge/principles/book-elevation/implementation/Component.jsx",
+    "knowledge/principles/book-elevation/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-elevation/implementation/styles.css",
+    "knowledge/principles/book-elevation/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/Depth.jsx",
+    "knowledge/shared/quality-book/depth.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "展开悬浮操作并选择平铺、控件或浮层，检查实际投影。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-elevation/recommended",
+      "knowledgeId": "principle/book-elevation",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-elevation/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-elevation/examples/recommended/Demo.jsx",
+      "description": "展开悬浮操作并选择平铺、控件或浮层，检查实际投影。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-elevation/avoid",
+      "knowledgeId": "principle/book-elevation",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-elevation/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-elevation/examples/avoid/Demo.jsx",
+      "description": "不同高程总使用同一阴影。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-elevation/comparison",
+      "knowledgeId": "principle/book-elevation",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-elevation/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-elevation/examples/comparison/Demo.jsx",
+      "description": "展开悬浮操作并选择平铺、控件或浮层，检查实际投影。 对照观察：不同高程总使用同一阴影。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-elevation/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-elevation/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-elevation/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-elevation/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-elevation/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-elevation/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "高程职责速选盘",
+    "operation": "展开悬浮操作并选择平铺、控件或浮层，检查实际投影。",
+    "avoid": "不同高程总使用同一阴影。",
+    "libraryBindings": [
+      "@mui/material/SpeedDial#SpeedDial",
+      "@mui/material/SpeedDialAction#SpeedDialAction"
+    ],
+    "stock": "@mui/material/SpeedDial#SpeedDial",
+    "stockEvidence": "MUI SpeedDial"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/Depth.jsx#ElevationInspection",
+    "report": "reports/component-interactions/index.html#rule-106",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

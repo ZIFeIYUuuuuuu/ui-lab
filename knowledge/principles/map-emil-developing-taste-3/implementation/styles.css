@@ -1,0 +1,5 @@
+@import "../../../shared/fieldnotes/styles.css";
+
+.notice-slot { display:grid; min-height:42px; }
+.notice-slot p { grid-area:1/1; margin:0; }
+.notice-slot .notice-read { color:#285c44; }

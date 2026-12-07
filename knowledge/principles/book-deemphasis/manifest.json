@@ -1,0 +1,177 @@
+{
+  "id": "principle/book-deemphasis",
+  "name": "从弱化竞争元素入手",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "navigation",
+    "tabs",
+    "sidebar"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-navigation-emphasis"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "deemphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 39,
+      "pdfPage": 43,
+      "sectionTitle": "通过取消强调来强调",
+      "locator": "local-book:refactoring-ui-book#page=43",
+      "evidenceReference": "visual/quiet-nav",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-deemphasis/manifest.json",
+  "rulePath": "knowledge/principles/book-deemphasis/rule.md",
+  "summary": "适度降低非活跃选项和周边区域的对比。",
+  "implementationFiles": [
+    "knowledge/principles/book-deemphasis/implementation/Component.jsx",
+    "knowledge/principles/book-deemphasis/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-deemphasis/implementation/styles.css",
+    "knowledge/principles/book-deemphasis/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@headlessui/react",
+      "version": "2.2.10",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "展开工单背景，比较背景信息与待审批动作的显著性。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-deemphasis/recommended",
+      "knowledgeId": "principle/book-deemphasis",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-deemphasis/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-deemphasis/examples/recommended/Demo.jsx",
+      "description": "展开工单背景，比较背景信息与待审批动作的显著性。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-deemphasis/avoid",
+      "knowledgeId": "principle/book-deemphasis",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-deemphasis/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-deemphasis/examples/avoid/Demo.jsx",
+      "description": "背景说明获得过强视觉重量。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-deemphasis/comparison",
+      "knowledgeId": "principle/book-deemphasis",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-deemphasis/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-deemphasis/examples/comparison/Demo.jsx",
+      "description": "展开工单背景，比较背景信息与待审批动作的显著性。 对照观察：背景说明获得过强视觉重量。"
+    }
+  ],
+  "runtimeVersions": {
+    "@headlessui/react": "2.2.10",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-deemphasis/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-deemphasis/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-deemphasis/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-deemphasis/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-deemphasis/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-deemphasis/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可降噪的审阅摘要",
+    "operation": "展开工单背景，比较背景信息与待审批动作的显著性。",
+    "avoid": "背景说明获得过强视觉重量。",
+    "libraryBindings": [
+      "@headlessui/react#Disclosure",
+      "@headlessui/react#DisclosureButton",
+      "@headlessui/react#DisclosurePanel"
+    ],
+    "stock": "@headlessui/react#Disclosure",
+    "stockEvidence": "Headless UI Disclosure"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-deemphasis/implementation/Component.jsx#ReviewDisclosure",
+    "report": "reports/component-interactions/index.html#rule-79",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

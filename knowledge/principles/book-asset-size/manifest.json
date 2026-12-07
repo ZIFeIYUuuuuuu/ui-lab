@@ -1,0 +1,169 @@
+{
+  "id": "principle/book-asset-size",
+  "name": "按目标展示尺寸选图标和截图",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "image-card",
+    "empty-state",
+    "gallery"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 181,
+      "pdfPage": 197,
+      "sectionTitle": "万物皆有预定尺寸",
+      "locator": "local-book:refactoring-ui-book#page=197",
+      "evidenceReference": "asset-size",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 182,
+      "pdfPage": 198,
+      "sectionTitle": "万物皆有预定尺寸",
+      "locator": "local-book:refactoring-ui-book#page=198",
+      "evidenceReference": "visual/icons-at-size",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-asset-size/manifest.json",
+  "rulePath": "knowledge/principles/book-asset-size/rule.md",
+  "summary": "大图标用专门绘制版或给小图标配容器；细小截图在窄画布重截图或局部裁切。",
+  "implementationFiles": [
+    "knowledge/principles/book-asset-size/implementation/Component.jsx",
+    "knowledge/principles/book-asset-size/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-asset-size/implementation/styles.css",
+    "knowledge/principles/book-asset-size/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-zoom-pan-pinch",
+      "version": "4.4.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "改变目标尺寸，放大细看，再还原到交付尺寸。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-asset-size/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-asset-size/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-asset-size/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-asset-size/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-asset-size/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-asset-size/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-asset-size/recommended",
+      "knowledgeId": "principle/book-asset-size",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-asset-size/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-asset-size/examples/recommended/Demo.jsx",
+      "description": "改变目标尺寸，放大细看，再还原到交付尺寸。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-asset-size/avoid",
+      "knowledgeId": "principle/book-asset-size",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-asset-size/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-asset-size/examples/avoid/Demo.jsx",
+      "description": "始终使用固定宽图预览。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-asset-size/comparison",
+      "knowledgeId": "principle/book-asset-size",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-asset-size/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-asset-size/examples/comparison/Demo.jsx",
+      "description": "改变目标尺寸，放大细看，再还原到交付尺寸。 对照观察：始终使用固定宽图预览。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-zoom-pan-pinch": "4.4.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "目标尺寸资产检视镜",
+    "operation": "改变目标尺寸，放大细看，再还原到交付尺寸。",
+    "avoid": "始终使用固定宽图预览。",
+    "libraryBindings": [
+      "react-zoom-pan-pinch#TransformComponent",
+      "react-zoom-pan-pinch#TransformWrapper"
+    ],
+    "stock": "react-zoom-pan-pinch#TransformWrapper",
+    "stockEvidence": "react-zoom-pan-pinch"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-asset-size/implementation/Component.jsx#AssetInspection",
+    "report": "reports/component-interactions/index.html#rule-112",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

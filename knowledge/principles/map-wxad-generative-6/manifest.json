@@ -1,0 +1,147 @@
+{
+  "id": "principle/map-wxad-generative-6",
+  "name": "让素材变化来自一套生成规则",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/generative",
+      "articleUrl": "https://wxad.design/abc/generative",
+      "author": "Aragakey.",
+      "section": "用代码生成艺术，是一种正向的过程",
+      "sectionId": "用代码生成艺术，是一种正向的过程",
+      "locator": "https://wxad.design/abc/generative#%E7%94%A8%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E8%89%BA%E6%9C%AF%EF%BC%8C%E6%98%AF%E4%B8%80%E7%A7%8D%E6%AD%A3%E5%90%91%E7%9A%84%E8%BF%87%E7%A8%8B",
+      "verification": "article",
+      "sectionHash": "e59a2cc7be30fc9cfe11465bf4613848365e3a6b6b6d309d7603f86264abd8bd",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-generative-6/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-generative-6/rule.md",
+  "summary": "作者从输入到视觉结果的映射解释生成艺术，规则可以保留输入特征。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-generative-6/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-generative-6/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-generative-6/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "boring-avatars",
+      "version": "2.0.4",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "输入种子生成整组识别纹样，再输入原种子核对一致性。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-wxad-generative-6/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-generative-6/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-wxad-generative-6/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-wxad-generative-6/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-wxad-generative-6/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-wxad-generative-6/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-generative-6/recommended",
+      "knowledgeId": "principle/map-wxad-generative-6",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-generative-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-generative-6/examples/recommended/Demo.jsx",
+      "description": "输入种子生成整组识别纹样，再输入原种子核对一致性。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-generative-6/avoid",
+      "knowledgeId": "principle/map-wxad-generative-6",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-generative-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-generative-6/examples/avoid/Demo.jsx",
+      "description": "同一组混合多种图形家族，削弱系统识别。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-generative-6/comparison",
+      "knowledgeId": "principle/map-wxad-generative-6",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-generative-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-generative-6/examples/comparison/Demo.jsx",
+      "description": "输入种子生成整组识别纹样，再输入原种子核对一致性。 对照观察：同一组混合多种图形家族，削弱系统识别。"
+    }
+  ],
+  "runtimeVersions": {
+    "boring-avatars": "2.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "种子印记编目板",
+    "operation": "输入种子生成整组识别纹样，再输入原种子核对一致性。",
+    "avoid": "同一组混合多种图形家族，削弱系统识别。",
+    "libraryBindings": [
+      "boring-avatars#Avatar"
+    ],
+    "stock": "boring-avatars#Avatar",
+    "stockEvidence": "Boring Avatars 负责取样、伪随机图形构造及 SVG 渲染。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-generative-6/implementation/Component.jsx#SeededMarks",
+    "report": "reports/component-interactions/index.html#rule-33",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>动效词库 · UI 抽卡工作台</title>
+  <link rel="icon" href="../mark.png" />
+  <link rel="stylesheet" href="./style.css" />
+  <header>
+    <a href="/workbench/">← UI Lab 首页</a
+    ><a href="/workbench/motion/">用 Codex 做动效 ↗</a>
+  </header>
+  <main>
+    <h1>动效词库</h1>
+    <label
+      >查词或描述你看到的现象<input
+        id="q"
+        type="search"
+        placeholder="图片像突然换了一张"
+        autocomplete="off"
+    /></label>
+    <p id="count" aria-live="polite"></p>
+    <section>
+      <nav id="choices" aria-label="搜索结果"></nav>
+      <article id="detail"></article>
+    </section>
+  </main>
+  <script type="module" src="./terms.js"></script>
+  <script type="module" src="./studio.js"></script>
+</html>

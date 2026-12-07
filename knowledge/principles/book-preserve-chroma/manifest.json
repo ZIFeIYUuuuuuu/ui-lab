@@ -1,0 +1,169 @@
+{
+  "id": "principle/book-preserve-chroma",
+  "name": "调明度时同时观察色彩强度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "color-system"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 133,
+      "pdfPage": 147,
+      "sectionTitle": "不要让亮度扼杀饱和度",
+      "locator": "local-book:refactoring-ui-book#page=147",
+      "evidenceReference": "preserve-chroma",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 136,
+      "pdfPage": 150,
+      "sectionTitle": "不要让亮度扼杀饱和度",
+      "locator": "local-book:refactoring-ui-book#page=150",
+      "evidenceReference": "visual/hue-vs-lightness",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-preserve-chroma/manifest.json",
+  "rulePath": "knowledge/principles/book-preserve-chroma/rule.md",
+  "summary": "HSL 两端显色弱，可适度补偿饱和度或小幅旋转色相，并用实际样本比较。",
+  "implementationFiles": [
+    "knowledge/principles/book-preserve-chroma/implementation/Component.jsx",
+    "knowledge/principles/book-preserve-chroma/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-preserve-chroma/implementation/styles.css",
+    "knowledge/principles/book-preserve-chroma/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "调整色相和明度，观察亮端和暗端的色彩强度。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-preserve-chroma/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-preserve-chroma/recommended",
+      "knowledgeId": "principle/book-preserve-chroma",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-preserve-chroma/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-preserve-chroma/examples/recommended/Demo.jsx",
+      "description": "调整色相和明度，观察亮端和暗端的色彩强度。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-preserve-chroma/avoid",
+      "knowledgeId": "principle/book-preserve-chroma",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-preserve-chroma/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-preserve-chroma/examples/avoid/Demo.jsx",
+      "description": "明度变化时维持固定饱和度。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-preserve-chroma/comparison",
+      "knowledgeId": "principle/book-preserve-chroma",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-preserve-chroma/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-preserve-chroma/examples/comparison/Demo.jsx",
+      "description": "调整色相和明度，观察亮端和暗端的色彩强度。 对照观察：明度变化时维持固定饱和度。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "亮度与色度走色盘",
+    "operation": "调整色相和明度，观察亮端和暗端的色彩强度。",
+    "avoid": "明度变化时维持固定饱和度。",
+    "libraryBindings": [
+      "react-aria-components#ColorThumb",
+      "react-aria-components#ColorWheel",
+      "react-aria-components#ColorWheelTrack",
+      "react-aria-components#parseColor"
+    ],
+    "stock": "react-aria-components#ColorWheel",
+    "stockEvidence": "React Aria ColorWheel"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-preserve-chroma/implementation/Component.jsx#Component",
+    "report": "reports/component-interactions/index.html#rule-101",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

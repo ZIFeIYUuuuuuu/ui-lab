@@ -1,0 +1,72 @@
+{
+  "originalRecord": {
+    "id": "pattern/map-wxad-drawer-6",
+    "name": "为抽屉手势定义分支和停点",
+    "componentTypes": [
+      "button",
+      "drawer"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "interaction-patterns",
+      "applicability": "同一张桌面或地图面板需要多档可见高度时",
+      "implementation": "明确拖拽、释放、取消、停靠状态；内容可滚动时先判定滚动归属。",
+      "tradeOff": "多个停点增加状态和手势冲突，移动端软键盘还会改变可视高度。",
+      "counterexample": "简单确认弹窗需要清晰的确定与取消，却只能靠多档滑动完成。"
+    },
+    "kind": "pattern",
+    "description": "抽屉对越界拖动以及释放时的运动方向和强弱分别处理，也可以提供多个停靠位置。",
+    "visualCharacteristics": [],
+    "interactionCharacteristics": [
+      "抽屉对越界拖动以及释放时的运动方向和强弱分别处理，也可以提供多个停靠位置。"
+    ],
+    "applicableScenarios": [
+      "同一张桌面或地图面板需要多档可见高度时"
+    ],
+    "constraints": [
+      "多个停点增加状态和手势冲突，移动端软键盘还会改变可视高度。"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "constraints": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/drawer",
+        "articleUrl": "https://wxad.design/abc/drawer",
+        "author": "Aragakey.",
+        "section": "滑动交互",
+        "sectionId": "滑动交互",
+        "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+        "verification": "article",
+        "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "d54e5740d116fae38f0ad56bdbea8759a8bcb3d21734e46dfdd9758b4a28a7df",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "滑动交互",
+      "sectionId": "滑动交互",
+      "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+      "verification": "article",
+      "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

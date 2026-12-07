@@ -1,0 +1,223 @@
+{
+  "id": "pattern/book-layered",
+  "name": "重叠与前后层",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "card",
+    "drawer",
+    "gallery"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-drawer-layering"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 170,
+      "pdfPage": 185,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=185",
+      "evidenceReference": "overlap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 171,
+      "pdfPage": 186,
+      "sectionTitle": "重叠元素创建图层",
+      "locator": "local-book:refactoring-ui-book#page=186",
+      "evidenceReference": "visual/overlap-card",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 158,
+      "pdfPage": 173,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=173",
+      "evidenceReference": "elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 159,
+      "pdfPage": 174,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=174",
+      "evidenceReference": "visual/menu-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 160,
+      "pdfPage": 175,
+      "sectionTitle": "利用阴影表达海拔高度",
+      "locator": "local-book:refactoring-ui-book#page=175",
+      "evidenceReference": "visual/dialog-elevation",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-layered/manifest.json",
+  "rulePath": "knowledge/patterns/book-layered/rule.md",
+  "summary": "可让表面跨越背景分区，借遮罩和重叠保持层级。",
+  "implementationFiles": [
+    "knowledge/patterns/book-layered/implementation/Component.jsx",
+    "knowledge/patterns/book-layered/examples/recommended/Demo.jsx",
+    "knowledge/patterns/book-layered/implementation/styles.css",
+    "knowledge/patterns/book-layered/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-swipeable-list",
+      "version": "1.10.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "横向滑开印刷签条，查看背后操作并签收或退校。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-layered/recommended",
+      "knowledgeId": "pattern/book-layered",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-layered/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-layered/examples/recommended/Demo.jsx",
+      "description": "横向滑开印刷签条，查看背后操作并签收或退校。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-layered/avoid",
+      "knowledgeId": "pattern/book-layered",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-layered/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-layered/examples/avoid/Demo.jsx",
+      "description": "前层去掉接触阴影，揭开时层间分离感变弱。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-layered/comparison",
+      "knowledgeId": "pattern/book-layered",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-layered/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-layered/examples/comparison/Demo.jsx",
+      "description": "横向滑开印刷签条，查看背后操作并签收或退校。 对照观察：前层去掉接触阴影，揭开时层间分离感变弱。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-swipeable-list": "1.10.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--book-layered/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-layered/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-layered/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--book-layered/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--book-layered/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--book-layered/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可侧滑的装订签收单",
+    "operation": "横向滑开印刷签条，查看背后操作并签收或退校。",
+    "avoid": "前层去掉接触阴影，揭开时层间分离感变弱。",
+    "libraryBindings": [
+      "react-swipeable-list#LeadingActions",
+      "react-swipeable-list#SwipeAction",
+      "react-swipeable-list#SwipeableList",
+      "react-swipeable-list#SwipeableListItem",
+      "react-swipeable-list#TrailingActions",
+      "react-swipeable-list#Type",
+      "react-swipeable-list#Type.IOS"
+    ],
+    "stock": "react-swipeable-list#SwipeableListItem",
+    "stockEvidence": "SwipeableListItem 管理滑动阈值、位置复位与背后动作。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/book-layered/implementation/Component.jsx#BindingTickets",
+    "report": "reports/component-interactions/index.html#rule-128",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

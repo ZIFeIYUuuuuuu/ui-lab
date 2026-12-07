@@ -1,0 +1,178 @@
+{
+  "id": "principle/book-action-semantics",
+  "name": "按当前任务安排操作样式",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "dialog"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-button-hierarchy",
+    "recipe/book-dialog-elevation"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-action-semantics/manifest.json",
+  "rulePath": "knowledge/principles/book-action-semantics/rule.md",
+  "summary": "主操作、次操作、低优先级操作采用不同的视觉处理。破坏性动作在它成为确认流程核心时才获得最强视觉样式。",
+  "implementationFiles": [
+    "knowledge/principles/book-action-semantics/implementation/Component.jsx",
+    "knowledge/principles/book-action-semantics/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-action-semantics/implementation/styles.css",
+    "knowledge/principles/book-action-semantics/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@ariakit/react",
+      "version": "0.4.44",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "推进校对阶段，通过附属菜单存草稿或退回校对。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-action-semantics/recommended",
+      "knowledgeId": "principle/book-action-semantics",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-action-semantics/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-action-semantics/examples/recommended/Demo.jsx",
+      "description": "推进校对阶段，通过附属菜单存草稿或退回校对。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-action-semantics/avoid",
+      "knowledgeId": "principle/book-action-semantics",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-action-semantics/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-action-semantics/examples/avoid/Demo.jsx",
+      "description": "附属入口与当前主任务争夺强调。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-action-semantics/comparison",
+      "knowledgeId": "principle/book-action-semantics",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-action-semantics/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-action-semantics/examples/comparison/Demo.jsx",
+      "description": "推进校对阶段，通过附属菜单存草稿或退回校对。 对照观察：附属入口与当前主任务争夺强调。"
+    }
+  ],
+  "runtimeVersions": {
+    "@ariakit/react": "0.4.44",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-action-semantics/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-action-semantics/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-action-semantics/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-action-semantics/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-action-semantics/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-action-semantics/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "上下文动作菜单",
+    "operation": "推进校对阶段，通过附属菜单存草稿或退回校对。",
+    "avoid": "附属入口与当前主任务争夺强调。",
+    "libraryBindings": [
+      "@ariakit/react#Menu",
+      "@ariakit/react#MenuButton",
+      "@ariakit/react#MenuItem",
+      "@ariakit/react#MenuProvider"
+    ],
+    "stock": "@ariakit/react#Menu",
+    "stockEvidence": "Ariakit Menu"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-action-semantics/implementation/Component.jsx#TaskStageMenu",
+    "report": "reports/component-interactions/index.html#rule-83",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

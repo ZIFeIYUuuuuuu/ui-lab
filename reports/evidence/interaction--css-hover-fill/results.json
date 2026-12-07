@@ -1,0 +1,64 @@
+{
+  "knowledgeId": "interaction/css-hover-fill",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/interactions/css-hover-fill/implementation/Component.jsx": "c12b4e6a944dd41cca2264fbca8699e04fdf4d3abb72452c197dcca89cef4b89",
+    "knowledge/interactions/css-hover-fill/implementation/styles.css": "e52835e9a2a77bf8fe313257a6ea16e058e55ad17df58a644acde1719efab240",
+    "knowledge/interactions/css-hover-fill/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:32.953Z",
+      "detail": {
+        "path": "knowledge/interactions/css-hover-fill/examples/recommended/index.html",
+        "screenshot": "reports/evidence/interaction--css-hover-fill/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:34.060Z",
+      "detail": {
+        "path": "knowledge/interactions/css-hover-fill/examples/avoid/index.html",
+        "screenshot": "reports/evidence/interaction--css-hover-fill/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:35.084Z",
+      "detail": {
+        "path": "knowledge/interactions/css-hover-fill/examples/comparison/index.html",
+        "screenshot": "reports/evidence/interaction--css-hover-fill/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:36.086Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "interaction/css-hover-fill",
+      "scenario": "reduced-motion 与触屏点击等价路径",
+      "status": "PASS",
+      "sourceReport": "reports/extended-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

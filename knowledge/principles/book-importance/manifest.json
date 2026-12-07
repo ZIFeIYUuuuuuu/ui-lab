@@ -1,0 +1,201 @@
+{
+  "id": "principle/book-importance",
+  "name": "按任务重要性安排显著性",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "dashboard",
+    "navigation",
+    "table"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-button-hierarchy",
+    "recipe/book-empty-state",
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-importance/manifest.json",
+  "rulePath": "knowledge/principles/book-importance/rule.md",
+  "summary": "使最重要的信息先被看到，降低辅助信息的视觉强度。",
+  "implementationFiles": [
+    "knowledge/principles/book-importance/implementation/Component.jsx",
+    "knowledge/principles/book-importance/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-importance/implementation/styles.css",
+    "knowledge/principles/book-importance/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "@mantine/spotlight",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "切换校对与交付任务，从搜索面板执行当前首选命令。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-importance/recommended",
+      "knowledgeId": "principle/book-importance",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-importance/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-importance/examples/recommended/Demo.jsx",
+      "description": "切换校对与交付任务，从搜索面板执行当前首选命令。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-importance/avoid",
+      "knowledgeId": "principle/book-importance",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-importance/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-importance/examples/avoid/Demo.jsx",
+      "description": "动作说明没有指出当前任务优先级。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-importance/comparison",
+      "knowledgeId": "principle/book-importance",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-importance/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-importance/examples/comparison/Demo.jsx",
+      "description": "切换校对与交付任务，从搜索面板执行当前首选命令。 对照观察：动作说明没有指出当前任务优先级。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "@mantine/spotlight": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-importance/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-importance/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-importance/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-importance/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-importance/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-importance/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "按任务排序的行动面板",
+    "operation": "切换校对与交付任务，从搜索面板执行当前首选命令。",
+    "avoid": "动作说明没有指出当前任务优先级。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/spotlight#Spotlight",
+      "@mantine/spotlight#createSpotlight"
+    ],
+    "stock": "@mantine/spotlight#Spotlight",
+    "stockEvidence": "Mantine Spotlight"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-importance/implementation/Component.jsx#PrioritySpotlight",
+    "report": "reports/component-interactions/index.html#rule-76",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

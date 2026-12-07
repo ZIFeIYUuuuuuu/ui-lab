@@ -1,0 +1,174 @@
+{
+  "id": "principle/book-choose-fonts",
+  "name": "按主要使用尺度挑字体",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 94,
+      "pdfPage": 105,
+      "sectionTitle": "使用好的字体",
+      "locator": "local-book:refactoring-ui-book#page=105",
+      "evidenceReference": "choose-fonts",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 96,
+      "pdfPage": 107,
+      "sectionTitle": "使用好的字体",
+      "locator": "local-book:refactoring-ui-book#page=107",
+      "evidenceReference": "visual/font-body",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-choose-fonts/manifest.json",
+  "rulePath": "knowledge/principles/book-choose-fonts/rule.md",
+  "summary": "小字重阅读性，看 x-height、字重和字体在真实内容上的表现。",
+  "implementationFiles": [
+    "knowledge/principles/book-choose-fonts/implementation/Component.jsx",
+    "knowledge/principles/book-choose-fonts/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-choose-fonts/implementation/styles.css",
+    "knowledge/principles/book-choose-fonts/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-scenarios/DesignDecisions.jsx",
+    "knowledge/shared/quality-scenarios/decisions.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "通过可搜索的字体样张选单，比较目标字号下的字母和数字。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-choose-fonts/recommended",
+      "knowledgeId": "principle/book-choose-fonts",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-choose-fonts/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-choose-fonts/examples/recommended/Demo.jsx",
+      "description": "通过可搜索的字体样张选单，比较目标字号下的字母和数字。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-choose-fonts/avoid",
+      "knowledgeId": "principle/book-choose-fonts",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-choose-fonts/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-choose-fonts/examples/avoid/Demo.jsx",
+      "description": "不同字号沿用同一字体决定。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-choose-fonts/comparison",
+      "knowledgeId": "principle/book-choose-fonts",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-choose-fonts/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-choose-fonts/examples/comparison/Demo.jsx",
+      "description": "通过可搜索的字体样张选单，比较目标字号下的字母和数字。 对照观察：不同字号沿用同一字体决定。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-choose-fonts/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-choose-fonts/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-choose-fonts/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-choose-fonts/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-choose-fonts/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-choose-fonts/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可搜索的辨字样张",
+    "operation": "通过可搜索的字体样张选单，比较目标字号下的字母和数字。",
+    "avoid": "不同字号沿用同一字体决定。",
+    "libraryBindings": [
+      "@mui/material/Autocomplete#Autocomplete",
+      "@mui/material/TextField#TextField"
+    ],
+    "stock": "@mui/material/Autocomplete#Autocomplete",
+    "stockEvidence": "MUI Autocomplete"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-scenarios/DesignDecisions.jsx#TypefaceSelection",
+    "report": "reports/component-interactions/index.html#rule-91",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

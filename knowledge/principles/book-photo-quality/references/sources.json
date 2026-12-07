@@ -1,0 +1,99 @@
+{
+  "originalRecord": {
+    "id": "principle/book-photo-quality",
+    "name": "用接近交付的图像设计",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "hero",
+      "product-card",
+      "gallery"
+    ],
+    "sourceComponentTypes": [],
+    "description": "尽早使用质量和内容接近最终版的照片，必要时委托摄影或选择适当的图库。",
+    "rationale": "占位照片会隐去真正构图和对比问题。",
+    "applicableScenarios": [
+      "Hero、产品卡片和图库"
+    ],
+    "unsuitableScenarios": [
+      "无图即可理解的任务不必添加装饰照片"
+    ],
+    "relatedComponents": [
+      "hero",
+      "product-card",
+      "gallery"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 174,
+        "pdfPage": 189,
+        "sectionTitle": "使用好照片",
+        "locator": "local-book:refactoring-ui-book#page=189",
+        "evidenceReference": "photo-quality",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch7",
+        "printedPage": 174,
+        "pdfPage": 189,
+        "sectionTitle": "使用好照片",
+        "locator": "local-book:refactoring-ui-book#page=189",
+        "evidenceReference": "visual/photo-swap",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "4125c73e7468e043016594e20bb47b1a7f3252e012dd93f382ec5126e0f09ece",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 174,
+      "pdfPage": 189,
+      "sectionTitle": "使用好照片",
+      "locator": "local-book:refactoring-ui-book#page=189",
+      "evidenceReference": "photo-quality",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch7",
+      "printedPage": 174,
+      "pdfPage": 189,
+      "sectionTitle": "使用好照片",
+      "locator": "local-book:refactoring-ui-book#page=189",
+      "evidenceReference": "visual/photo-swap",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

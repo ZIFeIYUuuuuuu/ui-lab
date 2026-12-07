@@ -1,0 +1,99 @@
+{
+  "originalRecord": {
+    "id": "principle/book-link-emphasis",
+    "name": "按语境决定链接强调程度",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "navigation",
+      "typography"
+    ],
+    "sourceComponentTypes": [
+      "navigation"
+    ],
+    "description": "正文里的链接明确可辨，链接密集 UI 可以用字重、较深前景或定位线索来控制重量。",
+    "rationale": "若每个链接都高度突出，动作层级会丢失。",
+    "applicableScenarios": [
+      "导航和正文链接共存"
+    ],
+    "unsuitableScenarios": [
+      "不能要求 hover 才能识别关键链接，需保留键盘焦点"
+    ],
+    "relatedComponents": [
+      "navigation",
+      "typography"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 109,
+        "pdfPage": 122,
+        "sectionTitle": "并非每个链接都需要颜色",
+        "locator": "local-book:refactoring-ui-book#page=122",
+        "evidenceReference": "link-emphasis",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 109,
+        "pdfPage": 122,
+        "sectionTitle": "并非每个链接都需要颜色",
+        "locator": "local-book:refactoring-ui-book#page=122",
+        "evidenceReference": "visual/link-context",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "883ee607d91beefb7e270d4f4e9d3851eed9a49eaba5d21a4d74d35684f401a7",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "link-emphasis",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 109,
+      "pdfPage": 122,
+      "sectionTitle": "并非每个链接都需要颜色",
+      "locator": "local-book:refactoring-ui-book#page=122",
+      "evidenceReference": "visual/link-context",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

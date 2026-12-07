@@ -1,0 +1,23 @@
+.qdecision-pieces, .qdecision-map { display:grid; grid-template-columns:repeat(auto-fit,minmax(75px,1fr)); gap:5px; margin:7px 0; }
+.qdecision-pieces span { padding:6px; background:#e6eee2; border-radius:5px; }
+.qdecision-pieces [data-anchored=true], .qdecision-map [data-indicated=true] { outline:2px solid #b2714e; outline-offset:1px; }
+.qdecision-map[data-width=narrow] { width:min(100%,180px); grid-template-columns:1fr; }
+.qdecision-fonts { margin-top:9px; }
+.qdecision-hover, .qdecision-trade { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin:8px 0; }
+.qdecision-hover { position:relative; isolation:isolate; }
+.qdecision-runner { position:absolute; top:0; left:0; z-index:-1; border-radius:6px; background:#d9e9d8; transition:transform 160ms ease-out,width 160ms ease-out; pointer-events:none; }
+.fn-lab .qdecision-hover button { background:transparent; color:#315441; border:1px solid #91b39b; }
+.fn-lab .qdecision-hover button[data-background=true] { background:#d9e9d8; }
+.fn-lab .qdecision-trade[data-grouped=true] button { border-radius:0; }
+.fn-lab .qdecision-strong, .fn-lab .qdecision-card[data-unfocused=true] button { background:#245541; color:white; }
+.qdecision-card-bed { background:#dbe9d9; border-radius:8px; padding:12px; margin-top:5px; }
+.fn-lab .qdecision-structure { padding:13px; box-shadow:0 1px 3px #325a4630; }
+.fn-lab .qdecision-structure[data-raised=true] { box-shadow:0 2px 5px #325a4630,0 9px 19px #325a4650; }
+.fn-lab .qdecision-structure[data-compact=true] { padding:4px; }
+.qdecision-wireframe { display:grid; gap:8px; margin-top:8px; }
+.qdecision-wireframe[data-layout=side] { grid-template-columns:repeat(auto-fit,minmax(112px,1fr)); }
+.qdecision-wireframe div { display:grid; background:#e2e7df; border:1px solid #a2ad9d; border-radius:4px; padding:8px; }
+.qdecision-wireframe[data-decoration=true] div { background:repeating-linear-gradient(45deg,#b8dcc7 0 8px,#ded1a9 8px 16px); }
+.fn-lab .qdecision-voice[data-personality=warm] { border-radius:4px; font-family: Georgia,serif; background:#f4ead8; color:#674c32; }
+.fn-lab .qdecision-voice[data-personality=precise] { border-radius:10px; font-family:system-ui,sans-serif; background:#e3efe9; color:#24483c; }
+.fn-lab .qdecision-voice[data-conflict=true] { font-family:monospace; background:#dae9fc; color:#3d3265; border-radius:14px; }

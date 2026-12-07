@@ -1,0 +1,155 @@
+{
+  "id": "pattern/map-wxad-springen-6",
+  "name": "同组目标共用一个 HoverFill",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "共享背景",
+      "sectionId": "共享背景",
+      "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+      "verification": "article",
+      "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-springen-6/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-springen-6/rule.md",
+  "summary": "作者在相邻同父元素间共享背景，目标变更时沿用同一可见对象。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-springen-6/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-springen-6/examples/recommended/Demo.jsx",
+    "knowledge/patterns/map-wxad-springen-6/implementation/styles.css",
+    "knowledge/patterns/map-wxad-springen-6/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "用方向键在工序间切换，查看同一指示条滑到当前项。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-springen-6/recommended",
+      "knowledgeId": "pattern/map-wxad-springen-6",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-springen-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/recommended/Demo.jsx",
+      "description": "用方向键在工序间切换，查看同一指示条滑到当前项。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-springen-6/avoid",
+      "knowledgeId": "pattern/map-wxad-springen-6",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-springen-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/avoid/Demo.jsx",
+      "description": "选择仍然生效，指示条直接跳到新位置。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-springen-6/comparison",
+      "knowledgeId": "pattern/map-wxad-springen-6",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-springen-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/comparison/Demo.jsx",
+      "description": "用方向键在工序间切换，查看同一指示条滑到当前项。 对照观察：选择仍然生效，指示条直接跳到新位置。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--map-wxad-springen-6/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "印刷工序活动指示条",
+    "operation": "用方向键在工序间切换，查看同一指示条滑到当前项。",
+    "avoid": "选择仍然生效，指示条直接跳到新位置。",
+    "libraryBindings": [
+      "@mui/material/Tab#Tab",
+      "@mui/material/Tabs#Tabs"
+    ],
+    "stock": "@mui/material/Tabs#Tabs",
+    "stockEvidence": "MUI Tabs 持有焦点、索引与单个移动指示条。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/map-wxad-springen-6/implementation/Component.jsx#StageTabs",
+    "report": "reports/component-interactions/index.html#rule-42",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

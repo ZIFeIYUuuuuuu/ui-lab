@@ -1,0 +1,218 @@
+{
+  "id": "quality-rule/book-action-weight",
+  "name": "主要操作辨识",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "button",
+    "dialog"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-button-hierarchy",
+    "recipe/book-dialog-elevation"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 52,
+      "pdfPage": 58,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=58",
+      "evidenceReference": "action-semantics",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 54,
+      "pdfPage": 60,
+      "sectionTitle": "语义是次要的",
+      "locator": "local-book:refactoring-ui-book#page=60",
+      "evidenceReference": "visual/destructive-levels",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "importance",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 30,
+      "pdfPage": 34,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=34",
+      "evidenceReference": "visual/dashboard-before",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 31,
+      "pdfPage": 35,
+      "sectionTitle": "并非所有元素都一样",
+      "locator": "local-book:refactoring-ui-book#page=35",
+      "evidenceReference": "visual/dashboard-after",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-action-weight/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-action-weight/rule.md",
+  "summary": "用无色或缩略视图确认每个任务的主动作先于次动作，并保留风险文字。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-action-weight/implementation/Component.jsx",
+    "knowledge/quality-rules/book-action-weight/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-action-weight/implementation/styles.css",
+    "knowledge/quality-rules/book-action-weight/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "按给定任务实际选择交付操作，记录首次选择和经过时间。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-action-weight/recommended",
+      "knowledgeId": "quality-rule/book-action-weight",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-action-weight/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-action-weight/examples/recommended/Demo.jsx",
+      "description": "按给定任务实际选择交付操作，记录首次选择和经过时间。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-action-weight/avoid",
+      "knowledgeId": "quality-rule/book-action-weight",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-action-weight/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-action-weight/examples/avoid/Demo.jsx",
+      "description": "所有入口看起来都是主操作。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-action-weight/comparison",
+      "knowledgeId": "quality-rule/book-action-weight",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-action-weight/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-action-weight/examples/comparison/Demo.jsx",
+      "description": "按给定任务实际选择交付操作，记录首次选择和经过时间。 对照观察：所有入口看起来都是主操作。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-action-weight/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-action-weight/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-action-weight/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-action-weight/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-action-weight/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-action-weight/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "主动作识别走查器",
+    "operation": "按给定任务实际选择交付操作，记录首次选择和经过时间。",
+    "avoid": "所有入口看起来都是主操作。",
+    "libraryBindings": [
+      "react-aria-components#Button",
+      "react-aria-components#Toolbar"
+    ],
+    "stock": "react-aria-components#Toolbar",
+    "stockEvidence": "Toolbar 内的 Button 负责命令组键盘导航和激活；任务选择和耗时仅作业务读数。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-action-weight/implementation/Component.jsx#PrimaryChoiceAudit",
+    "report": "reports/component-interactions/index.html#rule-133",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

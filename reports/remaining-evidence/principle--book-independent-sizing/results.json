@@ -1,0 +1,28 @@
+{
+  "id": "principle/book-independent-sizing",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 分别调整字号与点击内距",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 分别调整字号与点击内距",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/principles/book-independent-sizing/implementation/Component.jsx": "228c5a0c153dbb01fb9f3d433e0d406fdc09f31cb1ec1a1e074f06341f1fb76a",
+    "knowledge/principles/book-independent-sizing/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/principles/book-independent-sizing/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}

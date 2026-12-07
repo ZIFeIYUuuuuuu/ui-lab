@@ -1,0 +1,176 @@
+{
+  "id": "principle/book-readable-alignment",
+  "name": "按内容类型对齐",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "table",
+    "typography",
+    "data-display"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 111,
+      "pdfPage": 124,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=124",
+      "evidenceReference": "readable-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 113,
+      "pdfPage": 126,
+      "sectionTitle": "考虑可读性",
+      "locator": "local-book:refactoring-ui-book#page=126",
+      "evidenceReference": "visual/table-alignment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-readable-alignment/manifest.json",
+  "rulePath": "knowledge/principles/book-readable-alignment/rule.md",
+  "summary": "长文本贴阅读起始边；同类数字右对齐，保证小数精度一致后更便于比较。",
+  "implementationFiles": [
+    "knowledge/principles/book-readable-alignment/implementation/Component.jsx",
+    "knowledge/principles/book-readable-alignment/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-readable-alignment/implementation/styles.css",
+    "knowledge/principles/book-readable-alignment/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "展开收款记录并录入实收，读取与应收的差额，随后重排金额列核对原单据。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-readable-alignment/recommended",
+      "knowledgeId": "principle/book-readable-alignment",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-readable-alignment/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-readable-alignment/examples/recommended/Demo.jsx",
+      "description": "展开收款记录并录入实收，读取与应收的差额，随后重排金额列核对原单据。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-readable-alignment/avoid",
+      "knowledgeId": "principle/book-readable-alignment",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-readable-alignment/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-readable-alignment/examples/avoid/Demo.jsx",
+      "description": "金额左对齐且使用比例数字。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-readable-alignment/comparison",
+      "knowledgeId": "principle/book-readable-alignment",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-readable-alignment/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-readable-alignment/examples/comparison/Demo.jsx",
+      "description": "展开收款记录并录入实收，读取与应收的差额，随后重排金额列核对原单据。 对照观察：金额左对齐且使用比例数字。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-readable-alignment/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-readable-alignment/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-readable-alignment/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-readable-alignment/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-readable-alignment/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-readable-alignment/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可展开核对实收的对账表",
+    "operation": "展开收款记录并录入实收，读取与应收的差额，随后重排金额列核对原单据。",
+    "avoid": "金额左对齐且使用比例数字。",
+    "libraryBindings": [
+      "antd#InputNumber",
+      "antd#Table"
+    ],
+    "stock": "antd#Table",
+    "stockEvidence": "Ant Design Table 成品拥有可展开记录、表头排序与明细行；InputNumber 处理数值输入，项目只保存各单实收和计算差额。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-readable-alignment/implementation/Component.jsx#NumericLedger",
+    "report": "reports/component-interactions/index.html#rule-96",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

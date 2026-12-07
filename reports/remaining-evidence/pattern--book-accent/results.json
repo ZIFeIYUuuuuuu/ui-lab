@@ -1,0 +1,29 @@
+{
+  "id": "pattern/book-accent",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 选择校对项目",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 选择校对项目",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/patterns/book-accent/implementation/Component.jsx": "6c9e113a48ef910070d3f90d1c81823b96faad101c241ec1c1996beaf59d3a09",
+    "knowledge/patterns/book-accent/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/patterns/book-accent/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/shared/fieldnotes/book-enrich-defaults.jsx": "39702ed7ead203c549adf6b7bbb8791324f94ff193f217b3f817d77236f5011f",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}

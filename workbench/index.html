@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fcfcfb" />
+    <meta
+      name="description"
+      content="在自己的网页上抽选 UI 版本、试动效、留批注，把选中的设计交给 Codex。"
+    />
+    <link rel="icon" type="image/png" href="./mark.png" />
+    <title>UI Lab · UI 抽卡工作台</title>
+    <script>
+      const incoming = new URLSearchParams(location.search);
+      if (incoming.has("project") || incoming.has("version")) {
+        location.replace(
+          "/workbench/studio/" + location.search + location.hash,
+        );
+      } else if (
+        !location.hash &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+        performance.getEntriesByType("navigation")[0]?.type !== "back_forward"
+      ) {
+        document.documentElement.classList.add("intro-playing");
+        // Keep the page readable if the scene module fails to load.
+        window.addEventListener(
+          "error",
+          () => document.documentElement.classList.remove("intro-playing"),
+          { once: true },
+        );
+      }
+    </script>
+    <link rel="stylesheet" href="./src/landing.css" />
+  </head>
+  <body>
+    <header class="floating-head">
+      <nav class="glass-nav" aria-label="主导航">
+        <a class="nav-logo" href="#top" aria-label="UI Lab 首页"
+          ><span class="brand-mark" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i><i></i
+          ></span>
+          UI Lab</a
+        >
+        <a class="glass-chip" href="./projects/?connect=1"
+          >立即使用 <span aria-hidden="true">↗</span></a
+        >
+        <a class="glass-chip" href="./terms/">知识库</a>
+        <a class="glass-chip library-link" href="./projects/"
+          >项目库 <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="top" aria-labelledby="intro-title">
+        <canvas class="pixel-tide" aria-hidden="true"></canvas>
+        <div class="hero-scene" aria-hidden="true" inert></div>
+
+        <div class="hero-content frame">
+          <h1 id="intro-title">打开网页，<br />抽一版。</h1>
+          <p class="hero-copy">
+            在自己的网页上比较设计、试动效、留批注。<br
+              class="wide-break"
+            />把选中的版本交给 Codex。
+          </p>
+          <a class="use-button" href="./projects/?connect=1"
+            >立即使用 <span aria-hidden="true">→</span></a
+          >
+        </div>
+        <div class="hero-foot frame">
+          <a class="scroll-link" href="#product"
+            ><span class="down-arrow" aria-hidden="true">↓</span> 了解工作台</a
+          >
+          <button
+            class="motion-toggle"
+            type="button"
+            aria-label="暂停背景动画"
+            hidden
+          >
+            暂停动画
+          </button>
+        </div>
+      </section>
+      <section class="product" id="product" aria-labelledby="product-title">
+        <div class="product-content frame">
+          <div class="product-intro">
+            <h2 id="product-title">在原页上<br />做设计。</h2>
+            <p>
+              从一个本地项目开始。点中想改的地方，<br
+                class="wide-break"
+              />在真实页面里挑出更合适的做法。
+            </p>
+            <a class="use-button" href="./projects/?connect=1"
+              >立即使用 <span aria-hidden="true">→</span></a
+            >
+          </div>
+          <dl class="features">
+            <div>
+              <dt>抽 UI</dt>
+              <dd>
+                选中整页或一个组件，调节变化幅度。锁住喜欢的部分，继续比较不同版本。
+              </dd>
+            </div>
+            <div>
+              <dt>试动效</dt>
+              <dd>
+                用自己的话查动效，对着参考视频把效果用到网页上，也可以调整已有动画。
+              </dd>
+            </div>
+            <div>
+              <dt>留批注</dt>
+              <dd>
+                把意见留在具体元素上。和同伴一起走查，再把讨论连同选中的版本交给
+                Codex。
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section class="demo-section" id="demo" aria-labelledby="demo-title">
+        <div class="frame">
+          <div class="demo-intro">
+            <h2 id="demo-title">在项目里试试。</h2>
+            <p>打开肖像图册，按 <kbd>Alt + A</kbd> 调出工具，点选照片或标题来比较设计。</p>
+          </div>
+          <a class="project-cover" href="./portrait/index.html">
+            <div><span>人物肖像图册</span><strong lang="en">Grace<br>Hopper.</strong><span class="cover-link">打开项目 ↗</span></div>
+            <img src="/grace-hopper.jpg" alt="格蕾丝·霍珀肖像" loading="lazy">
+          </a>
+        </div>
+      </section>
+      <section class="about" aria-labelledby="about-title">
+        <div class="frame about-grid">
+          <h2 id="about-title">关于 UI Lab</h2>
+          <div>
+            <p>
+              UI Lab 是在本地网页上做设计选择的工作台。你决定保留哪一版，Codex
+              根据选中的方案和批注修改项目源码。
+            </p>
+            <h3>制作与案例出处</h3>
+            <p>
+              工作台由 Codex 按本地项目计划实现。肖像过渡案例参考 Aragakey.
+              的「容器放大」，动效词库保留各案例的作者与原文。
+            </p>
+            <a href="./terms/">查看词库与案例出处 ↗</a>
+          </div>
+        </div>
+        <footer class="frame product-foot">
+          <span class="wordmark">UI Lab</span><a href="#top">回到顶部 ↑</a>
+        </footer>
+      </section>
+    </main>
+    <script type="module" src="./src/hero-scene.js"></script>
+    <script type="module" src="./src/landing.js"></script>
+  </body>
+</html>

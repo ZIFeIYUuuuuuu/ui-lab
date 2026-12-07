@@ -1,0 +1,3754 @@
+[
+  {
+    "id": "principle/action-hierarchy/recommended",
+    "knowledgeId": "principle/action-hierarchy",
+    "variant": "recommended",
+    "path": "knowledge/principles/action-hierarchy/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/action-hierarchy/examples/recommended/Demo.jsx",
+    "description": "编辑稿名，用次级按钮预览和存稿，最后用主要操作交付并锁定版本。"
+  },
+  {
+    "id": "principle/action-hierarchy/avoid",
+    "knowledgeId": "principle/action-hierarchy",
+    "variant": "avoid",
+    "path": "knowledge/principles/action-hierarchy/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/action-hierarchy/examples/avoid/Demo.jsx",
+    "description": "三种动作都采用相同的填充权重。"
+  },
+  {
+    "id": "principle/action-hierarchy/comparison",
+    "knowledgeId": "principle/action-hierarchy",
+    "variant": "comparison",
+    "path": "knowledge/principles/action-hierarchy/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/action-hierarchy/examples/comparison/Demo.jsx",
+    "description": "编辑稿名，用次级按钮预览和存稿，最后用主要操作交付并锁定版本。 对照观察：三种动作都采用相同的填充权重。"
+  },
+  {
+    "id": "principle/functional-motion/recommended",
+    "knowledgeId": "principle/functional-motion",
+    "variant": "recommended",
+    "path": "knowledge/principles/functional-motion/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/functional-motion/examples/recommended/Demo.jsx",
+    "description": "编辑标题、推进到预览并签发，观察步骤内容随任务阶段的展开。"
+  },
+  {
+    "id": "principle/functional-motion/avoid",
+    "knowledgeId": "principle/functional-motion",
+    "variant": "avoid",
+    "path": "knowledge/principles/functional-motion/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/functional-motion/examples/avoid/Demo.jsx",
+    "description": "将同一步骤过渡延长，使频繁推进被拖慢。"
+  },
+  {
+    "id": "principle/functional-motion/comparison",
+    "knowledgeId": "principle/functional-motion",
+    "variant": "comparison",
+    "path": "knowledge/principles/functional-motion/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/functional-motion/examples/comparison/Demo.jsx",
+    "description": "编辑标题、推进到预览并签发，观察步骤内容随任务阶段的展开。 对照观察：将同一步骤过渡延长，使频繁推进被拖慢。"
+  },
+  {
+    "id": "principle/frequent-actions/recommended",
+    "knowledgeId": "principle/frequent-actions",
+    "variant": "recommended",
+    "path": "knowledge/principles/frequent-actions/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/frequent-actions/examples/recommended/Demo.jsx",
+    "description": "输入关键词并用方向键选中规则，连续打开比较进入时间。"
+  },
+  {
+    "id": "principle/frequent-actions/avoid",
+    "knowledgeId": "principle/frequent-actions",
+    "variant": "avoid",
+    "path": "knowledge/principles/frequent-actions/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/frequent-actions/examples/avoid/Demo.jsx",
+    "description": "每次打开都播放较长的进入过渡。"
+  },
+  {
+    "id": "principle/frequent-actions/comparison",
+    "knowledgeId": "principle/frequent-actions",
+    "variant": "comparison",
+    "path": "knowledge/principles/frequent-actions/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/frequent-actions/examples/comparison/Demo.jsx",
+    "description": "输入关键词并用方向键选中规则，连续打开比较进入时间。 对照观察：每次打开都播放较长的进入过渡。"
+  },
+  {
+    "id": "principle/calibrate-design-language/recommended",
+    "knowledgeId": "principle/calibrate-design-language",
+    "variant": "recommended",
+    "path": "knowledge/principles/calibrate-design-language/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/calibrate-design-language/examples/recommended/Demo.jsx",
+    "description": "从分段选择器切换印务工作区的主题，并保存选择，刷新后核对。"
+  },
+  {
+    "id": "principle/calibrate-design-language/avoid",
+    "knowledgeId": "principle/calibrate-design-language",
+    "variant": "avoid",
+    "path": "knowledge/principles/calibrate-design-language/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/calibrate-design-language/examples/avoid/Demo.jsx",
+    "description": "孤立检查色块，难以判断真实阅读表面。"
+  },
+  {
+    "id": "principle/calibrate-design-language/comparison",
+    "knowledgeId": "principle/calibrate-design-language",
+    "variant": "comparison",
+    "path": "knowledge/principles/calibrate-design-language/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/calibrate-design-language/examples/comparison/Demo.jsx",
+    "description": "从分段选择器切换印务工作区的主题，并保存选择，刷新后核对。 对照观察：孤立检查色块，难以判断真实阅读表面。"
+  },
+  {
+    "id": "pattern/floating-drawer/recommended",
+    "knowledgeId": "pattern/floating-drawer",
+    "variant": "recommended",
+    "path": "knowledge/patterns/floating-drawer/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/floating-drawer/examples/recommended/Demo.jsx",
+    "description": "打开项目设置，改名后保存，观察侧页面与原页面的边界。"
+  },
+  {
+    "id": "pattern/floating-drawer/avoid",
+    "knowledgeId": "pattern/floating-drawer",
+    "variant": "avoid",
+    "path": "knowledge/patterns/floating-drawer/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/floating-drawer/examples/avoid/Demo.jsx",
+    "description": "去掉边距和背景分层后，独立页面的边界变弱。"
+  },
+  {
+    "id": "pattern/floating-drawer/comparison",
+    "knowledgeId": "pattern/floating-drawer",
+    "variant": "comparison",
+    "path": "knowledge/patterns/floating-drawer/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/floating-drawer/examples/comparison/Demo.jsx",
+    "description": "打开项目设置，改名后保存，观察侧页面与原页面的边界。 对照观察：去掉边距和背景分层后，独立页面的边界变弱。"
+  },
+  {
+    "id": "pattern/stacked-toast/recommended",
+    "knowledgeId": "pattern/stacked-toast",
+    "variant": "recommended",
+    "path": "knowledge/patterns/stacked-toast/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/stacked-toast/examples/recommended/Demo.jsx",
+    "description": "连续添加三项更新，展开通知并撤销其中一项，对照保留的更新编号。"
+  },
+  {
+    "id": "pattern/stacked-toast/avoid",
+    "knowledgeId": "pattern/stacked-toast",
+    "variant": "avoid",
+    "path": "knowledge/patterns/stacked-toast/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/stacked-toast/examples/avoid/Demo.jsx",
+    "description": "手工堆叠的通知互相遮挡。"
+  },
+  {
+    "id": "pattern/stacked-toast/comparison",
+    "knowledgeId": "pattern/stacked-toast",
+    "variant": "comparison",
+    "path": "knowledge/patterns/stacked-toast/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/stacked-toast/examples/comparison/Demo.jsx",
+    "description": "连续添加三项更新，展开通知并撤销其中一项，对照保留的更新编号。 对照观察：手工堆叠的通知互相遮挡。"
+  },
+  {
+    "id": "interaction/hover-fill/recommended",
+    "knowledgeId": "interaction/hover-fill",
+    "variant": "recommended",
+    "path": "knowledge/interactions/hover-fill/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/hover-fill/examples/recommended/Demo.jsx",
+    "description": "在版本、备注、概览菜单项间移动并选中，检查悬停背景和已激活项能否区分。"
+  },
+  {
+    "id": "interaction/hover-fill/avoid",
+    "knowledgeId": "interaction/hover-fill",
+    "variant": "avoid",
+    "path": "knowledge/interactions/hover-fill/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/hover-fill/examples/avoid/Demo.jsx",
+    "description": "悬停与选中使用同一填充，当前项难以判断。"
+  },
+  {
+    "id": "interaction/hover-fill/comparison",
+    "knowledgeId": "interaction/hover-fill",
+    "variant": "comparison",
+    "path": "knowledge/interactions/hover-fill/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/hover-fill/examples/comparison/Demo.jsx",
+    "description": "在版本、备注、概览菜单项间移动并选中，检查悬停背景和已激活项能否区分。 对照观察：悬停与选中使用同一填充，当前项难以判断。"
+  },
+  {
+    "id": "interaction/drawer-dismiss/recommended",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "recommended",
+    "path": "knowledge/interactions/drawer-dismiss/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/recommended/Demo.jsx",
+    "description": "先滚动正文，再从把手下拖。核对停点、滚动与关闭的优先级。"
+  },
+  {
+    "id": "interaction/drawer-dismiss/avoid",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "avoid",
+    "path": "knowledge/interactions/drawer-dismiss/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/avoid/Demo.jsx",
+    "description": "不当阈值会抢走正文滚动或过早关闭。"
+  },
+  {
+    "id": "interaction/drawer-dismiss/comparison",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "comparison",
+    "path": "knowledge/interactions/drawer-dismiss/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/comparison/Demo.jsx",
+    "description": "先滚动正文，再从把手下拖。核对停点、滚动与关闭的优先级。 对照观察：不当阈值会抢走正文滚动或过早关闭。"
+  },
+  {
+    "id": "interaction/dialog-click-origin/recommended",
+    "knowledgeId": "interaction/dialog-click-origin",
+    "variant": "recommended",
+    "path": "knowledge/interactions/dialog-click-origin/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/dialog-click-origin/examples/recommended/Demo.jsx",
+    "description": "从不同入口进入项目详情，观察对话框随真实触发坐标展开；用键盘关闭并返回。"
+  },
+  {
+    "id": "interaction/dialog-click-origin/avoid",
+    "knowledgeId": "interaction/dialog-click-origin",
+    "variant": "avoid",
+    "path": "knowledge/interactions/dialog-click-origin/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/dialog-click-origin/examples/avoid/Demo.jsx",
+    "description": "为弹窗指定固定变换原点。"
+  },
+  {
+    "id": "interaction/dialog-click-origin/comparison",
+    "knowledgeId": "interaction/dialog-click-origin",
+    "variant": "comparison",
+    "path": "knowledge/interactions/dialog-click-origin/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/dialog-click-origin/examples/comparison/Demo.jsx",
+    "description": "从不同入口进入项目详情，观察对话框随真实触发坐标展开；用键盘关闭并返回。 对照观察：为弹窗指定固定变换原点。"
+  },
+  {
+    "id": "interaction/css-hover-fill/recommended",
+    "knowledgeId": "interaction/css-hover-fill",
+    "variant": "recommended",
+    "path": "knowledge/interactions/css-hover-fill/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/css-hover-fill/examples/recommended/Demo.jsx",
+    "description": "鼠标悬停或键盘聚焦下载按钮，激活后核对下载与邻近行的位置。"
+  },
+  {
+    "id": "interaction/css-hover-fill/avoid",
+    "knowledgeId": "interaction/css-hover-fill",
+    "variant": "avoid",
+    "path": "knowledge/interactions/css-hover-fill/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/css-hover-fill/examples/avoid/Demo.jsx",
+    "description": "采用更长的按钮过渡，动作释放后仍需等待外观复原。"
+  },
+  {
+    "id": "interaction/css-hover-fill/comparison",
+    "knowledgeId": "interaction/css-hover-fill",
+    "variant": "comparison",
+    "path": "knowledge/interactions/css-hover-fill/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/css-hover-fill/examples/comparison/Demo.jsx",
+    "description": "鼠标悬停或键盘聚焦下载按钮，激活后核对下载与邻近行的位置。 对照观察：采用更长的按钮过渡，动作释放后仍需等待外观复原。"
+  },
+  {
+    "id": "interaction/drawer-dismiss/comparison-thresholds",
+    "knowledgeId": "interaction/drawer-dismiss",
+    "variant": "comparison",
+    "path": "knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/index.html",
+    "sourcePath": "knowledge/interactions/drawer-dismiss/examples/comparison-thresholds/Demo.jsx",
+    "description": "不启用停靠点，以相同慢拖距离比较 .15/.65 关闭阈值；两者均为情境参数，没有把某个比例当成普遍错误。"
+  },
+  {
+    "id": "technique/dialog-primitive-focus/recommended",
+    "knowledgeId": "technique/dialog-primitive-focus",
+    "variant": "recommended",
+    "path": "knowledge/techniques/dialog-primitive-focus/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/recommended/Demo.jsx",
+    "description": "用 Tab、Shift+Tab 和 Esc 检查权限窗的焦点进入、约束与返回。"
+  },
+  {
+    "id": "technique/dialog-primitive-focus/avoid",
+    "knowledgeId": "technique/dialog-primitive-focus",
+    "variant": "avoid",
+    "path": "knowledge/techniques/dialog-primitive-focus/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/avoid/Demo.jsx",
+    "description": "手写弹层会遗漏焦点管理。"
+  },
+  {
+    "id": "technique/dialog-primitive-focus/comparison",
+    "knowledgeId": "technique/dialog-primitive-focus",
+    "variant": "comparison",
+    "path": "knowledge/techniques/dialog-primitive-focus/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/comparison/Demo.jsx",
+    "description": "用 Tab、Shift+Tab 和 Esc 检查权限窗的焦点进入、约束与返回。 对照观察：手写弹层会遗漏焦点管理。"
+  },
+  {
+    "id": "technique/direct-drawer-transform/recommended",
+    "knowledgeId": "technique/direct-drawer-transform",
+    "variant": "recommended",
+    "path": "knowledge/techniques/direct-drawer-transform/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/recommended/Demo.jsx",
+    "description": "打开装订索引，观察开合时菜单本体与文稿表面的实际位移，并比较两者的移动范围。"
+  },
+  {
+    "id": "technique/direct-drawer-transform/avoid",
+    "knowledgeId": "technique/direct-drawer-transform",
+    "variant": "avoid",
+    "path": "knowledge/techniques/direct-drawer-transform/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/avoid/Demo.jsx",
+    "description": "推挤模式同时移动主文稿，扩大受影响的区域。"
+  },
+  {
+    "id": "technique/direct-drawer-transform/comparison",
+    "knowledgeId": "technique/direct-drawer-transform",
+    "variant": "comparison",
+    "path": "knowledge/techniques/direct-drawer-transform/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/direct-drawer-transform/examples/comparison/Demo.jsx",
+    "description": "打开装订索引，观察开合时菜单本体与文稿表面的实际位移，并比较两者的移动范围。 对照观察：推挤模式同时移动主文稿，扩大受影响的区域。"
+  },
+  {
+    "id": "technique/css-clip-path/recommended",
+    "knowledgeId": "technique/css-clip-path",
+    "variant": "recommended",
+    "path": "knowledge/techniques/css-clip-path/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/css-clip-path/examples/recommended/Demo.jsx",
+    "description": "点击印章作废或恢复，观察圆形揭示过程与下方签发栏的位置。"
+  },
+  {
+    "id": "technique/css-clip-path/avoid",
+    "knowledgeId": "technique/css-clip-path",
+    "variant": "avoid",
+    "path": "knowledge/techniques/css-clip-path/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/css-clip-path/examples/avoid/Demo.jsx",
+    "description": "切换印章时改变外层占位高度，导致签发栏移位。"
+  },
+  {
+    "id": "technique/css-clip-path/comparison",
+    "knowledgeId": "technique/css-clip-path",
+    "variant": "comparison",
+    "path": "knowledge/techniques/css-clip-path/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/css-clip-path/examples/comparison/Demo.jsx",
+    "description": "点击印章作废或恢复，观察圆形揭示过程与下方签发栏的位置。 对照观察：切换印章时改变外层占位高度，导致签发栏移位。"
+  },
+  {
+    "id": "pattern/adaptive-popover/recommended",
+    "knowledgeId": "pattern/adaptive-popover",
+    "variant": "recommended",
+    "path": "knowledge/patterns/adaptive-popover/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/adaptive-popover/examples/recommended/Demo.jsx",
+    "description": "选择稿件锚点并打开名单，调整窗口宽度后检查名单定位和返回焦点。"
+  },
+  {
+    "id": "pattern/adaptive-popover/avoid",
+    "knowledgeId": "pattern/adaptive-popover",
+    "variant": "avoid",
+    "path": "knowledge/patterns/adaptive-popover/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/adaptive-popover/examples/avoid/Demo.jsx",
+    "description": "打开时固定屏幕坐标，调整布局后失去对锚点的追踪。"
+  },
+  {
+    "id": "pattern/adaptive-popover/comparison",
+    "knowledgeId": "pattern/adaptive-popover",
+    "variant": "comparison",
+    "path": "knowledge/patterns/adaptive-popover/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/adaptive-popover/examples/comparison/Demo.jsx",
+    "description": "选择稿件锚点并打开名单，调整窗口宽度后检查名单定位和返回焦点。 对照观察：打开时固定屏幕坐标，调整布局后失去对锚点的追踪。"
+  },
+  {
+    "id": "principle/executable-design-judgment/recommended",
+    "knowledgeId": "principle/executable-design-judgment",
+    "variant": "recommended",
+    "path": "knowledge/principles/executable-design-judgment/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/executable-design-judgment/examples/recommended/Demo.jsx",
+    "description": "编辑“宽度 < 320”，改变容器宽度，核对布局与表达式解析结果。"
+  },
+  {
+    "id": "principle/executable-design-judgment/avoid",
+    "knowledgeId": "principle/executable-design-judgment",
+    "variant": "avoid",
+    "path": "knowledge/principles/executable-design-judgment/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/executable-design-judgment/examples/avoid/Demo.jsx",
+    "description": "只返回模糊建议，命中后没有相应布局行为。"
+  },
+  {
+    "id": "principle/executable-design-judgment/comparison",
+    "knowledgeId": "principle/executable-design-judgment",
+    "variant": "comparison",
+    "path": "knowledge/principles/executable-design-judgment/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/executable-design-judgment/examples/comparison/Demo.jsx",
+    "description": "编辑“宽度 < 320”，改变容器宽度，核对布局与表达式解析结果。 对照观察：只返回模糊建议，命中后没有相应布局行为。"
+  },
+  {
+    "id": "principle/map-wxad-2023-5/recommended",
+    "knowledgeId": "principle/map-wxad-2023-5",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-2023-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/recommended/Demo.jsx",
+    "description": "在结构图中拖动节点并建立标题、正文与动作的关联。"
+  },
+  {
+    "id": "principle/map-wxad-2023-5/avoid",
+    "knowledgeId": "principle/map-wxad-2023-5",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-2023-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/avoid/Demo.jsx",
+    "description": "只记录外观坐标，缺少可复用的结构关系。"
+  },
+  {
+    "id": "principle/map-wxad-2023-5/comparison",
+    "knowledgeId": "principle/map-wxad-2023-5",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-2023-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-2023-5/examples/comparison/Demo.jsx",
+    "description": "在结构图中拖动节点并建立标题、正文与动作的关联。 对照观察：只记录外观坐标，缺少可复用的结构关系。"
+  },
+  {
+    "id": "principle/map-wxad-adui-6/recommended",
+    "knowledgeId": "principle/map-wxad-adui-6",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-adui-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/recommended/Demo.jsx",
+    "description": "展开或折叠两组设置，检查两个同义动作的成品展开反馈。"
+  },
+  {
+    "id": "principle/map-wxad-adui-6/avoid",
+    "knowledgeId": "principle/map-wxad-adui-6",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-adui-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/avoid/Demo.jsx",
+    "description": "第二组单独禁用过渡，同义展开在相邻区域表现不同。"
+  },
+  {
+    "id": "principle/map-wxad-adui-6/comparison",
+    "knowledgeId": "principle/map-wxad-adui-6",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-adui-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-adui-6/examples/comparison/Demo.jsx",
+    "description": "展开或折叠两组设置，检查两个同义动作的成品展开反馈。 对照观察：第二组单独禁用过渡，同义展开在相邻区域表现不同。"
+  },
+  {
+    "id": "pattern/map-wxad-bm-3/recommended",
+    "knowledgeId": "pattern/map-wxad-bm-3",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-wxad-bm-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/recommended/Demo.jsx",
+    "description": "拖动轮盘或用同一初速启动，对比一个阻力变量改变后的实际停止角度和耗时。"
+  },
+  {
+    "id": "pattern/map-wxad-bm-3/avoid",
+    "knowledgeId": "pattern/map-wxad-bm-3",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-wxad-bm-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/avoid/Demo.jsx",
+    "description": "更改阻力同时改变最高初速，两个变量干扰比较。"
+  },
+  {
+    "id": "pattern/map-wxad-bm-3/comparison",
+    "knowledgeId": "pattern/map-wxad-bm-3",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-wxad-bm-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/comparison/Demo.jsx",
+    "description": "拖动轮盘或用同一初速启动，对比一个阻力变量改变后的实际停止角度和耗时。 对照观察：更改阻力同时改变最高初速，两个变量干扰比较。"
+  },
+  {
+    "id": "principle/map-wxad-carousel-3/recommended",
+    "knowledgeId": "principle/map-wxad-carousel-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-carousel-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/recommended/Demo.jsx",
+    "description": "沿规则胶片横向快甩或慢放，读取手指释放后的实际行程。"
+  },
+  {
+    "id": "principle/map-wxad-carousel-3/avoid",
+    "knowledgeId": "principle/map-wxad-carousel-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-carousel-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/avoid/Demo.jsx",
+    "description": "停点吸附替代自由滑行，固定的页边改变释放结果。"
+  },
+  {
+    "id": "principle/map-wxad-carousel-3/comparison",
+    "knowledgeId": "principle/map-wxad-carousel-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-carousel-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-carousel-3/examples/comparison/Demo.jsx",
+    "description": "沿规则胶片横向快甩或慢放，读取手指释放后的实际行程。 对照观察：停点吸附替代自由滑行，固定的页边改变释放结果。"
+  },
+  {
+    "id": "interaction/map-wxad-carousel-5/recommended",
+    "knowledgeId": "interaction/map-wxad-carousel-5",
+    "variant": "recommended",
+    "path": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/recommended/Demo.jsx",
+    "description": "滚动、轻甩或按方向键选档，观察选轮的捕捉位置及自上次输入的实际耗时。"
+  },
+  {
+    "id": "interaction/map-wxad-carousel-5/avoid",
+    "knowledgeId": "interaction/map-wxad-carousel-5",
+    "variant": "avoid",
+    "path": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/avoid/Demo.jsx",
+    "description": "调高拖动灵敏度，轻推便会跨越更多档位。"
+  },
+  {
+    "id": "interaction/map-wxad-carousel-5/comparison",
+    "knowledgeId": "interaction/map-wxad-carousel-5",
+    "variant": "comparison",
+    "path": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-carousel-5/examples/comparison/Demo.jsx",
+    "description": "滚动、轻甩或按方向键选档，观察选轮的捕捉位置及自上次输入的实际耗时。 对照观察：调高拖动灵敏度，轻推便会跨越更多档位。"
+  },
+  {
+    "id": "technique/map-wxad-circular-text-3/recommended",
+    "knowledgeId": "technique/map-wxad-circular-text-3",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-wxad-circular-text-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-circular-text-3/examples/recommended/Demo.jsx",
+    "description": "编辑标题、切换字体，在相同弧形上观察字形宽度和排字。"
+  },
+  {
+    "id": "technique/map-wxad-circular-text-3/avoid",
+    "knowledgeId": "technique/map-wxad-circular-text-3",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-wxad-circular-text-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-circular-text-3/examples/avoid/Demo.jsx",
+    "description": "强制固定文字长度，字体变化时字形会被拉伸。"
+  },
+  {
+    "id": "technique/map-wxad-circular-text-3/comparison",
+    "knowledgeId": "technique/map-wxad-circular-text-3",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-wxad-circular-text-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-circular-text-3/examples/comparison/Demo.jsx",
+    "description": "编辑标题、切换字体，在相同弧形上观察字形宽度和排字。 对照观察：强制固定文字长度，字体变化时字形会被拉伸。"
+  },
+  {
+    "id": "principle/map-wxad-conic-gradient-6/recommended",
+    "knowledgeId": "principle/map-wxad-conic-gradient-6",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-conic-gradient-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-conic-gradient-6/examples/recommended/Demo.jsx",
+    "description": "切换印刷批次时观察环形标记短暂加速，再回到平时的节奏。"
+  },
+  {
+    "id": "principle/map-wxad-conic-gradient-6/avoid",
+    "knowledgeId": "principle/map-wxad-conic-gradient-6",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-conic-gradient-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-conic-gradient-6/examples/avoid/Demo.jsx",
+    "description": "批次变化前后始终保持同一速度。"
+  },
+  {
+    "id": "principle/map-wxad-conic-gradient-6/comparison",
+    "knowledgeId": "principle/map-wxad-conic-gradient-6",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-conic-gradient-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-conic-gradient-6/examples/comparison/Demo.jsx",
+    "description": "切换印刷批次时观察环形标记短暂加速，再回到平时的节奏。 对照观察：批次变化前后始终保持同一速度。"
+  },
+  {
+    "id": "principle/map-wxad-deng-4/recommended",
+    "knowledgeId": "principle/map-wxad-deng-4",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-deng-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/recommended/Demo.jsx",
+    "description": "从磁盘载入作品，打开成品画廊放大核对，选中实际作品后留存意见。"
+  },
+  {
+    "id": "principle/map-wxad-deng-4/avoid",
+    "knowledgeId": "principle/map-wxad-deng-4",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-deng-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/avoid/Demo.jsx",
+    "description": "列表只展示文件名称，进入预览前缺少作品图。"
+  },
+  {
+    "id": "principle/map-wxad-deng-4/comparison",
+    "knowledgeId": "principle/map-wxad-deng-4",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-deng-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-deng-4/examples/comparison/Demo.jsx",
+    "description": "从磁盘载入作品，打开成品画廊放大核对，选中实际作品后留存意见。 对照观察：列表只展示文件名称，进入预览前缺少作品图。"
+  },
+  {
+    "id": "principle/map-wxad-designing-depth-10/recommended",
+    "knowledgeId": "principle/map-wxad-designing-depth-10",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-designing-depth-10/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-designing-depth-10/examples/recommended/Demo.jsx",
+    "description": "拖动装订顺序把手，比较各封面之间的纵向错落及重排后的实际顺序。"
+  },
+  {
+    "id": "principle/map-wxad-designing-depth-10/avoid",
+    "knowledgeId": "principle/map-wxad-designing-depth-10",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-designing-depth-10/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-designing-depth-10/examples/avoid/Demo.jsx",
+    "description": "将封面错开的距离拉大，破坏整组的共同阅读轴。"
+  },
+  {
+    "id": "principle/map-wxad-designing-depth-10/comparison",
+    "knowledgeId": "principle/map-wxad-designing-depth-10",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-designing-depth-10/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-designing-depth-10/examples/comparison/Demo.jsx",
+    "description": "拖动装订顺序把手，比较各封面之间的纵向错落及重排后的实际顺序。 对照观察：将封面错开的距离拉大，破坏整组的共同阅读轴。"
+  },
+  {
+    "id": "pattern/map-wxad-drawer-6/recommended",
+    "knowledgeId": "pattern/map-wxad-drawer-6",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-wxad-drawer-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/recommended/Demo.jsx",
+    "description": "打开工单，拖动面板或点击把手切换预览、复核、全文三个高度，观察当前停点。"
+  },
+  {
+    "id": "pattern/map-wxad-drawer-6/avoid",
+    "knowledgeId": "pattern/map-wxad-drawer-6",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-wxad-drawer-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/avoid/Demo.jsx",
+    "description": "省略中间停点，复核与全文被迫共用同一高度。"
+  },
+  {
+    "id": "pattern/map-wxad-drawer-6/comparison",
+    "knowledgeId": "pattern/map-wxad-drawer-6",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-wxad-drawer-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/comparison/Demo.jsx",
+    "description": "打开工单，拖动面板或点击把手切换预览、复核、全文三个高度，观察当前停点。 对照观察：省略中间停点，复核与全文被迫共用同一高度。"
+  },
+  {
+    "id": "principle/map-wxad-facing-agents-and-designers-6/recommended",
+    "knowledgeId": "principle/map-wxad-facing-agents-and-designers-6",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/recommended/Demo.jsx",
+    "description": "开始版面走查，切换注释步骤并重排对象，核对气泡是否仍指向当前节点。"
+  },
+  {
+    "id": "principle/map-wxad-facing-agents-and-designers-6/avoid",
+    "knowledgeId": "principle/map-wxad-facing-agents-and-designers-6",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/avoid/Demo.jsx",
+    "description": "使用固定的首个目标关联全部批注。"
+  },
+  {
+    "id": "principle/map-wxad-facing-agents-and-designers-6/comparison",
+    "knowledgeId": "principle/map-wxad-facing-agents-and-designers-6",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-facing-agents-and-designers-6/examples/comparison/Demo.jsx",
+    "description": "开始版面走查，切换注释步骤并重排对象，核对气泡是否仍指向当前节点。 对照观察：使用固定的首个目标关联全部批注。"
+  },
+  {
+    "id": "principle/map-wxad-figma-make-5/recommended",
+    "knowledgeId": "principle/map-wxad-figma-make-5",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-figma-make-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-figma-make-5/examples/recommended/Demo.jsx",
+    "description": "选择封面或内页，拖动尺寸柄再撤销；检查旁侧对象宽度。"
+  },
+  {
+    "id": "principle/map-wxad-figma-make-5/avoid",
+    "knowledgeId": "principle/map-wxad-figma-make-5",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-figma-make-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-figma-make-5/examples/avoid/Demo.jsx",
+    "description": "调整一个对象同时改变其他对象。"
+  },
+  {
+    "id": "principle/map-wxad-figma-make-5/comparison",
+    "knowledgeId": "principle/map-wxad-figma-make-5",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-figma-make-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-figma-make-5/examples/comparison/Demo.jsx",
+    "description": "选择封面或内页，拖动尺寸柄再撤销；检查旁侧对象宽度。 对照观察：调整一个对象同时改变其他对象。"
+  },
+  {
+    "id": "principle/map-wxad-font-family-8/recommended",
+    "knowledgeId": "principle/map-wxad-font-family-8",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-font-family-8/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/recommended/Demo.jsx",
+    "description": "切换宿主字体并编辑正文，使用编辑器自带的加粗、撤销等工具。"
+  },
+  {
+    "id": "principle/map-wxad-font-family-8/avoid",
+    "knowledgeId": "principle/map-wxad-font-family-8",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-font-family-8/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/avoid/Demo.jsx",
+    "description": "编辑表面强制使用固定等宽字体。"
+  },
+  {
+    "id": "principle/map-wxad-font-family-8/comparison",
+    "knowledgeId": "principle/map-wxad-font-family-8",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-font-family-8/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-font-family-8/examples/comparison/Demo.jsx",
+    "description": "切换宿主字体并编辑正文，使用编辑器自带的加粗、撤销等工具。 对照观察：编辑表面强制使用固定等宽字体。"
+  },
+  {
+    "id": "pattern/map-wxad-functional-motion-4/recommended",
+    "knowledgeId": "pattern/map-wxad-functional-motion-4",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/recommended/Demo.jsx",
+    "description": "移动标价区间两个手柄，相互靠近时检查标签能否合为一个范围。"
+  },
+  {
+    "id": "pattern/map-wxad-functional-motion-4/avoid",
+    "knowledgeId": "pattern/map-wxad-functional-motion-4",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/avoid/Demo.jsx",
+    "description": "强制显示原来的两个标签，使接近值的文字发生覆盖。"
+  },
+  {
+    "id": "pattern/map-wxad-functional-motion-4/comparison",
+    "knowledgeId": "pattern/map-wxad-functional-motion-4",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-wxad-functional-motion-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-functional-motion-4/examples/comparison/Demo.jsx",
+    "description": "移动标价区间两个手柄，相互靠近时检查标签能否合为一个范围。 对照观察：强制显示原来的两个标签，使接近值的文字发生覆盖。"
+  },
+  {
+    "id": "principle/map-wxad-functional-motion-6/recommended",
+    "knowledgeId": "principle/map-wxad-functional-motion-6",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-functional-motion-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-functional-motion-6/examples/recommended/Demo.jsx",
+    "description": "从本地添加一份真实稿件，再用附件清单的移除键删除，观察进出场与占位变化。"
+  },
+  {
+    "id": "principle/map-wxad-functional-motion-6/avoid",
+    "knowledgeId": "principle/map-wxad-functional-motion-6",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-functional-motion-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-functional-motion-6/examples/avoid/Demo.jsx",
+    "description": "关闭成品清单的过渡，移除时直接跳到下一项。"
+  },
+  {
+    "id": "principle/map-wxad-functional-motion-6/comparison",
+    "knowledgeId": "principle/map-wxad-functional-motion-6",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-functional-motion-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-functional-motion-6/examples/comparison/Demo.jsx",
+    "description": "从本地添加一份真实稿件，再用附件清单的移除键删除，观察进出场与占位变化。 对照观察：关闭成品清单的过渡，移除时直接跳到下一项。"
+  },
+  {
+    "id": "principle/map-wxad-functional-motion-3/recommended",
+    "knowledgeId": "principle/map-wxad-functional-motion-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-functional-motion-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-functional-motion-3/examples/recommended/Demo.jsx",
+    "description": "在文档、工具、团队之间切换，检查菜单面板外壳是否延续。"
+  },
+  {
+    "id": "principle/map-wxad-functional-motion-3/avoid",
+    "knowledgeId": "principle/map-wxad-functional-motion-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-functional-motion-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-functional-motion-3/examples/avoid/Demo.jsx",
+    "description": "切换栏目时重建外壳。"
+  },
+  {
+    "id": "principle/map-wxad-functional-motion-3/comparison",
+    "knowledgeId": "principle/map-wxad-functional-motion-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-functional-motion-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-functional-motion-3/examples/comparison/Demo.jsx",
+    "description": "在文档、工具、团队之间切换，检查菜单面板外壳是否延续。 对照观察：切换栏目时重建外壳。"
+  },
+  {
+    "id": "interaction/map-wxad-functional-motion-5/recommended",
+    "knowledgeId": "interaction/map-wxad-functional-motion-5",
+    "variant": "recommended",
+    "path": "knowledge/interactions/map-wxad-functional-motion-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-functional-motion-5/examples/recommended/Demo.jsx",
+    "description": "按住另一页签后移出释放，对比按压和最终选中的稿件。"
+  },
+  {
+    "id": "interaction/map-wxad-functional-motion-5/avoid",
+    "knowledgeId": "interaction/map-wxad-functional-motion-5",
+    "variant": "avoid",
+    "path": "knowledge/interactions/map-wxad-functional-motion-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-functional-motion-5/examples/avoid/Demo.jsx",
+    "description": "在按下开始时提早交付预览选择。"
+  },
+  {
+    "id": "interaction/map-wxad-functional-motion-5/comparison",
+    "knowledgeId": "interaction/map-wxad-functional-motion-5",
+    "variant": "comparison",
+    "path": "knowledge/interactions/map-wxad-functional-motion-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-functional-motion-5/examples/comparison/Demo.jsx",
+    "description": "按住另一页签后移出释放，对比按压和最终选中的稿件。 对照观察：在按下开始时提早交付预览选择。"
+  },
+  {
+    "id": "principle/map-wxad-generative-6/recommended",
+    "knowledgeId": "principle/map-wxad-generative-6",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-generative-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-generative-6/examples/recommended/Demo.jsx",
+    "description": "输入种子生成整组识别纹样，再输入原种子核对一致性。"
+  },
+  {
+    "id": "principle/map-wxad-generative-6/avoid",
+    "knowledgeId": "principle/map-wxad-generative-6",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-generative-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-generative-6/examples/avoid/Demo.jsx",
+    "description": "同一组混合多种图形家族，削弱系统识别。"
+  },
+  {
+    "id": "principle/map-wxad-generative-6/comparison",
+    "knowledgeId": "principle/map-wxad-generative-6",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-generative-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-generative-6/examples/comparison/Demo.jsx",
+    "description": "输入种子生成整组识别纹样，再输入原种子核对一致性。 对照观察：同一组混合多种图形家族，削弱系统识别。"
+  },
+  {
+    "id": "technique/map-wxad-interactive-design-in-ai-13/recommended",
+    "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/recommended/Demo.jsx",
+    "description": "在检查板进出过程中迅速反向切换，并打开慢放；读取浏览器中面板移动的样本。"
+  },
+  {
+    "id": "technique/map-wxad-interactive-design-in-ai-13/avoid",
+    "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/avoid/Demo.jsx",
+    "description": "反向操作重新挂载检查板，导致未完成的行程回到起始位置。"
+  },
+  {
+    "id": "technique/map-wxad-interactive-design-in-ai-13/comparison",
+    "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/examples/comparison/Demo.jsx",
+    "description": "在检查板进出过程中迅速反向切换，并打开慢放；读取浏览器中面板移动的样本。 对照观察：反向操作重新挂载检查板，导致未完成的行程回到起始位置。"
+  },
+  {
+    "id": "interaction/map-wxad-likes-3/recommended",
+    "knowledgeId": "interaction/map-wxad-likes-3",
+    "variant": "recommended",
+    "path": "knowledge/interactions/map-wxad-likes-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-likes-3/examples/recommended/Demo.jsx",
+    "description": "赞同后撤回，核对票数和仍然可见的投票粒子。"
+  },
+  {
+    "id": "interaction/map-wxad-likes-3/avoid",
+    "knowledgeId": "interaction/map-wxad-likes-3",
+    "variant": "avoid",
+    "path": "knowledge/interactions/map-wxad-likes-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-likes-3/examples/avoid/Demo.jsx",
+    "description": "撤回后保留本次粒子，视觉结果与业务状态发生脱节。"
+  },
+  {
+    "id": "interaction/map-wxad-likes-3/comparison",
+    "knowledgeId": "interaction/map-wxad-likes-3",
+    "variant": "comparison",
+    "path": "knowledge/interactions/map-wxad-likes-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/map-wxad-likes-3/examples/comparison/Demo.jsx",
+    "description": "赞同后撤回，核对票数和仍然可见的投票粒子。 对照观察：撤回后保留本次粒子，视觉结果与业务状态发生脱节。"
+  },
+  {
+    "id": "principle/map-wxad-making-fluid-interfaces-3/recommended",
+    "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/recommended/Demo.jsx",
+    "description": "在过渡中连续选择文稿页，在目标文稿上继续编辑；核对最终页码和内容。"
+  },
+  {
+    "id": "principle/map-wxad-making-fluid-interfaces-3/avoid",
+    "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/avoid/Demo.jsx",
+    "description": "成品设置为等待当前过渡完成，快速跳转会被忽略。"
+  },
+  {
+    "id": "principle/map-wxad-making-fluid-interfaces-3/comparison",
+    "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/comparison/Demo.jsx",
+    "description": "在过渡中连续选择文稿页，在目标文稿上继续编辑；核对最终页码和内容。 对照观察：成品设置为等待当前过渡完成，快速跳转会被忽略。"
+  },
+  {
+    "id": "principle/map-wxad-making-fun-interfaces-4/recommended",
+    "knowledgeId": "principle/map-wxad-making-fun-interfaces-4",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/recommended/Demo.jsx",
+    "description": "修改稿名、预览送印摘要并确认签发，核对最终签发对象。"
+  },
+  {
+    "id": "principle/map-wxad-making-fun-interfaces-4/avoid",
+    "knowledgeId": "principle/map-wxad-making-fun-interfaces-4",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/avoid/Demo.jsx",
+    "description": "让取消动作承担主要视觉权重，签发入口被压低。"
+  },
+  {
+    "id": "principle/map-wxad-making-fun-interfaces-4/comparison",
+    "knowledgeId": "principle/map-wxad-making-fun-interfaces-4",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-making-fun-interfaces-4/examples/comparison/Demo.jsx",
+    "description": "修改稿名、预览送印摘要并确认签发，核对最终签发对象。 对照观察：让取消动作承担主要视觉权重，签发入口被压低。"
+  },
+  {
+    "id": "principle/map-wxad-quality-of-ui-4/recommended",
+    "knowledgeId": "principle/map-wxad-quality-of-ui-4",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-quality-of-ui-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-quality-of-ui-4/examples/recommended/Demo.jsx",
+    "description": "切换同文档与独立任务的工作条件，选择目标工具并检查组间距离。"
+  },
+  {
+    "id": "principle/map-wxad-quality-of-ui-4/avoid",
+    "knowledgeId": "principle/map-wxad-quality-of-ui-4",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-quality-of-ui-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-quality-of-ui-4/examples/avoid/Demo.jsx",
+    "description": "同组与独立任务始终压缩相邻。"
+  },
+  {
+    "id": "principle/map-wxad-quality-of-ui-4/comparison",
+    "knowledgeId": "principle/map-wxad-quality-of-ui-4",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-quality-of-ui-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-quality-of-ui-4/examples/comparison/Demo.jsx",
+    "description": "切换同文档与独立任务的工作条件，选择目标工具并检查组间距离。 对照观察：同组与独立任务始终压缩相邻。"
+  },
+  {
+    "id": "technique/map-wxad-scroll-mock-6/recommended",
+    "knowledgeId": "technique/map-wxad-scroll-mock-6",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/recommended/Demo.jsx",
+    "description": "拖动长目录后松开，在选定采样频率下读取实际滚动距离与帧间隔。"
+  },
+  {
+    "id": "technique/map-wxad-scroll-mock-6/avoid",
+    "knowledgeId": "technique/map-wxad-scroll-mock-6",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/avoid/Demo.jsx",
+    "description": "关闭组件的释放惯性，拖动结束后几乎不再移动。"
+  },
+  {
+    "id": "technique/map-wxad-scroll-mock-6/comparison",
+    "knowledgeId": "technique/map-wxad-scroll-mock-6",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/comparison/Demo.jsx",
+    "description": "拖动长目录后松开，在选定采样频率下读取实际滚动距离与帧间隔。 对照观察：关闭组件的释放惯性，拖动结束后几乎不再移动。"
+  },
+  {
+    "id": "principle/map-wxad-shadcn-3/recommended",
+    "knowledgeId": "principle/map-wxad-shadcn-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-shadcn-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-shadcn-3/examples/recommended/Demo.jsx",
+    "description": "在源码对照器右侧修改 border-radius，再核对预览圆角。"
+  },
+  {
+    "id": "principle/map-wxad-shadcn-3/avoid",
+    "knowledgeId": "principle/map-wxad-shadcn-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-shadcn-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-shadcn-3/examples/avoid/Demo.jsx",
+    "description": "改动值不会进入组件预览。"
+  },
+  {
+    "id": "principle/map-wxad-shadcn-3/comparison",
+    "knowledgeId": "principle/map-wxad-shadcn-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-shadcn-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-shadcn-3/examples/comparison/Demo.jsx",
+    "description": "在源码对照器右侧修改 border-radius，再核对预览圆角。 对照观察：改动值不会进入组件预览。"
+  },
+  {
+    "id": "principle/map-wxad-small-p-3/recommended",
+    "knowledgeId": "principle/map-wxad-small-p-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-small-p-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-small-p-3/examples/recommended/Demo.jsx",
+    "description": "在图板选中对象并发起引用，检查会话里能否定位所指。"
+  },
+  {
+    "id": "principle/map-wxad-small-p-3/avoid",
+    "knowledgeId": "principle/map-wxad-small-p-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-small-p-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-small-p-3/examples/avoid/Demo.jsx",
+    "description": "引用只剩“这里”。"
+  },
+  {
+    "id": "principle/map-wxad-small-p-3/comparison",
+    "knowledgeId": "principle/map-wxad-small-p-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-small-p-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-small-p-3/examples/comparison/Demo.jsx",
+    "description": "在图板选中对象并发起引用，检查会话里能否定位所指。 对照观察：引用只剩“这里”。"
+  },
+  {
+    "id": "pattern/map-wxad-springen-6/recommended",
+    "knowledgeId": "pattern/map-wxad-springen-6",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-wxad-springen-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/recommended/Demo.jsx",
+    "description": "用方向键在工序间切换，查看同一指示条滑到当前项。"
+  },
+  {
+    "id": "pattern/map-wxad-springen-6/avoid",
+    "knowledgeId": "pattern/map-wxad-springen-6",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-wxad-springen-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/avoid/Demo.jsx",
+    "description": "选择仍然生效，指示条直接跳到新位置。"
+  },
+  {
+    "id": "pattern/map-wxad-springen-6/comparison",
+    "knowledgeId": "pattern/map-wxad-springen-6",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-wxad-springen-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-springen-6/examples/comparison/Demo.jsx",
+    "description": "用方向键在工序间切换，查看同一指示条滑到当前项。 对照观察：选择仍然生效，指示条直接跳到新位置。"
+  },
+  {
+    "id": "pattern/map-wxad-springen-16/recommended",
+    "knowledgeId": "pattern/map-wxad-springen-16",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-wxad-springen-16/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/recommended/Demo.jsx",
+    "description": "从原寸滑向放大或用 Tab 切换，观察复用的浮层和关闭宽限。"
+  },
+  {
+    "id": "pattern/map-wxad-springen-16/avoid",
+    "knowledgeId": "pattern/map-wxad-springen-16",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-wxad-springen-16/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/avoid/Demo.jsx",
+    "description": "各工具使用独立说明层并立即关闭。"
+  },
+  {
+    "id": "pattern/map-wxad-springen-16/comparison",
+    "knowledgeId": "pattern/map-wxad-springen-16",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-wxad-springen-16/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-wxad-springen-16/examples/comparison/Demo.jsx",
+    "description": "从原寸滑向放大或用 Tab 切换，观察复用的浮层和关闭宽限。 对照观察：各工具使用独立说明层并立即关闭。"
+  },
+  {
+    "id": "principle/map-wxad-springen2-4/recommended",
+    "knowledgeId": "principle/map-wxad-springen2-4",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-springen2-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-springen2-4/examples/recommended/Demo.jsx",
+    "description": "展开印刷参数和交付记录，核对标题与展开区的边界。"
+  },
+  {
+    "id": "principle/map-wxad-springen2-4/avoid",
+    "knowledgeId": "principle/map-wxad-springen2-4",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-springen2-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-springen2-4/examples/avoid/Demo.jsx",
+    "description": "展开内容缺少分界。"
+  },
+  {
+    "id": "principle/map-wxad-springen2-4/comparison",
+    "knowledgeId": "principle/map-wxad-springen2-4",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-springen2-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-springen2-4/examples/comparison/Demo.jsx",
+    "description": "展开印刷参数和交付记录，核对标题与展开区的边界。 对照观察：展开内容缺少分界。"
+  },
+  {
+    "id": "principle/map-wxad-spross-4/recommended",
+    "knowledgeId": "principle/map-wxad-spross-4",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-spross-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-spross-4/examples/recommended/Demo.jsx",
+    "description": "把触发器移到右下角再打开菜单，观察标签列表能否避开容器边界。"
+  },
+  {
+    "id": "principle/map-wxad-spross-4/avoid",
+    "knowledgeId": "principle/map-wxad-spross-4",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-spross-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-spross-4/examples/avoid/Demo.jsx",
+    "description": "取消自动避让，边缘处的菜单被裁切。"
+  },
+  {
+    "id": "principle/map-wxad-spross-4/comparison",
+    "knowledgeId": "principle/map-wxad-spross-4",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-spross-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-spross-4/examples/comparison/Demo.jsx",
+    "description": "把触发器移到右下角再打开菜单，观察标签列表能否避开容器边界。 对照观察：取消自动避让，边缘处的菜单被裁切。"
+  },
+  {
+    "id": "technique/map-wxad-svg-liquid-glass-5/recommended",
+    "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/recommended/Demo.jsx",
+    "description": "移动指针观察玻璃折射，关闭滤镜后检查同一条签收状态。"
+  },
+  {
+    "id": "technique/map-wxad-svg-liquid-glass-5/avoid",
+    "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/avoid/Demo.jsx",
+    "description": "静态回退缺少承托面，文案与背景接近。"
+  },
+  {
+    "id": "technique/map-wxad-svg-liquid-glass-5/comparison",
+    "knowledgeId": "technique/map-wxad-svg-liquid-glass-5",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-svg-liquid-glass-5/examples/comparison/Demo.jsx",
+    "description": "移动指针观察玻璃折射，关闭滤镜后检查同一条签收状态。 对照观察：静态回退缺少承托面，文案与背景接近。"
+  },
+  {
+    "id": "principle/map-wxad-trail-3/recommended",
+    "knowledgeId": "principle/map-wxad-trail-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-trail-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/recommended/Demo.jsx",
+    "description": "快速折返比较光标与拖尾，再停笔并重新启用。"
+  },
+  {
+    "id": "principle/map-wxad-trail-3/avoid",
+    "knowledgeId": "principle/map-wxad-trail-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-trail-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/avoid/Demo.jsx",
+    "description": "减少跟随节点并让它们贴近输入，拖尾几乎消失。"
+  },
+  {
+    "id": "principle/map-wxad-trail-3/comparison",
+    "knowledgeId": "principle/map-wxad-trail-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-trail-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-trail-3/examples/comparison/Demo.jsx",
+    "description": "快速折返比较光标与拖尾，再停笔并重新启用。 对照观察：减少跟随节点并让它们贴近输入，拖尾几乎消失。"
+  },
+  {
+    "id": "principle/map-wxad-wxad-21/recommended",
+    "knowledgeId": "principle/map-wxad-wxad-21",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-wxad-21/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-wxad-21/examples/recommended/Demo.jsx",
+    "description": "从缩略卡放大肖像，查看资料，再按 Escape 返回图册。"
+  },
+  {
+    "id": "principle/map-wxad-wxad-21/avoid",
+    "knowledgeId": "principle/map-wxad-wxad-21",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-wxad-21/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-wxad-21/examples/avoid/Demo.jsx",
+    "description": "转场时间设为零，图像直接跳入详情。"
+  },
+  {
+    "id": "principle/map-wxad-wxad-21/comparison",
+    "knowledgeId": "principle/map-wxad-wxad-21",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-wxad-21/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-wxad-21/examples/comparison/Demo.jsx",
+    "description": "从缩略卡放大肖像，查看资料，再按 Escape 返回图册。 对照观察：转场时间设为零，图像直接跳入详情。"
+  },
+  {
+    "id": "technique/map-wxad-wxad11-5/recommended",
+    "knowledgeId": "technique/map-wxad-wxad11-5",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-wxad-wxad11-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-wxad11-5/examples/recommended/Demo.jsx",
+    "description": "点击目录缩略图，再滑动主图，核对当前图和缩略索引。"
+  },
+  {
+    "id": "technique/map-wxad-wxad11-5/avoid",
+    "knowledgeId": "technique/map-wxad-wxad11-5",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-wxad-wxad11-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-wxad11-5/examples/avoid/Demo.jsx",
+    "description": "禁用滑动转场使索引的变化直接跳变。"
+  },
+  {
+    "id": "technique/map-wxad-wxad11-5/comparison",
+    "knowledgeId": "technique/map-wxad-wxad11-5",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-wxad-wxad11-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-wxad-wxad11-5/examples/comparison/Demo.jsx",
+    "description": "点击目录缩略图，再滑动主图，核对当前图和缩略索引。 对照观察：禁用滑动转场使索引的变化直接跳变。"
+  },
+  {
+    "id": "principle/map-wxad-wxad12-3/recommended",
+    "knowledgeId": "principle/map-wxad-wxad12-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-wxad-wxad12-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-wxad12-3/examples/recommended/Demo.jsx",
+    "description": "填写批注，在灯箱双击放大、平移再关闭，核对原稿批注。"
+  },
+  {
+    "id": "principle/map-wxad-wxad12-3/avoid",
+    "knowledgeId": "principle/map-wxad-wxad12-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-wxad-wxad12-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-wxad12-3/examples/avoid/Demo.jsx",
+    "description": "关闭放大视图会清除当前批注。"
+  },
+  {
+    "id": "principle/map-wxad-wxad12-3/comparison",
+    "knowledgeId": "principle/map-wxad-wxad12-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-wxad-wxad12-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-wxad-wxad12-3/examples/comparison/Demo.jsx",
+    "description": "填写批注，在灯箱双击放大、平移再关闭，核对原稿批注。 对照观察：关闭放大视图会清除当前批注。"
+  },
+  {
+    "id": "principle/map-emil-you-dont-need-animations-3/recommended",
+    "knowledgeId": "principle/map-emil-you-dont-need-animations-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/recommended/Demo.jsx",
+    "description": "连续切换工作区并立即输入，核对批注来自哪个工作区。"
+  },
+  {
+    "id": "principle/map-emil-you-dont-need-animations-3/avoid",
+    "knowledgeId": "principle/map-emil-you-dont-need-animations-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/avoid/Demo.jsx",
+    "description": "高频切换仍反复播放进入动画。"
+  },
+  {
+    "id": "principle/map-emil-you-dont-need-animations-3/comparison",
+    "knowledgeId": "principle/map-emil-you-dont-need-animations-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/comparison/Demo.jsx",
+    "description": "连续切换工作区并立即输入，核对批注来自哪个工作区。 对照观察：高频切换仍反复播放进入动画。"
+  },
+  {
+    "id": "principle/map-emil-agents-with-taste-2/recommended",
+    "knowledgeId": "principle/map-emil-agents-with-taste-2",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-agents-with-taste-2/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-agents-with-taste-2/examples/recommended/Demo.jsx",
+    "description": "拖动比较帘，写下观察并记录版本分界位置。"
+  },
+  {
+    "id": "principle/map-emil-agents-with-taste-2/avoid",
+    "knowledgeId": "principle/map-emil-agents-with-taste-2",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-agents-with-taste-2/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-agents-with-taste-2/examples/avoid/Demo.jsx",
+    "description": "仅保存意见文字，丢失比较位置。"
+  },
+  {
+    "id": "principle/map-emil-agents-with-taste-2/comparison",
+    "knowledgeId": "principle/map-emil-agents-with-taste-2",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-agents-with-taste-2/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-agents-with-taste-2/examples/comparison/Demo.jsx",
+    "description": "拖动比较帘，写下观察并记录版本分界位置。 对照观察：仅保存意见文字，丢失比较位置。"
+  },
+  {
+    "id": "pattern/map-emil-building-a-toast-component-4/recommended",
+    "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/recommended/Demo.jsx",
+    "description": "添加多条更新，悬停展开通知栈，移走中间项，再核对数量与位置。"
+  },
+  {
+    "id": "pattern/map-emil-building-a-toast-component-4/avoid",
+    "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/avoid/Demo.jsx",
+    "description": "关闭库的堆叠模式，通知占用独立行。"
+  },
+  {
+    "id": "pattern/map-emil-building-a-toast-component-4/comparison",
+    "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-emil-building-a-toast-component-4/examples/comparison/Demo.jsx",
+    "description": "添加多条更新，悬停展开通知栈，移走中间项，再核对数量与位置。 对照观察：关闭库的堆叠模式，通知占用独立行。"
+  },
+  {
+    "id": "principle/map-emil-developing-taste-3/recommended",
+    "knowledgeId": "principle/map-emil-developing-taste-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-developing-taste-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/recommended/Demo.jsx",
+    "description": "关闭第一条签收通知，读取第二条的实际位置差，再重置复验。"
+  },
+  {
+    "id": "principle/map-emil-developing-taste-3/avoid",
+    "knowledgeId": "principle/map-emil-developing-taste-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-developing-taste-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/avoid/Demo.jsx",
+    "description": "关闭后不保留原通知占位，后续内容会上移。"
+  },
+  {
+    "id": "principle/map-emil-developing-taste-3/comparison",
+    "knowledgeId": "principle/map-emil-developing-taste-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-developing-taste-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/comparison/Demo.jsx",
+    "description": "关闭第一条签收通知，读取第二条的实际位置差，再重置复验。 对照观察：关闭后不保留原通知占位，后续内容会上移。"
+  },
+  {
+    "id": "technique/map-emil-the-magic-of-clip-path-4/recommended",
+    "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/recommended/Demo.jsx",
+    "description": "拖动图像中线或使用方向键，对照原片和灰度校样的同一像素。"
+  },
+  {
+    "id": "technique/map-emil-the-magic-of-clip-path-4/avoid",
+    "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/avoid/Demo.jsx",
+    "description": "两侧图像的裁切焦点不一致。"
+  },
+  {
+    "id": "technique/map-emil-the-magic-of-clip-path-4/comparison",
+    "knowledgeId": "technique/map-emil-the-magic-of-clip-path-4",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-the-magic-of-clip-path-4/examples/comparison/Demo.jsx",
+    "description": "拖动图像中线或使用方向键，对照原片和灰度校样的同一像素。 对照观察：两侧图像的裁切焦点不一致。"
+  },
+  {
+    "id": "interaction/map-emil-7-practical-animation-tips-4/recommended",
+    "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+    "variant": "recommended",
+    "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/recommended/Demo.jsx",
+    "description": "第一次悬停，再迅速进入相邻工具，读出两次等待时间。"
+  },
+  {
+    "id": "interaction/map-emil-7-practical-animation-tips-4/avoid",
+    "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+    "variant": "avoid",
+    "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/avoid/Demo.jsx",
+    "description": "每次换工具都要重新等待完整延迟。"
+  },
+  {
+    "id": "interaction/map-emil-7-practical-animation-tips-4/comparison",
+    "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+    "variant": "comparison",
+    "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-4/examples/comparison/Demo.jsx",
+    "description": "第一次悬停，再迅速进入相邻工具，读出两次等待时间。 对照观察：每次换工具都要重新等待完整延迟。"
+  },
+  {
+    "id": "interaction/map-emil-7-practical-animation-tips-2/recommended",
+    "knowledgeId": "interaction/map-emil-7-practical-animation-tips-2",
+    "variant": "recommended",
+    "path": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/recommended/index.html",
+    "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/recommended/Demo.jsx",
+    "description": "按下导入按钮，取消选择或提交真实 JSON，核对实际解析结果。"
+  },
+  {
+    "id": "interaction/map-emil-7-practical-animation-tips-2/avoid",
+    "knowledgeId": "interaction/map-emil-7-practical-animation-tips-2",
+    "variant": "avoid",
+    "path": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/avoid/index.html",
+    "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/avoid/Demo.jsx",
+    "description": "仅打开选择器就提前宣告导入成功。"
+  },
+  {
+    "id": "interaction/map-emil-7-practical-animation-tips-2/comparison",
+    "knowledgeId": "interaction/map-emil-7-practical-animation-tips-2",
+    "variant": "comparison",
+    "path": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/comparison/index.html",
+    "sourcePath": "knowledge/interactions/map-emil-7-practical-animation-tips-2/examples/comparison/Demo.jsx",
+    "description": "按下导入按钮，取消选择或提交真实 JSON，核对实际解析结果。 对照观察：仅打开选择器就提前宣告导入成功。"
+  },
+  {
+    "id": "principle/map-emil-7-practical-animation-tips-7/recommended",
+    "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/recommended/Demo.jsx",
+    "description": "选择快速浏览或首次展开，开合工单参数并读取真实经过时间。"
+  },
+  {
+    "id": "principle/map-emil-7-practical-animation-tips-7/avoid",
+    "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/avoid/Demo.jsx",
+    "description": "两类任务均使用较长展开时间。"
+  },
+  {
+    "id": "principle/map-emil-7-practical-animation-tips-7/comparison",
+    "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-7-practical-animation-tips-7/examples/comparison/Demo.jsx",
+    "description": "选择快速浏览或首次展开，开合工单参数并读取真实经过时间。 对照观察：两类任务均使用较长展开时间。"
+  },
+  {
+    "id": "technique/map-emil-building-a-drawer-component-4/recommended",
+    "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/recommended/Demo.jsx",
+    "description": "打开工单并横拖把手，松开后比较指针更新与真实列表提交。"
+  },
+  {
+    "id": "technique/map-emil-building-a-drawer-component-4/avoid",
+    "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/avoid/Demo.jsx",
+    "description": "每一步拖动都更新父组件并重新提交列表。"
+  },
+  {
+    "id": "technique/map-emil-building-a-drawer-component-4/comparison",
+    "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-building-a-drawer-component-4/examples/comparison/Demo.jsx",
+    "description": "打开工单并横拖把手，松开后比较指针更新与真实列表提交。 对照观察：每一步拖动都更新父组件并重新提交列表。"
+  },
+  {
+    "id": "pattern/map-emil-building-a-drawer-component-10/recommended",
+    "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+    "variant": "recommended",
+    "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/recommended/Demo.jsx",
+    "description": "打开说明并拖动底页或切换停点，展开正文后核对相同停靠位置。"
+  },
+  {
+    "id": "pattern/map-emil-building-a-drawer-component-10/avoid",
+    "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+    "variant": "avoid",
+    "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/avoid/Demo.jsx",
+    "description": "展开长说明会改变中间停点高度。"
+  },
+  {
+    "id": "pattern/map-emil-building-a-drawer-component-10/comparison",
+    "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+    "variant": "comparison",
+    "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/map-emil-building-a-drawer-component-10/examples/comparison/Demo.jsx",
+    "description": "打开说明并拖动底页或切换停点，展开正文后核对相同停靠位置。 对照观察：展开长说明会改变中间停点高度。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-2/recommended",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-2",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/recommended/Demo.jsx",
+    "description": "从左右两个批注入口悬停打开卡片，比较展开原点。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-2/avoid",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-2",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/avoid/Demo.jsx",
+    "description": "两个触发器都使用远离触点的底部原点。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-2/comparison",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-2",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-2/examples/comparison/Demo.jsx",
+    "description": "从左右两个批注入口悬停打开卡片，比较展开原点。 对照观察：两个触发器都使用远离触点的底部原点。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-3/recommended",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-3",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/recommended/Demo.jsx",
+    "description": "切换进入与在场移动，往返查看印张并比较曲线减速。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-3/avoid",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-3",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/avoid/Demo.jsx",
+    "description": "两种动作都使用匀速。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-3/comparison",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-3",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-3/examples/comparison/Demo.jsx",
+    "description": "切换进入与在场移动，往返查看印张并比较曲线减速。 对照观察：两种动作都使用匀速。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-5/recommended",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/recommended/Demo.jsx",
+    "description": "沿稿纸移动星形指针，逐行勾选已核字段。暂停并恢复反馈，比较停笔时的弹性收尾。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-5/avoid",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/avoid/Demo.jsx",
+    "description": "相同星标直接跟随系统指针，没有弹性收尾。"
+  },
+  {
+    "id": "principle/map-emil-good-vs-great-animations-5/comparison",
+    "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-good-vs-great-animations-5/examples/comparison/Demo.jsx",
+    "description": "沿稿纸移动星形指针，逐行勾选已核字段。暂停并恢复反馈，比较停笔时的弹性收尾。 对照观察：相同星标直接跟随系统指针，没有弹性收尾。"
+  },
+  {
+    "id": "technique/map-emil-great-animations-7/recommended",
+    "knowledgeId": "technique/map-emil-great-animations-7",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-emil-great-animations-7/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-great-animations-7/examples/recommended/Demo.jsx",
+    "description": "快速连续激活目录图标，观察折叠轨迹根据新状态反向。"
+  },
+  {
+    "id": "technique/map-emil-great-animations-7/avoid",
+    "knowledgeId": "technique/map-emil-great-animations-7",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-emil-great-animations-7/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-great-animations-7/examples/avoid/Demo.jsx",
+    "description": "过长的收尾使快速操作后的图标与菜单短时脱节。"
+  },
+  {
+    "id": "technique/map-emil-great-animations-7/comparison",
+    "knowledgeId": "technique/map-emil-great-animations-7",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-emil-great-animations-7/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-great-animations-7/examples/comparison/Demo.jsx",
+    "description": "快速连续激活目录图标，观察折叠轨迹根据新状态反向。 对照观察：过长的收尾使快速操作后的图标与菜单短时脱节。"
+  },
+  {
+    "id": "technique/map-emil-great-animations-6/recommended",
+    "knowledgeId": "technique/map-emil-great-animations-6",
+    "variant": "recommended",
+    "path": "knowledge/techniques/map-emil-great-animations-6/examples/recommended/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/recommended/Demo.jsx",
+    "description": "记录一秒帧间隔并检查曲线尖峰，比较布局位移与合成位移。"
+  },
+  {
+    "id": "technique/map-emil-great-animations-6/avoid",
+    "knowledgeId": "technique/map-emil-great-animations-6",
+    "variant": "avoid",
+    "path": "knowledge/techniques/map-emil-great-animations-6/examples/avoid/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/avoid/Demo.jsx",
+    "description": "逐帧改布局并强制读取几何信息。"
+  },
+  {
+    "id": "technique/map-emil-great-animations-6/comparison",
+    "knowledgeId": "technique/map-emil-great-animations-6",
+    "variant": "comparison",
+    "path": "knowledge/techniques/map-emil-great-animations-6/examples/comparison/index.html",
+    "sourcePath": "knowledge/techniques/map-emil-great-animations-6/examples/comparison/Demo.jsx",
+    "description": "记录一秒帧间隔并检查曲线尖峰，比较布局位移与合成位移。 对照观察：逐帧改布局并强制读取几何信息。"
+  },
+  {
+    "id": "principle/map-emil-train-your-judgement-9/recommended",
+    "knowledgeId": "principle/map-emil-train-your-judgement-9",
+    "variant": "recommended",
+    "path": "knowledge/principles/map-emil-train-your-judgement-9/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/map-emil-train-your-judgement-9/examples/recommended/Demo.jsx",
+    "description": "来回切换 A、B，观察同一内容以两种速度出现，再揭晓。"
+  },
+  {
+    "id": "principle/map-emil-train-your-judgement-9/avoid",
+    "knowledgeId": "principle/map-emil-train-your-judgement-9",
+    "variant": "avoid",
+    "path": "knowledge/principles/map-emil-train-your-judgement-9/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/map-emil-train-your-judgement-9/examples/avoid/Demo.jsx",
+    "description": "评审以前已显示两组速度，会干扰盲评。"
+  },
+  {
+    "id": "principle/map-emil-train-your-judgement-9/comparison",
+    "knowledgeId": "principle/map-emil-train-your-judgement-9",
+    "variant": "comparison",
+    "path": "knowledge/principles/map-emil-train-your-judgement-9/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/map-emil-train-your-judgement-9/examples/comparison/Demo.jsx",
+    "description": "来回切换 A、B，观察同一内容以两种速度出现，再揭晓。 对照观察：评审以前已显示两组速度，会干扰盲评。"
+  },
+  {
+    "id": "recipe/toolbar-button/recommended",
+    "knowledgeId": "recipe/toolbar-button",
+    "variant": "recommended",
+    "path": "knowledge/recipes/toolbar-button/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/toolbar-button/examples/recommended/Demo.jsx",
+    "description": "用方向键移动工具栏焦点，执行预览、保存和发布。"
+  },
+  {
+    "id": "recipe/toolbar-button/avoid",
+    "knowledgeId": "recipe/toolbar-button",
+    "variant": "avoid",
+    "path": "knowledge/recipes/toolbar-button/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/toolbar-button/examples/avoid/Demo.jsx",
+    "description": "次要工具也获得主操作的视觉重量。"
+  },
+  {
+    "id": "recipe/toolbar-button/comparison",
+    "knowledgeId": "recipe/toolbar-button",
+    "variant": "comparison",
+    "path": "knowledge/recipes/toolbar-button/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/toolbar-button/examples/comparison/Demo.jsx",
+    "description": "用方向键移动工具栏焦点，执行预览、保存和发布。 对照观察：次要工具也获得主操作的视觉重量。"
+  },
+  {
+    "id": "recipe/compact-action-card/recommended",
+    "knowledgeId": "recipe/compact-action-card",
+    "variant": "recommended",
+    "path": "knowledge/recipes/compact-action-card/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/compact-action-card/examples/recommended/Demo.jsx",
+    "description": "进入工单详情，再单独收藏，检查两个动作是否互相干扰。"
+  },
+  {
+    "id": "recipe/compact-action-card/avoid",
+    "knowledgeId": "recipe/compact-action-card",
+    "variant": "avoid",
+    "path": "knowledge/recipes/compact-action-card/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/compact-action-card/examples/avoid/Demo.jsx",
+    "description": "收藏也会打开或收起详情。"
+  },
+  {
+    "id": "recipe/compact-action-card/comparison",
+    "knowledgeId": "recipe/compact-action-card",
+    "variant": "comparison",
+    "path": "knowledge/recipes/compact-action-card/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/compact-action-card/examples/comparison/Demo.jsx",
+    "description": "进入工单详情，再单独收藏，检查两个动作是否互相干扰。 对照观察：收藏也会打开或收起详情。"
+  },
+  {
+    "id": "recipe/filter-drawer/recommended",
+    "knowledgeId": "recipe/filter-drawer",
+    "variant": "recommended",
+    "path": "knowledge/recipes/filter-drawer/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/filter-drawer/examples/recommended/Demo.jsx",
+    "description": "打开侧栏改变筛选条件，取消后核对原列表，重新打开并应用。"
+  },
+  {
+    "id": "recipe/filter-drawer/avoid",
+    "knowledgeId": "recipe/filter-drawer",
+    "variant": "avoid",
+    "path": "knowledge/recipes/filter-drawer/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/filter-drawer/examples/avoid/Demo.jsx",
+    "description": "编辑草稿立即污染外部列表。"
+  },
+  {
+    "id": "recipe/filter-drawer/comparison",
+    "knowledgeId": "recipe/filter-drawer",
+    "variant": "comparison",
+    "path": "knowledge/recipes/filter-drawer/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/filter-drawer/examples/comparison/Demo.jsx",
+    "description": "打开侧栏改变筛选条件，取消后核对原列表，重新打开并应用。 对照观察：编辑草稿立即污染外部列表。"
+  },
+  {
+    "id": "recipe/contextual-dialog/recommended",
+    "knowledgeId": "recipe/contextual-dialog",
+    "variant": "recommended",
+    "path": "knowledge/recipes/contextual-dialog/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/contextual-dialog/examples/recommended/Demo.jsx",
+    "description": "从第二份稿件归档，查看对象名称再确认。"
+  },
+  {
+    "id": "recipe/contextual-dialog/avoid",
+    "knowledgeId": "recipe/contextual-dialog",
+    "variant": "avoid",
+    "path": "knowledge/recipes/contextual-dialog/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/contextual-dialog/examples/avoid/Demo.jsx",
+    "description": "确认提示丢失上下文且可能归档另一份稿件。"
+  },
+  {
+    "id": "recipe/contextual-dialog/comparison",
+    "knowledgeId": "recipe/contextual-dialog",
+    "variant": "comparison",
+    "path": "knowledge/recipes/contextual-dialog/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/contextual-dialog/examples/comparison/Demo.jsx",
+    "description": "从第二份稿件归档，查看对象名称再确认。 对照观察：确认提示丢失上下文且可能归档另一份稿件。"
+  },
+  {
+    "id": "principle/book-feature-first/recommended",
+    "knowledgeId": "principle/book-feature-first",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-feature-first/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-feature-first/examples/recommended/Demo.jsx",
+    "description": "用自己的需求搜索真实规则并打开结果；检查无匹配时的提示。"
+  },
+  {
+    "id": "principle/book-feature-first/avoid",
+    "knowledgeId": "principle/book-feature-first",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-feature-first/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-feature-first/examples/avoid/Demo.jsx",
+    "description": "任务入口旁出现抢占注意力的概览。"
+  },
+  {
+    "id": "principle/book-feature-first/comparison",
+    "knowledgeId": "principle/book-feature-first",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-feature-first/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-feature-first/examples/comparison/Demo.jsx",
+    "description": "用自己的需求搜索真实规则并打开结果；检查无匹配时的提示。 对照观察：任务入口旁出现抢占注意力的概览。"
+  },
+  {
+    "id": "principle/book-defer-detail/recommended",
+    "knowledgeId": "principle/book-defer-detail",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-defer-detail/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-defer-detail/examples/recommended/Demo.jsx",
+    "description": "直接拉伸线框节点，先检查内容区与主操作的相对尺寸。"
+  },
+  {
+    "id": "principle/book-defer-detail/avoid",
+    "knowledgeId": "principle/book-defer-detail",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-defer-detail/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-defer-detail/examples/avoid/Demo.jsx",
+    "description": "装饰色先于结构占据注意力。"
+  },
+  {
+    "id": "principle/book-defer-detail/comparison",
+    "knowledgeId": "principle/book-defer-detail",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-defer-detail/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-defer-detail/examples/comparison/Demo.jsx",
+    "description": "直接拉伸线框节点，先检查内容区与主操作的相对尺寸。 对照观察：装饰色先于结构占据注意力。"
+  },
+  {
+    "id": "principle/book-build-iterate/recommended",
+    "knowledgeId": "principle/book-build-iterate",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-build-iterate/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-build-iterate/examples/recommended/Demo.jsx",
+    "description": "在文件字段选择或清空文稿，再登记真实文件，尝试空文件和重复登记。"
+  },
+  {
+    "id": "principle/book-build-iterate/avoid",
+    "knowledgeId": "principle/book-build-iterate",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-build-iterate/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-build-iterate/examples/avoid/Demo.jsx",
+    "description": "允许空文稿或重复文稿进入登记清单。"
+  },
+  {
+    "id": "principle/book-build-iterate/comparison",
+    "knowledgeId": "principle/book-build-iterate",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-build-iterate/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-build-iterate/examples/comparison/Demo.jsx",
+    "description": "在文件字段选择或清空文稿，再登记真实文件，尝试空文件和重复登记。 对照观察：允许空文稿或重复文稿进入登记清单。"
+  },
+  {
+    "id": "principle/book-personality/recommended",
+    "knowledgeId": "principle/book-personality",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-personality/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-personality/examples/recommended/Demo.jsx",
+    "description": "切换编辑室与制版间，比较版式、字体与文案是否传达一致语气。"
+  },
+  {
+    "id": "principle/book-personality/avoid",
+    "knowledgeId": "principle/book-personality",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-personality/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-personality/examples/avoid/Demo.jsx",
+    "description": "两套样式都使用相同的制版措辞。"
+  },
+  {
+    "id": "principle/book-personality/comparison",
+    "knowledgeId": "principle/book-personality",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-personality/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-personality/examples/comparison/Demo.jsx",
+    "description": "切换编辑室与制版间，比较版式、字体与文案是否传达一致语气。 对照观察：两套样式都使用相同的制版措辞。"
+  },
+  {
+    "id": "principle/book-limit-choices/recommended",
+    "knowledgeId": "principle/book-limit-choices",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-limit-choices/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-limit-choices/examples/recommended/Demo.jsx",
+    "description": "从尺度列表选内距，核对真实版面和可选项总数。"
+  },
+  {
+    "id": "principle/book-limit-choices/avoid",
+    "knowledgeId": "principle/book-limit-choices",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-limit-choices/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-limit-choices/examples/avoid/Demo.jsx",
+    "description": "连续列出大量相近数值。"
+  },
+  {
+    "id": "principle/book-limit-choices/comparison",
+    "knowledgeId": "principle/book-limit-choices",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-limit-choices/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-limit-choices/examples/comparison/Demo.jsx",
+    "description": "从尺度列表选内距，核对真实版面和可选项总数。 对照观察：连续列出大量相近数值。"
+  },
+  {
+    "id": "principle/book-importance/recommended",
+    "knowledgeId": "principle/book-importance",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-importance/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-importance/examples/recommended/Demo.jsx",
+    "description": "切换校对与交付任务，从搜索面板执行当前首选命令。"
+  },
+  {
+    "id": "principle/book-importance/avoid",
+    "knowledgeId": "principle/book-importance",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-importance/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-importance/examples/avoid/Demo.jsx",
+    "description": "动作说明没有指出当前任务优先级。"
+  },
+  {
+    "id": "principle/book-importance/comparison",
+    "knowledgeId": "principle/book-importance",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-importance/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-importance/examples/comparison/Demo.jsx",
+    "description": "切换校对与交付任务，从搜索面板执行当前首选命令。 对照观察：动作说明没有指出当前任务优先级。"
+  },
+  {
+    "id": "principle/book-size-weight/recommended",
+    "knowledgeId": "principle/book-size-weight",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-size-weight/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-size-weight/examples/recommended/Demo.jsx",
+    "description": "输入或选择文字角色，查看该角色在内容中实际使用的字号和字重。"
+  },
+  {
+    "id": "principle/book-size-weight/avoid",
+    "knowledgeId": "principle/book-size-weight",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-size-weight/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-size-weight/examples/avoid/Demo.jsx",
+    "description": "所有角色共用字号和字重。"
+  },
+  {
+    "id": "principle/book-size-weight/comparison",
+    "knowledgeId": "principle/book-size-weight",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-size-weight/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-size-weight/examples/comparison/Demo.jsx",
+    "description": "输入或选择文字角色，查看该角色在内容中实际使用的字号和字重。 对照观察：所有角色共用字号和字重。"
+  },
+  {
+    "id": "principle/book-colored-bg/recommended",
+    "knowledgeId": "principle/book-colored-bg",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-colored-bg/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-colored-bg/examples/recommended/Demo.jsx",
+    "description": "拖动色彩区域，核对浅底与次级文字之间的色彩联系。"
+  },
+  {
+    "id": "principle/book-colored-bg/avoid",
+    "knowledgeId": "principle/book-colored-bg",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-colored-bg/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-colored-bg/examples/avoid/Demo.jsx",
+    "description": "次级文字总用同一份固定灰。"
+  },
+  {
+    "id": "principle/book-colored-bg/comparison",
+    "knowledgeId": "principle/book-colored-bg",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-colored-bg/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-colored-bg/examples/comparison/Demo.jsx",
+    "description": "拖动色彩区域，核对浅底与次级文字之间的色彩联系。 对照观察：次级文字总用同一份固定灰。"
+  },
+  {
+    "id": "principle/book-deemphasis/recommended",
+    "knowledgeId": "principle/book-deemphasis",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-deemphasis/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-deemphasis/examples/recommended/Demo.jsx",
+    "description": "展开工单背景，比较背景信息与待审批动作的显著性。"
+  },
+  {
+    "id": "principle/book-deemphasis/avoid",
+    "knowledgeId": "principle/book-deemphasis",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-deemphasis/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-deemphasis/examples/avoid/Demo.jsx",
+    "description": "背景说明获得过强视觉重量。"
+  },
+  {
+    "id": "principle/book-deemphasis/comparison",
+    "knowledgeId": "principle/book-deemphasis",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-deemphasis/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-deemphasis/examples/comparison/Demo.jsx",
+    "description": "展开工单背景，比较背景信息与待审批动作的显著性。 对照观察：背景说明获得过强视觉重量。"
+  },
+  {
+    "id": "principle/book-labels/recommended",
+    "knowledgeId": "principle/book-labels",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-labels/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-labels/examples/recommended/Demo.jsx",
+    "description": "输入新标签并按回车，核对哪些信息已由上下文说明。"
+  },
+  {
+    "id": "principle/book-labels/avoid",
+    "knowledgeId": "principle/book-labels",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-labels/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-labels/examples/avoid/Demo.jsx",
+    "description": "给每个值附上冗余字段名。"
+  },
+  {
+    "id": "principle/book-labels/comparison",
+    "knowledgeId": "principle/book-labels",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-labels/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-labels/examples/comparison/Demo.jsx",
+    "description": "输入新标签并按回车，核对哪些信息已由上下文说明。 对照观察：给每个值附上冗余字段名。"
+  },
+  {
+    "id": "principle/book-semantic-structure/recommended",
+    "knowledgeId": "principle/book-semantic-structure",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-semantic-structure/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-semantic-structure/examples/recommended/Demo.jsx",
+    "description": "输入标题后点击 H2，再改视觉字号，检查编辑器实际节点。"
+  },
+  {
+    "id": "principle/book-semantic-structure/avoid",
+    "knowledgeId": "principle/book-semantic-structure",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-semantic-structure/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-semantic-structure/examples/avoid/Demo.jsx",
+    "description": "H2 只放大显示，编辑内容仍是段落。"
+  },
+  {
+    "id": "principle/book-semantic-structure/comparison",
+    "knowledgeId": "principle/book-semantic-structure",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-semantic-structure/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-semantic-structure/examples/comparison/Demo.jsx",
+    "description": "输入标题后点击 H2，再改视觉字号，检查编辑器实际节点。 对照观察：H2 只放大显示，编辑内容仍是段落。"
+  },
+  {
+    "id": "principle/book-weight-contrast/recommended",
+    "knowledgeId": "principle/book-weight-contrast",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-weight-contrast/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-weight-contrast/examples/recommended/Demo.jsx",
+    "description": "在星级组件中选取印件评分，比较星形面积、颜色和正文的视觉重量。"
+  },
+  {
+    "id": "principle/book-weight-contrast/avoid",
+    "knowledgeId": "principle/book-weight-contrast",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-weight-contrast/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-weight-contrast/examples/avoid/Demo.jsx",
+    "description": "相同尺寸的星标与正文使用近黑色，亮度差异消失。"
+  },
+  {
+    "id": "principle/book-weight-contrast/comparison",
+    "knowledgeId": "principle/book-weight-contrast",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-weight-contrast/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-weight-contrast/examples/comparison/Demo.jsx",
+    "description": "在星级组件中选取印件评分，比较星形面积、颜色和正文的视觉重量。 对照观察：相同尺寸的星标与正文使用近黑色，亮度差异消失。"
+  },
+  {
+    "id": "principle/book-action-semantics/recommended",
+    "knowledgeId": "principle/book-action-semantics",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-action-semantics/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-action-semantics/examples/recommended/Demo.jsx",
+    "description": "推进校对阶段，通过附属菜单存草稿或退回校对。"
+  },
+  {
+    "id": "principle/book-action-semantics/avoid",
+    "knowledgeId": "principle/book-action-semantics",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-action-semantics/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-action-semantics/examples/avoid/Demo.jsx",
+    "description": "附属入口与当前主任务争夺强调。"
+  },
+  {
+    "id": "principle/book-action-semantics/comparison",
+    "knowledgeId": "principle/book-action-semantics",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-action-semantics/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-action-semantics/examples/comparison/Demo.jsx",
+    "description": "推进校对阶段，通过附属菜单存草稿或退回校对。 对照观察：附属入口与当前主任务争夺强调。"
+  },
+  {
+    "id": "principle/book-start-spacious/recommended",
+    "knowledgeId": "principle/book-start-spacious",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-start-spacious/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-start-spacious/examples/recommended/Demo.jsx",
+    "description": "切换密度并展开封面色样，观察不同留白下的摘要和操作空间。"
+  },
+  {
+    "id": "principle/book-start-spacious/avoid",
+    "knowledgeId": "principle/book-start-spacious",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-start-spacious/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-start-spacious/examples/avoid/Demo.jsx",
+    "description": "紧凑档将工单内边距压缩至 1px。"
+  },
+  {
+    "id": "principle/book-start-spacious/comparison",
+    "knowledgeId": "principle/book-start-spacious",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-start-spacious/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-start-spacious/examples/comparison/Demo.jsx",
+    "description": "切换密度并展开封面色样，观察不同留白下的摘要和操作空间。 对照观察：紧凑档将工单内边距压缩至 1px。"
+  },
+  {
+    "id": "principle/book-spacing-scale/recommended",
+    "knowledgeId": "principle/book-spacing-scale",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-spacing-scale/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-spacing-scale/examples/recommended/Demo.jsx",
+    "description": "步进工单密度并读取组内、组间和外侧实际使用值。"
+  },
+  {
+    "id": "principle/book-spacing-scale/avoid",
+    "knowledgeId": "principle/book-spacing-scale",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-spacing-scale/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-spacing-scale/examples/avoid/Demo.jsx",
+    "description": "尺度之间缺少一致递进关系。"
+  },
+  {
+    "id": "principle/book-spacing-scale/comparison",
+    "knowledgeId": "principle/book-spacing-scale",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-spacing-scale/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-spacing-scale/examples/comparison/Demo.jsx",
+    "description": "步进工单密度并读取组内、组间和外侧实际使用值。 对照观察：尺度之间缺少一致递进关系。"
+  },
+  {
+    "id": "principle/book-fit-content/recommended",
+    "knowledgeId": "principle/book-fit-content",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-fit-content/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-fit-content/examples/recommended/Demo.jsx",
+    "description": "拖宽阅读舱，核对实际正文宽度何时停止增长，再按编号查询。"
+  },
+  {
+    "id": "principle/book-fit-content/avoid",
+    "knowledgeId": "principle/book-fit-content",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-fit-content/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-fit-content/examples/avoid/Demo.jsx",
+    "description": "字段与容器一起无限拉宽。"
+  },
+  {
+    "id": "principle/book-fit-content/comparison",
+    "knowledgeId": "principle/book-fit-content",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-fit-content/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-fit-content/examples/comparison/Demo.jsx",
+    "description": "拖宽阅读舱，核对实际正文宽度何时停止增长，再按编号查询。 对照观察：字段与容器一起无限拉宽。"
+  },
+  {
+    "id": "principle/book-grid-width/recommended",
+    "knowledgeId": "principle/book-grid-width",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-grid-width/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-grid-width/examples/recommended/Demo.jsx",
+    "description": "拖动工作区分隔柄并切换交付记录，检查固定栏与流体栏。"
+  },
+  {
+    "id": "principle/book-grid-width/avoid",
+    "knowledgeId": "principle/book-grid-width",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-grid-width/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-grid-width/examples/avoid/Demo.jsx",
+    "description": "固定比例导致窄栏溢出。"
+  },
+  {
+    "id": "principle/book-grid-width/comparison",
+    "knowledgeId": "principle/book-grid-width",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-grid-width/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-grid-width/examples/comparison/Demo.jsx",
+    "description": "拖动工作区分隔柄并切换交付记录，检查固定栏与流体栏。 对照观察：固定比例导致窄栏溢出。"
+  },
+  {
+    "id": "principle/book-independent-sizing/recommended",
+    "knowledgeId": "principle/book-independent-sizing",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-independent-sizing/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-independent-sizing/examples/recommended/Demo.jsx",
+    "description": "选择字号或内距后调整旋钮，检查另一个值是否保持。"
+  },
+  {
+    "id": "principle/book-independent-sizing/avoid",
+    "knowledgeId": "principle/book-independent-sizing",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-independent-sizing/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-independent-sizing/examples/avoid/Demo.jsx",
+    "description": "字号和内距彼此耦合。"
+  },
+  {
+    "id": "principle/book-independent-sizing/comparison",
+    "knowledgeId": "principle/book-independent-sizing",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-independent-sizing/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-independent-sizing/examples/comparison/Demo.jsx",
+    "description": "选择字号或内距后调整旋钮，检查另一个值是否保持。 对照观察：字号和内距彼此耦合。"
+  },
+  {
+    "id": "principle/book-spacing-group/recommended",
+    "knowledgeId": "principle/book-spacing-group",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-spacing-group/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-spacing-group/examples/recommended/Demo.jsx",
+    "description": "按分组勾选通知，检查组间留白与子项距离。"
+  },
+  {
+    "id": "principle/book-spacing-group/avoid",
+    "knowledgeId": "principle/book-spacing-group",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-spacing-group/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-spacing-group/examples/avoid/Demo.jsx",
+    "description": "组外比组内更拥挤。"
+  },
+  {
+    "id": "principle/book-spacing-group/comparison",
+    "knowledgeId": "principle/book-spacing-group",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-spacing-group/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-spacing-group/examples/comparison/Demo.jsx",
+    "description": "按分组勾选通知，检查组间留白与子项距离。 对照观察：组外比组内更拥挤。"
+  },
+  {
+    "id": "principle/book-type-scale/recommended",
+    "knowledgeId": "principle/book-type-scale",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-type-scale/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-type-scale/examples/recommended/Demo.jsx",
+    "description": "打开排印角色树，从正文改选章节标题，查看选中角色实际赋予样张的字号。"
+  },
+  {
+    "id": "principle/book-type-scale/avoid",
+    "knowledgeId": "principle/book-type-scale",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-type-scale/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-type-scale/examples/avoid/Demo.jsx",
+    "description": "不同语义角色都使用 18px。"
+  },
+  {
+    "id": "principle/book-type-scale/comparison",
+    "knowledgeId": "principle/book-type-scale",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-type-scale/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-type-scale/examples/comparison/Demo.jsx",
+    "description": "打开排印角色树，从正文改选章节标题，查看选中角色实际赋予样张的字号。 对照观察：不同语义角色都使用 18px。"
+  },
+  {
+    "id": "principle/book-choose-fonts/recommended",
+    "knowledgeId": "principle/book-choose-fonts",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-choose-fonts/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-choose-fonts/examples/recommended/Demo.jsx",
+    "description": "通过可搜索的字体样张选单，比较目标字号下的字母和数字。"
+  },
+  {
+    "id": "principle/book-choose-fonts/avoid",
+    "knowledgeId": "principle/book-choose-fonts",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-choose-fonts/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-choose-fonts/examples/avoid/Demo.jsx",
+    "description": "不同字号沿用同一字体决定。"
+  },
+  {
+    "id": "principle/book-choose-fonts/comparison",
+    "knowledgeId": "principle/book-choose-fonts",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-choose-fonts/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-choose-fonts/examples/comparison/Demo.jsx",
+    "description": "通过可搜索的字体样张选单，比较目标字号下的字母和数字。 对照观察：不同字号沿用同一字体决定。"
+  },
+  {
+    "id": "principle/book-line-length/recommended",
+    "knowledgeId": "principle/book-line-length",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-line-length/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-line-length/examples/recommended/Demo.jsx",
+    "description": "拖动阅读栏和标注栏之间的分隔线，在真实印张文字上读取换行和首行字数。"
+  },
+  {
+    "id": "principle/book-line-length/avoid",
+    "knowledgeId": "principle/book-line-length",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-line-length/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-line-length/examples/avoid/Demo.jsx",
+    "description": "阅读正文完全填满可用空间，超宽时仍继续增长。"
+  },
+  {
+    "id": "principle/book-line-length/comparison",
+    "knowledgeId": "principle/book-line-length",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-line-length/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-line-length/examples/comparison/Demo.jsx",
+    "description": "拖动阅读栏和标注栏之间的分隔线，在真实印张文字上读取换行和首行字数。 对照观察：阅读正文完全填满可用空间，超宽时仍继续增长。"
+  },
+  {
+    "id": "principle/book-baseline/recommended",
+    "knowledgeId": "principle/book-baseline",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-baseline/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-baseline/examples/recommended/Demo.jsx",
+    "description": "从元切换到万元，检查同一报价数值、小数字段和单位的基线。"
+  },
+  {
+    "id": "principle/book-baseline/avoid",
+    "knowledgeId": "principle/book-baseline",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-baseline/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-baseline/examples/avoid/Demo.jsx",
+    "description": "单位与数值垂直居中，小字号失去共同基线。"
+  },
+  {
+    "id": "principle/book-baseline/comparison",
+    "knowledgeId": "principle/book-baseline",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-baseline/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-baseline/examples/comparison/Demo.jsx",
+    "description": "从元切换到万元，检查同一报价数值、小数字段和单位的基线。 对照观察：单位与数值垂直居中，小字号失去共同基线。"
+  },
+  {
+    "id": "principle/book-line-height/recommended",
+    "knowledgeId": "principle/book-line-height",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-line-height/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-line-height/examples/recommended/Demo.jsx",
+    "description": "在左栏输入 Markdown 试读稿，观察右栏实时排版，再切换宽版核对行距。"
+  },
+  {
+    "id": "principle/book-line-height/avoid",
+    "knowledgeId": "principle/book-line-height",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-line-height/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-line-height/examples/avoid/Demo.jsx",
+    "description": "右栏的段落始终使用单倍行距。"
+  },
+  {
+    "id": "principle/book-line-height/comparison",
+    "knowledgeId": "principle/book-line-height",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-line-height/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-line-height/examples/comparison/Demo.jsx",
+    "description": "在左栏输入 Markdown 试读稿，观察右栏实时排版，再切换宽版核对行距。 对照观察：右栏的段落始终使用单倍行距。"
+  },
+  {
+    "id": "principle/book-link-emphasis/recommended",
+    "knowledgeId": "principle/book-link-emphasis",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-link-emphasis/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-link-emphasis/examples/recommended/Demo.jsx",
+    "description": "在目录打开校样注记，再回到引用段落，比较正文里的内文链接是否醒目。"
+  },
+  {
+    "id": "principle/book-link-emphasis/avoid",
+    "knowledgeId": "principle/book-link-emphasis",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-link-emphasis/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-link-emphasis/examples/avoid/Demo.jsx",
+    "description": "正文链接继承普通文字颜色并移除下划线。"
+  },
+  {
+    "id": "principle/book-link-emphasis/comparison",
+    "knowledgeId": "principle/book-link-emphasis",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-link-emphasis/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-link-emphasis/examples/comparison/Demo.jsx",
+    "description": "在目录打开校样注记，再回到引用段落，比较正文里的内文链接是否醒目。 对照观察：正文链接继承普通文字颜色并移除下划线。"
+  },
+  {
+    "id": "principle/book-readable-alignment/recommended",
+    "knowledgeId": "principle/book-readable-alignment",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-readable-alignment/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-readable-alignment/examples/recommended/Demo.jsx",
+    "description": "展开收款记录并录入实收，读取与应收的差额，随后重排金额列核对原单据。"
+  },
+  {
+    "id": "principle/book-readable-alignment/avoid",
+    "knowledgeId": "principle/book-readable-alignment",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-readable-alignment/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-readable-alignment/examples/avoid/Demo.jsx",
+    "description": "金额左对齐且使用比例数字。"
+  },
+  {
+    "id": "principle/book-readable-alignment/comparison",
+    "knowledgeId": "principle/book-readable-alignment",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-readable-alignment/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-readable-alignment/examples/comparison/Demo.jsx",
+    "description": "展开收款记录并录入实收，读取与应收的差额，随后重排金额列核对原单据。 对照观察：金额左对齐且使用比例数字。"
+  },
+  {
+    "id": "principle/book-letter-spacing/recommended",
+    "knowledgeId": "principle/book-letter-spacing",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-letter-spacing/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-letter-spacing/examples/recommended/Demo.jsx",
+    "description": "选择缩写、中文与英文正文，比较各语境的实际字距。"
+  },
+  {
+    "id": "principle/book-letter-spacing/avoid",
+    "knowledgeId": "principle/book-letter-spacing",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-letter-spacing/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-letter-spacing/examples/avoid/Demo.jsx",
+    "description": "整段正文也使用标题级宽字距。"
+  },
+  {
+    "id": "principle/book-letter-spacing/comparison",
+    "knowledgeId": "principle/book-letter-spacing",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-letter-spacing/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-letter-spacing/examples/comparison/Demo.jsx",
+    "description": "选择缩写、中文与英文正文，比较各语境的实际字距。 对照观察：整段正文也使用标题级宽字距。"
+  },
+  {
+    "id": "principle/book-hsl-control/recommended",
+    "knowledgeId": "principle/book-hsl-control",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-hsl-control/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-hsl-control/examples/recommended/Demo.jsx",
+    "description": "选择 HSL 单一坐标并移动色彩推杆，检查颜色表达式。"
+  },
+  {
+    "id": "principle/book-hsl-control/avoid",
+    "knowledgeId": "principle/book-hsl-control",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-hsl-control/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-hsl-control/examples/avoid/Demo.jsx",
+    "description": "使用对应 RGB 通道时难以解释视觉变化。"
+  },
+  {
+    "id": "principle/book-hsl-control/comparison",
+    "knowledgeId": "principle/book-hsl-control",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-hsl-control/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-hsl-control/examples/comparison/Demo.jsx",
+    "description": "选择 HSL 单一坐标并移动色彩推杆，检查颜色表达式。 对照观察：使用对应 RGB 通道时难以解释视觉变化。"
+  },
+  {
+    "id": "principle/book-palette-families/recommended",
+    "knowledgeId": "principle/book-palette-families",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-palette-families/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-palette-families/examples/recommended/Demo.jsx",
+    "description": "筛选品牌、中性和警示色族，比较同屏样本和角色。"
+  },
+  {
+    "id": "principle/book-palette-families/avoid",
+    "knowledgeId": "principle/book-palette-families",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-palette-families/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-palette-families/examples/avoid/Demo.jsx",
+    "description": "所有角色沿用品牌色。"
+  },
+  {
+    "id": "principle/book-palette-families/comparison",
+    "knowledgeId": "principle/book-palette-families",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-palette-families/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-palette-families/examples/comparison/Demo.jsx",
+    "description": "筛选品牌、中性和警示色族，比较同屏样本和角色。 对照观察：所有角色沿用品牌色。"
+  },
+  {
+    "id": "principle/book-predefine-shades/recommended",
+    "knowledgeId": "principle/book-predefine-shades",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-predefine-shades/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-predefine-shades/examples/recommended/Demo.jsx",
+    "description": "移动参照角色、选择色相样本，核对正文、表面、边框的映射。"
+  },
+  {
+    "id": "principle/book-predefine-shades/avoid",
+    "knowledgeId": "principle/book-predefine-shades",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-predefine-shades/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-predefine-shades/examples/avoid/Demo.jsx",
+    "description": "整条色阶固定，不跟产品色相变化。"
+  },
+  {
+    "id": "principle/book-predefine-shades/comparison",
+    "knowledgeId": "principle/book-predefine-shades",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-predefine-shades/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-predefine-shades/examples/comparison/Demo.jsx",
+    "description": "移动参照角色、选择色相样本，核对正文、表面、边框的映射。 对照观察：整条色阶固定，不跟产品色相变化。"
+  },
+  {
+    "id": "principle/book-preserve-chroma/recommended",
+    "knowledgeId": "principle/book-preserve-chroma",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-preserve-chroma/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-preserve-chroma/examples/recommended/Demo.jsx",
+    "description": "调整色相和明度，观察亮端和暗端的色彩强度。"
+  },
+  {
+    "id": "principle/book-preserve-chroma/avoid",
+    "knowledgeId": "principle/book-preserve-chroma",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-preserve-chroma/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-preserve-chroma/examples/avoid/Demo.jsx",
+    "description": "明度变化时维持固定饱和度。"
+  },
+  {
+    "id": "principle/book-preserve-chroma/comparison",
+    "knowledgeId": "principle/book-preserve-chroma",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-preserve-chroma/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-preserve-chroma/examples/comparison/Demo.jsx",
+    "description": "调整色相和明度，观察亮端和暗端的色彩强度。 对照观察：明度变化时维持固定饱和度。"
+  },
+  {
+    "id": "principle/book-neutral-temperature/recommended",
+    "knowledgeId": "principle/book-neutral-temperature",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-neutral-temperature/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-neutral-temperature/examples/recommended/Demo.jsx",
+    "description": "设置基准灰，沿同一渐变检查相邻中性阶的色温。"
+  },
+  {
+    "id": "principle/book-neutral-temperature/avoid",
+    "knowledgeId": "principle/book-neutral-temperature",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-neutral-temperature/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-neutral-temperature/examples/avoid/Demo.jsx",
+    "description": "灰阶中混入异温分量。"
+  },
+  {
+    "id": "principle/book-neutral-temperature/comparison",
+    "knowledgeId": "principle/book-neutral-temperature",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-neutral-temperature/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-neutral-temperature/examples/comparison/Demo.jsx",
+    "description": "设置基准灰，沿同一渐变检查相邻中性阶的色温。 对照观察：灰阶中混入异温分量。"
+  },
+  {
+    "id": "principle/book-contrast/recommended",
+    "knowledgeId": "principle/book-contrast",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-contrast/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-contrast/examples/recommended/Demo.jsx",
+    "description": "在颜色面板选择一个含透明度的校样色，切换深浅承托底板，核对真实合成对比。"
+  },
+  {
+    "id": "principle/book-contrast/avoid",
+    "knowledgeId": "principle/book-contrast",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-contrast/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-contrast/examples/avoid/Demo.jsx",
+    "description": "提示文字使用低对比灰色。"
+  },
+  {
+    "id": "principle/book-contrast/comparison",
+    "knowledgeId": "principle/book-contrast",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-contrast/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-contrast/examples/comparison/Demo.jsx",
+    "description": "在颜色面板选择一个含透明度的校样色，切换深浅承托底板，核对真实合成对比。 对照观察：提示文字使用低对比灰色。"
+  },
+  {
+    "id": "principle/book-redundant-state/recommended",
+    "knowledgeId": "principle/book-redundant-state",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-redundant-state/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-redundant-state/examples/recommended/Demo.jsx",
+    "description": "打开灰度检查并选择通过标签，核对不同业务状态是否同时显示图形与文字。"
+  },
+  {
+    "id": "principle/book-redundant-state/avoid",
+    "knowledgeId": "principle/book-redundant-state",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-redundant-state/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-redundant-state/examples/avoid/Demo.jsx",
+    "description": "三个位置统一显示“状态”和相同圆点，只靠颜色区分。"
+  },
+  {
+    "id": "principle/book-redundant-state/comparison",
+    "knowledgeId": "principle/book-redundant-state",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-redundant-state/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-redundant-state/examples/comparison/Demo.jsx",
+    "description": "打开灰度检查并选择通过标签，核对不同业务状态是否同时显示图形与文字。 对照观察：三个位置统一显示“状态”和相同圆点，只靠颜色区分。"
+  },
+  {
+    "id": "principle/book-light-direction/recommended",
+    "knowledgeId": "principle/book-light-direction",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-light-direction/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-light-direction/examples/recommended/Demo.jsx",
+    "description": "通过可聚焦的光向图卡从左上改为右上，同时比较凸面与凹面的受光。"
+  },
+  {
+    "id": "principle/book-light-direction/avoid",
+    "knowledgeId": "principle/book-light-direction",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-light-direction/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-light-direction/examples/avoid/Demo.jsx",
+    "description": "凹面沿用凸面的投影方向。"
+  },
+  {
+    "id": "principle/book-light-direction/comparison",
+    "knowledgeId": "principle/book-light-direction",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-light-direction/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-light-direction/examples/comparison/Demo.jsx",
+    "description": "通过可聚焦的光向图卡从左上改为右上，同时比较凸面与凹面的受光。 对照观察：凹面沿用凸面的投影方向。"
+  },
+  {
+    "id": "principle/book-elevation/recommended",
+    "knowledgeId": "principle/book-elevation",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-elevation/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-elevation/examples/recommended/Demo.jsx",
+    "description": "展开悬浮操作并选择平铺、控件或浮层，检查实际投影。"
+  },
+  {
+    "id": "principle/book-elevation/avoid",
+    "knowledgeId": "principle/book-elevation",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-elevation/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-elevation/examples/avoid/Demo.jsx",
+    "description": "不同高程总使用同一阴影。"
+  },
+  {
+    "id": "principle/book-elevation/comparison",
+    "knowledgeId": "principle/book-elevation",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-elevation/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-elevation/examples/comparison/Demo.jsx",
+    "description": "展开悬浮操作并选择平铺、控件或浮层，检查实际投影。 对照观察：不同高程总使用同一阴影。"
+  },
+  {
+    "id": "principle/book-two-shadows/recommended",
+    "knowledgeId": "principle/book-two-shadows",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-two-shadows/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-two-shadows/examples/recommended/Demo.jsx",
+    "description": "在可用阴影中选中扩散阴影，移入已叠加，再移出接触阴影，比较实际投影。"
+  },
+  {
+    "id": "principle/book-two-shadows/avoid",
+    "knowledgeId": "principle/book-two-shadows",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-two-shadows/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-two-shadows/examples/avoid/Demo.jsx",
+    "description": "两种阴影都使用近似的扩散半径。"
+  },
+  {
+    "id": "principle/book-two-shadows/comparison",
+    "knowledgeId": "principle/book-two-shadows",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-two-shadows/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-two-shadows/examples/comparison/Demo.jsx",
+    "description": "在可用阴影中选中扩散阴影，移入已叠加，再移出接触阴影，比较实际投影。 对照观察：两种阴影都使用近似的扩散半径。"
+  },
+  {
+    "id": "principle/book-flat-depth/recommended",
+    "knowledgeId": "principle/book-flat-depth",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-flat-depth/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-flat-depth/examples/recommended/Demo.jsx",
+    "description": "在底部导航切换内容，看硬边如何区分两层表面。"
+  },
+  {
+    "id": "principle/book-flat-depth/avoid",
+    "knowledgeId": "principle/book-flat-depth",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-flat-depth/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-flat-depth/examples/avoid/Demo.jsx",
+    "description": "去掉硬边后，层次变得不清楚。"
+  },
+  {
+    "id": "principle/book-flat-depth/comparison",
+    "knowledgeId": "principle/book-flat-depth",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-flat-depth/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-flat-depth/examples/comparison/Demo.jsx",
+    "description": "在底部导航切换内容，看硬边如何区分两层表面。 对照观察：去掉硬边后，层次变得不清楚。"
+  },
+  {
+    "id": "principle/book-overlap/recommended",
+    "knowledgeId": "principle/book-overlap",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-overlap/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-overlap/examples/recommended/Demo.jsx",
+    "description": "拖入或选择真实封面，在托盘内查看图片预览，再移除封面。"
+  },
+  {
+    "id": "principle/book-overlap/avoid",
+    "knowledgeId": "principle/book-overlap",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-overlap/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-overlap/examples/avoid/Demo.jsx",
+    "description": "整张封面沉入正文一侧，两个区域失去联系。"
+  },
+  {
+    "id": "principle/book-overlap/comparison",
+    "knowledgeId": "principle/book-overlap",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-overlap/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-overlap/examples/comparison/Demo.jsx",
+    "description": "拖入或选择真实封面，在托盘内查看图片预览，再移除封面。 对照观察：整张封面沉入正文一侧，两个区域失去联系。"
+  },
+  {
+    "id": "principle/book-photo-quality/recommended",
+    "knowledgeId": "principle/book-photo-quality",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-photo-quality/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-photo-quality/examples/recommended/Demo.jsx",
+    "description": "导入真实照片，分别拖动裁切选区和尺寸柄，确认使用的照片范围。"
+  },
+  {
+    "id": "principle/book-photo-quality/avoid",
+    "knowledgeId": "principle/book-photo-quality",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-photo-quality/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-photo-quality/examples/avoid/Demo.jsx",
+    "description": "开始时只有占位块，允许在放入照片之前确认构图。"
+  },
+  {
+    "id": "principle/book-photo-quality/comparison",
+    "knowledgeId": "principle/book-photo-quality",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-photo-quality/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-photo-quality/examples/comparison/Demo.jsx",
+    "description": "导入真实照片，分别拖动裁切选区和尺寸柄，确认使用的照片范围。 对照观察：开始时只有占位块，允许在放入照片之前确认构图。"
+  },
+  {
+    "id": "principle/book-image-contrast/recommended",
+    "knowledgeId": "principle/book-image-contrast",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-image-contrast/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-image-contrast/examples/recommended/Demo.jsx",
+    "description": "拖动照片通过明暗区域，或用方向键微调高度，核对同一行题签是否保持可读。"
+  },
+  {
+    "id": "principle/book-image-contrast/avoid",
+    "knowledgeId": "principle/book-image-contrast",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-image-contrast/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-image-contrast/examples/avoid/Demo.jsx",
+    "description": "题签底衬完全透明。"
+  },
+  {
+    "id": "principle/book-image-contrast/comparison",
+    "knowledgeId": "principle/book-image-contrast",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-image-contrast/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-image-contrast/examples/comparison/Demo.jsx",
+    "description": "拖动照片通过明暗区域，或用方向键微调高度，核对同一行题签是否保持可读。 对照观察：题签底衬完全透明。"
+  },
+  {
+    "id": "principle/book-asset-size/recommended",
+    "knowledgeId": "principle/book-asset-size",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-asset-size/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-asset-size/examples/recommended/Demo.jsx",
+    "description": "改变目标尺寸，放大细看，再还原到交付尺寸。"
+  },
+  {
+    "id": "principle/book-asset-size/avoid",
+    "knowledgeId": "principle/book-asset-size",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-asset-size/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-asset-size/examples/avoid/Demo.jsx",
+    "description": "始终使用固定宽图预览。"
+  },
+  {
+    "id": "principle/book-asset-size/comparison",
+    "knowledgeId": "principle/book-asset-size",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-asset-size/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-asset-size/examples/comparison/Demo.jsx",
+    "description": "改变目标尺寸，放大细看，再还原到交付尺寸。 对照观察：始终使用固定宽图预览。"
+  },
+  {
+    "id": "principle/book-user-media/recommended",
+    "knowledgeId": "principle/book-user-media",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-user-media/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-user-media/examples/recommended/Demo.jsx",
+    "description": "上传横图或竖图，在裁切器中平移、缩放并切换比例。"
+  },
+  {
+    "id": "principle/book-user-media/avoid",
+    "knowledgeId": "principle/book-user-media",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-user-media/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-user-media/examples/avoid/Demo.jsx",
+    "description": "选择不同画幅仍强制使用单一比例。"
+  },
+  {
+    "id": "principle/book-user-media/comparison",
+    "knowledgeId": "principle/book-user-media",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-user-media/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-user-media/examples/comparison/Demo.jsx",
+    "description": "上传横图或竖图，在裁切器中平移、缩放并切换比例。 对照观察：选择不同画幅仍强制使用单一比例。"
+  },
+  {
+    "id": "principle/book-enrich-defaults/recommended",
+    "knowledgeId": "principle/book-enrich-defaults",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-enrich-defaults/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-enrich-defaults/examples/recommended/Demo.jsx",
+    "description": "用空格或鼠标确认纸张方向，检查真实复选状态。"
+  },
+  {
+    "id": "principle/book-enrich-defaults/avoid",
+    "knowledgeId": "principle/book-enrich-defaults",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-enrich-defaults/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-enrich-defaults/examples/avoid/Demo.jsx",
+    "description": "复选标记的点击范围过小。"
+  },
+  {
+    "id": "principle/book-enrich-defaults/comparison",
+    "knowledgeId": "principle/book-enrich-defaults",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-enrich-defaults/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-enrich-defaults/examples/comparison/Demo.jsx",
+    "description": "用空格或鼠标确认纸张方向，检查真实复选状态。 对照观察：复选标记的点击范围过小。"
+  },
+  {
+    "id": "principle/book-accent-border/recommended",
+    "knowledgeId": "principle/book-accent-border",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-accent-border/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-accent-border/examples/recommended/Demo.jsx",
+    "description": "提交空编号，再在分格输入中填入六位真实编号并提交，观察告警强调边及恢复状态。"
+  },
+  {
+    "id": "principle/book-accent-border/avoid",
+    "knowledgeId": "principle/book-accent-border",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-accent-border/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-accent-border/examples/avoid/Demo.jsx",
+    "description": "成功或普通状态仍持续显示粗强调边。"
+  },
+  {
+    "id": "principle/book-accent-border/comparison",
+    "knowledgeId": "principle/book-accent-border",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-accent-border/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-accent-border/examples/comparison/Demo.jsx",
+    "description": "提交空编号，再在分格输入中填入六位真实编号并提交，观察告警强调边及恢复状态。 对照观察：成功或普通状态仍持续显示粗强调边。"
+  },
+  {
+    "id": "principle/book-background-treatment/recommended",
+    "knowledgeId": "principle/book-background-treatment",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-background-treatment/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-background-treatment/examples/recommended/Demo.jsx",
+    "description": "展开较长的印刷说明，在纹理背景上阅读完整段落。"
+  },
+  {
+    "id": "principle/book-background-treatment/avoid",
+    "knowledgeId": "principle/book-background-treatment",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-background-treatment/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-background-treatment/examples/avoid/Demo.jsx",
+    "description": "高对比纹理与说明文字竞争。"
+  },
+  {
+    "id": "principle/book-background-treatment/comparison",
+    "knowledgeId": "principle/book-background-treatment",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-background-treatment/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-background-treatment/examples/comparison/Demo.jsx",
+    "description": "展开较长的印刷说明，在纹理背景上阅读完整段落。 对照观察：高对比纹理与说明文字竞争。"
+  },
+  {
+    "id": "principle/book-empty-state/recommended",
+    "knowledgeId": "principle/book-empty-state",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-empty-state/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-empty-state/examples/recommended/Demo.jsx",
+    "description": "从空架导入真实文件，检查资料名称是否进入清单。"
+  },
+  {
+    "id": "principle/book-empty-state/avoid",
+    "knowledgeId": "principle/book-empty-state",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-empty-state/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-empty-state/examples/avoid/Demo.jsx",
+    "description": "空状态只显示泛化操作。"
+  },
+  {
+    "id": "principle/book-empty-state/comparison",
+    "knowledgeId": "principle/book-empty-state",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-empty-state/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-empty-state/examples/comparison/Demo.jsx",
+    "description": "从空架导入真实文件，检查资料名称是否进入清单。 对照观察：空状态只显示泛化操作。"
+  },
+  {
+    "id": "principle/book-fewer-borders/recommended",
+    "knowledgeId": "principle/book-fewer-borders",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-fewer-borders/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-fewer-borders/examples/recommended/Demo.jsx",
+    "description": "在当前稿和历史版本间切换，观察分区如何保持可读。"
+  },
+  {
+    "id": "principle/book-fewer-borders/avoid",
+    "knowledgeId": "principle/book-fewer-borders",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-fewer-borders/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-fewer-borders/examples/avoid/Demo.jsx",
+    "description": "大量边框与内容争夺视觉重量。"
+  },
+  {
+    "id": "principle/book-fewer-borders/comparison",
+    "knowledgeId": "principle/book-fewer-borders",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-fewer-borders/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-fewer-borders/examples/comparison/Demo.jsx",
+    "description": "在当前稿和历史版本间切换，观察分区如何保持可读。 对照观察：大量边框与内容争夺视觉重量。"
+  },
+  {
+    "id": "principle/book-rethink-components/recommended",
+    "knowledgeId": "principle/book-rethink-components",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-rethink-components/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-rethink-components/examples/recommended/Demo.jsx",
+    "description": "用键盘或移除键修改筛选句，核对工艺结果与恢复动作。"
+  },
+  {
+    "id": "principle/book-rethink-components/avoid",
+    "knowledgeId": "principle/book-rethink-components",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-rethink-components/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-rethink-components/examples/avoid/Demo.jsx",
+    "description": "条件列表缺少解释任务的上下文。"
+  },
+  {
+    "id": "principle/book-rethink-components/comparison",
+    "knowledgeId": "principle/book-rethink-components",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-rethink-components/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-rethink-components/examples/comparison/Demo.jsx",
+    "description": "用键盘或移除键修改筛选句，核对工艺结果与恢复动作。 对照观察：条件列表缺少解释任务的上下文。"
+  },
+  {
+    "id": "principle/book-level-up/recommended",
+    "knowledgeId": "principle/book-level-up",
+    "variant": "recommended",
+    "path": "knowledge/principles/book-level-up/examples/recommended/index.html",
+    "sourcePath": "knowledge/principles/book-level-up/examples/recommended/Demo.jsx",
+    "description": "编辑字距声明或试排预设，撤销再重做，并对照真实排印稿。"
+  },
+  {
+    "id": "principle/book-level-up/avoid",
+    "knowledgeId": "principle/book-level-up",
+    "variant": "avoid",
+    "path": "knowledge/principles/book-level-up/examples/avoid/index.html",
+    "sourcePath": "knowledge/principles/book-level-up/examples/avoid/Demo.jsx",
+    "description": "声明改变，样张仍保持默认字距。"
+  },
+  {
+    "id": "principle/book-level-up/comparison",
+    "knowledgeId": "principle/book-level-up",
+    "variant": "comparison",
+    "path": "knowledge/principles/book-level-up/examples/comparison/index.html",
+    "sourcePath": "knowledge/principles/book-level-up/examples/comparison/Demo.jsx",
+    "description": "编辑字距声明或试排预设，撤销再重做，并对照真实排印稿。 对照观察：声明改变，样张仍保持默认字距。"
+  },
+  {
+    "id": "pattern/book-hierarchy/recommended",
+    "knowledgeId": "pattern/book-hierarchy",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-hierarchy/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-hierarchy/examples/recommended/Demo.jsx",
+    "description": "签字或从附属命令退回修改，查看状态与两类入口的权重。"
+  },
+  {
+    "id": "pattern/book-hierarchy/avoid",
+    "knowledgeId": "pattern/book-hierarchy",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-hierarchy/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-hierarchy/examples/avoid/Demo.jsx",
+    "description": "附属命令也获得主按钮的填充。"
+  },
+  {
+    "id": "pattern/book-hierarchy/comparison",
+    "knowledgeId": "pattern/book-hierarchy",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-hierarchy/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-hierarchy/examples/comparison/Demo.jsx",
+    "description": "签字或从附属命令退回修改，查看状态与两类入口的权重。 对照观察：附属命令也获得主按钮的填充。"
+  },
+  {
+    "id": "pattern/book-spacing-groups/recommended",
+    "knowledgeId": "pattern/book-spacing-groups",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-spacing-groups/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-spacing-groups/examples/recommended/Demo.jsx",
+    "description": "在设置树中打开通知与导出分支，选择其中具体子项。"
+  },
+  {
+    "id": "pattern/book-spacing-groups/avoid",
+    "knowledgeId": "pattern/book-spacing-groups",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-spacing-groups/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-spacing-groups/examples/avoid/Demo.jsx",
+    "description": "子项缺少体现归属的缩进。"
+  },
+  {
+    "id": "pattern/book-spacing-groups/comparison",
+    "knowledgeId": "pattern/book-spacing-groups",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-spacing-groups/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-spacing-groups/examples/comparison/Demo.jsx",
+    "description": "在设置树中打开通知与导出分支，选择其中具体子项。 对照观察：子项缺少体现归属的缩进。"
+  },
+  {
+    "id": "pattern/book-width-fit/recommended",
+    "knowledgeId": "pattern/book-width-fit",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-width-fit/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-width-fit/examples/recommended/Demo.jsx",
+    "description": "在画布定位节点，展开长说明，观察检查栏与总览的占宽。"
+  },
+  {
+    "id": "pattern/book-width-fit/avoid",
+    "knowledgeId": "pattern/book-width-fit",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-width-fit/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-width-fit/examples/avoid/Demo.jsx",
+    "description": "两栏固定平分宽度。"
+  },
+  {
+    "id": "pattern/book-width-fit/comparison",
+    "knowledgeId": "pattern/book-width-fit",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-width-fit/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-width-fit/examples/comparison/Demo.jsx",
+    "description": "在画布定位节点，展开长说明，观察检查栏与总览的占宽。 对照观察：两栏固定平分宽度。"
+  },
+  {
+    "id": "pattern/book-baseline/recommended",
+    "knowledgeId": "pattern/book-baseline",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-baseline/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-baseline/examples/recommended/Demo.jsx",
+    "description": "逐段调整日期字段，再展开长说明，核对首行对齐和换行。"
+  },
+  {
+    "id": "pattern/book-baseline/avoid",
+    "knowledgeId": "pattern/book-baseline",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-baseline/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-baseline/examples/avoid/Demo.jsx",
+    "description": "并排元素对齐中心且无法灵活换行。"
+  },
+  {
+    "id": "pattern/book-baseline/comparison",
+    "knowledgeId": "pattern/book-baseline",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-baseline/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-baseline/examples/comparison/Demo.jsx",
+    "description": "逐段调整日期字段，再展开长说明，核对首行对齐和换行。 对照观察：并排元素对齐中心且无法灵活换行。"
+  },
+  {
+    "id": "pattern/book-palette/recommended",
+    "knowledgeId": "pattern/book-palette",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-palette/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-palette/examples/recommended/Demo.jsx",
+    "description": "编辑品牌或中性色，核对实际校样文字及行动色。"
+  },
+  {
+    "id": "pattern/book-palette/avoid",
+    "knowledgeId": "pattern/book-palette",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-palette/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-palette/examples/avoid/Demo.jsx",
+    "description": "文档文字也映射到品牌色。"
+  },
+  {
+    "id": "pattern/book-palette/comparison",
+    "knowledgeId": "pattern/book-palette",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-palette/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-palette/examples/comparison/Demo.jsx",
+    "description": "编辑品牌或中性色，核对实际校样文字及行动色。 对照观察：文档文字也映射到品牌色。"
+  },
+  {
+    "id": "pattern/book-light-profile/recommended",
+    "knowledgeId": "pattern/book-light-profile",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-light-profile/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-light-profile/examples/recommended/Demo.jsx",
+    "description": "激活压印模式，再释放它，观察同一印模的凹凸变化。"
+  },
+  {
+    "id": "pattern/book-light-profile/avoid",
+    "knowledgeId": "pattern/book-light-profile",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-light-profile/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-light-profile/examples/avoid/Demo.jsx",
+    "description": "压印状态仍保留外投影。"
+  },
+  {
+    "id": "pattern/book-light-profile/comparison",
+    "knowledgeId": "pattern/book-light-profile",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-light-profile/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-light-profile/examples/comparison/Demo.jsx",
+    "description": "激活压印模式，再释放它，观察同一印模的凹凸变化。 对照观察：压印状态仍保留外投影。"
+  },
+  {
+    "id": "pattern/book-elevation/recommended",
+    "knowledgeId": "pattern/book-elevation",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-elevation/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-elevation/examples/recommended/Demo.jsx",
+    "description": "打开导出层，再进入格式层，按 Esc 逐层退出。"
+  },
+  {
+    "id": "pattern/book-elevation/avoid",
+    "knowledgeId": "pattern/book-elevation",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-elevation/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-elevation/examples/avoid/Demo.jsx",
+    "description": "层间缺少独立投影线索。"
+  },
+  {
+    "id": "pattern/book-elevation/comparison",
+    "knowledgeId": "pattern/book-elevation",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-elevation/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-elevation/examples/comparison/Demo.jsx",
+    "description": "打开导出层，再进入格式层，按 Esc 逐层退出。 对照观察：层间缺少独立投影线索。"
+  },
+  {
+    "id": "pattern/book-layered/recommended",
+    "knowledgeId": "pattern/book-layered",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-layered/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-layered/examples/recommended/Demo.jsx",
+    "description": "横向滑开印刷签条，查看背后操作并签收或退校。"
+  },
+  {
+    "id": "pattern/book-layered/avoid",
+    "knowledgeId": "pattern/book-layered",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-layered/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-layered/examples/avoid/Demo.jsx",
+    "description": "前层去掉接触阴影，揭开时层间分离感变弱。"
+  },
+  {
+    "id": "pattern/book-layered/comparison",
+    "knowledgeId": "pattern/book-layered",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-layered/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-layered/examples/comparison/Demo.jsx",
+    "description": "横向滑开印刷签条，查看背后操作并签收或退校。 对照观察：前层去掉接触阴影，揭开时层间分离感变弱。"
+  },
+  {
+    "id": "pattern/book-image-surface/recommended",
+    "knowledgeId": "pattern/book-image-surface",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-image-surface/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-image-surface/examples/recommended/Demo.jsx",
+    "description": "切换人物幻灯片并编辑当前字幕，比较横幅的画面高度。"
+  },
+  {
+    "id": "pattern/book-image-surface/avoid",
+    "knowledgeId": "pattern/book-image-surface",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-image-surface/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-image-surface/examples/avoid/Demo.jsx",
+    "description": "切图时画幅变高或变矮，字幕失去底衬。"
+  },
+  {
+    "id": "pattern/book-image-surface/comparison",
+    "knowledgeId": "pattern/book-image-surface",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-image-surface/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-image-surface/examples/comparison/Demo.jsx",
+    "description": "切换人物幻灯片并编辑当前字幕，比较横幅的画面高度。 对照观察：切图时画幅变高或变矮，字幕失去底衬。"
+  },
+  {
+    "id": "pattern/book-accent/recommended",
+    "knowledgeId": "pattern/book-accent",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-accent/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-accent/examples/recommended/Demo.jsx",
+    "description": "进入不同章节，观察强调边的范围。"
+  },
+  {
+    "id": "pattern/book-accent/avoid",
+    "knowledgeId": "pattern/book-accent",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-accent/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-accent/examples/avoid/Demo.jsx",
+    "description": "每个分支都保留同样的强调边。"
+  },
+  {
+    "id": "pattern/book-accent/comparison",
+    "knowledgeId": "pattern/book-accent",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-accent/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-accent/examples/comparison/Demo.jsx",
+    "description": "进入不同章节，观察强调边的范围。 对照观察：每个分支都保留同样的强调边。"
+  },
+  {
+    "id": "pattern/book-empty/recommended",
+    "knowledgeId": "pattern/book-empty",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-empty/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-empty/examples/recommended/Demo.jsx",
+    "description": "登记第一份校样，搜索不存在的词，再清除筛选。"
+  },
+  {
+    "id": "pattern/book-empty/avoid",
+    "knowledgeId": "pattern/book-empty",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-empty/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-empty/examples/avoid/Demo.jsx",
+    "description": "首次空与无匹配的解释相同。"
+  },
+  {
+    "id": "pattern/book-empty/comparison",
+    "knowledgeId": "pattern/book-empty",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-empty/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-empty/examples/comparison/Demo.jsx",
+    "description": "登记第一份校样，搜索不存在的词，再清除筛选。 对照观察：首次空与无匹配的解释相同。"
+  },
+  {
+    "id": "pattern/book-quiet-separation/recommended",
+    "knowledgeId": "pattern/book-quiet-separation",
+    "variant": "recommended",
+    "path": "knowledge/patterns/book-quiet-separation/examples/recommended/index.html",
+    "sourcePath": "knowledge/patterns/book-quiet-separation/examples/recommended/Demo.jsx",
+    "description": "展开指定账单，核对总额、材料和加工明细的层次。"
+  },
+  {
+    "id": "pattern/book-quiet-separation/avoid",
+    "knowledgeId": "pattern/book-quiet-separation",
+    "variant": "avoid",
+    "path": "knowledge/patterns/book-quiet-separation/examples/avoid/index.html",
+    "sourcePath": "knowledge/patterns/book-quiet-separation/examples/avoid/Demo.jsx",
+    "description": "每账单都套上明显边框。"
+  },
+  {
+    "id": "pattern/book-quiet-separation/comparison",
+    "knowledgeId": "pattern/book-quiet-separation",
+    "variant": "comparison",
+    "path": "knowledge/patterns/book-quiet-separation/examples/comparison/index.html",
+    "sourcePath": "knowledge/patterns/book-quiet-separation/examples/comparison/Demo.jsx",
+    "description": "展开指定账单，核对总额、材料和加工明细的层次。 对照观察：每账单都套上明显边框。"
+  },
+  {
+    "id": "quality-rule/book-action-weight/recommended",
+    "knowledgeId": "quality-rule/book-action-weight",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-action-weight/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-action-weight/examples/recommended/Demo.jsx",
+    "description": "按给定任务实际选择交付操作，记录首次选择和经过时间。"
+  },
+  {
+    "id": "quality-rule/book-action-weight/avoid",
+    "knowledgeId": "quality-rule/book-action-weight",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-action-weight/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-action-weight/examples/avoid/Demo.jsx",
+    "description": "所有入口看起来都是主操作。"
+  },
+  {
+    "id": "quality-rule/book-action-weight/comparison",
+    "knowledgeId": "quality-rule/book-action-weight",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-action-weight/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-action-weight/examples/comparison/Demo.jsx",
+    "description": "按给定任务实际选择交付操作，记录首次选择和经过时间。 对照观察：所有入口看起来都是主操作。"
+  },
+  {
+    "id": "quality-rule/book-group-spacing/recommended",
+    "knowledgeId": "quality-rule/book-group-spacing",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-group-spacing/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-group-spacing/examples/recommended/Demo.jsx",
+    "description": "填写分组表单并测量真实标签、字段与下一组的像素间距。"
+  },
+  {
+    "id": "quality-rule/book-group-spacing/avoid",
+    "knowledgeId": "quality-rule/book-group-spacing",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-group-spacing/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-group-spacing/examples/avoid/Demo.jsx",
+    "description": "组内远、组间近，归属变模糊。"
+  },
+  {
+    "id": "quality-rule/book-group-spacing/comparison",
+    "knowledgeId": "quality-rule/book-group-spacing",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-group-spacing/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-group-spacing/examples/comparison/Demo.jsx",
+    "description": "填写分组表单并测量真实标签、字段与下一组的像素间距。 对照观察：组内远、组间近，归属变模糊。"
+  },
+  {
+    "id": "quality-rule/book-responsive-width/recommended",
+    "knowledgeId": "quality-rule/book-responsive-width",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-responsive-width/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-responsive-width/examples/recommended/Demo.jsx",
+    "description": "缩窄工作区或折叠导航，读出字段实际溢出量。"
+  },
+  {
+    "id": "quality-rule/book-responsive-width/avoid",
+    "knowledgeId": "quality-rule/book-responsive-width",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-responsive-width/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-responsive-width/examples/avoid/Demo.jsx",
+    "description": "字段强制占据固定宽度。"
+  },
+  {
+    "id": "quality-rule/book-responsive-width/comparison",
+    "knowledgeId": "quality-rule/book-responsive-width",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-responsive-width/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-responsive-width/examples/comparison/Demo.jsx",
+    "description": "缩窄工作区或折叠导航，读出字段实际溢出量。 对照观察：字段强制占据固定宽度。"
+  },
+  {
+    "id": "quality-rule/book-text-rhythm/recommended",
+    "knowledgeId": "quality-rule/book-text-rhythm",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-text-rhythm/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-text-rhythm/examples/recommended/Demo.jsx",
+    "description": "拖印样右侧尺寸柄或切换栏宽，编辑文稿并读取浏览器实际行数。"
+  },
+  {
+    "id": "quality-rule/book-text-rhythm/avoid",
+    "knowledgeId": "quality-rule/book-text-rhythm",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-text-rhythm/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-text-rhythm/examples/avoid/Demo.jsx",
+    "description": "相同文稿与栏宽下压缩行高，影响节奏。"
+  },
+  {
+    "id": "quality-rule/book-text-rhythm/comparison",
+    "knowledgeId": "quality-rule/book-text-rhythm",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-text-rhythm/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-text-rhythm/examples/comparison/Demo.jsx",
+    "description": "拖印样右侧尺寸柄或切换栏宽，编辑文稿并读取浏览器实际行数。 对照观察：相同文稿与栏宽下压缩行高，影响节奏。"
+  },
+  {
+    "id": "quality-rule/book-theme-contrast/recommended",
+    "knowledgeId": "quality-rule/book-theme-contrast",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-theme-contrast/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/recommended/Demo.jsx",
+    "description": "切换实际主题并编辑前景色，检查计算样式的对比读数。"
+  },
+  {
+    "id": "quality-rule/book-theme-contrast/avoid",
+    "knowledgeId": "quality-rule/book-theme-contrast",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-theme-contrast/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/avoid/Demo.jsx",
+    "description": "暗色模式也按白色背景计算。"
+  },
+  {
+    "id": "quality-rule/book-theme-contrast/comparison",
+    "knowledgeId": "quality-rule/book-theme-contrast",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-theme-contrast/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-theme-contrast/examples/comparison/Demo.jsx",
+    "description": "切换实际主题并编辑前景色，检查计算样式的对比读数。 对照观察：暗色模式也按白色背景计算。"
+  },
+  {
+    "id": "quality-rule/book-role-colors/recommended",
+    "knowledgeId": "quality-rule/book-role-colors",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-role-colors/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-role-colors/examples/recommended/Demo.jsx",
+    "description": "选中语义角色，再转为灰度观察文字与图形线索。"
+  },
+  {
+    "id": "quality-rule/book-role-colors/avoid",
+    "knowledgeId": "quality-rule/book-role-colors",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-role-colors/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-role-colors/examples/avoid/Demo.jsx",
+    "description": "不同角色都显示相同字样和形状。"
+  },
+  {
+    "id": "quality-rule/book-role-colors/comparison",
+    "knowledgeId": "quality-rule/book-role-colors",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-role-colors/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-role-colors/examples/comparison/Demo.jsx",
+    "description": "选中语义角色，再转为灰度观察文字与图形线索。 对照观察：不同角色都显示相同字样和形状。"
+  },
+  {
+    "id": "quality-rule/book-depth-scale/recommended",
+    "knowledgeId": "quality-rule/book-depth-scale",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-depth-scale/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-depth-scale/examples/recommended/Demo.jsx",
+    "description": "沿承托面、卡片、悬浮命令选择父子层，核对当前表面的实际投影。"
+  },
+  {
+    "id": "quality-rule/book-depth-scale/avoid",
+    "knowledgeId": "quality-rule/book-depth-scale",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-depth-scale/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-depth-scale/examples/avoid/Demo.jsx",
+    "description": "所有层均失去区别高程的投影。"
+  },
+  {
+    "id": "quality-rule/book-depth-scale/comparison",
+    "knowledgeId": "quality-rule/book-depth-scale",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-depth-scale/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-depth-scale/examples/comparison/Demo.jsx",
+    "description": "沿承托面、卡片、悬浮命令选择父子层，核对当前表面的实际投影。 对照观察：所有层均失去区别高程的投影。"
+  },
+  {
+    "id": "quality-rule/book-field-inset/recommended",
+    "knowledgeId": "quality-rule/book-field-inset",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-field-inset/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-field-inset/examples/recommended/Demo.jsx",
+    "description": "输入、清空并锁定查询槽，检查边界与状态。"
+  },
+  {
+    "id": "quality-rule/book-field-inset/avoid",
+    "knowledgeId": "quality-rule/book-field-inset",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-field-inset/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-field-inset/examples/avoid/Demo.jsx",
+    "description": "嵌入字段缺少向内的边界。"
+  },
+  {
+    "id": "quality-rule/book-field-inset/comparison",
+    "knowledgeId": "quality-rule/book-field-inset",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-field-inset/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-field-inset/examples/comparison/Demo.jsx",
+    "description": "输入、清空并锁定查询槽，检查边界与状态。 对照观察：嵌入字段缺少向内的边界。"
+  },
+  {
+    "id": "quality-rule/book-media-crop/recommended",
+    "knowledgeId": "quality-rule/book-media-crop",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-media-crop/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-media-crop/examples/recommended/Demo.jsx",
+    "description": "拖动采样带改变焦点，切换裁切比例并读取真实图像的最差对比。"
+  },
+  {
+    "id": "quality-rule/book-media-crop/avoid",
+    "knowledgeId": "quality-rule/book-media-crop",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-media-crop/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-media-crop/examples/avoid/Demo.jsx",
+    "description": "文字底衬过薄，最亮局部的对比不足。"
+  },
+  {
+    "id": "quality-rule/book-media-crop/comparison",
+    "knowledgeId": "quality-rule/book-media-crop",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-media-crop/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-media-crop/examples/comparison/Demo.jsx",
+    "description": "拖动采样带改变焦点，切换裁切比例并读取真实图像的最差对比。 对照观察：文字底衬过薄，最亮局部的对比不足。"
+  },
+  {
+    "id": "quality-rule/book-empty-path/recommended",
+    "knowledgeId": "quality-rule/book-empty-path",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-empty-path/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-empty-path/examples/recommended/Demo.jsx",
+    "description": "切换查看权限，编辑时将知识目录 JSON 导入收件台，再筛选校样。"
+  },
+  {
+    "id": "quality-rule/book-empty-path/avoid",
+    "knowledgeId": "quality-rule/book-empty-path",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-empty-path/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-empty-path/examples/avoid/Demo.jsx",
+    "description": "只读、首次使用与无结果采用泛化提示。"
+  },
+  {
+    "id": "quality-rule/book-empty-path/comparison",
+    "knowledgeId": "quality-rule/book-empty-path",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-empty-path/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-empty-path/examples/comparison/Demo.jsx",
+    "description": "切换查看权限，编辑时将知识目录 JSON 导入收件台，再筛选校样。 对照观察：只读、首次使用与无结果采用泛化提示。"
+  },
+  {
+    "id": "quality-rule/book-active-nav/recommended",
+    "knowledgeId": "quality-rule/book-active-nav",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-active-nav/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-active-nav/examples/recommended/Demo.jsx",
+    "description": "沿面包屑返回上级，再进入下一级，核对当前路径。"
+  },
+  {
+    "id": "quality-rule/book-active-nav/avoid",
+    "knowledgeId": "quality-rule/book-active-nav",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-active-nav/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-active-nav/examples/avoid/Demo.jsx",
+    "description": "当前层缺少独立的语义提示。"
+  },
+  {
+    "id": "quality-rule/book-active-nav/comparison",
+    "knowledgeId": "quality-rule/book-active-nav",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-active-nav/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-active-nav/examples/comparison/Demo.jsx",
+    "description": "沿面包屑返回上级，再进入下一级，核对当前路径。 对照观察：当前层缺少独立的语义提示。"
+  },
+  {
+    "id": "quality-rule/book-table-scan/recommended",
+    "knowledgeId": "quality-rule/book-table-scan",
+    "variant": "recommended",
+    "path": "knowledge/quality-rules/book-table-scan/examples/recommended/index.html",
+    "sourcePath": "knowledge/quality-rules/book-table-scan/examples/recommended/Demo.jsx",
+    "description": "点击金额列表头，检查正负数排序、精度与对齐。"
+  },
+  {
+    "id": "quality-rule/book-table-scan/avoid",
+    "knowledgeId": "quality-rule/book-table-scan",
+    "variant": "avoid",
+    "path": "knowledge/quality-rules/book-table-scan/examples/avoid/index.html",
+    "sourcePath": "knowledge/quality-rules/book-table-scan/examples/avoid/Demo.jsx",
+    "description": "金额不补足精度且改为左对齐。"
+  },
+  {
+    "id": "quality-rule/book-table-scan/comparison",
+    "knowledgeId": "quality-rule/book-table-scan",
+    "variant": "comparison",
+    "path": "knowledge/quality-rules/book-table-scan/examples/comparison/index.html",
+    "sourcePath": "knowledge/quality-rules/book-table-scan/examples/comparison/Demo.jsx",
+    "description": "点击金额列表头，检查正负数排序、精度与对齐。 对照观察：金额不补足精度且改为左对齐。"
+  },
+  {
+    "id": "recipe/book-button-hierarchy/recommended",
+    "knowledgeId": "recipe/book-button-hierarchy",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-button-hierarchy/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-button-hierarchy/examples/recommended/Demo.jsx",
+    "description": "修改稿名，打开悬浮命令组并分别执行保存和预检，核对当前稿件与保存次数。"
+  },
+  {
+    "id": "recipe/book-button-hierarchy/avoid",
+    "knowledgeId": "recipe/book-button-hierarchy",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-button-hierarchy/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-button-hierarchy/examples/avoid/Demo.jsx",
+    "description": "主次悬浮命令都使用高强调色。"
+  },
+  {
+    "id": "recipe/book-button-hierarchy/comparison",
+    "knowledgeId": "recipe/book-button-hierarchy",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-button-hierarchy/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-button-hierarchy/examples/comparison/Demo.jsx",
+    "description": "修改稿名，打开悬浮命令组并分别执行保存和预检，核对当前稿件与保存次数。 对照观察：主次悬浮命令都使用高强调色。"
+  },
+  {
+    "id": "recipe/book-card-spacing-depth/recommended",
+    "knowledgeId": "recipe/book-card-spacing-depth",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-card-spacing-depth/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-card-spacing-depth/examples/recommended/Demo.jsx",
+    "description": "展开资料卡再折叠，比较边距、接触阴影和承托关系。"
+  },
+  {
+    "id": "recipe/book-card-spacing-depth/avoid",
+    "knowledgeId": "recipe/book-card-spacing-depth",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-card-spacing-depth/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-card-spacing-depth/examples/avoid/Demo.jsx",
+    "description": "无论内容状态如何都使用拥挤平面。"
+  },
+  {
+    "id": "recipe/book-card-spacing-depth/comparison",
+    "knowledgeId": "recipe/book-card-spacing-depth",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-card-spacing-depth/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-card-spacing-depth/examples/comparison/Demo.jsx",
+    "description": "展开资料卡再折叠，比较边距、接触阴影和承托关系。 对照观察：无论内容状态如何都使用拥挤平面。"
+  },
+  {
+    "id": "recipe/book-dialog-elevation/recommended",
+    "knowledgeId": "recipe/book-dialog-elevation",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-dialog-elevation/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-dialog-elevation/examples/recommended/Demo.jsx",
+    "description": "从校样详情打开归档确认，再依次退层，核对焦点与投影。"
+  },
+  {
+    "id": "recipe/book-dialog-elevation/avoid",
+    "knowledgeId": "recipe/book-dialog-elevation",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-dialog-elevation/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-dialog-elevation/examples/avoid/Demo.jsx",
+    "description": "两层窗口均缺少相对高程线索。"
+  },
+  {
+    "id": "recipe/book-dialog-elevation/comparison",
+    "knowledgeId": "recipe/book-dialog-elevation",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-dialog-elevation/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-dialog-elevation/examples/comparison/Demo.jsx",
+    "description": "从校样详情打开归档确认，再依次退层，核对焦点与投影。 对照观察：两层窗口均缺少相对高程线索。"
+  },
+  {
+    "id": "recipe/book-drawer-layering/recommended",
+    "knowledgeId": "recipe/book-drawer-layering",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-drawer-layering/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-drawer-layering/examples/recommended/Demo.jsx",
+    "description": "从边缘拉出或用键盘打开清单，选中后保存，再次打开核对。"
+  },
+  {
+    "id": "recipe/book-drawer-layering/avoid",
+    "knowledgeId": "recipe/book-drawer-layering",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-drawer-layering/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-drawer-layering/examples/avoid/Demo.jsx",
+    "description": "遮罩和投影不足以区分侧页与正文。"
+  },
+  {
+    "id": "recipe/book-drawer-layering/comparison",
+    "knowledgeId": "recipe/book-drawer-layering",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-drawer-layering/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-drawer-layering/examples/comparison/Demo.jsx",
+    "description": "从边缘拉出或用键盘打开清单，选中后保存，再次打开核对。 对照观察：遮罩和投影不足以区分侧页与正文。"
+  },
+  {
+    "id": "recipe/book-input-inset/recommended",
+    "knowledgeId": "recipe/book-input-inset",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-input-inset/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-input-inset/examples/recommended/Demo.jsx",
+    "description": "键入交付口令，显示或隐藏内容，观察校验与凹入边。"
+  },
+  {
+    "id": "recipe/book-input-inset/avoid",
+    "knowledgeId": "recipe/book-input-inset",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-input-inset/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-input-inset/examples/avoid/Demo.jsx",
+    "description": "输入槽缺少向内的边界线索。"
+  },
+  {
+    "id": "recipe/book-input-inset/comparison",
+    "knowledgeId": "recipe/book-input-inset",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-input-inset/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-input-inset/examples/comparison/Demo.jsx",
+    "description": "键入交付口令，显示或隐藏内容，观察校验与凹入边。 对照观察：输入槽缺少向内的边界线索。"
+  },
+  {
+    "id": "recipe/book-form-spacing/recommended",
+    "knowledgeId": "recipe/book-form-spacing",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-form-spacing/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-form-spacing/examples/recommended/Demo.jsx",
+    "description": "增加或移除一组收件人和邮箱，触发必填校验，再保存交付信息。"
+  },
+  {
+    "id": "recipe/book-form-spacing/avoid",
+    "knowledgeId": "recipe/book-form-spacing",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-form-spacing/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-form-spacing/examples/avoid/Demo.jsx",
+    "description": "压缩字段组内边距和组间距。"
+  },
+  {
+    "id": "recipe/book-form-spacing/comparison",
+    "knowledgeId": "recipe/book-form-spacing",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-form-spacing/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-form-spacing/examples/comparison/Demo.jsx",
+    "description": "增加或移除一组收件人和邮箱，触发必填校验，再保存交付信息。 对照观察：压缩字段组内边距和组间距。"
+  },
+  {
+    "id": "recipe/book-type-hierarchy/recommended",
+    "knowledgeId": "recipe/book-type-hierarchy",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-type-hierarchy/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-type-hierarchy/examples/recommended/Demo.jsx",
+    "description": "在富文本编辑器中输入或选中段落，通过工具栏应用标题或引语，检查印样。"
+  },
+  {
+    "id": "recipe/book-type-hierarchy/avoid",
+    "knowledgeId": "recipe/book-type-hierarchy",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-type-hierarchy/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-type-hierarchy/examples/avoid/Demo.jsx",
+    "description": "印样用同一字号和字重呈现各级标题与正文。"
+  },
+  {
+    "id": "recipe/book-type-hierarchy/comparison",
+    "knowledgeId": "recipe/book-type-hierarchy",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-type-hierarchy/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-type-hierarchy/examples/comparison/Demo.jsx",
+    "description": "在富文本编辑器中输入或选中段落，通过工具栏应用标题或引语，检查印样。 对照观察：印样用同一字号和字重呈现各级标题与正文。"
+  },
+  {
+    "id": "recipe/book-color-scale/recommended",
+    "knowledgeId": "recipe/book-color-scale",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-color-scale/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-color-scale/examples/recommended/Demo.jsx",
+    "description": "移动色相锚点并导出 CSS，核对预览与导出令牌。"
+  },
+  {
+    "id": "recipe/book-color-scale/avoid",
+    "knowledgeId": "recipe/book-color-scale",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-color-scale/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-color-scale/examples/avoid/Demo.jsx",
+    "description": "表面、边线和文字取自同一明度。"
+  },
+  {
+    "id": "recipe/book-color-scale/comparison",
+    "knowledgeId": "recipe/book-color-scale",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-color-scale/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-color-scale/examples/comparison/Demo.jsx",
+    "description": "移动色相锚点并导出 CSS，核对预览与导出令牌。 对照观察：表面、边线和文字取自同一明度。"
+  },
+  {
+    "id": "recipe/book-image-contrast/recommended",
+    "knowledgeId": "recipe/book-image-contrast",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-image-contrast/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-image-contrast/examples/recommended/Demo.jsx",
+    "description": "在画布上拖动题签或选择左下角，编辑文字后导出同一张画布为 PNG。"
+  },
+  {
+    "id": "recipe/book-image-contrast/avoid",
+    "knowledgeId": "recipe/book-image-contrast",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-image-contrast/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-image-contrast/examples/avoid/Demo.jsx",
+    "description": "题签采用弱透明底衬。"
+  },
+  {
+    "id": "recipe/book-image-contrast/comparison",
+    "knowledgeId": "recipe/book-image-contrast",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-image-contrast/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-image-contrast/examples/comparison/Demo.jsx",
+    "description": "在画布上拖动题签或选择左下角，编辑文字后导出同一张画布为 PNG。 对照观察：题签采用弱透明底衬。"
+  },
+  {
+    "id": "recipe/book-empty-state/recommended",
+    "knowledgeId": "recipe/book-empty-state",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-empty-state/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-empty-state/examples/recommended/Demo.jsx",
+    "description": "从空工作区进入新建向导，取消或创建真实本地项目后刷新。"
+  },
+  {
+    "id": "recipe/book-empty-state/avoid",
+    "knowledgeId": "recipe/book-empty-state",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-empty-state/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-empty-state/examples/avoid/Demo.jsx",
+    "description": "空态只给泛化的管理入口。"
+  },
+  {
+    "id": "recipe/book-empty-state/comparison",
+    "knowledgeId": "recipe/book-empty-state",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-empty-state/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-empty-state/examples/comparison/Demo.jsx",
+    "description": "从空工作区进入新建向导，取消或创建真实本地项目后刷新。 对照观察：空态只给泛化的管理入口。"
+  },
+  {
+    "id": "recipe/book-navigation-emphasis/recommended",
+    "knowledgeId": "recipe/book-navigation-emphasis",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-navigation-emphasis/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-navigation-emphasis/examples/recommended/Demo.jsx",
+    "description": "用菜单跨栏目导航，再从浏览器后退，核对地址和当前项。"
+  },
+  {
+    "id": "recipe/book-navigation-emphasis/avoid",
+    "knowledgeId": "recipe/book-navigation-emphasis",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-navigation-emphasis/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-navigation-emphasis/examples/avoid/Demo.jsx",
+    "description": "只有内容改变，导航缺乏当前项标识。"
+  },
+  {
+    "id": "recipe/book-navigation-emphasis/comparison",
+    "knowledgeId": "recipe/book-navigation-emphasis",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-navigation-emphasis/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-navigation-emphasis/examples/comparison/Demo.jsx",
+    "description": "用菜单跨栏目导航，再从浏览器后退，核对地址和当前项。 对照观察：只有内容改变，导航缺乏当前项标识。"
+  },
+  {
+    "id": "recipe/book-table-hierarchy/recommended",
+    "knowledgeId": "recipe/book-table-hierarchy",
+    "variant": "recommended",
+    "path": "knowledge/recipes/book-table-hierarchy/examples/recommended/index.html",
+    "sourcePath": "knowledge/recipes/book-table-hierarchy/examples/recommended/Demo.jsx",
+    "description": "将库存表排序并选择具体记录，核对排序后的明细归属。"
+  },
+  {
+    "id": "recipe/book-table-hierarchy/avoid",
+    "knowledgeId": "recipe/book-table-hierarchy",
+    "variant": "avoid",
+    "path": "knowledge/recipes/book-table-hierarchy/examples/avoid/index.html",
+    "sourcePath": "knowledge/recipes/book-table-hierarchy/examples/avoid/Demo.jsx",
+    "description": "数字和次要单位缺少层级与尾对齐。"
+  },
+  {
+    "id": "recipe/book-table-hierarchy/comparison",
+    "knowledgeId": "recipe/book-table-hierarchy",
+    "variant": "comparison",
+    "path": "knowledge/recipes/book-table-hierarchy/examples/comparison/index.html",
+    "sourcePath": "knowledge/recipes/book-table-hierarchy/examples/comparison/Demo.jsx",
+    "description": "将库存表排序并选择具体记录，核对排序后的明细归属。 对照观察：数字和次要单位缺少层级与尾对齐。"
+  }
+]

@@ -1,0 +1,220 @@
+{
+  "id": "pattern/book-empty",
+  "name": "任务导向的空状态",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "empty-state",
+    "table",
+    "card"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-empty-state"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 203,
+      "pdfPage": 219,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=219",
+      "evidenceReference": "empty-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 204,
+      "pdfPage": 220,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=220",
+      "evidenceReference": "visual/first-use",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 205,
+      "pdfPage": 221,
+      "sectionTitle": "不要忽视空白状态",
+      "locator": "local-book:refactoring-ui-book#page=221",
+      "evidenceReference": "visual/empty-filters",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "enrich-defaults",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 192,
+      "pdfPage": 208,
+      "sectionTitle": "为默认设置充电",
+      "locator": "local-book:refactoring-ui-book#page=208",
+      "evidenceReference": "visual/icon-default",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-empty/manifest.json",
+  "rulePath": "knowledge/patterns/book-empty/rule.md",
+  "summary": "解释当前缺少什么，提供明确下一步和有意义的标记。",
+  "implementationFiles": [
+    "knowledge/patterns/book-empty/implementation/Component.jsx",
+    "knowledge/patterns/book-empty/examples/recommended/Demo.jsx",
+    "knowledge/patterns/book-empty/implementation/styles.css",
+    "knowledge/patterns/book-empty/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@ariakit/react",
+      "version": "0.4.44",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "登记第一份校样，搜索不存在的词，再清除筛选。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-empty/recommended",
+      "knowledgeId": "pattern/book-empty",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-empty/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-empty/examples/recommended/Demo.jsx",
+      "description": "登记第一份校样，搜索不存在的词，再清除筛选。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-empty/avoid",
+      "knowledgeId": "pattern/book-empty",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-empty/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-empty/examples/avoid/Demo.jsx",
+      "description": "首次空与无匹配的解释相同。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-empty/comparison",
+      "knowledgeId": "pattern/book-empty",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-empty/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-empty/examples/comparison/Demo.jsx",
+      "description": "登记第一份校样，搜索不存在的词，再清除筛选。 对照观察：首次空与无匹配的解释相同。"
+    }
+  ],
+  "runtimeVersions": {
+    "@ariakit/react": "0.4.44",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--book-empty/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-empty/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-empty/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--book-empty/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--book-empty/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--book-empty/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "空结果恢复搜索框",
+    "operation": "登记第一份校样，搜索不存在的词，再清除筛选。",
+    "avoid": "首次空与无匹配的解释相同。",
+    "libraryBindings": [
+      "@ariakit/react#Combobox",
+      "@ariakit/react#ComboboxItem",
+      "@ariakit/react#ComboboxPopover",
+      "@ariakit/react#ComboboxProvider"
+    ],
+    "stock": "@ariakit/react#Combobox",
+    "stockEvidence": "Ariakit Combobox"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/book-empty/implementation/Component.jsx#RecoverySearch",
+    "report": "reports/component-interactions/index.html#rule-131",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

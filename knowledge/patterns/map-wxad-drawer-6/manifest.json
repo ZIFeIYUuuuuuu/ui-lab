@@ -1,0 +1,155 @@
+{
+  "id": "pattern/map-wxad-drawer-6",
+  "name": "为抽屉手势定义分支和停点",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "button",
+    "drawer"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/drawer",
+      "articleUrl": "https://wxad.design/abc/drawer",
+      "author": "Aragakey.",
+      "section": "滑动交互",
+      "sectionId": "滑动交互",
+      "locator": "https://wxad.design/abc/drawer#%E6%BB%91%E5%8A%A8%E4%BA%A4%E4%BA%92",
+      "verification": "article",
+      "sectionHash": "7da0c72165aab0e0afb97718b2408e07b7358451777c469dc0b9f22f58c12cf9",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-drawer-6/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-drawer-6/rule.md",
+  "summary": "抽屉对越界拖动以及释放时的运动方向和强弱分别处理，也可以提供多个停靠位置。",
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-drawer-6/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-drawer-6/examples/recommended/Demo.jsx",
+    "knowledge/patterns/map-wxad-drawer-6/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@ionic/react",
+      "version": "9.0.14",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "打开工单，拖动面板或点击把手切换预览、复核、全文三个高度，观察当前停点。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-drawer-6/recommended",
+      "knowledgeId": "pattern/map-wxad-drawer-6",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-drawer-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/recommended/Demo.jsx",
+      "description": "打开工单，拖动面板或点击把手切换预览、复核、全文三个高度，观察当前停点。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-drawer-6/avoid",
+      "knowledgeId": "pattern/map-wxad-drawer-6",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-drawer-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/avoid/Demo.jsx",
+      "description": "省略中间停点，复核与全文被迫共用同一高度。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-drawer-6/comparison",
+      "knowledgeId": "pattern/map-wxad-drawer-6",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-drawer-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-drawer-6/examples/comparison/Demo.jsx",
+      "description": "打开工单，拖动面板或点击把手切换预览、复核、全文三个高度，观察当前停点。 对照观察：省略中间停点，复核与全文被迫共用同一高度。"
+    }
+  ],
+  "runtimeVersions": {
+    "@ionic/react": "9.0.14",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--map-wxad-drawer-6/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "三停点装订工单",
+    "operation": "打开工单，拖动面板或点击把手切换预览、复核、全文三个高度，观察当前停点。",
+    "avoid": "省略中间停点，复核与全文被迫共用同一高度。",
+    "libraryBindings": [
+      "@ionic/react#IonModal"
+    ],
+    "stock": "@ionic/react#IonModal",
+    "stockEvidence": "IonModal 原生 sheet breakpoints、手势释放、handleBehavior 与 setCurrentBreakpoint 负责所有吸附。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/map-wxad-drawer-6/implementation/Component.jsx#ReviewStops",
+    "report": "reports/component-interactions/index.html#rule-25",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

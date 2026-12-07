@@ -1,0 +1,174 @@
+{
+  "id": "principle/book-colored-bg",
+  "name": "用与底色相关的次级文字色",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 36,
+      "pdfPage": 40,
+      "sectionTitle": "不要在彩色背景上使用灰色文字",
+      "locator": "local-book:refactoring-ui-book#page=40",
+      "evidenceReference": "colored-bg",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 38,
+      "pdfPage": 42,
+      "sectionTitle": "不要在彩色背景上使用灰色文字",
+      "locator": "local-book:refactoring-ui-book#page=42",
+      "evidenceReference": "visual/tinted-label",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-colored-bg/manifest.json",
+  "rulePath": "knowledge/principles/book-colored-bg/rule.md",
+  "summary": "在彩色背景寻找同色相的次级前景，透明前景只用于底色可控的环境。",
+  "implementationFiles": [
+    "knowledge/principles/book-colored-bg/implementation/Component.jsx",
+    "knowledge/principles/book-colored-bg/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-colored-bg/implementation/styles.css",
+    "knowledge/principles/book-colored-bg/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动色彩区域，核对浅底与次级文字之间的色彩联系。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-colored-bg/recommended",
+      "knowledgeId": "principle/book-colored-bg",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-colored-bg/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-colored-bg/examples/recommended/Demo.jsx",
+      "description": "拖动色彩区域，核对浅底与次级文字之间的色彩联系。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-colored-bg/avoid",
+      "knowledgeId": "principle/book-colored-bg",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-colored-bg/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-colored-bg/examples/avoid/Demo.jsx",
+      "description": "次级文字总用同一份固定灰。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-colored-bg/comparison",
+      "knowledgeId": "principle/book-colored-bg",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-colored-bg/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-colored-bg/examples/comparison/Demo.jsx",
+      "description": "拖动色彩区域，核对浅底与次级文字之间的色彩联系。 对照观察：次级文字总用同一份固定灰。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-colored-bg/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-colored-bg/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-colored-bg/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-colored-bg/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-colored-bg/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-colored-bg/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "有色表面的副文本取样器",
+    "operation": "拖动色彩区域，核对浅底与次级文字之间的色彩联系。",
+    "avoid": "次级文字总用同一份固定灰。",
+    "libraryBindings": [
+      "react-aria-components#ColorArea",
+      "react-aria-components#ColorThumb",
+      "react-aria-components#parseColor"
+    ],
+    "stock": "react-aria-components#ColorArea",
+    "stockEvidence": "React Aria ColorArea"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-colored-bg/implementation/Component.jsx#TintedSurfaceSampler",
+    "report": "reports/component-interactions/index.html#rule-78",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

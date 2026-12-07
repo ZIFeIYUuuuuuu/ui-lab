@@ -1,0 +1,236 @@
+{
+  "id": "quality-rule/book-responsive-width",
+  "name": "组件宽度与内容匹配",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "card",
+    "form",
+    "sidebar"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-drawer-layering",
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 72,
+      "pdfPage": 79,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=79",
+      "evidenceReference": "grid-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 78,
+      "pdfPage": 86,
+      "sectionTitle": "网格被高估了",
+      "locator": "local-book:refactoring-ui-book#page=86",
+      "evidenceReference": "visual/card-max",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 99,
+      "pdfPage": 111,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=111",
+      "evidenceReference": "line-length",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 101,
+      "pdfPage": 113,
+      "sectionTitle": "控制生产线长度",
+      "locator": "local-book:refactoring-ui-book#page=113",
+      "evidenceReference": "visual/line-width",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 79,
+      "pdfPage": 87,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=87",
+      "evidenceReference": "independent-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 82,
+      "pdfPage": 91,
+      "sectionTitle": "相对尺寸不能缩放",
+      "locator": "local-book:refactoring-ui-book#page=91",
+      "evidenceReference": "visual/button-sizing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-responsive-width/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-responsive-width/rule.md",
+  "summary": "以窄、中、宽视口验证无溢出，宽屏不超过按实测内容选定的上限，断点内距独立。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-responsive-width/implementation/Component.jsx",
+    "knowledge/quality-rules/book-responsive-width/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-responsive-width/implementation/styles.css",
+    "knowledge/quality-rules/book-responsive-width/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "缩窄工作区或折叠导航，读出字段实际溢出量。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-responsive-width/recommended",
+      "knowledgeId": "quality-rule/book-responsive-width",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-responsive-width/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-responsive-width/examples/recommended/Demo.jsx",
+      "description": "缩窄工作区或折叠导航，读出字段实际溢出量。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-responsive-width/avoid",
+      "knowledgeId": "quality-rule/book-responsive-width",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-responsive-width/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-responsive-width/examples/avoid/Demo.jsx",
+      "description": "字段强制占据固定宽度。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-responsive-width/comparison",
+      "knowledgeId": "quality-rule/book-responsive-width",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-responsive-width/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-responsive-width/examples/comparison/Demo.jsx",
+      "description": "缩窄工作区或折叠导航，读出字段实际溢出量。 对照观察：字段强制占据固定宽度。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-responsive-width/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-responsive-width/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-responsive-width/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-responsive-width/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-responsive-width/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-responsive-width/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "窄屏宽度巡检工作台",
+    "operation": "缩窄工作区或折叠导航，读出字段实际溢出量。",
+    "avoid": "字段强制占据固定宽度。",
+    "libraryBindings": [
+      "antd#Input",
+      "antd#Layout",
+      "antd#Layout.Content",
+      "antd#Layout.Sider"
+    ],
+    "stock": "antd#Layout.Sider",
+    "stockEvidence": "Sider 原生收起展开、占宽和触发器联动，业务只量取相邻内容溢出。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-responsive-width/implementation/Component.jsx#ResponsiveWidthStation",
+    "report": "reports/component-interactions/index.html#rule-135",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "pattern/map-wxad-bm-3",
+  "name": "用可调转盘识别手感差异",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/bm",
+      "articleUrl": "https://wxad.design/abc/bm",
+      "author": "Aragakey.",
+      "section": "转盘交互动画",
+      "sectionId": "转盘交互动画",
+      "locator": "https://wxad.design/abc/bm#%E8%BD%AC%E7%9B%98%E4%BA%A4%E4%BA%92%E5%8A%A8%E7%94%BB",
+      "verification": "article",
+      "sectionHash": "17a304b2b4ab4c62f7e0dba60f91ca8e232c24f737a9bdb6cc2726bf030e7c07",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/map-wxad-bm-3/manifest.json",
+  "rulePath": "knowledge/patterns/map-wxad-bm-3/rule.md",
+  "summary": "评选项目将转盘的手势与收尾拆成可调整参数，比较逐张浏览和快速滑动。",
+  "recommendedExamples": [
+    {
+      "id": "pattern/map-wxad-bm-3/recommended",
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "variant": "recommended",
+      "path": "knowledge/patterns/map-wxad-bm-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/recommended/Demo.jsx",
+      "description": "拖动轮盘或用同一初速启动，对比一个阻力变量改变后的实际停止角度和耗时。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/map-wxad-bm-3/avoid",
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "variant": "avoid",
+      "path": "knowledge/patterns/map-wxad-bm-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/avoid/Demo.jsx",
+      "description": "更改阻力同时改变最高初速，两个变量干扰比较。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/map-wxad-bm-3/comparison",
+      "knowledgeId": "pattern/map-wxad-bm-3",
+      "variant": "comparison",
+      "path": "knowledge/patterns/map-wxad-bm-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/map-wxad-bm-3/examples/comparison/Demo.jsx",
+      "description": "拖动轮盘或用同一初速启动，对比一个阻力变量改变后的实际停止角度和耗时。 对照观察：更改阻力同时改变最高初速，两个变量干扰比较。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/patterns/map-wxad-bm-3/implementation/Component.jsx",
+    "knowledge/patterns/map-wxad-bm-3/examples/recommended/Demo.jsx",
+    "knowledge/patterns/map-wxad-bm-3/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "spin-wheel",
+      "version": "5.0.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/reduced-mobile.png"
+    },
+    {
+      "label": "早期版本 · 真实实验导出",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/recommended-trial.json"
+    },
+    {
+      "label": "早期版本 · 实际采用参数与下一轮参数快照",
+      "path": "reports/phase-2-evidence/pattern--map-wxad-bm-3/parameter-snapshot.json"
+    }
+  ],
+  "parameters": {
+    "operation": "拖动轮盘或用同一初速启动，对比一个阻力变量改变后的实际停止角度和耗时。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "阻尼采样轮盘",
+    "operation": "拖动轮盘或用同一初速启动，对比一个阻力变量改变后的实际停止角度和耗时。",
+    "avoid": "更改阻力同时改变最高初速，两个变量干扰比较。",
+    "libraryBindings": [
+      "spin-wheel#Wheel"
+    ],
+    "stock": "spin-wheel#Wheel",
+    "stockEvidence": "Wheel 创建完整 canvas 轮盘，自行处理按压、旋转、减速和停稳。项目读取 onSpin 和 onRest。"
+  },
+  "runtimeVersions": {
+    "spin-wheel": "5.0.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/map-wxad-bm-3/implementation/Component.jsx#DampingWheel",
+    "report": "reports/component-interactions/index.html#rule-18",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

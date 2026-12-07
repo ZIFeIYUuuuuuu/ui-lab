@@ -1,0 +1,10 @@
+.qe-drawer-shade { position: fixed; inset:0; z-index:110; background:#10251e55; }
+.qe-drawer-content { box-sizing:border-box; position:fixed; inset:auto 0 0; z-index:111; height:95dvh; max-width:760px; margin-inline:auto; border-radius:17px 17px 0 0; background:#fcfdfa; color:#294d3d; padding:10px 21px 25px; }
+.qe-drawer-content h2 { margin-block:9px 4px; font-size:1.26rem; }
+.qe-drawer-content p { margin-block:5px; }
+.qe-drawer-content button { border:1px solid #96b3a3; border-radius:6px; background:#f0f6ed; color:#275341; cursor:pointer; margin:5px; padding:5px 9px; }
+.qe-drawer-content button[aria-pressed=true] { background:#285140; color:#fff; }
+.qe-drawer-text { max-height:180px; overflow:auto; }
+@media (prefers-reduced-motion: reduce) {
+  .qe-drawer-content, .qe-drawer-shade { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

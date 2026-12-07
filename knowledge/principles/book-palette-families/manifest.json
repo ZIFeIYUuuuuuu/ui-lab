@@ -1,0 +1,175 @@
+{
+  "id": "principle/book-palette-families",
+  "name": "按中性、主色和语义色组织色板",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "color-system"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 123,
+      "pdfPage": 136,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=136",
+      "evidenceReference": "palette-families",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 124,
+      "pdfPage": 137,
+      "sectionTitle": "你需要的颜色比你想象的要多",
+      "locator": "local-book:refactoring-ui-book#page=137",
+      "evidenceReference": "visual/palette-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-palette-families/manifest.json",
+  "rulePath": "knowledge/principles/book-palette-families/rule.md",
+  "summary": "先区分角色族，再决定各族实际需要几阶；8–10 个灰阶是作者参考场景。",
+  "implementationFiles": [
+    "knowledge/principles/book-palette-families/implementation/Component.jsx",
+    "knowledge/principles/book-palette-families/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-palette-families/implementation/styles.css",
+    "knowledge/principles/book-palette-families/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "筛选品牌、中性和警示色族，比较同屏样本和角色。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-palette-families/recommended",
+      "knowledgeId": "principle/book-palette-families",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-palette-families/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-palette-families/examples/recommended/Demo.jsx",
+      "description": "筛选品牌、中性和警示色族，比较同屏样本和角色。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-palette-families/avoid",
+      "knowledgeId": "principle/book-palette-families",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-palette-families/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-palette-families/examples/avoid/Demo.jsx",
+      "description": "所有角色沿用品牌色。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-palette-families/comparison",
+      "knowledgeId": "principle/book-palette-families",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-palette-families/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-palette-families/examples/comparison/Demo.jsx",
+      "description": "筛选品牌、中性和警示色族，比较同屏样本和角色。 对照观察：所有角色沿用品牌色。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-palette-families/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-palette-families/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-palette-families/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-palette-families/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-palette-families/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-palette-families/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "色板角色编目器",
+    "operation": "筛选品牌、中性和警示色族，比较同屏样本和角色。",
+    "avoid": "所有角色沿用品牌色。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/core#MultiSelect"
+    ],
+    "stock": "@mantine/core#MultiSelect",
+    "stockEvidence": "Mantine MultiSelect"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-palette-families/implementation/Component.jsx#PaletteCatalog",
+    "report": "reports/component-interactions/index.html#rule-99",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

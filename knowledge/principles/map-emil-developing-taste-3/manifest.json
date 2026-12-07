@@ -1,0 +1,149 @@
+{
+  "id": "principle/map-emil-developing-taste-3",
+  "name": "描述可复验的设计因果",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/developing-taste",
+      "articleUrl": "https://emilkowal.ski/ui/developing-taste",
+      "author": "Emil Kowalski",
+      "section": "Think about why you like something",
+      "sectionId": "think-about-why-you-like-something",
+      "locator": "https://emilkowal.ski/ui/developing-taste#think-about-why-you-like-something",
+      "verification": "article",
+      "sectionHash": "77fc2db69afbda062bec3e44f6baa008548abc542c9b9b4d9e6036c46475b191",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-developing-taste-3/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-developing-taste-3/rule.md",
+  "summary": "作者建议把模糊的好坏判断拆解成可理解的模式与理由，并持续实践。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-developing-taste-3/implementation/Component.jsx",
+    "knowledge/principles/map-emil-developing-taste-3/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-emil-developing-taste-3/implementation/styles.css",
+    "knowledge/principles/map-emil-developing-taste-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "关闭第一条签收通知，读取第二条的实际位置差，再重置复验。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-developing-taste-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-developing-taste-3/recommended",
+      "knowledgeId": "principle/map-emil-developing-taste-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-developing-taste-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/recommended/Demo.jsx",
+      "description": "关闭第一条签收通知，读取第二条的实际位置差，再重置复验。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-developing-taste-3/avoid",
+      "knowledgeId": "principle/map-emil-developing-taste-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-developing-taste-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/avoid/Demo.jsx",
+      "description": "关闭后不保留原通知占位，后续内容会上移。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-developing-taste-3/comparison",
+      "knowledgeId": "principle/map-emil-developing-taste-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-developing-taste-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-developing-taste-3/examples/comparison/Demo.jsx",
+      "description": "关闭第一条签收通知，读取第二条的实际位置差，再重置复验。 对照观察：关闭后不保留原通知占位，后续内容会上移。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "可关闭的签收回执",
+    "operation": "关闭第一条签收通知，读取第二条的实际位置差，再重置复验。",
+    "avoid": "关闭后不保留原通知占位，后续内容会上移。",
+    "libraryBindings": [
+      "antd#Alert"
+    ],
+    "stock": "antd#Alert",
+    "stockEvidence": "Ant Alert 内置关闭入口和收起动画；本地只读取真实布局差。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-emil-developing-taste-3/implementation/Component.jsx#ReflowReceipt",
+    "report": "reports/component-interactions/index.html#rule-54",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "id": "pattern/book-light-profile",
+  "name": "凸起与嵌入剖面",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "input",
+    "button",
+    "checkbox"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-input-inset"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 150,
+      "pdfPage": 164,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=164",
+      "evidenceReference": "light-direction",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 155,
+      "pdfPage": 169,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=169",
+      "evidenceReference": "visual/raised-button",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 157,
+      "pdfPage": 171,
+      "sectionTitle": "模拟光源",
+      "locator": "local-book:refactoring-ui-book#page=171",
+      "evidenceReference": "visual/inset-well",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 167,
+      "pdfPage": 182,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=182",
+      "evidenceReference": "flat-depth",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch6",
+      "printedPage": 168,
+      "pdfPage": 183,
+      "sectionTitle": "即使是平面设计也可以有深度",
+      "locator": "local-book:refactoring-ui-book#page=183",
+      "evidenceReference": "visual/flat-surface",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/book-light-profile/manifest.json",
+  "rulePath": "knowledge/patterns/book-light-profile/rule.md",
+  "summary": "以同一光向排列上缘高光、下方投影和内侧凹陷线索。",
+  "implementationFiles": [
+    "knowledge/patterns/book-light-profile/implementation/Component.jsx",
+    "knowledge/patterns/book-light-profile/examples/recommended/Demo.jsx",
+    "knowledge/patterns/book-light-profile/implementation/styles.css",
+    "knowledge/patterns/book-light-profile/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "激活压印模式，再释放它，观察同一印模的凹凸变化。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "pattern/book-light-profile/recommended",
+      "knowledgeId": "pattern/book-light-profile",
+      "variant": "recommended",
+      "path": "knowledge/patterns/book-light-profile/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/book-light-profile/examples/recommended/Demo.jsx",
+      "description": "激活压印模式，再释放它，观察同一印模的凹凸变化。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/book-light-profile/avoid",
+      "knowledgeId": "pattern/book-light-profile",
+      "variant": "avoid",
+      "path": "knowledge/patterns/book-light-profile/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/book-light-profile/examples/avoid/Demo.jsx",
+      "description": "压印状态仍保留外投影。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/book-light-profile/comparison",
+      "knowledgeId": "pattern/book-light-profile",
+      "variant": "comparison",
+      "path": "knowledge/patterns/book-light-profile/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/book-light-profile/examples/comparison/Demo.jsx",
+      "description": "激活压印模式，再释放它，观察同一印模的凹凸变化。 对照观察：压印状态仍保留外投影。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/pattern--book-light-profile/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-light-profile/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/pattern--book-light-profile/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/pattern--book-light-profile/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/pattern--book-light-profile/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/pattern--book-light-profile/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "凸面与凹面模式键",
+    "operation": "激活压印模式，再释放它，观察同一印模的凹凸变化。",
+    "avoid": "压印状态仍保留外投影。",
+    "libraryBindings": [
+      "react-aria-components#ToggleButton"
+    ],
+    "stock": "react-aria-components#ToggleButton",
+    "stockEvidence": "ToggleButton 持有按压键盘语义与选中事件，印模阴影随该状态显示。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/book-light-profile/implementation/Component.jsx#EmbossedPlate",
+    "report": "reports/component-interactions/index.html#rule-126",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "id": "quality-rule/book-group-spacing",
+  "name": "表单分组可辨",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "form",
+    "input",
+    "card"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-card-spacing-depth",
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 83,
+      "pdfPage": 92,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=92",
+      "evidenceReference": "spacing-group",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 84,
+      "pdfPage": 93,
+      "sectionTitle": "避免模棱两可的间距",
+      "locator": "local-book:refactoring-ui-book#page=93",
+      "evidenceReference": "visual/form-gaps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-group-spacing/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-group-spacing/rule.md",
+  "summary": "比较字段内、字段间和分区的距离，填入错误文案后逐个核对标签归属。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-group-spacing/implementation/Component.jsx",
+    "knowledge/quality-rules/book-group-spacing/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-group-spacing/implementation/styles.css",
+    "knowledge/quality-rules/book-group-spacing/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "填写分组表单并测量真实标签、字段与下一组的像素间距。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-group-spacing/recommended",
+      "knowledgeId": "quality-rule/book-group-spacing",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-group-spacing/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-group-spacing/examples/recommended/Demo.jsx",
+      "description": "填写分组表单并测量真实标签、字段与下一组的像素间距。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-group-spacing/avoid",
+      "knowledgeId": "quality-rule/book-group-spacing",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-group-spacing/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-group-spacing/examples/avoid/Demo.jsx",
+      "description": "组内远、组间近，归属变模糊。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-group-spacing/comparison",
+      "knowledgeId": "quality-rule/book-group-spacing",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-group-spacing/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-group-spacing/examples/comparison/Demo.jsx",
+      "description": "填写分组表单并测量真实标签、字段与下一组的像素间距。 对照观察：组内远、组间近，归属变模糊。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-group-spacing/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-group-spacing/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-group-spacing/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-group-spacing/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-group-spacing/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-group-spacing/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "表单关联距离测量器",
+    "operation": "填写分组表单并测量真实标签、字段与下一组的像素间距。",
+    "avoid": "组内远、组间近，归属变模糊。",
+    "libraryBindings": [
+      "react-aria-components#Button",
+      "react-aria-components#FieldError",
+      "react-aria-components#Form",
+      "react-aria-components#Input",
+      "react-aria-components#Label",
+      "react-aria-components#TextField"
+    ],
+    "stock": "react-aria-components#Form",
+    "stockEvidence": "Form、TextField 和 FieldError 提供表单交互，业务读取已布局的标签与字段间距。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/quality-rules/book-group-spacing/implementation/Component.jsx#GroupGapDiagnosis",
+    "report": "reports/component-interactions/index.html#rule-134",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

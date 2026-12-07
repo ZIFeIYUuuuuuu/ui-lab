@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-wxad-trail-3",
+    "name": "用不同响应速度表现拖尾",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "具有两端、且允许轻量形变的装饰线或指示物",
+      "implementation": "把两个伪端点映射到同一视觉层，跟手端响应优先，离开时归静态形状。",
+      "tradeOff": "延迟端过慢会使轨迹显得黏滞，访问状态仍需直接。",
+      "counterexample": "范围控制拖动时故意让真正的滑块值滞后于用户输入。"
+    },
+    "kind": "principle",
+    "description": "示例以快速近端和迟缓远端塑造同一本体的惯性拉伸。",
+    "rationale": "把两个伪端点映射到同一视觉层，跟手端响应优先，离开时归静态形状。",
+    "applicableScenarios": [
+      "具有两端、且允许轻量形变的装饰线或指示物"
+    ],
+    "unsuitableScenarios": [
+      "范围控制拖动时故意让真正的滑块值滞后于用户输入。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/trail",
+        "articleUrl": "https://wxad.design/abc/trail",
+        "author": "Aragakey.",
+        "section": "不是 2 个元素，而是同个元素的 2 个端点",
+        "sectionId": "不是-2-个元素，而是同个元素的-2-个端点",
+        "locator": "https://wxad.design/abc/trail#%E4%B8%8D%E6%98%AF-2-%E4%B8%AA%E5%85%83%E7%B4%A0%EF%BC%8C%E8%80%8C%E6%98%AF%E5%90%8C%E4%B8%AA%E5%85%83%E7%B4%A0%E7%9A%84-2-%E4%B8%AA%E7%AB%AF%E7%82%B9",
+        "verification": "article",
+        "sectionHash": "90b36fe9df96d2de04074bbd3f45b77de37c99709935867edcb37ad5084edea4",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "4044d4cb5b00f6d235f17fe7b814c43727d40876ef5706dd6f966cc32b09439c",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/trail",
+      "articleUrl": "https://wxad.design/abc/trail",
+      "author": "Aragakey.",
+      "section": "不是 2 个元素，而是同个元素的 2 个端点",
+      "sectionId": "不是-2-个元素，而是同个元素的-2-个端点",
+      "locator": "https://wxad.design/abc/trail#%E4%B8%8D%E6%98%AF-2-%E4%B8%AA%E5%85%83%E7%B4%A0%EF%BC%8C%E8%80%8C%E6%98%AF%E5%90%8C%E4%B8%AA%E5%85%83%E7%B4%A0%E7%9A%84-2-%E4%B8%AA%E7%AB%AF%E7%82%B9",
+      "verification": "article",
+      "sectionHash": "90b36fe9df96d2de04074bbd3f45b77de37c99709935867edcb37ad5084edea4",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

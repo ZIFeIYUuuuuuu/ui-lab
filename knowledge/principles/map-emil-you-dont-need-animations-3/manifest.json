@@ -1,0 +1,155 @@
+{
+  "id": "principle/map-emil-you-dont-need-animations-3",
+  "name": "高频入口优先考虑立即反馈",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "button",
+    "input"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/you-dont-need-animations",
+      "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+      "author": "Emil Kowalski",
+      "section": "Frequency of use",
+      "sectionId": "frequency-of-use",
+      "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+      "verification": "article",
+      "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-emil-you-dont-need-animations-3/manifest.json",
+  "rulePath": "knowledge/principles/map-emil-you-dont-need-animations-3/rule.md",
+  "summary": "作者以常用命令入口即时打开为例，说明用户使用越频繁，反复等待越容易造成负担。",
+  "implementationFiles": [
+    "knowledge/principles/map-emil-you-dont-need-animations-3/implementation/Component.jsx",
+    "knowledge/principles/map-emil-you-dont-need-animations-3/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-emil-you-dont-need-animations-3/implementation/styles.css",
+    "knowledge/principles/map-emil-you-dont-need-animations-3/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@ariakit/react",
+      "version": "0.4.44",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "连续切换工作区并立即输入，核对批注来自哪个工作区。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--map-emil-you-dont-need-animations-3/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-you-dont-need-animations-3/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--map-emil-you-dont-need-animations-3/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--map-emil-you-dont-need-animations-3/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--map-emil-you-dont-need-animations-3/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--map-emil-you-dont-need-animations-3/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-emil-you-dont-need-animations-3/recommended",
+      "knowledgeId": "principle/map-emil-you-dont-need-animations-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/recommended/Demo.jsx",
+      "description": "连续切换工作区并立即输入，核对批注来自哪个工作区。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-emil-you-dont-need-animations-3/avoid",
+      "knowledgeId": "principle/map-emil-you-dont-need-animations-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/avoid/Demo.jsx",
+      "description": "高频切换仍反复播放进入动画。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-emil-you-dont-need-animations-3/comparison",
+      "knowledgeId": "principle/map-emil-you-dont-need-animations-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-emil-you-dont-need-animations-3/examples/comparison/Demo.jsx",
+      "description": "连续切换工作区并立即输入，核对批注来自哪个工作区。 对照观察：高频切换仍反复播放进入动画。"
+    }
+  ],
+  "runtimeVersions": {
+    "@ariakit/react": "0.4.44",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "高频工作区切换栏",
+    "operation": "连续切换工作区并立即输入，核对批注来自哪个工作区。",
+    "avoid": "高频切换仍反复播放进入动画。",
+    "libraryBindings": [
+      "@ariakit/react#Tab",
+      "@ariakit/react#TabList",
+      "@ariakit/react#TabPanel",
+      "@ariakit/react#TabProvider"
+    ],
+    "stock": "@ariakit/react#TabList",
+    "stockEvidence": "Ariakit Tabs"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-emil-you-dont-need-animations-3/implementation/Component.jsx#InstantWorkspace",
+    "report": "reports/component-interactions/index.html#rule-51",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

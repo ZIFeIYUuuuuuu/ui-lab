@@ -1,0 +1,236 @@
+{
+  "id": "quality-rule/book-role-colors",
+  "name": "配色色阶与状态提示",
+  "kind": "quality-rule",
+  "category": "quality-rules",
+  "componentTypes": [
+    "color-system",
+    "form",
+    "navigation"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-color-scale",
+    "recipe/book-navigation-emphasis",
+    "recipe/book-table-hierarchy"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 139,
+      "pdfPage": 153,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=153",
+      "evidenceReference": "neutral-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 140,
+      "pdfPage": 154,
+      "sectionTitle": "灰色不一定是灰色",
+      "locator": "local-book:refactoring-ui-book#page=154",
+      "evidenceReference": "visual/gray-temperature",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 129,
+      "pdfPage": 142,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=142",
+      "evidenceReference": "predefine-shades",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 131,
+      "pdfPage": 144,
+      "sectionTitle": "预先确定您的色调",
+      "locator": "local-book:refactoring-ui-book#page=144",
+      "evidenceReference": "visual/palette-steps",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 146,
+      "pdfPage": 160,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=160",
+      "evidenceReference": "redundant-state",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch5",
+      "printedPage": 147,
+      "pdfPage": 161,
+      "sectionTitle": "不要只依赖颜色",
+      "locator": "local-book:refactoring-ui-book#page=161",
+      "evidenceReference": "visual/non-color",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ],
+  "evidenceLevel": "PRINCIPLE_DERIVED",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/quality-rules/book-role-colors/manifest.json",
+  "rulePath": "knowledge/quality-rules/book-role-colors/rule.md",
+  "summary": "检查背景、前景、边界和状态的色板角色；去除色相后仍能辨认错误和当前项。",
+  "implementationFiles": [
+    "knowledge/quality-rules/book-role-colors/implementation/Component.jsx",
+    "knowledge/quality-rules/book-role-colors/examples/recommended/Demo.jsx",
+    "knowledge/quality-rules/book-role-colors/implementation/styles.css",
+    "knowledge/quality-rules/book-role-colors/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/ColorState.jsx",
+    "knowledge/shared/quality-book/color.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选中语义角色，再转为灰度观察文字与图形线索。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "quality-rule/book-role-colors/recommended",
+      "knowledgeId": "quality-rule/book-role-colors",
+      "variant": "recommended",
+      "path": "knowledge/quality-rules/book-role-colors/examples/recommended/index.html",
+      "sourcePath": "knowledge/quality-rules/book-role-colors/examples/recommended/Demo.jsx",
+      "description": "选中语义角色，再转为灰度观察文字与图形线索。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "quality-rule/book-role-colors/avoid",
+      "knowledgeId": "quality-rule/book-role-colors",
+      "variant": "avoid",
+      "path": "knowledge/quality-rules/book-role-colors/examples/avoid/index.html",
+      "sourcePath": "knowledge/quality-rules/book-role-colors/examples/avoid/Demo.jsx",
+      "description": "不同角色都显示相同字样和形状。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "quality-rule/book-role-colors/comparison",
+      "knowledgeId": "quality-rule/book-role-colors",
+      "variant": "comparison",
+      "path": "knowledge/quality-rules/book-role-colors/examples/comparison/index.html",
+      "sourcePath": "knowledge/quality-rules/book-role-colors/examples/comparison/Demo.jsx",
+      "description": "选中语义角色，再转为灰度观察文字与图形线索。 对照观察：不同角色都显示相同字样和形状。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/quality-rule--book-role-colors/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-role-colors/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/quality-rule--book-role-colors/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/quality-rule--book-role-colors/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/quality-rule--book-role-colors/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/quality-rule--book-role-colors/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "状态配色灰度走查单",
+    "operation": "选中语义角色，再转为灰度观察文字与图形线索。",
+    "avoid": "不同角色都显示相同字样和形状。",
+    "libraryBindings": [
+      "react-aria-components#ToggleButton",
+      "react-aria-components#ToggleButtonGroup"
+    ],
+    "stock": "react-aria-components#ToggleButtonGroup",
+    "stockEvidence": "React Aria ToggleButtonGroup 处理互斥选择与键盘切换；项目只渲染对应语义状态。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/ColorState.jsx#PaletteStateReview",
+    "report": "reports/component-interactions/index.html#rule-138",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

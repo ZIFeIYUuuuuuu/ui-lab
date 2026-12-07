@@ -1,0 +1,45 @@
+.specimen {
+  border-block: 1px solid #514956;
+  margin: 18px 0 4px;
+  min-width: 0;
+}
+.specimen-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 7px 4px;
+  background: #1a181e;
+}
+.variant-list {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+.variant-list button,
+.standalone-link {
+  font: 500 12px/1.4 var(--body);
+  padding: 7px 10px;
+  color: #cdc6d1;
+}
+.variant-list button[aria-pressed="true"] {
+  background: var(--cyan);
+  color: #102321;
+}
+.variant-list button:hover:not([aria-pressed="true"]),
+.standalone-link:hover {
+  color: var(--cyan);
+}
+.standalone-link {
+  padding-inline: 7px;
+}
+.specimen iframe {
+  display: block;
+  width: 100%;
+  min-height: 92px;
+  max-height: max(270px, 70svh);
+  border: 0;
+  color-scheme: light;
+  background: #211f26;
+}

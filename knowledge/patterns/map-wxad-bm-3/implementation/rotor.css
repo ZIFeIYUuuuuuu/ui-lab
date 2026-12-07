@@ -1,0 +1,106 @@
+.p2-rotor-engine {
+  min-width: 0;
+}
+.p2-rotor-pointer {
+  text-align: center;
+  color: #146451;
+  font-size: 0.8125rem;
+  margin: 16px 0 8px;
+}
+.p2-rotor-surface {
+  position: relative;
+  width: min(280px, 100%);
+  height: 280px;
+  margin: auto;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #eef4ee;
+  border: 1px solid #b9cebf;
+}
+.p2-rotor-surface:active {
+  cursor: grabbing;
+}
+.p2-rotor-disk {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    #d0e3d4 0deg 1deg,
+    transparent 1deg 30deg
+  );
+}
+.p2-rotor-disk > span {
+  position: absolute;
+  left: calc(50% - 15px);
+  top: calc(50% - 15px);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  font-size: 0.875rem;
+  border: 1px solid #b9cebf;
+}
+.p2-rotor-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #146451;
+  color: white;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.p2-rotor-engine > .p2-controls {
+  justify-content: center;
+  margin-top: 18px;
+}
+.p2-rotor-record {
+  font-family: monospace;
+  font-size: 0.75rem;
+  line-height: 1.7;
+  max-height: 230px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #fff;
+  border: 1px solid #dce5de;
+  padding: 12px;
+  border-radius: 8px;
+}
+.p2-rotor-engine .p2-live {
+  min-height: 48px;
+}
+.p2-experiment-log {
+  font-size: 0.8125rem;
+  max-height: 200px;
+  overflow: auto;
+}
+.p2-rotor-config code {
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+.p2-rotor-surface:focus-visible {
+  outline: 3px solid #3b8b73;
+  outline-offset: 4px;
+}
+@media (max-width: 420px) {
+  .p2-rotor-surface {
+    height: 250px;
+    max-width: 250px;
+  }
+  .p2-rotor-disk > span {
+    transform-origin: center;
+  }
+  .p2-rotor-engine .p2-controls {
+    gap: 6px;
+  }
+}

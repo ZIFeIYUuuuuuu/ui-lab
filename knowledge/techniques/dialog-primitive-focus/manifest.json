@@ -1,0 +1,163 @@
+{
+  "id": "technique/dialog-primitive-focus",
+  "name": "用 Dialog Primitive 管理焦点",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [
+    "dialog",
+    "drawer"
+  ],
+  "relatedKnowledge": [
+    "recipe/filter-drawer",
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/building-a-drawer-component",
+      "articleUrl": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "author": "Emil Kowalski",
+      "section": "Anatomy",
+      "sectionId": "anatomy",
+      "locator": "https://emilkowal.ski/ui/building-a-drawer-component#anatomy",
+      "verification": "article",
+      "sectionHash": "bf8a9f9452eb5b56814717b7171739e8c221bca7941d056947db4ab3d4f9ee7c",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/dialog-primitive-focus/manifest.json",
+  "rulePath": "knowledge/techniques/dialog-primitive-focus/rule.md",
+  "summary": "抽屉可复用 Radix Dialog 的打开、内容、遮罩和焦点生命周期，再提供抽屉布局。",
+  "recommendedExamples": [
+    {
+      "id": "technique/dialog-primitive-focus/recommended",
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "variant": "recommended",
+      "path": "knowledge/techniques/dialog-primitive-focus/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/recommended/Demo.jsx",
+      "description": "用 Tab、Shift+Tab 和 Esc 检查权限窗的焦点进入、约束与返回。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/dialog-primitive-focus/avoid",
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "variant": "avoid",
+      "path": "knowledge/techniques/dialog-primitive-focus/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/avoid/Demo.jsx",
+      "description": "手写弹层会遗漏焦点管理。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/dialog-primitive-focus/comparison",
+      "knowledgeId": "technique/dialog-primitive-focus",
+      "variant": "comparison",
+      "path": "knowledge/techniques/dialog-primitive-focus/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/dialog-primitive-focus/examples/comparison/Demo.jsx",
+      "description": "用 Tab、Shift+Tab 和 Esc 检查权限窗的焦点进入、约束与返回。 对照观察：手写弹层会遗漏焦点管理。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/techniques/dialog-primitive-focus/implementation/Component.jsx",
+    "knowledge/shared/phase-two.css",
+    "knowledge/techniques/dialog-primitive-focus/examples/recommended/Demo.jsx",
+    "knowledge/techniques/dialog-primitive-focus/implementation/styles.css",
+    "knowledge/techniques/dialog-primitive-focus/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "1.1.15",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/technique--dialog-primitive-focus/reduced-mobile.png"
+    }
+  ],
+  "parameters": {
+    "operation": "用 Tab、Shift+Tab 和 Esc 检查权限窗的焦点进入、约束与返回。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "权限编辑焦点环",
+    "operation": "用 Tab、Shift+Tab 和 Esc 检查权限窗的焦点进入、约束与返回。",
+    "avoid": "手写弹层会遗漏焦点管理。",
+    "libraryBindings": [
+      "@radix-ui/react-dialog#Close",
+      "@radix-ui/react-dialog#Content",
+      "@radix-ui/react-dialog#Description",
+      "@radix-ui/react-dialog#Overlay",
+      "@radix-ui/react-dialog#Portal",
+      "@radix-ui/react-dialog#Root",
+      "@radix-ui/react-dialog#Title",
+      "@radix-ui/react-dialog#Trigger"
+    ],
+    "stock": "@radix-ui/react-dialog#Root",
+    "stockEvidence": "Radix Dialog"
+  },
+  "runtimeVersions": {
+    "@radix-ui/react-dialog": "1.1.15",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/dialog-primitive-focus/implementation/Component.jsx#PrimitiveFocus",
+    "report": "reports/component-interactions/index.html#rule-11",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

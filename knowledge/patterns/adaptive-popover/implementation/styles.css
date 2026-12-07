@@ -1,0 +1,80 @@
+.p2-popover-outer {
+  height: 245px;
+  overflow: auto;
+  border: 1px solid #cbd9d0;
+  border-radius: 12px;
+  padding: 14px;
+  background: #e9f0eb;
+}
+.p2-popover-inner {
+  height: 330px;
+  overflow: auto;
+  border: 1px dashed #9cb5a5;
+  padding: 14px;
+  background: #fff;
+}
+.p2-anchor-space {
+  position: relative;
+  padding-top: 155px;
+  padding-bottom: 160px;
+  min-height: 430px;
+  transition: padding-left 240ms ease;
+}
+.p2-anchor-space > button {
+  white-space: normal;
+  min-width: 95px;
+}
+.p2-adaptive-popover {
+  z-index: 125;
+  width: 320px;
+  max-width: calc(100vw - 24px);
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #cbd9d0;
+  box-shadow: 0 12px 35px #142c242a;
+  border-radius: 12px;
+  overflow: visible;
+  padding: 0;
+}
+.p2-adaptive-content {
+  max-height: inherit;
+  overflow: auto;
+  padding: 18px;
+  border-radius: 12px;
+}
+.p2-adaptive-popover h3,
+.p2-fixed-popover h3 {
+  margin-bottom: 14px;
+}
+.p2-popover-list {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0;
+  max-height: 190px;
+  overflow: auto;
+}
+.p2-popover-list button {
+  text-align: left;
+  flex-shrink: 0;
+}
+.p2-fixed-popover {
+  position: absolute;
+  z-index: 3;
+  left: 20px;
+  top: 195px;
+  width: 320px;
+  max-height: 320px;
+  background: white;
+  border: 2px solid #b55c51;
+  border-radius: 10px;
+  padding: 18px;
+  overflow: auto;
+}
+.p2-popover-demo output {
+  display: block;
+}
+@media (prefers-reduced-motion: reduce) {
+  .p2-anchor-space {
+    transition: none;
+  }
+}

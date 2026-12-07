@@ -1,0 +1,13 @@
+@import "../../../shared/fieldnotes/styles.css";
+.identity-shell { position: relative; min-height: 184px; }
+.identity-card { display: grid; text-align: start; gap: 3px; }
+.identity-card .identity-portrait { width: 92px; height: 88px; }
+.identity-detail { display: grid; grid-template-columns: minmax(84px, 1fr) 1fr; align-items: start; gap: 12px; max-width: 480px; }
+.identity-detail .identity-portrait { height: 172px; }
+.identity-portrait { overflow: hidden; border-radius: 8px; }
+.identity-portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.identity-detail p { margin: 4px 0; }
+
+.portrait-card { padding: 0; overflow: hidden; }
+.portrait-image { width: 145px; height: 135px; object-fit: cover; }
+.portrait-caption { display: block; padding: 8px; }

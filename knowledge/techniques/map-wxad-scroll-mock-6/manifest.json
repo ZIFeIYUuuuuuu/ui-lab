@@ -1,0 +1,153 @@
+{
+  "id": "technique/map-wxad-scroll-mock-6",
+  "name": "模拟惯性滚动要验证低帧率",
+  "kind": "technique",
+  "category": "techniques",
+  "componentTypes": [],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/scroll-mock",
+      "articleUrl": "https://wxad.design/abc/scroll-mock",
+      "author": "Aragakey.",
+      "section": "模拟存在的问题",
+      "sectionId": "模拟存在的问题",
+      "locator": "https://wxad.design/abc/scroll-mock#%E6%A8%A1%E6%8B%9F%E5%AD%98%E5%9C%A8%E7%9A%84%E9%97%AE%E9%A2%98",
+      "verification": "article",
+      "sectionHash": "ab25f66f1d0a7a36c74fb1068d0c39299d51de53c753ee98fa2544da9d66436e",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/techniques/map-wxad-scroll-mock-6/manifest.json",
+  "rulePath": "knowledge/techniques/map-wxad-scroll-mock-6/rule.md",
+  "summary": "作者报告 transform 模拟在低电量降帧时会卡顿，手感也与原生滚动有差异。",
+  "implementationFiles": [
+    "knowledge/techniques/map-wxad-scroll-mock-6/implementation/Component.jsx",
+    "knowledge/techniques/map-wxad-scroll-mock-6/examples/recommended/Demo.jsx",
+    "knowledge/techniques/map-wxad-scroll-mock-6/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "react-indiana-drag-scroll",
+      "version": "3.0.4-alpha",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "拖动长目录后松开，在选定采样频率下读取实际滚动距离与帧间隔。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "technique/map-wxad-scroll-mock-6/recommended",
+      "knowledgeId": "technique/map-wxad-scroll-mock-6",
+      "variant": "recommended",
+      "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/recommended/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/recommended/Demo.jsx",
+      "description": "拖动长目录后松开，在选定采样频率下读取实际滚动距离与帧间隔。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "technique/map-wxad-scroll-mock-6/avoid",
+      "knowledgeId": "technique/map-wxad-scroll-mock-6",
+      "variant": "avoid",
+      "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/avoid/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/avoid/Demo.jsx",
+      "description": "关闭组件的释放惯性，拖动结束后几乎不再移动。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "technique/map-wxad-scroll-mock-6/comparison",
+      "knowledgeId": "technique/map-wxad-scroll-mock-6",
+      "variant": "comparison",
+      "path": "knowledge/techniques/map-wxad-scroll-mock-6/examples/comparison/index.html",
+      "sourcePath": "knowledge/techniques/map-wxad-scroll-mock-6/examples/comparison/Demo.jsx",
+      "description": "拖动长目录后松开，在选定采样频率下读取实际滚动距离与帧间隔。 对照观察：关闭组件的释放惯性，拖动结束后几乎不再移动。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-indiana-drag-scroll": "3.0.4-alpha",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/technique--map-wxad-scroll-mock-6/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可采样的惯性文稿目录",
+    "operation": "拖动长目录后松开，在选定采样频率下读取实际滚动距离与帧间隔。",
+    "avoid": "关闭组件的释放惯性，拖动结束后几乎不再移动。",
+    "libraryBindings": [
+      "react-indiana-drag-scroll#ScrollContainer",
+      "virtual:fieldnotes-catalog#rules.map"
+    ],
+    "stock": "react-indiana-drag-scroll#ScrollContainer",
+    "stockEvidence": "ScrollContainer 负责鼠标拖动、滚动惯性与移动端原生滚动。采样用浏览器 scrollTop 与 performance.now。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/techniques/map-wxad-scroll-mock-6/implementation/Component.jsx#InertiaDocumentIndex",
+    "report": "reports/component-interactions/index.html#rule-39",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

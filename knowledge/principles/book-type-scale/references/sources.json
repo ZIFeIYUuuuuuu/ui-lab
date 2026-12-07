@@ -1,0 +1,97 @@
+{
+  "originalRecord": {
+    "id": "principle/book-type-scale",
+    "name": "为文字角色手选字号尺度",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [
+      "typography",
+      "design-system"
+    ],
+    "sourceComponentTypes": [],
+    "description": "为 UI 考虑手选值，避免用嵌套 em 意外产生超出尺度的字号。",
+    "rationale": "数学比例未必提供恰当的密集界面粒度。",
+    "applicableScenarios": [
+      "正文、说明、操作与标题角色"
+    ],
+    "unsuitableScenarios": [
+      "保留用户字体缩放，勿将示例像素设为无条件规定"
+    ],
+    "relatedComponents": [
+      "typography",
+      "design-system"
+    ],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 88,
+        "pdfPage": 97,
+        "sectionTitle": "建立类型标度",
+        "locator": "local-book:refactoring-ui-book#page=97",
+        "evidenceReference": "type-scale",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch4",
+        "printedPage": 93,
+        "pdfPage": 102,
+        "sectionTitle": "建立类型标度",
+        "locator": "local-book:refactoring-ui-book#page=102",
+        "evidenceReference": "visual/type-roles",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:08:41.504Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "90653bc756ce868aa7b26f19cf957447ca12088e54c4e3dec3fcdec93c4a2840",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 88,
+      "pdfPage": 97,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=97",
+      "evidenceReference": "type-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 93,
+      "pdfPage": 102,
+      "sectionTitle": "建立类型标度",
+      "locator": "local-book:refactoring-ui-book#page=102",
+      "evidenceReference": "visual/type-roles",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

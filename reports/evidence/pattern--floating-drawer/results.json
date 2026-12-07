@@ -1,0 +1,71 @@
+{
+  "knowledgeId": "pattern/floating-drawer",
+  "browser": "158.0.8127.37",
+  "implementationHashes": {
+    "knowledge/patterns/floating-drawer/implementation/Component.jsx": "7da4ff7c244fe96d6ee10c95b827be62c99692c18515ab7c88f7e228e09fe0c4",
+    "knowledge/patterns/floating-drawer/implementation/styles.css": "ba8c4f09c9e4a67da56bf0f2e233f03cc05095d2216facadfbd6e8d24d001745",
+    "knowledge/patterns/floating-drawer/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462"
+  },
+  "state": "VERIFIED",
+  "results": [
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "recommended 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:50.979Z",
+      "detail": {
+        "path": "knowledge/patterns/floating-drawer/examples/recommended/index.html",
+        "screenshot": "reports/evidence/pattern--floating-drawer/recommended.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "avoid 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:54.549Z",
+      "detail": {
+        "path": "knowledge/patterns/floating-drawer/examples/avoid/index.html",
+        "screenshot": "reports/evidence/pattern--floating-drawer/avoid.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "comparison 页面与真实交互",
+      "status": "PASS",
+      "at": "2026-12-01T08:17:58.088Z",
+      "detail": {
+        "path": "knowledge/patterns/floating-drawer/examples/comparison/index.html",
+        "screenshot": "reports/evidence/pattern--floating-drawer/comparison.png"
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "无严重浏览器错误",
+      "status": "PASS",
+      "at": "2026-12-01T08:18:01.535Z",
+      "detail": {
+        "errors": []
+      },
+      "sourceReport": "reports/browser-results.json"
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "移动视口、背景点击与焦点归还",
+      "status": "PASS",
+      "sourceReport": "reports/extended-results.json"
+    },
+    {
+      "knowledgeId": "pattern/floating-drawer",
+      "scenario": "悬浮边距覆盖层修复与原操作回归",
+      "status": "PASS",
+      "detail": "边距命中遮罩，不再被 Vaul ::after 填充。",
+      "sourceReport": "reports/final-surface-results.json"
+    }
+  ],
+  "limitations": [
+    "Chromium 验收不等同真机、读屏或跨浏览器验证。"
+  ]
+}

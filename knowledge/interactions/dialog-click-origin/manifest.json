@@ -1,0 +1,153 @@
+{
+  "id": "interaction/dialog-click-origin",
+  "name": "从触发位置展开对话框",
+  "kind": "interaction",
+  "category": "interactions",
+  "componentTypes": [
+    "dialog"
+  ],
+  "relatedKnowledge": [
+    "recipe/contextual-dialog"
+  ],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "点击来源放大",
+      "sectionId": "点击来源放大",
+      "locator": "https://wxad.design/abc/spross#%E7%82%B9%E5%87%BB%E6%9D%A5%E6%BA%90%E6%94%BE%E5%A4%A7",
+      "verification": "article",
+      "sectionHash": "3a841327f9026d476b4243436d2160636441501e1811e5d745203936ffdf5c41",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/interactions/dialog-click-origin/manifest.json",
+  "rulePath": "knowledge/interactions/dialog-click-origin/rule.md",
+  "summary": "对话框从触发点方向出现，文章演示的初始缩放为 0.8。",
+  "recommendedExamples": [
+    {
+      "id": "interaction/dialog-click-origin/recommended",
+      "knowledgeId": "interaction/dialog-click-origin",
+      "variant": "recommended",
+      "path": "knowledge/interactions/dialog-click-origin/examples/recommended/index.html",
+      "sourcePath": "knowledge/interactions/dialog-click-origin/examples/recommended/Demo.jsx",
+      "description": "从不同入口进入项目详情，观察对话框随真实触发坐标展开；用键盘关闭并返回。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "interaction/dialog-click-origin/avoid",
+      "knowledgeId": "interaction/dialog-click-origin",
+      "variant": "avoid",
+      "path": "knowledge/interactions/dialog-click-origin/examples/avoid/index.html",
+      "sourcePath": "knowledge/interactions/dialog-click-origin/examples/avoid/Demo.jsx",
+      "description": "为弹窗指定固定变换原点。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "interaction/dialog-click-origin/comparison",
+      "knowledgeId": "interaction/dialog-click-origin",
+      "variant": "comparison",
+      "path": "knowledge/interactions/dialog-click-origin/examples/comparison/index.html",
+      "sourcePath": "knowledge/interactions/dialog-click-origin/examples/comparison/Demo.jsx",
+      "description": "从不同入口进入项目详情，观察对话框随真实触发坐标展开；用键盘关闭并返回。 对照观察：为弹窗指定固定变换原点。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/interactions/dialog-click-origin/implementation/Component.jsx",
+    "knowledge/interactions/dialog-click-origin/examples/recommended/Demo.jsx",
+    "knowledge/interactions/dialog-click-origin/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 真实 Chromium 验收记录与源码哈希",
+      "path": "reports/evidence/interaction--dialog-click-origin/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/evidence/interaction--dialog-click-origin/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/evidence/interaction--dialog-click-origin/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/evidence/interaction--dialog-click-origin/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/evidence/interaction--dialog-click-origin/interaction.webm"
+    }
+  ],
+  "parameters": {
+    "operation": "从不同入口进入项目详情，观察对话框随真实触发坐标展开；用键盘关闭并返回。",
+    "duration": {
+      "default": 220,
+      "unit": "ms",
+      "scope": "本地示例参数；仅动效/Toast组件使用"
+    }
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "入口原点详情窗",
+    "operation": "从不同入口进入项目详情，观察对话框随真实触发坐标展开；用键盘关闭并返回。",
+    "avoid": "为弹窗指定固定变换原点。",
+    "libraryBindings": [
+      "antd#Modal"
+    ],
+    "stock": "antd#Modal",
+    "stockEvidence": "Ant Design Modal 内部记录点击坐标并设置缩放原点，内置 Esc、焦点与动画。"
+  },
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx#OriginDialog",
+    "report": "reports/component-interactions/index.html#rule-9",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

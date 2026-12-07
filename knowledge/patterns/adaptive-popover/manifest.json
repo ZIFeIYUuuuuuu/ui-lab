@@ -1,0 +1,180 @@
+{
+  "id": "pattern/adaptive-popover",
+  "name": "自适应锚定弹层",
+  "kind": "pattern",
+  "category": "patterns",
+  "componentTypes": [
+    "popover"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "自动内滚动跟随",
+      "sectionId": "自动内滚动跟随",
+      "locator": "https://wxad.design/abc/spross#%E8%87%AA%E5%8A%A8%E5%86%85%E6%BB%9A%E5%8A%A8%E8%B7%9F%E9%9A%8F",
+      "verification": "article",
+      "sectionHash": "b47bf6a2ed71481636851ebd05e0555efd25f621eeb2d183f85c66e9f1089632",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "自动翻转与偏移",
+      "sectionId": "自动翻转与偏移",
+      "locator": "https://wxad.design/abc/spross#%E8%87%AA%E5%8A%A8%E7%BF%BB%E8%BD%AC%E4%B8%8E%E5%81%8F%E7%A7%BB",
+      "verification": "article",
+      "sectionHash": "ed87c409e9f4379a624079801e7c916f63c97fde1efbba01832f377000d3a0f8",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/spross",
+      "articleUrl": "https://wxad.design/abc/spross",
+      "author": "Aragakey.",
+      "section": "自适应高度",
+      "sectionId": "自适应高度",
+      "locator": "https://wxad.design/abc/spross#%E8%87%AA%E9%80%82%E5%BA%94%E9%AB%98%E5%BA%A6",
+      "verification": "article",
+      "sectionHash": "03b910af28630b120fa7b5e974bc652406f8c2895a4ec295590c7fe8b3c7f953",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/patterns/adaptive-popover/manifest.json",
+  "rulePath": "knowledge/patterns/adaptive-popover/rule.md",
+  "summary": "弹层挂到外层避开滚动裁切，监听滚动祖先并重算与锚点的关系。",
+  "recommendedExamples": [
+    {
+      "id": "pattern/adaptive-popover/recommended",
+      "knowledgeId": "pattern/adaptive-popover",
+      "variant": "recommended",
+      "path": "knowledge/patterns/adaptive-popover/examples/recommended/index.html",
+      "sourcePath": "knowledge/patterns/adaptive-popover/examples/recommended/Demo.jsx",
+      "description": "选择稿件锚点并打开名单，调整窗口宽度后检查名单定位和返回焦点。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "pattern/adaptive-popover/avoid",
+      "knowledgeId": "pattern/adaptive-popover",
+      "variant": "avoid",
+      "path": "knowledge/patterns/adaptive-popover/examples/avoid/index.html",
+      "sourcePath": "knowledge/patterns/adaptive-popover/examples/avoid/Demo.jsx",
+      "description": "打开时固定屏幕坐标，调整布局后失去对锚点的追踪。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "pattern/adaptive-popover/comparison",
+      "knowledgeId": "pattern/adaptive-popover",
+      "variant": "comparison",
+      "path": "knowledge/patterns/adaptive-popover/examples/comparison/index.html",
+      "sourcePath": "knowledge/patterns/adaptive-popover/examples/comparison/Demo.jsx",
+      "description": "选择稿件锚点并打开名单，调整窗口宽度后检查名单定位和返回焦点。 对照观察：打开时固定屏幕坐标，调整布局后失去对锚点的追踪。"
+    }
+  ],
+  "implementationFiles": [
+    "knowledge/patterns/adaptive-popover/implementation/Component.jsx",
+    "knowledge/patterns/adaptive-popover/examples/recommended/Demo.jsx",
+    "knowledge/patterns/adaptive-popover/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React 19",
+    "modern CSS"
+  ],
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · 第二批真实浏览器验收与源码哈希",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/results.json"
+    },
+    {
+      "label": "早期版本 · recommended 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/recommended.png"
+    },
+    {
+      "label": "早期版本 · avoid 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/avoid.png"
+    },
+    {
+      "label": "早期版本 · comparison 实际页面截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/comparison.png"
+    },
+    {
+      "label": "早期版本 · 真实浏览器连续操作录屏",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/interaction.webm"
+    },
+    {
+      "label": "早期版本 · 390px / reduced-motion 关键状态",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/reduced-mobile.png"
+    },
+    {
+      "label": "早期版本 · 自动翻转与箭头，实际视口截图",
+      "path": "reports/phase-2-evidence/pattern--adaptive-popover/flipped-arrow.png"
+    }
+  ],
+  "parameters": {
+    "operation": "选择稿件锚点并打开名单，调整窗口宽度后检查名单定位和返回焦点。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "装订席位名单",
+    "operation": "选择稿件锚点并打开名单，调整窗口宽度后检查名单定位和返回焦点。",
+    "avoid": "打开时固定屏幕坐标，调整布局后失去对锚点的追踪。",
+    "libraryBindings": [
+      "@mui/material/Popover#Popover"
+    ],
+    "stock": "@mui/material/Popover#Popover",
+    "stockEvidence": "MUI Popover 负责锚点定位、边界避让、遮罩、焦点、Esc 和关闭。"
+  },
+  "runtimeVersions": {
+    "@mui/material": "9.6.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/patterns/adaptive-popover/implementation/Component.jsx#SeatRoster",
+    "report": "reports/component-interactions/index.html#rule-14",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

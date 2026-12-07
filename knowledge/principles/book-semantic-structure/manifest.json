@@ -1,0 +1,198 @@
+{
+  "id": "principle/book-semantic-structure",
+  "name": "独立选择 HTML 语义与视觉样式",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography",
+    "navigation"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 46,
+      "pdfPage": 52,
+      "sectionTitle": "将视觉层次结构与文件层次结构分开",
+      "locator": "local-book:refactoring-ui-book#page=52",
+      "evidenceReference": "semantic-structure",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch2",
+      "printedPage": 47,
+      "pdfPage": 53,
+      "sectionTitle": "将视觉层次结构与文件层次结构分开",
+      "locator": "local-book:refactoring-ui-book#page=53",
+      "evidenceReference": "visual/quiet-heading",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-semantic-structure/manifest.json",
+  "rulePath": "knowledge/principles/book-semantic-structure/rule.md",
+  "summary": "保留正确的标题和文档层级，按实际重要性设置标题样式。",
+  "implementationFiles": [
+    "knowledge/principles/book-semantic-structure/implementation/Component.jsx",
+    "knowledge/principles/book-semantic-structure/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-semantic-structure/implementation/styles.css",
+    "knowledge/principles/book-semantic-structure/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "@mantine/tiptap",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "@tiptap/react",
+      "version": "3.35.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    },
+    {
+      "name": "@tiptap/starter-kit",
+      "version": "3.35.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "输入标题后点击 H2，再改视觉字号，检查编辑器实际节点。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-semantic-structure/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-semantic-structure/recommended",
+      "knowledgeId": "principle/book-semantic-structure",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-semantic-structure/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-semantic-structure/examples/recommended/Demo.jsx",
+      "description": "输入标题后点击 H2，再改视觉字号，检查编辑器实际节点。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-semantic-structure/avoid",
+      "knowledgeId": "principle/book-semantic-structure",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-semantic-structure/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-semantic-structure/examples/avoid/Demo.jsx",
+      "description": "H2 只放大显示，编辑内容仍是段落。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-semantic-structure/comparison",
+      "knowledgeId": "principle/book-semantic-structure",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-semantic-structure/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-semantic-structure/examples/comparison/Demo.jsx",
+      "description": "输入标题后点击 H2，再改视觉字号，检查编辑器实际节点。 对照观察：H2 只放大显示，编辑内容仍是段落。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "@mantine/tiptap": "9.8.3",
+    "@tiptap/react": "3.35.1",
+    "@tiptap/starter-kit": "3.35.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "带语义工具栏的标题编辑器",
+    "operation": "输入标题后点击 H2，再改视觉字号，检查编辑器实际节点。",
+    "avoid": "H2 只放大显示，编辑内容仍是段落。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/tiptap#RichTextEditor",
+      "@mantine/tiptap#RichTextEditor.Bold",
+      "@mantine/tiptap#RichTextEditor.Content",
+      "@mantine/tiptap#RichTextEditor.Control",
+      "@mantine/tiptap#RichTextEditor.ControlsGroup",
+      "@mantine/tiptap#RichTextEditor.H2",
+      "@mantine/tiptap#RichTextEditor.Toolbar",
+      "@tiptap/react#useEditor",
+      "@tiptap/starter-kit#StarterKit"
+    ],
+    "stock": "@mantine/tiptap#RichTextEditor",
+    "stockEvidence": "RichTextEditor 的成品 H2 工具和编辑区拥有选区、格式命令、文档输入和键盘行为。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-semantic-structure/implementation/Component.jsx#SemanticOutline",
+    "report": "reports/component-interactions/index.html#rule-81",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "原始文件完整重读，官方 Web 页面与实际安装源码核对；不复制文章媒体。",
+  "sources": [
+    {
+      "url": "https://emilkowal.ski/ui/building-a-drawer-component",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://floating-ui.com/docs/react",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://floating-ui.com/docs/autoupdate",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://floating-ui.com/docs/floatingfocusmanager",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://floating-ui.com/docs/size",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://github.com/floating-ui/floating-ui",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://emilkowal.ski/ui/agents-with-taste",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://wxad.design/abc/2023",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://wxad.design/abc/adui",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://wxad.design/abc/bm",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://wxad.design/abc/carousel",
+      "status": "ACCESSIBLE"
+    },
+    {
+      "url": "https://github.com/codrops/ButtonHoverStyles/blob/3976fa1b65dced5d330db43c51081787c3e7b46e/css/base.css",
+      "status": "ACCESSIBLE"
+    }
+  ],
+  "limitations": [
+    "设计垂点 facing-agents-and-designers 在第一批两次重新访问仍不可读，本批保留原定位、待人工复核，不编造全文结论。",
+    "Carousel 原文的 40px/deg、power=.35、timeConstant=180 是原场景数值；当前工程 .25deg/px、220ms 与本地弹簧参数单独标记，未声明等价。",
+    "官方维护状态用可访问仓库/文档记录，不猜测未来维护；Floating UI 实际安装 0.27.16，并非声称最新。"
+  ]
+}

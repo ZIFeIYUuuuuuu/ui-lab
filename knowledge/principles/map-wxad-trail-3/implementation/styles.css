@@ -1,0 +1,5 @@
+@import "../../../shared/fieldnotes/styles.css";
+.spring-trail { height: 76px; border: 1px solid #b8c9bc; border-radius: 12px; background: #e6eee6; position: relative; overflow: hidden; touch-action: pan-y; }
+.spring-tail, .spring-head { position: absolute; top: 50%; left: 0; pointer-events: none; }
+.spring-tail { margin-top: -4px; width: 1px; height: 8px; border-radius: 4px; transform-origin: left; background: #72a688; }
+.spring-head { margin: -10px 0 0 -10px; width: 20px; height: 20px; border-radius: 50%; background: #2d644a; }

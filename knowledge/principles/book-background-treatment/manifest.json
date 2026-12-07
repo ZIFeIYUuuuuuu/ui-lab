@@ -1,0 +1,174 @@
+{
+  "id": "principle/book-background-treatment",
+  "name": "以低干扰背景塑造区块",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "hero",
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 198,
+      "pdfPage": 214,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=214",
+      "evidenceReference": "background-treatment",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch8",
+      "printedPage": 199,
+      "pdfPage": 215,
+      "sectionTitle": "装饰您的背景",
+      "locator": "local-book:refactoring-ui-book#page=215",
+      "evidenceReference": "visual/quiet-background",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-background-treatment/manifest.json",
+  "rulePath": "knowledge/principles/book-background-treatment/rule.md",
+  "summary": "背景色、渐变、图案或简单形状可丰富分区，保持内容的对比。",
+  "implementationFiles": [
+    "knowledge/principles/book-background-treatment/implementation/Component.jsx",
+    "knowledge/principles/book-background-treatment/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-background-treatment/implementation/styles.css",
+    "knowledge/principles/book-background-treatment/implementation/usage-example.jsx",
+    "knowledge/shared/DemoTheme.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@mantine/core",
+      "version": "9.8.3",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "展开较长的印刷说明，在纹理背景上阅读完整段落。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-background-treatment/recommended",
+      "knowledgeId": "principle/book-background-treatment",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-background-treatment/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-background-treatment/examples/recommended/Demo.jsx",
+      "description": "展开较长的印刷说明，在纹理背景上阅读完整段落。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-background-treatment/avoid",
+      "knowledgeId": "principle/book-background-treatment",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-background-treatment/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-background-treatment/examples/avoid/Demo.jsx",
+      "description": "高对比纹理与说明文字竞争。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-background-treatment/comparison",
+      "knowledgeId": "principle/book-background-treatment",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-background-treatment/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-background-treatment/examples/comparison/Demo.jsx",
+      "description": "展开较长的印刷说明，在纹理背景上阅读完整段落。 对照观察：高对比纹理与说明文字竞争。"
+    }
+  ],
+  "runtimeVersions": {
+    "@mantine/core": "9.8.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-background-treatment/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-background-treatment/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-background-treatment/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-background-treatment/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-background-treatment/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-background-treatment/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "弱背景章节首页",
+    "operation": "展开较长的印刷说明，在纹理背景上阅读完整段落。",
+    "avoid": "高对比纹理与说明文字竞争。",
+    "libraryBindings": [
+      "@mantine/core#MantineProvider",
+      "@mantine/core#Spoiler"
+    ],
+    "stock": "@mantine/core#Spoiler",
+    "stockEvidence": "Mantine Spoiler"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-background-treatment/implementation/Component.jsx#QuietChapter",
+    "report": "reports/component-interactions/index.html#rule-116",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

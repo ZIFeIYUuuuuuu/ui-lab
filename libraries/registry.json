@@ -1,0 +1,1219 @@
+{
+  "checkedAt": "2026-12-02",
+  "resources": [
+    {
+      "id": 1,
+      "name": "UI UX Pro Max",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
+      "documentation": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE",
+      "version": "v2.15.0",
+      "versionEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
+        "defaultBranchCommitAt": "2026-12-01T20:09:23+07:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "设计与 Agent 规范",
+      "supportedFrameworks": [
+        "Agent CLI"
+      ],
+      "applicableKnowledge": [
+        "principle/calibrate-design-language"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "设计系统生成命令和行业、色板、排版资料用于比较设计约束。",
+      "limitations": "仓库规则适合作为研究输入。具体结论仍要通过界面操作复核。"
+    },
+    {
+      "id": 2,
+      "name": "Taste Skill",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/Leonxlnx/taste-skill/commit/952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "documentation": "https://github.com/Leonxlnx/taste-skill#readme",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://github.com/Leonxlnx/taste-skill#readme",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Leonxlnx/taste-skill/blob/main/LICENSE",
+      "version": "v2.5.1",
+      "versionEvidence": "https://github.com/Leonxlnx/taste-skill/releases/tag/v2.5.1",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+        "defaultBranchCommitAt": "2026-11-27T00:58:09+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "设计与 Agent 规范",
+      "supportedFrameworks": [
+        "Agent skills"
+      ],
+      "applicableKnowledge": [
+        "principle/map-emil-agents-with-taste-2"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "查看 README 中的安装、技能变体与设计约束。",
+      "limitations": "审美默认值需要和 Fieldnotes 的现有品牌与真实任务逐项对照。"
+    },
+    {
+      "id": 3,
+      "name": "Impeccable",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/pbakaus/impeccable/commit/be9e2608003a9eb5248ce021c92789c014fd3360",
+      "documentation": "https://impeccable.style/",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://impeccable.style/",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/pbakaus/impeccable/blob/main/LICENSE",
+      "version": "4.12.1",
+      "versionEvidence": "https://registry.npmjs.org/impeccable/latest",
+      "package": "impeccable",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "be9e2608003a9eb5248ce021c92789c014fd3360",
+        "defaultBranchCommitAt": "2026-12-01T17:34:11+05:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "设计与 Agent 规范",
+      "supportedFrameworks": [
+        "Agent skills",
+        "CLI"
+      ],
+      "applicableKnowledge": [
+        "quality-rule/book-active-nav",
+        "quality-rule/book-theme-contrast"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "查看巡检命令和针对 UI 反模式的设计词汇。",
+      "limitations": "CLI 输出仅可用于筛查，交互、对比度和阅读性仍需要浏览器证据。"
+    },
+    {
+      "id": 4,
+      "name": "Emil Kowalski Skills",
+      "repository": "https://github.com/emilkowalski/skills",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/emilkowalski/skills/commit/cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "documentation": "https://github.com/emilkowalski/skills#readme",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://github.com/emilkowalski/skills#readme",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/LICENSE",
+      "version": "无独立稳定发行，按上游提交追踪",
+      "versionEvidence": "https://github.com/emilkowalski/skills/commit/cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+        "defaultBranchCommitAt": "2026-11-29T18:58:00+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "设计与 Agent 规范",
+      "supportedFrameworks": [
+        "Agent skills"
+      ],
+      "applicableKnowledge": [
+        "principle/map-emil-good-vs-great-animations-3",
+        "principle/map-emil-train-your-judgement-9"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "阅读 animate、review-animations 的角色及官方技能示例。",
+      "limitations": "技能层负责选择时长与曲线，运行层由实际组件与浏览器负责。"
+    },
+    {
+      "id": 5,
+      "name": "Penpot",
+      "repository": "https://github.com/penpot/penpot",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/penpot/penpot/commit/0d61912b53039397b08cd8535097566d9ae8c51d",
+      "documentation": "https://help.penpot.app/user-guide/design-systems/",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://help.penpot.app/user-guide/design-systems/",
+      "license": "MPL-2.0",
+      "licenseEvidence": "https://github.com/penpot/penpot/blob/develop/LICENSE",
+      "version": "2.19.5",
+      "versionEvidence": "https://github.com/penpot/penpot/releases/tag/2.19.5",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "0d61912b53039397b08cd8535097566d9ae8c51d",
+        "defaultBranchCommitAt": "2026-12-01T16:04:45+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "设计工具",
+      "supportedFrameworks": [
+        "独立 Web 应用"
+      ],
+      "applicableKnowledge": [
+        "principle/book-defer-detail",
+        "principle/map-wxad-2023-5"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "查看 design systems 指南中的组件库以及 Design Tokens。",
+      "limitations": "独立协作与设计工具适用于原型和交接，嵌入 Demo Lab 会引入独立运行环境。"
+    },
+    {
+      "id": 6,
+      "name": "shadcn/ui",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/shadcn-ui/ui/commit/c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
+      "documentation": "https://ui.shadcn.com/docs/components/dialog",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://ui.shadcn.com/docs/components/base/dialog",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/shadcn-ui/ui/blob/c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7/LICENSE.md",
+      "version": "4.23.1",
+      "versionEvidence": "https://registry.npmjs.org/shadcn/latest",
+      "package": "shadcn",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T11:38:05Z",
+        "defaultBranchHead": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
+        "defaultBranchCommitAt": "2026-11-30T16:42:40+04:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "组件源码分发",
+      "supportedFrameworks": [
+        "React",
+        "Tailwind CSS"
+      ],
+      "applicableKnowledge": [
+        "principle/map-wxad-shadcn-3",
+        "recipe/contextual-dialog"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "Dialog 文档和 registry 工作流用于比较源码所有权、原语和设计系统边界。",
+      "limitations": "CLI 版本对应分发工具，复制入项目的组件需逐文件复核和维护。当前 Demo 已使用底层 Radix。"
+    },
+    {
+      "id": 7,
+      "name": "Tailwind CSS",
+      "repository": "https://github.com/tailwindlabs/tailwindcss",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/tailwindlabs/tailwindcss/commit/f95406ebb8d9c53d377e0ebb5467c318704c93cf",
+      "documentation": "https://tailwindcss.com/docs/responsive-design",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://tailwindcss.com/docs/responsive-design",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE",
+      "version": "4.3.5",
+      "versionEvidence": "https://registry.npmjs.org/tailwindcss/latest",
+      "package": "tailwindcss",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "f95406ebb8d9c53d377e0ebb5467c318704c93cf",
+        "defaultBranchCommitAt": "2026-11-25T13:35:00Z",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "样式系统",
+      "supportedFrameworks": [
+        "HTML",
+        "React",
+        "Vue",
+        "Svelte"
+      ],
+      "applicableKnowledge": [
+        "quality-rule/book-responsive-width",
+        "recipe/book-form-spacing"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "查看移动优先断点、容器断点示例，以及 v4 响应式变体。",
+      "limitations": "项目现有 CSS 已覆盖布局和响应式，整体迁移会改变样式依赖、构建和可带走代码。"
+    },
+    {
+      "id": 8,
+      "name": "Radix UI",
+      "repository": "https://github.com/radix-ui/primitives",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/radix-ui/primitives/commit/eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "documentation": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://www.radix-ui.com/primitives/docs/components/dialog",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/radix-ui/primitives/blob/eb3a2b7091293e27df8f9ba906632d8daa3d81a3/LICENSE",
+      "version": "1.3.1",
+      "versionEvidence": "https://registry.npmjs.org/@radix-ui/react-dialog/latest",
+      "package": "@radix-ui/react-dialog",
+      "installedBaselineVersion": "1.1.15",
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-10-14T21:52:47Z",
+        "defaultBranchHead": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+        "defaultBranchCommitAt": "2026-10-14T12:06:36-07:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "可访问组件原语",
+      "supportedFrameworks": [
+        "React"
+      ],
+      "applicableKnowledge": [
+        "technique/dialog-primitive-focus",
+        "recipe/contextual-dialog"
+      ],
+      "actualUsage": [
+        {
+          "knowledgeId": "principle/frequent-actions",
+          "path": "knowledge/principles/frequent-actions/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/action-hierarchy",
+          "path": "knowledge/principles/action-hierarchy/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/dialog-click-origin",
+          "path": "knowledge/interactions/dialog-click-origin/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "technique/dialog-primitive-focus",
+          "path": "knowledge/techniques/dialog-primitive-focus/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "technique/direct-drawer-transform",
+          "path": "knowledge/techniques/direct-drawer-transform/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "technique/map-emil-building-a-drawer-component-4",
+          "path": "knowledge/techniques/map-emil-building-a-drawer-component-4/implementation/Component.jsx"
+        }
+      ],
+      "decision": "现有依赖",
+      "verificationStatus": "INTEGRATED_CHROMIUM_VERIFIED",
+      "verificationReport": "reports/quality-evolution/browser-test-report.md",
+      "localLicensePath": "libraries/radix-ui-react-dialog/LICENSE",
+      "reviewedApi": "Dialog.Root、Trigger、Content、Portal、onOpenAutoFocus、onCloseAutoFocus 和 Esc 行为。",
+      "limitations": "测试对话框打开时的初始焦点、结束后回到实际入口，并验证跨原语和自定义入口。"
+    },
+    {
+      "id": 9,
+      "name": "Lucide",
+      "repository": "https://github.com/lucide-icons/lucide",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/lucide-icons/lucide/commit/27f08c06887cff59f72221c8d4c7eaf075ff38a4",
+      "documentation": "https://lucide.dev/guide/packages/lucide-react",
+      "additionalDocumentation": [
+        "https://github.com/lucide-icons/lucide/blob/main/LICENSE"
+      ],
+      "documentationFetch": "200 https://lucide.dev/guide/react",
+      "license": "ISC（lucide-react）、Feather 来源图形另有 MIT 声明",
+      "licenseEvidence": "https://github.com/lucide-icons/lucide/blob/main/LICENSE",
+      "version": "1.85.0",
+      "versionEvidence": "https://registry.npmjs.org/lucide-react/latest",
+      "package": "lucide-react",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T16:03:48Z",
+        "defaultBranchHead": "27f08c06887cff59f72221c8d4c7eaf075ff38a4",
+        "defaultBranchCommitAt": null,
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "图标",
+      "supportedFrameworks": [
+        "React",
+        "Vue",
+        "Svelte",
+        "Angular",
+        "原生 JS"
+      ],
+      "applicableKnowledge": [
+        "principle/book-asset-size",
+        "principle/book-enrich-defaults"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "Lucide React 的独立组件导入、size 与 strokeWidth。",
+      "limitations": "个别图标可优先复用现有资产。后续采用时检查具体图标及继承 Feather 的声明。"
+    },
+    {
+      "id": 10,
+      "name": "Motion",
+      "repository": "https://github.com/motiondivision/motion",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/motiondivision/motion/commit/6390e6d2ddde40128258aaa0499587505f008f1e",
+      "documentation": "https://motion.dev/docs/react-layout-animations",
+      "additionalDocumentation": [
+        "https://motion.dev/docs/react-use-spring",
+        "https://motion.dev/docs/react-animate-presence",
+        "https://motion.dev/docs/react-use-reduced-motion"
+      ],
+      "documentationFetch": "200 https://motion.dev/docs/react-layout-animations",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/motiondivision/motion/blob/6390e6d2ddde40128258aaa0499587505f008f1e/LICENSE.md",
+      "version": "14.14.0",
+      "versionEvidence": "https://registry.npmjs.org/motion/latest",
+      "package": "motion",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T16:31:42Z",
+        "defaultBranchHead": "6390e6d2ddde40128258aaa0499587505f008f1e",
+        "defaultBranchCommitAt": "2026-11-26T16:35:07+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "动效与手势",
+      "supportedFrameworks": [
+        "JavaScript",
+        "React",
+        "Vue"
+      ],
+      "applicableKnowledge": [
+        "principle/map-wxad-trail-3",
+        "principle/map-emil-good-vs-great-animations-5",
+        "interaction/map-wxad-likes-3",
+        "technique/map-emil-great-animations-7",
+        "principle/map-wxad-wxad-21",
+        "principle/map-wxad-wxad12-3",
+        "principle/map-wxad-functional-motion-6"
+      ],
+      "actualUsage": [
+        {
+          "knowledgeId": "principle/map-wxad-trail-3",
+          "path": "knowledge/principles/map-wxad-trail-3/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/map-emil-good-vs-great-animations-5",
+          "path": "knowledge/principles/map-emil-good-vs-great-animations-5/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/map-wxad-likes-3",
+          "path": "knowledge/interactions/map-wxad-likes-3/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "technique/map-emil-great-animations-7",
+          "path": "knowledge/techniques/map-emil-great-animations-7/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/map-wxad-wxad-21",
+          "path": "knowledge/principles/map-wxad-wxad-21/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/map-wxad-wxad12-3",
+          "path": "knowledge/principles/map-wxad-wxad12-3/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/map-wxad-functional-motion-6",
+          "path": "knowledge/principles/map-wxad-functional-motion-6/implementation/Component.jsx"
+        }
+      ],
+      "decision": "已接入",
+      "verificationStatus": "INTEGRATED_CHROMIUM_VERIFIED",
+      "verificationReport": "reports/quality-evolution/browser-test-report.md",
+      "localLicensePath": "libraries/motion/LICENSE.md",
+      "reviewedApi": "useSpring 跟踪独立 motion value。AnimatePresence 按键管理退出，layout 负责几何连贯性。",
+      "limitations": "弹簧、布局与在场状态各有职责。速度、位置与减弱动态都需通过真实操作验证。",
+      "upstreamImplementation": [
+        {
+          "archive": "https://registry.npmjs.org/framer-motion/-/framer-motion-14.14.0.tgz",
+          "path": "package/dist/es/value/use-spring.mjs",
+          "finding": "useSpring 委托 useFollow 和 attachSpring"
+        },
+        {
+          "archive": "https://registry.npmjs.org/framer-motion/-/framer-motion-14.14.0.tgz",
+          "path": "package/dist/es/components/AnimatePresence/index.mjs",
+          "finding": "presentKeys、exitComplete 与安全卸载按键管理"
+        }
+      ],
+      "verificationReports": [
+        "reports/quality-evolution/evidence/iteration-1-motion/results.json",
+        "reports/quality-evolution/evidence/publication-v3-retest/publication-checks.json"
+      ],
+      "installedVersion": "14.14.0"
+    },
+    {
+      "id": 11,
+      "name": "Magic UI",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/magicuidesign/magicui/commit/1278d872938a718a27fd026da314f3c0f48d85e6",
+      "documentation": "https://magicui.design/docs/installation",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://magicui.design/docs/installation",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/magicuidesign/magicui/blob/1278d872938a718a27fd026da314f3c0f48d85e6/LICENSE.md",
+      "version": "无独立稳定发行，按上游提交追踪",
+      "versionEvidence": "https://github.com/magicuidesign/magicui/commit/1278d872938a718a27fd026da314f3c0f48d85e6",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T15:39:39Z",
+        "defaultBranchHead": "1278d872938a718a27fd026da314f3c0f48d85e6",
+        "defaultBranchCommitAt": "2026-11-28T01:10:46+09:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "组件源码分发",
+      "supportedFrameworks": [
+        "React",
+        "Tailwind CSS",
+        "Motion"
+      ],
+      "applicableKnowledge": [
+        "principle/book-background-treatment",
+        "principle/book-enrich-defaults"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "检查官网的 registry 安装和组件文件分发方式。",
+      "limitations": "组件针对有明确表达目的的营销或装饰场景。装饰性运动需服从既有视觉方向和减弱动态。"
+    },
+    {
+      "id": 12,
+      "name": "Floating UI",
+      "repository": "https://github.com/floating-ui/floating-ui",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/floating-ui/floating-ui/commit/c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+      "documentation": "https://floating-ui.com/docs/react",
+      "additionalDocumentation": [
+        "https://floating-ui.com/docs/autoupdate",
+        "https://floating-ui.com/docs/floatingfocusmanager"
+      ],
+      "documentationFetch": "200 https://floating-ui.com/docs/react",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/floating-ui/floating-ui/blob/master/LICENSE",
+      "version": "0.27.20",
+      "versionEvidence": "https://registry.npmjs.org/@floating-ui/react/latest",
+      "package": "@floating-ui/react",
+      "installedBaselineVersion": "0.27.16",
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+        "defaultBranchCommitAt": "2026-11-12T09:46:35+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "浮层定位",
+      "supportedFrameworks": [
+        "JavaScript",
+        "React",
+        "Vue"
+      ],
+      "applicableKnowledge": [
+        "pattern/adaptive-popover",
+        "principle/map-wxad-spross-4"
+      ],
+      "actualUsage": [
+        {
+          "knowledgeId": "pattern/adaptive-popover",
+          "path": "knowledge/patterns/adaptive-popover/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "pattern/map-wxad-springen-16",
+          "path": "knowledge/patterns/map-wxad-springen-16/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/map-emil-7-practical-animation-tips-4",
+          "path": "knowledge/interactions/map-emil-7-practical-animation-tips-4/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/map-wxad-spross-4",
+          "path": "knowledge/principles/map-wxad-spross-4/implementation/Component.jsx"
+        }
+      ],
+      "decision": "现有依赖",
+      "verificationStatus": "INTEGRATED_CHROMIUM_VERIFIED",
+      "verificationReport": "reports/quality-evolution/browser-test-report.md",
+      "localLicensePath": "libraries/floating-ui-react/LICENSE",
+      "reviewedApi": "useFloating、flip、shift、size、autoUpdate、FloatingFocusManager。",
+      "limitations": "生命周期用 whileElementsMounted 或显式清理，触发侧变化同步箭头，并验证嵌套滚动和容器溢出。"
+    },
+    {
+      "id": 13,
+      "name": "Sonner",
+      "repository": "https://github.com/emilkowalski/sonner",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/emilkowalski/sonner/commit/8e4662b39255120b62138312058f5d77c0139a5e",
+      "documentation": "https://sonner.emilkowal.ski/",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://sonner.emilkowal.ski/",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/sonner/blob/8e4662b39255120b62138312058f5d77c0139a5e/LICENSE.md",
+      "version": "2.0.8",
+      "versionEvidence": "https://registry.npmjs.org/sonner/latest",
+      "package": "sonner",
+      "installedBaselineVersion": "2.0.7",
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-08-10T11:13:03Z",
+        "defaultBranchHead": "8e4662b39255120b62138312058f5d77c0139a5e",
+        "defaultBranchCommitAt": "2026-08-10T13:13:03+02:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "通知组件",
+      "supportedFrameworks": [
+        "React"
+      ],
+      "applicableKnowledge": [
+        "pattern/stacked-toast",
+        "pattern/map-emil-building-a-toast-component-4"
+      ],
+      "actualUsage": [
+        {
+          "knowledgeId": "pattern/stacked-toast",
+          "path": "knowledge/patterns/stacked-toast/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "pattern/map-emil-building-a-toast-component-4",
+          "path": "knowledge/patterns/map-emil-building-a-toast-component-4/implementation/Component.jsx"
+        }
+      ],
+      "decision": "现有依赖",
+      "verificationStatus": "INTEGRATED_CHROMIUM_VERIFIED",
+      "verificationReport": "reports/quality-evolution/browser-test-report.md",
+      "localLicensePath": "libraries/sonner/LICENSE",
+      "reviewedApi": "Toaster、toast、toast.dismiss、expand、visibleToasts、hover 和 swipe。",
+      "limitations": "多实例用 toasterId 分配消息，并对清理限定实例拥有的通知 ID。"
+    },
+    {
+      "id": 14,
+      "name": "dnd kit",
+      "repository": "https://github.com/clauderic/dnd-kit",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/clauderic/dnd-kit/commit/ccaf3d583903a5d0b68616310a24aec891ee0d69",
+      "documentation": "https://dndkit.com/react/guides/sensors",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://dndkit.com/react/guides/sensors/",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/clauderic/dnd-kit/blob/ccaf3d583903a5d0b68616310a24aec891ee0d69/LICENSE",
+      "version": "0.5.3",
+      "versionEvidence": "https://registry.npmjs.org/@dnd-kit/react/latest",
+      "package": "@dnd-kit/react",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-10-31T17:20:40Z",
+        "defaultBranchHead": "ccaf3d583903a5d0b68616310a24aec891ee0d69",
+        "defaultBranchCommitAt": "2026-10-31T13:20:40-04:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "拖放交互",
+      "supportedFrameworks": [
+        "React",
+        "DOM",
+        "Vue",
+        "Svelte",
+        "Solid"
+      ],
+      "applicableKnowledge": [
+        "principle/map-wxad-facing-agents-and-designers-6",
+        "principle/map-wxad-figma-make-5"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "查阅新 React 包的 PointerSensor、KeyboardSensor 与 DragDropProvider。",
+      "limitations": "适合复杂可排序容器和键盘拖放。现有规则的单轴滑动和三项次序实验无需碰撞及传感器层。"
+    },
+    {
+      "id": 15,
+      "name": "Recharts",
+      "repository": "https://github.com/recharts/recharts",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/recharts/recharts/commit/273509caefd7fafe7339a42392cb5e67dcf758c5",
+      "documentation": "https://recharts.github.io/en-US/api/ResponsiveContainer/",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://recharts.github.io/en-US/api/ResponsiveContainer/",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/recharts/recharts/blob/273509caefd7fafe7339a42392cb5e67dcf758c5/LICENSE",
+      "version": "3.11.3",
+      "versionEvidence": "https://registry.npmjs.org/recharts/latest",
+      "package": "recharts",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T16:31:12Z",
+        "defaultBranchHead": "273509caefd7fafe7339a42392cb5e67dcf758c5",
+        "defaultBranchCommitAt": "2026-12-01T17:16:01+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "数据图表",
+      "supportedFrameworks": [
+        "React"
+      ],
+      "applicableKnowledge": [
+        "pattern/map-wxad-bm-3",
+        "quality-rule/book-table-scan"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "ResponsiveContainer、宽高约束和尺寸变化回调。",
+      "limitations": "旋转和惯性实验只用小型轨迹图，SVG 已可表达单个时间序列。表格采用原生语义。"
+    },
+    {
+      "id": 16,
+      "name": "React Spring",
+      "repository": "https://github.com/pmndrs/react-spring",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/pmndrs/react-spring/commit/f04909a395ef580b60bbc5601a356b99f48be23b",
+      "documentation": "https://react-spring.dev/docs/components/use-spring",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://www.react-spring.dev/",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/pmndrs/react-spring/blob/next/LICENSE",
+      "version": "10.1.2",
+      "versionEvidence": "https://registry.npmjs.org/@react-spring/web/latest",
+      "package": "@react-spring/web",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "f04909a395ef580b60bbc5601a356b99f48be23b",
+        "defaultBranchCommitAt": "2026-12-01T07:56:11Z",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "弹簧动效",
+      "supportedFrameworks": [
+        "React Web",
+        "React Native",
+        "React Three Fiber"
+      ],
+      "applicableKnowledge": [
+        "principle/map-emil-good-vs-great-animations-5",
+        "principle/map-wxad-trail-3"
+      ],
+      "actualUsage": [],
+      "decision": "候选备选",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "useSpring、控制器 start、config tension/friction 与 animated 元件。",
+      "limitations": "同一站点控制运行时数量。若 Motion 无法满足弹簧接管，按真实中断轨迹评估这套 API。"
+    },
+    {
+      "id": 17,
+      "name": "AutoAnimate",
+      "repository": "https://github.com/formkit/auto-animate",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/formkit/auto-animate/commit/cdaef5660220f562770f84fec6733a13b97438e8",
+      "documentation": "https://auto-animate.formkit.com/",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://auto-animate.formkit.com/",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/formkit/auto-animate/blob/cdaef5660220f562770f84fec6733a13b97438e8/LICENSE",
+      "version": "0.11.0",
+      "versionEvidence": "https://registry.npmjs.org/@formkit/auto-animate/latest",
+      "package": "@formkit/auto-animate",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "cdaef5660220f562770f84fec6733a13b97438e8",
+        "defaultBranchCommitAt": "2026-11-24T01:07:22-05:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "布局动效",
+      "supportedFrameworks": [
+        "JavaScript",
+        "React",
+        "Vue",
+        "Svelte",
+        "Solid"
+      ],
+      "applicableKnowledge": [
+        "principle/map-wxad-functional-motion-6"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "autoAnimate 接管容器直属子节点增删和位置变更。",
+      "limitations": "动效规则的增删方向与透明度延迟需要独立定义，默认布局动画不足以表达该差异。"
+    },
+    {
+      "id": 18,
+      "name": "Anime.js",
+      "repository": "https://github.com/juliangarnier/anime",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/juliangarnier/anime/commit/7335a6585502055b8ee85272822d9dafac0f4310",
+      "documentation": "https://animejs.com/documentation/timeline/",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://animejs.com/documentation/timeline/",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/juliangarnier/anime/blob/7335a6585502055b8ee85272822d9dafac0f4310/LICENSE.md",
+      "version": "5.0.0",
+      "versionEvidence": "https://registry.npmjs.org/animejs/latest",
+      "package": "animejs",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T16:29:15Z",
+        "defaultBranchHead": "7335a6585502055b8ee85272822d9dafac0f4310",
+        "defaultBranchCommitAt": "2026-12-01T17:16:59+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "时间轴动效",
+      "supportedFrameworks": [
+        "JavaScript"
+      ],
+      "applicableKnowledge": [
+        "technique/map-wxad-interactive-design-in-ai-13",
+        "principle/map-wxad-conic-gradient-6"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "createTimeline() 的相对时间位置、控制与回放。",
+      "limitations": "适用于多轨脚本动画。本批交互更依赖指针接管和页面状态，无需平行引入第二时间轴引擎。"
+    },
+    {
+      "id": 19,
+      "name": "Lenis",
+      "repository": "https://github.com/darkroomengineering/lenis",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/darkroomengineering/lenis/commit/7a8fa4f66bf05f0d5691391b1f642ce196ce5ee2",
+      "documentation": "https://github.com/darkroomengineering/lenis#setup",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://github.com/darkroomengineering/lenis#setup",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/darkroomengineering/lenis/blob/7a8fa4f66bf05f0d5691391b1f642ce196ce5ee2/LICENSE",
+      "version": "1.3.30",
+      "versionEvidence": "https://registry.npmjs.org/lenis/latest",
+      "package": "lenis",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T15:08:32Z",
+        "defaultBranchHead": "7a8fa4f66bf05f0d5691391b1f642ce196ce5ee2",
+        "defaultBranchCommitAt": "2026-12-01T16:08:31+01:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "滚动动效",
+      "supportedFrameworks": [
+        "JavaScript",
+        "React",
+        "Vue"
+      ],
+      "applicableKnowledge": [
+        "technique/map-wxad-scroll-mock-6",
+        "pattern/map-wxad-drawer-6"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "Lenis raf、容器选项、可嵌套预防条件和 destroy。",
+      "limitations": "使用原生站点滚动以保留具设备差异的物理表现和可访问输入。独立实验可单独比较滚动模型。"
+    },
+    {
+      "id": 20,
+      "name": "Motion Primitives",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/ibelick/motion-primitives/commit/120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "documentation": "https://motion-primitives.com/docs",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://motion-primitives.com/docs",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/ibelick/motion-primitives/blob/main/LICENCE.md",
+      "version": "无独立稳定发行，按上游提交追踪",
+      "versionEvidence": "https://github.com/ibelick/motion-primitives/commit/120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-09-28T13:32:11Z",
+        "defaultBranchHead": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+        "defaultBranchCommitAt": "2026-09-28T15:32:06+02:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "组件源码分发",
+      "supportedFrameworks": [
+        "React",
+        "Motion",
+        "Tailwind CSS"
+      ],
+      "applicableKnowledge": [
+        "principle/map-wxad-trail-3",
+        "principle/map-emil-good-vs-great-animations-5"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "检查公开 registry 和 Cursor/Animated Group 的展示习惯。",
+      "limitations": "原始演示场景和移植目标存在差异，直接调用所需 Motion API 可把运动因果保留在规则中。"
+    },
+    {
+      "id": 21,
+      "name": "Base UI",
+      "repository": "https://github.com/mui/base-ui",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/mui/base-ui/commit/ecd391a1e65ed44f4dc837ae8d5ddba03fb08601",
+      "documentation": "https://base-ui.com/react/components/popover",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://base-ui.com/react/components/popover",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/mui/base-ui/blob/master/LICENSE",
+      "version": "1.9.0",
+      "versionEvidence": "https://registry.npmjs.org/@base-ui/react/latest",
+      "package": "@base-ui/react",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T15:27:07Z",
+        "defaultBranchHead": "ecd391a1e65ed44f4dc837ae8d5ddba03fb08601",
+        "defaultBranchCommitAt": null,
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "可访问组件原语",
+      "supportedFrameworks": [
+        "React"
+      ],
+      "applicableKnowledge": [
+        "pattern/adaptive-popover",
+        "recipe/contextual-dialog"
+      ],
+      "actualUsage": [],
+      "decision": "候选备选",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "Popover.Root、Positioner、Popup、Trigger 和碰撞避让选项。",
+      "limitations": "按实际浮层组合比较。现有 Radix 和 Floating UI 已提供相同场景需要的原语与定位。"
+    },
+    {
+      "id": 22,
+      "name": "Vaul",
+      "repository": "https://github.com/emilkowalski/vaul",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/emilkowalski/vaul/commit/3e97aac6a38e4481bade71d7233ed6002e80f9b0",
+      "documentation": "https://vaul.emilkowal.ski/",
+      "additionalDocumentation": [],
+      "documentationFetch": "200 https://vaul.emilkowal.ski/",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/LICENSE.md",
+      "version": "1.1.2",
+      "versionEvidence": "https://registry.npmjs.org/vaul/latest",
+      "package": "vaul",
+      "installedBaselineVersion": "1.1.2",
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2025-10-03T19:25:32Z",
+        "defaultBranchHead": "3e97aac6a38e4481bade71d7233ed6002e80f9b0",
+        "defaultBranchCommitAt": "2025-10-03T21:25:32+02:00",
+        "upstreamNotice": "https://github.com/emilkowalski/vaul#readme",
+        "assessment": "官方声明未积极维护"
+      },
+      "category": "抽屉交互",
+      "supportedFrameworks": [
+        "React"
+      ],
+      "applicableKnowledge": [
+        "pattern/floating-drawer",
+        "interaction/drawer-dismiss",
+        "pattern/map-emil-building-a-drawer-component-10"
+      ],
+      "actualUsage": [
+        {
+          "knowledgeId": "pattern/floating-drawer",
+          "path": "knowledge/patterns/floating-drawer/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "interaction/drawer-dismiss",
+          "path": "knowledge/interactions/drawer-dismiss/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "pattern/map-wxad-drawer-6",
+          "path": "knowledge/patterns/map-wxad-drawer-6/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "pattern/map-emil-building-a-drawer-component-10",
+          "path": "knowledge/patterns/map-emil-building-a-drawer-component-10/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "recipe/book-drawer-layering",
+          "path": "knowledge/recipes/book-drawer-layering/implementation/Component.jsx"
+        }
+      ],
+      "decision": "保留历史示例",
+      "verificationStatus": "INTEGRATED_CHROMIUM_VERIFIED",
+      "verificationReport": "reports/quality-evolution/browser-test-report.md",
+      "localLicensePath": "libraries/vaul/LICENSE",
+      "reviewedApi": "Drawer.Root controlled snapPoints、activeSnapPoint、setActiveSnapPoint 和 closeThreshold。",
+      "limitations": "官方 README 明示不再积极维护。现有版本有可重现实例。新抽屉选型需比较近期维护与输入行为。"
+    },
+    {
+      "id": 23,
+      "name": "GSAP",
+      "repository": "https://github.com/greensock/GSAP",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/greensock/GSAP/commit/5e6c35ff8eedea12d4f229129def635277d8b0f2",
+      "documentation": "https://gsap.com/docs/v3/GSAP/gsap.timeline()/",
+      "additionalDocumentation": [
+        "https://gsap.com/community/standard-license/"
+      ],
+      "documentationFetch": "200 https://gsap.com/docs/v3/GSAP/gsap.timeline()/",
+      "license": "GSAP Standard No Charge License（自定义）",
+      "licenseEvidence": "https://gsap.com/community/standard-license/",
+      "version": "3.15.1",
+      "versionEvidence": "https://registry.npmjs.org/gsap/latest",
+      "package": "gsap",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-11-04T00:56:41Z",
+        "defaultBranchHead": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+        "defaultBranchCommitAt": "2026-11-03T18:56:17-06:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "时间轴与动效",
+      "supportedFrameworks": [
+        "JavaScript",
+        "React 集成"
+      ],
+      "applicableKnowledge": [
+        "technique/map-wxad-interactive-design-in-ai-13",
+        "principle/map-wxad-wxad-21"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "gsap.timeline 的时间位置与生命周期以及 Flip、Draggable 和 Inertia 插件。",
+      "limitations": "Standard No Charge 是自定义条款，对与 Webflow 视觉动效构建能力竞争的无代码用途有限制。规则迁移优先选明确的 MIT 方案。"
+    },
+    {
+      "id": 24,
+      "name": "React Bits",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/DavidHDev/react-bits/commit/249231e58bac4a16e209634509ace340beab6e6e",
+      "documentation": "https://reactbits.dev/get-started/installation",
+      "additionalDocumentation": [
+        "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      ],
+      "documentationFetch": "200 https://reactbits.dev/get-started/installation",
+      "license": "MIT + Commons Clause License Condition v1.0",
+      "licenseEvidence": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+      "version": "无独立稳定发行，按上游提交追踪",
+      "versionEvidence": "https://github.com/DavidHDev/react-bits/commit/249231e58bac4a16e209634509ace340beab6e6e",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T08:42:03Z",
+        "defaultBranchHead": "249231e58bac4a16e209634509ace340beab6e6e",
+        "defaultBranchCommitAt": "2026-12-01T10:41:57+02:00",
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "组件源码及生成工具",
+      "supportedFrameworks": [
+        "React",
+        "Next.js"
+      ],
+      "applicableKnowledge": [
+        "principle/book-background-treatment",
+        "technique/map-wxad-svg-liquid-glass-5"
+      ],
+      "actualUsage": [],
+      "decision": "研究参考",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "查看组件安装与源码分发，识别四种 JS/TS、CSS/Tailwind 变体。",
+      "limitations": "MIT + Commons Clause 限制组件、工具、声音或独立导出物的转售、分发和部分托管用途。知识库目标包括带走组件源码，本轮不转载其组件或工具。"
+    },
+    {
+      "id": 25,
+      "name": "React Aria Components",
+      "repository": "https://github.com/adobe/react-spectrum",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/adobe/react-spectrum/commit/41437456ac83aa4ede752cc1496057da79a765c5",
+      "documentation": "https://react-spectrum.adobe.com/react-aria/Modal.html",
+      "additionalDocumentation": [],
+      "documentationFetch": "000 https://react-spectrum.adobe.com/react-aria/Modal.html",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/adobe/react-spectrum/blob/main/LICENSE",
+      "version": "1.22.1",
+      "versionEvidence": "https://registry.npmjs.org/react-aria-components/latest",
+      "package": "react-aria-components",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T16:04:28Z",
+        "defaultBranchHead": "41437456ac83aa4ede752cc1496057da79a765c5",
+        "defaultBranchCommitAt": null,
+        "assessment": "根据默认分支和发行记录持续评估"
+      },
+      "category": "可访问组件原语",
+      "supportedFrameworks": [
+        "React"
+      ],
+      "applicableKnowledge": [
+        "recipe/contextual-dialog",
+        "quality-rule/book-active-nav"
+      ],
+      "actualUsage": [],
+      "decision": "候选备选",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "Modal、DialogTrigger、交互状态与从打开到焦点归还的 API。",
+      "limitations": "多种复杂集合交互需要统一原语时有价值。当前职责由 Radix、原生语义和 Floating UI 覆盖。"
+    },
+    {
+      "id": 26,
+      "name": "CSS / Web Animations API",
+      "repository": "https://github.com/w3c/csswg-drafts",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/w3c/csswg-drafts/commit/5bed33621bd61e5bee7bc963a704d9e942a44358",
+      "documentation": "https://www.w3.org/TR/web-animations-1/",
+      "additionalDocumentation": [
+        "https://www.w3.org/TR/css-transitions-1/",
+        "https://www.w3.org/TR/css-animations-1/",
+        "https://www.w3.org/TR/css-view-transitions-1/",
+        "https://www.w3.org/TR/pointerevents3/"
+      ],
+      "documentationFetch": "200 https://www.w3.org/TR/web-animations-1/",
+      "license": "W3C 文档许可，浏览器实现许可视各项目而定",
+      "licenseEvidence": "https://github.com/w3c/csswg-drafts/blob/main/LICENSE.md",
+      "version": "按模块版本（CSS Transitions 1、CSS Animations 1、Web Animations 1、View Transitions 1、Pointer Events 3）",
+      "versionEvidence": "https://www.w3.org/TR/web-animations-1/",
+      "package": null,
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": false,
+        "githubLastPushedAt": "2026-12-01T03:23:20Z",
+        "defaultBranchHead": "5bed33621bd61e5bee7bc963a704d9e942a44358",
+        "defaultBranchCommitAt": null,
+        "assessment": "W3C/CSSWG 各模块分别维护"
+      },
+      "category": "浏览器标准",
+      "supportedFrameworks": [
+        "DOM",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "applicableKnowledge": [
+        "principle/map-wxad-conic-gradient-6",
+        "technique/map-wxad-interactive-design-in-ai-13",
+        "principle/map-wxad-wxad-21"
+      ],
+      "actualUsage": [
+        {
+          "knowledgeId": "principle/map-wxad-conic-gradient-6",
+          "path": "knowledge/principles/map-wxad-conic-gradient-6/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "technique/map-wxad-interactive-design-in-ai-13",
+          "path": "knowledge/techniques/map-wxad-interactive-design-in-ai-13/implementation/Component.jsx"
+        },
+        {
+          "knowledgeId": "principle/map-emil-7-practical-animation-tips-7",
+          "path": "knowledge/principles/map-emil-7-practical-animation-tips-7/implementation/Component.jsx"
+        }
+      ],
+      "decision": "现有技术",
+      "verificationStatus": "CSS_AND_WAAPI_CHROMIUM_VERIFIED",
+      "verificationReport": "reports/quality-evolution/motion-quality-report.md",
+      "localLicensePath": null,
+      "reviewedApi": "CSS transition/keyframes、Element.animate、Animation.cancel、视图快照与 Pointer Events 捕获。",
+      "limitations": "浏览器功能逐项检测，View Transitions 另设回退。生命周期需要测量反向操作、取消和卸载。"
+    },
+    {
+      "id": 27,
+      "name": "Popmotion",
+      "repository": "https://github.com/Popmotion/popmotion",
+      "repositoryExists": true,
+      "repositoryEvidence": "https://github.com/Popmotion/popmotion/commit/adf681efd8568ada018ce68082dbd585f25c4c7d",
+      "documentation": "https://popmotion.io/api/animate/",
+      "additionalDocumentation": [],
+      "documentationFetch": "403 https://popmotion.io/api/animate/",
+      "license": "MIT",
+      "licenseEvidence": "https://registry.npmjs.org/popmotion/latest",
+      "version": "11.0.5",
+      "versionEvidence": "https://registry.npmjs.org/popmotion/latest",
+      "package": "popmotion",
+      "installedBaselineVersion": null,
+      "maintenance": {
+        "repositoryArchived": null,
+        "githubLastPushedAt": null,
+        "defaultBranchHead": "adf681efd8568ada018ce68082dbd585f25c4c7d",
+        "defaultBranchCommitAt": "2022-08-15T14:37:22+02:00",
+        "assessment": "默认分支最近核实提交为 2022 年，结合 npm 发布记录评估"
+      },
+      "category": "低层运动模型",
+      "supportedFrameworks": [
+        "JavaScript"
+      ],
+      "applicableKnowledge": [
+        "principle/map-wxad-carousel-3",
+        "pattern/map-wxad-bm-3"
+      ],
+      "actualUsage": [],
+      "decision": "本轮不引入",
+      "verificationStatus": "SOURCE_REVIEW_ONLY",
+      "verificationReport": null,
+      "localLicensePath": null,
+      "reviewedApi": "animate 接受数字或关键帧，提供 spring、decay 和 onUpdate。",
+      "limitations": "适合比较低层物理曲线。Git 默认分支提交年代较久，场景优先由现代 Motion 或现有显式测量实现。"
+    }
+  ]
+}

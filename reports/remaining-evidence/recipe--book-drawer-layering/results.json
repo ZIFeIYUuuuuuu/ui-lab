@@ -1,0 +1,33 @@
+{
+  "id": "recipe/book-drawer-layering",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 打开分层抽屉",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 打开分层抽屉",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/recipes/book-drawer-layering/implementation/Component.jsx": "8018a8cb8680f9aaa29fe7f97df345d1ef9902a5dc8d63c6755c94a747751ebb",
+    "knowledge/recipes/book-drawer-layering/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/recipes/book-drawer-layering/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/patterns/floating-drawer/implementation/Component.jsx": "7da4ff7c244fe96d6ee10c95b827be62c99692c18515ab7c88f7e228e09fe0c4",
+    "knowledge/patterns/floating-drawer/implementation/styles.css": "ba8c4f09c9e4a67da56bf0f2e233f03cc05095d2216facadfbd6e8d24d001745",
+    "knowledge/patterns/floating-drawer/implementation/usage-example.jsx": "0370f2a63f33791097ab1cb1447f9bce434849fa008584764b2a31fe9f4da462",
+    "knowledge/patterns/floating-drawer/examples/recommended/Demo.jsx": "934f92758a4cf1bb789c587b3a4f114410d7caa537844bbd6782975c497111ec",
+    "knowledge/patterns/floating-drawer/examples/avoid/Demo.jsx": "385f2b9d20e2d4be30e712c28e65f42790fa061dc99a8470df87176d2bdaaa74",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}

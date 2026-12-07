@@ -1,0 +1,154 @@
+{
+  "id": "principle/map-wxad-making-fluid-interfaces-3",
+  "name": "过渡中保持继续操作的能力",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "card"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/making-fluid-interfaces",
+      "articleUrl": "https://wxad.design/abc/making-fluid-interfaces",
+      "author": "Aragakey.",
+      "section": "可打断，可反悔",
+      "sectionId": "可打断，可反悔",
+      "locator": "https://wxad.design/abc/making-fluid-interfaces#%E5%8F%AF%E6%89%93%E6%96%AD%EF%BC%8C%E5%8F%AF%E5%8F%8D%E6%82%94",
+      "verification": "article",
+      "sectionHash": "d603bc2f324f7a337afbc9db3d6dde0da54efd6417bbf979e529373cd33b92a8",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/manifest.json",
+  "rulePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/rule.md",
+  "summary": "互动式过渡进行时用户仍可取消和返回，应用应延续当前状态。",
+  "implementationFiles": [
+    "knowledge/principles/map-wxad-making-fluid-interfaces-3/implementation/Component.jsx",
+    "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/recommended/Demo.jsx",
+    "knowledge/principles/map-wxad-making-fluid-interfaces-3/implementation/usage-example.jsx"
+  ],
+  "libraries": [
+    {
+      "name": "antd",
+      "version": "6.7.2",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "在过渡中连续选择文稿页，在目标文稿上继续编辑；核对最终页码和内容。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/map-wxad-making-fluid-interfaces-3/recommended",
+      "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+      "variant": "recommended",
+      "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/recommended/Demo.jsx",
+      "description": "在过渡中连续选择文稿页，在目标文稿上继续编辑；核对最终页码和内容。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/map-wxad-making-fluid-interfaces-3/avoid",
+      "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+      "variant": "avoid",
+      "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/avoid/Demo.jsx",
+      "description": "成品设置为等待当前过渡完成，快速跳转会被忽略。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/map-wxad-making-fluid-interfaces-3/comparison",
+      "knowledgeId": "principle/map-wxad-making-fluid-interfaces-3",
+      "variant": "comparison",
+      "path": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/map-wxad-making-fluid-interfaces-3/examples/comparison/Demo.jsx",
+      "description": "在过渡中连续选择文稿页，在目标文稿上继续编辑；核对最终页码和内容。 对照观察：成品设置为等待当前过渡完成，快速跳转会被忽略。"
+    }
+  ],
+  "runtimeVersions": {
+    "antd": "6.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--map-wxad-making-fluid-interfaces-3/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "可中断文稿翻页册",
+    "operation": "在过渡中连续选择文稿页，在目标文稿上继续编辑；核对最终页码和内容。",
+    "avoid": "成品设置为等待当前过渡完成，快速跳转会被忽略。",
+    "libraryBindings": [
+      "antd#Carousel"
+    ],
+    "stock": "antd#Carousel",
+    "stockEvidence": "Ant Design Carousel 与 waitForAnimate 和 beforeChange/afterChange 承担翻页与可中断过渡。"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/map-wxad-making-fluid-interfaces-3/implementation/Component.jsx#EditableIssue",
+    "report": "reports/component-interactions/index.html#rule-36",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

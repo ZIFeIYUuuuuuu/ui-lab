@@ -1,0 +1,181 @@
+{
+  "id": "principle/book-spacing-scale",
+  "name": "间距和尺寸采用有区分度的尺度",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "design-system",
+    "card",
+    "form"
+  ],
+  "relatedKnowledge": [
+    "recipe/book-form-spacing"
+  ],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 60,
+      "pdfPage": 66,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=66",
+      "evidenceReference": "spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch3",
+      "printedPage": 64,
+      "pdfPage": 70,
+      "sectionTitle": "建立间距和尺寸系统",
+      "locator": "local-book:refactoring-ui-book#page=70",
+      "evidenceReference": "visual/spacing-scale",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-spacing-scale/manifest.json",
+  "rulePath": "knowledge/principles/book-spacing-scale/rule.md",
+  "summary": "小尺度值可更密集，大尺度之间保持更明显的差距。",
+  "implementationFiles": [
+    "knowledge/principles/book-spacing-scale/implementation/Component.jsx",
+    "knowledge/principles/book-spacing-scale/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-spacing-scale/implementation/styles.css",
+    "knowledge/principles/book-spacing-scale/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css",
+    "knowledge/shared/quality-book/Spacing.jsx",
+    "knowledge/shared/quality-book/spacing.css"
+  ],
+  "libraries": [
+    {
+      "name": "react-aria-components",
+      "version": "1.22.1",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "步进工单密度并读取组内、组间和外侧实际使用值。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-spacing-scale/recommended",
+      "knowledgeId": "principle/book-spacing-scale",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-spacing-scale/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-spacing-scale/examples/recommended/Demo.jsx",
+      "description": "步进工单密度并读取组内、组间和外侧实际使用值。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-spacing-scale/avoid",
+      "knowledgeId": "principle/book-spacing-scale",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-spacing-scale/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-spacing-scale/examples/avoid/Demo.jsx",
+      "description": "尺度之间缺少一致递进关系。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-spacing-scale/comparison",
+      "knowledgeId": "principle/book-spacing-scale",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-spacing-scale/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-spacing-scale/examples/comparison/Demo.jsx",
+      "description": "步进工单密度并读取组内、组间和外侧实际使用值。 对照观察：尺度之间缺少一致递进关系。"
+    }
+  ],
+  "runtimeVersions": {
+    "react-aria-components": "1.22.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "qualityEvolution": {
+    "state": "IMPLEMENTED_PENDING_INDEPENDENT_REVIEW",
+    "baselineVerificationEvidence": [
+      {
+        "label": "Chrome 实际操作记录与源码哈希",
+        "path": "reports/remaining-evidence/principle--book-spacing-scale/results.json"
+      },
+      {
+        "label": "推荐 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-spacing-scale/recommended.png"
+      },
+      {
+        "label": "反例 · 操作后",
+        "path": "reports/remaining-evidence/principle--book-spacing-scale/avoid.png"
+      },
+      {
+        "label": "并排对照",
+        "path": "reports/remaining-evidence/principle--book-spacing-scale/comparison.png"
+      },
+      {
+        "label": "390px · 键盘焦点与减弱动态偏好",
+        "path": "reports/remaining-evidence/principle--book-spacing-scale/narrow-keyboard.png"
+      },
+      {
+        "label": "连续操作录屏",
+        "path": "reports/remaining-evidence/principle--book-spacing-scale/interaction.webm"
+      }
+    ]
+  },
+  "coreComponent": {
+    "name": "离散工单密度步进尺",
+    "operation": "步进工单密度并读取组内、组间和外侧实际使用值。",
+    "avoid": "尺度之间缺少一致递进关系。",
+    "libraryBindings": [
+      "react-aria-components#Button",
+      "react-aria-components#Group",
+      "react-aria-components#Input",
+      "react-aria-components#Label",
+      "react-aria-components#NumberField"
+    ],
+    "stock": "react-aria-components#NumberField",
+    "stockEvidence": "React Aria NumberField"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/shared/quality-book/Spacing.jsx#SpacingTokens",
+    "report": "reports/component-interactions/index.html#rule-85",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

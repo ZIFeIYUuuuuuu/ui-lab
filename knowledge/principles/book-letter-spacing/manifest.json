@@ -1,0 +1,169 @@
+{
+  "id": "principle/book-letter-spacing",
+  "name": "只在有语境时调整字距",
+  "kind": "principle",
+  "category": "principles",
+  "componentTypes": [
+    "typography"
+  ],
+  "relatedKnowledge": [],
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 115,
+      "pdfPage": 128,
+      "sectionTitle": "有效使用字母间距",
+      "locator": "local-book:refactoring-ui-book#page=128",
+      "evidenceReference": "letter-spacing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch4",
+      "printedPage": 117,
+      "pdfPage": 130,
+      "sectionTitle": "有效使用字母间距",
+      "locator": "local-book:refactoring-ui-book#page=130",
+      "evidenceReference": "visual/uppercase-spacing",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:08:41.504Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ],
+  "evidenceLevel": "ORIGINAL_PRACTICE",
+  "reviewStatus": "pending",
+  "implementationStatus": "IMPLEMENTED",
+  "demoVerificationStatus": "VERIFIED",
+  "manifestPath": "knowledge/principles/book-letter-spacing/manifest.json",
+  "rulePath": "knowledge/principles/book-letter-spacing/rule.md",
+  "summary": "较宽正文型字体可谨慎用于紧凑大标题；拉丁全大写可给略多字距。",
+  "implementationFiles": [
+    "knowledge/principles/book-letter-spacing/implementation/Component.jsx",
+    "knowledge/principles/book-letter-spacing/examples/recommended/Demo.jsx",
+    "knowledge/principles/book-letter-spacing/implementation/styles.css",
+    "knowledge/principles/book-letter-spacing/implementation/usage-example.jsx",
+    "knowledge/shared/fieldnotes/styles.css"
+  ],
+  "libraries": [
+    {
+      "name": "@headlessui/react",
+      "version": "2.2.10",
+      "usageStatus": "INTEGRATED",
+      "registryPath": "catalog/library-registry.json"
+    }
+  ],
+  "supportedFrameworks": [
+    "React"
+  ],
+  "parameters": {
+    "operation": "选择缩写、中文与英文正文，比较各语境的实际字距。"
+  },
+  "schemaPath": "schemas/knowledge-unit.schema.json",
+  "verificationEvidence": [
+    {
+      "label": "当前版组件、依赖与相近规则",
+      "path": "reports/component-interactions/ledger.json"
+    },
+    {
+      "label": "桌面推荐和反例的操作结果",
+      "path": "reports/component-interactions/desktop-journeys.json"
+    },
+    {
+      "label": "390px 窄屏操作与触摸拖动",
+      "path": "reports/component-interactions/narrow-journeys.json"
+    },
+    {
+      "label": "详情页对照操作与另一侧状态",
+      "path": "reports/component-interactions/comparison-journeys.json"
+    },
+    {
+      "label": "早期版本 · Chrome 实际操作记录与源码哈希",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/results.json"
+    },
+    {
+      "label": "早期版本 · 推荐 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/recommended.png"
+    },
+    {
+      "label": "早期版本 · 反例 · 操作后",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/avoid.png"
+    },
+    {
+      "label": "早期版本 · 并排对照",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/comparison.png"
+    },
+    {
+      "label": "早期版本 · 390px · 键盘焦点与减弱动态偏好",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/narrow-keyboard.png"
+    },
+    {
+      "label": "早期版本 · 连续操作录屏",
+      "path": "reports/remaining-evidence/principle--book-letter-spacing/interaction.webm"
+    }
+  ],
+  "recommendedExamples": [
+    {
+      "id": "principle/book-letter-spacing/recommended",
+      "knowledgeId": "principle/book-letter-spacing",
+      "variant": "recommended",
+      "path": "knowledge/principles/book-letter-spacing/examples/recommended/index.html",
+      "sourcePath": "knowledge/principles/book-letter-spacing/examples/recommended/Demo.jsx",
+      "description": "选择缩写、中文与英文正文，比较各语境的实际字距。"
+    }
+  ],
+  "avoidExamples": [
+    {
+      "id": "principle/book-letter-spacing/avoid",
+      "knowledgeId": "principle/book-letter-spacing",
+      "variant": "avoid",
+      "path": "knowledge/principles/book-letter-spacing/examples/avoid/index.html",
+      "sourcePath": "knowledge/principles/book-letter-spacing/examples/avoid/Demo.jsx",
+      "description": "整段正文也使用标题级宽字距。"
+    }
+  ],
+  "comparisonExamples": [
+    {
+      "id": "principle/book-letter-spacing/comparison",
+      "knowledgeId": "principle/book-letter-spacing",
+      "variant": "comparison",
+      "path": "knowledge/principles/book-letter-spacing/examples/comparison/index.html",
+      "sourcePath": "knowledge/principles/book-letter-spacing/examples/comparison/Demo.jsx",
+      "description": "选择缩写、中文与英文正文，比较各语境的实际字距。 对照观察：整段正文也使用标题级宽字距。"
+    }
+  ],
+  "runtimeVersions": {
+    "@headlessui/react": "2.2.10",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "lastVerifiedAt": "2026-12-02",
+  "coreComponent": {
+    "name": "字距语境样张",
+    "operation": "选择缩写、中文与英文正文，比较各语境的实际字距。",
+    "avoid": "整段正文也使用标题级宽字距。",
+    "libraryBindings": [
+      "@headlessui/react#Listbox",
+      "@headlessui/react#ListboxButton",
+      "@headlessui/react#ListboxOption",
+      "@headlessui/react#ListboxOptions"
+    ],
+    "stock": "@headlessui/react#Listbox",
+    "stockEvidence": "Headless UI Listbox"
+  },
+  "componentVerification": {
+    "coreDeclaration": "knowledge/principles/book-letter-spacing/implementation/Component.jsx#TrackingSpecimen",
+    "report": "reports/component-interactions/index.html#rule-97",
+    "scope": [
+      "desktop",
+      "narrow",
+      "comparison"
+    ]
+  }
+}

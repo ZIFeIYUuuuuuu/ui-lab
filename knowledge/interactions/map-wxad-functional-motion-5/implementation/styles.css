@@ -1,0 +1,7 @@
+@import "../../../shared/fieldnotes/styles.css";
+.press-choices button { transition: transform 90ms ease-out; }
+.press-choices button:active { transform: scale(.94); }
+.press-page { min-height: 4em; margin-top: 12px; }
+@media (prefers-reduced-motion: reduce) {
+  .press-choices button:active { transform: none; outline: 2px solid currentColor; }
+}

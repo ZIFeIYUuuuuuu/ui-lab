@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="icon" href="/workbench/mark.png"><title>夜航采声 · 组件变体研究</title><link rel="stylesheet" href="./chat.css?edition=ensemble"></head>
+<body>
+<header><a href="../#life"><img src="/workbench/mark.png" alt=""> UI Lab</a><h1>夜航采声<span> / </span>组件变体研究</h1></header>
+<main><div class="viewport" role="img" aria-label="夜航采声的组件演示。镜头拉远并固定，先由单个组件换样，再由多个组件同时变化，最后全部组件以相同速度错开换样。">
+<div class="camera"><div class="board">
+<div class="tile notice"><i>✧</i><div><strong>码头的雨声已完成降噪</strong><p>现场录音 · 南岸栈桥 · 22:14</p></div></div>
+<section class="chat tile"><div class="top"><b class="symbol">◬</b><strong>夜航听音室</strong><small class="badge">LIVE</small><span class="tools">◷　＋</span></div>
+<div class="answer"><small class="speaker">阿禾</small><span>桥洞里有两层回声。戴上耳机，能听见水滴落在铁栏上。</span></div>
+<div class="question">先听桥下那段吧。</div><small class="stamp">已读</small>
+<div class="composer"><span class="placeholder">留一条听感…</span><span class="clip"><svg width="15" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m8 13 6-6a2.5 2.5 0 0 1 3.5 3.5l-8 8a4.5 4.5 0 0 1-6.4-6.4L12 3a6 6 0 0 1 8.5 8.5l-8 8"/></svg></span><span class="send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 17-7-6 18-3-8-8-3Zm8 3 9-10"/></svg><b>发送</b></span></div></section>
+<section class="tile settings"><small class="eyeline">监听台</small><label>采样位置</label><div class="field">南岸 · 桥下</div><label>声道</label><div class="field">立体声 <em>⌄</em></div><div class="switches"><b>◉</b><i></i><b>◌</b></div><label>监听增益 <em>70%</em></label><div class="track"><i></i></div><div class="segments"><b>原声</b>　 降噪　 人声</div></section>
+<section class="tile editor"><i class="pencil">✎</i><h2>声音手记</h2><label>片段标题</label><div class="field">末班渡轮</div><label>现场笔记</label><div class="field area">汽笛退到河面尽头，绳索还在轻轻敲船舷。</div><div class="private"><strong>保留底噪</strong><i></i><p>耳机试听时混入原始环境声</p></div><div class="actions"><b>搁置</b><b>收录</b></div></section>
+<div class="aux pills"><b>◁ 独听</b><b>＋ 入队</b><b>标记</b></div>
+<div class="tile bottom icons"><strong>剪辑工具</strong><div>＋　↗　✎　◷</div><div>◈　☆　⌕　✓</div></div>
+<div class="tile bottom menu"><strong>片段索引</strong><p>01　雨打铁栏</p><p>02　引擎低鸣</p></div>
+<div class="tile bottom files"><strong>声音母带</strong><p><b>WAV</b>　south-pier_07.wav</p></div>
+<div class="tile bottom delete"><strong>交班备忘</strong><p>清晨五点补录退潮声</p><b>待录</b></div>
+<section class="tile module meter"><h3>立体声电平</h3><div class="channels"><div><b>L</b><i></i></div><div><b>R</b><i></i></div></div></section>
+<section class="tile module transport"><h3>回听控制</h3><div class="deck"><small>◂◂</small><b>▶</b><small>▸▸</small></div></section>
+<section class="tile module counter"><h3>录制时长</h3><div class="digits">02:47<span>.08</span></div></section>
+<section class="tile module markers"><h3>标记轨</h3><div class="marker-strip"><b>①</b><i></i><b>②</b><i></i><b>③</b></div></section>
+<section class="tile module tracks"><h3>轨道分配</h3><div class="routing"><b>01　近场</b><b>02　环境</b></div></section>
+</div></div></div></main>
+<footer><button id="play" type="button">暂停</button><input id="time" type="range" min="0" max="14000" value="0" step="1" aria-label="播放进度"><output id="clock">0.0 s</output><button id="speed" type="button" title="切换播放速度" aria-label="切换播放速度">1×</button><button id="again" aria-label="从头重播">↺</button></footer>
+<script type="module" src="./chat.js?edition=phased"></script></body></html>

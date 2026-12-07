@@ -1,0 +1,91 @@
+{
+  "originalRecord": {
+    "id": "principle/book-level-up",
+    "name": "观察意外的决定并重建验证",
+    "kind": "principle",
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "componentTypes": [],
+    "sourceComponentTypes": [],
+    "description": "遇到优秀设计时找自己想不到的决定，独立重建一小段，再比较线高、裁切、阴影和字距。",
+    "rationale": "主动诊断差异会让原本只能感受的设计判断变得可描述。",
+    "applicableScenarios": [
+      "练习和团队走查"
+    ],
+    "unsuitableScenarios": [
+      "作品只作研究；应用到产品前重新核对可访问性和任务条件"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "relatedComponents": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch9",
+        "printedPage": 216,
+        "pdfPage": 232,
+        "sectionTitle": "提升等级",
+        "locator": "local-book:refactoring-ui-book#page=232",
+        "evidenceReference": "level-up",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      },
+      {
+        "sourceType": "BOOK",
+        "sourceId": "refactoring-ui-book",
+        "author": "Adam Wathan & Steve Schoger",
+        "chapterId": "ch9",
+        "printedPage": 218,
+        "pdfPage": 235,
+        "sectionTitle": "提升等级",
+        "locator": "local-book:refactoring-ui-book#page=235",
+        "evidenceReference": "visual/rebuild-details",
+        "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+        "extractedAt": "2026-11-21T17:06:26.909Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "4e129191f281bac15c7cab98f1f91024f944b52c392674bebe12f75ac1457977",
+    "version": 1,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch9",
+      "printedPage": 216,
+      "pdfPage": 232,
+      "sectionTitle": "提升等级",
+      "locator": "local-book:refactoring-ui-book#page=232",
+      "evidenceReference": "level-up",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    },
+    {
+      "sourceType": "BOOK",
+      "sourceId": "refactoring-ui-book",
+      "author": "Adam Wathan & Steve Schoger",
+      "chapterId": "ch9",
+      "printedPage": 218,
+      "pdfPage": 235,
+      "sectionTitle": "提升等级",
+      "locator": "local-book:refactoring-ui-book#page=235",
+      "evidenceReference": "visual/rebuild-details",
+      "contentHash": "0e7270d23280dc44efbdc7a6646d5175ee0d07d9e663cff6261c26623de8abc6",
+      "extractedAt": "2026-11-21T17:06:26.909Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

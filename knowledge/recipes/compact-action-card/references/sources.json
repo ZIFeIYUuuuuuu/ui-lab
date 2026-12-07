@@ -1,0 +1,267 @@
+{
+  "originalRecord": {
+    "id": "recipe/compact-action-card",
+    "kind": "recipe",
+    "name": "紧凑工作台中的可操作卡片",
+    "evidenceLevel": "PRINCIPLE_DERIVED",
+    "componentTypes": [
+      "card"
+    ],
+    "targetComponent": "card",
+    "targetScenario": "多个相邻卡片都是可进入的条目，默认视觉需要克制。",
+    "principles": [
+      "principle/action-hierarchy"
+    ],
+    "patterns": [],
+    "interactions": [
+      "interaction/hover-fill"
+    ],
+    "techniques": [],
+    "confidence": "medium",
+    "constraints": [
+      "同组卡片用途一致，具有清晰主入口。跨行或异高时先对照静态反馈，出组后清除背景。"
+    ],
+    "accessibilityRules": [
+      "使用可聚焦的链接或按钮作为主入口。支持无指针与减弱动效。"
+    ],
+    "implementationHints": [
+      "先区分标题和辅助信息，再从较小的缩放幅度试起；只改变装饰层，键盘可单独操作内嵌命令。"
+    ],
+    "analysis": {
+      "evidenceLevel": "PRINCIPLE_DERIVED",
+      "designRationale": {
+        "problemBeingSolved": "密集列表里的卡片既要容易区分，又不能因悬停使标题和图像晃动。",
+        "designReasoning": "用内容层级表达信息，用更弱的共享背景表达指针目标。组合跨文章，需在卡片的实际尺寸下试验。",
+        "expectedOutcome": "组内反馈可见，内容的阅读位置稳定。"
+      },
+      "tradeOffs": {
+        "advantages": [
+          "保持内容稳定并提供组关系。"
+        ],
+        "disadvantages": [
+          "大间距、跨行或异高时过渡容易跳跃。"
+        ],
+        "implementationCost": "为卡片几何、换行和失焦建立回退。",
+        "structuralConstraints": [
+          "只有同一用途和明确主入口的相邻卡片可共用背景。"
+        ],
+        "performanceRisks": [
+          "图片加载后需要更新几何，避免反复在绘制间读取。"
+        ],
+        "accessibilityRisks": [
+          "嵌套操作不能被整卡链接盖住；保留独立焦点。"
+        ]
+      },
+      "applicability": {
+        "suitableScenarios": [
+          "用途一致的紧凑列表卡片。"
+        ],
+        "unsuitableScenarios": [
+          "独立内容卡、跨行密集网格、含复杂嵌套操作。"
+        ],
+        "prerequisites": [
+          "静态层级可读，确认主入口和二级操作。"
+        ],
+        "componentTypes": [
+          "card"
+        ],
+        "projectConstraints": [
+          "大卡片从更接近原尺寸的背景比例试起；越组即回到静态。"
+        ]
+      }
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "refactoring-ui",
+        "articleId": "refactoring-ui/7-practical-tips",
+        "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "author": "Adam Wathan & Steve Schoger",
+        "section": "1. Use color and weight to create hierarchy instead of size",
+        "sectionId": "hierarchy",
+        "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "verification": "public-index",
+        "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "refactoring-ui",
+        "articleId": "refactoring-ui/7-practical-tips",
+        "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "author": "Adam Wathan & Steve Schoger",
+        "section": "7. Not every button needs a background color",
+        "sectionId": "actions",
+        "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+        "verification": "public-index",
+        "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "悬浮填充 HoverFill",
+        "sectionId": "悬浮填充-hoverfill",
+        "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
+        "verification": "article",
+        "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "共享背景",
+        "sectionId": "共享背景",
+        "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+        "verification": "article",
+        "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "作为轻量卡片",
+        "sectionId": "作为轻量卡片",
+        "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
+        "verification": "article",
+        "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "作为轻量输入框",
+        "sectionId": "作为轻量输入框",
+        "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+        "verification": "article",
+        "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      },
+      {
+        "sourceId": "wxad",
+        "articleId": "wxad/springen",
+        "articleUrl": "https://wxad.design/abc/springen",
+        "author": "Aragakey.",
+        "section": "标签页 Tabs",
+        "sectionId": "标签页-tabs",
+        "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+        "verification": "article",
+        "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+        "extractedAt": "2026-11-20T12:13:08.800Z",
+        "evidenceLevel": "PRINCIPLE_DERIVED"
+      }
+    ],
+    "contentHash": "9136e360bf3087c22bb94c831a7952c8d21e5eaca4e7c4b803cae9caee868d23",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "1. Use color and weight to create hierarchy instead of size",
+      "sectionId": "hierarchy",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "52e1fdd7babad1403951a2dabe2f641bec98902efe62b1c244337360251bca10",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "refactoring-ui",
+      "articleId": "refactoring-ui/7-practical-tips",
+      "articleUrl": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "author": "Adam Wathan & Steve Schoger",
+      "section": "7. Not every button needs a background color",
+      "sectionId": "actions",
+      "locator": "https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886",
+      "verification": "public-index",
+      "sectionHash": "a25ccc307ac0be23d0a6017514e47995fb0905346fe1a2539c90630c3bc41bfc",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "悬浮填充 HoverFill",
+      "sectionId": "悬浮填充-hoverfill",
+      "locator": "https://wxad.design/abc/springen#%E6%82%AC%E6%B5%AE%E5%A1%AB%E5%85%85-hoverfill",
+      "verification": "article",
+      "sectionHash": "d85a607a03ea60c84a26590aa8f9e4fe732609636644e07ef29b20811b605aef",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "共享背景",
+      "sectionId": "共享背景",
+      "locator": "https://wxad.design/abc/springen#%E5%85%B1%E4%BA%AB%E8%83%8C%E6%99%AF",
+      "verification": "article",
+      "sectionHash": "9ed30b3335cd2014eed464cdf671c67668b66635d621e03ab9ae065edee1a0ce",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量卡片",
+      "sectionId": "作为轻量卡片",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E5%8D%A1%E7%89%87",
+      "verification": "article",
+      "sectionHash": "8c43040dbd2562f7f880665b178322bb683f2b33eb54f8b408a25539ff69f054",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "作为轻量输入框",
+      "sectionId": "作为轻量输入框",
+      "locator": "https://wxad.design/abc/springen#%E4%BD%9C%E4%B8%BA%E8%BD%BB%E9%87%8F%E8%BE%93%E5%85%A5%E6%A1%86",
+      "verification": "article",
+      "sectionHash": "408dc8e5cc1590676f55f8516fe7754badf3d0c4be395bbb2d07e7a87577839d",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    },
+    {
+      "sourceId": "wxad",
+      "articleId": "wxad/springen",
+      "articleUrl": "https://wxad.design/abc/springen",
+      "author": "Aragakey.",
+      "section": "标签页 Tabs",
+      "sectionId": "标签页-tabs",
+      "locator": "https://wxad.design/abc/springen#%E6%A0%87%E7%AD%BE%E9%A1%B5-tabs",
+      "verification": "article",
+      "sectionHash": "7776392cf808c56286a3934748243b2eb634ee724d932c5859ba8f6373c2cef7",
+      "extractedAt": "2026-11-20T12:13:08.800Z",
+      "evidenceLevel": "PRINCIPLE_DERIVED"
+    }
+  ]
+}

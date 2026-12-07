@@ -1,0 +1,68 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-developing-taste-3",
+    "name": "描述可复验的设计因果",
+    "componentTypes": [],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "design-principles",
+      "applicability": "团队需要积累可迁移的评审标准",
+      "implementation": "对比同任务的真实方案，写明不同对象、状态及用户代价。",
+      "tradeOff": "评价会受经验和场景影响，需要实际反馈校正。",
+      "counterexample": "凭个人风格偏好否决更容易操作的方案。"
+    },
+    "kind": "principle",
+    "description": "作者建议把模糊的好坏判断拆解成可理解的模式与理由，并持续实践。",
+    "rationale": "对比同任务的真实方案，写明不同对象、状态及用户代价。",
+    "applicableScenarios": [
+      "团队需要积累可迁移的评审标准"
+    ],
+    "unsuitableScenarios": [
+      "凭个人风格偏好否决更容易操作的方案。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/developing-taste",
+        "articleUrl": "https://emilkowal.ski/ui/developing-taste",
+        "author": "Emil Kowalski",
+        "section": "Think about why you like something",
+        "sectionId": "think-about-why-you-like-something",
+        "locator": "https://emilkowal.ski/ui/developing-taste#think-about-why-you-like-something",
+        "verification": "article",
+        "sectionHash": "77fc2db69afbda062bec3e44f6baa008548abc542c9b9b4d9e6036c46475b191",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "408322c30ad7cb80ae6279bfe3d93ff5b3f582ca423c77b9ef2b4c283cc2b14d",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/developing-taste",
+      "articleUrl": "https://emilkowal.ski/ui/developing-taste",
+      "author": "Emil Kowalski",
+      "section": "Think about why you like something",
+      "sectionId": "think-about-why-you-like-something",
+      "locator": "https://emilkowal.ski/ui/developing-taste#think-about-why-you-like-something",
+      "verification": "article",
+      "sectionHash": "77fc2db69afbda062bec3e44f6baa008548abc542c9b9b4d9e6036c46475b191",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

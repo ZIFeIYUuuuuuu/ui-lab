@@ -1,0 +1,29 @@
+{
+  "id": "pattern/book-empty",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 创建第一份本地校样，再搜索",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 创建第一份本地校样，再搜索",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/patterns/book-empty/implementation/Component.jsx": "cf380ca403611ecfe6dfda320684e80e390a9aa491767d0436e2f03dc3537833",
+    "knowledge/patterns/book-empty/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/patterns/book-empty/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/shared/fieldnotes/book-feature-first.jsx": "23a9223705335496820817251a4fa2c2912ad993f0b1b61652b893483683558d",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}

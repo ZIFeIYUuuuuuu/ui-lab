@@ -1,0 +1,71 @@
+{
+  "originalRecord": {
+    "id": "principle/map-emil-you-dont-need-animations-3",
+    "name": "高频入口优先考虑立即反馈",
+    "componentTypes": [
+      "button",
+      "input"
+    ],
+    "evidenceLevel": "ORIGINAL_PRACTICE",
+    "mapGuidance": {
+      "topic": "motion-principles",
+      "applicability": "键盘高频调用、逐项浏览和实时输入",
+      "implementation": "用任务频率与是否需要解释空间变更做决策，默认先比较瞬时状态切换。",
+      "tradeOff": "即时切换效率高，复杂结构变化可能需要更短的定位提示。",
+      "counterexample": "把首次 onboarding 的大幅入场复用到每次打开的命令面板。"
+    },
+    "kind": "principle",
+    "description": "作者以常用命令入口即时打开为例，说明用户使用越频繁，反复等待越容易造成负担。",
+    "rationale": "用任务频率与是否需要解释空间变更做决策，默认先比较瞬时状态切换。",
+    "applicableScenarios": [
+      "键盘高频调用、逐项浏览和实时输入"
+    ],
+    "unsuitableScenarios": [
+      "把首次 onboarding 的大幅入场复用到每次打开的命令面板。"
+    ],
+    "relatedComponents": [],
+    "fieldEvidenceLevels": {
+      "rationale": "PRINCIPLE_DERIVED",
+      "applicableScenarios": "PRINCIPLE_DERIVED",
+      "unsuitableScenarios": "PRINCIPLE_DERIVED",
+      "mapGuidance": "PRINCIPLE_DERIVED"
+    },
+    "sourceReferences": [
+      {
+        "sourceId": "emil",
+        "articleId": "emil/you-dont-need-animations",
+        "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+        "author": "Emil Kowalski",
+        "section": "Frequency of use",
+        "sectionId": "frequency-of-use",
+        "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+        "verification": "article",
+        "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+        "extractedAt": "2026-11-23T13:00:27.383Z",
+        "evidenceLevel": "ORIGINAL_PRACTICE"
+      }
+    ],
+    "contentHash": "4a3caff1b2bd04d0312844c6977daec7feceaf03ccd18b2a30d5e2a724774428",
+    "version": 2,
+    "review": {
+      "status": "pending",
+      "reviewedAt": null,
+      "note": null
+    }
+  },
+  "sourceReferences": [
+    {
+      "sourceId": "emil",
+      "articleId": "emil/you-dont-need-animations",
+      "articleUrl": "https://emilkowal.ski/ui/you-dont-need-animations",
+      "author": "Emil Kowalski",
+      "section": "Frequency of use",
+      "sectionId": "frequency-of-use",
+      "locator": "https://emilkowal.ski/ui/you-dont-need-animations#frequency-of-use",
+      "verification": "article",
+      "sectionHash": "bfec33db64b8c259f5092a4b736d96aadb0cba6ea8a8dd94350a63dff88ff7d6",
+      "extractedAt": "2026-11-23T13:00:27.383Z",
+      "evidenceLevel": "ORIGINAL_PRACTICE"
+    }
+  ]
+}

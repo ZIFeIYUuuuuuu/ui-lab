@@ -1,0 +1,29 @@
+{
+  "id": "principle/book-overlap",
+  "browser": "158.0.8127.37",
+  "results": [
+    {
+      "scenario": "recommended · 展开跨区卡片",
+      "status": "PASS"
+    },
+    {
+      "scenario": "avoid · 展开跨区卡片",
+      "status": "PASS"
+    },
+    {
+      "scenario": "comparison · 两侧真实组件挂载",
+      "status": "PASS"
+    },
+    {
+      "scenario": "390px · 减弱动态偏好 · 键盘进入案例及页面宽度",
+      "status": "PASS"
+    }
+  ],
+  "sourceHashes": {
+    "knowledge/principles/book-overlap/implementation/Component.jsx": "cbe873181e0d08e8db6b6ae4b4e8ed004d1079daa1e07cd73854741b15cd669b",
+    "knowledge/principles/book-overlap/implementation/styles.css": "39c251274187127b12eaf781fa5fbfd56576913d8a89a23a5f110d001892bd31",
+    "knowledge/principles/book-overlap/implementation/usage-example.jsx": "528207de97119f86c2f2b05855e7be06c8267d986915e007da10fe93a6d4de47",
+    "knowledge/shared/fieldnotes/book-overlap.jsx": "a6f4ba7ce2233e7aad4c69851005994469838ae76e6b811ef624e162490ce252",
+    "knowledge/shared/fieldnotes/styles.css": "5dcca8db8e75177ff282fa91820bfe7ab6c829b481facfd39ad9570fcfa82d48"
+  }
+}
