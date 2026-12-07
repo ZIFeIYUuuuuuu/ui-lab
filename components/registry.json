@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "categoriesFile": "components/categories.json",
+  "tokensFile": "components/tokens.css",
+  "schemaFile": "schemas/component-item.schema.json",
+  "policy": {
+    "bannedMonolithicFrameworks": [
+      "antd",
+      "@mui/material",
+      "@mui/x-data-grid",
+      "@mantine/core",
+      "@mantine/form",
+      "@mantine/hooks",
+      "@mantine/spotlight",
+      "@mantine/dropzone",
+      "@mantine/tiptap",
+      "@ionic/react"
+    ],
+    "preferredLightweightDependencies": [
+      "@radix-ui/*",
+      "react-aria-components",
+      "@ariakit/react",
+      "@headlessui/react",
+      "@floating-ui/react",
+      "motion",
+      "@use-gesture/react",
+      "@dnd-kit/core",
+      "@dnd-kit/sortable",
+      "cmdk",
+      "sonner",
+      "vaul",
+      "embla-carousel-react",
+      "@tanstack/react-table",
+      "@tanstack/react-virtual"
+    ]
+  },
+  "items": []
+}

@@ -1,0 +1,87 @@
+/* UI Lab Component Library — Unified Design Tokens
+ * All production and replicated components consume these tokens so they can
+ * preview consistently and adapt cleanly when migrated into host projects.
+ */
+:root {
+  /* Surfaces */
+  --ui-bg: #ffffff;
+  --ui-surface: #f7f7f8;
+  --ui-surface-elevated: #ffffff;
+  --ui-overlay: rgba(15, 17, 21, 0.45);
+
+  /* Text & Foreground */
+  --ui-fg: #111318;
+  --ui-fg-muted: #5a6070;
+  --ui-fg-subtle: #8b91a0;
+
+  /* Borders */
+  --ui-border: rgba(17, 19, 24, 0.12);
+  --ui-border-strong: rgba(17, 19, 24, 0.24);
+
+  /* Accent */
+  --ui-accent: #111318;
+  --ui-accent-fg: #ffffff;
+  --ui-danger: #c9342b;
+  --ui-danger-fg: #ffffff;
+  --ui-success: #1f7a53;
+  --ui-success-fg: #ffffff;
+
+  /* Typography */
+  --ui-font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Segoe UI", sans-serif;
+  --ui-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
+  --ui-text-xs: 0.75rem;
+  --ui-text-sm: 0.875rem;
+  --ui-text-md: 0.9375rem;
+  --ui-text-lg: 1.125rem;
+
+  /* Spacing */
+  --ui-space-1: 4px;
+  --ui-space-2: 8px;
+  --ui-space-3: 12px;
+  --ui-space-4: 16px;
+  --ui-space-5: 24px;
+  --ui-space-6: 32px;
+
+  /* Radius */
+  --ui-radius-sm: 6px;
+  --ui-radius-md: 10px;
+  --ui-radius-lg: 16px;
+  --ui-radius-pill: 9999px;
+
+  /* Elevation */
+  --ui-shadow-sm: 0 1px 2px rgba(17, 19, 24, 0.06);
+  --ui-shadow-md: 0 8px 24px rgba(17, 19, 24, 0.10);
+  --ui-shadow-lg: 0 20px 48px rgba(17, 19, 24, 0.16);
+
+  /* Motion */
+  --ui-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ui-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ui-duration-fast: 140ms;
+  --ui-duration-normal: 240ms;
+  --ui-duration-slow: 360ms;
+}
+
+[data-ui-theme="dark"] {
+  --ui-bg: #0c0d10;
+  --ui-surface: #15171c;
+  --ui-surface-elevated: #1c1f26;
+  --ui-overlay: rgba(0, 0, 0, 0.65);
+
+  --ui-fg: #f4f5f7;
+  --ui-fg-muted: #a1a7b5;
+  --ui-fg-subtle: #6f7687;
+
+  --ui-border: rgba(255, 255, 255, 0.12);
+  --ui-border-strong: rgba(255, 255, 255, 0.24);
+
+  --ui-accent: #f4f5f7;
+  --ui-accent-fg: #0c0d10;
+  --ui-danger: #ef5350;
+  --ui-danger-fg: #ffffff;
+  --ui-success: #34b37a;
+  --ui-success-fg: #0c0d10;
+
+  --ui-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --ui-shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --ui-shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.6);
+}

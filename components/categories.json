@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "description": "UI Lab 组件库标准货架总表：5 大板块、27 个标准品类，统一承接开源轻量复用、知识库交互实现与高审美材质复刻。",
+  "groups": [
+    {
+      "id": "controls",
+      "label": "Controls",
+      "zhLabel": "基础交互控件",
+      "description": "高频原子交互单元，以轻量无样式开源原语复用为主，重点验收无障碍、键盘操作与微状态反馈。"
+    },
+    {
+      "id": "overlays-navigation",
+      "label": "Overlays & Navigation",
+      "zhLabel": "浮层、反馈与导航",
+      "description": "与前端设计知识库结合最深的一层，开源复用与复刻混搭，重点验收手势仲裁、层级、焦点与时序。"
+    },
+    {
+      "id": "content-blocks",
+      "label": "Content & Blocks",
+      "zhLabel": "内容展示与业务区块",
+      "description": "真实页面中承载信息密度与布局结构的核心区块，适合多变体对比与替换。"
+    },
+    {
+      "id": "motion-transitions",
+      "label": "Motion & Transitions",
+      "zhLabel": "交互动效与过渡机制",
+      "description": "跨组件、跨状态的动效与物理交互机制，直接对接动效词库与复刻 Skill。"
+    },
+    {
+      "id": "craft-materials",
+      "label": "Craft & Materials",
+      "zhLabel": "审美、材质与创意微交互",
+      "description": "零依赖或极轻依赖的高表现力作品（如 WebGL2/GLSL 液态玻璃、光学材质、指针受力与趣味微交互）。"
+    }
+  ],
+  "categories": [
+    {
+      "id": "button",
+      "group": "controls",
+      "label": "Button / Action",
+      "zhLabel": "按钮与操作组",
+      "defaultStrategy": "hybrid",
+      "description": "主次视觉层级、悬浮扫色（HoverFill）、防误触确认、加载与成功态形变。",
+      "relatedComponentTypes": ["button"]
+    },
+    {
+      "id": "tabs",
+      "group": "controls",
+      "label": "Tabs / Segmented",
+      "zhLabel": "选项卡与分段切换",
+      "defaultStrategy": "open-source-first",
+      "description": "共享滑块或下划线过渡、键盘方向键漫游焦点与状态保持。",
+      "relatedComponentTypes": ["tabs"]
+    },
+    {
+      "id": "input",
+      "group": "controls",
+      "label": "Input / Search",
+      "zhLabel": "输入框与检索栏",
+      "defaultStrategy": "open-source-first",
+      "description": "浮动标签、实时校验、快捷清空与 AI 对话/Prompt 输入框。",
+      "relatedComponentTypes": ["input", "form"]
+    },
+    {
+      "id": "select",
+      "group": "controls",
+      "label": "Select / Combobox",
+      "zhLabel": "选择器与下拉搜索",
+      "defaultStrategy": "open-source-first",
+      "description": "单选/多选下拉、模糊检索、分组选项与键盘完整导航。",
+      "relatedComponentTypes": ["select", "dropdown"]
+    },
+    {
+      "id": "toggle",
+      "group": "controls",
+      "label": "Switch / Checkbox / Radio",
+      "zhLabel": "开关、勾选与单选",
+      "defaultStrategy": "open-source-first",
+      "description": "物理弹性开关、三态复选框、卡片式单选组。",
+      "relatedComponentTypes": ["checkbox", "radio"]
+    },
+    {
+      "id": "slider",
+      "group": "controls",
+      "label": "Slider / Range / Wheel",
+      "zhLabel": "滑块、范围与拨轮",
+      "defaultStrategy": "hybrid",
+      "description": "范围滑块、刻度吸附与滚轮选档器（Wheel Picker）。",
+      "relatedComponentTypes": ["slider"]
+    },
+    {
+      "id": "badge-avatar",
+      "group": "controls",
+      "label": "Badge / Tag / Avatar",
+      "zhLabel": "徽标、标签与头像",
+      "defaultStrategy": "open-source-first",
+      "description": "状态指示徽标、可删标签组与头像堆叠展示。",
+      "relatedComponentTypes": ["avatar"]
+    },
+    {
+      "id": "drawer",
+      "group": "overlays-navigation",
+      "label": "Drawer / Sheet",
+      "zhLabel": "抽屉与底单",
+      "defaultStrategy": "hybrid",
+      "description": "跟手拖拽与滚动仲裁、多停点、悬浮圆角抽屉、多层级嵌套横移抽屉。",
+      "relatedComponentTypes": ["drawer"]
+    },
+    {
+      "id": "dialog",
+      "group": "overlays-navigation",
+      "label": "Dialog / Modal",
+      "zhLabel": "对话框与弹窗",
+      "defaultStrategy": "open-source-first",
+      "description": "触发坐标起点展开、焦点陷阱、嵌套确认弹窗与 Esc 返回。",
+      "relatedComponentTypes": ["dialog"]
+    },
+    {
+      "id": "toast",
+      "group": "overlays-navigation",
+      "label": "Toast / Notification",
+      "zhLabel": "轻提示与通知",
+      "defaultStrategy": "hybrid",
+      "description": "堆叠展开通知（Sonner）、可撤销操作条、灵动岛/胶囊形变提示。",
+      "relatedComponentTypes": ["toast"]
+    },
+    {
+      "id": "popover-menu",
+      "group": "overlays-navigation",
+      "label": "Popover / Dropdown / Context Menu",
+      "zhLabel": "气泡与菜单",
+      "defaultStrategy": "open-source-first",
+      "description": "防溢出智能定位、子菜单安全三角区域与右键上下文菜单。",
+      "relatedComponentTypes": ["popover", "dropdown"]
+    },
+    {
+      "id": "tooltip",
+      "group": "overlays-navigation",
+      "label": "Tooltip / Hover Card",
+      "zhLabel": "悬浮提示与预览卡",
+      "defaultStrategy": "open-source-first",
+      "description": "单浮层共享身份、首次显隐延迟与相邻切换零延迟。",
+      "relatedComponentTypes": ["tooltip"]
+    },
+    {
+      "id": "command",
+      "group": "overlays-navigation",
+      "label": "Command Palette / Spotlight",
+      "zhLabel": "命令面板",
+      "defaultStrategy": "open-source-first",
+      "description": "快捷键瞬时打开零丢字、模糊检索与多级动作流。",
+      "relatedComponentTypes": ["navigation", "input"]
+    },
+    {
+      "id": "navigation",
+      "group": "overlays-navigation",
+      "label": "Navigation / Navbar / Sidebar / Dock",
+      "zhLabel": "导航、侧栏与底栏",
+      "defaultStrategy": "hybrid",
+      "description": "聚散悬浮顶栏、磁吸 Dock、可折叠侧栏与路径导航。",
+      "relatedComponentTypes": ["navigation", "sidebar"]
+    },
+    {
+      "id": "card",
+      "group": "content-blocks",
+      "label": "Card / Bento",
+      "zhLabel": "卡片与便当盒布局",
+      "defaultStrategy": "hybrid",
+      "description": "信息密度变体、图文卡片、倾斜光效卡与 Bento 网格布局。",
+      "relatedComponentTypes": ["card", "image-card", "product-card", "grid"]
+    },
+    {
+      "id": "gallery",
+      "group": "content-blocks",
+      "label": "Gallery / Lightbox / Carousel",
+      "zhLabel": "图册、灯箱与轮播",
+      "defaultStrategy": "hybrid",
+      "description": "缩略图到大图共享元素展开、拖拽轮播、前后对比滑块与图片裁切。",
+      "relatedComponentTypes": ["gallery", "image-card"]
+    },
+    {
+      "id": "toolbar",
+      "group": "content-blocks",
+      "label": "Toolbar / Floating Bar",
+      "zhLabel": "工具栏与悬浮操作条",
+      "defaultStrategy": "hybrid",
+      "description": "选中态悬浮条、动态工具坞与画布控制条。",
+      "relatedComponentTypes": ["button", "navigation"]
+    },
+    {
+      "id": "data-list",
+      "group": "content-blocks",
+      "label": "List / Data Table / Virtual Grid",
+      "zhLabel": "列表与数据表格",
+      "defaultStrategy": "open-source-first",
+      "description": "排序筛选、拖拽排序（Sortable）、左滑操作与虚拟滚动。",
+      "relatedComponentTypes": ["table", "data-display", "dashboard"]
+    },
+    {
+      "id": "empty-loading",
+      "group": "content-blocks",
+      "label": "Empty / Loading / Skeleton",
+      "zhLabel": "空状态、加载与骨架屏",
+      "defaultStrategy": "hybrid",
+      "description": "可恢复引导空状态、流光骨架屏与微交互进度反馈。",
+      "relatedComponentTypes": ["empty-state"]
+    },
+    {
+      "id": "hero",
+      "group": "content-blocks",
+      "label": "Hero / Landing Section",
+      "zhLabel": "首屏与展示区块",
+      "defaultStrategy": "craft-replication",
+      "description": "开屏叙事、交互式产品演示区与特性对比展示区块。",
+      "relatedComponentTypes": ["hero", "typography"]
+    },
+    {
+      "id": "shared-transition",
+      "group": "motion-transitions",
+      "label": "Shared Element / Layout Transition",
+      "zhLabel": "共享元素与布局过渡",
+      "defaultStrategy": "hybrid",
+      "description": "列表到详情平滑变形、卡片展开与容器尺寸自适应（FLIP / layoutId）。",
+      "relatedComponentTypes": ["card", "gallery", "dialog"]
+    },
+    {
+      "id": "gesture-physics",
+      "group": "motion-transitions",
+      "label": "Gesture / Drag & Physics",
+      "zhLabel": "手势、拖拽与物理惯性",
+      "defaultStrategy": "hybrid",
+      "description": "橡皮筋阻尼、释放惯性、越界回弹与缩放平移。",
+      "relatedComponentTypes": ["drawer", "slider", "gallery"]
+    },
+    {
+      "id": "scroll-reveal",
+      "group": "motion-transitions",
+      "label": "Scroll & Reveal",
+      "zhLabel": "滚动叙事与视差",
+      "defaultStrategy": "hybrid",
+      "description": "滚动驱动变形、吸顶过渡、视差层叠与分步入场。",
+      "relatedComponentTypes": ["hero", "navigation"]
+    },
+    {
+      "id": "liquid-glass",
+      "group": "craft-materials",
+      "label": "Liquid Glass & Optical Materials",
+      "zhLabel": "液态玻璃与光学材质",
+      "defaultStrategy": "craft-replication",
+      "description": "WebGL2/GLSL 曲面玻璃折射、RGB 色散、菲涅尔反射与金属光泽。",
+      "relatedComponentTypes": ["design-system", "color-system"]
+    },
+    {
+      "id": "cursor-pointer",
+      "group": "craft-materials",
+      "label": "Cursor & Pointer Effects",
+      "zhLabel": "光标与指针交互",
+      "defaultStrategy": "craft-replication",
+      "description": "磁吸按钮、聚光灯照明与点阵/流体指针受力反馈。",
+      "relatedComponentTypes": ["button", "card"]
+    },
+    {
+      "id": "generative-canvas",
+      "group": "craft-materials",
+      "label": "Generative Backgrounds & Shaders",
+      "zhLabel": "动态背景与着色器画布",
+      "defaultStrategy": "craft-replication",
+      "description": "点阵波浪、噪点渐变、流场与音频响应式画布。",
+      "relatedComponentTypes": ["hero", "color-system"]
+    },
+    {
+      "id": "signature-micro",
+      "group": "craft-materials",
+      "label": "Delight & Signature Micro-interactions",
+      "zhLabel": "签名级微交互与趣味彩蛋",
+      "defaultStrategy": "craft-replication",
+      "description": "拟物旋钮/开关、变形图标、弧形/动态排字、粒子与声音反馈。",
+      "relatedComponentTypes": ["button", "typography"]
+    }
+  ]
+}

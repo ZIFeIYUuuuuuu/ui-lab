@@ -7,6 +7,7 @@
     "workbench": "node scripts/dev.mjs --port 5783 --strictPort",
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate-knowledge.mjs",
+    "validate:components": "node scripts/validate-components.mjs",
     "verify:browser": "node scripts/verify-browser.mjs"
   },
   "dependencies": {
