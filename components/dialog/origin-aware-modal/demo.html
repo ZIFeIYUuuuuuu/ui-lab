@@ -63,11 +63,16 @@
       dd {
         font-family: var(--ui-font-mono);
       }
+      body {background:var(--ui-surface)}
+      header {justify-content:space-between;align-items:center;padding-block:12px;border-bottom:1px solid var(--ui-border);font-size:14px}
+      #theme,kbd {background:var(--ui-bg);color:inherit;border:1px solid var(--ui-border);border-radius:24px;padding:8px 14px;cursor:pointer}
+      #root {padding:clamp(16px,4vw,32px);background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:18px;box-shadow:var(--ui-shadow-sm)}
+      kbd {cursor:default;padding:3px 8px;border-radius:6px;box-shadow:0 2px 0 var(--ui-border);font:13px var(--ui-font-mono)}
     </style>
   </head>
   <body>
     <header>
-      <label><input type="checkbox" role="switch" id="theme" />深色模式</label>
+      <strong>UI Lab　/　组件演示</strong><button id="theme">深色模式</button>
     </header>
     <main>
       <h1>画板快捷键</h1>
@@ -99,17 +104,17 @@
               "dl",
               null,
               h("dt", null, "切换焦点"),
-              h("dd", null, "Tab"),
+              h("dd", null, h("kbd", null, "Tab")),
               h("dt", null, "关闭帮助"),
-              h("dd", null, "Esc"),
+              h("dd", null, h("kbd", null, "Esc")),
             ),
           ),
         );
       }
-      document.getElementById("theme").addEventListener("change", (event) => {
-        document.documentElement.dataset.uiTheme = event.target.checked
-          ? "dark"
-          : "light";
+      document.getElementById("theme").addEventListener("click", (event) => {
+        const dark = document.documentElement.dataset.uiTheme !== "dark";
+        document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
+        event.currentTarget.textContent = dark ? "浅色模式" : "深色模式";
       });
       createRoot(document.getElementById("root")).render(h(App));
     </script>

@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>组件展厅 · UI Lab</title><link rel="stylesheet" href="./tokens.css"><link rel="stylesheet" href="./gallery.css"></head>
+<body><header><strong>UI Lab / 组件库</strong><input type="search" id="query" aria-label="搜索组件" placeholder="搜索组件、品类或动效"><select id="source" aria-label="筛选来源"><option value="">全部来源</option><option value="open-source">开源复用</option><option value="replicated">复刻</option><option value="craft-study">审美材质</option></select><button id="theme">深色模式</button></header>
+<div class="layout"><nav aria-label="货架"></nav><main><h1>组件展厅</h1><p id="count" role="status">正在读取组件…</p><div id="grid"></div></main></div>
+<dialog aria-labelledby="preview-title"><div class="bar"><strong id="preview-title"></strong><a target="_blank" rel="noopener">独立打开 ↗</a><button id="close">关闭</button></div><section id="stage"></section><details><summary>知识规则、动效与源码</summary><div id="refs"></div></details></dialog>
+<script type="module" src="./gallery.js"></script></body></html>

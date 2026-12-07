@@ -75,7 +75,7 @@
           half = (major ? 14 : i % 5 === 0 ? 10 : 6) + gauss * 4;
         ink.fillStyle = major ? "#c1d4d3" : "#819398";
         ink.fillRect(x - 0.7, mid - half, 1.4, half * 2);
-        if (major) ink.fillText(String(min + i / 10), x, mid + 34);
+        if (major) ink.fillText(String(min + i / 10), x, mid + 29);
       }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, width, height);
@@ -83,29 +83,29 @@
       // Re-sample the painted scale through a raised cylindrical loupe.
       ctx.save();
       ctx.beginPath();
-      ctx.roundRect(cx - 32, 9, 64, 70, 22);
+      ctx.roundRect(cx - 32, 9, 64, 77, 16);
       ctx.clip();
       ctx.fillStyle = "#192629";
-      ctx.fillRect(cx - 32, 9, 64, 70);
+      ctx.fillRect(cx - 32, 9, 64, 77);
       ctx.translate(cx, mid);
       ctx.scale(1.58, 1.15);
       ctx.translate(-cx, -mid);
       ctx.drawImage(ticks, 0, 0, width, height);
       ctx.restore();
-      const glaze = ctx.createLinearGradient(cx - 32, 9, cx + 32, 79);
+      const glaze = ctx.createLinearGradient(cx - 32, 9, cx + 32, 86);
       glaze.addColorStop(0, "rgba(224,251,255,.53)");
       glaze.addColorStop(0.22, "rgba(158,223,234,.12)");
       glaze.addColorStop(0.67, "rgba(112,179,203,.05)");
       glaze.addColorStop(1, "rgba(180,225,253,.36)");
       ctx.beginPath();
-      ctx.roundRect(cx - 32, 9, 64, 70, 22);
+      ctx.roundRect(cx - 32, 9, 64, 77, 16);
       ctx.fillStyle = glaze;
       ctx.fill();
       ctx.strokeStyle = "rgba(221,247,250,.72)";
       ctx.lineWidth = 1;
       ctx.stroke();
       ctx.fillStyle = cool ? "#aff3ff" : "#ffac72";
-      ctx.fillRect(cx - 1, 4, 2, 73);
+      ctx.fillRect(cx - 1, 4, 2, 58);
     }
     function resize() {
       width = canvas.clientWidth;

@@ -27,3 +27,8 @@
 .nf-foot button { flex: 1; min-height: 44px; }
 .nf-foot button:last-child { background: var(--ui-accent); color: var(--ui-accent-fg); }
 @media (prefers-reduced-motion: reduce) { .nf-frame[data-state] { animation: none; } .nf-track { transition: none; } }
+
+.nf-panel:has(.nf-track[data-detail=false]) { height: auto; max-height: 72dvh; }
+.nf-track[data-detail=false] { height: auto; }
+.nf-track[data-detail=false] > :nth-child(2) { height: 0; }
+.nf-panel:has(.nf-track[data-detail=false]) .nf-window { flex: 0 1 auto; overflow-y: auto; }
