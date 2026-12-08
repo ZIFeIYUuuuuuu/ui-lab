@@ -1,3 +1,4 @@
+import {catalog,reference,choicesFrom} from './component-catalog.mjs';
 import {cliEnvironment} from './network.mjs';
 import {checkProtected} from './protect.mjs';
 import fs from 'node:fs';
@@ -46,6 +47,9 @@ async function library(p,s,b,origin){
   const source=b.source==='codex'?'codex':'library';
   const protectedTargets=(b.protectedTargets??parent.protectedTargets??[]).slice(0,30).map(t=>({...t,selector:selector(t.selector)||fail('请选择锁定区域')}));
   const fields={protectedTargets,locks,amount,scope,source,changes:[],intent:String(b.intent||'').slice(0,1500)};
+  const ref=b.referenceComponentId ? reference(b.referenceComponentId) : null;
+  if(ref){const {id,zhName,category,demo}=ref;fields.referenceComponent={id,zhName,category,demo}}
+  else if(parent.referenceComponent)fields.referenceComponent=null;
   if(!amount)return add(s,p,parent,fields);
   const area=scope||p.area,caption=scope||p.caption;
   const slot=s.versions.length%3;
@@ -57,10 +61,11 @@ async function library(p,s,b,origin){
   ];
   if(amount>=34)choices.unshift([area,'gap',[8,16,24][slot]+'px']);
   if(amount>=67)choices.unshift([area,'display','grid'],[area,'grid-template-columns',p.id==='signal'?'minmax(0,.3fr) minmax(0,1fr)':slot===1?'auto minmax(0,1fr)':'minmax(0,1.1fr) minmax(0,.9fr)'],[area,'align-items','center']);
-  const available=choices.filter(([,p])=>!locks.includes(group(p))&&!(group(p)==='surface'&&locks.includes('layout')));
+  const candidates=ref && source==='library'?choicesFrom(ref,area,caption):choices;
+  const available=candidates.filter(([,p])=>!locks.includes(group(p))&&!(group(p)==='surface'&&locks.includes('layout')));
   if(locks.length>=5||!available.length)fail('可变部分已锁定，请先解锁一项');
-  if(source==='codex')return start(p,s,{type:'draw',version:parent.id,fields},undefined,origin);
-  const selected=amount<34?available.slice(slot%available.length,slot%available.length+1):available;
+  if(source==='codex')return start(p,s,{type:'draw',version:parent.id,fields,...(ref?{referenceComponent:ref}:{})},undefined,origin);
+  const selected=ref?available.slice(0,Math.ceil(available.length*amount/100)):amount<34?available.slice(slot%available.length,slot%available.length+1):available;
   fields.changes=selected.map(([sel,k,v])=>sel+' · '+k+' → '+v);
   fields.css=parent.css+'\n'+selected.map(args=>rule(...args)).join('\n')+'\n';
   await checkProtected(origin,p,parent,protectedTargets,fields.css);
@@ -88,7 +93,7 @@ function start(p,s,spec,previous,origin){
   write(dir+'/manifest.json',JSON.stringify(manifest,null,2));write(dir+'/before.css',baseline);
   save(p,s);
   const task=spec.type==='draw'?'生成新的可操作样式候选，考虑用户描述与变化幅度。':'保留选中版本的每一项实际 CSS，仅根据所附批注增加规则。';
-  const prompt=task+'返回相对选定 CSS 的新增声明，不要重复基础规则。scope 非空时从清单逐字复制其选择器。'+'你是本地网页设计师。请只返回 JSON 数组，每项为 {"selector":"...","property":"...","value":"..."}，每项一个 CSS 声明，不含 !important。不要调用工具。允许的属性 '+JSON.stringify(rules)+'。禁止修改锁定类别。所选区域仅可修改该区域本身或其后代。\n'+JSON.stringify(manifest);
+  const prompt=task+(spec.referenceComponent?'参考清单中组件的样式片段和关联知识规则进行创作。':'')+'返回相对选定 CSS 的新增声明，不要重复基础规则。scope 非空时从清单逐字复制其选择器。'+'你是本地网页设计师。请只返回 JSON 数组，每项为 {"selector":"...","property":"...","value":"..."}，每项一个 CSS 声明，不含 !important。不要调用工具。允许的属性 '+JSON.stringify(rules)+'。禁止修改锁定类别。所选区域仅可修改该区域本身或其后代。\n'+JSON.stringify(manifest);
   const child=spawn('codex',['exec','--ephemeral','--skip-git-repo-check','--sandbox','read-only','--json','-o',dir+'/response.txt','-'],{env:cliEnvironment(),cwd:dir,stdio:['pipe','pipe','pipe'],detached:true});
   active.set(id,child);child.stdin.on('error',()=>{});child.stdin.end(prompt);
   function append(file,chunk){fs.appendFileSync(dir+'/'+file,chunk);j.log=(j.log+chunk.toString()).slice(-16000)}
@@ -185,7 +190,7 @@ async function dispatch(action,p,s,b,origin){
     case 'status':if(!byId)fail('批注不存在');byId.status=safeText(b.status,12);break;
     case 'apply':{const v=version(s,b.version),comments=s.comments.filter(c=>c.version===v.id&&b.comments?.includes(c.id));return start(p,s,{type:'apply',version:v.id,comments,key:sha(JSON.stringify([v.id,comments]))},undefined,origin)}
     case 'cancel':if(job?.status!=='running'||!active.has(job.id))fail('任务已结束');job.status='cancelled';process.kill(-active.get(job.id).pid,'SIGTERM');break;
-    case 'retry':if(!job||!['failed','interrupted','cancelled'].includes(job.status))fail('任务不可重试');{const next=s.jobs.find(j=>j.retryOf===job.id);if(next)return {id:next.id};const {type,version,comments,key,fields}=job;return start(p,s,{type,version,comments,key,fields},job.id,origin)}
+    case 'retry':if(!job||!['failed','interrupted','cancelled'].includes(job.status))fail('任务不可重试');{const next=s.jobs.find(j=>j.retryOf===job.id);if(next)return {id:next.id};const {type,version,comments,key,fields,referenceComponent}=job;return start(p,s,{type,version,comments,key,fields,referenceComponent},job.id,origin)}
     case 'rules':{const v=version(s,b.version),dir=p.id==='signal'?'test_ui/design':path.dirname(p.file)+'/design';write(dir+'/theme.css',v.css);write(dir+'/theme.json',JSON.stringify(v,null,2));write(dir+'/Design.md','# '+p.name+'\n\n采用版本 '+v.id+'。\n\n```css\n'+v.css+'\n```\n');write(dir+'/Rules.md','# 页面设计规则\n\n沿用相邻 theme.css，保留锁定项 '+(v.locks.join('、')||'（无）')+'。\n');result={dir};break}
     default:fail('操作不存在');
   }
@@ -222,6 +227,7 @@ export default function studio(){return {name:'local-design-studio',configureSer
         if(req.headers.origin!==url.origin||!req.headers['content-type']?.startsWith('application/json'))fail('请求来源无效');
         let body='';for await(const c of req){body+=c;if(body.length>32768)fail('内容过长')}b=JSON.parse(body);
       }else if(req.method!=='GET')fail('不支持的请求');
+      if(action==='components'&&req.method==='GET')return res.end(JSON.stringify(catalog()));
       const all=projects(),p=all.find(p=>p.id===(b.project||url.searchParams.get('project')||'portrait'))||fail('项目不存在');
       const s=state(p);syncHandoffs(p,s);
       let out;

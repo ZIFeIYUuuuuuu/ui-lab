@@ -164,6 +164,8 @@ export function Studio({ pid, nativeHost }) {
     [locks, L] = useState([]),
     [protectedTargets, setProtectedTargets] = useState([]),
     [intent, D] = useState(""),
+    [components, setComponents] = useState([]),
+    [referenceComponentId, setReference] = useState(""),
     [source, O] = useState("library"),
     [narrow, N] = useState(
       () => window.matchMedia("(max-width:600px)").matches,
@@ -183,6 +185,19 @@ export function Studio({ pid, nativeHost }) {
     if (toolsOpen && panel === "应用") sessionStorage.setItem(recoveryKey, id);
     else sessionStorage.removeItem(recoveryKey);
   }, [toolsOpen, panel, id, recoveryKey]);
+  useEffect(() => {
+    let active = true;
+    request("components").then(data => {
+      const list = Array.isArray(data) ? data : data.components || data.items;
+      if (active && Array.isArray(list)) {
+        const labels = new Map((data.categories || []).map(c => [c.id, c.zhLabel]));
+        setComponents(list.map(item => ({ ...item, categoryLabel: labels.get(item.category) || item.category })));
+      }
+    }).catch(() => {});
+    return () => { active = false; };
+  }, []);
+  const reference = components.find(item => item.id === referenceComponentId);
+  useEffect(() => { U(""); }, [target?.selector, id, pin, panel]);
   const controls = useRef({});
   const rail = useRef(),
     frame = useRef(),
@@ -292,7 +307,7 @@ export function Studio({ pid, nativeHost }) {
     setToolsOpen(true);
     setPin(null);
     setPanel(name);
-    M("browse");
+    M(name === "抽 UI" && !target ? "pick" : "browse");
     if (["抽 UI", "批注", "应用"].includes(name)) T(name);
   }
   function shortcut(key) {
@@ -317,7 +332,7 @@ export function Studio({ pid, nativeHost }) {
     function onKey(e) {
       if (e.altKey && !e.repeat && ["KeyA", "KeyD"].includes(e.code)) {
         e.preventDefault();
-        shortcut(e.code);
+        controls.current.shortcut(e.code);
       }
       if (e.key === "Escape") {
         setPanel(null);
@@ -718,6 +733,7 @@ export function Studio({ pid, nativeHost }) {
                               tune: "手动调整",
                             }[x.source] || "原始版本"}
                       </small>
+                      {x.referenceComponent && <small>参考 · {x.referenceComponent.zhName || x.referenceComponent.name || x.referenceComponent.id}</small>}
                     </button>
                   ))}
               </div>
@@ -796,6 +812,20 @@ export function Studio({ pid, nativeHost }) {
                     <option value="codex">Codex 创作</option>
                   </select>
                 </label>
+                <label className="field">
+                  参考组件库
+                  <select value={referenceComponentId} onChange={e => setReference(e.target.value)}>
+                    <option value="">不指定（按当前页面风格）</option>
+                    {Array.from(new Set(components.map(item => item.categoryLabel))).map(category => (
+                      <optgroup key={category} label={category}>
+                        {components.filter(item => item.categoryLabel === category).map(item => (
+                          <option key={item.id} value={item.id}>{item.zhName || item.name}</option>
+                        ))}
+                      </optgroup>
+                    ))}
+                  </select>
+                </label>
+                {reference && <a href={reference.demo || `/components/${reference.id}/demo.html`} target="_blank" rel="noreferrer">预览参考 ↗</a>}
                 <p className="field">锁住喜欢的部分</p>
                 <div className="locks">
                   {Object.entries(locksMap).map(([key, label]) => (
@@ -874,6 +904,7 @@ export function Studio({ pid, nativeHost }) {
                           scopeTarget: target,
                           scope,
                           source,
+                          referenceComponentId: referenceComponentId || undefined,
                           intent,
                         },
                         (r) => {
@@ -1405,6 +1436,7 @@ export function Studio({ pid, nativeHost }) {
           {panel === "项目" && (
             <div className="project-menu">
               <b>{project.name}</b>
+              <a href="/components/index.html" target="_blank" rel="noreferrer">组件库展厅（68）</a>
               <a href="/workbench/projects/">切换项目</a>
               <a href={project.route} target="_blank" rel="noreferrer">
                 独立打开原页 ↗

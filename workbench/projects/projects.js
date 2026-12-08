@@ -6,6 +6,7 @@ let state,
   last = "",
   working = false,
   statusFlight = false,
+  statusFailed = false,
   modalEpoch = 0;
 function node(tag, text, cls) {
   const el = document.createElement(tag);
@@ -120,10 +121,15 @@ async function sync() {
   statusFlight = true;
   try {
     const next = await call("status");
+    if (statusFailed) error("");
+    statusFailed = false;
     render(next);
   } catch (e) {
+    statusFailed = true;
+    by("status").textContent = "无法核实本地服务与 Codex 的连接状态";
+    by("signal").className = "";
     error(e.message);
-    by("toggle").disabled = false;
+    by("toggle").disabled = true;
   } finally {
     statusFlight = false;
   }
@@ -141,7 +147,6 @@ async function connect() {
   } finally {
     working = false;
     await sync();
-    by("toggle").disabled = false;
   }
 }
 by("toggle").onclick = async () => {
