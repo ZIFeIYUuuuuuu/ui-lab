@@ -1,0 +1,48 @@
+{
+  "id": "signature-micro/text-shimmer-wave",
+  "category": "signature-micro",
+  "name": "Text Shimmer",
+  "zhName": "文字流光扫过",
+  "summary": "切换状态文字并调节流光速度。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Text Shimmer",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-shimmer.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react"
+    ],
+    "tokens": [
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html",
+      "demo.jsx",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "切换状态文字并调节流光速度。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

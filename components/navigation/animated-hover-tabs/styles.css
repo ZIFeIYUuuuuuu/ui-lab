@@ -1,0 +1,42 @@
+.hover-nav {
+  display: flex;
+  padding: 6px;
+  border-radius: 19px;
+  border: 1px solid var(--ui-border);
+  background: var(--ui-bg);
+  box-shadow: 0 8px 22px -17px #272937;
+  width: min(400px, 100%);
+}
+.hover-nav button {
+  flex: 1;
+  position: relative;
+  isolation: isolate;
+  padding: 15px 4px;
+  border: 0;
+  background: transparent;
+  color: var(--ui-fg-muted);
+  border-radius: 14px;
+}
+.hover-nav b {
+  font-weight: 550;
+}
+.hover-nav button[aria-current] {
+  color: var(--ui-fg);
+}
+.hover-nav button[aria-current] b:after {
+  content: "";
+  display: block;
+  margin: 3px auto -6px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.hover-nav span {
+  position: absolute;
+  inset: 0;
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: inherit;
+  z-index: -1;
+}

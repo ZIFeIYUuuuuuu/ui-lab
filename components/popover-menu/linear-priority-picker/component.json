@@ -1,0 +1,49 @@
+{
+  "id": "popover-menu/linear-priority-picker",
+  "category": "popover-menu",
+  "name": "Linear · Priority Quick Picker",
+  "zhName": "Linear 优先级快选器",
+  "summary": "按 P 展开优先级菜单，使用数字键或方向键与回车更新任务。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Linear · Priority Quick Picker",
+    "license": "Clean-room replication",
+    "upstreamUrl": "https://linear.app/docs/priority"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "按 P 展开优先级菜单，使用数字键或方向键与回车更新任务。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "select"
+  ]
+}

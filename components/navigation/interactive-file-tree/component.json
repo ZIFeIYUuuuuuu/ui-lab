@@ -1,0 +1,50 @@
+{
+  "id": "navigation/interactive-file-tree",
+  "category": "navigation",
+  "secondaryCategories": [
+    "data-list"
+  ],
+  "name": "File Tree",
+  "zhName": "交互式源码文件树",
+  "summary": "用方向键展开目录并选择文件",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · File Tree",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/file-tree.tsx"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "用方向键展开目录并选择文件"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

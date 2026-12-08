@@ -1,0 +1,50 @@
+{
+  "id": "button/stripe-arrow-cta",
+  "category": "button",
+  "secondaryCategories": [
+    "signature-micro"
+  ],
+  "name": "Stripe · Morphing Arrow CTA",
+  "zhName": "Stripe 动态箭头主按钮",
+  "summary": "悬停或键盘聚焦时，三种操作入口的尖角延展成箭头。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Stripe · Morphing Arrow CTA",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "悬停或键盘聚焦时，三种操作入口的尖角延展成箭头。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

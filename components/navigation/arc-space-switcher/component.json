@@ -1,0 +1,49 @@
+{
+  "id": "navigation/arc-space-switcher",
+  "category": "navigation",
+  "name": "Arc Browser · Space Switcher",
+  "zhName": "Arc 工作空间切换栏",
+  "summary": "按数字或点击空间图标，固定标签随切换方向滑入。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Arc Browser · Space Switcher",
+    "license": "Clean-room replication",
+    "upstreamUrl": "https://arc.net"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "按数字或点击空间图标，固定标签随切换方向滑入。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "tabs"
+  ]
+}

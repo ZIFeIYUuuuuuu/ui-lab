@@ -1,0 +1,60 @@
+.shimmer-panel {
+  width: min(100%, 410px);
+  padding: 24px;
+  text-align: center;
+  border: 1px solid var(--ui-border);
+  border-radius: 24px;
+  background: var(--ui-bg);
+  color: var(--ui-fg);
+}
+.shimmer-panel strong {
+  display: table;
+  margin: 0 auto 20px;
+  font-size: 38px;
+  letter-spacing: -0.06em;
+  color: transparent;
+  background: linear-gradient(
+      110deg,
+      var(--ui-fg) 40%,
+      #a5aaba 50%,
+      var(--ui-fg) 60%
+    )
+    100% center/250% 100%;
+  background-clip: text;
+  animation: shimmer-wave linear infinite;
+}
+@keyframes shimmer-wave {
+  to {
+    background-position: -65% center;
+  }
+}
+.shimmer-panel button {
+  border: 0;
+  border-radius: 99px;
+  padding: 7px 13px;
+  color: inherit;
+  background: transparent;
+}
+.shimmer-panel button[aria-pressed="true"] {
+  background: var(--ui-surface);
+  box-shadow: inset 0 0 0 1px var(--ui-border);
+}
+.shimmer-panel label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+  font-size: 12px;
+  color: var(--ui-fg-muted);
+}
+.shimmer-panel input {
+  accent-color: var(--ui-fg);
+  width: 35%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .shimmer-panel strong {
+    animation: none;
+    color: var(--ui-fg);
+  }
+}

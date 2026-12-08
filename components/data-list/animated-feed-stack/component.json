@@ -1,0 +1,50 @@
+{
+  "id": "data-list/animated-feed-stack",
+  "category": "data-list",
+  "secondaryCategories": [
+    "toast"
+  ],
+  "name": "Animated List",
+  "zhName": "弹性动态通知流",
+  "summary": "暂停自动更新并推送新动态",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Animated List",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/animated-list.tsx"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "暂停自动更新并推送新动态"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}
