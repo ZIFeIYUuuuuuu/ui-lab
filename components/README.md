@@ -44,3 +44,9 @@ components/
 2. 在 `component.json` 中填写 `knowledgeRefs.rules`（关联 `catalog/knowledge-index.json`）与 `knowledgeRefs.motionTerms`（关联 `workbench/terms/index.json`），以及明确的 `acceptance.checks`。
 3. 将条目引用加入 `components/registry.json` 的 `items` 数组。
 4. 运行 `pnpm validate:components` 校验结构、品类、依赖红线与知识库引用。
+
+## 选品与命名铁律
+
+- 禁止凭空编造无出处的伪艺术 Demo，包括黑白同心圆、抽象条纹版画、FORM STUDIES 和 PLATE 01。
+- 每个入库组件必须对应明确的成熟开源库或真实优秀产品交互，并在组件清单中记录参考来源。
+- component.json 的 zhName 必须是直白的组件名，禁止使用「工作日志」「新建项目」「馆藏预览」等虚构的演示场景标题。

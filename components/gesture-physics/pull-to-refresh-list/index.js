@@ -1,5 +1,5 @@
 export function mount(root){
- root.innerHTML='<div class="bar"><strong>工作日志</strong><button>模拟下拉</button></div><div class="viewport"><div class="ring" aria-hidden="true">↓</div><div class="feed" tabindex="0" aria-label="下拉刷新工作日志"><div class="rows" aria-live="polite"></div></div></div>';
+ root.innerHTML='<div class="bar"><strong>动态列表</strong><button>模拟下拉</button></div><div class="viewport"><div class="ring" aria-hidden="true">↓</div><div class="feed" tabindex="0" aria-label="下拉刷新动态列表"><div class="rows" aria-live="polite"></div></div></div>';
  const button=root.querySelector("button"), feed=root.querySelector(".feed"),rows=feed.firstElementChild,ring=root.querySelector(".ring");
  function record(label){
   const date=new Date(),row=document.createElement("div"),time=document.createElement("time");

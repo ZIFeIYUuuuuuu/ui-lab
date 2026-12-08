@@ -7,9 +7,9 @@ import {
 } from "motion/react";
 import "./styles.css";
 const works = [
-  ["拱廊", "Arcade", "重复的拱券在轴线上逐层收窄。"],
-  ["折板", "Fold", "明暗交替的立面沿斜线折叠。"],
-  ["天井", "Oculus", "同心轮廓围合出一束顶部采光。"],
+  ["浮层抽屉", "pattern--floating-drawer.jpg"],
+  ["自适应浮层", "pattern--adaptive-popover.jpg"],
+  ["堆叠提示", "pattern--stacked-toast.jpg"],
 ];
 function Plate({ i, reduced }) {
   return (
@@ -22,45 +22,7 @@ function Plate({ i, reduced }) {
           : { type: "spring", stiffness: 340, damping: 34 }
       }
     >
-      <svg
-        viewBox="0 0 200 170"
-        preserveAspectRatio="xMidYMid slice"
-        aria-hidden="true"
-      >
-        {Array.from({ length: 17 }, (_, n) => {
-          const fill = n % 2 ? "#30302e" : "#cac6be";
-          if (i === 0)
-            return (
-              <rect
-                key={n}
-                x={-22 + n * 6}
-                y={-36 + n * 8}
-                width={244 - n * 12}
-                height="300"
-                rx={120 - n * 6}
-                fill={fill}
-              />
-            );
-          if (i === 1)
-            return (
-              <path
-                key={n}
-                d={`M${n * 17 - 75} 0 l45 65 -55 105 h18 l55 -105 -45 -65Z`}
-                fill={fill}
-              />
-            );
-          return (
-            <ellipse
-              key={n}
-              cx={90 + n * 2}
-              cy={78 - n}
-              rx={160 - n * 9}
-              ry={120 - n * 7}
-              fill={fill}
-            />
-          );
-        })}
-      </svg>
+      <img src={"/workbench-media/terms/" + works[i][1]} alt={works[i][0] + "交互案例截图"} />
     </motion.div>
   );
 }
@@ -85,9 +47,7 @@ export default function Gallery() {
             }}
           >
             <Plate i={i} reduced={reduced} />
-            <small>PLATE　0{i + 1}</small>
-            <strong>{en}</strong>
-            {name}
+            <strong>{name}</strong>
           </button>
         ))}
       </div>
@@ -114,9 +74,9 @@ export default function Gallery() {
                 ×
               </button>
               <strong>
-                {works[active][1]}　{works[active][0]}
+                {works[active][0]}
               </strong>
-              <p>{works[active][2]}</p>
+              
             </section>
           </motion.div>
         )}
