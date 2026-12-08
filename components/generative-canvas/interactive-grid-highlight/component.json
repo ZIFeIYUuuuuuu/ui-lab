@@ -1,0 +1,51 @@
+{
+  "id": "generative-canvas/interactive-grid-highlight",
+  "category": "generative-canvas",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ],
+  "name": "Magic UI · Interactive Grid Pattern",
+  "zhName": "交互式方格余晖网格",
+  "summary": "划过网格，留下逐渐消散的余晖。",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Interactive Grid Pattern",
+    "upstreamUrl": "https://magicui.design/docs/components/interactive-grid-pattern",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-fg",
+      "--ui-bg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": [
+      "帧率独立运动 Frame-rate independence"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "划过网格，留下逐渐消散的余晖。"
+    ],
+    "reducedMotion": true,
+    "fpsTarget": 60
+  },
+  "status": "implemented"
+}

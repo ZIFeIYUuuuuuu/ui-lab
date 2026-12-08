@@ -1,0 +1,48 @@
+{
+  "id": "navigation/vercel-deployment-switcher",
+  "category": "navigation",
+  "name": "Vercel · Team & Project Switcher",
+  "zhName": "Vercel 团队项目切换器",
+  "summary": "搜索团队或项目，使用方向键切换并确认项目。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Vercel · Team & Project Switcher",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "搜索团队或项目，使用方向键切换并确认项目。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "popover-menu"
+  ]
+}

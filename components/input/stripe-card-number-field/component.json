@@ -1,0 +1,46 @@
+{
+  "id": "input/stripe-card-number-field",
+  "category": "input",
+  "name": "Stripe Elements · Card Input",
+  "zhName": "Stripe 银行卡格式化输入",
+  "summary": "输入时格式化卡号和有效期，安全码焦点翻转卡面。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Stripe Elements · Card Input",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "输入时格式化卡号和有效期，安全码焦点翻转卡面。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": []
+}

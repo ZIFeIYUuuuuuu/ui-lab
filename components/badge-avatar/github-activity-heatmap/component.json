@@ -1,0 +1,49 @@
+{
+  "id": "badge-avatar/github-activity-heatmap",
+  "category": "badge-avatar",
+  "name": "GitHub · Contribution Activity Grid",
+  "zhName": "GitHub 贡献热力图",
+  "summary": "查看逐日贡献并切换三套色阶。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "GitHub · Contribution Activity Grid",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "activity.js"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "查看逐日贡献并切换三套色阶。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "data-list"
+  ]
+}
