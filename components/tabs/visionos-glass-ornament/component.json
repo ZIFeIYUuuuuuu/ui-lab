@@ -1,0 +1,49 @@
+{
+  "id": "tabs/visionos-glass-ornament",
+  "category": "tabs",
+  "name": "Apple visionOS Side Ornament",
+  "zhName": "VisionOS 悬浮玻璃导航",
+  "summary": "点击导航时玻璃指示器滑移并更新内容。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Apple visionOS Side Ornament",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-ease-spring"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "点击导航时玻璃指示器滑移并更新内容。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "liquid-glass",
+    "navigation"
+  ]
+}

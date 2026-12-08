@@ -1,0 +1,46 @@
+{
+  "id": "signature-micro/magnetic-copy-badge",
+  "category": "signature-micro",
+  "name": "Vercel / Stripe Copy Command Pill",
+  "zhName": "一键复制形变胶囊",
+  "summary": "复制安装命令并显示两秒成功反馈。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Vercel / Stripe Copy Command Pill",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "复制安装命令并显示两秒成功反馈。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "button"
+  ]
+}

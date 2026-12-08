@@ -1,0 +1,47 @@
+{
+  "id": "generative-canvas/meteor-shower-card",
+  "category": "generative-canvas",
+  "secondaryCategories": [
+    "card"
+  ],
+  "name": "Meteors",
+  "zhName": "暗夜流星微光卡",
+  "summary": "斜向微光尾迹可暂停和调密",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Meteors",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/meteors.tsx"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-bg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "斜向微光尾迹可暂停和调密"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

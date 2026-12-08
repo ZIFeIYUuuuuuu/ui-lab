@@ -1,0 +1,45 @@
+{
+  "id": "card/shift-reveal-card",
+  "category": "card",
+  "secondaryCategories": [],
+  "name": "Shift Card",
+  "zhName": "层移揭示卡片",
+  "summary": "移入卡片查看卷册详情并加入书签",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Shift Card",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/shift-card.tsx"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-bg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "移入卡片查看卷册详情并加入书签"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

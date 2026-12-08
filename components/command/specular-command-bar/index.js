@@ -398,3 +398,4 @@
       requestAnimationFrame(tick);
     })();
   
+document.body.classList.toggle('card-preview',new URLSearchParams(location.search).get('preview')==='card');

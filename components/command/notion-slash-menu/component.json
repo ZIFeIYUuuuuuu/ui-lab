@@ -1,0 +1,50 @@
+{
+  "id": "command/notion-slash-menu",
+  "category": "command",
+  "secondaryCategories": [
+    "input"
+  ],
+  "name": "Notion · Slash Command Menu",
+  "zhName": "Notion 斜杠块命令",
+  "summary": "输入斜杠过滤命令，用回车插入块。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Notion · Slash Command Menu",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "输入斜杠过滤命令，用回车插入块。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "card/3d-flip-reveal-card",
+  "category": "card",
+  "name": "3D Perspective Flip Card",
+  "zhName": "3D 透视翻面卡片",
+  "summary": "翻转镜头卡查看参数，并可下载规格。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "3D Perspective Flip Card",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "翻转镜头卡查看参数，并可下载规格。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

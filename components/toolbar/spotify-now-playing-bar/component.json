@@ -1,0 +1,50 @@
+{
+  "id": "toolbar/spotify-now-playing-bar",
+  "category": "toolbar",
+  "secondaryCategories": [
+    "signature-micro"
+  ],
+  "name": "Spotify / Apple Music Now Playing",
+  "zhName": "迷你音乐播放控制条",
+  "summary": "切换曲目、播放或暂停，拖动进度条跳转。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Spotify / Apple Music Now Playing",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "切换曲目、播放或暂停，拖动进度条跳转。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

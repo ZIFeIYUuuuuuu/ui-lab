@@ -1,0 +1,47 @@
+{
+  "id": "button/family-morph-button",
+  "category": "button",
+  "secondaryCategories": [
+    "popover-menu"
+  ],
+  "name": "Family Button",
+  "zhName": "悬浮展开快捷按钮",
+  "summary": "展开外壳并选择工作区显示模式",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Family Button",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/family-button.tsx"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-bg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "展开外壳并选择工作区显示模式"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}
