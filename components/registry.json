@@ -37,323 +37,403 @@
   "items": [
     {
       "id": "drawer/floating-sheet",
-      "manifest": "components/drawer/floating-sheet/component.json"
+      "manifest": "components/drawer/floating-sheet/component.json",
+      "featured": false
     },
     {
       "id": "drawer/nested-filter-drawer",
-      "manifest": "components/drawer/nested-filter-drawer/component.json"
+      "manifest": "components/drawer/nested-filter-drawer/component.json",
+      "featured": false
     },
     {
       "id": "toast/stacked-undo-toast",
-      "manifest": "components/toast/stacked-undo-toast/component.json"
+      "manifest": "components/toast/stacked-undo-toast/component.json",
+      "featured": false
     },
     {
       "id": "button/hover-fill-action",
-      "manifest": "components/button/hover-fill-action/component.json"
+      "manifest": "components/button/hover-fill-action/component.json",
+      "featured": false
     },
     {
       "id": "tabs/sliding-segmented",
-      "manifest": "components/tabs/sliding-segmented/component.json"
+      "manifest": "components/tabs/sliding-segmented/component.json",
+      "featured": false
     },
     {
       "id": "dialog/origin-aware-modal",
-      "manifest": "components/dialog/origin-aware-modal/component.json"
+      "manifest": "components/dialog/origin-aware-modal/component.json",
+      "featured": false
     },
     {
       "id": "liquid-glass/floating-dock",
-      "manifest": "components/liquid-glass/floating-dock/component.json"
+      "manifest": "components/liquid-glass/floating-dock/component.json",
+      "featured": true
     },
     {
       "id": "liquid-glass/dynamic-island",
-      "manifest": "components/liquid-glass/dynamic-island/component.json"
+      "manifest": "components/liquid-glass/dynamic-island/component.json",
+      "featured": true
     },
     {
       "id": "slider/magnetic-vernier-scrubber",
-      "manifest": "components/slider/magnetic-vernier-scrubber/component.json"
+      "manifest": "components/slider/magnetic-vernier-scrubber/component.json",
+      "featured": true
     },
     {
       "id": "command/quick-command-palette",
-      "manifest": "components/command/quick-command-palette/component.json"
+      "manifest": "components/command/quick-command-palette/component.json",
+      "featured": false
     },
     {
       "id": "tooltip/shared-grace-tooltip",
-      "manifest": "components/tooltip/shared-grace-tooltip/component.json"
+      "manifest": "components/tooltip/shared-grace-tooltip/component.json",
+      "featured": false
     },
     {
       "id": "popover-menu/adaptive-anchor-popover",
-      "manifest": "components/popover-menu/adaptive-anchor-popover/component.json"
+      "manifest": "components/popover-menu/adaptive-anchor-popover/component.json",
+      "featured": false
     },
     {
       "id": "gallery/shared-element-lightbox",
-      "manifest": "components/gallery/shared-element-lightbox/component.json"
+      "manifest": "components/gallery/shared-element-lightbox/component.json",
+      "featured": false
     },
     {
       "id": "card/spotlight-bento-card",
-      "manifest": "components/card/spotlight-bento-card/component.json"
+      "manifest": "components/card/spotlight-bento-card/component.json",
+      "featured": true
     },
     {
       "id": "empty-loading/actionable-empty-state",
-      "manifest": "components/empty-loading/actionable-empty-state/component.json"
+      "manifest": "components/empty-loading/actionable-empty-state/component.json",
+      "featured": false
     },
     {
       "id": "toggle/fluid-glass-switch",
-      "manifest": "components/toggle/fluid-glass-switch/component.json"
+      "manifest": "components/toggle/fluid-glass-switch/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/damped-tactile-dial",
-      "manifest": "components/signature-micro/damped-tactile-dial/component.json"
+      "manifest": "components/signature-micro/damped-tactile-dial/component.json",
+      "featured": true
     },
     {
       "id": "cursor-pointer/liquid-magnifier-lens",
-      "manifest": "components/cursor-pointer/liquid-magnifier-lens/component.json"
+      "manifest": "components/cursor-pointer/liquid-magnifier-lens/component.json",
+      "featured": true
     },
     {
       "id": "command/specular-command-bar",
-      "manifest": "components/command/specular-command-bar/component.json"
+      "manifest": "components/command/specular-command-bar/component.json",
+      "featured": true
     },
     {
       "id": "tabs/chromatic-segmented-capsule",
-      "manifest": "components/tabs/chromatic-segmented-capsule/component.json"
+      "manifest": "components/tabs/chromatic-segmented-capsule/component.json",
+      "featured": true
     },
     {
       "id": "liquid-glass/dual-droplet-lens",
-      "manifest": "components/liquid-glass/dual-droplet-lens/component.json"
+      "manifest": "components/liquid-glass/dual-droplet-lens/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/gyro-resonator-3d",
-      "manifest": "components/signature-micro/gyro-resonator-3d/component.json"
+      "manifest": "components/signature-micro/gyro-resonator-3d/component.json",
+      "featured": true
     },
     {
       "id": "button/morphing-liquid-pill",
-      "manifest": "components/button/morphing-liquid-pill/component.json"
+      "manifest": "components/button/morphing-liquid-pill/component.json",
+      "featured": true
     },
     {
       "id": "generative-canvas/harmonic-wave-field",
-      "manifest": "components/generative-canvas/harmonic-wave-field/component.json"
+      "manifest": "components/generative-canvas/harmonic-wave-field/component.json",
+      "featured": true
     },
     {
       "id": "input/floating-label-field",
-      "manifest": "components/input/floating-label-field/component.json"
+      "manifest": "components/input/floating-label-field/component.json",
+      "featured": false
     },
     {
       "id": "input/ai-prompt-composer",
-      "manifest": "components/input/ai-prompt-composer/component.json"
+      "manifest": "components/input/ai-prompt-composer/component.json",
+      "featured": false
     },
     {
       "id": "select/searchable-multi-combobox",
-      "manifest": "components/select/searchable-multi-combobox/component.json"
+      "manifest": "components/select/searchable-multi-combobox/component.json",
+      "featured": false
     },
     {
       "id": "badge-avatar/stacked-avatar-presence",
-      "manifest": "components/badge-avatar/stacked-avatar-presence/component.json"
+      "manifest": "components/badge-avatar/stacked-avatar-presence/component.json",
+      "featured": false
     },
     {
       "id": "badge-avatar/editable-tag-input",
-      "manifest": "components/badge-avatar/editable-tag-input/component.json"
+      "manifest": "components/badge-avatar/editable-tag-input/component.json",
+      "featured": false
     },
     {
       "id": "slider/dual-range-histogram",
-      "manifest": "components/slider/dual-range-histogram/component.json"
+      "manifest": "components/slider/dual-range-histogram/component.json",
+      "featured": false
     },
     {
       "id": "navigation/collapsible-rail-sidebar",
-      "manifest": "components/navigation/collapsible-rail-sidebar/component.json"
+      "manifest": "components/navigation/collapsible-rail-sidebar/component.json",
+      "featured": false
     },
     {
       "id": "navigation/morphing-glass-navbar",
-      "manifest": "components/navigation/morphing-glass-navbar/component.json"
+      "manifest": "components/navigation/morphing-glass-navbar/component.json",
+      "featured": false
     },
     {
       "id": "toolbar/floating-selection-toolbar",
-      "manifest": "components/toolbar/floating-selection-toolbar/component.json"
+      "manifest": "components/toolbar/floating-selection-toolbar/component.json",
+      "featured": false
     },
     {
       "id": "data-list/sortable-kanban-list",
-      "manifest": "components/data-list/sortable-kanban-list/component.json"
+      "manifest": "components/data-list/sortable-kanban-list/component.json",
+      "featured": false
     },
     {
       "id": "data-list/virtual-filter-table",
-      "manifest": "components/data-list/virtual-filter-table/component.json"
+      "manifest": "components/data-list/virtual-filter-table/component.json",
+      "featured": false
     },
     {
       "id": "data-list/swipe-action-row",
-      "manifest": "components/data-list/swipe-action-row/component.json"
+      "manifest": "components/data-list/swipe-action-row/component.json",
+      "featured": false
     },
     {
       "id": "drawer/vaul-snap-sheet",
-      "manifest": "components/drawer/vaul-snap-sheet/component.json"
+      "manifest": "components/drawer/vaul-snap-sheet/component.json",
+      "featured": false
     },
     {
       "id": "dialog/nested-confirm-dialog",
-      "manifest": "components/dialog/nested-confirm-dialog/component.json"
+      "manifest": "components/dialog/nested-confirm-dialog/component.json",
+      "featured": false
     },
     {
       "id": "popover-menu/context-action-menu",
-      "manifest": "components/popover-menu/context-action-menu/component.json"
+      "manifest": "components/popover-menu/context-action-menu/component.json",
+      "featured": false
     },
     {
       "id": "button/hold-to-confirm-button",
-      "manifest": "components/button/hold-to-confirm-button/component.json"
+      "manifest": "components/button/hold-to-confirm-button/component.json",
+      "featured": false
     },
     {
       "id": "button/async-state-button",
-      "manifest": "components/button/async-state-button/component.json"
+      "manifest": "components/button/async-state-button/component.json",
+      "featured": false
     },
     {
       "id": "toast/action-progress-snackbar",
-      "manifest": "components/toast/action-progress-snackbar/component.json"
+      "manifest": "components/toast/action-progress-snackbar/component.json",
+      "featured": false
     },
     {
       "id": "gallery/before-after-compare",
-      "manifest": "components/gallery/before-after-compare/component.json"
+      "manifest": "components/gallery/before-after-compare/component.json",
+      "featured": false
     },
     {
       "id": "card/tilt-metallic-card",
-      "manifest": "components/card/tilt-metallic-card/component.json"
+      "manifest": "components/card/tilt-metallic-card/component.json",
+      "featured": true
     },
     {
       "id": "card/expandable-pricing-toggle",
-      "manifest": "components/card/expandable-pricing-toggle/component.json"
+      "manifest": "components/card/expandable-pricing-toggle/component.json",
+      "featured": false
     },
     {
       "id": "empty-loading/shimmer-skeleton-card",
-      "manifest": "components/empty-loading/shimmer-skeleton-card/component.json"
+      "manifest": "components/empty-loading/shimmer-skeleton-card/component.json",
+      "featured": false
     },
     {
       "id": "toggle/tactile-card-radio",
-      "manifest": "components/toggle/tactile-card-radio/component.json"
+      "manifest": "components/toggle/tactile-card-radio/component.json",
+      "featured": false
     },
     {
       "id": "slider/wheel-detent-picker",
-      "manifest": "components/slider/wheel-detent-picker/component.json"
+      "manifest": "components/slider/wheel-detent-picker/component.json",
+      "featured": true
     },
     {
       "id": "navigation/breadcrumb-collapse-bar",
-      "manifest": "components/navigation/breadcrumb-collapse-bar/component.json"
+      "manifest": "components/navigation/breadcrumb-collapse-bar/component.json",
+      "featured": false
     },
     {
       "id": "toolbar/split-resizable-workbench",
-      "manifest": "components/toolbar/split-resizable-workbench/component.json"
+      "manifest": "components/toolbar/split-resizable-workbench/component.json",
+      "featured": false
     },
     {
       "id": "command/nested-action-palette",
-      "manifest": "components/command/nested-action-palette/component.json"
+      "manifest": "components/command/nested-action-palette/component.json",
+      "featured": false
     },
     {
       "id": "input/otp-verification-slots",
-      "manifest": "components/input/otp-verification-slots/component.json"
+      "manifest": "components/input/otp-verification-slots/component.json",
+      "featured": false
     },
     {
       "id": "select/command-combobox-select",
-      "manifest": "components/select/command-combobox-select/component.json"
+      "manifest": "components/select/command-combobox-select/component.json",
+      "featured": false
     },
     {
       "id": "tabs/underline-indicator-tabs",
-      "manifest": "components/tabs/underline-indicator-tabs/component.json"
+      "manifest": "components/tabs/underline-indicator-tabs/component.json",
+      "featured": false
     },
     {
       "id": "cursor-pointer/magnetic-pull-button",
-      "manifest": "components/cursor-pointer/magnetic-pull-button/component.json"
+      "manifest": "components/cursor-pointer/magnetic-pull-button/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/like-burst-counter",
-      "manifest": "components/signature-micro/like-burst-counter/component.json"
+      "manifest": "components/signature-micro/like-burst-counter/component.json",
+      "featured": true
     },
     {
       "id": "generative-canvas/interactive-dot-matrix",
-      "manifest": "components/generative-canvas/interactive-dot-matrix/component.json"
+      "manifest": "components/generative-canvas/interactive-dot-matrix/component.json",
+      "featured": false
     },
     {
       "id": "generative-canvas/ambient-mesh-aurora",
-      "manifest": "components/generative-canvas/ambient-mesh-aurora/component.json"
+      "manifest": "components/generative-canvas/ambient-mesh-aurora/component.json",
+      "featured": false
     },
     {
       "id": "signature-micro/circular-orbit-text",
-      "manifest": "components/signature-micro/circular-orbit-text/component.json"
+      "manifest": "components/signature-micro/circular-orbit-text/component.json",
+      "featured": false
     },
     {
       "id": "data-list/diff-code-viewer",
-      "manifest": "components/data-list/diff-code-viewer/component.json"
+      "manifest": "components/data-list/diff-code-viewer/component.json",
+      "featured": false
     },
     {
       "id": "tooltip/rich-hover-preview-card",
-      "manifest": "components/tooltip/rich-hover-preview-card/component.json"
+      "manifest": "components/tooltip/rich-hover-preview-card/component.json",
+      "featured": false
     },
     {
       "id": "dialog/command-drawer-responsive",
-      "manifest": "components/dialog/command-drawer-responsive/component.json"
+      "manifest": "components/dialog/command-drawer-responsive/component.json",
+      "featured": false
     },
     {
       "id": "popover-menu/color-token-picker",
-      "manifest": "components/popover-menu/color-token-picker/component.json"
+      "manifest": "components/popover-menu/color-token-picker/component.json",
+      "featured": false
     },
     {
       "id": "shared-transition/step-wizard-flow",
-      "manifest": "components/shared-transition/step-wizard-flow/component.json"
+      "manifest": "components/shared-transition/step-wizard-flow/component.json",
+      "featured": false
     },
     {
       "id": "gesture-physics/pull-to-refresh-list",
-      "manifest": "components/gesture-physics/pull-to-refresh-list/component.json"
+      "manifest": "components/gesture-physics/pull-to-refresh-list/component.json",
+      "featured": false
     },
     {
       "id": "liquid-glass/refractive-card-overlay",
-      "manifest": "components/liquid-glass/refractive-card-overlay/component.json"
+      "manifest": "components/liquid-glass/refractive-card-overlay/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/morphing-menu-icon",
-      "manifest": "components/signature-micro/morphing-menu-icon/component.json"
+      "manifest": "components/signature-micro/morphing-menu-icon/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/number-ticker-counter",
-      "manifest": "components/signature-micro/number-ticker-counter/component.json"
+      "manifest": "components/signature-micro/number-ticker-counter/component.json",
+      "featured": true
     },
     {
       "id": "popover-menu/morphing-popover",
-      "manifest": "components/popover-menu/morphing-popover/component.json"
+      "manifest": "components/popover-menu/morphing-popover/component.json",
+      "featured": true
     },
     {
       "id": "toolbar/dynamic-expandable-toolbar",
-      "manifest": "components/toolbar/dynamic-expandable-toolbar/component.json"
+      "manifest": "components/toolbar/dynamic-expandable-toolbar/component.json",
+      "featured": true
     },
     {
       "id": "card/border-trail-card",
-      "manifest": "components/card/border-trail-card/component.json"
+      "manifest": "components/card/border-trail-card/component.json",
+      "featured": true
     },
     {
       "id": "generative-canvas/animated-beam-flow",
-      "manifest": "components/generative-canvas/animated-beam-flow/component.json"
+      "manifest": "components/generative-canvas/animated-beam-flow/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/orbiting-circles-hub",
-      "manifest": "components/signature-micro/orbiting-circles-hub/component.json"
+      "manifest": "components/signature-micro/orbiting-circles-hub/component.json",
+      "featured": true
     },
     {
       "id": "data-list/infinite-marquee-wall",
-      "manifest": "components/data-list/infinite-marquee-wall/component.json"
+      "manifest": "components/data-list/infinite-marquee-wall/component.json",
+      "featured": true
     },
     {
       "id": "drawer/family-morphing-drawer",
-      "manifest": "components/drawer/family-morphing-drawer/component.json"
+      "manifest": "components/drawer/family-morphing-drawer/component.json",
+      "featured": true
     },
     {
       "id": "popover-menu/rauno-radial-menu",
-      "manifest": "components/popover-menu/rauno-radial-menu/component.json"
+      "manifest": "components/popover-menu/rauno-radial-menu/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/decrypted-scramble-text",
-      "manifest": "components/signature-micro/decrypted-scramble-text/component.json"
+      "manifest": "components/signature-micro/decrypted-scramble-text/component.json",
+      "featured": true
     },
     {
       "id": "slider/ios-elastic-volume-pill",
-      "manifest": "components/slider/ios-elastic-volume-pill/component.json"
+      "manifest": "components/slider/ios-elastic-volume-pill/component.json",
+      "featured": true
     },
     {
       "id": "command/raycast-action-panel",
-      "manifest": "components/command/raycast-action-panel/component.json"
+      "manifest": "components/command/raycast-action-panel/component.json",
+      "featured": true
     },
     {
       "id": "signature-micro/click-spark-burst",
-      "manifest": "components/signature-micro/click-spark-burst/component.json"
+      "manifest": "components/signature-micro/click-spark-burst/component.json",
+      "featured": true
     }
   ]
 }

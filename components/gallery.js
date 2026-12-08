@@ -40,10 +40,26 @@ $("#theme").onclick = event => {
 };
 async function init() {
   const [{groups,categories},registry] = await Promise.all([json("./categories.json"),json("./registry.json")]);
-  const items = await Promise.all(registry.items.map(row => json("/" + row.manifest)));
+  const allItems = await Promise.all(registry.items.map(async row => ({...(await json("/" + row.manifest)), featured: row.featured === true})));
+  const featuredCount = allItems.filter(item => item.featured).length;
+  const hiddenCount = allItems.length - featuredCount;
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
-  let active = "";
+  let active = "", showRules = false;
+  const pool = () => showRules ? allItems : allItems.filter(item => item.featured);
+  const scopeBtn = $("#scope");
+  const syncScopeBtn = () => {
+    scopeBtn.textContent = showRules ? `仅看精选 (${featuredCount})` : `显示规则组件 (+${hiddenCount})`;
+    scopeBtn.setAttribute("aria-pressed", String(showRules));
+  };
+  syncScopeBtn();
+  scopeBtn.onclick = () => {
+    showRules = !showRules;
+    active = "";
+    syncScopeBtn();
+    renderNav();
+    render();
+  };
   const observer = new IntersectionObserver(entries => {
     for (const {target,isIntersecting} of entries) {
       if (!isIntersecting) continue;
@@ -55,6 +71,7 @@ async function init() {
     }
   }, {rootMargin:"240px"});
   function render() {
+    const items = pool();
     const query = $("#query").value.trim().toLowerCase();
     const source = $("#source").value;
     const matches = items.filter(item => {
@@ -63,7 +80,9 @@ async function init() {
       return (!active || cats.some(c => [c.id,c.group].includes(active))) &&
         (!source || source === item.source.type || source === item.tier) && words.join(" ").toLowerCase().includes(query);
     });
-    $("#count").textContent = groups.length+" 个板块 · "+categories.length+" 个品类　/　"+matches.length+" 个组件";
+    $("#count").textContent = showRules
+      ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含规则组件）`
+      : `${matches.length} 个精选组件（已暂时隐藏 ${hiddenCount} 个规则结合组件）`;
     observer.disconnect();
     $("#grid").replaceChildren(...matches.map(item => {
       const card = element("article","","card");
@@ -90,12 +109,13 @@ async function init() {
   }
   let all = false;
   function renderNav() {
+    const items = pool();
     $("nav").replaceChildren();
     const toggle = element("button",all ? "仅看已有 ("+items.length+")" : "全部 "+categories.length+" 品类");
     toggle.setAttribute("aria-expanded", String(all));
     toggle.onclick = () => { all = !all; active = ""; renderNav(); render(); };
     $("nav").append(toggle);
-  navButton("","全部组件","",items.length);
+  navButton("",showRules ? "全部组件" : "全部精选","",items.length);
   for (const group of groups) {
     if (!all && !items.some(item => shelves(item).some(id => names.get(id).group === group.id))) continue;
     navButton(group.id,group.zhLabel,"group");
