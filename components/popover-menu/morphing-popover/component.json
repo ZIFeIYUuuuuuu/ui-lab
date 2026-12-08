@@ -1,0 +1,36 @@
+{
+  "id": "popover-menu/morphing-popover",
+  "category": "popover-menu",
+  "name": "Morphing Popover",
+  "zhName": "变形弹层",
+  "summary": "点击添加批注展开输入框，提交或 Esc 收起。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Morphing Popover",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/morphing-popover.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion"],
+    "tokens": ["--ui-fg", "--ui-border"]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html", "demo.jsx", "LICENSE"]
+  },
+  "knowledgeRefs": {
+    "rules": ["principle/functional-motion"],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": ["点击添加批注展开输入框，提交或 Esc 收起。"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": ["shared-transition"]
+}

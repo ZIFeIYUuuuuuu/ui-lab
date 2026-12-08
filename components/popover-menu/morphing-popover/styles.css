@@ -1,0 +1,51 @@
+.mp-trigger,
+.mp-form {
+  color: var(--ui-fg);
+  background: var(--ui-bg);
+  border: 1px solid var(--ui-border);
+  box-shadow: 0 6px 20px #14182212;
+  font: 500 15px var(--ui-font-sans);
+}
+.mp-trigger {
+  padding: 13px 21px;
+  cursor: pointer;
+}
+.mp-trigger span {
+  margin-right: 4px;
+  color: var(--ui-fg-muted);
+}
+.mp-form {
+  width: min(320px, 90vw);
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+.mp-form textarea {
+  resize: none;
+  min-height: 64px;
+  padding: 10px;
+  font: inherit;
+  color: inherit;
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+}
+.mp-form footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.mp-form button {
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  background: var(--ui-surface);
+  color: inherit;
+}
+.mp-form button:last-child {
+  background: var(--ui-fg);
+  color: var(--ui-bg);
+}
+.mp-form button:disabled {
+  opacity: 0.45;
+}

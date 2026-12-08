@@ -1,0 +1,73 @@
+.bt-card {
+  position: relative;
+  isolation: isolate;
+  width: min(320px, 90vw);
+  padding: 23px;
+  color: var(--ui-fg);
+  border-radius: 20px;
+  background: linear-gradient(140deg, var(--ui-bg), var(--ui-surface));
+  box-shadow: 0 8px 25px #13162c12;
+  font-family: var(--ui-font-sans);
+}
+.bt-track {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--ui-border);
+  border-radius: inherit;
+  z-index: -1;
+}
+.bt-track:after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 18px;
+  background: linear-gradient(130deg, var(--ui-bg), var(--ui-surface));
+}
+.bt-track i {
+  position: absolute;
+  width: var(--beam);
+  height: 10px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #7c79ff,
+    #97dfff,
+    transparent
+  );
+  offset-path: inset(1px round 19px);
+  animation: bt-run var(--duration) linear infinite;
+}
+.bt-card small {
+  color: var(--ui-fg-muted);
+}
+.bt-card h2 {
+  margin: 12px 0 22px;
+  font-size: 24px;
+}
+.bt-card footer {
+  display: flex;
+  gap: 8px;
+}
+.bt-card button {
+  background: var(--ui-bg);
+  color: inherit;
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+.bt-card button[aria-pressed="true"] {
+  border-color: var(--ui-fg-muted);
+}
+@keyframes bt-run {
+  to {
+    offset-distance: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bt-track i {
+    animation: none;
+    offset-distance: 16%;
+  }
+}

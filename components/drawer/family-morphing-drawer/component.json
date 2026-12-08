@@ -1,0 +1,47 @@
+{
+  "id": "drawer/family-morphing-drawer",
+  "category": "drawer",
+  "secondaryCategories": [
+    "shared-transition"
+  ],
+  "name": "Family Morphing Drawer",
+  "zhName": "Family 变形多步抽屉",
+  "summary": "钱包设置在四个不同高度的视图间连续变形。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Family Wallet · Morphing Drawer",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "demo.html",
+      "styles.css",
+      "index.js"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "钱包设置在四个不同高度的视图间连续变形。",
+      "卡片内可操作，键盘可完成选择。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

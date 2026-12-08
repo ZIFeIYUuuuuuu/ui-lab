@@ -1,0 +1,36 @@
+{
+  "id": "slider/ios-elastic-volume-pill",
+  "category": "slider",
+  "secondaryCategories": ["gesture-physics"],
+  "name": "Apple iOS Control Center Slider",
+  "zhName": "iOS 弹性拉伸音量条",
+  "summary": "拖动亮度与音量，到达端点后继续拖动可拉伸胶囊。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Apple iOS Control Center Slider",
+    "license": "Clean-room replication",
+    "upstreamUrl": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/ios"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": ["--ui-font-sans", "--ui-border"]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.js", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": ["principle/frequent-actions"],
+    "motionTerms": ["即时切换 Instant transition"]
+  },
+  "acceptance": {
+    "checks": ["拖动亮度与音量，到达端点后继续拖动可拉伸胶囊。"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

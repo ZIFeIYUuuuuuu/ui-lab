@@ -1,0 +1,50 @@
+{
+  "id": "generative-canvas/animated-beam-flow",
+  "category": "generative-canvas",
+  "secondaryCategories": [
+    "hero"
+  ],
+  "name": "Animated Beam",
+  "zhName": "节点光束连线图",
+  "summary": "输入源、推理引擎与输出之间的渐变光束",
+  "tier": "craft-study",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Animated Beam",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/animated-beam.tsx"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "切换流向并暂停光束"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

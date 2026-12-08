@@ -1,0 +1,47 @@
+{
+  "id": "popover-menu/rauno-radial-menu",
+  "category": "popover-menu",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ],
+  "name": "Rauno Radial Menu",
+  "zhName": "径向圆盘菜单",
+  "summary": "按住画布并滑向动作，松手执行。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Radial Menu",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "demo.html",
+      "styles.css",
+      "index.js"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "按住画布并滑向动作，松手执行。",
+      "卡片内可操作，键盘可完成选择。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

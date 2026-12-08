@@ -1,0 +1,35 @@
+{
+  "id": "command/raycast-action-panel",
+  "category": "command",
+  "name": "Raycast · Actions Popover (⌘K)",
+  "zhName": "Raycast 双层动作面板",
+  "summary": "选择文件后按 ⌘K 搜索动作，Esc 返回文件列表。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Raycast · Actions Popover (⌘K)",
+    "license": "Clean-room replication",
+    "upstreamUrl": "https://developers.raycast.com/api-reference/user-interface/action-panel"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": ["--ui-font-sans", "--ui-border"]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.js", "styles.css", "demo.html"]
+  },
+  "knowledgeRefs": {
+    "rules": ["principle/frequent-actions"],
+    "motionTerms": ["即时切换 Instant transition"]
+  },
+  "acceptance": {
+    "checks": ["选择文件后按 ⌘K 搜索动作，Esc 返回文件列表。"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

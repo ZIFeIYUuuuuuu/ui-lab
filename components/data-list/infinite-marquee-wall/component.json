@@ -1,0 +1,50 @@
+{
+  "id": "data-list/infinite-marquee-wall",
+  "category": "data-list",
+  "secondaryCategories": [
+    "card"
+  ],
+  "name": "Marquee",
+  "zhName": "无缝双行跑马灯",
+  "summary": "可逐行暂停阅读的双向工具卡片墙",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Marquee",
+    "license": "MIT",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/marquee.tsx"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-bg",
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "LICENSE"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "悬停一行时另一行继续滚动"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

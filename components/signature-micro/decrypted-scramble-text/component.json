@@ -1,0 +1,45 @@
+{
+  "id": "signature-micro/decrypted-scramble-text",
+  "category": "signature-micro",
+  "secondaryCategories": [],
+  "name": "Decrypted Scramble Text",
+  "zhName": "字符解密扰动文字",
+  "summary": "等宽状态文字按顺序或从中心逐位锁定。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Decrypted Text Micro-interaction",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-fg",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "demo.html",
+      "styles.css",
+      "index.js"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "等宽状态文字按顺序或从中心逐位锁定。",
+      "卡片内可操作，键盘可完成选择。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

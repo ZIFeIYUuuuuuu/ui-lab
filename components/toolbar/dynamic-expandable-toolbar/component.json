@@ -1,0 +1,36 @@
+{
+  "id": "toolbar/dynamic-expandable-toolbar",
+  "category": "toolbar",
+  "name": "Toolbar Dynamic",
+  "zhName": "动态变形工具条",
+  "summary": "搜索键展开输入框，实时筛选组件并支持返回。",
+  "tier": "production",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Toolbar Dynamic",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/toolbar-dynamic.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion"],
+    "tokens": ["--ui-fg", "--ui-border"]
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html", "demo.jsx", "LICENSE"]
+  },
+  "knowledgeRefs": {
+    "rules": ["principle/functional-motion"],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": ["搜索键展开输入框，实时筛选组件并支持返回。"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": ["shared-transition"]
+}
