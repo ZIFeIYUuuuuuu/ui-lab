@@ -1,0 +1,47 @@
+{
+  "id": "gallery/zoom-lens-product-viewer",
+  "category": "gallery",
+  "secondaryCategories": [
+    "cursor-pointer"
+  ],
+  "name": "Product Detail Zoom Loupe",
+  "zhName": "局部细节放大镜视窗",
+  "summary": "移动取景框检查电路板走线及芯片丝印。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Product Detail Zoom Loupe",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-ease-out"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html",
+      "board.svg"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "移动取景框检查电路板走线及芯片丝印。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "button/split-dropdown-button",
+  "category": "button",
+  "secondaryCategories": [
+    "popover-menu"
+  ],
+  "name": "Split Dropdown Button",
+  "zhName": "分体下拉主操作按钮",
+  "summary": "切换合并策略后执行主操作。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "GitHub / Linear Split Action Button",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-ease-out"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/action-hierarchy"
+    ],
+    "motionTerms": [
+      "提交态 Committed selection"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "切换合并策略后执行主操作。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

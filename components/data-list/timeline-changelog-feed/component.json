@@ -1,0 +1,46 @@
+{
+  "id": "data-list/timeline-changelog-feed",
+  "category": "data-list",
+  "secondaryCategories": [
+    "card"
+  ],
+  "name": "Linear / Vercel Changelog Timeline",
+  "zhName": "版本更新日志时间轴",
+  "summary": "按更新类型筛选版本记录。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Linear / Vercel Changelog Timeline",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-ease-out"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "按更新类型筛选版本记录。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

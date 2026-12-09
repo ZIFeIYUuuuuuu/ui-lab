@@ -1,0 +1,50 @@
+{
+  "id": "button/bookmark-ribbon-toggle",
+  "category": "button",
+  "secondaryCategories": [
+    "signature-micro"
+  ],
+  "name": "Bookmark Ribbon Toggle",
+  "zhName": "书签丝带收藏按钮",
+  "summary": "切换收藏时丝带填色，计数同步翻滚。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Elastic Bookmark Ribbon Toggle",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-ease-out"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/action-hierarchy"
+    ],
+    "motionTerms": [
+      "提交态 Committed selection"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "切换收藏时丝带填色，计数同步翻滚。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

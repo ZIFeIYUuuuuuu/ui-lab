@@ -1,0 +1,14 @@
+split-dropdown-button {display:block;font:500 15px var(--ui-font-sans);color:#26392f}
+split-dropdown-button button {font:inherit;color:inherit;cursor:pointer}
+split-dropdown-button button:focus-visible {outline:3px solid #478cc3;outline-offset:3px}
+split-dropdown-button {position:relative;width:min(288px,90vw);display:grid;justify-items:center}
+.split {display:flex;border-radius:10px;background:#27563e;color:white;box-shadow:0 2px 4px #18382422;overflow:clip}
+.split button {background:none;border:0;padding:14px 19px;font-weight:650}
+.split .arrow {border-left:1px solid #ffffff40;padding-inline:14px}
+.split button:hover {background:#ffffff16}
+.split button:focus-visible {outline-offset:-4px}
+split-dropdown-button p {font-size:13px;color:#526457;margin:13px 0 0}
+.options {position:absolute;top:50px;width:222px;padding:5px;background:white;border:1px solid #ced8d0;border-radius:12px;box-shadow:var(--ui-shadow-md)}
+.options button {display:block;text-align:left;width:100%;border:0;background:none;padding:6px 10px;border-radius:7px;font-size:13px}
+.options [aria-pressed=true] {background:#e8f1eb}
+.options [aria-pressed=true]::after {content:'✓';float:right}

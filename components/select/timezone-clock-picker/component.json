@@ -1,0 +1,44 @@
+{
+  "id": "select/timezone-clock-picker",
+  "category": "select",
+  "name": "Cal.com / Linear Timezone Clock Picker",
+  "zhName": "实时时钟时区选择器",
+  "summary": "按城市筛选实时时钟，用方向键与回车选择时区。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Cal.com / Linear Timezone Clock Picker",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border",
+      "--ui-fg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "按城市筛选实时时钟，用方向键与回车选择时区。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}
