@@ -76,7 +76,7 @@ export default defineConfig({
   optimizeDeps: {
     // Start from the actual page families; an unavailable optional build input
     // must not prevent discovery of imports used by the other open windows.
-    entries: ["index.html", "archive/index.html", "demo-lab/index.html", "test_ui/index.html", "workbench/**/index.html", "knowledge/**/examples/*/index.html"],
+    entries: ["index.html", "archive/index.html", "demo-lab/index.html", "components/**/demo.html", "workbench/**/index.html", "knowledge/**/examples/*/index.html"],
     include: ["react", "react-dom/client", "marked", "@mantine/core", "@ariakit/react", "react-photo-view"],
   },
   server: { watch: { ignored: ["**/.ui-lab-build-*/**", "**/workbench/.local/**", "**/reports/workbench*/**"] }, port: 5173, fs: { allow: [process.cwd()] } },

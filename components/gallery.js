@@ -74,7 +74,6 @@ async function init() {
         if (!target.firstElementChild) {
           const frame = document.createElement("iframe");
           frame.title = target.dataset.title;
-          frame.loading = "lazy";
           frame.src = target.dataset.url;
           target.append(frame);
         }
