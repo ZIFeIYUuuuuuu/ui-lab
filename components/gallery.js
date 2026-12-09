@@ -57,7 +57,7 @@ async function init() {
   const pool = () => showRules ? allItems : allItems.filter(item => item.featured);
   const scopeBtn = $("#scope");
   const syncScopeBtn = () => {
-    scopeBtn.textContent = showRules ? `仅看精选 (${featuredCount})` : `显示规则组件 (+${hiddenCount})`;
+    scopeBtn.textContent = showRules ? `仅看交互精选 (${featuredCount})` : `显示底层与结构组件 (+${hiddenCount})`;
     scopeBtn.setAttribute("aria-pressed", String(showRules));
   };
   syncScopeBtn();
@@ -93,8 +93,8 @@ async function init() {
         (!source || source === item.source.type || source === item.tier) && words.join(" ").toLowerCase().includes(query);
     });
     $("#count").textContent = showRules
-      ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含规则组件）`
-      : `${matches.length} 个精选组件（已暂时隐藏 ${hiddenCount} 个规则结合组件）`;
+      ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含底层与结构组件）`
+      : `${matches.length} 个交互精选组件（已隐藏 ${hiddenCount} 个底层与结构组件）`;
     observer.disconnect();
     $("#grid").replaceChildren(...matches.map(item => {
       const card = element("article","","card");
@@ -127,7 +127,7 @@ async function init() {
     toggle.setAttribute("aria-expanded", String(all));
     toggle.onclick = () => { all = !all; active = ""; renderNav(); render(); };
     $("nav").append(toggle);
-  navButton("",showRules ? "全部组件" : "全部精选","",items.length);
+  navButton("",showRules ? "全部组件" : "全部交互精选","",items.length);
   for (const group of groups) {
     if (!all && !items.some(item => shelves(item).some(id => names.get(id).group === group.id))) continue;
     navButton(group.id,group.zhLabel,"group");
