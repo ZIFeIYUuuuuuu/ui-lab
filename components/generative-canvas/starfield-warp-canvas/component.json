@@ -1,0 +1,46 @@
+{
+  "id": "generative-canvas/starfield-warp-canvas",
+  "category": "generative-canvas",
+  "secondaryCategories": [],
+  "name": "Canvas2D Starfield Warp Speed",
+  "zhName": "深空星场跃迁画布",
+  "summary": "按住星场加速，释放回到巡航。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Canvas2D Starfield Warp Speed",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-canvas2d",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/action-hierarchy",
+      "principle/book-deemphasis"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "按住星场加速，释放回到巡航。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

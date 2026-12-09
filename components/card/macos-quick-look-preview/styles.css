@@ -1,0 +1,27 @@
+@import url("../../tokens.css");
+* {box-sizing:border-box}
+body {margin:0;font:15px var(--ui-font-sans);color:#24242a}
+main {min-height:100svh;display:grid;place-items:center;padding:12px}
+button {font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:active {transform:scale(.97)}
+dialog {color:inherit;border:0;padding:0}
+dialog::backdrop {background:#26304440;backdrop-filter:blur(3px)}
+dialog[open] {animation:appear .26s var(--ui-ease-out)}
+dialog.leaving {animation:disappear .16s ease-in both}
+@keyframes appear {from {opacity:0;transform:translateY(16px) scale(.96)}}
+@media(prefers-reduced-motion:reduce){*,*::before {animation-duration:.001ms!important;transition-duration:.001ms!important}}
+main {background:linear-gradient(125deg,#cfdaea,#eae8f5 60%,#eee4df)}
+section,dialog {width:min(370px,94vw);border:1px solid #ffffffbe;border-radius:15px;background:#fafafbec;box-shadow:0 12px 32px #3b40512a}
+section {padding:14px}
+header {display:flex;align-items:center;justify-content:space-between;padding:0 8px 8px;font-weight:650}
+small {color:#6c707c;font-size:11px}
+.file {display:flex;align-items:center;gap:12px;width:100%;padding:8px;border-radius:7px;text-align:left}
+.file[aria-pressed=true] {background:#2876de;color:white}
+.file b {font:700 9px var(--ui-font-sans);width:29px;padding:9px 0;text-align:center;color:#724da0;background:#eee9fa;border-radius:4px}
+dialog header {background:#ececf1;padding:9px 12px;font-size:12px}
+.lights {letter-spacing:1px;color:#fa635a;text-shadow:12px 0 #f5bd4f,24px 0 #60c456;padding-right:25px}
+article {padding:20px 26px;height:130px;background:white}
+article h2 {margin:6px 0;font-size:23px}
+.palette {height:11px;background:linear-gradient(90deg,#33364c 32%,#b4c6fd 32% 65%,#e1d6f4 65%);border-radius:3px}
+footer {display:flex;justify-content:space-between;align-items:center;padding:5px 15px}
+@keyframes disappear {to {opacity:0;transform:translateY(16px) scale(.96)}}

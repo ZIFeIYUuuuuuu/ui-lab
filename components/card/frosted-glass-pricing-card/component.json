@@ -1,0 +1,50 @@
+{
+  "id": "card/frosted-glass-pricing-card",
+  "category": "card",
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "name": "Apple / Raycast Frosted Pricing Cards",
+  "zhName": "磨砂玻璃定价方案卡",
+  "summary": "切换计费周期，比较两档方案的价格。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Apple / Raycast Frosted Pricing Cards",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/action-hierarchy",
+      "principle/book-deemphasis"
+    ],
+    "motionTerms": [
+      "计数反馈 Counter feedback"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "切换计费周期，比较两档方案的价格。"
+    ],
+    "reducedMotion": true,
+    "keyboardAccessible": true
+  },
+  "status": "implemented"
+}

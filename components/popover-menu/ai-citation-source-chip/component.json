@@ -1,0 +1,50 @@
+{
+  "id": "popover-menu/ai-citation-source-chip",
+  "category": "popover-menu",
+  "secondaryCategories": [
+    "tooltip"
+  ],
+  "name": "Perplexity / ChatGPT Inline Citations",
+  "zhName": "AI 行内引用来源卡",
+  "summary": "悬停、聚焦或点击引用编号查看来源摘录。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Perplexity / ChatGPT Inline Citations",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "悬停、聚焦或点击引用编号查看来源摘录。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

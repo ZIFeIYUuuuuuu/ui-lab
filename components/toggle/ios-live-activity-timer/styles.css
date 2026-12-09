@@ -1,0 +1,23 @@
+@import url("../../tokens.css");
+* {box-sizing:border-box}
+body {margin:0;font:15px var(--ui-font-sans);color:#24242a}
+main {min-height:100svh;display:grid;place-items:center;padding:12px}
+button {font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:active {transform:scale(.97)}
+dialog {color:inherit;border:0;padding:0}
+dialog::backdrop {background:#26304440;backdrop-filter:blur(3px)}
+dialog[open] {animation:appear .26s var(--ui-ease-out)}
+dialog.leaving {animation:appear .16s ease-in reverse both}
+@keyframes appear {from {opacity:0;transform:translateY(16px) scale(.96)}}
+@media(prefers-reduced-motion:reduce){*,*::before {animation-duration:.001ms!important;transition-duration:.001ms!important}}
+main {background:radial-gradient(at 25% 95%,#645b77,transparent 60%),linear-gradient(140deg,#374557,#151920)}
+section {display:flex;align-items:center;gap:14px;padding:21px;width:min(460px,100%);border-radius:28px;background:linear-gradient(115deg,#2d2c30f2,#191a1ef2);border:1px solid #ffffff22;box-shadow:0 10px 28px #0004;color:#ffab44}
+svg {width:52px;flex-shrink:0;transform:rotate(-90deg)}
+circle {fill:none;stroke:#554839;stroke-width:4}
+.arc {stroke:#ffa235;stroke-linecap:round}
+small {font-weight:600;font-size:12px}
+output {display:block;font:400 clamp(26px,7vw,40px) var(--ui-font-mono);letter-spacing:-2px}
+nav {display:flex;gap:5px;margin-left:auto}
+button {background:#ffffff13;border-radius:50%;width:37px;height:37px;color:#eee;font-size:14px}
+button:first-child {background:#62472b;color:#ffb557}
+@media(max-width:380px){section{gap:8px;padding:12px}svg{width:36px}button{width:32px;height:32px}}
