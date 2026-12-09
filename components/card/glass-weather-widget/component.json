@@ -1,0 +1,47 @@
+{
+  "id": "card/glass-weather-widget",
+  "category": "card",
+  "name": "Glass Weather Widget",
+  "zhName": "iOS 玻璃天气小组件",
+  "summary": "切换城市，查看逐时气温与温差。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Apple iOS Weather Widget",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-ease-out"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "切换城市，查看逐时气温与温差。"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented",
+  "secondaryCategories": [
+    "liquid-glass"
+  ]
+}

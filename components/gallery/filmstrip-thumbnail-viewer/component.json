@@ -1,0 +1,44 @@
+{
+  "id": "gallery/filmstrip-thumbnail-viewer",
+  "category": "gallery",
+  "name": "Filmstrip Thumbnail Viewer",
+  "zhName": "胶片缩略图画廊",
+  "summary": "点击缩略图或使用方向键浏览建筑插画。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "macOS Photos Filmstrip Viewer",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-ease-out"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/map-wxad-designing-depth-10"
+    ],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "点击缩略图或使用方向键浏览建筑插画。"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

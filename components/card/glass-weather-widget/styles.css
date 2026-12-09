@@ -1,0 +1,83 @@
+.weather {
+  position: relative;
+  height: 244px;
+  color: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px #35456328;
+}
+.weather article {
+  position: absolute;
+  inset: 0;
+  padding: 17px 24px;
+  background: linear-gradient(145deg, var(--a), var(--b));
+  transition: opacity 0.45s var(--ui-ease-out);
+}
+.weather header {
+  font-size: 21px;
+  font-weight: 600;
+}
+.weather small {
+  display: block;
+  font-size: 12px;
+  margin-top: 3px;
+}
+.weather strong {
+  font: 300 56px/1.1 var(--ui-font-sans);
+  letter-spacing: -4px;
+}
+.weather svg {
+  position: absolute;
+  right: 22px;
+  top: 12px;
+  width: 87px;
+  filter: drop-shadow(0 4px 12px #fff5);
+}
+.weather section {
+  display: flex;
+  padding: 9px 8px;
+  border: 1px solid #fff5;
+  background: #ffffff20;
+  border-radius: 14px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+.weather section div {
+  flex: 1;
+  font-size: 11px;
+}
+.weather i {
+  display: block;
+  margin: 5px auto;
+  height: 3px;
+  border-radius: 3px;
+  background: #ffdfa9;
+}
+.weather b {
+  font-size: 14px;
+}
+.weather nav {
+  position: absolute;
+  bottom: 10px;
+  left: 24px;
+  display: flex;
+  gap: 4px;
+}
+.weather button {
+  border: 0;
+  color: white;
+  background: #182c483d;
+  padding: 4px 11px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.weather [aria-pressed="true"] {
+  background: white;
+  color: #34465b;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before {
+    transition-duration: 0s !important;
+  }
+}

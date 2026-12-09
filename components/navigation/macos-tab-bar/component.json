@@ -1,0 +1,49 @@
+{
+  "id": "navigation/macos-tab-bar",
+  "category": "navigation",
+  "secondaryCategories": [
+    "tabs"
+  ],
+  "name": "Macos Tab Bar",
+  "zhName": "macOS 风格动态标签栏",
+  "summary": "切换、新增与关闭最多七个自适应标签。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Safari / Chrome Adaptive Tab Bar",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "切换、新增与关闭最多七个自适应标签。"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

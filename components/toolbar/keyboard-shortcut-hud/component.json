@@ -1,0 +1,49 @@
+{
+  "id": "toolbar/keyboard-shortcut-hud",
+  "category": "toolbar",
+  "secondaryCategories": [
+    "signature-micro"
+  ],
+  "name": "Keyboard Shortcut Hud",
+  "zhName": "快捷键可视化 HUD",
+  "summary": "实时显示组合键并淡出最近按键记录。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "KeyCastr / Raycast Keystroke HUD",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-border"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [
+      "principle/frequent-actions"
+    ],
+    "motionTerms": [
+      "即时切换 Instant transition"
+    ]
+  },
+  "acceptance": {
+    "checks": [
+      "实时显示组合键并淡出最近按键记录。"
+    ],
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

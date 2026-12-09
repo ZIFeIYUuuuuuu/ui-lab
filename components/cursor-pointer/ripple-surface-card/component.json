@@ -1,0 +1,46 @@
+{
+  "id": "cursor-pointer/ripple-surface-card",
+  "category": "cursor-pointer",
+  "secondaryCategories": [
+    "button"
+  ],
+  "name": "Ripple Surface Card",
+  "zhName": "坐标扩散水波纹表面",
+  "summary": "轻触不同表面观察独立的落点波纹。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tactile Ink Ripple Surface",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-fg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "轻触不同表面观察独立的落点波纹。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

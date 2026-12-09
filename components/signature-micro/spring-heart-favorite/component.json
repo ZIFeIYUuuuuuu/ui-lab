@@ -1,0 +1,46 @@
+{
+  "id": "signature-micro/spring-heart-favorite",
+  "category": "signature-micro",
+  "secondaryCategories": [
+    "button"
+  ],
+  "name": "Spring Heart Favorite",
+  "zhName": "心跳波环收藏按钮",
+  "summary": "收藏时心形弹跳并扩散暖色波环。",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Twitter / Apple Spring Heart",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-fg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "收藏时心形弹跳并扩散暖色波环。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

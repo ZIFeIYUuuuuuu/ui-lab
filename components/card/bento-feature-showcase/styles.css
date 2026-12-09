@@ -1,0 +1,109 @@
+.bento {
+  display: grid;
+  grid-template-columns: 1.22fr 1fr;
+  grid-template-rows: 104px 104px;
+  gap: 8px;
+  color: #303630;
+}
+.bento > * {
+  position: relative;
+  border: 1px solid #0001;
+  border-radius: 17px;
+  padding: 17px;
+  text-align: left;
+  overflow: hidden;
+  transition:
+    transform 0.22s var(--ui-ease-out),
+    box-shadow 0.22s;
+}
+.bento > *:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 0 0 2px #c9dec9,
+    0 6px 14px #242e2417;
+}
+.bento article {
+  grid-row: span 2;
+  background: #233d36;
+  color: #edf6e4;
+}
+.bento small {
+  font: 600 9px var(--ui-font-mono);
+  letter-spacing: 0.15em;
+}
+.bento h2 {
+  font: 600 17px var(--ui-font-sans);
+  margin: 6px 0;
+}
+.bento strong {
+  display: block;
+  margin-top: 11px;
+  font: 400 52px var(--ui-font-sans);
+  letter-spacing: -3px;
+}
+.bento em {
+  font: 15px var(--ui-font-mono);
+  letter-spacing: 0;
+  margin-left: 3px;
+}
+.bento svg {
+  position: absolute;
+  bottom: 14px;
+  left: 8%;
+  width: 84%;
+  height: 46px;
+  background: repeating-linear-gradient(0deg, transparent 0 14px, #fff2 15px);
+}
+.bento section {
+  background: #e7e4f4;
+}
+.bento kbd {
+  display: inline-block;
+  border: 1px solid #bcb8cd;
+  background: #fbfaff;
+  border-radius: 6px;
+  padding: 2px 9px;
+  box-shadow: 0 2px #bcb8cd;
+}
+.bento button {
+  background: #f5e9ce;
+  color: inherit;
+  cursor: pointer;
+}
+.bento i {
+  display: block;
+  width: 32px;
+  height: 16px;
+  padding: 2px;
+  background: #988f79;
+  border-radius: 20px;
+}
+.bento i:before {
+  content: "";
+  display: block;
+  width: 12px;
+  height: 12px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+.night i:before {
+  transform: translateX(16px);
+}
+.night section {
+  background: #504b62;
+  color: white;
+}
+.night kbd {
+  color: #373348;
+}
+.night button {
+  background: #484235;
+  color: white;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before {
+    transition-duration: 0s !important;
+  }
+}

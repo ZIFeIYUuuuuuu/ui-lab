@@ -1,0 +1,15 @@
+.favorite{display:grid;justify-items:center;gap:16px}
+.favorite button{position:relative;display:grid;place-items:center;width:94px;height:94px;border-radius:50%;background:#fffaf7;border:1px solid #e6d8cf;box-shadow:0 5px 15px #5a302111}
+.favorite svg{width:46px;fill:transparent;stroke:#8d655a;stroke-linejoin:round;stroke-width:2;transition:fill .22s,stroke .22s,transform .25s;transform:scale(.94)}
+.favorite [aria-pressed=true] svg{fill:#dc5948;stroke:#dc5948;transform:scale(1);animation:beat .54s var(--ui-ease-spring)}
+.favorite [aria-pressed=true]:after{content:'';position:absolute;inset:5px;border:1.5px solid #ea8975;border-radius:50%;animation:ring .65s ease-out forwards;pointer-events:none}
+.favorite output{font-size:13px;color:#745e55}
+@keyframes beat{0%{transform:scale(.84)}
+45%{transform:scale(1.25)}
+75%{transform:scale(.98)}
+}
+@keyframes ring{from{transform:scale(.55);opacity:.9}
+to{transform:scale(1.46);opacity:0}
+}
+
+@media(prefers-reduced-motion:reduce){*,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important}}

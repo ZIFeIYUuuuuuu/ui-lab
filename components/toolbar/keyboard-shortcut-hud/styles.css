@@ -1,0 +1,117 @@
+:host {
+  display: block;
+  width: min(100%, 440px);
+  font: 14px var(--ui-font-sans, system-ui);
+  color: #292c31;
+}
+* {
+  box-sizing: border-box;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  border-radius: 6px;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #52789e;
+  outline-offset: -2px;
+}
+section {
+  border: 1px solid var(--ui-border, #ddd);
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 10px 24px #2222;
+}
+button:hover {
+  background: #2025300d;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+section {
+  background: radial-gradient(ellipse at top, #383c43, #202226 75%);
+  color: white;
+  padding: 16px 20px;
+}
+header {
+  font-size: 11px;
+  color: #c5caca;
+  letter-spacing: 0.08em;
+}
+i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #99d6ad;
+  margin-right: 5px;
+}
+main,
+aside,
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+main {
+  height: 90px;
+}
+kbd {
+  padding: 6px 12px;
+  min-width: 44px;
+  text-align: center;
+  border: 1px solid white;
+  border-radius: 9px;
+  background: linear-gradient(#fff, #dadbd7);
+  box-shadow:
+    0 4px #9da09c,
+    0 8px 10px #0005;
+  color: #30332f;
+  font: 500 clamp(15px, 4vw, 24px) var(--ui-font-sans);
+  animation: pop 0.28s var(--ui-ease-spring);
+}
+aside {
+  height: 20px;
+  font: 11px monospace;
+  color: #c5c8c9;
+}
+aside span {
+  animation: fade 3.6s forwards;
+}
+footer {
+  border-top: 1px solid #ffffff20;
+  padding-top: 10px;
+  margin-top: 5px;
+}
+button {
+  background: #ffffff10;
+  color: #eee;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+button:hover {
+  background: #ffffff25;
+}
+@keyframes pop {
+  from {
+    transform: translateY(8px) scale(0.86);
+    opacity: 0.2;
+  }
+}
+@keyframes fade {
+  to {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "data-list/compact-kv-inspector",
+  "category": "data-list",
+  "secondaryCategories": [
+    "toolbar"
+  ],
+  "name": "Figma Scrubbable Property Inspector",
+  "zhName": "Figma 拖拽数值检查器",
+  "summary": "拖动属性标签或双击数值，实时调整矩形。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Figma Scrubbable Property Inspector",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-font-mono",
+      "--ui-radius-lg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "拖动属性标签或双击数值，实时调整矩形。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}

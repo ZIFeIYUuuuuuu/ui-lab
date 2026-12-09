@@ -1,0 +1,78 @@
+.film {
+  background: #252623;
+  border: 5px solid #252623;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--ui-shadow-md);
+}
+.film section {
+  position: relative;
+  height: 164px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.film figure {
+  inset: 0;
+  position: absolute;
+  margin: 0;
+  transition: opacity 0.45s var(--ui-ease-out);
+}
+.film svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.film figcaption {
+  position: absolute;
+  bottom: 13px;
+  left: 15px;
+  padding: 5px 9px;
+  color: white;
+  background: #30271eaa;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.film small {
+  display: block;
+  font: 9px var(--ui-font-mono);
+  letter-spacing: 0.16em;
+}
+.film nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: auto;
+  scrollbar-width: none;
+  gap: 5px;
+  height: 52px;
+}
+.film nav:before,
+.film nav:after {
+  content: "";
+  flex: none;
+  width: calc(50% - 38px);
+}
+.film button {
+  flex: none;
+  width: 50px;
+  height: 32px;
+  overflow: hidden;
+  padding: 0;
+  border: 2px solid transparent;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    width 0.25s var(--ui-ease-out),
+    border-color 0.25s;
+}
+.film [aria-pressed="true"] {
+  width: 68px;
+  border-color: #fff5da;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before {
+    transition-duration: 0s !important;
+  }
+}

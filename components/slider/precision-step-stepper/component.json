@@ -1,0 +1,47 @@
+{
+  "id": "slider/precision-step-stepper",
+  "category": "slider",
+  "secondaryCategories": [
+    "input"
+  ],
+  "name": "Precision Numeric Stepper",
+  "zhName": "长按加速精密步进器",
+  "summary": "点按微调一级，按住连续调节。",
+  "tier": "production",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Precision Numeric Stepper",
+    "license": "Clean-room replication"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": [
+      "--ui-font-sans",
+      "--ui-font-mono",
+      "--ui-radius-lg"
+    ]
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "styles.css",
+      "demo.html"
+    ]
+  },
+  "knowledgeRefs": {
+    "rules": [],
+    "motionTerms": []
+  },
+  "acceptance": {
+    "checks": [
+      "点按微调一级，按住连续调节。"
+    ],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  },
+  "status": "implemented"
+}
