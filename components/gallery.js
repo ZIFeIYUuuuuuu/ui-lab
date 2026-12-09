@@ -38,9 +38,17 @@ $("#theme").onclick = event => {
   document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
   event.currentTarget.textContent = dark ? "浅色模式" : "深色模式";
 };
-async function init() {
+async function loadCatalog() {
+  try {
+    const data = await json("/api/studio/components");
+    if (Array.isArray(data?.items) && data.items.length) return data;
+  } catch {}
   const [{groups,categories},registry] = await Promise.all([json("./categories.json"),json("./registry.json")]);
-  const allItems = await Promise.all(registry.items.map(async row => ({...(await json("/" + row.manifest)), featured: row.featured === true})));
+  const items = await Promise.all(registry.items.map(async row => ({...(await json("/" + row.manifest)), featured: row.featured === true})));
+  return { groups, categories, items };
+}
+async function init() {
+  const { groups, categories, items: allItems } = await loadCatalog();
   const featuredCount = allItems.filter(item => item.featured).length;
   const hiddenCount = allItems.length - featuredCount;
   const names = new Map(categories.map(cat => [cat.id,cat]));
@@ -62,14 +70,19 @@ async function init() {
   };
   const observer = new IntersectionObserver(entries => {
     for (const {target,isIntersecting} of entries) {
-      if (!isIntersecting) continue;
-      const frame = document.createElement("iframe");
-      frame.title = target.dataset.title;
-      frame.src = target.dataset.url;
-      target.append(frame);
-      observer.unobserve(target);
+      if (isIntersecting) {
+        if (!target.firstElementChild) {
+          const frame = document.createElement("iframe");
+          frame.title = target.dataset.title;
+          frame.loading = "lazy";
+          frame.src = target.dataset.url;
+          target.append(frame);
+        }
+      } else if (target.firstElementChild) {
+        target.replaceChildren();
+      }
     }
-  }, {rootMargin:"240px"});
+  }, {rootMargin:"320px 0px"});
   function render() {
     const items = pool();
     const query = $("#query").value.trim().toLowerCase();

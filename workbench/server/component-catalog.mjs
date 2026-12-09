@@ -15,8 +15,8 @@ function entries() {
 function describe(entry) {
   const m = json(entry.manifest);
   const demo = '/' + path.join(path.dirname(entry.manifest), m.files.demo);
-  const { id, name, zhName, category, secondaryCategories = [], tier, source, knowledgeRefs } = m;
-  return { id, name, zhName, category, secondaryCategories, tier, source, demo, tokens: m.runtime.tokens, knowledgeRefs };
+  const { id, name, zhName, summary, category, secondaryCategories = [], tier, source, files, knowledgeRefs } = m;
+  return { id, name, zhName, summary, category, secondaryCategories, tier, source, files, demo, tokens: m.runtime.tokens, knowledgeRefs, featured: entry.featured === true };
 }
 export function catalog() {
   const { groups, categories } = json('components/categories.json');
