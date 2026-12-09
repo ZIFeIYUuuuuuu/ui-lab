@@ -13,7 +13,7 @@ async function json(url) {
   return response.json();
 }
 function preview(item) {
-  const url = "./" + item.id + "/" + item.files.demo;
+  const url = "./" + item.id + "/" + (item.files?.demo || "demo.html");
   $("#preview-title").textContent = item.zhName;
   $(".bar a").href = url;
   const iframe = document.createElement("iframe");
@@ -25,7 +25,7 @@ function preview(item) {
   $("#stage").replaceChildren(iframe);
   $("#refs").replaceChildren();
   $("#refs").append(element("p",item.summary),element("p",[item.name,item.source.upstreamName,item.source.license].join(" · ")));
-  for (const [label, entries] of [["知识规则",item.knowledgeRefs.rules],["动效词条",item.knowledgeRefs.motionTerms],["源码文件",item.files.files]]) {
+  for (const [label, entries] of [["知识规则",(item.knowledgeRefs?.rules || [])],["动效词条",(item.knowledgeRefs?.motionTerms || [])],["源码文件",(item.files?.files || [])]]) {
     $("#refs").append(element("p", label + " · " + (entries.join("、") || "暂无")));
   }
   $("details").open = false;
@@ -88,9 +88,9 @@ async function init() {
     const source = $("#source").value;
     const matches = items.filter(item => {
       const cats = shelves(item).map(id => names.get(id));
-      const words = [item.name,item.zhName,item.summary,item.tier,...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...item.knowledgeRefs.rules,...item.knowledgeRefs.motionTerms];
+      const words = [item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
       return (!active || cats.some(c => [c.id,c.group].includes(active))) &&
-        (!source || source === item.source.type || source === item.tier) && words.join(" ").toLowerCase().includes(query);
+        (!source || source === item.source.type || source === (item.tier || "production")) && words.join(" ").toLowerCase().includes(query);
     });
     $("#count").textContent = showRules
       ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含底层与结构组件）`
@@ -99,7 +99,7 @@ async function init() {
     $("#grid").replaceChildren(...matches.map(item => {
       const card = element("article","","card");
       const stage = element("div","","mini-stage");
-      stage.dataset.url = "./"+item.id+"/"+item.files.demo+"?preview=card";
+      stage.dataset.url = "./"+item.id+"/"+(item.files?.demo || "demo.html")+"?preview=card";
       stage.dataset.title = item.zhName;
       observer.observe(stage);
       const footer = element("footer");

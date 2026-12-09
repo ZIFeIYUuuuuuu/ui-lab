@@ -1,3 +1,4 @@
+import Ajv2020 from "ajv/dist/2020.js";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -51,15 +52,7 @@ const isBannedDep = (dep) => {
 };
 
 const seenItemIds = new Set();
-const allowedTiers = new Set(["production", "craft-study"]);
-const allowedSourceTypes = new Set(["open-source", "replicated", "original"]);
-const allowedFrameworks = new Set([
-  "react",
-  "vanilla-webgl2",
-  "vanilla-canvas2d",
-  "vanilla-css",
-]);
-const allowedStatuses = new Set(["draft", "implemented", "verified"]);
+const schema = new Ajv2020({ allErrors: true }).compile(readJson("schemas/component-item.schema.json"));
 
 for (const entry of registryDoc.items || []) {
   const manifestRel = typeof entry === "string" ? entry : entry.manifest;
@@ -70,8 +63,9 @@ for (const entry of registryDoc.items || []) {
   const item = readJson(manifestRel);
   const itemDir = path.dirname(manifestRel);
 
-  if (!item.id || !/^[a-z0-9-]+\/[a-z0-9-]+$/.test(item.id)) {
-    fail(`${manifestRel}: invalid id "${item.id}" (expected <category>/<slug>)`);
+  if (!schema(item)) {
+    fail(manifestRel + ": " + JSON.stringify(schema.errors));
+    continue;
   }
   if (seenItemIds.has(item.id)) fail(`Duplicate component id: ${item.id}`);
   seenItemIds.add(item.id);
@@ -87,35 +81,27 @@ for (const entry of registryDoc.items || []) {
     if (sec === item.category) fail(`${item.id}: secondaryCategories must not repeat primary category`);
   }
 
-  if (!allowedTiers.has(item.tier)) fail(`${item.id}: invalid tier "${item.tier}"`);
-  if (!allowedSourceTypes.has(item.source?.type)) fail(`${item.id}: invalid source.type`);
-  if (!item.source?.upstreamName || !item.source?.license) {
-    fail(`${item.id}: source.upstreamName and source.license are required`);
-  }
-
-  if (!allowedFrameworks.has(item.runtime?.framework)) {
-    fail(`${item.id}: invalid runtime.framework "${item.runtime?.framework}"`);
-  }
   for (const dep of item.runtime?.dependencies || []) {
     if (isBannedDep(dep)) {
       fail(`${item.id}: banned monolithic UI framework dependency "${dep}"`);
     }
   }
 
-  if (!item.files?.entry || !Array.isArray(item.files?.files) || !item.files.files.length) {
-    fail(`${item.id}: files.entry and non-empty files.files are required`);
-  } else {
-    const checkRel = (rel) => {
-      const full = path.resolve(root, itemDir, rel);
-      const rootFull = path.resolve(root, rel);
-      if (!fs.existsSync(full) && !fs.existsSync(rootFull)) {
-        fail(`${item.id}: referenced file does not exist: ${rel}`);
-      }
-    };
-    checkRel(item.files.entry);
-    if (item.files.styles) checkRel(item.files.styles);
-    if (item.files.demo) checkRel(item.files.demo);
-    for (const f of item.files.files) checkRel(f);
+  const files = [item.files.entry, item.files.demo || "demo.html", item.files.styles, ...(item.files.files || [])];
+  for (const file of files.filter(Boolean)) {
+    if (!fs.existsSync(path.resolve(root, itemDir, file)) && !fs.existsSync(path.resolve(root, file))) {
+      fail(`${item.id}: referenced file does not exist: ${file}`);
+    }
+  }
+
+  for (const file of new Set(files.filter(file => /\.[cm]?[jt]sx?$/.test(file)))) {
+    const local = path.resolve(root, itemDir, file);
+    const resolved = fs.existsSync(local) ? local : path.resolve(root, file);
+    if (!fs.existsSync(resolved)) continue;
+    const source = fs.readFileSync(resolved, "utf8");
+    for (const [, dep] of source.matchAll(/\b(?:from\s*|import\s*(?:\(\s*)?|require\(\s*)["']([^"']+)["']/g)) {
+      if (isBannedDep(dep) || dep.startsWith("antd/")) fail(`${item.id}: banned import "${dep}" in ${file}`);
+    }
   }
 
   for (const ruleId of item.knowledgeRefs?.rules || []) {
@@ -125,12 +111,7 @@ for (const entry of registryDoc.items || []) {
     if (!validTermIds.has(termId)) fail(`${item.id}: unknown motion term "${termId}"`);
   }
 
-  if (!Array.isArray(item.acceptance?.checks) || !item.acceptance.checks.length) {
-    fail(`${item.id}: acceptance.checks must have at least one check`);
-  }
-  if (!allowedStatuses.has(item.status)) {
-    fail(`${item.id}: invalid status "${item.status}"`);
-  }
+
 }
 
 if (errors.length) {

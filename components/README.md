@@ -39,11 +39,11 @@ components/
       demo.html            # 独立可运行验收页
 ```
 
-登记步骤：
-1. 在 `components/<category>/<slug>/` 完成源码、`demo.html` 和 `component.json`。
-2. 在 `component.json` 中填写 `knowledgeRefs.rules`（关联 `catalog/knowledge-index.json`）与 `knowledgeRefs.motionTerms`（关联 `workbench/terms/index.json`），以及明确的 `acceptance.checks`。
-3. 将条目引用加入 `components/registry.json` 的 `items` 数组。
-4. 运行 `pnpm validate:components` 校验结构、品类、依赖红线与知识库引用。
+登记步骤
+
+1. 将源码和 `demo.html` 放入 `components/<category>/<slug>/`。React 组件可直接使用 Tailwind v4、Motion 和 Lucide，演示页引入共享舞台并调用 `mountReactDemo`，见 `button/paper-plane-send/`。
+2. 添加 `component.json`，填写 id、category、name、zhName、summary、source（type、upstreamName、license）和 files.entry。引入上游源码时保留其许可证和版权声明。
+3. 运行 `pnpm sync:components && pnpm validate:components`。新增组件默认精选，可用 `pnpm sync:components --unfeatured` 登记为非精选。
 
 ## 选品与命名铁律
 

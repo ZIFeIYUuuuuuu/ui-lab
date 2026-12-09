@@ -1,0 +1,8 @@
+@import "tailwindcss" source("../");
+
+@layer base {
+  html { background: #f8fafd; color: #18243c; }
+  html[data-stage="dark"] { background: #101624; color: #edf2ff; color-scheme: dark; }
+  #root { min-height: 100dvh; display: grid; place-items: center; padding: 1rem; }
+  html[data-preview="card"], html[data-embed="1"] { overflow: hidden; }
+}

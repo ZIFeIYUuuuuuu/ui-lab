@@ -14,9 +14,9 @@ function entries() {
 }
 function describe(entry) {
   const m = json(entry.manifest);
-  const demo = '/' + path.join(path.dirname(entry.manifest), m.files.demo);
-  const { id, name, zhName, summary, category, secondaryCategories = [], tier, source, files, knowledgeRefs } = m;
-  return { id, name, zhName, summary, category, secondaryCategories, tier, source, files, demo, tokens: m.runtime.tokens, knowledgeRefs, featured: entry.featured === true };
+  const demo = '/' + path.join(path.dirname(entry.manifest), m.files.demo || "demo.html");
+  const { id, name, zhName, summary, category, secondaryCategories = [], tier = "production", source, files, knowledgeRefs = { rules: [], motionTerms: [] } } = m;
+  return { id, name, zhName, summary, category, secondaryCategories, tier, source, files: { files: [], demo: "demo.html", ...files }, demo, tokens: m.runtime?.tokens || [], knowledgeRefs, featured: entry.featured === true };
 }
 export function catalog() {
   const { groups, categories } = json('components/categories.json');
@@ -26,7 +26,7 @@ export function reference(id) {
   const entry = entries().find(row => row.id === id);
   if (!entry) throw Error('参考组件不存在');
   const item = describe(entry), manifest = json(entry.manifest);
-  const styles = fs.readFileSync(path.join(path.dirname(entry.manifest), manifest.files.styles));
+  const styles = manifest.files.styles ? fs.readFileSync(path.join(path.dirname(entry.manifest), manifest.files.styles)) : Buffer.alloc(0);
   return { id, zhName: item.zhName, category: item.category, demo: item.demo, manifest,
     styles: styles.subarray(0, 4096).toString('utf8'), knowledgeRefs: item.knowledgeRefs };
 }

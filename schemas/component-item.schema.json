@@ -10,13 +10,8 @@
     "name",
     "zhName",
     "summary",
-    "tier",
     "source",
-    "runtime",
-    "files",
-    "knowledgeRefs",
-    "acceptance",
-    "status"
+    "files"
   ],
   "properties": {
     "id": {
@@ -81,11 +76,11 @@
     "files": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["entry", "files"],
+      "required": ["entry"],
       "properties": {
         "entry": { "type": "string", "minLength": 1 },
         "styles": { "type": "string" },
-        "demo": { "type": "string" },
+        "demo": { "type": "string", "default": "demo.html" },
         "files": {
           "type": "array",
           "minItems": 1,
