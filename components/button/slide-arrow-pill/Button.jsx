@@ -3,7 +3,7 @@ import { motion, useSpring, useTransform } from "motion/react";
 import { ArrowRight, Check } from "lucide-react";
 
 const pill =
-  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide shadow-[0_5px_15px_-6px_#4977ab66] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600";
+  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--gm-muted)";
 
 export default function SlidetoConfirmPill() {
   const [done, setDone] = useState(false),
@@ -27,7 +27,7 @@ export default function SlidetoConfirmPill() {
     <button
       className={
         pill +
-        " h-[54px] w-[216px] touch-none select-none overflow-hidden border border-blue-200 bg-white text-[#0b57d0]"
+        " h-[54px] w-[216px] touch-none select-none overflow-hidden border border-(--gm-border) bg-white text-(--gm-tonal-ink)"
       }
       onPointerDown={(e) => {
         if (e.button !== 0) return;
@@ -53,7 +53,7 @@ export default function SlidetoConfirmPill() {
       }}
     >
       <motion.span
-        className="absolute inset-0 bg-[#d3e3fd]"
+        className="absolute inset-0 bg-(--gm-container)"
         style={{ opacity }}
       />
       <span className={"relative " + (done ? "pr-7" : "pl-9")}>
@@ -61,7 +61,7 @@ export default function SlidetoConfirmPill() {
       </span>
       <motion.span
         style={{ x }}
-        className="absolute left-[4px] grid size-11 place-items-center rounded-full bg-[#0b57d0] text-white shadow-sm"
+        className="absolute left-[4px] grid size-11 place-items-center rounded-full bg-(--gm-tonal) text-(--gm-tonal-ink)"
       >
         {done ? <Check /> : <ArrowRight />}
       </motion.span>

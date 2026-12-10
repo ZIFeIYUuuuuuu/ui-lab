@@ -15,12 +15,12 @@ export default function FloatingPillNav() {
   const [hover, setHover] = useState(null);
   return <MotionConfig transition={spring} reducedMotion="user"><LayoutGroup id={React.useId()}>
     <section className="max-w-full text-center">
-      <div role="group" aria-label="悬浮磨砂药丸导航" className="inline-flex items-center gap-1 border border-blue-100 rounded-full bg-white/80 p-2 shadow-lg shadow-blue-900/10 backdrop-blur-xl">
+      <div role="group" aria-label="悬浮磨砂药丸导航" className="inline-flex items-center gap-1 border border-(--gm-border) rounded-full bg-(--gm-container)/90 p-2 backdrop-blur-xl">
         {items.map(([label, Icon], index) => <motion.button layout type="button" key={label}
           aria-label={label} aria-pressed={active === index} onClick={() => setActive(index)}
-          onMouseEnter={() => setHover(index)} onMouseLeave={() => setHover(null)} className="relative flex h-11 cursor-pointer items-center justify-center rounded-full px-3 text-sm font-medium text-slate-600 focus-visible:outline-2 focus-visible:outline-[#1a73e8] aria-pressed:text-[#0b57d0]">
-          {hover === index && <motion.span layoutId="hover" className="absolute inset-0 rounded-full bg-[#e8f0fe]" />}
-          {active === index && <motion.span layoutId="selection" className="absolute bottom-0 size-1.5 rounded-full bg-[#1a73e8]" />}
+          onMouseEnter={() => setHover(index)} onMouseLeave={() => setHover(null)} className="relative flex h-11 cursor-pointer items-center justify-center rounded-full px-3 text-sm font-medium text-(--gm-muted) focus-visible:outline-2 focus-visible:outline-(--gm-muted) aria-pressed:text-(--gm-tonal-ink)">
+          {hover === index && <motion.span layoutId="hover" className="absolute inset-0 rounded-full bg-(--gm-container-hover)" />}
+          {active === index && <motion.span layoutId="selection" className="absolute bottom-0 size-1.5 rounded-full bg-(--gm-accent)" />}
           <Icon size={18} className="relative" />
         </motion.button>)}
       </div>

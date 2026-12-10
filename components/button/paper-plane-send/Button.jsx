@@ -9,7 +9,7 @@ export default function PaperPlaneSend() {
   return <MotionConfig reducedMotion="user">
     <motion.button type="button" whileHover={{ y: -2 }} whileTap={{ scale: 0.96 }}
       onClick={() => setSent(!sent)} aria-pressed={sent}
-      className={cn("inline-flex cursor-pointer items-center gap-3 rounded-full border border-blue-200 bg-white px-6 py-3 font-medium text-blue-700 shadow-md focus-visible:outline-2", sent && "bg-blue-100")}>
+      className={cn("inline-flex cursor-pointer items-center gap-3 rounded-full border border-(--gm-border) bg-(--gm-tonal) hover:bg-(--gm-tonal-hover) px-6 py-3 font-medium text-(--gm-tonal-ink) focus-visible:outline-2", sent && "bg-(--gm-tonal-hover)")}>
       <motion.span key={String(sent)} initial={{ opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }}>
         <Icon size={19} aria-hidden="true" />
       </motion.span>

@@ -3,7 +3,7 @@ import { motion, animate, useMotionValue } from "motion/react";
 import { Trash2, Check } from "lucide-react";
 
 const pill =
-  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide shadow-[0_5px_15px_-6px_#4977ab66] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600";
+  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--gm-muted)";
 
 export default function HoldtoConfirmButton() {
   const [done, setDone] = useState(false);
@@ -53,7 +53,7 @@ export default function HoldtoConfirmButton() {
     <motion.button
       className={
         pill +
-        " touch-none select-none overflow-hidden border border-blue-200 bg-white px-7 py-4 text-[#0b57d0]"
+        " touch-none select-none overflow-hidden border border-(--gm-border) bg-white px-7 py-4 text-(--gm-tonal-ink)"
       }
       onPointerDown={(e) => {
         if (e.button !== 0) return;
@@ -81,7 +81,7 @@ export default function HoldtoConfirmButton() {
       }}
     >
       <motion.span
-        className="absolute inset-0 origin-left bg-[#d3e3fd]"
+        className="absolute inset-0 origin-left bg-(--gm-tonal)"
         style={{ scaleX: progress }}
       />
       <span className="relative flex items-center gap-3">

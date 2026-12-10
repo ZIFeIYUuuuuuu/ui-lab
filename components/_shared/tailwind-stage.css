@@ -1,7 +1,20 @@
 @import "tailwindcss" source("../");
 
 @layer base {
-  html { background: #f8fafd; color: #18243c; }
+  :root {
+    --gm-bg: #f8fafd;
+    --gm-surface: #ffffff;
+    --gm-container: #f0f4f9;
+    --gm-container-hover: #e9eef6;
+    --gm-tonal: #d3e3fd;
+    --gm-tonal-hover: #c2d7fa;
+    --gm-tonal-ink: #041e49;
+    --gm-accent: #0b57d0;
+    --gm-border: #dee2e8;
+    --gm-ink: #1f1f1f;
+    --gm-muted: #444746;
+  }
+  html { background: var(--gm-bg); color: var(--gm-ink); }
   html[data-stage="dark"] { background: #101624; color: #edf2ff; color-scheme: dark; }
   #root { min-height: 100dvh; display: grid; place-items: center; padding: 1rem; }
   html[data-preview="card"], html[data-embed="1"] { overflow: hidden; }

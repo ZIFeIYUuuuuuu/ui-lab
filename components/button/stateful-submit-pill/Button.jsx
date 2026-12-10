@@ -3,7 +3,7 @@ import { motion, AnimatePresence, animate } from "motion/react";
 import { Check, LoaderCircle, Upload } from "lucide-react";
 
 const pill =
-  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide shadow-[0_5px_15px_-6px_#4977ab66] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600";
+  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--gm-muted)";
 
 export default function StatefulSubmitPill() {
   const [state, setState] = useState("idle");
@@ -19,7 +19,7 @@ export default function StatefulSubmitPill() {
       disabled={state === "busy"}
       aria-label={state === "busy" ? "正在保存" : undefined}
       onClick={() => setState(state === "saved" ? "idle" : "busy")}
-      className={pill + " h-14 bg-[#0b57d0] px-6 text-white"}
+      className={pill + " h-14 bg-(--gm-tonal) hover:bg-(--gm-tonal-hover) px-6 text-(--gm-tonal-ink)"}
       transition={{ type: "spring", stiffness: 360, damping: 28 }}
     >
       <AnimatePresence mode="popLayout" initial={false}>

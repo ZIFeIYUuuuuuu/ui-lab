@@ -8,7 +8,7 @@ import {
 import { MousePointer2, Check } from "lucide-react";
 
 const pill =
-  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide shadow-[0_5px_15px_-6px_#4977ab66] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600";
+  "relative inline-flex cursor-pointer items-center justify-center rounded-full font-medium tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--gm-muted)";
 
 export default function MagneticGlossButton() {
   const [count, setCount] = useState(0);
@@ -16,7 +16,7 @@ export default function MagneticGlossButton() {
     y = useSpring(0),
     gx = useMotionValue(50),
     gy = useMotionValue(50);
-  const glow = useMotionTemplate`radial-gradient(circle at ${gx}% ${gy}%, #5597ee, #0b57d0 72%)`;
+  const glow = useMotionTemplate`radial-gradient(circle at ${gx}% ${gy}%, #edf4ff, #c2d7fa 72%)`;
   function move(e) {
     const r = e.currentTarget.getBoundingClientRect(),
       dx = (e.clientX - r.left) / r.width - 0.5,
@@ -38,7 +38,7 @@ export default function MagneticGlossButton() {
       }}
     >
       <motion.button
-        className={pill + " gap-3 px-7 py-4 text-white"}
+        className={pill + " gap-3 px-7 py-4 text-(--gm-tonal-ink)"}
         style={{ x, y, background: glow }}
         whileTap={{ scale: 0.94 }}
         onClick={() => setCount(count + 1)}
