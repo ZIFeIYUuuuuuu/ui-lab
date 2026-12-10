@@ -1,8 +1,6 @@
 import React, { useState } from "react";
 import {
   motion,
-  useMotionTemplate,
-  useMotionValue,
   useSpring,
 } from "motion/react";
 import { MousePointer2, Check } from "lucide-react";
@@ -13,18 +11,13 @@ const pill =
 export default function MagneticGlossButton() {
   const [count, setCount] = useState(0);
   const x = useSpring(0),
-    y = useSpring(0),
-    gx = useMotionValue(50),
-    gy = useMotionValue(50);
-  const glow = useMotionTemplate`radial-gradient(circle at ${gx}% ${gy}%, #edf4ff, #c2d7fa 72%)`;
+    y = useSpring(0);
   function move(e) {
     const r = e.currentTarget.getBoundingClientRect(),
       dx = (e.clientX - r.left) / r.width - 0.5,
       dy = (e.clientY - r.top) / r.height - 0.5;
     x.set(dx * 32);
     y.set(dy * 24);
-    gx.set(50 + dx * 120);
-    gy.set(50 + dy * 120);
   }
   return (
     <div
@@ -33,13 +26,11 @@ export default function MagneticGlossButton() {
       onPointerLeave={() => {
         x.set(0);
         y.set(0);
-        gx.set(50);
-        gy.set(50);
       }}
     >
       <motion.button
-        className={pill + " gap-3 px-7 py-4 text-(--gm-tonal-ink)"}
-        style={{ x, y, background: glow }}
+        className={pill + " bg-(--gm-primary) hover:bg-(--gm-primary-hover) gap-3 px-7 py-4 text-white"}
+        style={{ x, y }}
         whileTap={{ scale: 0.94 }}
         onClick={() => setCount(count + 1)}
       >

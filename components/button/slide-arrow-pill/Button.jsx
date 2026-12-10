@@ -61,7 +61,7 @@ export default function SlidetoConfirmPill() {
       </span>
       <motion.span
         style={{ x }}
-        className="absolute left-[4px] grid size-11 place-items-center rounded-full bg-(--gm-tonal) text-(--gm-tonal-ink)"
+        className="absolute left-[4px] grid size-11 place-items-center rounded-full bg-(--gm-primary) hover:bg-(--gm-primary-hover) text-white"
       >
         {done ? <Check /> : <ArrowRight />}
       </motion.span>

@@ -19,7 +19,7 @@ export default function StatefulSubmitPill() {
       disabled={state === "busy"}
       aria-label={state === "busy" ? "正在保存" : undefined}
       onClick={() => setState(state === "saved" ? "idle" : "busy")}
-      className={pill + " h-14 bg-(--gm-tonal) hover:bg-(--gm-tonal-hover) px-6 text-(--gm-tonal-ink)"}
+      className={pill + " h-14 bg-(--gm-primary) hover:bg-(--gm-primary-hover) px-6 text-white"}
       transition={{ type: "spring", stiffness: 360, damping: 28 }}
     >
       <AnimatePresence mode="popLayout" initial={false}>

@@ -2,17 +2,19 @@
 
 @layer base {
   :root {
-    --gm-bg: #f8fafd;
+    --gm-bg: #f8f9fa;
     --gm-surface: #ffffff;
-    --gm-container: #f0f4f9;
+    --gm-container: #f1f3f4;
     --gm-container-hover: #e9eef6;
     --gm-tonal: #d3e3fd;
     --gm-tonal-hover: #c2d7fa;
     --gm-tonal-ink: #041e49;
+    --gm-primary: #1a73e8;
+    --gm-primary-hover: #1765cc;
     --gm-accent: #0b57d0;
-    --gm-border: #dee2e8;
-    --gm-ink: #1f1f1f;
-    --gm-muted: #444746;
+    --gm-border: #dadce0;
+    --gm-ink: #202124;
+    --gm-muted: #5f6368;
   }
   html { background: var(--gm-bg); color: var(--gm-ink); }
   html[data-stage="dark"] { background: #101624; color: #edf2ff; color-scheme: dark; }

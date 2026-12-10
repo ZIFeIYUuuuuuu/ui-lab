@@ -9,7 +9,7 @@ export default function ShimmerBeamCTA() {
   const [done, setDone] = useState(false);
   return (
     <motion.button
-      className={pill + " overflow-hidden bg-(--gm-tonal) p-[2px] text-(--gm-tonal-ink)"}
+      className={pill + " overflow-hidden bg-(--gm-primary) hover:bg-(--gm-primary-hover) p-[2px] text-white"}
       whileTap={{ scale: 0.94 }}
       onClick={() => setDone(!done)}
       aria-pressed={done}
@@ -24,7 +24,7 @@ export default function ShimmerBeamCTA() {
         animate={{ rotate: 360 }}
         transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
       />
-      <span className="relative flex items-center gap-3 rounded-full bg-gradient-to-b from-(--gm-tonal) to-(--gm-tonal) hover:to-(--gm-tonal-hover) px-7 py-4">
+      <span className="relative flex items-center gap-3 rounded-full bg-inherit px-7 py-4">
         {done ? <Check /> : <Sparkles />}
         {done ? "已触发" : "触发灵感"}
       </span>
