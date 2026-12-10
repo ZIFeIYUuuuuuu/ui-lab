@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>圆点扩散反色悬停按钮</title>
+<link rel="stylesheet" href="../../_shared/tailwind-stage.css"><style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties;
+.absolute {
+  position: absolute;
+}
+.relative {
+  position: relative;
+}
+.top-0 {
+  top: 0px;
+}
+.z-10 {
+  z-index: 10;
+}
+.flex {
+  display: flex;
+}
+.inline-block {
+  display: inline-block;
+}
+.h-2 {
+  height: calc(0.25rem * 2);
+}
+.h-full {
+  height: 100%;
+}
+.w-2 {
+  width: calc(0.25rem * 2);
+}
+.w-auto {
+  width: auto;
+}
+.w-full {
+  width: 100%;
+}
+.translate-x-12 {
+  --tw-translate-x: calc(0.25rem * 12);
+  translate: var(--tw-translate-x) var(--tw-translate-y);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.items-center {
+  align-items: center;
+}
+.justify-center {
+  justify-content: center;
+}
+.gap-2 {
+  gap: calc(0.25rem * 2);
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.rounded-full {
+  border-radius: calc(infinity * 1px);
+}
+.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.border-blue-200 {
+  border-color: oklch(88.2% 0.059 254.128);
+}
+.bg-blue-600 {
+  background-color: oklch(54.6% 0.245 262.881);
+}
+.bg-white {
+  background-color: #fff;
+}
+.p-2 {
+  padding: calc(0.25rem * 2);
+}
+.px-6 {
+  padding-inline: calc(0.25rem * 6);
+}
+.py-3 {
+  padding-block: calc(0.25rem * 3);
+}
+.text-center {
+  text-align: center;
+}
+.font-semibold {
+  --tw-font-weight: 600;
+  font-weight: 600;
+}
+.text-white {
+  color: #fff;
+}
+.opacity-0 {
+  opacity: 0%;
+}
+.transition-all {
+  transition-property: all;
+  transition-timing-function: var(--tw-ease, cubic-bezier(0.4, 0, 0.2, 1));
+  transition-duration: var(--tw-duration, 150ms);
+}
+.duration-300 {
+  --tw-duration: 300ms;
+  transition-duration: 300ms;
+}
+@media (hover: hover) {
+  :is(:where(.group):hover .group-hover\:-translate-x-5) {
+    --tw-translate-x: calc(0.25rem * -5);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  :is(:where(.group):hover .group-hover\:translate-x-12) {
+    --tw-translate-x: calc(0.25rem * 12);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  :is(:where(.group):hover .group-hover\:scale-\[100\.8\]) {
+    scale: 100.8;
+  }
+  :is(:where(.group):hover .group-hover\:opacity-0) {
+    opacity: 0%;
+  }
+  :is(:where(.group):hover .group-hover\:opacity-100) {
+    opacity: 100%;
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-border-style: solid;
+      --tw-font-weight: initial;
+      --tw-duration: initial;
+    }
+  }
+}
+</style></head><body>
+<script type="module">
+import { mountReactDemo } from "../../_shared/mount-react.jsx";
+import Button from "./Index.jsx";
+mountReactDemo(Button);
+</script></body></html>
