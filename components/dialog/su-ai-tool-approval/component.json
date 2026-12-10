@@ -1,0 +1,16 @@
+{
+  "id": "dialog/su-ai-tool-approval",
+  "category": "dialog",
+  "name": "SU AI Tool Approval",
+  "zhName": "AI 工具调用审批微卡",
+  "summary": "检查调用参数并批准或拒绝。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · ai-approval",
+    "upstreamUrl": "https://github.com/educlopez/smoothui",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

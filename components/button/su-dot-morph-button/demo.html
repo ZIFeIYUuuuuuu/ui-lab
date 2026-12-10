@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>圆点变形胶囊按钮</title>
+    <link rel="stylesheet" href="../../_shared/tailwind-stage.css" />
+    <style>
+      :root {
+        --color-brand: #1a73e8;
+        --color-background: white;
+        --color-foreground: #202124;
+        --color-muted-foreground: #5f6368;
+        --brand: #1a73e8;
+      }
+      .fill-background {
+        fill: white;
+      }
+      .bg-background,
+      .bg-card {
+        background: white;
+      }
+      .border-border {
+        border-color: #dce3ea;
+      }
+      button {
+        cursor: pointer;
+      }
+      .opened > div > div {
+        transform: rotateY(-20deg) scale(1.066) translateX(-8px);
+      }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      import { mountReactDemo } from "../../_shared/mount-react.jsx";
+      import Button from "./Index.jsx";
+      mountReactDemo(Button);
+    </script>
+  </body>
+</html>
