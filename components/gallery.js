@@ -56,8 +56,17 @@ const sceneRules = [
   ["品牌独立站", /^(?:hero|scroll-reveal)\/|bento|logo-marquee|scroll-shrink-glass-header|tilt-metallic-card|product-(?:viewer|card)|跑马灯|金属卡|液态玻璃/iu],
   ["科普与阅读", /sticky-toc|glossary|footnote|step-diagram|reading-time|article-chapter|concept-compare|text-selection-annotate|术语|脚注|步骤图解|阅读时间|章节进度|概念对照/iu],
 ];
+const sceneBySlug = [
+  ["AI 生图", /^su-(?:image-generation-panel$|shader-reveal-)/u],
+  ["AI 生视频", /^(?:su-video-|cult-hover-video-player$)/u],
+  ["AI 对话与 Agent", /^(?:vae-|pk-|cult-(?:ai|agent|fluid)-|su-ai-)/u],
+  ["品牌独立站", /^(?:cult-hero-liquid-metal|cult-shader-lens-blur|su-scroll-image-reveal)$/u],
+];
 const genericScene = "通用微交互";
 function classifyScene(item) {
+  const slug = item.id.split("/").at(-1);
+  const assigned = sceneBySlug.find(([, pattern]) => pattern.test(slug));
+  if (assigned) return assigned[0];
   const title = item.id + " " + item.zhName;
   return sceneRules.find(([,pattern]) => pattern.test(title))?.[0] ?? genericScene;
 }
