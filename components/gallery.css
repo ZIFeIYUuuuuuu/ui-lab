@@ -34,3 +34,9 @@ details{max-height:25dvh;overflow:auto;border-top:1px solid var(--ui-border)}
 @media(max-width:1000px){.layout{grid-template-columns:155px minmax(0,1fr)}}
 @media(max-width:800px){#grid{grid-template-columns:1fr}}
 @media(max-width:760px){nav{top:auto}header{gap:6px;padding:8px}header input{width:38%}}
+
+#scenes {display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+#scenes button {display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 10px;font-size:13px}
+#scenes button:hover {border-color:var(--ui-border-strong)}
+#scenes button[aria-pressed=true] {background:var(--ui-accent);color:var(--ui-accent-fg);border-color:transparent}
+#scenes span {font-size:11px;font-variant-numeric:tabular-nums;opacity:.78}

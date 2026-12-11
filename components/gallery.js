@@ -47,6 +47,20 @@ async function loadCatalog() {
   const items = await Promise.all(registry.items.map(async row => ({...(await json("/" + row.manifest)), featured: row.featured === true})));
   return { groups, categories, items };
 }
+// Classify by the component's primary task. Source names and descriptions
+// can mention other tools or styles and are intentionally excluded.
+const sceneRules = [
+  ["AI 生图", /nano-banana|ai-(?:aspect-ratio|result-prompt|reference-image|image-|quad-image|inpaint)|生图|垫图|重绘|画幅|超分/iu],
+  ["AI 生视频", /video|filmstrip|camera-orbit|subtitle|timeline-scrubber|media-volume-scrub|mini-pip-player|视频|首尾帧|运镜|胶片|字幕|媒体进度/iu],
+  ["AI 对话与 Agent", /gemini|artifact|ai-(?:citation|search-sources|thinking|tool|context|branch|orb|sparkle)|model-selector|regenerate-stream|dual-model|stream-typing|chat-pill|pulse-dot-thinking|send-stop-morph|live-tps|typing-indicator|attachment-parse|思考|工具调用|流式|模型选择|引用/iu],
+  ["品牌独立站", /^(?:hero|scroll-reveal)\/|bento|logo-marquee|scroll-shrink-glass-header|tilt-metallic-card|product-(?:viewer|card)|跑马灯|金属卡|液态玻璃/iu],
+  ["科普与阅读", /sticky-toc|glossary|footnote|step-diagram|reading-time|article-chapter|concept-compare|text-selection-annotate|术语|脚注|步骤图解|阅读时间|章节进度|概念对照/iu],
+];
+const genericScene = "通用微交互";
+function classifyScene(item) {
+  const title = item.id + " " + item.zhName;
+  return sceneRules.find(([,pattern]) => pattern.test(title))?.[0] ?? genericScene;
+}
 async function init() {
   const { groups, categories, items: allItems } = await loadCatalog();
   const featuredCount = allItems.filter(item => item.featured).length;
@@ -55,6 +69,16 @@ async function init() {
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
   let active = "", showRules = false;
   const pool = () => showRules ? allItems : allItems.filter(item => item.featured);
+  let scene = "全部";
+  const byScene = new Map(allItems.map(item => [item.id, classifyScene(item)]));
+  const sceneButtons = ["全部", ...sceneRules.map(([name]) => name), genericScene].map(name => {
+    const button = element("button", name);
+    const count = element("span", "");
+    button.append(count);
+    button.onclick = () => { scene = name; render(); };
+    $("#scenes").append(button);
+    return {name, button, count};
+  });
   const scopeBtn = $("#scope");
   const syncScopeBtn = () => {
     scopeBtn.textContent = showRules ? `仅看交互精选 (${featuredCount})` : `显示底层与结构组件 (+${hiddenCount})`;
@@ -86,12 +110,22 @@ async function init() {
     const items = pool();
     const query = $("#query").value.trim().toLowerCase();
     const source = $("#source").value;
-    const matches = items.filter(item => {
+    const candidates = items.filter(item => {
       const cats = shelves(item).map(id => names.get(id));
       const words = [item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
       return (!active || cats.some(c => [c.id,c.group].includes(active))) &&
         (!source || source === item.source.type || source === (item.tier || "production")) && words.join(" ").toLowerCase().includes(query);
     });
+    const counts = new Map();
+    for (const item of candidates) {
+      const name = byScene.get(item.id);
+      counts.set(name, (counts.get(name) || 0) + 1);
+    }
+    for (const { name, button, count } of sceneButtons) {
+      count.textContent = name === "全部" ? candidates.length : counts.get(name) || 0;
+      button.setAttribute("aria-pressed", String(scene === name));
+    }
+    const matches = scene === "全部" ? candidates : candidates.filter(item => byScene.get(item.id) === scene);
     $("#count").textContent = showRules
       ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含底层与结构组件）`
       : `${matches.length} 个交互精选组件（已隐藏 ${hiddenCount} 个底层与结构组件）`;
