@@ -38,7 +38,7 @@ export default function Demo() {
             onClick={() => set((old) => old.map((v, j) => (i === j ? !v : v)))}
             className="flex justify-between items-center bg-slate-100 rounded-lg px-3 py-2"
           >
-            <span className={on ? "text-blue-600" : "text-slate-400"}>
+            <span className={on ? "text-blue-600" : "text-slate-600"}>
               ● {i + 1}
             </span>
             <span

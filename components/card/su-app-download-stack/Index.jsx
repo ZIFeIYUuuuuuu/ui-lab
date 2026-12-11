@@ -20,7 +20,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
  */
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState } from "react";
 import { motion } from "motion/react";
 import { Laptop, Smartphone, Globe, Check } from "lucide-react";
 const platforms = [
@@ -32,6 +32,22 @@ export default function Downloads() {
   const [hover, show] = useState(false),
     [pinned, pin] = useState(false),
     [chosen, choose] = useState("");
+  const [receipt, setReceipt] = useState("");
+  function download() {
+    const instructions = {
+      macOS: "从应用官网获取 macOS 安装包，打开后按提示安装。",
+      iOS: "在 App Store 找到对应应用，点获取后按提示安装。",
+      Web: "在浏览器打开应用网址，可通过浏览器菜单添加到主屏幕。",
+    };
+    const file = new Blob([chosen + " 安装说明\n" + instructions[chosen]], {type: "text/plain;charset=utf-8"});
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "ui-lab-" + chosen.toLowerCase() + "-release.txt";
+    link.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setReceipt(chosen);
+  }
   const open = hover || pinned;
   return (
     <section className="text-center" onPointerLeave={() => show(false)}>
@@ -46,6 +62,9 @@ export default function Downloads() {
                 return;
               }
               choose(name);
+              setReceipt("");
+              pin(false);
+              show(false);
             }}
             animate={{
               x: (i - 1) * (open ? 83 : 21),
@@ -65,12 +84,13 @@ export default function Downloads() {
         ))}
       </div>
       <button
-        aria-expanded={open}
+        aria-expanded={chosen ? undefined : open}
         className="rounded-full bg-blue-50 px-4 py-2 text-sm text-blue-700"
-        onClick={() => pin(!pinned)}
+        onClick={() => chosen ? download() : pin(!pinned)}
       >
         {chosen ? chosen + " · 开始下载" : "选择下载平台"}
       </button>
+      <div role="status" className="mt-1 text-sm">{receipt && "✓ 已开始下载 " + receipt}</div>
     </section>
   );
 }

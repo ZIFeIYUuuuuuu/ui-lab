@@ -3,16 +3,29 @@ import { useState } from "react";
 import { motion } from "motion/react";
 export default function GlimpsePreview() {
   const [open, setOpen] = useState(false);
+  const [summary, setSummary] = useState(false);
+  const visible = open;
+  React.useEffect(() => {
+    if (!visible) return;
+    function dismiss(event) {
+      if (event.key !== "Escape") return;
+      setOpen(false);
+    }
+    window.addEventListener("keydown", dismiss);
+    return () => window.removeEventListener("keydown", dismiss);
+  }, [visible]);
   return (
     <p className="mt-32 text-sm text-slate-600">
       探索{" "}
       <span
         className="relative inline-block"
-        onMouseEnter={() => setOpen(true)}
-        onMouseLeave={() => setOpen(false)}
+        onPointerEnter={() => setOpen(true)}
+        onPointerLeave={() => setOpen(false)}
       >
-        <a
-          href="#atlas"
+        <button
+          type="button"
+          aria-expanded={summary}
+          onClick={() => setSummary(value => !value)}
           onFocus={() => setOpen(true)}
           onBlur={() => setOpen(false)}
           onKeyDown={(e) => {
@@ -20,8 +33,8 @@ export default function GlimpsePreview() {
           }}
           className="font-semibold text-blue-700 underline decoration-blue-200 underline-offset-4"
         >
-          设计图谱 ↗
-        </a>
+          设计图谱摘要
+        </button>
         {open && (
           <motion.span
             role="tooltip"
@@ -47,6 +60,7 @@ export default function GlimpsePreview() {
         )}
       </span>{" "}
       中的视觉研究。
+      {summary && <span className="block mt-2">摘要已打开 · 从几何构成到界面中的空间关系。</span>}
     </p>
   );
 }

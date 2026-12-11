@@ -26,6 +26,7 @@ import React from "react";
 import { useState } from "react";
 import { motion } from "motion/react";
 function Demo() {
+  const trigger = React.useRef(null);
   const [open, set] = useState(false);
   const [reply, write] = useState("");
   const [posted, post] = useState("");
@@ -39,12 +40,23 @@ function Demo() {
     >
       <motion.div
         layout
+        onBlur={event => {
+          if (!event.currentTarget.contains(event.relatedTarget)) set(false);
+        }}
+        onKeyDown={event => {
+          if (event.key === "Escape") {
+            set(false);
+            trigger.current?.focus();
+          }
+        }}
         onMouseEnter={() => set(true)}
         onMouseLeave={() => set(false)}
         className="rounded-2xl rounded-bl-sm bg-white p-2 shadow-lg"
       >
         <button
-          onClick={() => set(true)}
+          ref={trigger}
+          aria-expanded={open}
+          onClick={() => set(value => !value)}
           className="grid size-9 place-items-center rounded-full bg-violet-200 font-bold text-indigo-900"
         >
           M

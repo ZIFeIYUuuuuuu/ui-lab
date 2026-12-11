@@ -61,21 +61,31 @@ function PowerOffSlide({
       );
     }
   });
-  const handleDragEnd = async () => {
-    if (disabled) {
-      return;
+  const completing = useRef(false);
+  async function complete() {
+    if (disabled || completing.current) return;
+    completing.current = true;
+    await controls.start({ x: SLIDE_MAX_DISTANCE });
+    setIsPoweringOff(true);
+    onPowerOff?.();
+  }
+  function handleDragEnd() {
+    if (disabled || completing.current) return;
+    if (x.get() >= SLIDE_THRESHOLD) complete();
+    else controls.start({ x: 0 });
+  }
+  function handleKeyDown(event) {
+    if (disabled || completing.current) return;
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      const next = x.get() + 24;
+      if (next >= SLIDE_THRESHOLD) complete();
+      else x.set(next);
+    } else if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      complete();
     }
-    const dragDistance = x.get();
-    if (dragDistance > SLIDE_THRESHOLD) {
-      await controls.start({ x: SLIDE_MAX_DISTANCE });
-      setIsPoweringOff(true);
-      if (onPowerOff) {
-        onPowerOff();
-      }
-    } else {
-      controls.start({ x: 0 });
-    }
-  };
+  }
   return (
     <div className={cn("flex h-auto items-center justify-center", className)}>
       <div className="w-56">
@@ -83,7 +93,9 @@ function PowerOffSlide({
           <div className="text-center text-foreground">
             <p className="mb-2 font-light text-xl">正在关机…</p>
             <button
+              autoFocus
               onClick={() => {
+                completing.current = false;
                 x.set(0);
                 setIsPoweringOff(false);
               }}
@@ -102,6 +114,9 @@ function PowerOffSlide({
               </div>
             </div>
             <motion.div
+              role="button"
+              aria-label={label}
+              onKeyDown={handleKeyDown}
               animate={controls}
               aria-disabled={disabled}
               className={cn(

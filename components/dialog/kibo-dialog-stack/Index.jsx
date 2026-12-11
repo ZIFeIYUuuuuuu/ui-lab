@@ -3,23 +3,43 @@ import { useState, useRef } from "react";
 import { motion } from "motion/react";
 import { X } from "lucide-react";
 const action = "rounded-lg bg-[#1a73e8] px-4 py-2 text-sm text-white";
+function cycleFocus(event) {
+  if (event.key !== "Tab") return;
+  const controls = event.currentTarget.querySelectorAll("button:enabled, input:enabled");
+  const first = controls[0];
+  const last = controls[controls.length - 1];
+  const boundary = event.shiftKey ? first : last;
+  if (document.activeElement === boundary) {
+    event.preventDefault();
+    (event.shiftKey ? last : first).focus();
+  }
+}
+
 export default function DialogStack() {
   const [step, setStep] = useState(-1);
   const trigger = useRef(null);
+  const stack = useRef(null);
   function close() {
     setStep(-1);
-    trigger.current?.focus();
+    requestAnimationFrame(() => trigger.current?.focus());
   }
+  React.useEffect(() => {
+    if (step < 0) return;
+    const top = stack.current?.lastElementChild;
+    if (!top?.contains(document.activeElement)) top?.querySelector("button")?.focus();
+    function onKey(event) {
+      if (event.key === "Escape") close();
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [step]);
   return (
     <>
-      <button ref={trigger} className={action} onClick={() => setStep(0)}>
+      <button inert={step >= 0} ref={trigger} className={action} onClick={() => setStep(0)}>
         创建共享空间
       </button>
       {step >= 0 && (
-        <section
-          onKeyDown={(e) => {
-            if (e.key === "Escape") close();
-          }}
+        <section ref={stack}
           className="fixed inset-0 grid place-items-center bg-slate-900/15"
         >
           {["创建空间", "邀请成员", "确认设置"]
@@ -27,6 +47,7 @@ export default function DialogStack() {
             .map((title, i) => (
               <motion.div
                 key={title}
+                onKeyDown={cycleFocus}
                 inert={i !== step}
                 aria-hidden={i !== step}
                 role="dialog"
