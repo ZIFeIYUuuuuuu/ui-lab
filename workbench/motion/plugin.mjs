@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
 import { spawn } from "node:child_process";
+import { cliEnvironment, cliError } from "../server/network.mjs";
 const root = process.cwd(),
   resultDir = path.join(root, "workbench/motion/results"),
   evidence = path.join(root, "reports/workbench-motion");
@@ -109,7 +110,7 @@ function task({ mode, intent, term, parent, frames = [] }, handoff = false) {
       answer,
       "-",
     ],
-    { cwd: dir, stdio: ["pipe", "pipe", "pipe"] },
+    { env: cliEnvironment(), cwd: dir, stdio: ["pipe", "pipe", "pipe"] },
   );
   const log = fs.createWriteStream(path.join(logs, "events.jsonl"));
   runner.stdout.pipe(log);
@@ -118,7 +119,7 @@ function task({ mode, intent, term, parent, frames = [] }, handoff = false) {
   runner.stdin.end(prompt);
   runner.on("error", (e) => {
     info.status = "failed";
-    info.error = e.message;
+    info.error = cliError(e);
     save();
   });
   runner.on("close", (code) => {

@@ -85,6 +85,9 @@ function render(data) {
   last = key;
   recent(state.history, "history", "打开过的网页会保存在这里。");
   recent(state.existing, "existing", "");
+  by("portrait-demo").hidden = [...state.history, ...state.existing].some(
+    (entry) => entry.id === "portrait",
+  );
   by("existing-panel").hidden = !state.existing.length;
   const list = by("projects");
   list.replaceChildren();
@@ -159,6 +162,7 @@ by("toggle").onclick = async () => {
   } else await connect();
 };
 by("refresh").onclick = connect;
+by("portrait-demo").onclick = () => open({ id: "portrait" });
 async function pick(p) {
   const epoch = ++modalEpoch;
   selection = p;

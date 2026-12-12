@@ -1,6 +1,6 @@
 import { spawn, spawnSync } from "node:child_process";
 import readline from "node:readline";
-import { cliEnvironment } from "./network.mjs";
+import { cliEnvironment, cliError } from "./network.mjs";
 
 // Each peer owns its pending RPCs. Replies from a process being closed cannot complete a newer request.
 function peer(onClose) {
@@ -19,7 +19,7 @@ function peer(onClose) {
     child.kill();
     onClose(message);
   }
-  child.on("error", (e) => finish("Codex 启动失败：" + e.message));
+  child.on("error", (error) => finish("Codex 启动失败：" + cliError(error)));
   child.once("close", (code, signal) =>
     finish("Codex 连接已断开（" + (signal || code) + "）"),
   );
@@ -56,7 +56,7 @@ function peer(onClose) {
         const id = ++next;
         const timer = setTimeout(
           () => finish("等待 " + method + " 超时，请重新连接。"),
-          15000,
+          method === "initialize" ? 30000 : 15000,
         );
         pending.set(id, {
           method,
@@ -111,8 +111,9 @@ export function codexLibrary() {
   async function discover() {
     if (inFlight) return inFlight;
     const run = ++generation;
-    if (!cliVersion) {
+    if (!rpc) {
       const version = spawnSync("codex", ["--version"], {
+        env: cliEnvironment(),
         encoding: "utf8",
         timeout: 3000,
       });

@@ -231,6 +231,11 @@ const ReferencePicker = React.memo(function ReferencePicker({ items, featuredCou
 
 export function Studio({ pid, nativeHost }) {
   const recoveryKey = "ui-lab:apply-panel:" + pid;
+  const drawKey = "ui-lab:pending-draw:" + pid;
+  const [pendingDraw, setPendingDraw] = useState(() =>
+    performance.getEntriesByType("navigation")[0]?.type === "reload"
+      ? sessionStorage.getItem(drawKey) : null,
+  );
   const [resumeApply] = useState(() =>
     !linkedReference && performance.getEntriesByType("navigation")[0]?.type === "reload" &&
     sessionStorage.getItem(recoveryKey) === (args.get("version") || "")
@@ -308,10 +313,8 @@ export function Studio({ pid, nativeHost }) {
     frame = useRef(),
     second = useRef(),
     seq = useRef(0),
-    cursor = useRef(0),
     pendingLocate = useRef(null),
     pendingAnchor = useRef(null),
-    pendingDraw = useRef(null),
     acting = useRef(false),
     mounted = useRef(true);
   async function refresh(signal) {
@@ -352,18 +355,25 @@ export function Studio({ pid, nativeHost }) {
     other = versions.find((x) => x.id === compare);
   const inline = Boolean(nativeHost && !other && (!pagePath || pagePath === project?.route));
   const hostWindow = () => inline ? window : frame.current?.contentWindow;
+  const previewInline = inline && (toolsOpen || !!id || args.has("project"));
   useEffect(() => {
-    if (nativeHost) nativeHost.present(inline ? v : null);
-  }, [nativeHost, inline, v?.id, v?.css]);
+    if (nativeHost) nativeHost.present(previewInline ? v : null);
+  }, [nativeHost, previewInline, v?.id, v?.css]);
   useEffect(() => {
-    const job = state?.jobs?.find((j) => j.id === pendingDraw.current);
+    if (!pendingDraw) {
+      sessionStorage.removeItem(drawKey);
+      return;
+    }
+    sessionStorage.setItem(drawKey, pendingDraw);
+    const job = state?.jobs?.find((j) => j.id === pendingDraw);
     if (!job || job.status === "running") return;
-    pendingDraw.current = null;
+    setPendingDraw(null);
     if (job.result && v?.id === job.version) {
       choose(job.result);
       Q("Codex 候选 " + job.result + " 已就绪");
-    }
-  }, [state, v?.id]);
+    } else if (job.status === "cancelled") Q("已取消创作，可在运行记录重试");
+    else if (job.error) Q(job.error);
+  }, [state, v?.id, pendingDraw, drawKey]);
   useEffect(() => {
     const basis = v;
     if (basis) {
@@ -453,7 +463,7 @@ export function Studio({ pid, nativeHost }) {
   }, [mode, toolsOpen, v?.id, inline]);
   useEffect(() => {
     if (!v || !project) return;
-    let position = { target: null };
+    let position = { target: null }, cursorTimer;
     function publish(signal) {
       if (document.hidden) return;
       return request("presence", {
@@ -520,10 +530,12 @@ export function Studio({ pid, nativeHost }) {
       }
       if (data?.studio === "doc" && project.doc)
         window.open(project.doc, "_blank", "noopener");
-      if (data?.studio === "cursor" && Date.now() - cursor.current > 120) {
-        cursor.current = Date.now();
+      if (data?.studio === "cursor") {
         position = { target: data.target, x: data.x, y: data.y };
-        publish();
+        cursorTimer ??= setTimeout(() => {
+          cursorTimer = undefined;
+          publish();
+        }, 120);
       }
     }
     async function presence(signal) {
@@ -547,6 +559,7 @@ export function Studio({ pid, nativeHost }) {
     return () => {
       stopHeartbeat();
       stopPresence();
+      clearTimeout(cursorTimer);
       window.removeEventListener("message", receive);
     };
   }, [v?.id, project?.route, inline]);
@@ -1022,12 +1035,12 @@ export function Studio({ pid, nativeHost }) {
                         (r) => {
                           if (r.id && (source === "library" || amount === 0))
                             choose(r.id);
-                          else pendingDraw.current = r.id;
+                          else setPendingDraw(r.id);
                           Q(
                             amount === 0
                               ? "已保留当前样式"
                               : source === "codex"
-                              ? "已提交 Codex 创作"
+                              ? (r.reused ? "同一创作任务正在进行" : "已提交 Codex 创作")
                               : "候选已生成",
                           );
                         },
@@ -1336,7 +1349,7 @@ export function Studio({ pid, nativeHost }) {
                     act(
                       "apply",
                       { version: v.id, comments: selected.map((c) => c.id) },
-                      () => Q("已提交应用任务"),
+                      (result) => Q(result.reused ? "已存在相同应用任务，请查看运行记录" : "已提交应用任务"),
                     )
                   }
                 >
@@ -1369,7 +1382,7 @@ export function Studio({ pid, nativeHost }) {
                         }[j.status] || j.status}{" "}
                         {j.error}
                       </p>
-                      {(j.phase || j.lastEvent) && (
+                      {j.status === "running" && (j.phase || j.lastEvent) && (
                         <small className="sub">
                           {j.phase || j.lastEvent} ·{" "}
                           {j.updated &&
@@ -1465,7 +1478,9 @@ export function Studio({ pid, nativeHost }) {
                         "canceled",
                         "interrupted",
                       ].includes(j.status) && (
-                        <button onClick={() => act("retry", { id: j.id })}>
+                        <button onClick={() => act("retry", { id: j.id }, (result) => {
+                          if (j.type === "draw") setPendingDraw(result.id);
+                        })}>
                           重试
                         </button>
                       )}

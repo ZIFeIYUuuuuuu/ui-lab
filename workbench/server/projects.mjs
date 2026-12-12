@@ -10,7 +10,7 @@ export const root=process.cwd();
 export function projects(){
   const entries=[
     {id:'terms',name:'UI Lab · 动效词库',route:nativePages.get('terms'),doc:'/workbench/terms/',file:'workbench/terms/workbench.css',source:'workbench/terms/index.html',area:'#detail',caption:'h2'},
-    {id:'portrait',name:'Grace Hopper · 肖像图册',route:nativePages.get('portrait'),doc:'/#/knowledge/principle/map-wxad-wxad-21',file:unit+'/implementation/workbench.css',source:unit+'/implementation/Component.jsx',area:'.portrait-card',caption:'.portrait-caption'},
+    {id:'portrait',name:'Grace Hopper · 肖像图册',route:nativePages.get('portrait'),doc:'/#/knowledge/principle/map-wxad-wxad-21',file:unit+'/implementation/workbench.css',source:unit+'/implementation/Component.jsx',contextFiles:['workbench/portrait/index.html','workbench/portrait/portrait.css'],area:'.portrait-card',caption:'.portrait-caption'},
     {id:'signal',name:'Den of Wolves · MESSAGE',route:nativePages.get('signal'),doc:'/test_ui/README.txt',file:'test_ui/workbench.css',source:'test_ui/index.html',area:'.window-body',caption:'.content'}
   ];
   const dir='workbench/motion/results';

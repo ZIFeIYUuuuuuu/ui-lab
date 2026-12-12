@@ -240,11 +240,32 @@ export function catalog() {
   const { groups, categories } = cached('components/categories.json');
   return { groups, categories, items: entries().map(describe) };
 }
-export function reference(id) {
+function sourceExcerpt(entry, manifest) {
+  const name = manifest.files.entry;
+  if (!name) return null;
+  const directory = path.resolve(path.dirname(entry.manifest));
+  const file = fs.realpathSync(path.resolve(directory, name));
+  if (!directory.startsWith(path.resolve('components') + path.sep) ||
+      !file.startsWith(directory + path.sep) || !/\.jsx?$/i.test(file))
+    throw Error('参考组件入口不在组件目录中或格式不支持');
+  const source = fs.readFileSync(file, 'utf8');
+  const truncated = source.length > 6144;
+  let code = source;
+  if (truncated) {
+    const render = source.search(/export default|return\s*\(?\s*<|onPointerMove|addEventListener/);
+    const start = Math.max(0, Math.min(render - 512, source.length - 4096));
+    const end = start + 4096;
+    code = [source.slice(0, Math.min(960, start)), source.slice(start, end),
+      source.slice(Math.max(end, source.length - 960))].filter(Boolean).join('\n…\n');
+  }
+  return {file: path.relative(process.cwd(), file), code, truncated};
+}
+export function reference(id, {includeSource = false} = {}) {
   const entry = entries().find(row => row.id === id);
   if (!entry) throw Error('参考组件 ID 不存在，请重新选择');
   const {manifest,demo,styles,styleReference} = inspect(entry);
   return { id, zhName:manifest.zhName, category:manifest.category, demo, manifest,
+    ...(includeSource ? {entrySource:sourceExcerpt(entry,manifest)} : {}),
     styles, styleReference, knowledgeRefs:manifest.knowledgeRefs || {rules:[],motionTerms:[]} };
 }
 export function choicesFrom(ref, area, caption) {
