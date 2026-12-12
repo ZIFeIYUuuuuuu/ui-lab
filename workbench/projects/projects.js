@@ -170,6 +170,8 @@ async function pick(p) {
   by("copy").disabled = true;
   by("scope").textContent = "正在核对项目根目录…";
   by("fields").hidden = true;
+  by("readonly").hidden = true;
+  by("access-mode").hidden = true;
   error("", "problem");
   by("import").showModal();
   try {
@@ -179,10 +181,12 @@ async function pick(p) {
     for (const r of options.roots) by("root").add(new Option(r.path, r.path));
     updateRoot();
   } catch (e) {
-    error(e.message, "problem");
+    if (epoch === modalEpoch) error(e.message, "problem");
   }
 }
 function updateRoot(reset = true) {
+  ++modalEpoch;
+  error("", "problem");
   const dir = options.roots.find((r) => r.path === by("root").value);
   if (reset === true) by("permission").value = "read";
   by("access-mode").hidden = !(dir?.external && dir.authorized);
@@ -213,7 +217,7 @@ function updateRoot(reset = true) {
       : "";
   by("page").replaceChildren();
   for (const p of options.choices.filter(
-    (p) => p.root === dir?.path || !p.root,
+    (p) => p.root === dir?.path,
   ))
     by("page").add(new Option(p.name, p.id));
   if (!dir?.external)
@@ -239,8 +243,9 @@ function updatePage() {
     : "";
 }
 by("allow-read").onclick = async () => {
-  const epoch = modalEpoch,
+  const epoch = ++modalEpoch,
     dir = by("root").value;
+  error("", "problem");
   try {
     const data = await call("pages", { codexId: selection.id, directory: dir });
     if (epoch !== modalEpoch || dir !== by("root").value) return;
@@ -257,7 +262,7 @@ by("allow-read").onclick = async () => {
     by("open").disabled = false;
     by("read-entry").focus();
   } catch (e) {
-    error(e.message, "problem");
+    if (epoch === modalEpoch) error(e.message, "problem");
   }
 };
 by("read-kind").onchange = () => {
@@ -286,10 +291,12 @@ by("copy").onclick = async () => {
   }
 };
 async function open(data) {
+  const epoch = ++modalEpoch;
   try {
     const p = await call("open", data);
-    location.assign(p.workUrl);
+    if (epoch === modalEpoch) location.assign(p.workUrl);
   } catch (e) {
+    if (epoch !== modalEpoch) return;
     error(e.message, by("import").open ? "problem" : "error");
     by("open").disabled = false;
   }

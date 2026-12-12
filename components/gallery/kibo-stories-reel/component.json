@@ -5,12 +5,16 @@
   "zhName": "分段进度故事切换卡",
   "summary": "分段进度故事切换卡",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Kibo UI · Stories Reel",
-    "upstreamUrl": "https://github.com/haydenbleasel/kibo",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/haydenbleasel/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/stories/index.tsx",
+    "license": "MIT",
+    "notes": "参考 Stories 的媒体卡片展示，改成三张 CSS 渐变画面的定时轮播，加入分段进度与暂停，不加载图片或视频。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

@@ -5,12 +5,16 @@
   "zhName": "内联展开反馈提交弹层",
   "summary": "内联展开反馈提交弹层",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Cult UI · Popover Form",
-    "upstreamUrl": "https://github.com/nolly-studio/cult-ui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/popover-form.tsx",
+    "license": "MIT",
+    "notes": "参考按钮与反馈表单之间的共享布局过渡，用单行输入和本地确认状态重做流程，未接入提交接口。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

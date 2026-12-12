@@ -34,6 +34,8 @@ const viewModes = [
 ];
 const detailLink = (entry) => "#/knowledge/" + entry.id;
 const normalized = (text) => (text || "").normalize("NFKC").toLocaleLowerCase();
+const archivedVisual = /^\/?reports\/.*\.(?:png|webm)$/i;
+const archiveNotice = "历史视觉快照未随精简版分发";
 
 function useText(path) {
   const [result, setResult] = useState(null);
@@ -101,6 +103,10 @@ function Reading({ unit }) {
         href,
         new URL("/" + unit.rulePath, window.location.href),
       );
+      if (url.origin === window.location.origin && archivedVisual.test(url.pathname)) {
+        link.replaceWith(link.textContent + "（" + archiveNotice + "）");
+        continue;
+      }
       if (!["http:", "https:"].includes(url.protocol)) {
         link.removeAttribute("href");
         continue;
@@ -265,6 +271,8 @@ function Source({ unit }) {
 }
 
 function Verification({ unit }) {
+  const evidence = unit.verificationEvidence ?? [];
+  const records = evidence.filter(({ path }) => !archivedVisual.test(path));
   return (
     <section>
       <h2>来源、依赖与验收</h2>
@@ -307,14 +315,15 @@ function Verification({ unit }) {
           <a href="/libraries/bundled-licenses.md">发行包许可全文</a>
         </div>
       </div>
-      {unit.verificationEvidence?.length ? (
+      {evidence.length ? (
         <details>
-          <summary>运行记录与原始截图</summary>
-          {unit.verificationEvidence.map((evidence) => (
-            <p key={evidence.path}>
-              <a href={"/" + evidence.path}>{evidence.label}</a>
+          <summary>运行记录与验收证据</summary>
+          {records.map(({ path, label }) => (
+            <p key={path}>
+              <a href={"/" + path}>{label}</a>
             </p>
           ))}
+          {records.length < evidence.length && <p>{archiveNotice}。</p>}
         </details>
       ) : (
         <p>此单元的浏览器验收仍在进行。</p>

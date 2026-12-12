@@ -3,7 +3,7 @@
   "category": "signature-micro",
   "name": "VAE Persona Orb",
   "zhName": "Vercel AI 动态角色状态光球",
-  "summary": "动态角色状态光球",
+  "summary": "点击光球或选择状态后加载 Rive，可切换待机、聆听、思考、说话和休眠，支持暂停与继续。",
   "source": {
     "type": "open-source",
     "upstreamName": "Vercel AI Elements · Persona",
@@ -11,6 +11,12 @@
     "license": "Apache-2.0"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "styles": "persona.css",
+    "files": [
+      "rive-runtime.js",
+      "rive.wasm",
+      "orb.riv"
+    ]
   }
 }

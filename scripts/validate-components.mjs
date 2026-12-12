@@ -1,15 +1,16 @@
 import Ajv2020 from "ajv/dist/2020.js";
 import fs from "node:fs";
 import path from "node:path";
+import { inspectRegistry } from "./sync-registry.mjs";
 
 const root = process.cwd();
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.resolve(root, rel), "utf8"));
 
-const errors = [];
-const fail = (msg) => errors.push(msg);
-
 const categoriesDoc = readJson("components/categories.json");
 const registryDoc = readJson("components/registry.json");
+const { manifests, errors, drift } = inspectRegistry(registryDoc);
+errors.push(...drift);
+const fail = (msg) => errors.push(msg);
 const knowledgeIndex = readJson("catalog/knowledge-index.json");
 const termsIndex = readJson("workbench/terms/index.json");
 
@@ -40,7 +41,7 @@ const validTermIds = new Set(
   termsList.flatMap((x) => [x.id, x.slug, x.title, x.case].filter(Boolean)),
 );
 
-const banned = new Set(registryDoc.policy?.bannedMonolithicFrameworks || []);
+const banned = new Set(registryDoc?.policy?.bannedMonolithicFrameworks || []);
 const isBannedDep = (dep) => {
   if (banned.has(dep)) return true;
   return (
@@ -51,25 +52,29 @@ const isBannedDep = (dep) => {
   );
 };
 
-const seenItemIds = new Set();
-const schema = new Ajv2020({ allErrors: true }).compile(readJson("schemas/component-item.schema.json"));
-
-for (const entry of registryDoc.items || []) {
-  const manifestRel = typeof entry === "string" ? entry : entry.manifest;
-  if (!manifestRel || !fs.existsSync(path.resolve(root, manifestRel))) {
-    fail(`Missing component manifest: ${manifestRel}`);
-    continue;
+// Walk exact directory entries, even on case-insensitive filesystems.
+// A symlink, parent traversal or repository-root fallback could escape the demo.
+function componentFile(dir, file) {
+  const parts = file.split("/");
+  if (file.includes("\\") || path.isAbsolute(file) || parts.includes("..")) return;
+  for (const [index, name] of parts.entries()) {
+    if (name === ".") continue;
+    const entry = fs.readdirSync(dir, { withFileTypes: true }).find(f => f.name === name);
+    if (!entry) return;
+    if (index === parts.length - 1) return entry.isFile() ? path.join(dir, name) : undefined;
+    if (!entry.isDirectory()) return;
+    dir = path.join(dir, name);
   }
-  const item = readJson(manifestRel);
+}
+
+const schema = new Ajv2020({ allErrors: true }).compile(readJson("schemas/component-item.schema.json"));
+for (const [manifestRel, item] of manifests) {
   const itemDir = path.dirname(manifestRel);
 
   if (!schema(item)) {
     fail(manifestRel + ": " + JSON.stringify(schema.errors));
     continue;
   }
-  if (seenItemIds.has(item.id)) fail(`Duplicate component id: ${item.id}`);
-  seenItemIds.add(item.id);
-
   if (!categoryIds.has(item.category)) {
     fail(`${item.id}: unknown category "${item.category}"`);
   }
@@ -87,17 +92,15 @@ for (const entry of registryDoc.items || []) {
     }
   }
 
-  const files = [item.files.entry, item.files.demo || "demo.html", item.files.styles, ...(item.files.files || [])];
-  for (const file of files.filter(Boolean)) {
-    if (!fs.existsSync(path.resolve(root, itemDir, file)) && !fs.existsSync(path.resolve(root, file))) {
-      fail(`${item.id}: referenced file does not exist: ${file}`);
+  const { entry, demo = "demo.html", styles, files = [] } = item.files;
+  for (const file of new Set([entry, demo, styles, ...files])) {
+    if (file === undefined) continue;
+    const resolved = componentFile(itemDir, file);
+    if (!resolved) {
+      fail(`${item.id}: expected a file inside ${itemDir}: ${JSON.stringify(file)}`);
+      continue;
     }
-  }
-
-  for (const file of new Set(files.filter(file => /\.[cm]?[jt]sx?$/.test(file)))) {
-    const local = path.resolve(root, itemDir, file);
-    const resolved = fs.existsSync(local) ? local : path.resolve(root, file);
-    if (!fs.existsSync(resolved)) continue;
+    if (!/\.[cm]?[jt]sx?$/.test(file)) continue;
     const source = fs.readFileSync(resolved, "utf8");
     for (const [, dep] of source.matchAll(/\b(?:from\s*|import\s*(?:\(\s*)?|require\(\s*)["']([^"']+)["']/g)) {
       if (isBannedDep(dep) || dep.startsWith("antd/")) fail(`${item.id}: banned import "${dep}" in ${file}`);
@@ -110,8 +113,6 @@ for (const entry of registryDoc.items || []) {
   for (const termId of item.knowledgeRefs?.motionTerms || []) {
     if (!validTermIds.has(termId)) fail(`${item.id}: unknown motion term "${termId}"`);
   }
-
-
 }
 
 if (errors.length) {
@@ -121,5 +122,5 @@ if (errors.length) {
 }
 
 console.log(
-  `Component registry valid: ${groupIds.size} groups, ${categoryIds.size} categories, ${seenItemIds.size} components.`,
+  `Component registry valid: ${groupIds.size} groups, ${categoryIds.size} categories, ${manifests.size} components.`,
 );

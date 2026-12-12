@@ -5,12 +5,16 @@
   "zhName": "极简同心 SVG 脉冲涟漪圈",
   "summary": "极简同心 SVG 脉冲涟漪圈",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Eldora UI · SVG Ripple Effect",
-    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/svg-ripple-effect.tsx",
+    "license": "MIT",
+    "notes": "参考错时缩放的同心圆，将上游 42 圈 Motion 动画改为四圈 SVG 与 CSS 关键帧，点击可暂停。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

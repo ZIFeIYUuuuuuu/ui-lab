@@ -2,15 +2,16 @@
   "id": "gallery/su-shader-reveal-circle",
   "category": "gallery",
   "name": "SU Shader Reveal Circle",
-  "zhName": "圆形扩散着色器成图揭示",
-  "summary": "圆形扩散着色器成图揭示",
+  "zhName": "四种着色器成图揭示",
+  "summary": "点击圆形扩散、噪点去雾、条纹扫描或亮度蒙版切换 GLSL 算法，点击画面以当前算法再次切换。",
   "source": {
     "type": "open-source",
-    "upstreamName": "SmoothUI · shader-reveal-circle-transition",
+    "upstreamName": "SmoothUI · shader-reveal-transition",
     "upstreamUrl": "https://github.com/educlopez/smoothui",
     "license": "MIT"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "styles": "reveal.css"
   }
 }

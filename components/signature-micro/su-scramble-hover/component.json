@@ -5,12 +5,16 @@
   "zhName": "悬停乱码还原文字微交互",
   "summary": "悬停乱码还原文字微交互",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "SmoothUI · Scramble Hover",
-    "upstreamUrl": "https://github.com/educlopez/smoothui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/scramble-hover/index.tsx",
+    "license": "MIT",
+    "notes": "参考悬停时文字随机变换的效果，改为定时逐字还原三个菜单项，并支持点击重播。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

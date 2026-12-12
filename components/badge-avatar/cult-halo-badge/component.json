@@ -5,12 +5,16 @@
   "zhName": "柔光光环状态徽章",
   "summary": "柔光光环状态徽章",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Cult UI · Halo Badge",
-    "upstreamUrl": "https://github.com/nolly-studio/cult-ui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/halo-badge.tsx",
+    "license": "MIT",
+    "notes": "参考 Halo Badge 的渐变边缘与光晕，改为三种本地状态，点击时同步切换描边、阴影和圆点颜色。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

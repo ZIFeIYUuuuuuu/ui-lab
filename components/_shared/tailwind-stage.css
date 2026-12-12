@@ -1,7 +1,12 @@
 @import "tailwindcss" source("../");
 
+@theme {
+  --color-brand: #1a73e8;
+}
+
 @layer base {
   :root {
+    --brand: #1a73e8;
     --gm-bg: #f8f9fa;
     --gm-surface: #ffffff;
     --gm-container: #f1f3f4;
@@ -18,6 +23,6 @@
   }
   html { background: var(--gm-bg); color: var(--gm-ink); }
   html[data-stage="dark"] { background: #101624; color: #edf2ff; color-scheme: dark; }
-  #root { min-height: 100dvh; display: grid; place-items: center; padding: 1rem; }
+  #root { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 1rem; }
   html[data-preview="card"], html[data-embed="1"] { overflow: hidden; }
 }

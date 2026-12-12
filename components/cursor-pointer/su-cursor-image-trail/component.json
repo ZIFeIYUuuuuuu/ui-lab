@@ -5,12 +5,16 @@
   "zhName": "光标拖尾几何画幅轨迹",
   "summary": "光标拖尾几何画幅轨迹",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "SmoothUI · Cursor Image Trail",
-    "upstreamUrl": "https://github.com/educlopez/smoothui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/cursor-image-trail/index.tsx",
+    "license": "MIT",
+    "notes": "参考按移动距离生成图像尾迹的效果，用本地渐变图案和 Motion 退场代替上游的图片池与逐帧更新。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

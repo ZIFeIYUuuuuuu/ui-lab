@@ -5,12 +5,16 @@
   "zhName": "带说明单选卡片盒",
   "summary": "带说明单选卡片盒",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Kibo UI · Choicebox Group",
-    "upstreamUrl": "https://github.com/haydenbleasel/kibo",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/haydenbleasel/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/choicebox/index.tsx",
+    "license": "MIT",
+    "notes": "参考 Choicebox 的标题、说明与单选布局，将上游组合组件改成原生 fieldset、label 和 radio，选择只保留在页面内。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

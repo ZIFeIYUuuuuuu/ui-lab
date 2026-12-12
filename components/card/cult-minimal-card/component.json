@@ -5,12 +5,16 @@
   "zhName": "双层柔和内陷极简展示卡",
   "summary": "双层柔和内陷极简展示卡",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Cult UI · Minimal Card",
-    "upstreamUrl": "https://github.com/nolly-studio/cult-ui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/minimal-card.tsx",
+    "license": "MIT",
+    "notes": "参考圆角图文卡的嵌套边框与阴影，在小画幅内用可切换配色的几何图形替代图片。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

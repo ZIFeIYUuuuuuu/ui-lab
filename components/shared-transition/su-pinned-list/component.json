@@ -5,12 +5,16 @@
   "zhName": "可置顶吸顶弹簧微列表",
   "summary": "可置顶吸顶弹簧微列表",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "SmoothUI · Pinned List",
-    "upstreamUrl": "https://github.com/educlopez/smoothui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/pinned-list/index.tsx",
+    "license": "MIT",
+    "notes": "参考置顶分组与弹簧重排，改为四个文件按钮，通过本地名称数组切换置顶状态并显示计数。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

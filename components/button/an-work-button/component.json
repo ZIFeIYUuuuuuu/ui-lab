@@ -5,12 +5,16 @@
   "zhName": "双层流光胶囊行动按钮",
   "summary": "双层流光胶囊行动按钮",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Animata · Work Button",
-    "upstreamUrl": "https://github.com/codse/animata",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/button/work-button.tsx",
+    "license": "MIT",
+    "notes": "沿用 Work with us 文案与底部上移的半透明圆角层，重做按钮样式，增加渐变扫光和本地点击反馈，不发送请求。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

@@ -5,12 +5,16 @@
   "zhName": "连体微光分段按钮组",
   "summary": "连体微光分段按钮组",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Cult UI · Gradient Button Group",
-    "upstreamUrl": "https://github.com/nolly-studio/cult-ui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/gradient-button-group.tsx",
+    "license": "MIT",
+    "notes": "沿用选中层的 active-well 布局标识，将多层渐变导航简化为三项视图切换，加入方向键选取，省略主题开关。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

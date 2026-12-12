@@ -5,12 +5,16 @@
   "zhName": "配色圆点实时切款微卡片",
   "summary": "配色圆点实时切款微卡片",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "SmoothUI · Product Card",
-    "upstreamUrl": "https://github.com/educlopez/smoothui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/product-card/index.tsx",
+    "license": "MIT",
+    "notes": "参考商品图片与标题的卡片结构，用内联 SVG 绘制音箱，交互改为三色切换，未实现上游的收藏、评分或购物车。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

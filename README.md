@@ -1,66 +1,65 @@
-# Frontend Design Knowledge System
+# UI Lab · 设计知识库、组件展厅与桌面工作台
 
-将设计经验组织为可追溯、可运行、可迁移的知识单元。原始数组中的 156 条均已建设，共有 469 个可运行入口。每条规则的实现状态、浏览器证据与原始审核状态可在详情页查看。
+在知识库查设计依据，在展厅试用交互，再到工作台对照自己的网页选择方案。
 
-[逐条交互验收](reports/component-interactions/index.html)收录 156 个核心组件的实现位置、开源导出、相近任务和实操证据。推荐与反例分别在桌面和 390px 窄屏运行，详情页另验两侧状态隔离。为了解释同一规则，两个变体共用各自的业务组件。
+## 启动
 
-## UI Lab 桌面设计工作台
-
-在当前目录执行 `pnpm workbench`，打开 [桌面工作台](http://127.0.0.1:5783/workbench/)。工作台的项目库、抽卡和源码应用依赖运行中的本地服务。模型任务使用本机已登录的 Codex CLI。旧项目和版本链接仍可打开，例如 [肖像图册 B](http://127.0.0.1:5783/workbench/?project=portrait&version=B)。
-
-真实任务清单位于 `reports/workbench-runs/<任务编号>/manifest.json`。同目录的 `events.jsonl` 保留 Codex 事件，`source.diff` 记录应用前后差异。版本、批注和操作记录保存在 `workbench/.local/`。独立打开宿主原页可复查实际写入的结果。
-
-## 运行
-
-需要 Node.js 20.19+ / 22.12+ 和 pnpm。建议使用常规 Node 可执行文件；macOS 的 ChatGPT.app 内置 Node 受库签名限制，无法加载 Rollup 原生模块。
+推荐使用常规 Node.js 22.12+ 和 pnpm，在仓库根目录运行。macOS 上 ChatGPT.app 内置的 Node 可能无法加载 Rollup 原生模块。
 
 ```sh
-pnpm install
-pnpm dev
-pnpm validate
-pnpm build
+pnpm install --frozen-lockfile
+pnpm workbench
 ```
 
-打开开发服务输出的本地地址。根目录为工作台，`knowledge/**/examples/*/index.html` 为独立示例入口。`dist/` 可作为静态站点目录；不要求业务后端、模型或供应商连接。本次只做本地交付。
+`pnpm workbench` 固定使用 5783 端口。也可以运行 `pnpm dev` 启动同一套 Vite 服务，默认端口为 5173，以终端输出为准。
 
-浏览器验收脚本是本批的实际操作记录工具，不是 CI 门禁，也没有 fixture、mock、stub 或请求拦截：
+| 本地入口 | 用途 | 主要目录 |
+| --- | --- | --- |
+| [设计知识库](http://127.0.0.1:5783/) | 阅读 156 条规则，比较 469 个示例入口中的推荐、反例和对照 | `demo-lab/`、`catalog/`、`knowledge/` |
+| [组件展厅](http://127.0.0.1:5783/components/) | 按 5 个板块、27 个品类和 6 个场景筛选，打开独立演示并查看来源 | `components/`、`schemas/` |
+| [桌面工作台](http://127.0.0.1:5783/workbench/) | 从[项目库](http://127.0.0.1:5783/workbench/projects/)进入网页，比较方案、批注和应用修改 | `workbench/`、`workbench/server/` |
+
+工作台的项目库、抽卡和源码应用依赖本地服务。模型任务还需要本机已登录的 Codex CLI。版本与批注保存在 `workbench/.local/`，任务清单、事件与源码差异保存在 `reports/workbench-runs/<任务编号>/`。
+
+## 组件入库三步
+
+1. 在 `components/<category>/<slug>/` 放入源码与独立的 `demo.html`。
+2. 按[组件规范](components/README.md)填写 `component.json`，让 ID 与目录一致，写清来源、改动和许可。
+3. 运行 `pnpm sync:components && pnpm validate:components`，再打开[展厅](http://127.0.0.1:5783/components/)试用组件。
+
+## 检查与构建
+
+| 命令 | 作用 |
+| --- | --- |
+| `pnpm sync:components --check` | 只读对账。漏登、过期、重复或 ID 与路径冲突都会以非零状态退出。 |
+| `pnpm sync:components` | 保留已有顺序和精选状态，移除过期记录，追加新组件。有变动才原子替换索引。可加 `--unfeatured` 使新增项默认不精选。 |
+| `pnpm validate:components` | 核对登记、清单结构、组件目录内的文件、分类、依赖和知识引用。 |
+| `pnpm validate` | 校验知识库及原始资料快照，需要能读取 `reports/source-audit.json` 记录的原始文件。 |
+| `pnpm build` | 按 `vite.config.js` 中的多页入口构建并将静态产物写入 `dist/`。组件展厅、独立组件演示与工作台 API 使用本地开发服务。 |
+
+## 知识库验收
+
+[逐条交互验收](reports/component-interactions/index.html)收录 156 个核心实现的位置、开源导出、相近任务和实操证据。浏览器验收需要本机 Chrome 和正在运行的开发服务。若使用 `pnpm workbench`，在另一终端运行以下命令。
 
 ```sh
-pnpm verify:browser
+DEMO_URL=http://127.0.0.1:5783 pnpm verify:browser
 ```
 
-它启动真实本机 Chrome（Chromium 内核），要求已安装 Chrome。`DEMO_URL` 可指定服务地址。报告写入 `reports/browser-results.json`，截图和实际运行视频写入 `reports/evidence/`。浏览器脚本执行后不会擅自将规则审核标记为批准。
+默认服务地址是 `http://127.0.0.1:5173`。报告写入 `reports/browser-results.json`，截图和实际运行视频写入 `reports/evidence/`。浏览器验收不改变规则审核状态。
 
 ## 如何读取一个知识单元
 
-从 `catalog/knowledge-index.json` 按 ID、kind、componentTypes 检索，读取 manifest → rule.md → recommended / avoid / comparison → implementation → references → verificationEvidence。manifest 的文件路径相对于仓库根目录；源码内部 import 则按模块相对路径解析。Rule 中本地链接相对于该条文章。
+从 `catalog/knowledge-index.json` 按 ID、kind、componentTypes 检索，读取 manifest → rule.md → recommended / avoid / comparison → implementation → references → verificationEvidence。manifest 的文件路径相对于仓库根目录。源码内部 import 按模块相对路径解析，文章中的链接相对于该篇文章。
 
-`evidenceLevel`、`reviewStatus` 原样来自原始记录，`implementationStatus` 和 `demoVerificationStatus` 是独立维度。状态支持 `NOT_IMPLEMENTED / IMPLEMENTED / DEMO_VERIFIED / NEEDS_FIX / VERIFIED`；VERIFIED 仅表示本地验收矩阵完成，跨设备限制仍见报告。
+`evidenceLevel`、`reviewStatus` 原样来自原始记录，`implementationStatus` 和 `demoVerificationStatus` 是独立维度。状态支持 `NOT_IMPLEMENTED / IMPLEMENTED / DEMO_VERIFIED / NEEDS_FIX / VERIFIED`。VERIFIED 仅表示本地验收矩阵完成，跨设备限制仍见报告。
 
-## 目录职责
+增加知识时在 `knowledge/<kind>/<slug>/` 创建单元，登记 manifest 和全量索引，再向 `catalog/example-registry.json` 添加 HTML 入口。共享实现位于 `knowledge/shared/`，依赖版本与许可见 `libraries/`。直接重跑 `scripts/create-units.py` 可能覆盖人工修订的文章或验收状态。
 
-- `catalog/`：全量原始索引、398 条原始关联、来源注册、依赖注册、示例注册以及只读原始快照。
-- `knowledge/{kind}/slug/`：规则文章、manifest、正反/对照入口、可迁移 React 源码、原始记录和证据定位。
-- `demo-lab/`：通用工作台；按 glob 载入实际 manifest 和示例，无批次数量或 slug 路由白名单。
-- `libraries/`：实际使用版本、MIT 许可证和上游核验资料。
-- `reports/`：原始数据结构审计、设计方向、验收、截图、真实浏览器视频及限制。
-- `scripts/`：完整性校验、本地构建和本批操作验收工具。
-- `website/`：工作台信息架构说明，页面实现复用 `demo-lab/src/`。
+原始文件保持只读。`reports/source-audit.json` 记录外部原始文件与本地快照 SHA-256。校验器比较二者，并核对 `catalog/build-batches.json` 中的授权批次。
 
-增加知识时按实际 kind 创建单元，登记 manifest 和全量索引，再向 example-registry 加入口；Vite 自动收集 HTML 入口。新 kind 使用原始名称回退显示，不需要改核心路由。`scripts/create-units.py` 是本次资料整理的建设脚本，包含当前授权批次内容，未来不应直接重跑覆盖已经人工修订的文章或验收状态。
+## 历史交付与静态验收
 
-所有代码均可查看和复制。迁移组件时使用推荐默认参数；显式负例开关仅供案例教学，不应在业务里打开。依赖根据 lockfile 固定，Vaul 官方声明不再积极维护，采用前需重新评估。
-
-原始文件保持只读；`reports/source-audit.json` 记录外部原始文件与本地快照 SHA-256。校验器比较二者，并确认仅创建授权批次知识单元。没有实现 Codex Skill、规则 Agent、CI、自定义 ESLint 或自动更新系统。
-
-## 第二批增量交付
-
-第二批按原始顺序建设第 11–20 条，该批交付时共 20 个完整单元、61 个 HTML 示例入口。原始 JSON、第一批知识文件和原网站样式保持不变。沿用上述运行命令；具体交付与只读网站审查见 `reports/phase-2-acceptance-report.md` 与 `reports/website-audit/audit-report.md`。授权批次登记于 `catalog/build-batches.json`，校验器据此校验新增范围，不将本次数量写死为永久限制。第一批说明作为历史交付保留。
-
-
-## 第 21–156 条
-
-新增 136 个单元与 408 个推荐、反例和对照入口。六类知识均可从工作台筛选。共享组件位于 `knowledge/shared/`，各单元的 manifest 登记了本地实现和依赖。示例中使用的照片可在 `reports/remaining-source-checks.json` 查到来源。
+第 11–20 条见[第二批验收](reports/phase-2-acceptance-report.md)和[网站审查](reports/website-audit/audit-report.md)。第 21–156 条的照片来源见 `reports/remaining-source-checks.json`。
 
 生产构建后，可在项目根目录分别运行静态服务和浏览器验收。
 

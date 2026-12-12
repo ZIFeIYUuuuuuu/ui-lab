@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ThemeEditor } from "./ThemeEditor";
 const args = new URLSearchParams(location.search);
+const linkedReference = args.get("ref")?.trim() || null;
 const member = crypto.randomUUID();
 const locksMap = {
   layout: "布局",
@@ -38,7 +39,34 @@ function describeChange(change) {
   const readable = { grid: "网格", center: "居中" }[value] || value;
   return label + " " + readable;
 }
-async function request(path, body) {
+// A new visible period starts immediately. Cancel the previous request and
+// timer together so a quick tab switch cannot start a second polling loop.
+function pollWhileVisible(delay, callback) {
+  let timer, controller;
+  async function tick(signal) {
+    if (signal.aborted || document.hidden) return;
+    await callback(signal);
+    if (!signal.aborted && !document.hidden)
+      timer = setTimeout(() => tick(signal), delay);
+  }
+  function stop() {
+    clearTimeout(timer);
+    controller?.abort();
+  }
+  function sync() {
+    stop();
+    if (document.hidden) return;
+    controller = new AbortController();
+    tick(controller.signal);
+  }
+  document.addEventListener("visibilitychange", sync);
+  sync();
+  return () => {
+    document.removeEventListener("visibilitychange", sync);
+    stop();
+  };
+}
+async function request(path, body, signal) {
   const res = await fetch(
     "/api/studio/" + path,
     body
@@ -46,8 +74,9 @@ async function request(path, body) {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(body),
+          signal,
         }
-      : { cache: "no-store" },
+      : { cache: "no-store", signal },
   );
   if (!res.headers.get("content-type")?.includes("json"))
     throw Error("本地服务尚未就绪");
@@ -142,10 +171,68 @@ function Screen({
     </div>
   );
 }
+function referenceName(item) {
+  return item.zhName || item.name || item.id;
+}
+function referenceSource(item) {
+  if (item.styleSource === "stage") return "共享舞台样式";
+  if (item.stageColors) return "组件样式 · 舞台底色";
+  return item.styleSource === "entry" ? "入口样式" : "组件样式";
+}
+const ReferencePicker = React.memo(function ReferencePicker({ items, featuredCount, selected, onSelect }) {
+  const [pool, setPool] = useState(selected?.featured === false ? "all" : "featured");
+  const [query, setQuery] = useState("");
+  const matches = (item, range, text) =>
+    (range === "all" || item.featured) &&
+    [item.id, item.zhName, item.name].some(value => value?.toLowerCase().includes(text.trim().toLowerCase()));
+  function filter(range, text) {
+    setPool(range);
+    setQuery(text);
+    if (selected && !matches(selected, range, text)) onSelect("");
+  }
+  const results = items.filter(item => matches(item, pool, query));
+  const groups = Object.groupBy(results, item => item.categoryLabel);
+  return (
+    <div className="field">
+      <div className="row">
+        <strong>本次抽卡参考</strong>
+        <select aria-label="参考组件范围" style={{ width: "auto", margin: "0 0 0 auto" }}
+          value={pool} onChange={e => filter(e.target.value, query)}>
+          <option value="featured">精选（{featuredCount}）</option>
+          <option value="all">全部（{items.length}）</option>
+        </select>
+      </div>
+      <input type="search" aria-label="搜索参考组件" placeholder="按组件 ID 或中文名搜索"
+        value={query} onChange={e => filter(pool, e.target.value)} />
+      <select aria-label="本次抽卡参考" value={selected?.id || ""} onChange={e => onSelect(e.target.value)}>
+        <option value="">不指定（按当前页面风格）</option>
+        {Object.entries(groups).map(([category, items]) => (
+          <optgroup key={category} label={category}>
+            {items.map(item => (
+              <option key={item.id} value={item.id}>
+                {referenceName(item)}{item.capabilities?.styleReference === false ? "（仅预览）" : ""}
+              </option>
+            ))}
+          </optgroup>
+        ))}
+      </select>
+      {query && <small role="status">{results.length ? "匹配 " + results.length + " 项" : "没有匹配项，请换个关键词或切换到全部"}</small>}
+      {selected && (
+        <div className="row">
+          <small>{selected.scene} · {selected.capabilities?.styleReference === false ? "仅预览" : referenceSource(selected)}</small>
+          {selected.capabilities?.preview !== false && (
+            <a href={selected.demo || `/components/${selected.id}/demo.html`} target="_blank" rel="noreferrer">预览参考 ↗</a>
+          )}
+        </div>
+      )}
+    </div>
+  );
+});
+
 export function Studio({ pid, nativeHost }) {
   const recoveryKey = "ui-lab:apply-panel:" + pid;
   const [resumeApply] = useState(() =>
-    performance.getEntriesByType("navigation")[0]?.type === "reload" &&
+    !linkedReference && performance.getEntriesByType("navigation")[0]?.type === "reload" &&
     sessionStorage.getItem(recoveryKey) === (args.get("version") || "")
   );
   const [state, S] = useState(),
@@ -153,8 +240,8 @@ export function Studio({ pid, nativeHost }) {
     [id, I] = useState(args.get("version") || ""),
     [tab, T] = useState(resumeApply ? "应用" : "抽 UI"),
     [pagePath, setPagePath] = useState(args.get("page") || ""),
-    [toolsOpen, setToolsOpen] = useState(resumeApply || args.get("showTools") === "1"),
-    [panel, setPanel] = useState(resumeApply ? "应用" : null),
+    [toolsOpen, setToolsOpen] = useState(Boolean(linkedReference) || resumeApply || args.get("showTools") === "1"),
+    [panel, setPanel] = useState(linkedReference ? "抽 UI" : resumeApply ? "应用" : null),
     [paused, setPaused] = useState(false),
     [rect, setRect] = useState(null),
     [pin, setPin] = useState(null),
@@ -164,8 +251,10 @@ export function Studio({ pid, nativeHost }) {
     [locks, L] = useState([]),
     [protectedTargets, setProtectedTargets] = useState([]),
     [intent, D] = useState(""),
-    [components, setComponents] = useState([]),
-    [referenceComponentId, setReference] = useState(""),
+    [components, setComponents] = useState(null),
+    [catalogAttempt, retryCatalog] = useState(0),
+    [catalogError, setCatalogError] = useState(""),
+    [referenceDraft, setReference] = useState(linkedReference),
     [source, O] = useState("library"),
     [narrow, N] = useState(
       () => window.matchMedia("(max-width:600px)").matches,
@@ -189,14 +278,30 @@ export function Studio({ pid, nativeHost }) {
     let active = true;
     request("components").then(data => {
       const list = Array.isArray(data) ? data : data.components || data.items;
-      if (active && Array.isArray(list)) {
-        const labels = new Map((data.categories || []).map(c => [c.id, c.zhLabel]));
-        setComponents(list.map(item => ({ ...item, categoryLabel: labels.get(item.category) || item.category })));
-      }
-    }).catch(() => {});
+      if (!Array.isArray(list)) throw Error("目录格式无效");
+      if (!active) return;
+      const labels = new Map((data.categories || []).map(c => [c.id, c.zhLabel]));
+      setComponents(list.map(item => ({ ...item, categoryLabel: labels.get(item.category) || item.category })));
+    }).catch(error => {
+      if (active) setCatalogError(error.message);
+    });
     return () => { active = false; };
-  }, []);
-  const reference = components.find(item => item.id === referenceComponentId);
+  }, [catalogAttempt]);
+  // Keep an incoming draft on reload until the user replaces it or moves on.
+  useEffect(() => {
+    if (!linkedReference || referenceDraft === linkedReference) return;
+    const url = new URL(location.href);
+    if (!url.searchParams.has("ref")) return;
+    url.searchParams.delete("ref");
+    history.replaceState(history.state, "", url);
+  }, [referenceDraft]);
+  const featuredCount = components?.filter(item => item.featured).length;
+  const catalogFailure = catalogError && (
+    <div role="alert">
+      组件目录加载失败，{catalogError}
+      <button onClick={() => { setCatalogError(""); retryCatalog(n => n + 1); }}>重试加载</button>
+    </div>
+  );
   useEffect(() => { U(""); }, [target?.selector, id, pin, panel]);
   const controls = useRef({});
   const rail = useRef(),
@@ -209,10 +314,10 @@ export function Studio({ pid, nativeHost }) {
     pendingDraw = useRef(null),
     acting = useRef(false),
     mounted = useRef(true);
-  async function refresh() {
+  async function refresh(signal) {
     const n = ++seq.current;
-    const next = await request("state?project=" + encodeURIComponent(pid));
-    if (mounted.current && n === seq.current) {
+    const next = await request("state?project=" + encodeURIComponent(pid), undefined, signal);
+    if (mounted.current && !signal?.aborted && n === seq.current) {
       S(next);
       F("");
     }
@@ -220,19 +325,16 @@ export function Studio({ pid, nativeHost }) {
   }
   useEffect(() => {
     mounted.current = true;
-    let timer;
-    async function poll() {
+    const stop = pollWhileVisible(1500, async signal => {
       try {
-        await refresh();
+        await refresh(signal);
       } catch (e) {
-        if (mounted.current) F(e.message);
+        if (!signal.aborted) F(e.message);
       }
-      if (mounted.current) timer = setTimeout(poll, 1500);
-    }
-    poll();
+    });
     return () => {
       mounted.current = false;
-      clearTimeout(timer);
+      stop();
     };
   }, []);
   useEffect(() => {
@@ -351,17 +453,17 @@ export function Studio({ pid, nativeHost }) {
   }, [mode, toolsOpen, v?.id, inline]);
   useEffect(() => {
     if (!v || !project) return;
-    let live = true;
     let position = { target: null };
-    const publish = () =>
-      request("presence", {
+    function publish(signal) {
+      if (document.hidden) return;
+      return request("presence", {
         project: pid,
         version: v.id,
         member,
         ...position,
-      }).catch(() => {});
-    publish();
-    const heartbeat = setInterval(publish, 3500);
+      }, signal).catch(() => {});
+    }
+    const stopHeartbeat = pollWhileVisible(3500, publish);
     function receive(e) {
       if (
         e.source !== hostWindow() ||
@@ -424,27 +526,28 @@ export function Studio({ pid, nativeHost }) {
         publish();
       }
     }
-    async function presence() {
+    async function presence(signal) {
       try {
         const r = await request(
           "presence?project=" +
             encodeURIComponent(pid) +
             "&version=" +
             encodeURIComponent(v.id),
+          undefined,
+          signal,
         );
-        if (!live) return;
+        if (signal.aborted) return;
         const list = (r.peers || r).filter((x) => x.member !== member);
         E(list);
         post({ studio: "peers", peers: list });
       } catch {}
     }
     window.addEventListener("message", receive);
-    const timer = setInterval(presence, 550);
+    const stopPresence = pollWhileVisible(550, presence);
     return () => {
-      live = false;
-      clearInterval(heartbeat);
+      stopHeartbeat();
+      stopPresence();
       window.removeEventListener("message", receive);
-      clearInterval(timer);
     };
   }, [v?.id, project?.route, inline]);
   async function act(action, body, after) {
@@ -471,6 +574,7 @@ export function Studio({ pid, nativeHost }) {
     }
   }
   function choose(id) {
+    setReference(null);
     pendingAnchor.current = null;
     if (!versions.find((x) => x.id === id)?.favorite) setOnlySaved(false);
     setPagePath(new URL(location.href).searchParams.get("page") || "");
@@ -547,7 +651,17 @@ export function Studio({ pid, nativeHost }) {
     scope = target?.selector || "",
     selected = current.filter((x) => include[x.id] !== false);
   const base = v;
+  const referenceComponentId = referenceDraft ?? v.referenceComponent?.id ?? "";
+  const reference = components?.find(item => item.id === referenceComponentId);
+  const missingReference = referenceComponentId && !reference;
+  const previewOnly = source === "library" && reference?.capabilities?.styleReference === false;
+  const referenceHint = referenceDraft && (
+    reference ? "本次抽卡参考 · " + referenceName(reference)
+      : components ? "找不到参考组件，请重新选择"
+      : catalogError ? "参考加载失败，请重试" : "正在加载参考组件…"
+  );
   const share = new URL(location.href);
+  share.searchParams.delete("ref");
   share.searchParams.set("project", pid);
   share.searchParams.set("version", v.id);
   const themePage =
@@ -733,7 +847,7 @@ export function Studio({ pid, nativeHost }) {
                               tune: "手动调整",
                             }[x.source] || "原始版本"}
                       </small>
-                      {x.referenceComponent && <small>参考 · {x.referenceComponent.zhName || x.referenceComponent.name || x.referenceComponent.id}</small>}
+                      {x.referenceComponent && <small>本版本参考来源 · {referenceName(x.referenceComponent)}</small>}
                     </button>
                   ))}
               </div>
@@ -762,6 +876,7 @@ export function Studio({ pid, nativeHost }) {
             {tab === "抽 UI" && (
               <>
                 <h2>基于 {base.label || base.id} 抽卡</h2>
+                <p className="sub">本版本参考来源 · {v.referenceComponent ? referenceName(v.referenceComponent) : "无"}</p>
                 <details>
                   <summary>更换起点</summary>
                   <button
@@ -812,20 +927,17 @@ export function Studio({ pid, nativeHost }) {
                     <option value="codex">Codex 创作</option>
                   </select>
                 </label>
-                <label className="field">
-                  参考组件库
-                  <select value={referenceComponentId} onChange={e => setReference(e.target.value)}>
-                    <option value="">不指定（按当前页面风格）</option>
-                    {Array.from(new Set(components.map(item => item.categoryLabel))).map(category => (
-                      <optgroup key={category} label={category}>
-                        {components.filter(item => item.categoryLabel === category).map(item => (
-                          <option key={item.id} value={item.id}>{item.zhName || item.name}</option>
-                        ))}
-                      </optgroup>
-                    ))}
-                  </select>
-                </label>
-                {reference && <a href={reference.demo || `/components/${reference.id}/demo.html`} target="_blank" rel="noreferrer">预览参考 ↗</a>}
+                {components ? (
+                  <ReferencePicker key={v.id} items={components} featuredCount={featuredCount}
+                    selected={reference} onSelect={setReference} />
+                ) : catalogFailure || <p role="status">正在加载组件目录…</p>}
+                {missingReference && (
+                  <div className="sub">
+                    {components ? "参考组件不在目录中，请重新选择。" : "参考组件尚未加载。"}
+                    <button onClick={() => setReference("")}>本次不指定参考</button>
+                  </div>
+                )}
+                {previewOnly && <p role="alert">此组件暂无可提取样式，请选择其他参考。</p>}
                 <p className="field">锁住喜欢的部分</p>
                 <div className="locks">
                   {Object.entries(locksMap).map(([key, label]) => (
@@ -885,7 +997,7 @@ export function Studio({ pid, nativeHost }) {
                 <p>
                   <button
                     className="primary grow"
-                    disabled={busy}
+                    disabled={busy || Boolean(amount && (missingReference || previewOnly))}
                     onClick={async () => {
                       try {
                         if (scope && amount > 0)
@@ -904,7 +1016,7 @@ export function Studio({ pid, nativeHost }) {
                           scopeTarget: target,
                           scope,
                           source,
-                          referenceComponentId: referenceComponentId || undefined,
+                          referenceComponentId: amount && referenceComponentId ? referenceComponentId : undefined,
                           intent,
                         },
                         (r) => {
@@ -912,7 +1024,9 @@ export function Studio({ pid, nativeHost }) {
                             choose(r.id);
                           else pendingDraw.current = r.id;
                           Q(
-                            source === "codex"
+                            amount === 0
+                              ? "已保留当前样式"
+                              : source === "codex"
                               ? "已提交 Codex 创作"
                               : "候选已生成",
                           );
@@ -1368,9 +1482,21 @@ export function Studio({ pid, nativeHost }) {
             <a href="/workbench/projects/" title="切换项目">
               项目库
             </a>
-            <span className="dock-project" title={project.name}>
-              {project.name}
-            </span>
+            {referenceHint ? (
+              <button
+                title={project.name + " · " + referenceHint}
+                onClick={() => openPanel("抽 UI")}
+                style={{
+                  flexShrink: 0, maxWidth: "min(340px, 65vw)", paddingBlock: 2,
+                  textAlign: "left", overflow: "hidden", textOverflow: "ellipsis",
+                }}
+              >
+                <span className="dock-project" style={{ display: "block", maxWidth: "100%" }}>{project.name}</span>
+                <span role="status">{referenceHint}</span>
+              </button>
+            ) : (
+              <span className="dock-project" title={project.name}>{project.name}</span>
+            )}
             <span className="dock-divider" />
             <button
               className={mode === "pick" ? "active" : ""}
@@ -1436,7 +1562,8 @@ export function Studio({ pid, nativeHost }) {
           {panel === "项目" && (
             <div className="project-menu">
               <b>{project.name}</b>
-              <a href="/components/index.html" target="_blank" rel="noreferrer">组件库展厅（68）</a>
+              <a href="/components/index.html" target="_blank" rel="noreferrer">组件库展厅{components && `（${featuredCount}）`}</a>
+              {catalogFailure}
               <a href="/workbench/projects/">切换项目</a>
               <a href={project.route} target="_blank" rel="noreferrer">
                 独立打开原页 ↗

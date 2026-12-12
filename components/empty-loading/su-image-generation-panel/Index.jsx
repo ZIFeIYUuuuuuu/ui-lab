@@ -677,6 +677,10 @@ var ACTION_ICON_SIZE = 15;
 var STATUS_ICON_SIZE = 14;
 var PLACEHOLDER_ICON_SIZE = 18;
 var clamp01 = (value) => Math.min(1, Math.max(0, value));
+const progressStyle = (value) => ({
+  backgroundColor: "var(--color-brand, var(--brand, #1a73e8))",
+  transform: `scaleX(${clamp01(value)})`,
+});
 var tileProgress = (batchProgress, index, count) => {
   const offset = index * TILE_FINISH_STAGGER;
   const span = Math.max(MIN_TILE_SPAN, 1 - (count - 1) * TILE_FINISH_STAGGER);
@@ -875,11 +879,11 @@ var ImageGenerationTile = ({
       {isResolving ? (
         <span
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-0.5 bg-black/25"
+          className="absolute inset-x-0 bottom-0 h-1 bg-black/25"
         >
           <span
             className="block h-full origin-left bg-brand"
-            style={{ transform: `scaleX(${local})` }}
+            style={progressStyle(local)}
           />
         </span>
       ) : null}
@@ -1345,10 +1349,10 @@ var ImageGenerationPanel = ({
             <span className="font-mono tabular-nums">{percent}%</span>
           </footer>
 
-          <span aria-hidden="true" className="block h-0.5 w-full bg-border">
+          <span aria-hidden="true" className="block h-1 w-full bg-border">
             <span
               className="block h-full origin-left bg-brand"
-              style={{ transform: `scaleX(${clamp01(progress)})` }}
+              style={progressStyle(progress)}
             />
           </span>
         </>

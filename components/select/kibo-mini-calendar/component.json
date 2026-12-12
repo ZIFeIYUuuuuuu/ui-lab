@@ -5,12 +5,16 @@
   "zhName": "横向紧凑周日历快选条",
   "summary": "横向紧凑周日历快选条",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Kibo UI · Mini Calendar",
-    "upstreamUrl": "https://github.com/haydenbleasel/kibo",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/haydenbleasel/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/mini-calendar/index.tsx",
+    "license": "MIT",
+    "notes": "参考 MiniCalendar 的日期横排与翻周操作，改用原生 Date 生成周一开始的七天，以 Motion 移动选中底色。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

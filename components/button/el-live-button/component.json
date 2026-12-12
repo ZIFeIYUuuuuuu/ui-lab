@@ -5,12 +5,16 @@
   "zhName": "脉冲圆点实时状态按钮",
   "summary": "脉冲圆点实时状态按钮",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Eldora UI · Live Button",
-    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/live-button.tsx",
+    "license": "MIT",
+    "notes": "参考 Live Button 的状态点与按压反馈，改用 CSS 脉冲和本地暂停计数，点击仅切换显示状态，不跳转或连接直播。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

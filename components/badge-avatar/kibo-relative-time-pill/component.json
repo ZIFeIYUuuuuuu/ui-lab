@@ -5,12 +5,16 @@
   "zhName": "多时区悬停相对时间胶囊",
   "summary": "多时区悬停相对时间胶囊",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Kibo UI · Relative Time Pill",
-    "upstreamUrl": "https://github.com/haydenbleasel/kibo",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/haydenbleasel/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/relative-time/index.tsx",
+    "license": "MIT",
+    "notes": "参考 RelativeTime 的多时区显示，改用浏览器 Intl 计算中文相对时间，悬停或点击胶囊查看三地时间。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

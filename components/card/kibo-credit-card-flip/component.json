@@ -5,12 +5,16 @@
   "zhName": "3D 正反面翻折银行卡",
   "summary": "3D 正反面翻折银行卡",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Kibo UI · Credit Card Flip",
-    "upstreamUrl": "https://github.com/haydenbleasel/kibo",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/haydenbleasel/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/credit-card/index.tsx",
+    "license": "MIT",
+    "notes": "参考 CreditCard 的正反面与透视翻转，改用按钮和 Motion 控制旋转，卡面为本地示例，不处理支付。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

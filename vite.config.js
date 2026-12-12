@@ -5,10 +5,24 @@ import registration from "./workbench/server/registration.mjs";
 import projectLibrary from "./workbench/server/project-library.mjs";
 import motion from "./workbench/motion/plugin.mjs";
 import fs from "node:fs";
+import { createRequire } from "node:module";
 import path from "node:path";
 
 const examples = JSON.parse(fs.readFileSync("catalog/example-registry.json"));
 const knowledgeDirectory = path.resolve("knowledge");
+
+// test_ui is a standalone study with its own package and lockfile.
+function studyInputs() {
+  const entry = path.resolve("test_ui/index.html");
+  if (!fs.existsSync(entry)) return [];
+  try {
+    createRequire(entry).resolve("three");
+    return [entry];
+  } catch (error) {
+    if (error.code !== "MODULE_NOT_FOUND") throw error;
+    return [];
+  }
+}
 
 const catalogPath = path.resolve("catalog/knowledge-index.json");
 const catalogId = "virtual:fieldnotes-catalog";
@@ -84,7 +98,7 @@ export default defineConfig({
   build: {
     license: {fileName:"libraries/bundled-licenses.md"},
     rollupOptions: {
-      input: [path.resolve("workbench/index.html"), path.resolve("workbench/projects/index.html"), path.resolve("workbench/projects/preview.html"), path.resolve("workbench/studio/index.html"), path.resolve("workbench/portrait/index.html"), path.resolve("test_ui/index.html"), path.resolve("workbench/terms/index.html"), path.resolve("workbench/motion/index.html"), path.resolve("workbench/connect/index.html"), path.resolve("index.html"), path.resolve("archive/index.html"), path.resolve("demo-lab/index.html"), ...examples.map((example) => path.resolve(example.path))],
+      input: [path.resolve("workbench/index.html"), path.resolve("workbench/projects/index.html"), path.resolve("workbench/projects/preview.html"), path.resolve("workbench/studio/index.html"), path.resolve("workbench/portrait/index.html"), ...studyInputs(), path.resolve("workbench/terms/index.html"), path.resolve("workbench/motion/index.html"), path.resolve("workbench/connect/index.html"), path.resolve("index.html"), path.resolve("archive/index.html"), path.resolve("demo-lab/index.html"), ...examples.map((example) => path.resolve(example.path))],
     },
   },
 });

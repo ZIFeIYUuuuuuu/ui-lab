@@ -1,0 +1,15 @@
+{
+  "id": "popover-menu/ai-tool-error-recovery",
+  "category": "popover-menu",
+  "name": "AI Tool Error Recovery",
+  "zhName": "Agent 工具失败重试与参数修正卡",
+  "summary": "从真实的本地清单读取超时中恢复，修改时限、拒绝或批准重试并查看返回值。",
+  "source": {
+    "type": "original",
+    "upstreamName": "UI Lab",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

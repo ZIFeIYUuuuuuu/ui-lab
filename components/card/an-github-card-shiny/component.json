@@ -5,12 +5,16 @@
   "zhName": "悬停斜光掠过极简数据卡",
   "summary": "悬停斜光掠过极简数据卡",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Animata · Github Card Shiny",
-    "upstreamUrl": "https://github.com/codse/animata",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/card/github-card-shiny.tsx",
+    "license": "MIT",
+    "notes": "参考指针跟随高光，将二维光斑改为横向移动的斜光带，以周月切换柱图替代构建步骤，数据仅供展示。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

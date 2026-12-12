@@ -5,12 +5,16 @@
   "zhName": "双边框精雕微纹理信息卡",
   "summary": "双边框精雕微纹理信息卡",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Cult UI · Texture Card",
-    "upstreamUrl": "https://github.com/nolly-studio/cult-ui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/texture-card.tsx",
+    "license": "MIT",
+    "notes": "参考多层描边与渐变底色，简化边框层次，以 CSS 重复渐变绘制斜纹，并加入本地清单确认状态。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

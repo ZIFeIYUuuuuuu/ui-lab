@@ -5,12 +5,16 @@
   "zhName": "链接悬停网页缩略预览卡",
   "summary": "链接悬停网页缩略预览卡",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Kibo UI · Glimpse Preview",
-    "upstreamUrl": "https://github.com/haydenbleasel/kibo",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/haydenbleasel/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/glimpse/index.tsx",
+    "license": "MIT",
+    "notes": "参考 Glimpse 的图文悬浮预览，改用本地渐变封面与摘要，支持悬停、聚焦和点击展开，不抓取外部网页。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

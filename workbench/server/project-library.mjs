@@ -34,24 +34,24 @@ function record(p, codexId) {
   );
 }
 function available(project) {
-  const locations = project.roots.map((p) => {
+  const authorized = project.roots.flatMap((rootPath) => {
     try {
-      return fs.realpathSync(p);
+      const dir = fs.realpathSync(rootPath);
+      return writableRoot(dir) ? [{ rootPath, dir }] : [];
     } catch {
-      return null;
+      return [];
     }
   });
-  const authorized = locations.filter((p) => p && writableRoot(p));
-  return projects().filter((p) =>
-    authorized.some((dir) => {
-      try {
-        const source = fs.realpathSync(path.resolve(root, p.source));
-        return source.startsWith(dir + path.sep);
-      } catch {
-        return false;
-      }
-    }),
-  );
+  return projects().flatMap((p) => {
+    try {
+      const source = fs.realpathSync(path.resolve(root, p.source));
+      return authorized
+        .filter(({ dir }) => source.startsWith(dir + path.sep))
+        .map(({ rootPath }) => ({ ...p, root: rootPath }));
+    } catch {
+      return [];
+    }
+  });
 }
 export default function projectLibrary() {
   const library = codexLibrary();
@@ -132,10 +132,11 @@ export default function projectLibrary() {
                   rootPath === root || rootPath.startsWith(root + path.sep)
                 ),
               })),
-              choices: choices.map(({ id, name, route }) => ({
+              choices: choices.map(({ id, name, route, root }) => ({
                 id,
                 name,
                 route,
+                root,
               })),
             };
           } else if (req.method === "POST" && url.pathname === "/pages") {

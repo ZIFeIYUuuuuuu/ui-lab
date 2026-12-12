@@ -5,12 +5,16 @@
   "zhName": "双层公告胶囊徽章",
   "summary": "双层公告胶囊徽章",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Kibo UI · Announcement Pill",
-    "upstreamUrl": "https://github.com/haydenbleasel/kibo",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/haydenbleasel/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/announcement/index.tsx",
+    "license": "MIT",
+    "notes": "参考 Announcement 的内层标签和公告标题，用单个按钮展示三条本地公告，点击轮换内容，未使用上游 Badge 组合组件。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

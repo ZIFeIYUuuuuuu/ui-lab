@@ -1,0 +1,53 @@
+.persona-demo {
+  --size: min(152px, 56dvh, 65vw);
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  position: relative;
+}
+.persona-stage {
+  display: grid;
+  place-items: center;
+  width: var(--size);
+  aspect-ratio: 1;
+}
+.persona-stage > * { grid-area: 1 / 1; }
+.persona-stage canvas { width: var(--size); height: var(--size); }
+.persona-placeholder {
+  width: 75%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 25% 22%, #fffe, transparent 10%),
+    radial-gradient(circle at 55% 60%, #fff9, transparent 44%),
+    radial-gradient(circle at 68% 77%, #ffff9c, transparent 37%),
+    radial-gradient(circle at 32% 66%, #20e9df, transparent 36%),
+    conic-gradient(from .05turn, #b02c39, #e54220, #ffde00, #148876, #204185, #e680fa, #b02c39);
+  box-shadow: inset 5px 6px 12px #fff6, inset -6px -8px 12px #24033022;
+}
+.persona-controls { display: flex; gap: 8px; font-size: 14px; }
+.persona-controls select, .persona-controls button {
+  padding: 8px 12px;
+  border-radius: var(--ui-radius-pill);
+  cursor: pointer;
+}
+.persona-controls select {
+  background: var(--ui-bg);
+  color: var(--ui-fg);
+  border: 1px solid var(--ui-border-strong);
+}
+.persona-controls button {
+  min-width: 7em;
+  background: var(--ui-accent);
+  color: var(--ui-accent-fg);
+}
+.persona-controls button[aria-disabled="true"] { cursor: progress; }
+.persona-controls .activate::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--size);
+  width: var(--size);
+  margin-inline: auto;
+  border-radius: 50%;
+}

@@ -5,12 +5,16 @@
   "zhName": "悬停字重渐变增粗文字",
   "summary": "悬停字重渐变增粗文字",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Eldora UI · Font Weight Text",
-    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/font-weight-text.tsx",
+    "license": "MIT",
+    "notes": "参考逐字调整可变字体字重的效果，将循环呼吸动画改为根据指针所在字母调整相邻字符的字重与位移。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

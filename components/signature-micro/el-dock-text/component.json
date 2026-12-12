@@ -5,12 +5,16 @@
   "zhName": "指针靠近字号放大波浪字",
   "summary": "指针靠近字号放大波浪字",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Eldora UI · Dock Text",
-    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/dock-text.tsx",
+    "license": "MIT",
+    "notes": "参考指针附近字母纵向拉伸的效果，改用固定字宽和连续距离衰减计算缩放与颜色，保留底部变换原点。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

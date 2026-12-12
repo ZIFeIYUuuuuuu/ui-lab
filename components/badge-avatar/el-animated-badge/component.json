@@ -5,12 +5,16 @@
   "zhName": "扫光流动新特性徽章",
   "summary": "扫光流动新特性徽章",
   "source": {
-    "type": "open-source",
+    "type": "replicated",
     "upstreamName": "Eldora UI · Animated Badge",
-    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui",
-    "license": "MIT"
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/animated-badge.tsx",
+    "license": "MIT",
+    "notes": "参考脉冲圆点与箭头布局，用 SVG 虚线沿胶囊边缘运动，点击轮换本地公告，省去上游的连线遮罩和链接跳转。LICENSE 保留上游 MIT 许可原文。"
   },
   "files": {
-    "entry": "Index.jsx"
+    "entry": "Index.jsx",
+    "files": [
+      "LICENSE"
+    ]
   }
 }

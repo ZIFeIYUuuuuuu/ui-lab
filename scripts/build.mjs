@@ -18,11 +18,55 @@ function copy(dir,destination,include=()=>true){
     }
   }
 }
+function copyPublicReports() {
+  // Never walk reports/: workbench-* (including workbench-runs), task logs,
+  // local audits and raw recordings share this tree with the public ledger.
+  const files = new Set([
+    'reports/component-interactions/index.html',
+    'reports/component-interactions/ledger.json',
+    'reports/component-interactions/desktop-journeys.json',
+    'reports/component-interactions/narrow-journeys.json',
+    'reports/component-interactions/comparison-journeys.json',
+    'reports/component-similarity/index.html',
+    'reports/component-similarity/syntax.json',
+    'reports/component-similarity/origins.json',
+    'reports/component-similarity/outlines.json',
+    'reports/component-similarity/entry-comparison.png',
+    'reports/quality-evolution/routes-independent-components-desktop.json',
+    'reports/quality-evolution/routes-independent-components-mobile.json',
+    'reports/quality-evolution/quality-acceptance-contract.md',
+    'reports/quality-evolution/independent-acceptance-report.md',
+    'reports/quality-evolution/final-100x-acceptance-report.md',
+    'reports/remaining-acceptance.md',
+  ]);
+  const history = /^reports\/(?:phase-2-|remaining-)?evidence\/([a-z0-9-]+--[a-z0-9-]+)\/(?:results|recommended-trial|parameter-snapshot|(?:none|light|strong)-trajectory)\.json$/;
+  const catalog = JSON.parse(fs.readFileSync('catalog/knowledge-index.json', 'utf8'));
+  for (const { id, manifestPath } of catalog) {
+    if (!manifestPath) continue;
+    const unit = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    for (const { path: file } of unit.verificationEvidence ?? []) {
+      if (history.exec(file)?.[1] === id.replace('/', '--')) files.add(file);
+    }
+  }
+  for (const file of files) {
+    if (fs.realpathSync(file) !== path.resolve(file)) throw Error('拒绝发布重定向的报告：' + file);
+    const data = fs.readFileSync(file);
+    if (!file.endsWith('.png') && /\/(?:Users|home|private\/var|tmp)\/|[a-z]:[\\/]+Users[\\/]+/i.test(data.toString())) {
+      throw Error('发布报告含本机路径：' + file);
+    }
+    const target = path.join(output, file);
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.writeFileSync(target, data);
+  }
+}
 try{
   const build=spawnSync(runtime,['node_modules/vite/bin/vite.js','build','--outDir',output],{stdio:'inherit'});
   if(build.status!==0)throw Error('Vite 构建失败：'+(build.error?.message||build.signal||build.status));
   fs.copyFileSync('README.md',path.join(output,'README.md'));
-  for(const dir of ['website','catalog','libraries','schemas','reports'])copy(dir,path.join(output,dir));
+  for(const dir of ['website','catalog','schemas'])copy(dir,path.join(output,dir));
+  // Raw npm metadata can include the installer's absolute tarball path.
+  copy('libraries',path.join(output,'libraries'),file=>path.basename(file)!=='npm-metadata.json');
+  copyPublicReports();
   copy('knowledge',path.join(output,'knowledge'),file=>!file.endsWith('.html'));
   if(fs.existsSync('dist'))fs.renameSync('dist',previous);
   try{fs.renameSync(output,'dist')}catch(error){if(fs.existsSync(previous))fs.renameSync(previous,'dist');throw error}

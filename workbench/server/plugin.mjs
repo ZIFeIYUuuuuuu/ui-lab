@@ -1,4 +1,4 @@
-import {catalog,reference,choicesFrom} from './component-catalog.mjs';
+import {catalog,reference,choicesFrom,readableInk,savedSurface} from './component-catalog.mjs';
 import {cliEnvironment} from './network.mjs';
 import {checkProtected} from './protect.mjs';
 import fs from 'node:fs';
@@ -48,9 +48,11 @@ async function library(p,s,b,origin){
   const protectedTargets=(b.protectedTargets??parent.protectedTargets??[]).slice(0,30).map(t=>({...t,selector:selector(t.selector)||fail('请选择锁定区域')}));
   const fields={protectedTargets,locks,amount,scope,source,changes:[],intent:String(b.intent||'').slice(0,1500)};
   const ref=b.referenceComponentId ? reference(b.referenceComponentId) : null;
-  if(ref){const {id,zhName,category,demo}=ref;fields.referenceComponent={id,zhName,category,demo}}
-  else if(parent.referenceComponent)fields.referenceComponent=null;
   if(!amount)return add(s,p,parent,fields);
+  if(ref){
+    const {id,zhName,category,demo,styleReference}=ref;
+    fields.referenceComponent={id,zhName,category,demo,styleSource:styleReference?.source,stageColors:styleReference?.stageColors};
+  }else fields.referenceComponent=null;
   const area=scope||p.area,caption=scope||p.caption;
   const slot=s.versions.length%3;
   const choices=[
@@ -61,11 +63,40 @@ async function library(p,s,b,origin){
   ];
   if(amount>=34)choices.unshift([area,'gap',[8,16,24][slot]+'px']);
   if(amount>=67)choices.unshift([area,'display','grid'],[area,'grid-template-columns',p.id==='signal'?'minmax(0,.3fr) minmax(0,1fr)':slot===1?'auto minmax(0,1fr)':'minmax(0,1.1fr) minmax(0,.9fr)'],[area,'align-items','center']);
-  const candidates=ref && source==='library'?choicesFrom(ref,area,caption):choices;
-  const available=candidates.filter(([,p])=>!locks.includes(group(p))&&!(group(p)==='surface'&&locks.includes('layout')));
-  if(locks.length>=5||!available.length)fail('可变部分已锁定，请先解锁一项');
-  if(source==='codex')return start(p,s,{type:'draw',version:parent.id,fields,...(ref?{referenceComponent:ref}:{})},undefined,origin);
-  const selected=ref?available.slice(0,Math.ceil(available.length*amount/100)):amount<34?available.slice(slot%available.length,slot%available.length+1):available;
+  const locked=prop=>locks.includes(group(prop))||(group(prop)==='surface'&&locks.includes('layout'));
+  if(source==='codex'){
+    if(Object.values(rules).flat().every(locked))fail('所有可变属性已被锁定，请先解锁一项');
+    return start(p,s,{type:'draw',version:parent.id,fields,...(ref?{referenceComponent:ref}:{})},undefined,origin);
+  }
+  const candidates=ref?choicesFrom(ref,area,caption):choices;
+  if(!candidates.length)fail('参考组件无可用样式，请重新选择');
+  // A surface and its ink cost one step, even at 1% intensity. Locks apply
+  // to the whole pair before sampling, so neither color can leak through.
+  const pair=candidates.filter(([,prop])=>prop==='color'||prop==='background-color');
+  const groups=candidates.filter(change=>!ref||!pair.includes(change)).map(change=>[change]);
+  const ink=pair.find(([,prop])=>prop==='color');
+  if(ref&&pair.length){
+    const surface=pair.find(([,prop])=>prop==='background-color');
+    if(!surface||!ink)fail('参考组件缺少配对颜色，请重新选择');
+    ink[2]=readableInk(surface[2],ink[2]);
+    if(area!==caption&&savedSurface(parent.css,caption))pair.push([caption,'background-color',surface[2]]);
+    groups.unshift(pair);
+  }else if(ink){
+    // Presets without a reference can follow a dark version.
+    const surface=savedSurface(parent.css,caption)||savedSurface(parent.css,area);
+    if(surface)ink[2]=readableInk(surface,ink[2]);
+  }
+  const available=groups.filter(changes=>changes.every(([,prop])=>!locked(prop)));
+  if(!available.length)fail('所有可变属性已被锁定，请先解锁一项');
+  const selected=ref?available.slice(0,Math.ceil(available.length*amount/100)).flat()
+    :amount<34?available[slot%available.length]:available.flat();
+  // The portrait clips its left-aligned caption when a pill radius is carried
+  // over literally. Keep the original value in the reference for other hosts.
+  if(p.id==='portrait'&&area===p.area){
+    const radius=selected.find(([,prop])=>prop==='border-radius');
+    if(radius&&/^[\d.]+px$/.test(radius[2])&&parseFloat(radius[2])>32)radius[2]='32px';
+    if(radius&&/^[\d.]+%$/.test(radius[2]))radius[2]='min(32px, '+radius[2]+')';
+  }
   fields.changes=selected.map(([sel,k,v])=>sel+' · '+k+' → '+v);
   fields.css=parent.css+'\n'+selected.map(args=>rule(...args)).join('\n')+'\n';
   await checkProtected(origin,p,parent,protectedTargets,fields.css);
@@ -169,7 +200,7 @@ async function dispatch(action,p,s,b,origin){
     case 'baseCurrent':{
       const css=read(p.file),baseline=sha(css);
       const v=s.versions.find(v=>v.css===css&&v.baseline===baseline&&v.sourceHash===sha(read(p.source)))||
-        add(s,p,version(s,s.applied||s.base),{source:'original',baseline,css,sourceHash:sha(read(p.source)),changes:['从当前宿主源码读取'],locks:[],protectedTargets:[],scope:''});
+        add(s,p,version(s,s.applied||s.base),{source:'original',referenceComponent:null,baseline,css,sourceHash:sha(read(p.source)),changes:['从当前宿主源码读取'],locks:[],protectedTargets:[],scope:''});
       s.base=v.id;result={id:v.id};break;
     }
     case 'tune':{
