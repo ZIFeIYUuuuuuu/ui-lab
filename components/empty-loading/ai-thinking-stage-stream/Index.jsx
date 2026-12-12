@@ -35,7 +35,7 @@ export default function AIThinkingStageStream() {
       className="w-full max-w-[450px] rounded-3xl border border-[#dadce0] bg-white p-5 text-[#202124]"
     >
       <div className={row}>
-        <strong>深度思考</strong>
+        <strong>思考步骤演示</strong>
         <span>{(elapsed / 1000).toFixed(1)}s</span>
       </div>
       <button aria-expanded={open} onClick={() => setOpen(!open)}>
@@ -55,7 +55,7 @@ export default function AIThinkingStageStream() {
           </motion.div>
         ))}
       <button className={action} onClick={start}>
-        重新思考
+        重新播放
       </button>
     </motion.section>
   );

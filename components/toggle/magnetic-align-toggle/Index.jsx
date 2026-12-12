@@ -13,7 +13,7 @@ export default function MagneticAlignToggle() {
     <div aria-hidden="true" className="grid w-48 gap-2 rounded-xl border border-[#dadce0] bg-white p-4" style={{justifyItems: ['start','center','end'][selected]}}>
       {[88,128,64].map(width => <motion.span layout transition={spring} key={width} style={{width}} className="h-1 rounded-full bg-[#5f6368]" />)}
     </div>
-    <div role="radiogroup" aria-label="磁吸对齐双态开关" className="flex rounded-full border border-[#dadce0] bg-white p-1">
+    <div role="radiogroup" aria-label="三档段落对齐预览" className="flex rounded-full border border-[#dadce0] bg-white p-1">
       {options.map((label, index) => {
         const Icon = icons[index];
         return <label key={label} className="relative cursor-pointer">

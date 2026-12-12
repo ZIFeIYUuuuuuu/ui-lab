@@ -138,7 +138,7 @@ async function init() {
   });
   const scopeBtn = $("#scope");
   const syncScopeBtn = () => {
-    scopeBtn.textContent = showRules ? `仅看交互精选 (${featuredCount})` : `显示底层与结构组件 (+${hiddenCount})`;
+    scopeBtn.textContent = showRules ? `仅看交互精选 (${featuredCount})` : `显示全部组件 (+${hiddenCount})`;
     scopeBtn.setAttribute("aria-pressed", String(showRules));
   };
   syncScopeBtn();
@@ -282,8 +282,8 @@ async function init() {
     }
     const matches = candidates.filter(inScene);
     $("#count").textContent = showRules
-      ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含底层与结构组件）`
-      : `${matches.length} 个交互精选组件（已隐藏 ${hiddenCount} 个底层与结构组件）`;
+      ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含非精选）`
+      : `${matches.length} 个交互精选组件（已隐藏 ${hiddenCount} 个非精选组件）`;
     renderGrid(matches);
   }
   search.oninput = search.oncompositionend = event => {
