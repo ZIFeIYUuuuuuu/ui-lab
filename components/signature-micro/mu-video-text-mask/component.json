@@ -1,0 +1,22 @@
+{
+  "id": "signature-micro/mu-video-text-mask",
+  "category": "signature-micro",
+  "name": "Magic UI Video Text Mask",
+  "zhName": "流光文字遮罩",
+  "summary": "流光在字形内移动，可暂停、继续或在极光与霞光间切换。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Magic UI · video-text",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/video-text.tsx",
+    "license": "MIT",
+    "notes": "保留 SVG 文字蒙版，以本地 Canvas 动画替换视频源。"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "signature-micro/su-mask-reveal-up",
+  "category": "signature-micro",
+  "name": "SU Mask Reveal Up",
+  "zhName": "遮罩内逐行上升",
+  "summary": "每行文字从遮罩下沿依次升起并变清晰，可重播或换句。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "SmoothUI · Mask Reveal Up",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/mask-reveal-up/index.tsx",
+    "license": "MIT",
+    "notes": "保留上游动画参数，移植为 JSX 并增加重播与切换示例。Index.jsx 内含 MIT 许可原文。"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

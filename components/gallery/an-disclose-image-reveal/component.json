@@ -1,0 +1,22 @@
+{
+  "id": "gallery/an-disclose-image-reveal",
+  "category": "gallery",
+  "name": "Disclose Image Reveal",
+  "zhName": "双向对开帘幕",
+  "summary": "选择左右或上下对开，图片载入后两片帘幕沿所选方向滑出。可随时重播。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Animata · disclose-image",
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/image/disclose-image.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

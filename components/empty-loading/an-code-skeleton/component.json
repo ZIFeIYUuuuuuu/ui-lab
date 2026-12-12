@@ -1,0 +1,22 @@
+{
+  "id": "empty-loading/an-code-skeleton",
+  "category": "empty-loading",
+  "name": "AN Code Skeleton",
+  "zhName": "代码块缩进骨架",
+  "summary": "切换加载状态，三行长短不同的占位条淡入淡出，显示带缩进和语法着色的 JavaScript 函数。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat",
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Animata · Code",
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/loading/code.tsx",
+    "license": "MIT",
+    "notes": "保留代码图标和三行占位比例，增加缩进、脉冲与本地代码片段切换。MIT 许可原文见 Index.jsx。"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

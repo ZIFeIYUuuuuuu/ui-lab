@@ -1,0 +1,21 @@
+{
+  "id": "empty-loading/an-category-glyph-skeleton",
+  "category": "empty-loading",
+  "name": "AN Category Glyph Skeleton",
+  "zhName": "分类图标脉冲骨架",
+  "summary": "切换六枚图标的脉冲骨架与带名称的分类网格，加载后悬停可查看每枚图标的动效。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Animata · Category Glyphs",
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/skeleton/category-glyphs.tsx",
+    "license": "MIT",
+    "notes": "移植六枚原版图标与同目录 category-glyphs.css 中的变换规则，增加错峰脉冲和分类文字。MIT 许可原文见 Index.jsx。"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>封面缓冲播放卡</title>
+    <link rel="stylesheet" href="../../_shared/tailwind-stage.css" />
+  </head>
+  <body>
+    <script type="module">
+      import { mountReactDemo } from "../../_shared/mount-react.jsx";
+      import Index from "./Index.jsx";
+
+      const mode = new URLSearchParams(location.search).get("mode");
+      if (mode === "card") document.documentElement.dataset.preview = "card";
+      if (mode === "embed") document.documentElement.dataset.embed = "1";
+      mountReactDemo(Index, { stage: "dark" });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "id": "empty-loading/an-report-skeleton",
+  "category": "empty-loading",
+  "name": "AN Report Skeleton",
+  "zhName": "横向柱图报告骨架",
+  "summary": "切换加载状态，六行占位条收缩为上半年各月的阅读量柱图，末行显示合计。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Animata · Report",
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/loading/report.tsx",
+    "license": "MIT",
+    "notes": "沿用报告标题、CSV 标签、六行全宽条与半宽末行，加入静态示例阅读量，无下载行为。MIT 许可原文见 Index.jsx。"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "empty-loading/an-receipt-skeleton",
+  "category": "empty-loading",
+  "name": "AN Receipt Skeleton",
+  "zhName": "锯齿边小票骨架",
+  "summary": "切换加载状态，在锯齿边小票上对照五行占位条和四件商品的价格与合计。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Animata · Receipt",
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/loading/receipt.tsx",
+    "license": "MIT",
+    "notes": "保留店铺和货币图标、五行双列宽度与票据标签，增加锯齿底边和示例清单。MIT 许可原文见 Index.jsx。"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

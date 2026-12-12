@@ -1,0 +1,22 @@
+{
+  "id": "gallery/cult-loading-carousel",
+  "category": "gallery",
+  "name": "Cult Loading Carousel",
+  "zhName": "分段定时媒体轮播卡",
+  "summary": "分段指示随自动轮播填充，点击分段或左右箭头切换场景，可暂停和继续。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video",
+    "ai-image"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Cult UI · loading-carousel",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/loading-carousel.tsx",
+    "license": "MIT",
+    "notes": "沿用画面滑入淡出、文字延迟入场和定时分段指示，以内联 SVG 替换外链图。"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

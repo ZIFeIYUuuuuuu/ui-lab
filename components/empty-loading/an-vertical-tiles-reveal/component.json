@@ -1,0 +1,22 @@
+{
+  "id": "empty-loading/an-vertical-tiles-reveal",
+  "category": "empty-loading",
+  "name": "Vertical Tiles Reveal",
+  "zhName": "竖向百叶揭幕",
+  "summary": "竖条从中间向两侧依次下落，露出画面。可重播或切换风景。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Animata · vertical-tiles",
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/loading/vertical-tiles.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

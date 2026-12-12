@@ -1,0 +1,22 @@
+{
+  "id": "empty-loading/an-split-shutter-reveal",
+  "category": "empty-loading",
+  "name": "Split Shutter Reveal",
+  "zhName": "上下快门揭幕",
+  "summary": "画面解码后，上下两扇快门从中央拉开。点击「重播快门」再次揭幕。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Animata · split-reveal",
+    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/loading/split-reveal.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

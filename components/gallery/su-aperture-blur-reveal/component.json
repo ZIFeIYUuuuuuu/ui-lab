@@ -1,0 +1,22 @@
+{
+  "id": "gallery/su-aperture-blur-reveal",
+  "category": "gallery",
+  "name": "Aperture Blur Reveal",
+  "zhName": "光圈扩散对焦",
+  "summary": "光环从中心扩散，景物先散焦再清晰。可切换画面或重播对焦。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "SmoothUI · aperture-blur-transition",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/aperture-blur-transition/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

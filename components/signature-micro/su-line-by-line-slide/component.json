@@ -1,0 +1,23 @@
+{
+  "id": "signature-micro/su-line-by-line-slide",
+  "category": "signature-micro",
+  "name": "SU Line By Line Slide",
+  "zhName": "多行文字从左滑入",
+  "summary": "三行文案从左侧依次滑入并淡入，可重播或切换文案。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "SmoothUI · Line By Line Slide",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/line-by-line-slide/index.tsx",
+    "license": "MIT",
+    "notes": "保留上游动画参数，移植为 JSX 并增加重播与切换示例。Index.jsx 内含 MIT 许可原文。"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

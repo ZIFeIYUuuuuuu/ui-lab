@@ -1,0 +1,22 @@
+{
+  "id": "gallery/su-prism-sweep-reveal",
+  "category": "gallery",
+  "name": "Prism Sweep Reveal",
+  "zhName": "棱镜扫光切换",
+  "summary": "棱镜光带从左到右扫过，在途中切换画面。可重播当前画面的扫光。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "SmoothUI · prism-sweep-transition",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/prism-sweep-transition/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

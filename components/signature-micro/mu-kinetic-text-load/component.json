@@ -1,0 +1,23 @@
+{
+  "id": "signature-micro/mu-kinetic-text-load",
+  "category": "signature-micro",
+  "name": "MU Kinetic Text Load",
+  "zhName": "逐词弹入与悬停变粗",
+  "summary": "单词依次弹入，悬停字母时相邻字母联动加粗，可重播或换句。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Magic UI · Kinetic Text",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/kinetic-text.tsx",
+    "license": "MIT",
+    "notes": "保留上游逐字悬停的字重、描边和间距联动，演示增加逐词弹簧入场。Index.jsx 内含 MIT 许可原文。"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

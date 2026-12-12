@@ -1,0 +1,23 @@
+{
+  "id": "signature-micro/mu-dia-text-reveal",
+  "category": "signature-micro",
+  "name": "MU Dia Text Reveal",
+  "zhName": "彩色光带扫过短句",
+  "summary": "光带从左向右掠过，沿途显出文字，可重播或换句。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Magic UI · Dia Text Reveal",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/dia-text-reveal.tsx",
+    "license": "MIT",
+    "notes": "保留上游动画参数，移植为 JSX 并增加重播与切换示例。Index.jsx 内含 MIT 许可原文。"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

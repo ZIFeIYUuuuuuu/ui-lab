@@ -1,0 +1,23 @@
+{
+  "id": "signature-micro/su-soft-blur-in",
+  "category": "signature-micro",
+  "name": "SU Soft Blur In",
+  "zhName": "柔雾逐字渐清",
+  "summary": "字形从左到右依次上浮，模糊逐渐散去，可重播或换句。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "ai-chat"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "SmoothUI · Soft Blur In",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/37addd74621bbfff175a2bad5fbb5cd885df6ef6/packages/smoothui/components/soft-blur-in/index.tsx",
+    "license": "MIT",
+    "notes": "保留上游动画参数，移植为 JSX 并增加重播与切换示例。Index.jsx 内含 MIT 许可原文。"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}
