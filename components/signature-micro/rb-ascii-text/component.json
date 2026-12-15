@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-ascii-text",
+  "category": "signature-micro",
+  "name": "RB ASCII Text",
+  "zhName": "字符波纹",
+  "summary": "点击字符画激起波纹，移动指针改变文字倾角。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ASCIIText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/ASCIIText/ASCIIText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

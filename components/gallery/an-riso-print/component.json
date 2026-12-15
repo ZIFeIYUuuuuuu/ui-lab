@@ -1,0 +1,22 @@
+{
+  "id": "gallery/an-riso-print",
+  "category": "gallery",
+  "name": "Riso Print",
+  "zhName": "双色孔版印刷",
+  "summary": "粉蓝两色油墨错位叠印，保留纸面颗粒感。按住可对照原图。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Riso Print",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/image/riso-print.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

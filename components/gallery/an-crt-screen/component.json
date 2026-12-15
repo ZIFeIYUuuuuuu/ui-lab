@@ -1,0 +1,22 @@
+{
+  "id": "gallery/an-crt-screen",
+  "category": "gallery",
+  "name": "CRT Screen",
+  "zhName": "显像管屏幕",
+  "summary": "扫描线、荧光与曲面扭曲重现老式显示器。按住可对照原图。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · CRT Screen",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/image/crt-screen.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

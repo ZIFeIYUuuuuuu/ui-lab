@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-tech-text",
+  "category": "signature-micro",
+  "name": "RB Tech Text",
+  "zhName": "字形测绘",
+  "summary": "移动指针显示字形辅助线，拖动文字观察回弹。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · TechText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/TechText/TechText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

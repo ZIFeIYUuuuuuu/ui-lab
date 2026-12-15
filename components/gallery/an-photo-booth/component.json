@@ -1,0 +1,22 @@
+{
+  "id": "gallery/an-photo-booth",
+  "category": "gallery",
+  "name": "Photo Booth",
+  "zhName": "自助照相亭",
+  "summary": "悬停放大一张照片，移开后回到原位。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Photo Booth",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/image/photo-booth.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

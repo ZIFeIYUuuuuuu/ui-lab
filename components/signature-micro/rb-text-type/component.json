@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-text-type",
+  "category": "signature-micro",
+  "name": "RB Text Type",
+  "zhName": "循环打字",
+  "summary": "逐字输入短句，停顿并回删后切换下一句。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · TextType",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/TextType/TextType.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

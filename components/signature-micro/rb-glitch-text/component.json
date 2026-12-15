@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-glitch-text",
+  "category": "signature-micro",
+  "name": "RB Glitch Text",
+  "zhName": "故障切片",
+  "summary": "红蓝色通道错位，字形切片间歇跳动。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · GlitchText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/GlitchText/GlitchText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

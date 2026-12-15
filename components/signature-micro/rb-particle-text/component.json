@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-particle-text",
+  "category": "signature-micro",
+  "name": "RB Particle Text",
+  "zhName": "聚粒成字",
+  "summary": "粒子聚合成文字，移动指针推开粒子或点击打散。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ParticleText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/ParticleText/ParticleText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

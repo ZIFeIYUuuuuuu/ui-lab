@@ -1,0 +1,21 @@
+{
+  "id": "cursor-pointer/rb-text-cursor",
+  "category": "cursor-pointer",
+  "name": "RB Text Cursor",
+  "zhName": "文字尾迹",
+  "summary": "移动指针，沿路径留下逐渐淡出的文字。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · TextCursor",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/TextCursor/TextCursor.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

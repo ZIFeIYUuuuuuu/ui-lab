@@ -1,0 +1,22 @@
+{
+  "id": "gallery/an-scatter-image",
+  "category": "gallery",
+  "name": "Scatter Image",
+  "zhName": "粒子散射",
+  "summary": "移动指针推开人像颗粒，移开后颗粒弹回原位。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Scatter Image",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/image/scatter-image.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

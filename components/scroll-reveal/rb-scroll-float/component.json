@@ -1,0 +1,21 @@
+{
+  "id": "scroll-reveal/rb-scroll-float",
+  "category": "scroll-reveal",
+  "name": "RB Scroll Float",
+  "zhName": "滚动浮字",
+  "summary": "向下滚动，标题逐字上浮并恢复比例。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ScrollFloat",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/ScrollFloat/ScrollFloat.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

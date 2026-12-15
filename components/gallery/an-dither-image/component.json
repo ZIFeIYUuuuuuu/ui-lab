@@ -1,0 +1,22 @@
+{
+  "id": "gallery/an-dither-image",
+  "category": "gallery",
+  "name": "Dither Image",
+  "zhName": "有序抖动",
+  "summary": "用规则排列的黑白像素表现建筑的明暗。按住可对照原图。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Dither Image",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/image/dither-image.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>近距变重</title>
+<link rel="stylesheet" href="../../_shared/tailwind-stage.css"></head><body>
+<script type="module">
+import { mountReactDemo } from "../../_shared/mount-react.jsx";
+import React from "react";
+// Vite may append a cache timestamp to the upstream CSS import.
+const source = await fetch("./VariableProximity.jsx").then(response => response.text());
+const css = source.match(/["']([^"']*VariableProximity\.css(?:\?[^"']*)?)["']/)?.[1];
+const map = document.createElement("script");
+map.type = "importmap";
+map.textContent = JSON.stringify({ imports: { [css || "./VariableProximity.css"]: "./LocalFont.js" } });
+document.head.append(map);
+const { default: Index } = await import("./Index.jsx");
+// The local demo server compiles upstream JSX with the classic runtime.
+window.React = React;
+mountReactDemo(Index, { stage: "dark" });
+</script></body></html>

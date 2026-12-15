@@ -1,0 +1,21 @@
+{
+  "id": "button/an-shining-button",
+  "category": "button",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Shining Button",
+  "zhName": "扫光按钮",
+  "summary": "悬停时斜向光带扫过按钮，箭头同步放大右移。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Shining Button",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/button/shining-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "shining-button.tsx"
+  }
+}

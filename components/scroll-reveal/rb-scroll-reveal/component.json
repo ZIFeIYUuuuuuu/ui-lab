@@ -1,0 +1,21 @@
+{
+  "id": "scroll-reveal/rb-scroll-reveal",
+  "category": "scroll-reveal",
+  "name": "RB Scroll Reveal",
+  "zhName": "滚动显影",
+  "summary": "滚动时段落逐词从模糊变得清晰。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ScrollReveal",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/ScrollReveal/ScrollReveal.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

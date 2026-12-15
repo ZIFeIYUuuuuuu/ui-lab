@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-fuzzy-text",
+  "category": "signature-micro",
+  "name": "RB Fuzzy Text",
+  "zhName": "噪点文字",
+  "summary": "文字边缘持续抖动，悬停时噪点幅度增加。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · FuzzyText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/FuzzyText/FuzzyText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

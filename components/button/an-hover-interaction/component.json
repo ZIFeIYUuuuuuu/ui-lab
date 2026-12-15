@@ -1,0 +1,21 @@
+{
+  "id": "button/an-hover-interaction",
+  "category": "button",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Hover Interaction",
+  "zhName": "悬停图标交互",
+  "summary": "指针移入时品牌图标旋转弹出，移出时缩小淡去。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Hover Interaction",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/button/hover-interaction.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "hover-interaction.tsx"
+  }
+}

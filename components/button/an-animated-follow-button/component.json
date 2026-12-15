@@ -1,0 +1,21 @@
+{
+  "id": "button/an-animated-follow-button",
+  "category": "button",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Animated Follow Button",
+  "zhName": "关注切换按钮",
+  "summary": "点击后关注文案纵向滑入，再次点击还原。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Animated Follow Button",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/button/animated-follow-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "animated-follow-button.tsx"
+  }
+}

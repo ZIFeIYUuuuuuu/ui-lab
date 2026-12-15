@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Slide Arrow Button</title>
+    <link rel="stylesheet" href="../../_shared/tailwind-stage.css" />
+    <style>@layer base { .bg-card { background-color: white; } .border-border { border-color: hsl(40 6% 88%); } .text-card-foreground { color: hsl(0 0% 20%); } }</style>
+  </head>
+  <body>
+    <script type="module">
+      import React from "react";
+      import { mountReactDemo } from "../../_shared/mount-react.jsx";
+      import Component from "./slide-arrow-button.tsx";
+      globalThis.React = React;
+      mountReactDemo(Component);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-falling-text",
+  "category": "signature-micro",
+  "name": "RB Falling Text",
+  "zhName": "坠落词块",
+  "summary": "词块受重力坠落并相互碰撞，可拖动重新摆放。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · FallingText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/FallingText/FallingText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}
