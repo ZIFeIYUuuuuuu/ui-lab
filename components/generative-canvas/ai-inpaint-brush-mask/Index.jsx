@@ -1,115 +1,227 @@
-import React, { useState, useEffect, useRef } from "react";
-import { motion } from "motion/react";
-function Scene({ variant = 0 }) {
-  const tone = ["#94b9ec", "#b6cbeb", "#adc6df", "#88abdb"][variant % 4];
-  return (
-    <svg
-      viewBox="0 0 360 110"
-      preserveAspectRatio="none"
-      width="100%"
-      height="100%"
-      aria-hidden="true"
-    >
-      <rect width="360" height="110" fill="#e8f0fe" />
-      <circle cx={78 + (variant % 4) * 53} cy="32" r="17" fill="white" />
-      <path d="M0 85Q60 15 120 55T235 48T360 60V110H0" fill={tone} />
-      <path d="M0 90Q90 80 155 55T285 70T360 50V110H0" fill="#6194d2" />
-      <path d="M0 76Q80 49 152 84T360 68V110H0" fill="#315e94" />
-      <path
-        d="M215 69Q152 83 208 88T177 110H132Q227 91 188 86T215 69"
-        fill="#d3e3fd"
-      />
-    </svg>
-  );
+import React, { useState, useEffect, useMemo, useRef } from "react";
+function renderArt(draw) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 1280;
+  canvas.height = 800;
+  const c = canvas.getContext("2d");
+  let seed = 557;
+  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  function grad(x, y, X, Y, ...colors) {
+    const g = c.createLinearGradient(x, y, X, Y);
+    colors.forEach((v, i) => g.addColorStop(i / (colors.length - 1), v));
+    return g;
+  }
+  function rect(color, x = 0, y = 0, w = 1280, h = 800) {
+    c.fillStyle = color;
+    c.fillRect(x, y, w, h);
+  }
+  function path(color, d) {
+    c.fillStyle = color;
+    c.fill(new Path2D(d));
+  }
+  function disk(color, x, y, r) {
+    c.fillStyle = color;
+    c.beginPath();
+    c.arc(x, y, r, 0, Math.PI * 2);
+    c.fill();
+  }
+  draw({ c, canvas, rand, grad, rect, path, disk });
+  const frame = c.getImageData(0, 0, 1280, 800);
+  for (let i = 0; i < frame.data.length; i += 4) {
+    const n = (rand() + rand() - 1) * 18;
+    for (let k = 0; k < 3; k++) frame.data[i + k] += n;
+  }
+  c.putImageData(frame, 0, 0);
+  return canvas.toDataURL("image/jpeg", 0.94);
 }
+const frameStyle = {
+  position: "relative",
+  width: "min(100%, calc((100dvh - 32px) * 1.6), 960px)",
+  aspectRatio: "1.6",
+  overflow: "hidden",
+  borderRadius: 14,
+  background: "#17191e",
+  isolation: "isolate",
+};
+const bar = {
+  position: "absolute",
+  bottom: 14,
+  right: 14,
+  display: "flex",
+  alignItems: "center",
+  gap: 9,
+  padding: "7px 13px",
+  borderRadius: 30,
+  color: "white",
+  background: "rgba(15,16,21,.58)",
+  backdropFilter: "blur(16px)",
+  boxShadow: "inset 0 0 0 1px #ffffff26",
+  font: "12px/18px system-ui",
+  cursor: "pointer",
+};
+
+function stillLife({ rect, path, disk, c, grad, rand }) {
+  rect(grad(0, 0, 1280, 500, "#fbe3b9", "#dda780", "#974835"));
+  path("#532e3890", "M0 0H1280V126H964L181 670H0V592L836 0H688L0 496Z");
+  rect(grad(0, 565, 0, 800, "#bc7954", "#ffdaaa"), 0, 565);
+  path("#733e39aa", "M707 591L1065 565H1280V686L710 652Z");
+  function oval(x, y, w, h, color) {
+    c.fillStyle = color;
+    c.beginPath();
+    c.ellipse(x, y, w, h, 0, 0, 7);
+    c.fill();
+  }
+  oval(683, 621, 218, 33, "#50292899");
+  path(
+    grad(451, 0, 799, 0, "#e6b883", "#fff3cd", "#f2c091", "#975745", "#5d332f"),
+    "M552 173H689V283C689 349 803 337 803 474Q803 576 724 616Q620 645 516 616Q437 563 437 474C437 337 552 349 552 283Z",
+  );
+  oval(620, 173, 69, 12, "#ffe7bd");
+  oval(620, 173, 60, 8, "#64352c");
+  oval(909, 665, 181, 25, "#623331aa");
+  const g = c.createRadialGradient(778, 516, 4, 829, 570, 111);
+  g.addColorStop(0, "#ffb655");
+  g.addColorStop(0.49, "#dd5424");
+  g.addColorStop(1, "#701e1d");
+  disk(g, 829, 570, 111);
+  path("#3e402a", "M825 465Q855 381 975 400Q925 472 825 465");
+  path("#756238", "M825 465Q855 381 975 400Z");
+}
+const tones = ["#885aff", "#25bbaa", "#ed4b77"];
 export default function Index() {
-  const [p, setP] = useState(0),
-    [run, setRun] = useState(false),
-    [version, setVersion] = useState(0);
-  useEffect(() => {
-    if (!run || p === 100) return;
-    const timer = setTimeout(() => setP(Math.min(100, p + 2)), 100);
-    return () => clearTimeout(timer);
-  }, [run, p]);
-  function restart() {
-    setVersion((v) => v + 1);
-    setP(0);
-    setRun(true);
+  const src = useMemo(() => renderArt(stillLife), []);
+  const [tone, setTone] = useState(0),
+    [preview, setPreview] = useState(false);
+  const mask = useRef(null),
+    cursor = useRef(null),
+    last = useRef(null);
+  function paint(e) {
+    const el = e.currentTarget,
+      b = el.getBoundingClientRect(),
+      scale = 1280 / b.width;
+    const x = (e.clientX - b.left) * scale,
+      y = (e.clientY - b.top) * scale;
+    Object.assign(cursor.current.style, {
+      display: "block",
+      left: x / 12.8 + "%",
+      top: y / 8 + "%",
+    });
+    if (!el.hasPointerCapture(e.pointerId)) return;
+    const ctx = el.getContext("2d"),
+      p = last.current || { x, y };
+    ctx.filter = "blur(9px)";
+    ctx.lineWidth = 96;
+    ctx.lineCap = "round";
+    ctx.strokeStyle = tones[tone];
+    ctx.beginPath();
+    ctx.moveTo(p.x, p.y);
+    ctx.lineTo(x + 0.01, y);
+    ctx.stroke();
+    last.current = { x, y };
   }
-  const canvas = useRef(null),
-    mask = useRef(null),
-    [marked, mark] = useState(false),
-    [region, setRegion] = useState("");
-  function brush(e) {
-    const c = canvas.current,
-      r = c.getBoundingClientRect(),
-      ctx = c.getContext("2d"),
-      x = ((e.clientX - r.left) * c.width) / r.width,
-      y = ((e.clientY - r.top) * c.height) / r.height;
-    const g = ctx.createRadialGradient(x, y, 0, x, y, 21);
-    g.addColorStop(0, "rgba(100,170,255,.8)");
-    g.addColorStop(1, "transparent");
-    ctx.fillStyle = g;
-    ctx.fillRect(x - 21, y - 21, 42, 42);
-    mark(true);
-  }
-  function clear() {
-    canvas.current.getContext("2d").clearRect(0, 0, 600, 160);
-    mark(false);
-  }
-  function paint() {
-    setRegion(canvas.current.toDataURL());
-    clear();
-    restart();
+  function tint(i) {
+    setTone(i);
+    const ctx = mask.current.getContext("2d");
+    ctx.save();
+    ctx.filter = "none";
+    ctx.globalCompositeOperation = "source-in";
+    ctx.fillStyle = tones[i];
+    ctx.fillRect(0, 0, 1280, 800);
+    ctx.restore();
   }
   return (
-    <motion.section
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      className="studio antialiased"
-    >
-      <style>{`.studio{width:min(100%,460px);background:white;border:1px solid #dadce0;border-radius:18px;padding:15px;color:#202124;font:14px system-ui}.studio header,.studio footer,.track,.voice,.frames,.wave{display:flex;align-items:center;gap:8px}.studio h2{font-size:17px;font-weight:500;margin:0}.studio header{margin-bottom:12px}.studio header em{width:9px;height:9px;border-radius:50%;background:#1a73e8}.studio figure,.quad button{position:relative;overflow:hidden;border-radius:9px;margin:0;height:106px;background:#e8f0fe}.layer{position:absolute;inset:0;width:100%;height:100%}.studio i{position:absolute;top:0;bottom:0;width:3px;background:#91c2ff;pointer-events:none}.studio footer{margin-top:11px}.studio footer span,.studio p{color:#5f6368;font-size:12px}.studio footer span,.studio input{margin-right:auto}.studio button{border-radius:15px;padding:5px 12px;background:#e8f0fe;color:#041e49;cursor:pointer;font-size:12px}.studio footer button:last-child,.voice button{background:#1a73e8;color:white}.studio button:disabled{opacity:.5;cursor:default}.quad{display:grid;gap:4px}.studio small{position:absolute;bottom:4px;left:5px;color:white;background:#041e49;border-radius:5px;padding:1px 5px}.frames figure{flex:1;height:82px}.studio progress{width:100%;height:6px;accent-color:#1a73e8}.track{margin:6px 0}.track span{width:44px}.wave{flex:1;gap:2px}.wave b,.voice b{flex:1;border-radius:3px;background:#1a73e8}.voice{height:45px}.studio input{min-width:0;border:1px solid #dadce0;border-radius:8px;padding:5px}`}</style>
-      <header>
-        <em />
-        <h2>局部换色预览</h2>
-      </header>
-      <figure>
-        <Scene />
-        {region && (
-          <div
-            className="layer"
+    <div style={frameStyle}>
+      <img
+        draggable={false}
+        src={src}
+        alt="斜阳里的陶瓶与橙子"
+        style={{ width: "100%" }}
+      />
+      <canvas
+        ref={mask}
+        width="1280"
+        height="800"
+        aria-label="涂抹遮罩"
+        style={{
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          cursor: "none",
+          touchAction: "none",
+          opacity: preview ? 1 : 0.57,
+          mixBlendMode: preview ? "color" : "normal",
+        }}
+        onPointerDown={(e) => {
+          setPreview(false);
+          last.current = null;
+          e.currentTarget.setPointerCapture(e.pointerId);
+          paint(e);
+        }}
+        onPointerMove={paint}
+        onPointerLeave={() => (cursor.current.style.display = "none")}
+      />
+      <div
+        ref={cursor}
+        style={{
+          position: "absolute",
+          pointerEvents: "none",
+          left: "65%",
+          top: "71%",
+          transform: "translate(-50%,-50%)",
+          width: "7.5%",
+          aspectRatio: 1,
+          border: "1.5px solid white",
+          background: tones[tone] + "38",
+          boxShadow: "0 0 4px #0006",
+          borderRadius: "50%",
+        }}
+      />
+      <div
+        style={{
+          ...bar,
+          right: "50%",
+          transform: "translateX(50%)",
+          whiteSpace: "nowrap",
+          cursor: "default",
+        }}
+      >
+        {tones.map((t, i) => (
+          <button
+            key={i}
+            aria-pressed={tone === i}
+            aria-label={["靛紫", "青绿", "玫红"][i]}
+            onClick={() => tint(i)}
             style={{
-              background: "#547db8",
-              mixBlendMode: "multiply",
-              maskImage: `url(${region})`,
-              maskSize: "100% 100%",
-              clipPath: `inset(0 ${100 - p}% 0 0)`,
+              cursor: "pointer",
+              background: t,
+              width: 14,
+              height: 14,
+              borderRadius: 20,
+              outline: i === tone ? "1px solid white" : "none",
+              outlineOffset: 2,
             }}
           />
-        )}
-        <canvas
-          ref={canvas}
-          width="600"
-          height="160"
-          className="layer"
-          style={{ touchAction: "none" }}
-          onPointerDown={(e) => {
-            e.currentTarget.setPointerCapture(e.pointerId);
-            brush(e);
+        ))}
+        <button
+          style={{
+            cursor: "pointer",
+            borderLeft: "1px solid #ffffff44",
+            paddingLeft: 10,
           }}
-          onPointerMove={(e) => {
-            if (e.buttons === 1) brush(e);
+          onClick={() => {
+            mask.current.getContext("2d").clearRect(0, 0, 1280, 800);
+            setPreview(false);
           }}
-        />
-        {run && p < 100 && <i style={{ left: p + "%" }} />}
-      </figure>
-      <footer>
-        <span>画笔遮罩</span>
-        <button onClick={clear}>清除遮罩</button>
-        <button disabled={!marked} onClick={paint}>
-          预览换色
+        >
+          清除遮罩
         </button>
-      </footer>
-    </motion.section>
+        <button
+          style={{ cursor: "pointer" }}
+          onClick={() => setPreview(!preview)}
+        >
+          {preview ? "返回遮罩" : "预览换色"}
+        </button>
+      </div>
+    </div>
   );
 }

@@ -1,3 +1,4 @@
+import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
 
 const $ = selector => document.querySelector(selector);
@@ -100,16 +101,16 @@ async function init() {
   const sourceParam = params.get("source");
   sourceSelect.value = Object.hasOwn(sources, sourceParam) ? sourceParam : "";
   const { groups, categories, items: allItems } = await loadCatalog();
-  const featuredCount = allItems.filter(item => item.featured).length;
-  const hiddenCount = allItems.length - featuredCount;
+  const featured = allItems.filter(item => item.featured);
+  const pools = { signature: featured.filter(item => isSignature(item.id)), featured, all: allItems };
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
   const shelfIds = new Map(allItems.map(item => [
     item.id, new Set(shelves(item).flatMap(id => [id, names.get(id).group])),
   ]));
   let active = params.get("cat") || "";
-  let showRules = params.get("all") === "1";
-  const pool = () => showRules ? allItems : allItems.filter(item => item.featured);
+  const requested = params.get("tier");
+  let tier = Object.hasOwn(pools, requested) ? requested : params.get("all") === "1" ? "all" : "signature";
   const scenes = ["全部", ...sceneLabels];
   let scene = sceneLabel(params.get("scene")) ?? "全部";
   function syncFilters() {
@@ -119,7 +120,8 @@ async function init() {
       cat: active,
       q: search.value,
       source: sourceSelect.value,
-      all: showRules ? "1" : "",
+      all: "",
+      tier: tier === "signature" ? "" : tier,
     };
     for (const [key, value] of Object.entries(filters)) {
       if (value) url.searchParams.set(key, value);
@@ -136,17 +138,14 @@ async function init() {
     $("#scenes").append(button);
     return {name, button, count};
   });
-  const scopeBtn = $("#scope");
-  const syncScopeBtn = () => {
-    scopeBtn.textContent = showRules ? `仅看交互精选 (${featuredCount})` : `显示全部组件 (+${hiddenCount})`;
-    scopeBtn.setAttribute("aria-pressed", String(showRules));
-  };
-  syncScopeBtn();
-  scopeBtn.onclick = () => {
-    showRules = !showRules;
-    syncScopeBtn();
+  const tierButtons = document.querySelectorAll("#scope button");
+  const broaden = $("#broaden");
+  function selectTier(value) {
+    tier = value;
     render();
-  };
+  }
+  for (const button of tierButtons) button.onclick = () => selectTier(button.dataset.tier);
+  broaden.onclick = () => selectTier("featured");
   // A broader search can push a live card below the viewport without scrolling.
   // Keep those frames alive through filtering, then resume recycling on scroll.
   const retainedStages = new Set();
@@ -175,7 +174,8 @@ async function init() {
   $("nav").append(toggle);
   const navButtons = new Map();
   function navButton(id, label, style) {
-    const button = element("button", label, style);
+    const button = element("button", "", style);
+    button.append(element("span", label, "label"));
     button.dataset.id = id;
     const count = element("span", "");
     button.append(count);
@@ -183,7 +183,7 @@ async function init() {
     $("nav").append(button);
     navButtons.set(id, { button, count });
   }
-  navButton("", "全部交互精选");
+  navButton("", "全部品类");
   for (const group of groups) {
     navButton(group.id, group.zhLabel, "group");
     for (const cat of categories.filter(c => c.group === group.id)) {
@@ -198,7 +198,6 @@ async function init() {
     }
     toggle.textContent = showEmpty ? "仅看有结果的品类" : "全部 " + categories.length + " 品类";
     toggle.setAttribute("aria-expanded", String(showEmpty));
-    navButtons.get("").button.firstChild.textContent = showRules ? "全部组件" : "全部交互精选";
     for (const [id, { button, count }] of navButtons) {
       const total = counts.get(id) || 0;
       count.textContent = total;
@@ -230,7 +229,7 @@ async function init() {
       return;
     }
     empty.remove();
-    // Filtering keeps catalog order. Insert new cards without detaching live iframes.
+    // Filtering keeps curated order. Insert new cards without detaching live iframes.
     let next = grid.firstElementChild;
     for (const item of matches) {
       if (cards.has(item)) {
@@ -257,13 +256,17 @@ async function init() {
     syncFilters();
     const query = search.value.trim().toLowerCase();
     const source = sourceSelect.value;
-    const filtered = pool().filter(item => {
+    for (const button of tierButtons) {
+      button.setAttribute("aria-pressed", String(button.dataset.tier === tier));
+    }
+    const matchesSearch = item => {
       if (source && source !== item.source.type) return false;
       if (!query) return true;
       const cats = shelves(item).map(id => names.get(id));
       const words = [item.id,item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
       return words.join(" ").toLowerCase().includes(query);
-    });
+    };
+    const filtered = pools[tier].filter(matchesSearch);
     // Count each filter against the other filters, leaving its own options available.
     const inScene = item => scene === "全部" || scenesById.get(item.id).includes(scene);
     renderNav(filtered.filter(inScene));
@@ -280,10 +283,13 @@ async function init() {
       button.disabled = !total && name !== "全部" && name !== scene;
       button.setAttribute("aria-pressed", String(scene === name));
     }
-    const matches = candidates.filter(inScene);
-    $("#count").textContent = showRules
-      ? `${groups.length} 个板块 · ${categories.length} 个品类　/　${matches.length} 个组件（含非精选）`
-      : `${matches.length} 个交互精选组件（已隐藏 ${hiddenCount} 个非精选组件）`;
+    const matches = sortByCuratedOrder(candidates.filter(inScene));
+    const extra = tier === "signature" && query && !matches.length
+      ? featured.filter(item => inScene(item) && (!active || shelfIds.get(item.id).has(active)) && matchesSearch(item)).length
+      : 0;
+    broaden.hidden = !extra;
+    broaden.textContent = extra ? `在全部 ${featured.length} 个交互中查看 ${extra} 个结果` : "";
+    $("#count").textContent = `${matches.length} 个组件${tier === "all" ? "（含非精选）" : ""}`;
     renderGrid(matches);
   }
   search.oninput = search.oncompositionend = event => {

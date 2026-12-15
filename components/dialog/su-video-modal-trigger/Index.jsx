@@ -1,4 +1,3 @@
-import React from "react";
 /*MIT License
 
 Copyright (c) 2024 Eduardo Calvo
@@ -21,492 +20,285 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 */
-// adapt:@repo/smoothui/components/smooth-button
-function Button({ variant, color, size, loading, children, ...props }) {
-  return <button {...props}>{children}</button>;
-}
-
-// adapt:@repo/smoothui-utils
-import clsx from "clsx";
-import { twMerge } from "tailwind-merge";
-var cn = (...args) => twMerge(clsx(args));
-
-// SmoothUI/video-modal/index.tsx
-import {
-  Maximize,
-  Minimize,
-  Pause,
-  Play,
-  Volume2,
-  VolumeX,
-  X,
-} from "lucide-react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { useCallback, useEffect, useId, useRef, useState } from "react";
-import { createPortal } from "react-dom";
-var SPRING_PANEL = { bounce: 0.1, duration: 0.25, type: "spring" };
-var BACKDROP_DURATION = 0.2;
-var SEEK_STEP_SECONDS = 5;
-var SECONDS_PER_MINUTE = 60;
-var TIME_PAD_LENGTH = 2;
-var THUMBNAIL_PLAY_ICON_SIZE = 22;
-var CONTROL_BUTTON_CLASS = "shrink-0 [--btn:#fff]";
-var FOCUSABLE_SELECTOR =
-  'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
-var formatTime = (seconds) => {
-  if (!Number.isFinite(seconds) || seconds < 0) {
-    return "0:00";
-  }
-  const minutes = Math.floor(seconds / SECONDS_PER_MINUTE);
-  const remainder = Math.floor(seconds % SECONDS_PER_MINUTE);
-  return `${minutes}:${remainder.toString().padStart(TIME_PAD_LENGTH, "0")}`;
+import React, { useRef, useState, useEffect } from "react";
+const time = (s) =>
+  [Math.floor(s / 60), Math.floor(s % 60)]
+    .map((n) => String(n).padStart(2, "0"))
+    .join(":");
+const frame = {
+  position: "relative",
+  width: "min(100%, 150vh, 680px)",
+  aspectRatio: "16/9",
+  overflow: "hidden",
+  borderRadius: 18,
+  color: "white",
+  background: "#060b12",
+  boxShadow: "0 15px 35px #0005",
+  font: "500 13px system-ui",
+  fontVariantNumeric: "tabular-nums",
 };
-var VideoModalControls = ({
-  currentTime,
-  duration,
-  isFullscreen,
-  isMuted,
-  isPlaying,
-  onScrubKeyDown,
-  onScrubPointerDown,
-  onToggleFullscreen,
-  onToggleMute,
-  onTogglePlay,
-  progress,
-}) => (
-  <div className="absolute inset-x-0 bottom-0 flex items-center gap-3 bg-gradient-to-t from-black/85 to-transparent px-4 py-3 text-white">
-    <Button
-      aria-label={isPlaying ? "Pause" : "Play"}
-      className={cn(CONTROL_BUTTON_CLASS, "[&_svg]:size-[18px]")}
-      onClick={onTogglePlay}
-      shape="pill"
-      size="icon-sm"
-      variant="ghost"
-    >
-      {isPlaying ? (
-        <Pause aria-hidden="true" fill="currentColor" />
-      ) : (
-        <Play aria-hidden="true" fill="currentColor" />
-      )}
-    </Button>
+const fill = { position: "absolute", inset: 0, width: "100%", height: "100%" };
+const row = { display: "flex", alignItems: "center", gap: 12 };
 
-    <div
-      aria-label="Seek"
-      aria-valuemax={Math.round(duration)}
-      aria-valuemin={0}
-      aria-valuenow={Math.round(currentTime)}
-      aria-valuetext={`${formatTime(currentTime)} of ${formatTime(duration)}`}
-      className="relative h-1.5 flex-1 cursor-pointer touch-none rounded-full bg-white/25"
-      onKeyDown={onScrubKeyDown}
-      onPointerDown={onScrubPointerDown}
-      role="slider"
-      tabIndex={0}
-    >
-      <div
-        className="pointer-events-none absolute inset-y-0 left-0 rounded-full bg-white"
-        style={{ width: `${progress}%` }}
-      />
-    </div>
-
-    <span className="shrink-0 whitespace-nowrap text-xs tabular-nums">
-      {formatTime(currentTime)} / {formatTime(duration)}
-    </span>
-
-    <Button
-      aria-label={isMuted ? "Unmute" : "Mute"}
-      className={CONTROL_BUTTON_CLASS}
-      onClick={onToggleMute}
-      shape="pill"
-      size="icon-sm"
-      variant="ghost"
-    >
-      {isMuted ? (
-        <VolumeX aria-hidden="true" />
-      ) : (
-        <Volume2 aria-hidden="true" />
-      )}
-    </Button>
-
-    <Button
-      aria-label={isFullscreen ? "Exit fullscreen" : "Enter fullscreen"}
-      className={CONTROL_BUTTON_CLASS}
-      onClick={onToggleFullscreen}
-      shape="pill"
-      size="icon-sm"
-      variant="ghost"
-    >
-      {isFullscreen ? (
-        <Minimize aria-hidden="true" />
-      ) : (
-        <Maximize aria-hidden="true" />
-      )}
-    </Button>
-  </div>
-);
-var VideoModal = ({
-  autoPlayOnOpen = true,
-  captions = [],
-  className,
-  onOpenChange,
-  open,
-  poster,
-  showCustomControls = true,
-  src,
-  thumbnailAspect = "16/9",
-  title,
-}) => {
-  const shouldReduceMotion = Boolean(useReducedMotion());
-  const frameLayoutId = `${useId()}-frame`;
-  const [mounted, setMounted] = useState(false);
-  const [internalOpen, setInternalOpen] = useState(false);
-  const isControlled = open !== void 0;
-  const isOpen = isControlled ? open : internalOpen;
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [isMuted, setIsMuted] = useState(false);
-  const [isFullscreen, setIsFullscreen] = useState(false);
-  const [currentTime, setCurrentTime] = useState(0);
-  const [duration, setDuration] = useState(0);
-  const videoRef = useRef(null);
-  const panelRef = useRef(null);
-  const triggerRef = useRef(null);
-  const previousOverflowRef = useRef(null);
-  useEffect(() => setMounted(true), []);
-  const setOpen = useCallback(
-    (next) => {
-      if (!isControlled) {
-        setInternalOpen(next);
-      }
-      onOpenChange?.(next);
-    },
-    [isControlled, onOpenChange],
-  );
-  const close = useCallback(() => setOpen(false), [setOpen]);
+import { Play, Pause, X } from "lucide-react";
+function City({ playing = false, position, still }) {
+  const ref = useRef(null);
   useEffect(() => {
-    if (!isOpen) {
-      return;
+    const c = ref.current.getContext("2d");
+    let seed = 33,
+      id,
+      last = 0;
+    const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const grain = document.createElement("canvas");
+    grain.width = 960;
+    grain.height = 540;
+    const g = grain.getContext("2d");
+    for (let i = 0; i < 110000; i++) {
+      g.fillStyle = random() > 0.5 ? "#fff1" : "#0002";
+      g.fillRect(random() * 960, random() * 540, 1, 1);
     }
-    previousOverflowRef.current = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.body.style.overflow = previousOverflowRef.current ?? "";
-    };
-  }, [isOpen]);
-  useEffect(() => {
-    if (isOpen) {
-      panelRef.current?.focus();
-    } else {
-      triggerRef.current?.focus();
-    }
-  }, [isOpen]);
-  useEffect(() => {
-    if (!isOpen) {
-      return;
-    }
-    const handleKeyDown = (event) => {
-      if (event.key === "Escape") {
-        close();
-        return;
-      }
-      if (event.key !== "Tab" || !panelRef.current) {
-        return;
-      }
-      const focusable = Array.from(
-        panelRef.current.querySelectorAll(FOCUSABLE_SELECTOR),
+    function draw(ms) {
+      if (playing) id = requestAnimationFrame(draw);
+      if (ms - last < 32 && last) return;
+      last = ms;
+      seed = 313;
+      const t = position.current;
+      const sky = c.createRadialGradient(588, 284, 10, 550, 265, 482);
+      ["#ffefae", "#ff8b39", "#b4502a", "#23515a", "#07141c"].forEach((v, i) =>
+        sky.addColorStop(i / 4, v),
       );
-      const [first] = focusable;
-      const last = focusable.at(-1);
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last?.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first?.focus();
+      c.fillStyle = sky;
+      c.fillRect(0, 0, 960, 540);
+      c.fillStyle = "#ffdf91";
+      c.beginPath();
+      c.arc(601, 225 + 24 * Math.sin(t * 0.23), 82, 0, 7);
+      c.fill();
+      for (let k = 0; k < 3; k++) {
+        for (let i = -1; i < 16; i++) {
+          const x = i * 76 - ((t * (3 + k * 3)) % 76);
+          const y = 329 - random() * 108 + k * 17;
+          c.fillStyle = ["#672e2a55", "#461f2066", "#1a2229aa"][k];
+          c.fillRect(x, y, 65, 400 - y);
+        }
       }
-    };
-    document.addEventListener("keydown", handleKeyDown);
-    return () => document.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, close]);
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video) {
-      return;
-    }
-    if (!isOpen) {
-      video.pause();
-      return;
-    }
-    if (autoPlayOnOpen && !shouldReduceMotion) {
-      video.play().catch(() => {});
-    }
-    const handleVisibility = () => {
-      if (document.hidden) {
-        video.pause();
+      for (const side of [-1, 1]) {
+        c.save();
+        c.translate(side === 1 ? 0 : 960, 0);
+        c.scale(side, 1);
+        for (let i = 0; i < 6; i++) {
+          let x =
+              385 - i * 58 + (side === 1 ? 46 : 0) + 9 * Math.sin(t * 0.25 + i),
+            y = 184 - i * 63 + random() * 58;
+          c.fillStyle = [
+            "#423338",
+            "#233238",
+            "#0d252e",
+            "#091e29",
+            "#05131c",
+            "#030e17",
+          ][i];
+          c.fillRect(x - 144, y, 144, 400 - y);
+          c.fillStyle = "#ff9b58";
+          c.fillRect(x - 2, y, 2, 400 - y);
+          for (let j = y + 5; j < 400; j += 7) {
+            c.fillStyle = random() > 0.95 ? "#70edff99" : "#43657644";
+            c.fillRect(x - 143, j, 138, 1);
+            for (let m = 0; m < 9; m++) {
+              if (random() > 0.81) {
+                c.fillStyle = random() > 0.45 ? "#ffae64aa" : "#89efffaa";
+                c.fillRect(x - m * 14 - 12, j, random() * 9, 2);
+              }
+            }
+          }
+          if (i === 3 || i === 5) {
+            c.shadowColor = "#00eaff";
+            c.shadowBlur = 17;
+            c.fillStyle = "#76f6ff";
+            c.fillRect(x - 21, y + 9, 4, 220);
+            c.shadowBlur = 0;
+          }
+        }
+        c.restore();
       }
-    };
-    document.addEventListener("visibilitychange", handleVisibility);
-    return () =>
-      document.removeEventListener("visibilitychange", handleVisibility);
-  }, [isOpen, autoPlayOnOpen, shouldReduceMotion]);
+      for (let i = 0; i < 140; i++) {
+        let d =
+          (random() - 0.5) * i * 0.26 + Math.sin(i * 0.5 + t * 3) * i * 0.045;
+        c.drawImage(ref.current, 0, 399 - i * 2, 960, 1, d, 400 + i, 960, 1);
+        c.fillStyle = "rgba(1,13,21," + (0.2 + random() * 0.52) + ")";
+        c.fillRect(0, 400 + i, 960, 1);
+      }
+      c.fillStyle = "#071118";
+      c.beginPath();
+      c.arc(583, 363, 5, 0, 7);
+      c.fill();
+      c.fillRect(576, 369, 14, 21);
+      c.fillRect(577, 390, 4, 16);
+      c.fillRect(585, 390, 4, 16);
+      for (let i = 0; i < 200; i++) {
+        c.fillStyle = "#ffcf8688";
+        c.fillRect(
+          (random() * 960 + t * 18) % 960,
+          (random() * 540 + t * 6) % 540,
+          2,
+          1,
+        );
+      }
+      c.drawImage(grain, 0, 0);
+    }
+    draw(0);
+    return () => cancelAnimationFrame(id);
+  }, [playing, position, still]);
+  return <canvas ref={ref} width="960" height="540" style={fill} />;
+}
+export default function VideoModal() {
+  const dialog = useRef(null),
+    position = useRef(0),
+    cover = useRef(0);
+  const [playing, set] = useState(false),
+    [elapsed, update] = useState(0),
+    [open, show] = useState(false);
   useEffect(() => {
-    const video = videoRef.current;
-    if (!video) {
-      return;
-    }
-    const handlePlay = () => setIsPlaying(true);
-    const handlePause = () => setIsPlaying(false);
-    const handleTimeUpdate = () => setCurrentTime(video.currentTime);
-    const handleLoadedMetadata = () => setDuration(video.duration || 0);
-    const handleVolumeChange = () => setIsMuted(video.muted);
-    video.addEventListener("play", handlePlay);
-    video.addEventListener("pause", handlePause);
-    video.addEventListener("timeupdate", handleTimeUpdate);
-    video.addEventListener("loadedmetadata", handleLoadedMetadata);
-    video.addEventListener("volumechange", handleVolumeChange);
-    return () => {
-      video.removeEventListener("play", handlePlay);
-      video.removeEventListener("pause", handlePause);
-      video.removeEventListener("timeupdate", handleTimeUpdate);
-      video.removeEventListener("loadedmetadata", handleLoadedMetadata);
-      video.removeEventListener("volumechange", handleVolumeChange);
-    };
-  }, [mounted, isOpen]);
-  useEffect(() => {
-    const handleFullscreenChange = () =>
-      setIsFullscreen(Boolean(document.fullscreenElement));
-    document.addEventListener("fullscreenchange", handleFullscreenChange);
-    return () =>
-      document.removeEventListener("fullscreenchange", handleFullscreenChange);
-  }, []);
-  const togglePlay = () => {
-    const video = videoRef.current;
-    if (!video) {
-      return;
-    }
-    if (video.paused) {
-      video.play().catch(() => {});
-    } else {
-      video.pause();
-    }
-  };
-  const toggleMute = () => {
-    const video = videoRef.current;
-    if (video) {
-      video.muted = !video.muted;
-    }
-  };
-  const toggleFullscreen = () => {
-    if (document.fullscreenElement) {
-      document.exitFullscreen().catch(() => void 0);
-    } else {
-      panelRef.current?.requestFullscreen().catch(() => void 0);
-    }
-  };
-  const seekTo = (time) => {
-    const video = videoRef.current;
-    if (!video || duration <= 0) {
-      return;
-    }
-    video.currentTime = Math.min(Math.max(time, 0), duration);
-  };
-  const handleScrubPointerDown = (event) => {
-    const track = event.currentTarget;
-    track.setPointerCapture(event.pointerId);
-    const scrub = (clientX) => {
-      const rect = track.getBoundingClientRect();
-      const ratio = Math.min(
-        Math.max((clientX - rect.left) / rect.width, 0),
-        1,
+    if (!playing) return;
+    let previous = performance.now(),
+      id;
+    function run(now) {
+      position.current = Math.min(
+        102,
+        position.current + (now - previous) / 1000,
       );
-      seekTo(ratio * duration);
-    };
-    scrub(event.clientX);
-    const handleMove = (moveEvent) => scrub(moveEvent.clientX);
-    const handleUp = () => {
-      track.removeEventListener("pointermove", handleMove);
-      track.removeEventListener("pointerup", handleUp);
-    };
-    track.addEventListener("pointermove", handleMove);
-    track.addEventListener("pointerup", handleUp);
-  };
-  const handleScrubKeyDown = (event) => {
-    switch (event.key) {
-      case "ArrowRight":
-        event.preventDefault();
-        seekTo(currentTime + SEEK_STEP_SECONDS);
-        break;
-      case "ArrowLeft":
-        event.preventDefault();
-        seekTo(currentTime - SEEK_STEP_SECONDS);
-        break;
-      case "Home":
-        event.preventDefault();
-        seekTo(0);
-        break;
-      case "End":
-        event.preventDefault();
-        seekTo(duration);
-        break;
-      default:
-        break;
+      previous = now;
+      update(position.current);
+      if (position.current >= 102) set(false);
+      else id = requestAnimationFrame(run);
     }
+    id = requestAnimationFrame(run);
+    return () => cancelAnimationFrame(id);
+  }, [playing]);
+  const glass = {
+    display: "grid",
+    placeItems: "center",
+    background: "#10181d55",
+    border: "1px solid #ffffff88",
+    borderRadius: "50%",
+    backdropFilter: "blur(12px)",
+    cursor: "pointer",
   };
-  const progress = duration > 0 ? (currentTime / duration) * 100 : 0;
   return (
     <>
+      <style>
+        {
+          ".cityCover canvas{transition:transform .8s}.cityCover:hover canvas{transform:scale(1.045)}.cityCover:hover span{animation:pulseCity 2s infinite alternate}@keyframes pulseCity{to{box-shadow:0 0 42px #ffc48999}}.cityFilm::backdrop{background:#000d;backdrop-filter:blur(10px)}.cityFilm[open]{animation:expandCity .32s ease-out}@keyframes expandCity{from{transform:scale(.78);opacity:0}}"
+        }
+      </style>
       <button
-        aria-hidden={isOpen}
-        aria-label={`Play ${title}`}
-        className={cn(
-          "group relative block w-full cursor-pointer overflow-hidden rounded-xl border border-border bg-muted text-left",
-          className,
-        )}
-        onClick={() => setOpen(true)}
-        ref={triggerRef}
-        tabIndex={isOpen ? -1 : 0}
-        type="button"
+        className="cityCover"
+        aria-label="播放影片"
+        style={{
+          ...frame,
+          cursor: "pointer",
+          display: "grid",
+          placeItems: "center",
+        }}
+        onClick={() => {
+          position.current = 0;
+          update(0);
+          show(true);
+          dialog.current.showModal();
+          set(true);
+        }}
       >
-        <motion.div
-          animate={isOpen ? { opacity: 0 } : { opacity: 1 }}
-          className="relative w-full"
-          layoutId={shouldReduceMotion ? void 0 : frameLayoutId}
-          style={{ aspectRatio: thumbnailAspect }}
-          transition={shouldReduceMotion ? { duration: 0 } : SPRING_PANEL}
+        <City position={cover} />
+        <span
+          style={{
+            ...glass,
+            width: 68,
+            height: 68,
+            position: "relative",
+            paddingLeft: 4,
+          }}
         >
-          {poster ? (
-            <img
-              alt=""
-              className="size-full object-cover"
-              height={720}
-              src={poster}
-              width={1280}
-            />
-          ) : (
-            <div className="size-full bg-foreground/10" />
-          )}
-          <span className="absolute inset-0 flex items-center justify-center bg-black/20 transition-colors group-hover:bg-black/30">
-            <span className="flex size-14 items-center justify-center rounded-full bg-white/90 text-black shadow-lg transition-transform group-hover:scale-105">
-              <Play
-                aria-hidden="true"
-                fill="currentColor"
-                size={THUMBNAIL_PLAY_ICON_SIZE}
-              />
-            </span>
-          </span>
-        </motion.div>
-        <span className="sr-only">{title}</span>
+          <Play fill="white" size={27} />
+        </span>
+        <small
+          style={{
+            position: "absolute",
+            bottom: 14,
+            right: 14,
+            background: "#020405a8",
+            padding: "4px 8px",
+            fontSize: 12,
+            borderRadius: 6,
+          }}
+        >
+          01:42
+        </small>
       </button>
-
-      {mounted
-        ? createPortal(
-            <AnimatePresence>
-              {isOpen ? (
-                <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-                  <motion.div
-                    animate={{ opacity: 1 }}
-                    className="absolute inset-0 bg-black/60 backdrop-blur-sm"
-                    exit={{ opacity: 0 }}
-                    initial={
-                      shouldReduceMotion ? { opacity: 1 } : { opacity: 0 }
-                    }
-                    onClick={close}
-                    transition={{
-                      duration: shouldReduceMotion ? 0 : BACKDROP_DURATION,
-                    }}
-                  />
-
-                  <motion.div
-                    animate={{ opacity: 1 }}
-                    aria-label={title}
-                    aria-modal="true"
-                    className="relative z-10 w-full max-w-3xl overflow-hidden rounded-xl bg-black outline-none"
-                    exit={
-                      shouldReduceMotion
-                        ? { opacity: 0, transition: { duration: 0 } }
-                        : { opacity: 0 }
-                    }
-                    initial={
-                      shouldReduceMotion ? { opacity: 1 } : { opacity: 0 }
-                    }
-                    layoutId={shouldReduceMotion ? void 0 : frameLayoutId}
-                    ref={panelRef}
-                    role="dialog"
-                    tabIndex={-1}
-                    transition={
-                      shouldReduceMotion ? { duration: 0 } : SPRING_PANEL
-                    }
-                  >
-                    {/* biome-ignore lint/a11y/useMediaCaption: the rule only recognises an unconditional <track> literal, so it cannot see the mapped tracks below. Satisfying it with an extra always-present <track> shipped one bogus empty caption track per video, which is worse than this suppression. */}
-                    <video
-                      className="block max-h-[80vh] w-full"
-                      controls={!showCustomControls}
-                      playsInline
-                      poster={poster}
-                      ref={videoRef}
-                      src={src}
-                    >
-                      {captions.length > 0 ? (
-                        captions.map((caption) => (
-                          <track
-                            key={caption.srcLang}
-                            kind="captions"
-                            label={caption.label}
-                            src={caption.src}
-                            srcLang={caption.srcLang}
-                          />
-                        ))
-                      ) : (
-                        <track kind="captions" />
-                      )}
-                    </video>
-
-                    {showCustomControls ? (
-                      <VideoModalControls
-                        currentTime={currentTime}
-                        duration={duration}
-                        isFullscreen={isFullscreen}
-                        isMuted={isMuted}
-                        isPlaying={isPlaying}
-                        onScrubKeyDown={handleScrubKeyDown}
-                        onScrubPointerDown={handleScrubPointerDown}
-                        onToggleFullscreen={toggleFullscreen}
-                        onToggleMute={toggleMute}
-                        onTogglePlay={togglePlay}
-                        progress={progress}
-                      />
-                    ) : null}
-
-                    <Button
-                      aria-label="Close video"
-                      className="absolute top-3 right-3 [--btn-fg:#fff] [--btn-hover:rgb(0_0_0/0.7)] [--btn:rgb(0_0_0/0.5)]"
-                      onClick={close}
-                      shape="pill"
-                      size="icon-sm"
-                      variant="solid"
-                    >
-                      <X aria-hidden="true" />
-                    </Button>
-                  </motion.div>
-                </div>
-              ) : null}
-            </AnimatePresence>,
-            document.body,
-          )
-        : null}
+      <dialog
+        ref={dialog}
+        className="cityFilm"
+        style={{
+          ...frame,
+          position: "fixed",
+          margin: "auto",
+          width: "min(94vw,165vh,1080px)",
+          maxWidth: "none",
+          maxHeight: "none",
+        }}
+        onClose={() => {
+          show(false);
+          set(false);
+        }}
+      >
+        {open && <City still={playing ? null : elapsed} position={position} playing={playing} />}
+        <button
+          style={{
+            ...glass,
+            position: "absolute",
+            top: 12,
+            right: 12,
+            width: 32,
+            height: 32,
+          }}
+          aria-label="关闭"
+          onClick={() => dialog.current.close()}
+        >
+          <X size={17} />
+        </button>
+        <div
+          style={{
+            ...row,
+            position: "absolute",
+            inset: "auto 0 0",
+            padding: 16,
+            background: "linear-gradient(transparent,#000c)",
+          }}
+        >
+          <button
+            aria-label={playing ? "暂停" : "播放"}
+            style={{ cursor: "pointer" }}
+            onClick={() => {
+              if (position.current === 102) position.current = 0;
+              set(!playing);
+            }}
+          >
+            {playing ? <Pause size={18} /> : <Play size={18} />}
+          </button>
+          {time(elapsed)}
+          <input
+            type="range"
+            aria-label="影片进度"
+            style={{ flex: 1, accentColor: "white", minWidth: 0 }}
+            max={102}
+            step={0.1}
+            value={elapsed}
+            onChange={(e) => {
+              position.current = +e.target.value;
+              update(position.current);
+            }}
+          />
+          01:42
+        </div>
+      </dialog>
     </>
   );
-};
-var Video_modal_default = VideoModal;
-
-// Interactive preview
-function Demo() {
-  return (
-    <div style={{ width: "min(76vw,110vh,480px)" }}>
-      <Video_modal_default
-        src="/workbench-media/terms/technique--map-wxad-svg-liquid-glass-5.mp4"
-        poster="/workbench-media/terms/technique--map-wxad-svg-liquid-glass-5.jpg"
-        title="液态玻璃动效"
-      />
-    </div>
-  );
 }
-export { Demo as default };
