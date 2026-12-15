@@ -1,0 +1,29 @@
+{
+  "id": "tooltip/rb-warm-tooltip",
+  "category": "tooltip",
+  "name": "WarmTooltip",
+  "zhName": "连续悬停提示",
+  "summary": "在相邻按钮之间移动以切换提示",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · WarmTooltip",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/WarmTooltip/WarmTooltip.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "WarmTooltip.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "WarmTooltip.jsx",
+      "WarmTooltip.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

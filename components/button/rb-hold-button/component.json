@@ -1,0 +1,30 @@
+{
+  "id": "button/rb-hold-button",
+  "category": "button",
+  "name": "HoldButton",
+  "zhName": "长按确认按钮",
+  "summary": "长按直至填充完成以确认操作",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · HoldButton",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/HoldButton/HoldButton.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "HoldButton.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "HoldButton.jsx",
+      "HoldButton.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

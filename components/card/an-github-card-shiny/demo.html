@@ -1,16 +1,18 @@
 <!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>指针反光柱状数据卡</title>
-    <link rel="stylesheet" href="../../_shared/tailwind-stage.css" />
-  </head>
-  <body>
-    <script type="module">
-      import { mountReactDemo } from "../../_shared/mount-react.jsx";
-      import Component from "./Index.jsx";
-      mountReactDemo(Component);
-    </script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GitHub Card Shiny</title>
+</head>
+<body>
+  <script type="module">
+    import React from "react";
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Demo from "./Index.jsx";
+    globalThis.React = React;
+    mountReactDemo(Demo);
+  </script>
+</body>
 </html>

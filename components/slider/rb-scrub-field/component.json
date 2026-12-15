@@ -1,0 +1,29 @@
+{
+  "id": "slider/rb-scrub-field",
+  "category": "slider",
+  "name": "ScrubField",
+  "zhName": "拖动数值",
+  "summary": "拖动标签调节圆角数值",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ScrubField",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/ScrubField/ScrubField.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "ScrubField.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ScrubField.jsx",
+      "ScrubField.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

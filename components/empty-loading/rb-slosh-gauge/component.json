@@ -1,0 +1,29 @@
+{
+  "id": "empty-loading/rb-slosh-gauge",
+  "category": "empty-loading",
+  "name": "SloshGauge",
+  "zhName": "液位计",
+  "summary": "上下拖动液面调节百分比",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · SloshGauge",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/SloshGauge/SloshGauge.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "SloshGauge.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "SloshGauge.jsx",
+      "SloshGauge.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

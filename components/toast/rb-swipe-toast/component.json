@@ -1,0 +1,29 @@
+{
+  "id": "toast/rb-swipe-toast",
+  "category": "toast",
+  "name": "SwipeToast",
+  "zhName": "滑动通知",
+  "summary": "向下滑动收起通知",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · SwipeToast",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/SwipeToast/SwipeToast.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "SwipeToast.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "SwipeToast.jsx",
+      "SwipeToast.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

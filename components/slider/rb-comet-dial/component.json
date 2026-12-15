@@ -1,0 +1,30 @@
+{
+  "id": "slider/rb-comet-dial",
+  "category": "slider",
+  "name": "CometDial",
+  "zhName": "彗尾旋钮",
+  "summary": "拖动刻度调节数值",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · CometDial",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/CometDial/CometDial.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "CometDial.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "CometDial.jsx",
+      "CometDial.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

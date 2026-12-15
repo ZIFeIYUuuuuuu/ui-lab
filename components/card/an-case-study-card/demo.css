@@ -1,0 +1,19 @@
+@import "tailwindcss" source("./");
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --color-background: hsl(40 20% 99%);
+  --color-foreground: hsl(0 0% 20%);
+  --color-card: white;
+  --color-card-foreground: hsl(0 0% 20%);
+  --color-muted: hsl(40 10% 95%);
+  --color-muted-foreground: hsl(0 0% 45%);
+  --color-border: hsl(40 6% 88%);
+  --color-primary: hsl(0 0% 20%);
+  --color-primary-foreground: white;
+
+}
+body { display: grid; place-items: center; min-height: 100dvh; color: var(--color-foreground); background: var(--color-background); }
+#root { width: 288px; }
+@media (max-width: 550px), (max-height: 450px) {
+  #root { zoom: 0.61; }
+}

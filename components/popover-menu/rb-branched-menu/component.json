@@ -1,0 +1,30 @@
+{
+  "id": "popover-menu/rb-branched-menu",
+  "category": "popover-menu",
+  "name": "BranchedMenu",
+  "zhName": "树状菜单",
+  "summary": "展开分组查看分支连线",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · BranchedMenu",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/BranchedMenu/BranchedMenu.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "BranchedMenu.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "BranchedMenu.jsx",
+      "BranchedMenu.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

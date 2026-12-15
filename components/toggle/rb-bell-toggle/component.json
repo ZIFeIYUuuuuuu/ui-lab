@@ -1,0 +1,30 @@
+{
+  "id": "toggle/rb-bell-toggle",
+  "category": "toggle",
+  "name": "BellToggle",
+  "zhName": "通知铃铛",
+  "summary": "点击铃铛切换通知状态",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · BellToggle",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/BellToggle/BellToggle.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "BellToggle.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "BellToggle.jsx",
+      "BellToggle.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

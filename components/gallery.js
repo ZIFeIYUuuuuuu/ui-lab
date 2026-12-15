@@ -3,6 +3,27 @@ import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
 
 const $ = selector => document.querySelector(selector);
 const sources = {original:"原创", "open-source":"开源复用", replicated:"复刻"};
+const libraries = new Map([
+  ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"],
+  ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"],
+  ["ai-elements", "AI Elements"], ["prompt-kit", "Prompt Kit"],
+  ["dinggao-ui", "Dinggao UI"], ["npm", "npm 真包"],
+]);
+// The studio catalog exposes upstream names but omits runtime.dependencies.
+const packageSources = new Set([
+  "Radix Dialog + Motion", "Sonner", "React", "Motion", "Radix Dialog", "cmdk",
+  "@floating-ui/react", "noUiSlider", "Floating UI", "dnd kit", "TanStack",
+  "vaul", "react-resizable-panels", "Floating UI / cmdk",
+]);
+function originOf({source}) {
+  if (source.type === "original") return "自研补充";
+  return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");
+}
+function libraryOf(item) {
+  const name = originOf(item);
+  if (item.source.type === "open-source" && (packageSources.has(name) || name.startsWith("@radix-ui/"))) return "npm";
+  return name.toLowerCase().replaceAll(" ", "-");
+}
 const dialog = $("dialog");
 function syncTheme(frame) {
   const theme = document.documentElement.dataset.uiTheme || "light";
@@ -109,6 +130,17 @@ async function init() {
     item.id, new Set(shelves(item).flatMap(id => [id, names.get(id).group])),
   ]));
   let active = params.get("cat") || "";
+  const requestedLib = (params.get("lib") || "").trim().toLowerCase();
+  let lib = [...libraries].find(([id, label]) => id === requestedLib || label.toLowerCase() === requestedLib)?.[0] ?? "";
+  const libraryButtons = Array.from(libraries, ([id, label]) => {
+    const button = element("button", label);
+    button.dataset.lib = id;
+    const count = element("span", "");
+    button.append(count);
+    button.onclick = () => { lib = id; render(); };
+    $("#libraries").append(button);
+    return {id, button, count};
+  });
   const requested = params.get("tier");
   let tier = Object.hasOwn(pools, requested) ? requested : params.get("all") === "1" ? "all" : "signature";
   const scenes = ["全部", ...sceneLabels];
@@ -118,6 +150,7 @@ async function init() {
     const filters = {
       scene: scene === "全部" ? "" : scene,
       cat: active,
+      lib,
       q: search.value,
       source: sourceSelect.value,
       all: "",
@@ -212,7 +245,7 @@ async function init() {
     const grid = $("#grid");
     const remaining = new Set(matches);
     for (const [item, card] of cards) {
-      const stage = card.firstElementChild;
+      const stage = card.querySelector(".mini-stage");
       if (remaining.has(item)) {
         if (stage.firstElementChild) retainedStages.add(stage);
         continue;
@@ -240,18 +273,17 @@ async function init() {
       const stage = element("div","","mini-stage");
       stage.dataset.url = "./"+item.id+"/"+(item.files?.demo || "demo.html")+"?preview=card";
       stage.dataset.title = item.zhName;
-      const footer = element("footer");
-      const expand = element("button","放大体验");
+      const row = element("div", "", "card-heading");
+      const title = element("strong", item.zhName);
+      title.title = item.zhName;
+      const meta = element("small", "· " + originOf(item));
+      meta.title = [item.source.upstreamName, sources[item.source.type]].filter(Boolean).join(" · ");
+      const expand = element("button", "↗");
+      expand.setAttribute("aria-label", "放大体验与详情");
+      expand.title = "放大体验与详情";
       expand.onclick = () => preview(item);
-      const { type, upstreamName } = item.source;
-      const origin = type === "original" ? "自研补充" : upstreamName.split(" · ")[0];
-      const label = type === "replicated" ? origin + "（复刻）" : origin;
-      const meta = element("small", names.get(item.category).zhLabel + " · " + label);
-      meta.title = type === "original" ? label : upstreamName + " · " + sources[type];
-      const caption = element("div", "", "caption");
-      caption.append(element("strong", item.zhName), meta);
-      footer.append(caption, expand);
-      card.append(stage,footer);
+      row.append(title, meta, expand);
+      card.append(row, stage);
       cards.set(item, card);
       grid.insertBefore(card, next);
       observer.observe(stage);
@@ -273,9 +305,23 @@ async function init() {
       const words = [item.id,item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
       return words.join(" ").toLowerCase().includes(query);
     };
-    const filtered = pools[tier].filter(matchesSearch);
+    const inLibrary = item => !lib || libraryOf(item) === lib;
+    const pool = pools[tier].filter(matchesSearch);
+    const filtered = pool.filter(inLibrary);
     // Count each filter against the other filters, leaving its own options available.
     const inScene = item => scene === "全部" || scenesById.get(item.id).includes(scene);
+    const eligible = pool.filter(item => inScene(item) && (!active || shelfIds.get(item.id).has(active)));
+    const totals = new Map();
+    for (const item of eligible) {
+      const id = libraryOf(item);
+      totals.set(id, (totals.get(id) || 0) + 1);
+    }
+    for (const {id, button, count} of libraryButtons) {
+      const total = id ? totals.get(id) || 0 : eligible.length;
+      count.textContent = total;
+      button.disabled = !!id && !total && id !== lib;
+      button.setAttribute("aria-pressed", String(id === lib));
+    }
     renderNav(filtered.filter(inScene));
     const candidates = active ? filtered.filter(item => shelfIds.get(item.id).has(active)) : filtered;
     const counts = new Map();
@@ -292,7 +338,7 @@ async function init() {
     }
     const matches = sortByCuratedOrder(candidates.filter(inScene));
     const extra = tier === "signature" && query && !matches.length
-      ? featured.filter(item => inScene(item) && (!active || shelfIds.get(item.id).has(active)) && matchesSearch(item)).length
+      ? featured.filter(item => inLibrary(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active)) && matchesSearch(item)).length
       : 0;
     broaden.hidden = !extra;
     broaden.textContent = extra ? `在全部开源库中查看 ${extra} 个结果` : "";

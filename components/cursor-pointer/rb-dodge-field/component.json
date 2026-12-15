@@ -1,0 +1,30 @@
+{
+  "id": "cursor-pointer/rb-dodge-field",
+  "category": "cursor-pointer",
+  "name": "DodgeField",
+  "zhName": "躲闪按钮",
+  "summary": "移动指针追逐躲闪的按钮",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · DodgeField",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/DodgeField/DodgeField.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "DodgeField.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "DodgeField.jsx",
+      "DodgeField.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

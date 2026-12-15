@@ -1,8 +1,18 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>悬停扇形展开叠卡</title>
-<link rel="stylesheet" href="../../_shared/tailwind-stage.css?wave1d"></head><body>
-<script type="module">
-import { mountReactDemo } from "../../_shared/mount-react.jsx";
-import Button from "./Index.jsx";
-mountReactDemo(Button);
-</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Card Spread</title>
+</head>
+<body>
+  <script type="module">
+    import React from "react";
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Demo from "./Index.jsx";
+    globalThis.React = React;
+    mountReactDemo(Demo);
+  </script>
+</body>
+</html>

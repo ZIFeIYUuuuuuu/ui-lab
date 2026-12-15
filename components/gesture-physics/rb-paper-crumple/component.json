@@ -1,0 +1,30 @@
+{
+  "id": "gesture-physics/rb-paper-crumple",
+  "category": "gesture-physics",
+  "name": "PaperCrumple",
+  "zhName": "揉纸交互",
+  "summary": "按住拖动照片并松手复原",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PaperCrumple",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/PaperCrumple/PaperCrumple.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PaperCrumple.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "PaperCrumple.jsx",
+      "PaperCrumple.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

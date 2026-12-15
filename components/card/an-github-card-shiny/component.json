@@ -1,20 +1,16 @@
 {
   "id": "card/an-github-card-shiny",
   "category": "card",
-  "name": "AN Shiny Metric Card",
-  "zhName": "指针反光柱状数据卡",
-  "summary": "移动指针改变卡面反光，点击在本周和本月的示例数据间切换。",
+  "name": "AN GitHub Card Shiny",
+  "zhName": "GitHub",
+  "summary": "流水线聚光卡 光斑跟随指针移动，展示持续集成各步骤及耗时。",
   "source": {
-    "type": "replicated",
-    "upstreamName": "Animata · Github Card Shiny",
-    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/card/github-card-shiny.tsx",
-    "license": "MIT",
-    "notes": "参考指针跟随高光，将二维光斑改为横向移动的斜光带，以周月切换柱图替代构建步骤，数据仅供展示。LICENSE 保留上游 MIT 许可原文。"
+    "type": "open-source",
+    "upstreamName": "Animata · GitHub Card Shiny",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/card/github-card-shiny.tsx",
+    "license": "MIT"
   },
   "files": {
-    "entry": "Index.jsx",
-    "files": [
-      "LICENSE"
-    ]
+    "entry": "Index.jsx"
   }
 }

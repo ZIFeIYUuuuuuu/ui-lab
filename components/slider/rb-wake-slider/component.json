@@ -1,0 +1,29 @@
+{
+  "id": "slider/rb-wake-slider",
+  "category": "slider",
+  "name": "WakeSlider",
+  "zhName": "波峰滑杆",
+  "summary": "拖动滑杆带起一排波峰",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · WakeSlider",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/WakeSlider/WakeSlider.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "WakeSlider.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "WakeSlider.jsx",
+      "WakeSlider.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

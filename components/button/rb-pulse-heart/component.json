@@ -1,0 +1,32 @@
+{
+  "id": "button/rb-pulse-heart",
+  "category": "button",
+  "name": "PulseHeart",
+  "zhName": "心跳点赞",
+  "summary": "点击爱心触发粒子与数字滚动",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PulseHeart",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/PulseHeart/PulseHeart.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PulseHeart.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "PulseHeart.jsx",
+      "PulseHeart.css",
+      "demo.html",
+      "LICENSE.md",
+      "icons.js",
+      "package.json",
+      "HUGEICONS-LICENSE.md"
+    ]
+  }
+}

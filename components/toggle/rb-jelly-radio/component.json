@@ -1,0 +1,30 @@
+{
+  "id": "toggle/rb-jelly-radio",
+  "category": "toggle",
+  "name": "JellyRadio",
+  "zhName": "果冻单选组",
+  "summary": "切换选项查看弹性挤压",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · JellyRadio",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/JellyRadio/JellyRadio.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "JellyRadio.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "JellyRadio.jsx",
+      "JellyRadio.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

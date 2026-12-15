@@ -1,0 +1,29 @@
+{
+  "id": "gesture-physics/rb-shredder",
+  "category": "gesture-physics",
+  "name": "Shredder",
+  "zhName": "碎纸机",
+  "summary": "向下拖动文件送入碎纸槽",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Shredder",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/Shredder/Shredder.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Shredder.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Shredder.jsx",
+      "Shredder.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

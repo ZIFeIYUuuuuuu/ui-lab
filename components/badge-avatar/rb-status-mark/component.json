@@ -1,0 +1,29 @@
+{
+  "id": "badge-avatar/rb-status-mark",
+  "category": "badge-avatar",
+  "name": "StatusMark",
+  "zhName": "任务状态标记",
+  "summary": "点击切换运行、完成与失败状态",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · StatusMark",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/StatusMark/StatusMark.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "StatusMark.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "StatusMark.jsx",
+      "StatusMark.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}
