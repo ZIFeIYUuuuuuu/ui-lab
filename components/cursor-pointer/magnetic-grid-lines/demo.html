@@ -1,8 +1,0 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>磁力指针线段阵列</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="styles.css"><main><header><h1>磁力指针线段阵列</h1><button id="theme">切换明暗</button></header><section><canvas aria-label="磁力指针线段阵列"></canvas></section><footer>移动指针，让线段转向指尖。</footer></main><script type="module">
-import { mount } from './index.js';
-const root=document.documentElement, params=new URLSearchParams(location.search);
-root.dataset.view=params.get('embed')==='1'?'embed':params.get('preview')||'default';
-root.dataset.uiTheme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
-const refresh=mount(document.querySelector('section'));
-document.querySelector('#theme').onclick=()=>{root.dataset.uiTheme=root.dataset.uiTheme==='dark'?'light':'dark';refresh()};
-</script></html>

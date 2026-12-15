@@ -1,8 +1,8 @@
 *{box-sizing:border-box}
 body,dialog{background:var(--ui-bg);color:var(--ui-fg);font:15px/1.5 var(--ui-font-sans)}
 body{margin:0}
-button,select,input{font:inherit;color:inherit;background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:10px;padding:8px 12px}
-button,select,summary{cursor:pointer}
+button,input{font:inherit;color:inherit;background:var(--ui-bg);border:1px solid var(--ui-border);border-radius:10px;padding:8px 12px}
+button,summary{cursor:pointer}
 header,.bar{display:flex;align-items:center;gap:10px;padding:0 24px;border-bottom:1px solid var(--ui-border)}
 header strong,.bar strong{margin-right:auto}
 header strong,header button{white-space:nowrap}
@@ -50,7 +50,7 @@ details{max-height:25dvh;overflow:auto;overflow-wrap:anywhere;border-top:1px sol
 #scenes button[aria-pressed=true] {background:var(--ui-accent);color:var(--ui-accent-fg);border-color:transparent}
 #scenes span {font-size:11px;font-variant-numeric:tabular-nums;opacity:.78}
 
-#scope{display:flex;flex-shrink:0;gap:2px;padding:3px;border-radius:999px;background:#f1f3f4}
+#scope{display:grid;grid-template-columns:repeat(2,1fr);flex-shrink:0;gap:2px;padding:3px;border-radius:999px;background:#f1f3f4}
 #scope button{border:0;background:transparent;color:var(--ui-fg-muted);border-radius:inherit;font-size:13px;padding:6px 12px}
 #scope button:hover,#scope button[aria-pressed=true]{color:var(--ui-fg)}
 #scope button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px #0002,0 0 0 1px #00000006}
@@ -60,7 +60,7 @@ details{max-height:25dvh;overflow:auto;overflow-wrap:anywhere;border-top:1px sol
 #broaden:hover{border-color:var(--ui-border-strong)}
 @media(max-width:1000px){
   header{padding-inline:16px;gap:8px;font-size:13px}
-  header select,header button,#scope button{padding-inline:8px}
+  header button,#scope button{padding-inline:8px}
 }
 @media(max-width:779px){
   #scope{order:1;margin-inline:auto}

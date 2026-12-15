@@ -2,7 +2,7 @@ import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
 
 const $ = selector => document.querySelector(selector);
-const sources = {original:"原创", "open-source":"开源复用", replicated:"复刻"};
+const sources = {"open-source":"开源复用"};
 const libraries = new Map([
   ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"],
   ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"],
@@ -16,7 +16,6 @@ const packageSources = new Set([
   "vaul", "react-resizable-panels", "Floating UI / cmdk",
 ]);
 function originOf({source}) {
-  if (source.type === "original") return "自研补充";
   return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");
 }
 function libraryOf(item) {
@@ -125,13 +124,10 @@ async function loadCatalog() {
 async function init() {
   const params = new URLSearchParams(location.search);
   const search = $("#query");
-  const sourceSelect = $("#source");
   search.value = params.get("q") || "";
-  const sourceParam = params.get("source");
-  sourceSelect.value = Object.hasOwn(sources, sourceParam) ? sourceParam : "";
   const { groups, categories, items: allItems } = await loadCatalog();
-  const featured = allItems.filter(item => item.featured && item.source.type !== "original");
-  const pools = { signature: featured.filter(item => isSignature(item.id)), featured, all: allItems };
+  const featured = allItems.filter(item => item.featured && item.source.type === "open-source");
+  const pools = { signature: featured.filter(item => isSignature(item.id)), featured };
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
   const shelfIds = new Map(allItems.map(item => [
@@ -150,7 +146,7 @@ async function init() {
     return {id, button, count};
   });
   const requested = params.get("tier");
-  let tier = Object.hasOwn(pools, requested) ? requested : params.get("all") === "1" ? "all" : "signature";
+  let tier = Object.hasOwn(pools, requested) ? requested : requested === "all" || params.get("all") === "1" ? "featured" : "signature";
   const scenes = ["全部", ...sceneLabels];
   let scene = sceneLabel(params.get("scene")) ?? "全部";
   function syncFilters() {
@@ -160,7 +156,7 @@ async function init() {
       cat: active,
       lib,
       q: search.value,
-      source: sourceSelect.value,
+      source: "",
       all: "",
       tier: tier === "signature" ? "" : tier,
     };
@@ -302,12 +298,10 @@ async function init() {
     clearTimeout(searchTimer);
     syncFilters();
     const query = search.value.trim().toLowerCase();
-    const source = sourceSelect.value;
     for (const button of tierButtons) {
       button.setAttribute("aria-pressed", String(button.dataset.tier === tier));
     }
     const matchesSearch = item => {
-      if (source && source !== item.source.type) return false;
       if (!query) return true;
       const cats = shelves(item).map(id => names.get(id));
       const words = [item.id,item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
@@ -349,8 +343,8 @@ async function init() {
       ? featured.filter(item => inLibrary(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active)) && matchesSearch(item)).length
       : 0;
     broaden.hidden = !extra;
-    broaden.textContent = extra ? `在全部开源库中查看 ${extra} 个结果` : "";
-    $("#count").textContent = `${matches.length} 个组件${tier === "all" ? "（含归档）" : ""}`;
+    broaden.textContent = extra ? `在全部开源组件中查看 ${extra} 个结果` : "";
+    $("#count").textContent = `${matches.length} 个组件`;
     renderGrid(matches);
   }
   search.oninput = search.oncompositionend = event => {
@@ -359,7 +353,6 @@ async function init() {
     syncFilters();
     searchTimer = setTimeout(render, 120);
   };
-  sourceSelect.onchange = render;
   render();
 }
 init().catch(error => { $("#count").textContent = "组件清单加载失败，请刷新重试。"; console.error(error); });

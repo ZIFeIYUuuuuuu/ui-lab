@@ -47,9 +47,7 @@ export const SIGNATURE_IDS = Object.freeze([
   "card/an-flip-card",
   "card/an-card-stack-profile",
   "liquid-glass/floating-dock",
-  "empty-loading/su-image-generation-panel",
   "signature-micro/vae-persona-orb",
-  "generative-canvas/cult-hero-liquid-metal",
   "navigation/rb-gooey-nav",
   "toast/stacked-undo-toast",
   "button/rb-voice-pill",
@@ -68,16 +66,7 @@ export const SIGNATURE_IDS = Object.freeze([
   "liquid-glass/dynamic-island",
   "signature-micro/damped-tactile-dial",
   "toggle/fluid-glass-switch",
-  "liquid-glass/cult-shader-lens-blur",
   "gallery/su-shader-reveal-circle",
-  "card/mu-pixel-reveal-card",
-  "dialog/su-video-modal-trigger",
-  "gallery/su-video-ambient-glow",
-  "generative-canvas/cult-ai-blob-warp",
-  "empty-loading/cult-fluid-ai-workloads",
-  "empty-loading/su-ai-context-meter",
-  "dialog/su-ai-tool-approval",
-  "gallery/su-orbital-image-wheel"
 ]);
 
 const ranks = new Map(SIGNATURE_IDS.map((id, index) => [id, index]));

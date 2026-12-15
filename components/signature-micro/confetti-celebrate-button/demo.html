@@ -1,8 +1,0 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>物理纸屑庆祝按钮</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="styles.css"><main><header><h1>物理纸屑庆祝按钮</h1><button id="theme">切换明暗</button></header><section><button class="celebrate">✦　庆祝一下</button><canvas aria-label="物理纸屑庆祝按钮"></canvas></section><footer>点击庆祝，纸屑从按钮中心向上散开。</footer></main><script type="module">
-import { mount } from './index.js';
-const root=document.documentElement, params=new URLSearchParams(location.search);
-root.dataset.view=params.get('embed')==='1'?'embed':params.get('preview')||'default';
-root.dataset.uiTheme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
-const refresh=mount(document.querySelector('section'));
-document.querySelector('#theme').onclick=()=>{root.dataset.uiTheme=root.dataset.uiTheme==='dark'?'light':'dark';refresh()};
-</script></html>
