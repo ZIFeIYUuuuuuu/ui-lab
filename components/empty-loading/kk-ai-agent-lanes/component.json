@@ -1,0 +1,27 @@
+{
+  "id": "empty-loading/kk-ai-agent-lanes",
+  "category": "empty-loading",
+  "name": "AI Agent Lanes",
+  "zhName": "多智能体进度",
+  "summary": "查看多个智能体并行执行的步骤",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Agent Lanes",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-agent-lanes.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-agent-lanes.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

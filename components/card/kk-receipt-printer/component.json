@@ -1,0 +1,35 @@
+{
+  "id": "card/kk-receipt-printer",
+  "category": "card",
+  "name": "Receipt Printer",
+  "zhName": "小票打印机",
+  "summary": "等待小票送出，拖拽纸张撕下收据。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Receipt Printer",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/receipt-printer.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "receipt-printer.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "receipt-printer.tsx"
+    ]
+  }
+}

@@ -203,6 +203,9 @@ importers:
       canvas-confetti:
         specifier: ^1.9.4
         version: 1.9.4
+      class-variance-authority:
+        specifier: ^0.7.1
+        version: 0.7.1
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -254,6 +257,9 @@ importers:
       liquid-glass-react:
         specifier: ^1.1.1
         version: 1.1.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      lodash:
+        specifier: ^4.18.1
+        version: 4.18.1
       lucide-react:
         specifier: ^1.89.0
         version: 1.89.0(@types/react@19.3.3)(react@19.2.0)
@@ -269,6 +275,9 @@ importers:
       ogl:
         specifier: ^1.0.11
         version: 1.0.11
+      poly-decomp:
+        specifier: ^0.3.0
+        version: 0.3.0
       postprocessing:
         specifier: ^6.39.6
         version: 6.39.6(three@0.187.0)
@@ -356,6 +365,9 @@ importers:
       react-tooltip:
         specifier: ^6.0.13
         version: 6.0.13(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      react-use-measure:
+        specifier: ^2.1.7
+        version: 2.1.7(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       react-zoom-pan-pinch:
         specifier: ^4.4.0
         version: 4.4.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
@@ -380,6 +392,9 @@ importers:
       spin-wheel:
         specifier: ^5.0.2
         version: 5.0.2
+      svg-path-commander:
+        specifier: ^2.4.3
+        version: 2.4.3
       swiper:
         specifier: ^14.5.0
         version: 14.5.0
@@ -2749,6 +2764,9 @@ packages:
   '@tanstack/virtual-core@3.19.16':
     resolution: {integrity: sha512-bdHBFIYGLvR/yb7slnoR+PdbgxBnLG2emsjxpOrXBbY9scz6hNyCYJqA2oXEF/xOYcy8iyxO413qMgBbwkBjmQ==}
 
+  '@thednp/dommatrix@3.1.7':
+    resolution: {integrity: sha512-T9Q9+y6p546o5k6vUG+XgSjhKqlm3wPd9OxtS+HhvorJTes0Gev7Bm3jduE/TxoMJGtpXo7o7j7FVUW2MF+v6g==}
+
   '@tiptap/core@3.35.1':
     resolution: {integrity: sha512-pxyFhv/CesM+Flo8Tz9Ppv5pdOiwfmeDYMVd8JYvEF2zycrA1B7geu4BgFU06Ok+3aQH8g1SmE0mjrS9G9jjaQ==}
     peerDependencies:
@@ -3290,6 +3308,9 @@ packages:
   chownr@2.0.0:
     resolution: {integrity: sha512-bIomtDF5KGpdogkLd9VspvFzk9KfpyyGlS8YFVZl7TGPBHL5snIOnxeshwVgPteQ9b4Eydl+pVbIyE1DcvCWgQ==}
     engines: {node: '>=10'}
+
+  class-variance-authority@0.7.1:
+    resolution: {integrity: sha512-Ka+9Trutv7G8M6WT6SeiRWz792K5qEqIGEGzXKhAE6xOWAY6pPH8U+9IY3oCMv6kqTmLsv7Xh/2w2RigkePMsg==}
 
   classcat@5.0.5:
     resolution: {integrity: sha512-JhZUT7JFcQy/EzW605k/ktHtncoo9vnyW/2GspNYwFlN1C/WmjuV/xtS04e9SOkL2sTdw0VAZ2UGCcQ9lR6p6w==}
@@ -4394,6 +4415,9 @@ packages:
     resolution: {integrity: sha512-LKWqWJRhstyYo9pGvgor/ivk2w94eSjE3RGVuzLGlr3NmD8bf7RcYGze1mNdEHRP6TRP6rMuDHk5t44hnTRyow==}
     engines: {node: '>=14.19.0'}
 
+  poly-decomp@0.3.0:
+    resolution: {integrity: sha512-hWeBxGzPYiybmI4548Fca7Up/0k1qS5+79cVHI9+H33dKya5YNb9hxl0ZnDaDgvrZSuYFBhkCK/HOnqN7gefkQ==}
+
   postcss@8.5.34:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
@@ -5039,6 +5063,9 @@ packages:
 
   svg-path-commander@1.0.5:
     resolution: {integrity: sha512-hhQfARVXoPrwwe4DNPWM4hjQLK7rTxwQ+TUc5mxoe5g0k5eStc4SPnKqmivlm/dzZ98bI+yDyKye92n2t+oOiQ==}
+
+  svg-path-commander@2.4.3:
+    resolution: {integrity: sha512-Wo6nYz17jKqBUdAGTt20bgCSo9r0R+YVX2CNNVX+wKloni9RtMJjuxU0VKXYX+rzOtH+/nKwXMjrw8ytuc2r4w==}
 
   swiper@14.5.0:
     resolution: {integrity: sha512-d4fR/Dj27KfLksSpz9/Ji2PdZJZZPTLBP83vZGHfJEDuWBt8EPXMpy9aM7KEEE+oSWR7T2i7lfrgJMdaox8WSg==}
@@ -7763,6 +7790,8 @@ snapshots:
 
   '@tanstack/virtual-core@3.19.16': {}
 
+  '@thednp/dommatrix@3.1.7': {}
+
   '@tiptap/core@3.35.1(@tiptap/pm@3.35.1)':
     dependencies:
       '@tiptap/pm': 3.35.1
@@ -8424,6 +8453,10 @@ snapshots:
 
   chownr@2.0.0:
     optional: true
+
+  class-variance-authority@0.7.1:
+    dependencies:
+      clsx: 2.1.1
 
   classcat@5.0.5: {}
 
@@ -9712,6 +9745,8 @@ snapshots:
 
   pngjs@7.0.0: {}
 
+  poly-decomp@0.3.0: {}
+
   postcss@8.5.34:
     dependencies:
       nanoid: 3.3.20
@@ -10488,6 +10523,10 @@ snapshots:
   svg-path-commander@1.0.5:
     dependencies:
       dommatrix: 1.0.3
+
+  svg-path-commander@2.4.3:
+    dependencies:
+      '@thednp/dommatrix': 3.1.7
 
   swiper@14.5.0: {}
 

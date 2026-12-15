@@ -1,0 +1,36 @@
+{
+  "id": "data-list/kk-synced-transcript",
+  "category": "data-list",
+  "name": "Synced Transcript",
+  "zhName": "同步逐字稿",
+  "summary": "点击时间戳跳转段落，播放时跟随当前文本。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Synced Transcript",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/synced-transcript.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "synced-transcript.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "synced-transcript.tsx"
+    ]
+  }
+}

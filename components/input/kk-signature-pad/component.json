@@ -1,0 +1,35 @@
+{
+  "id": "input/kk-signature-pad",
+  "category": "input",
+  "name": "Signature Pad",
+  "zhName": "手写签名",
+  "summary": "在签名区落笔，支持撤销笔画和清空重签。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Signature Pad",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/signature-pad.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "signature-pad.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "signature-pad.tsx"
+    ]
+  }
+}

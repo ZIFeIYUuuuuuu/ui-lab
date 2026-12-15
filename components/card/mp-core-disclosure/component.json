@@ -1,0 +1,21 @@
+{
+  "id": "card/mp-core-disclosure",
+  "category": "card",
+  "name": "Disclosure",
+  "zhName": "行程详情",
+  "summary": "点击行程标题展开或收起路线与集合时间。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Disclosure",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/disclosure.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "disclosure.tsx",
+    "demo": "demo.html"
+  }
+}

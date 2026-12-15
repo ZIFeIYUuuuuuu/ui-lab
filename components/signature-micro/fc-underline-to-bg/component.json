@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-underline-to-bg",
+  "category": "signature-micro",
+  "name": "FC Underline To Background",
+  "zhName": "下划线铺底",
+  "summary": "悬停时下划线向上扩展并改变文字颜色。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Underline To Background",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/underline-to-background.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

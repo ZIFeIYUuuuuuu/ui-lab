@@ -5,6 +5,7 @@ const $ = selector => document.querySelector(selector);
 const sources = {"open-source":"开源复用", replicated:"旗舰复刻"};
 const libraries = new Map([
   ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"], ["replicated", "旗舰复刻"],
+  ["fancy-components", "Fancy Components"], ["kokonut-ui", "Kokonut UI"], ["motion-primitives", "Motion Primitives"],
   ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"],
   ["ai-elements", "AI Elements"], ["prompt-kit", "Prompt Kit"],
   ["dinggao-ui", "Dinggao UI"], ["npm", "npm 真包"],

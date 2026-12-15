@@ -1,0 +1,36 @@
+{
+  "id": "generative-canvas/kk-rain-glass-bg",
+  "category": "generative-canvas",
+  "name": "Rain Glass Background",
+  "zhName": "雨幕玻璃",
+  "summary": "透过滑落的雨滴看山湖，拖动擦开玻璃雾气。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Rain Glass Background",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/rain-glass-background.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "rain-glass-background.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/1501785888041-af3ef285b470.jpg",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "rain-glass-background.tsx"
+    ]
+  }
+}

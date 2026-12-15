@@ -1,0 +1,36 @@
+{
+  "id": "badge-avatar/kk-status-island",
+  "category": "badge-avatar",
+  "name": "Status Island",
+  "zhName": "任务状态岛",
+  "summary": "展开悬浮状态条，查看多项任务的进度。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Status Island",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/status-island.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "status-island.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "status-island.tsx"
+    ]
+  }
+}

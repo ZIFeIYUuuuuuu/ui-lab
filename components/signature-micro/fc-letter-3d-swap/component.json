@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-letter-3d-swap",
+  "category": "signature-micro",
+  "name": "FC Letter 3D Swap",
+  "zhName": "立体翻字",
+  "summary": "悬停时字母逐个翻转，露出另一侧的颜色。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Letter 3D Swap",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/letter-3d-swap.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

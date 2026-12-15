@@ -1,0 +1,39 @@
+{
+  "id": "gallery/kk-photo-straighten",
+  "category": "gallery",
+  "name": "Photo Straighten",
+  "zhName": "照片校正",
+  "summary": "拖动角度刻度对齐地平线，也可一键自动校正。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Photo Straighten",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/photo-straighten.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "motion",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "photo-straighten.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/1501785888041-af3ef285b470.jpg",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "image.jsx",
+      "photo-straighten.tsx"
+    ]
+  }
+}

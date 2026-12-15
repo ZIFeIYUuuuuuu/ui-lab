@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-scramble-hover",
+  "category": "signature-micro",
+  "name": "FC Scramble Hover",
+  "zhName": "悬停解码",
+  "summary": "移入文字触发乱码，再恢复原文。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Scramble Hover",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/scramble-hover.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

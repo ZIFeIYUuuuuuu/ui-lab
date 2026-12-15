@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-memory",
+  "category": "card",
+  "name": "AI Memory",
+  "zhName": "对话记忆",
+  "summary": "查看并管理对话中的记忆条目",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Memory",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-memory.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-memory.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

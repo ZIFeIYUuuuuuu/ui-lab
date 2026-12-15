@@ -1,0 +1,27 @@
+{
+  "id": "input/kk-ai-inline-edit",
+  "category": "input",
+  "name": "AI Inline Edit",
+  "zhName": "行内改写",
+  "summary": "选中文字并查看改写建议",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Inline Edit",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-inline-edit.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-inline-edit.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

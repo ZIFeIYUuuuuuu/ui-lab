@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-breathing-text",
+  "category": "signature-micro",
+  "name": "FC Breathing Text",
+  "zhName": "呼吸字重",
+  "summary": "字母依次在细体和粗体间循环变化。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Breathing Text",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/breathing-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

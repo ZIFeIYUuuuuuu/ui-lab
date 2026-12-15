@@ -1,0 +1,7 @@
+body { display: grid; height: 100dvh; place-items: center; overflow: hidden }
+#root { width: 100%; min-height: 0; padding: 8px }
+@media (max-height: 400px) {
+  #root { zoom: 0.94 }
+}
+[data-now-playing-disc] { position: relative }
+[data-now-playing-disc]::after { content:""; position:absolute; inset:26%; border-radius:50%; background:center/cover url(./assets/1470770841072-f978cf4d019e.jpg); mask:radial-gradient(circle,transparent 5%,black 6%); pointer-events:none }

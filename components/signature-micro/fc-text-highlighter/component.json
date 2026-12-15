@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-text-highlighter",
+  "category": "signature-micro",
+  "name": "FC Text Highlighter",
+  "zhName": "文字荧光笔",
+  "summary": "悬停时高亮色从左向右铺开。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Text Highlighter",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/text-highlighter.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

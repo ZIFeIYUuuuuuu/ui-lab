@@ -1,0 +1,21 @@
+{
+  "id": "cursor-pointer/mp-core-cursor",
+  "category": "cursor-pointer",
+  "name": "Cursor",
+  "zhName": "摄影跟随光标",
+  "summary": "指针进入山林照片后，圆形光标跟随移动。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Cursor",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/cursor.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "cursor.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "card/kk-boarding-pass",
+  "category": "card",
+  "name": "KK Boarding Pass",
+  "zhName": "动态登机牌",
+  "summary": "航班状态变化时，登机牌同步更新登机信息。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Boarding Pass",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/boarding-pass.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

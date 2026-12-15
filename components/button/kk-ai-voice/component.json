@@ -1,0 +1,27 @@
+{
+  "id": "button/kk-ai-voice",
+  "category": "button",
+  "name": "AI Voice",
+  "zhName": "语音输入",
+  "summary": "体验语音输入与回放控件的状态变化",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Voice",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-voice.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-voice.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

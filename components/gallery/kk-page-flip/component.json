@@ -1,0 +1,40 @@
+{
+  "id": "gallery/kk-page-flip",
+  "category": "gallery",
+  "name": "Page Flip",
+  "zhName": "翻页影集",
+  "summary": "拖动书页或点击箭头翻阅山野摄影集。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Page Flip",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/page-flip.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "page-flip.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/1464822759023-fed622ff2c3b.jpg",
+      "assets/1470071459604-3b5ec3a7fe05.jpg",
+      "assets/1470770841072-f978cf4d019e.jpg",
+      "assets/1472396961693-142e6e269027.jpg",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "page-flip.tsx"
+    ]
+  }
+}

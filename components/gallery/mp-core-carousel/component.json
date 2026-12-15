@@ -1,0 +1,21 @@
+{
+  "id": "gallery/mp-core-carousel",
+  "category": "gallery",
+  "name": "Carousel",
+  "zhName": "山野轮播",
+  "summary": "拖动照片或点击箭头切换山野摄影作品。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Carousel",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/carousel.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "carousel.tsx",
+    "demo": "demo.html"
+  }
+}

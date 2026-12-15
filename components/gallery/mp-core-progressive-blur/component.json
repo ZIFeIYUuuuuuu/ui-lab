@@ -1,0 +1,23 @@
+{
+  "id": "gallery/mp-core-progressive-blur",
+  "category": "gallery",
+  "name": "Progressive Blur",
+  "zhName": "渐进模糊",
+  "summary": "点击湖景照片切换底部的分层模糊。",
+  "scene": "ai-image",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Progressive Blur",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/progressive-blur.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "progressive-blur.tsx",
+      "LICENCE.md",
+      "assets/lake.jpg"
+    ]
+  }
+}

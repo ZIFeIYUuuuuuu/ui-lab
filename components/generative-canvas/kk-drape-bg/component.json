@@ -1,0 +1,35 @@
+{
+  "id": "generative-canvas/kk-drape-bg",
+  "category": "generative-canvas",
+  "name": "Drape Background",
+  "zhName": "垂坠幕布",
+  "summary": "拖动幕布，观察褶皱的明暗和回弹。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Drape Background",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/drape-background.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "drape-background.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "drape-background.tsx"
+    ]
+  }
+}

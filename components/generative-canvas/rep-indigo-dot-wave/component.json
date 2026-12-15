@@ -1,0 +1,25 @@
+{
+  "id": "generative-canvas/rep-indigo-dot-wave",
+  "category": "generative-canvas",
+  "name": "Indigo Dot Wave",
+  "zhName": "靛蓝雾中点阵波",
+  "summary": "蓝紫薄雾中，透视点阵随指针缓缓起伏。",
+  "scene": "ai-image",
+  "scenes": ["ai-image", "indie-landing"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "AI Studio Dot Wave",
+    "upstreamUrl": "https://aistudio.google.com/",
+    "license": "MIT",
+    "notes": "依据静态参考图独立实现，许可适用于本组件代码。"
+  },
+  "runtime": {"framework": "vanilla-webgl2", "dependencies": ["three"], "tokens": []},
+  "files": {"entry": "index.js", "demo": "demo.html", "files": ["index.js", "demo.html"]},
+  "acceptance": {
+    "checks": ["指针经过时局部波面隆起", "减少动态效果时画面静止"],
+    "fpsTarget": 60,
+    "reducedMotion": true,
+    "keyboardAccessible": false
+  },
+  "status": "implemented"
+}

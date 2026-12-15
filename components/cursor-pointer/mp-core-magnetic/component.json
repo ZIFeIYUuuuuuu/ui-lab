@@ -1,0 +1,21 @@
+{
+  "id": "cursor-pointer/mp-core-magnetic",
+  "category": "cursor-pointer",
+  "name": "Magnetic",
+  "zhName": "磁吸按钮",
+  "summary": "靠近按钮时按钮向指针偏移，点击切换收藏状态。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Magnetic",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/magnetic.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "magnetic.tsx",
+    "demo": "demo.html"
+  }
+}

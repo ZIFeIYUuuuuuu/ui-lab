@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  body { margin: 0; background: #1b2238; }
+  canvas { display: block; width: 100vw; height: 100dvh; border-radius: 7.5vmin; }
+</style>
+<canvas aria-hidden="true"></canvas>
+<script type="module">
+  import { mount } from './index.js'
+  mount(document.querySelector('canvas'), { stage: "dark" })
+</script>
+</html>

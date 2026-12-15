@@ -1,0 +1,27 @@
+{
+  "id": "dialog/kk-ai-tool-approval",
+  "category": "dialog",
+  "name": "AI Tool Approval",
+  "zhName": "工具授权",
+  "summary": "查看工具调用参数并决定是否允许",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Tool Approval",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-tool-approval.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-tool-approval.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

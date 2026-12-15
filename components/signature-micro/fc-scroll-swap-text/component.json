@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-scroll-swap-text",
+  "category": "signature-micro",
+  "name": "FC Scroll And Swap Text",
+  "zhName": "滚动换字",
+  "summary": "在文字区域上下滚动，让两层文字交替滑入。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Scroll And Swap Text",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/scroll-and-swap-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

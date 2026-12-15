@@ -1,0 +1,35 @@
+{
+  "id": "generative-canvas/kk-caustics-bg",
+  "category": "generative-canvas",
+  "name": "Caustics Background",
+  "zhName": "水波焦散",
+  "summary": "水面折射的光纹随指针扰动而变化。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Caustics Background",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/caustics-background.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "caustics-background.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "caustics-background.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

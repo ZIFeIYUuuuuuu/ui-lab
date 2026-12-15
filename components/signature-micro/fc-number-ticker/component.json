@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-number-ticker",
+  "category": "signature-micro",
+  "name": "FC Number Ticker",
+  "zhName": "数字跳动",
+  "summary": "点击数字重播从零到目标值的计数动画。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Number Ticker",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/basic-number-ticker.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

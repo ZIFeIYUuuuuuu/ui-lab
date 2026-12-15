@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-diff-review",
+  "category": "card",
+  "name": "AI Diff Review",
+  "zhName": "代码变更审阅",
+  "summary": "逐项查看并接受或拒绝代码变更",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Diff Review",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-diff-review.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-diff-review.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

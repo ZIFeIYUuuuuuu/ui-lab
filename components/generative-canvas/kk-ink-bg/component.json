@@ -1,0 +1,35 @@
+{
+  "id": "generative-canvas/kk-ink-bg",
+  "category": "generative-canvas",
+  "name": "Ink Background",
+  "zhName": "流动墨迹",
+  "summary": "指针在画面中带动墨迹流动和扩散。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Ink Background",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ink-background.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "ink-background.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "ink-background.tsx"
+    ]
+  }
+}

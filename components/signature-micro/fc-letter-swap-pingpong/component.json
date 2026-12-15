@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-letter-swap-pingpong",
+  "category": "signature-micro",
+  "name": "FC Letter Swap PingPong",
+  "zhName": "往返换字",
+  "summary": "移入和移出时字母往返换位。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Letter Swap PingPong",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/letter-swap-pingpong-anim.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

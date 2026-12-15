@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-text-cursor-proximity",
+  "category": "signature-micro",
+  "name": "FC Text Cursor Proximity",
+  "zhName": "光标感应字重",
+  "summary": "移动指针，附近的字母逐渐加粗。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Text Cursor Proximity",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/text-cursor-proximity.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

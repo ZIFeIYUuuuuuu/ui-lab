@@ -1,0 +1,35 @@
+{
+  "id": "signature-micro/kk-spoiler-text",
+  "category": "signature-micro",
+  "name": "Spoiler Text",
+  "zhName": "防剧透文字",
+  "summary": "点击粒子遮罩逐段揭开隐藏文字。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Spoiler Text",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/spoiler-text.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "spoiler-text.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "spoiler-text.tsx"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "signature-micro/mp-core-spinning-text",
+  "category": "signature-micro",
+  "name": "Spinning Text",
+  "zhName": "环形旋转文字",
+  "summary": "点击环形文字切换旋转方向。",
+  "scene": "micro",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Spinning Text",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/spinning-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "spinning-text.tsx",
+      "LICENCE.md"
+    ]
+  }
+}

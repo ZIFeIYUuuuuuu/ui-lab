@@ -1,0 +1,37 @@
+{
+  "id": "select/kk-seat-map",
+  "category": "select",
+  "name": "Seat Map",
+  "zhName": "场馆选座",
+  "summary": "点选不同票价的座位，查看已选座号和总价。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Seat Map",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/seat-map.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "motion",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "seat-map.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "seat-map.tsx"
+    ]
+  }
+}

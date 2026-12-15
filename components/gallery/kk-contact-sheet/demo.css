@@ -1,0 +1,6 @@
+@import "tailwindcss" source("./");
+@custom-variant dark (&:where(.dark, .dark *));
+body { display: grid; min-height: 100dvh; place-items: center; background: #f6f6f7; color: #18181b; }
+#root { display: grid; place-items: center; width: 580px; }
+@media (max-height: 360px) { #root { zoom: 0.51; } }
+@media (min-height: 361px) { #root { zoom: .88; } }

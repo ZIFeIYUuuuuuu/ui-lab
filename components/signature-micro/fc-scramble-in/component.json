@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-scramble-in",
+  "category": "signature-micro",
+  "name": "FC Scramble In",
+  "zhName": "逐字解码",
+  "summary": "乱码逐步还原成单词，点击重播。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Scramble In",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/scramble-in.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

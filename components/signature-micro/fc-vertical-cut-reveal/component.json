@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-vertical-cut-reveal",
+  "category": "signature-micro",
+  "name": "FC Vertical Cut Reveal",
+  "zhName": "纵切显字",
+  "summary": "字母从底部逐个升起，点击重播。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Vertical Cut Reveal",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/vertical-cut-reveal.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

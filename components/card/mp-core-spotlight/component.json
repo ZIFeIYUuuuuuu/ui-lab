@@ -1,0 +1,22 @@
+{
+  "id": "card/mp-core-spotlight",
+  "category": "card",
+  "name": "Spotlight",
+  "zhName": "聚光卡片",
+  "summary": "移动指针，让光斑跟随指针照亮卡面。",
+  "scene": "micro",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Motion Primitives · Spotlight",
+    "upstreamUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/spotlight.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "spotlight.tsx",
+      "LICENCE.md"
+    ]
+  }
+}

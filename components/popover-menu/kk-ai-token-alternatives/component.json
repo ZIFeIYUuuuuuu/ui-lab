@@ -1,0 +1,27 @@
+{
+  "id": "popover-menu/kk-ai-token-alternatives",
+  "category": "popover-menu",
+  "name": "AI Token Alternatives",
+  "zhName": "备选词",
+  "summary": "切换回答中的备选词语",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Token Alternatives",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-token-alternatives.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-token-alternatives.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

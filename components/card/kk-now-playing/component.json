@@ -1,0 +1,39 @@
+{
+  "id": "card/kk-now-playing",
+  "category": "card",
+  "name": "Now Playing",
+  "zhName": "黑胶播放器",
+  "summary": "拖动黑胶唱片定位播放进度，切换曲目时唱臂随之移动。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Now Playing",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/now-playing.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "lucide-react",
+      "class-variance-authority"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "now-playing.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/1470770841072-f978cf4d019e.jpg",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "now-playing.tsx",
+      "primitives.ts"
+    ]
+  }
+}
