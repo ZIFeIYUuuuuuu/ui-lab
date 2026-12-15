@@ -1,0 +1,44 @@
+.r5album {
+  width: min(57vw, 64vh, 340px);
+  aspect-ratio: 1.27;
+  position: relative;
+  margin-bottom: 30px;
+  user-select: none;
+}
+.r5print,
+.r5print button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.r5print button {
+  border: none;
+  background: white;
+  padding: 3%;
+  border-radius: 5%;
+  box-shadow:
+    0 1px 3px #392a2026,
+    0 9px 25px #392a2029;
+  cursor: grab;
+  touch-action: none;
+}
+.r5print button:active {
+  cursor: grabbing;
+}
+.r5print img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4%;
+  pointer-events: none;
+}
+.r5album output {
+  position: absolute;
+  top: calc(100% + 38px);
+  width: 100%;
+  text-align: center;
+  color: #56524b;
+  font: 12px monospace;
+}

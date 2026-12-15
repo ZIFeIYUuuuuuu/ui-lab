@@ -1,0 +1,28 @@
+{
+  "id": "drawer/rep-family-morph-drawer",
+  "category": "drawer",
+  "name": "Family Morph Drawer",
+  "zhName": "钱包变形抽屉",
+  "summary": "在钱包选项、助记词说明与移除警告间切换。",
+  "scene": "micro",
+  "scenes": ["micro", "indie-landing"],
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Family Wallet",
+    "upstreamUrl": "https://family.co/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html", "demo.jsx"]
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "popover-menu/rep-inline-margin-note",
+  "category": "popover-menu",
+  "name": "Inline Margin Note",
+  "zhName": "行内展开批注",
+  "summary": "点按上标查阅注释与出处，按 Esc 回到正文。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tufte CSS",
+    "upstreamUrl": "https://edwardtufte.github.io/tufte-css/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

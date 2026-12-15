@@ -1,0 +1,39 @@
+{
+  "id": "gallery/rep-nano-banana-reveal",
+  "category": "gallery",
+  "name": "Nano Banana Reveal",
+  "zhName": "光雾显影",
+  "summary": "切换照片并在光雾消散前重复显影",
+  "scene": "ai-image",
+  "scenes": ["ai-image"],
+  "tier": "production",
+  "status": "implemented",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Gemini Nano Banana",
+    "upstreamUrl": "https://gemini.google.com/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "styles.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg"
+    ]
+  },
+  "acceptance": {
+    "checks": ["切换照片并在光雾消散前重复显影"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  }
+}

@@ -1,0 +1,96 @@
+.r5views {
+  width: min(82vw, 410px);
+  color: #242425;
+  font: 14px system-ui;
+  --unit: min(16.5vh, 80px);
+}
+.r5views nav {
+  display: flex;
+  background: #eaeaec;
+  padding: 3px;
+  border-radius: 10px;
+  margin: 0 auto 14px;
+  width: max-content;
+}
+.r5views button {
+  position: relative;
+  background: none;
+  border: none;
+  width: 70px;
+  height: 28px;
+  font: 500 13px system-ui;
+  color: #666;
+  cursor: pointer;
+}
+.r5views button[aria-pressed="true"] {
+  color: #111;
+}
+.r5views nav i {
+  position: absolute;
+  inset: 0;
+  background: white;
+  box-shadow: 0 1px 4px #0002;
+  border-radius: 8px;
+}
+.r5views span {
+  position: relative;
+}
+.r5views > div {
+  display: grid;
+  height: calc(4 * var(--unit));
+  align-content: center;
+}
+.r5views section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: var(--unit);
+  box-shadow: 0 1px #0001;
+}
+.r5views section div {
+  overflow: hidden;
+  height: 76%;
+  aspect-ratio: 1.45;
+}
+.r5views img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.r5views b {
+  font-weight: 550;
+  letter-spacing: -0.025em;
+}
+.r5views small {
+  margin-left: auto;
+  font: 11px monospace;
+  color: #868689;
+}
+.r5views .Grid {
+  grid-template-columns: 1fr 1fr;
+  column-gap: 14px;
+}
+.r5views .Grid section {
+  height: calc(2 * var(--unit));
+  flex-direction: column;
+  align-items: start;
+  gap: 4px;
+  box-shadow: none;
+}
+.r5views .Grid section div {
+  width: 100%;
+  height: calc(100% - 29px);
+  aspect-ratio: auto;
+}
+.r5views .Grid small {
+  display: none;
+}
+.r5views .Stack section {
+  height: calc(0.7 * var(--unit));
+  margin: 0 10%;
+}
+.r5views .Stack section div {
+  aspect-ratio: 1;
+  height: 65%;
+}

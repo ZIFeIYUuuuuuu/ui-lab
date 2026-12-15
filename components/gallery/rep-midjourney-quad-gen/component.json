@@ -1,0 +1,41 @@
+{
+  "id": "gallery/rep-midjourney-quad-gen",
+  "category": "gallery",
+  "name": "Midjourney Quad",
+  "zhName": "四宫格渐进生成",
+  "summary": "四张照片错峰去噪，点击放大并返回",
+  "scene": "ai-image",
+  "scenes": ["ai-image"],
+  "tier": "production",
+  "status": "implemented",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Midjourney",
+    "upstreamUrl": "https://www.midjourney.com/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "styles.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg"
+    ]
+  },
+  "acceptance": {
+    "checks": ["四张照片错峰去噪，点击放大并返回"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  }
+}

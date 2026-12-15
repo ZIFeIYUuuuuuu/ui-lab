@@ -1,0 +1,141 @@
+.r21 {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  font: 15px/1.5 system-ui;
+  color: #242622;
+  container-type: inline-size;
+  &,
+  & * {
+    box-sizing: border-box;
+  }
+  button {
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+  button:focus-visible {
+    outline: 2px solid #3494da;
+  }
+  background: #f7f6f2;
+  section {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: min(100%, 920px);
+    height: min(100%, 450px);
+    overflow: hidden;
+  }
+  article {
+    width: min(43%, 330px);
+    font: 17px/1.45 Georgia;
+  }
+  article div {
+    font: 14px system-ui;
+    padding: 11px 15px;
+    background: #eceae4;
+    border-radius: 15px;
+    margin: 0 0 22px auto;
+    width: fit-content;
+  }
+  p {
+    margin: 4px 0 17px;
+  }
+  article button,
+  header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dedcd5;
+    background: #fffefa;
+    border-radius: 13px;
+    padding: 14px;
+    width: 100%;
+    font: 500 14px system-ui;
+    box-shadow: 0 2px 4px #30180006;
+    text-align: left;
+  }
+  article button:hover {
+    border-color: #c68d74;
+  }
+  span {
+    flex: 1;
+  }
+  small {
+    display: block;
+    color: #817c74;
+    margin-top: 4px;
+    font-weight: 400;
+  }
+  aside {
+    position: absolute;
+    right: 3%;
+    width: 46%;
+    height: 90%;
+    background: white;
+    border: 1px solid #dedbd4;
+    box-shadow: 0 6px 20px #41280009;
+    outline: none;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  header {
+    padding: 8px;
+    border: 0;
+    border-bottom: 1px solid #eee;
+    border-radius: 0;
+    gap: 3px;
+  }
+  header button {
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    display: flex;
+  }
+  header button:last-child {
+    margin-left: auto;
+  }
+  header button:hover,
+  [aria-pressed="true"] {
+    background: #eeece7;
+  }
+  figure {
+    margin: auto;
+    width: min(80%, 27vh * 2, 260px);
+    color: #776f65;
+    font-size: 13px;
+  }
+  strong {
+    display: block;
+    font: 30px Georgia;
+    color: #302b27;
+  }
+  footer {
+    display: flex;
+    text-align: center;
+    font-size: 11px;
+  }
+  pre {
+    overflow: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin: 15px;
+    font: 12px/1.6 monospace;
+    color: #90462a;
+  }
+  @container (max-width:640px) {
+    article {
+      width: 75%;
+    }
+    aside {
+      width: 94%;
+    }
+    figure {
+      width: 235px;
+    }
+  }
+}

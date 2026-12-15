@@ -1,0 +1,28 @@
+{
+  "id": "slider/rep-rauno-scrub-ruler",
+  "category": "slider",
+  "name": "Scrub Ruler",
+  "zhName": "惯性刻度尺",
+  "summary": "横拖调节焦距，松手滑行并吸附整十刻度",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "ai-video"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Craft · Scrub Ruler",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "style.css",
+      "demo.html"
+    ]
+  }
+}

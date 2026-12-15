@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>行内拖拽数值</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <main>
+    <header>日常物理　/　照明<span>↔ 拖动数字</span></header>
+    <h1>一盏灯，一年用多少电？</h1>
+    <p
+      >每天亮 <button aria-label="小时"></button> 小时，把 60 瓦的灯换成
+      <button aria-label="瓦"></button> 瓦的灯，一年就能省下
+      <strong></strong>。</p
+    >
+    <section>
+      <div>原来的灯<i></i><output></output></div>
+      <div>换灯之后<i></i><output></output></div>
+    </section>
+  </main>
+  <script>
+    const inputs = [...document.querySelectorAll("button")];
+    const values = [12, 15];
+    function render() {
+      inputs.forEach((el, i) => (el.textContent = values[i]));
+      const usage = [60, values[1]].map((w) => w * values[0] * 0.365);
+      document.querySelector("strong").textContent =
+        (usage[0] - usage[1]).toFixed(1) + " 度电";
+      document.querySelectorAll("i").forEach((bar, i) => {
+        bar.style.transform = "scaleX(" + usage[i] / 525.6 + ")";
+        bar.nextElementSibling.textContent = usage[i].toFixed(1) + " 度";
+      });
+    }
+    inputs.forEach((el, i) => {
+      let start, x, moved;
+      function set(n) {
+        values[i] = Math.min(i ? 59 : 24, Math.max(1, n));
+        render();
+      }
+      el.onpointerdown = (e) => {
+        x = e.clientX;
+        start = values[i];
+        moved = false;
+        el.setPointerCapture(e.pointerId);
+      };
+      el.onpointermove = (e) => {
+        if (!el.hasPointerCapture(e.pointerId)) return;
+        if (Math.abs(e.clientX - x) > 3) moved = true;
+        set(start + Math.round((e.clientX - x) / 6));
+      };
+      el.onclick = (e) => {
+        if (!e.detail || !moved)
+          set(
+            values[i] + (e.detail && e.offsetX < el.offsetWidth / 2 ? -1 : 1),
+          );
+      };
+      el.onkeydown = (e) => {
+        if (e.key === "ArrowLeft" || e.key === "ArrowRight")
+          set(values[i] + (e.key === "ArrowLeft" ? -1 : 1));
+      };
+    });
+    render();
+  </script>
+</html>

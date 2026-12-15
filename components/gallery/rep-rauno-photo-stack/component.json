@@ -1,0 +1,32 @@
+{
+  "id": "gallery/rep-rauno-photo-stack",
+  "category": "gallery",
+  "name": "Photo Stack",
+  "zhName": "叠照相册",
+  "summary": "点击或左右抛出照片轮换栈顶",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "ai-image"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Craft · Photo Stack",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "style.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gallery/rep-skiper-expand-accordion",
+  "category": "gallery",
+  "name": "Expand Accordion",
+  "zhName": "展开画幅",
+  "summary": "悬停或点击窄幅照片，展开风景和标题。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "ai-image"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI · Expand Accordion",
+    "upstreamUrl": "https://skiper-ui.com/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

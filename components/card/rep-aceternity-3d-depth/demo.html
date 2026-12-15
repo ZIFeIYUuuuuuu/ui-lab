@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>3D Card Effect</title
+  ><link rel="stylesheet" href="./styles.css" />
+  <body>
+    <main>
+      <article>
+        <h1>Above the clouds</h1>
+        <p>Field notes from the high country.</p>
+        <img src="assets/alpine.jpg" alt="Forested alpine valley" />
+        <footer>
+          <small>ALPINE SERIES　/　01</small
+          ><button aria-pressed="false">Save　＋</button>
+        </footer>
+      </article>
+    </main>
+    <script type="module">
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)"),
+        $ = (s) => document.querySelector(s);
+      const area = $("main"),
+        card = $("article"),
+        save = $("button");
+      area.onpointermove = (e) => {
+        if (reduced.matches) return;
+        const r = area.getBoundingClientRect();
+        card.style.transform =
+          "rotateX(" +
+          (0.5 - (e.clientY - r.top) / r.height) * 20 +
+          "deg) rotateY(" +
+          ((e.clientX - r.left) / r.width - 0.5) * 24 +
+          "deg)";
+      };
+      area.onpointerleave = () => (card.style.transform = "");
+      save.onclick = () => {
+        const on = save.getAttribute("aria-pressed") === "false";
+        save.setAttribute("aria-pressed", on);
+        save.textContent = on ? "Saved　✓" : "Save　＋";
+      };
+    </script>
+  </body>
+</html>

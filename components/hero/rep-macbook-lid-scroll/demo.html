@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Macbook Scroll</title
+  ><link rel="stylesheet" href="./styles.css" />
+  <body>
+    <main>
+      <h1>Open to a new view.</h1>
+      <section>
+        <aside></aside>
+        <article>
+          <figure>
+            <img
+              alt="Lakeside cabin in the mountains"
+              src="assets/desktop.jpg"
+            />
+          </figure>
+          <div>PRO</div>
+        </article>
+      </section>
+      <footer>
+        <input type="range" aria-label="Lid opening" value="0" /><button>
+          Open lid
+        </button>
+      </footer>
+    </main>
+    <script type="module">
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)"),
+        $ = (s) => document.querySelector(s);
+      let frame;
+      const slider = $("input"),
+        btn = $("button");
+      function set(v) {
+        slider.value = v;
+        $("article").style.transform =
+          "rotateX(" + (-102 + 1.02 * v) + "deg) translateZ(-.24em)";
+        $("section").style.transform =
+          "scale(.85) translateY(" + -6 * (1 - v / 100) + "em)";
+        btn.textContent = v >= 50 ? "Close lid" : "Open lid";
+      }
+      set(0);
+      slider.oninput = () => {
+        cancelAnimationFrame(frame);
+        frame = 0;
+        set(+slider.value);
+      };
+      let target = 0;
+      btn.onclick = () => {
+        target = frame ? 100 - target : +slider.value >= 50 ? 0 : 100;
+        cancelAnimationFrame(frame);
+        const start = performance.now(),
+          from = +slider.value;
+        function tick() {
+          const t = reduced.matches
+            ? 1
+            : Math.min(1, (performance.now() - start) / 900);
+          set(from + ((target - from) * (1 - Math.cos(Math.PI * t))) / 2);
+          frame = t < 1 ? requestAnimationFrame(tick) : 0;
+        }
+        tick();
+      };
+    </script>
+  </body>
+</html>

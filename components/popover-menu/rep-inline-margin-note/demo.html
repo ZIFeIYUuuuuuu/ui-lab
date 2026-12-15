@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>行内展开批注</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <main>
+    <header>读诗　/　唐代<span>点按角标查看批注</span></header>
+    <h1>一座山，如何写得更静</h1>
+    <p
+      >王维写鹿柴，先让整座山空下来。“空山不见人，但闻人<span
+        >语响。”<button aria-expanded="false" aria-controls="note1"
+          >1</button
+        ></span
+      >人还没露面，声音已从林子深处传来。</p
+    >
+    <aside id="note1" inert
+      ><div
+        ><section
+          >“但”在这里是“只”的意思。诗人只听见话音，始终没有看见说话的人。<small
+            >01　王维《辋川集·鹿柴》前两句</small
+          ></section
+        ></div
+      ></aside
+    >
+    <p
+      >再读“返景入深林，复照青<span
+        >苔上。”<button aria-expanded="false" aria-controls="note2"
+          >2</button
+        ></span
+      >视线从整座山移到脚下。最后一点光，恰好落在青苔上。</p
+    >
+    <aside id="note2" inert
+      ><div
+        ><section
+          >“返景”指夕阳映照的光。读到“复照”时，不妨想象那束光穿过枝叶，落到林下的情景。<small
+            >02　王维《辋川集·鹿柴》后两句</small
+          ></section
+        ></div
+      ></aside
+    >
+  </main>
+  <script>
+    const marks = [...document.querySelectorAll("button")];
+    function openNote(target) {
+      for (const mark of marks) {
+        const active = target === mark;
+        const note = document.getElementById(
+          mark.getAttribute("aria-controls"),
+        );
+        mark.setAttribute("aria-expanded", active);
+        note.classList.toggle("open", active);
+        note.inert = !active;
+      }
+    }
+    for (const mark of marks) {
+      mark.onclick = () =>
+        openNote(mark.getAttribute("aria-expanded") === "true" ? null : mark);
+    }
+    document.onkeydown = (e) => {
+      if (e.key === "Escape") {
+        document.querySelector("[aria-expanded=true]")?.focus();
+        openNote(null);
+      }
+    };
+  </script>
+</html>

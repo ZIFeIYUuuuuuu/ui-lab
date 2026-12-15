@@ -1,0 +1,22 @@
+{
+  "id": "navigation/rep-floating-toc-ring",
+  "category": "navigation",
+  "name": "Floating Contents",
+  "zhName": "环形阅读进度目录",
+  "summary": "追踪章节和进度，展开悬浮目录跳转。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "The New York Times",
+    "upstreamUrl": "https://www.nytimes.com/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

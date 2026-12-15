@@ -1,0 +1,22 @@
+{
+  "id": "signature-micro/rep-timeline-zoom",
+  "category": "signature-micro",
+  "name": "Timeline Zoom",
+  "zhName": "缩放大事记",
+  "summary": "切换年月与季度刻度，点选里程碑查看发布记录。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Linear · Timeline Zoom",
+    "upstreamUrl": "https://linear.app/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

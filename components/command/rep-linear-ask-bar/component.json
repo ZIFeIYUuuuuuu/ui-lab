@@ -1,0 +1,27 @@
+{
+  "id": "command/rep-linear-ask-bar",
+  "category": "command",
+  "name": "Linear Ask Bar",
+  "zhName": "项目提问栏",
+  "summary": "搜索项目问题并展开对应任务。",
+  "scene": "ai-chat",
+  "scenes": ["ai-chat", "micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Linear",
+    "upstreamUrl": "https://linear.app/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

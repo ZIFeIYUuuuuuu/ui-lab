@@ -1,0 +1,27 @@
+{
+  "id": "toolbar/rep-linear-bulk-bar",
+  "category": "toolbar",
+  "name": "Linear Bulk Bar",
+  "zhName": "任务批量操作栏",
+  "summary": "多选任务后更新状态或归档。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Linear",
+    "upstreamUrl": "https://linear.app/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,57 @@
+.r5work {
+  width: min(82vw, 610px);
+  position: relative;
+  border-top: 1px solid #222;
+}
+.r5work button {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid #2223;
+  width: 100%;
+  height: min(19vh, 95px);
+  font: 500 clamp(30px, 6vw, 52px)/1 system-ui;
+  letter-spacing: -0.065em;
+  padding: 0;
+  color: #181817;
+  cursor: crosshair;
+  transition: color 0.2s;
+}
+.r5work:has([data-active="true"]) button[data-active="false"] {
+  color: #aaa9a4;
+}
+.r5work small {
+  font: 11px monospace;
+  letter-spacing: 0;
+  margin-right: 6%;
+}
+.r5work span {
+  margin-left: auto;
+  font-size: 0.65em;
+}
+.r5work div {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 41%;
+  aspect-ratio: 4/3;
+  pointer-events: none;
+  box-shadow: 0 10px 22px #0003;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.r5work img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.15s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .r5work img,
+  .r5work button {
+    transition: none;
+  }
+}

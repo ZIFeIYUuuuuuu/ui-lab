@@ -1,0 +1,22 @@
+{
+  "id": "card/rep-aceternity-3d-depth",
+  "category": "card",
+  "name": "3D Card Effect",
+  "zhName": "景深摄影卡",
+  "summary": "移动指针让山峰照片、标题与收藏按钮分层浮起。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "3D Card Effect",
+    "upstreamUrl": "https://ui.aceternity.com/components/3d-card-effect",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

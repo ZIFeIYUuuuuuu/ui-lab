@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+button {
+  cursor: pointer;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  background: none;
+  padding: 0;
+}
+main {
+  font: 14px system-ui;
+}
+button:focus-visible {
+  outline: 2px solid #8e96ff;
+  outline-offset: -3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+main {
+  width: min(88vw, 410px);
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  color: #102849;
+  box-shadow:
+    0 16px 45px #18365f18,
+    0 2px 5px #18365f12;
+}
+main:before {
+  content: "";
+  display: block;
+  height: clamp(50px, 16vh, 98px);
+  background:
+    radial-gradient(ellipse at 45% 120%, #ffad4a, transparent 44%),
+    radial-gradient(ellipse at 29% 90%, #fd57bd, transparent 52%),
+    linear-gradient(115deg, #412ac8, #827fff 40%, #39daf8 68%, #635bff);
+  background-size: 175% 160%;
+  animation: tide 6s ease-in-out infinite alternate;
+}
+@keyframes tide {
+  to {
+    background-position: 95% 100%;
+  }
+}
+header,
+section {
+  display: flex;
+  align-items: center;
+  margin: clamp(15px, 5vh, 28px) 7%;
+}
+header {
+  justify-content: space-between;
+  font-size: 22px;
+  letter-spacing: -0.04em;
+}
+nav {
+  position: relative;
+  display: flex;
+  padding: 4px;
+  background: #edf2fa;
+  border-radius: 22px;
+}
+nav:before {
+  content: "";
+  position: absolute;
+  background: white;
+  inset: 4px auto 4px 4px;
+  width: calc(50% - 4px);
+  border-radius: 20px;
+  box-shadow: 0 2px 5px #18365f25;
+  transform: translateX(var(--offset));
+  transition: 0.5s cubic-bezier(0.22, 1.45, 0.35, 1);
+}
+button {
+  position: relative;
+  font: 600 12px system-ui;
+  width: min(18vw, 78px);
+  height: 29px;
+}
+[aria-pressed="true"] {
+  color: #6255ec;
+}
+section {
+  font: 600 56px/1 system-ui;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 10px;
+}
+div {
+  height: 1em;
+  overflow: hidden;
+}
+span {
+  display: block;
+  transition: transform 0.48s cubic-bezier(0.2, 0.8, 0.24, 1);
+}
+b {
+  font-size: 34px;
+}
+small,
+footer {
+  font: 14px system-ui;
+  color: #62748c;
+}
+small {
+  margin: 18px 0 0 7px;
+}
+em {
+  margin-left: auto;
+  font: 600 12px system-ui;
+  background: #eef3fa;
+  color: #62748c;
+  border-radius: 20px;
+  padding: 6px 10px;
+  transition: 0.35s;
+}
+em[data-on="true"] {
+  background: #caf8e6;
+  color: #00785b;
+  transform: scale(1.06);
+}
+footer {
+  margin: 0 7% 7%;
+}

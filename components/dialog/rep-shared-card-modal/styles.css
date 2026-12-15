@@ -1,0 +1,113 @@
+.scm {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  font:
+    500 15px -apple-system,
+    BlinkMacSystemFont,
+    system-ui,
+    sans-serif;
+  color: #22242a;
+  background: #f3f4f6;
+  position: relative;
+  isolation: isolate;
+}
+.scm,
+.scm * {
+  box-sizing: border-box;
+}
+.scm button {
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+.scm button:focus-visible {
+  outline: 3px solid #739bff;
+  outline-offset: -3px;
+}
+.scm {
+  background: #eeede8;
+  overflow: hidden;
+}
+.scm .cover,
+.scm article {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 24px -8px #25352f55;
+  background: white;
+  text-align: left;
+}
+.scm .cover {
+  width: min(300px, 76vw);
+  height: min(315px, 76vh);
+  color: white;
+}
+.scm img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+.scm .cover:after {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background: linear-gradient(transparent 35%, #0b201fcc);
+}
+.scm span,
+.scm .cover strong {
+  position: absolute;
+  left: 21px;
+  z-index: 1;
+  bottom: 20px;
+}
+.scm span {
+  bottom: 56px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+.scm strong {
+  font:
+    normal 29px/1.1 Georgia,
+    serif;
+  letter-spacing: -1px;
+}
+.scm i,
+.scm article button {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  background: #fffe;
+  border-radius: 50%;
+  color: #182521;
+}
+.scm .shade {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.scm article {
+  width: min(510px, 92vw);
+  touch-action: none;
+}
+.scm article img {
+  height: min(310px, 52vh);
+}
+.scm footer {
+  padding: clamp(12px, 4vh, 23px) 22px;
+}
+.scm p {
+  font: 400 clamp(13px, 3vh, 15px)/1.42 system-ui;
+  color: #606761;
+  margin: 6px 0 0;
+}

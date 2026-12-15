@@ -1,0 +1,27 @@
+{
+  "id": "signature-micro/rep-arc-dia-scan",
+  "category": "signature-micro",
+  "name": "Arc Dia Scan",
+  "zhName": "网页扫描摘要",
+  "summary": "扫描文章并提取三段首句。",
+  "scene": "ai-chat",
+  "scenes": ["ai-chat", "editorial"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Arc",
+    "upstreamUrl": "https://arc.net/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

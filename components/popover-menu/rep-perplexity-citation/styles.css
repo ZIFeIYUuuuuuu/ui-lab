@@ -1,0 +1,103 @@
+.r20 {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  font: 15px/1.5 system-ui;
+  color: #242622;
+
+  &,
+  & * {
+    box-sizing: border-box;
+  }
+  button {
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+  button:focus-visible {
+    outline: 2px solid #3494da;
+  }
+  background: #fcfcf9;
+  article {
+    width: min(540px, 87%);
+    position: relative;
+    font-size: clamp(15px, 2.3cqw, 18px);
+    line-height: 1.8;
+  }
+  h2 {
+    font: 500 1.65em Georgia;
+    margin: 0 0 18px;
+    letter-spacing: -0.035em;
+  }
+  small,
+  header,
+  footer {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #187575;
+    font-weight: 550;
+    margin-bottom: 9px;
+  }
+  span {
+    white-space: nowrap;
+  }
+  span button {
+    background: #e8eeeb;
+    border-radius: 6px;
+    font: 500 12px/20px system-ui;
+    margin-left: 4px;
+    padding: 0 5px;
+    color: #446662;
+  }
+  button:hover,
+  button[aria-expanded="true"] {
+    background: #cae9e5;
+  }
+  aside {
+    position: fixed;
+    top: 50%;
+    translate: -50% 0;
+    left: 50%;
+    width: min(335px, 100%);
+    background: white;
+    border: 1px solid #dddeda;
+    border-radius: 17px;
+    padding: 9px 13px;
+    box-shadow: 0 10px 32px #1c37351c;
+    font: 13px/1.35 system-ui;
+    color: #626761;
+  }
+  header,
+  footer {
+    font-size: 12px;
+    color: #555;
+  }
+  footer {
+    margin: 4px 0 0;
+  }
+  aside button {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+  }
+  aside button:first-of-type {
+    margin-left: auto;
+  }
+  b {
+    color: white;
+    padding: 2px 7px;
+    border-radius: 50%;
+  }
+  strong {
+    display: block;
+    font-size: 16px;
+    color: #212621;
+    margin: 6px 0;
+  }
+}

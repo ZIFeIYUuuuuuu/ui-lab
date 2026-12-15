@@ -2,9 +2,9 @@ import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
 
 const $ = selector => document.querySelector(selector);
-const sources = {"open-source":"开源复用"};
+const sources = {"open-source":"开源复用", replicated:"旗舰复刻"};
 const libraries = new Map([
-  ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"],
+  ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"], ["replicated", "旗舰复刻"],
   ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"],
   ["ai-elements", "AI Elements"], ["prompt-kit", "Prompt Kit"],
   ["dinggao-ui", "Dinggao UI"], ["npm", "npm 真包"],
@@ -19,6 +19,7 @@ function originOf({source}) {
   return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");
 }
 function libraryOf(item) {
+  if (item.source?.type === "replicated") return "replicated";
   const name = originOf(item);
   if (item.source.type === "open-source" && (packageSources.has(name) || name.startsWith("@radix-ui/"))) return "npm";
   return name.toLowerCase().replaceAll(" ", "-");
@@ -126,7 +127,7 @@ async function init() {
   const search = $("#query");
   search.value = params.get("q") || "";
   const { groups, categories, items: allItems } = await loadCatalog();
-  const featured = allItems.filter(item => item.featured && item.source.type === "open-source");
+  const featured = allItems.filter(item => item.featured && Object.hasOwn(sources, item.source?.type));
   const pools = { signature: featured.filter(item => isSignature(item.id)), featured };
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
@@ -141,7 +142,11 @@ async function init() {
     button.dataset.lib = id;
     const count = element("span", "");
     button.append(count);
-    button.onclick = () => { lib = id; render(); };
+    button.onclick = () => {
+      lib = id;
+      if (id === "replicated") tier = "featured";
+      render();
+    };
     $("#libraries").append(button);
     return {id, button, count};
   });
@@ -175,6 +180,8 @@ async function init() {
     $("#scenes").append(button);
     return {name, button, count};
   });
+  $("#scope [data-tier=featured]").textContent = "全部组件";
+  $("#libraries").setAttribute("aria-label", "来源库筛选");
   const tierButtons = document.querySelectorAll("#scope button");
   const broaden = $("#broaden");
   function selectTier(value) {
@@ -319,7 +326,9 @@ async function init() {
       totals.set(id, (totals.get(id) || 0) + 1);
     }
     for (const {id, button, count} of libraryButtons) {
-      const total = id ? totals.get(id) || 0 : eligible.length;
+      const total = id === "replicated" && tier === "signature" && lib !== id
+        ? featured.filter(item => libraryOf(item) === id && matchesSearch(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active))).length
+        : id ? totals.get(id) || 0 : eligible.length;
       count.textContent = total;
       button.disabled = !!id && !total && id !== lib;
       button.setAttribute("aria-pressed", String(id === lib));
@@ -343,7 +352,7 @@ async function init() {
       ? featured.filter(item => inLibrary(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active)) && matchesSearch(item)).length
       : 0;
     broaden.hidden = !extra;
-    broaden.textContent = extra ? `在全部开源组件中查看 ${extra} 个结果` : "";
+    broaden.textContent = extra ? `在全部组件中查看 ${extra} 个结果` : "";
     $("#count").textContent = `${matches.length} 个组件`;
     renderGrid(matches);
   }

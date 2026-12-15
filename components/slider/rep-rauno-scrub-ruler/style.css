@@ -1,0 +1,64 @@
+.r5dial {
+  width: min(86vw, 560px);
+  background: #141416;
+  color: white;
+  text-align: center;
+  user-select: none;
+  touch-action: none;
+  cursor: ew-resize;
+  font: 500 clamp(54px, 9vw, 76px)/1.2 system-ui;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.055em;
+}
+.r5dial small {
+  display: block;
+  color: #99999e;
+  font: 11px monospace;
+  letter-spacing: 0.16em;
+  margin-bottom: 10px;
+}
+.r5dial sup {
+  position: absolute;
+  font: 15px system-ui;
+  color: #aaa;
+  margin: 12px 6px;
+  letter-spacing: 0;
+}
+.r5dial section {
+  height: 78px;
+  margin-top: 25px;
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(90deg, transparent, #000 16% 84%, transparent);
+}
+.r5dial article {
+  position: absolute;
+  left: 50%;
+  top: 9px;
+}
+.r5dial i {
+  position: absolute;
+  width: 1px;
+  background: #77777c;
+}
+.r5dial i:nth-child(5n + 1) {
+  background: #ddd;
+}
+.r5dial span {
+  position: absolute;
+  top: 44px;
+  transform: translateX(-50%);
+  font: 13px monospace;
+  color: #bbb;
+  letter-spacing: 0;
+}
+.r5dial section:after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 1.5px);
+  width: 3px;
+  top: 0;
+  height: 47px;
+  border-radius: 3px;
+  background: #ff6426;
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hero/rep-macbook-lid-scroll",
+  "category": "hero",
+  "name": "Macbook Scroll",
+  "zhName": "笔记本掀盖展示",
+  "summary": "拖动滑杆或点击按钮控制屏幕开合。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Macbook Scroll",
+    "upstreamUrl": "https://ui.aceternity.com/components/macbook-scroll",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

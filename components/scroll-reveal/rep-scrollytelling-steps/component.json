@@ -1,0 +1,22 @@
+{
+  "id": "scroll-reveal/rep-scrollytelling-steps",
+  "category": "scroll-reveal",
+  "name": "Scrollytelling Steps",
+  "zhName": "滚动分步图解",
+  "summary": "滚动或点选段落，观察树冠覆盖变化。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "The Pudding",
+    "upstreamUrl": "https://pudding.cool/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

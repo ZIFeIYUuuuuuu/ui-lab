@@ -1,0 +1,34 @@
+{
+  "id": "dialog/rep-shared-card-modal",
+  "category": "dialog",
+  "name": "Shared Card Modal",
+  "zhName": "湖畔摄影详情卡",
+  "summary": "展开照片阅读简介，下拉、关闭或按 Esc 归位。",
+  "scene": "indie-landing",
+  "scenes": ["indie-landing", "micro"],
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Emil Kowalski · Shared Layout",
+    "upstreamUrl": "https://animations.dev/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html",
+      "demo.jsx",
+      "assets/lake.jpg"
+    ]
+  },
+  "status": "implemented"
+}

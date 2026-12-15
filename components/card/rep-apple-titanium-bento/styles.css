@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  font:
+    min(3vw, 3vh) -apple-system,
+    BlinkMacSystemFont,
+    Arial,
+    sans-serif;
+  color: #161617;
+  background: #f5f5f7;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+}
+h1,
+p {
+  margin: 0;
+}
+button:active {
+  scale: 0.97;
+}
+body {
+  background: #060607;
+  color: #eeeae5;
+}
+main {
+  width: min(90vw, 46em);
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.35em;
+}
+h1 {
+  font-size: 1.95em;
+  letter-spacing: -0.05em;
+}
+nav {
+  background: #232324;
+  border-radius: 2em;
+  padding: 0.3em;
+}
+button {
+  border-radius: 2em;
+  padding: 0.7em 1.2em;
+  background: none;
+  color: #aaa;
+}
+button[aria-pressed="true"] {
+  color: #161515;
+  background: #edeae7;
+}
+section {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  gap: 0.85em;
+}
+article {
+  position: relative;
+  isolation: isolate;
+  border-radius: 1.5em;
+  background:
+    radial-gradient(
+      12em at var(--x, -500px) var(--y, -500px),
+      #ffe6c9,
+      transparent
+    ),
+    linear-gradient(140deg, #686460, #272629 55%, #464546);
+  padding: 1.6em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.4em;
+  height: 10.8em;
+}
+article:before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background:
+    radial-gradient(
+      14em at var(--x, -500px) var(--y, -500px),
+      #e7c39829,
+      transparent
+    ),
+    linear-gradient(125deg, #242222, #101011 80%);
+  z-index: -1;
+}
+article:first-child {
+  grid-row: span 2;
+  height: auto;
+  align-items: center;
+}
+b {
+  font-size: 3.6em;
+  letter-spacing: -0.07em;
+  background: linear-gradient(110deg, #fff, #b5a797);
+  background-clip: text;
+  color: transparent;
+}
+span {
+  color: #bdb8b1;
+  font-weight: 500;
+}
+strong {
+  width: 3.15em;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 0.45em;
+  font-size: 3em;
+  letter-spacing: -0.07em;
+  background:
+    repeating-linear-gradient(87deg, #ffffff08 0 1px, transparent 1px 3px),
+    linear-gradient(130deg, #373431, #a49b91 26%, #403e3c 55%, #1c1b1b);
+  box-shadow:
+    inset 0 0 0 1px #efe2ca88,
+    0 0 0 0.09em #171617,
+    0 0 0 0.12em #877f77,
+    0 0.3em 0.8em #0008;
+  margin-bottom: 0.45em;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

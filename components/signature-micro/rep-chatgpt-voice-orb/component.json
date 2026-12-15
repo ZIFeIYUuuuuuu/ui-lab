@@ -1,0 +1,27 @@
+{
+  "id": "signature-micro/rep-chatgpt-voice-orb",
+  "category": "signature-micro",
+  "name": "Voice Orb",
+  "zhName": "流体声波球",
+  "summary": "切换四种语音状态，连续调整波纹振幅和速度。",
+  "scene": "ai-chat",
+  "scenes": ["ai-chat", "micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "ChatGPT",
+    "upstreamUrl": "https://chatgpt.com/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "demo.html", "demo.jsx", "styles.css"]
+  },
+  "status": "implemented"
+}

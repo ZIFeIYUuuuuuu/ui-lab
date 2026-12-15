@@ -1,0 +1,23 @@
+{
+  "id": "gallery/rep-apple-cards-carousel",
+  "category": "gallery",
+  "name": "Apple Cards Carousel",
+  "zhName": "旅行摄影画廊",
+  "summary": "左右浏览四张风景卡，展开阅读拍摄笔记，按 Esc 返回。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "ai-image"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Apple Cards Carousel",
+    "upstreamUrl": "https://www.apple.com/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

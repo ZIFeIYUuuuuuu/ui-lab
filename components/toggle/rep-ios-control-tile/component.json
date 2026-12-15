@@ -1,0 +1,28 @@
+{
+  "id": "toggle/rep-ios-control-tile",
+  "category": "toggle",
+  "name": "iOS Control Tile",
+  "zhName": "控制中心亮度砖块",
+  "summary": "点击展开亮度面板，拖动调节后再次点击收起。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Apple iOS Control Center",
+    "upstreamUrl": "https://www.apple.com/ios/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html", "demo.jsx"]
+  },
+  "status": "implemented"
+}

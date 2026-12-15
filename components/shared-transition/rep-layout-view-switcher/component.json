@@ -1,0 +1,32 @@
+{
+  "id": "shared-transition/rep-layout-view-switcher",
+  "category": "shared-transition",
+  "name": "View Switcher",
+  "zhName": "相册视图切换",
+  "summary": "在列表、网格与紧凑视图中连续重排照片和标题",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Craft · View Switcher",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "style.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg"
+    ]
+  }
+}

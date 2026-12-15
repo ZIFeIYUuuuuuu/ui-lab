@@ -1,0 +1,115 @@
+.fam {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  font:
+    500 15px -apple-system,
+    BlinkMacSystemFont,
+    system-ui,
+    sans-serif;
+  color: #22242a;
+  background: #f3f4f6;
+  position: relative;
+  isolation: isolate;
+}
+.fam,
+.fam * {
+  box-sizing: border-box;
+}
+.fam button {
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+.fam button:focus-visible {
+  outline: 3px solid #739bff;
+  outline-offset: -3px;
+}
+.fam {
+  align-items: end;
+  padding: 0 12px clamp(12px, 6vh, 36px);
+  background: radial-gradient(ellipse at top, #f4f7fc, #d9dfe9);
+}
+.fam article {
+  background: white;
+  width: min(350px, 100%);
+  border-radius: 30px;
+  box-shadow:
+    0 12px 32px #28354c1c,
+    0 2px 4px #28354c0d;
+  position: relative;
+  overflow: hidden;
+}
+.fam article > div {
+  padding: 18px;
+  width: 100%;
+  text-align: center;
+}
+.fam [inert] {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.fam h2,
+.fam button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 650;
+  justify-content: center;
+}
+.fam h2 {
+  font-size: 19px;
+  letter-spacing: -0.6px;
+  margin: 3px 0 16px;
+}
+.fam button {
+  background: #f5f6f8;
+  border-radius: 17px;
+  width: 100%;
+  height: 47px;
+  margin-top: 6px;
+  padding: 0 14px;
+}
+.fam button:active {
+  background: #e9ebef;
+}
+.fam button svg {
+  width: 20px;
+}
+.fam button svg:nth-child(2) {
+  margin-left: auto;
+  opacity: 0.4;
+}
+.fam .danger,
+.fam strong {
+  color: #e74050;
+}
+.fam .back {
+  position: absolute;
+  top: 11px;
+  left: 15px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+}
+.fam p {
+  color: #717581;
+  line-height: 1.45;
+  margin: 0 6px;
+  font-size: 14px;
+}
+.fam strong {
+  display: block;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.fam .confirm {
+  background: #296bff;
+  color: white;
+  margin-top: 18px;
+  border-radius: 24px;
+}

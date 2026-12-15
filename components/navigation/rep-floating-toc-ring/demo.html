@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>环形阅读进度目录</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <article>
+    <main>
+      <header>自然随笔　/　海岸<span>共三章</span></header>
+      <h1>潮水退去以后</h1>
+      <section
+        ><h2>一　水线</h2>
+        <p
+          >清晨六点，码头的石阶比昨晚多出了四级。最后一级尚未完全露面，海水在石缝间进进出出，像一口缓慢的呼吸。</p
+        >
+        <p
+          >我把昨天的照片翻出来。那只系在铁环上的小船，昨晚几乎与我平视。现在要探出半个身子，才能看见船底的一汪积水。</p
+        >
+        <p
+          >石壁上留着细细的白线。浪花刚好够到那里，又在下一秒碎成了泡沫。</p
+        ></section
+      >
+      <section
+        ><h2>二　潮池</h2>
+        <p
+          >礁石背后，海水退到一半便停了下来。岩窝盛着一小片天，云影缓缓划过水底细碎的砂砾。</p
+        >
+        <p
+          >我蹲下身，看见一只空螺壳沿石壁向上走。它在一根海草旁停住，露出两根触须，又迅速缩了回去。</p
+        >
+        <p>等我站起来，影子离开了水面，那只小小的寄居蟹才继续赶路。</p></section
+      >
+      <section
+        ><h2>三　归潮</h2>
+        <p
+          >午后，第一股海水从石缝里漫了进来。两个相邻的潮池之间，先是架起一条窄窄的水桥，随后连成了一片。</p
+        >
+        <p
+          >风把码头上的绳索吹得啪啪作响。船头转了个方向，石阶在脚下一层层消失。</p
+        >
+        <p>再过一会儿，我走过的路便只剩水面上一道微微发亮的波纹。</p></section
+      >
+    </main>
+  </article>
+  <nav>
+    <button
+      id="toggle"
+      aria-expanded="false"
+      aria-controls="chapters"
+      aria-label="章节目录"
+    >
+      <svg
+        width="21"
+        height="21"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke-width="2"
+      >
+        <circle cx="12" cy="12" r="10" stroke="#666" />
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+          stroke="white"
+          pathLength="100"
+          stroke-dasharray="100"
+        />
+      </svg>
+      <span></span><output></output>☰</button
+    >
+    <aside id="chapters"></aside>
+  </nav>
+  <script>
+    const reader = document.querySelector("article");
+    const trigger = document.querySelector("#toggle");
+    const sections = [...document.querySelectorAll("section")];
+    function expand(value) {
+      trigger.setAttribute("aria-expanded", value);
+      document.querySelector("aside").inert = !value;
+      if (!value) trigger.focus({ preventScroll: true });
+    }
+    trigger.onclick = () =>
+      expand(trigger.getAttribute("aria-expanded") === "false");
+    document.onkeydown = (e) => {
+      if (e.key === "Escape") expand(false);
+    };
+    reader.onclick = () => expand(false);
+    const links = sections.map((section) => {
+      const link = document.createElement("button");
+      link.textContent = section.firstChild.textContent;
+      link.onclick = () => {
+        expand(false);
+        reader.scrollTo(0, section.offsetTop);
+      };
+      document.querySelector("aside").append(link);
+      return link;
+    });
+    function update() {
+      const percent = Math.round(
+        (reader.scrollTop * 100) / (reader.scrollHeight - reader.clientHeight),
+      );
+      document.querySelector("output").textContent = percent + "%";
+      document.querySelector("circle:last-child").style.strokeDashoffset =
+        100 - percent;
+      const current = Math.max(
+        0,
+        sections.findLastIndex((s) => s.offsetTop <= reader.scrollTop + 15),
+      );
+      links.forEach((link, i) =>
+        link.setAttribute("aria-current", current === i),
+      );
+      trigger.querySelector("span").textContent = links[current].textContent;
+    }
+    reader.onscroll = window.onresize = update;
+    update();
+  </script>
+</html>

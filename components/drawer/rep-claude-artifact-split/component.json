@@ -1,0 +1,27 @@
+{
+  "id": "drawer/rep-claude-artifact-split",
+  "category": "drawer",
+  "name": "Artifact Split",
+  "zhName": "作品分屏",
+  "summary": "打开作品分屏，在图表预览与源码间切换。",
+  "scene": "ai-chat",
+  "scenes": ["ai-chat"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Claude",
+    "upstreamUrl": "https://claude.ai/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "demo.html", "demo.jsx", "styles.css"]
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "signature-micro/rep-tangle-draggable-text",
+  "category": "signature-micro",
+  "name": "Draggable Text",
+  "zhName": "行内拖拽数值",
+  "summary": "拖动功率和照明时长，对比两种灯泡的年耗电量。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Bret Victor · Tangle",
+    "upstreamUrl": "http://worrydream.com/Tangle/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

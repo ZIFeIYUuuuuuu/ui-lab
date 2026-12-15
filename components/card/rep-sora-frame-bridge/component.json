@@ -1,0 +1,39 @@
+{
+  "id": "card/rep-sora-frame-bridge",
+  "category": "card",
+  "name": "Sora Frame Bridge",
+  "zhName": "首尾帧运镜",
+  "summary": "交换首尾帧，切换运镜并预览过渡",
+  "scene": "ai-video",
+  "scenes": ["ai-video"],
+  "tier": "production",
+  "status": "implemented",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Sora",
+    "upstreamUrl": "https://sora.com/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "styles.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg"
+    ]
+  },
+  "acceptance": {
+    "checks": ["交换首尾帧，切换运镜并预览过渡"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  }
+}

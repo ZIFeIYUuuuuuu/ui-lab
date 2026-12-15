@@ -1,0 +1,27 @@
+{
+  "id": "navigation/rep-vercel-breadcrumb-switcher",
+  "category": "navigation",
+  "name": "Vercel Breadcrumb Switcher",
+  "zhName": "工作区路径切换",
+  "summary": "按团队、项目与分支搜索切换。",
+  "scene": "micro",
+  "scenes": ["micro", "indie-landing"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Vercel",
+    "upstreamUrl": "https://vercel.com/geist",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "scroll-reveal/rep-skiper-sticky-stack",
+  "category": "scroll-reveal",
+  "name": "Sticky Stack",
+  "zhName": "景深叠卡",
+  "summary": "滚动浏览四张风景明信片，或用侧边圆点跳转。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI · Sticky Stack",
+    "upstreamUrl": "https://skiper-ui.com/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

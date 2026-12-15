@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Apple Titanium Bento</title
+  ><link rel="stylesheet" href="./styles.css" />
+  <body>
+    <main>
+      <header>
+        <h1>Titanium. Pro.</h1>
+        <nav>
+          <button aria-pressed="true">M3 Pro</button
+          ><button aria-pressed="false">M3 Max</button>
+        </nav>
+      </header>
+      <section>
+        <article><strong>M3</strong><b>12</b><span>CPU cores</span></article>
+        <article><b>18</b><span>GPU cores</span></article>
+        <article><b>36 GB</b><span>Unified memory</span></article>
+      </section>
+    </main>
+    <script type="module">
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)"),
+        $ = (s) => document.querySelector(s);
+      const tiles = document.querySelectorAll("article"),
+        buttons = document.querySelectorAll("button"),
+        numbers = [...document.querySelectorAll("b")];
+      let frame;
+      $("section").onpointermove = (e) =>
+        tiles.forEach((t) => {
+          let r = t.getBoundingClientRect();
+          t.style.setProperty("--x", e.clientX - r.left + "px");
+          t.style.setProperty("--y", e.clientY - r.top + "px");
+        });
+      $("section").onpointerleave = () =>
+        tiles.forEach((t) => t.style.removeProperty("--x"));
+      buttons.forEach(
+        (btn, i) =>
+          (btn.onclick = () => {
+            buttons.forEach((b) => b.setAttribute("aria-pressed", b === btn));
+            cancelAnimationFrame(frame);
+            let start = performance.now(),
+              from = numbers.map((n) => parseInt(n.textContent)),
+              to = i ? [16, 40, 128] : [12, 18, 36];
+            function tick() {
+              let p = reduced.matches
+                ? 1
+                : Math.min(1, (performance.now() - start) / 520);
+              numbers.forEach(
+                (n, j) =>
+                  (n.textContent =
+                    Math.round(to[j] + (from[j] - to[j]) * (1 - p) ** 3) +
+                    (j === 2 ? " GB" : "")),
+              );
+              if (p < 1) frame = requestAnimationFrame(tick);
+            }
+            tick();
+          }),
+      );
+    </script>
+  </body>
+</html>

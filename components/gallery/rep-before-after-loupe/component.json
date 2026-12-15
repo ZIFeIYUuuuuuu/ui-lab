@@ -1,0 +1,33 @@
+{
+  "id": "gallery/rep-before-after-loupe",
+  "category": "gallery",
+  "name": "Before & After Loupe",
+  "zhName": "调色对比放大镜",
+  "summary": "拖动分界线或使用方向键，放大检查调色细节",
+  "scene": "ai-image",
+  "scenes": ["ai-image", "indie-landing"],
+  "tier": "production",
+  "status": "implemented",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Apple",
+    "upstreamUrl": "https://www.apple.com/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["Index.jsx", "styles.css", "demo.html", "assets/0.jpg"]
+  },
+  "acceptance": {
+    "checks": ["拖动分界线或使用方向键，放大检查调色细节"],
+    "keyboardAccessible": true,
+    "reducedMotion": true
+  }
+}

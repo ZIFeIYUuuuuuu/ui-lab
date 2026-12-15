@@ -1,0 +1,27 @@
+{
+  "id": "popover-menu/rep-perplexity-citation",
+  "category": "popover-menu",
+  "name": "Inline Sources",
+  "zhName": "行内引用预览",
+  "summary": "悬停预览，点击固定，在浮卡中切换三个来源。",
+  "scene": "ai-chat",
+  "scenes": ["ai-chat", "editorial"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Perplexity",
+    "upstreamUrl": "https://www.perplexity.ai/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "demo.html", "demo.jsx", "styles.css"]
+  },
+  "status": "implemented"
+}

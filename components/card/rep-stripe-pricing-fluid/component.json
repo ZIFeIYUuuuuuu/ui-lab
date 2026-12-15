@@ -1,0 +1,21 @@
+{
+  "id": "card/rep-stripe-pricing-fluid",
+  "category": "card",
+  "name": "Fluid Pricing",
+  "zhName": "流光定价",
+  "summary": "在月付和年付间切换，查看逐位滚动的价格和折扣。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Stripe · Fluid Pricing",
+    "upstreamUrl": "https://stripe.com/",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

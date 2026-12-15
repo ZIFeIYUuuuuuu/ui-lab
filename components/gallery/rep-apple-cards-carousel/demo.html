@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Apple Cards Carousel</title
+  ><link rel="stylesheet" href="./styles.css" />
+  <body>
+    <main>
+      <h1>Explore the outdoors.</h1>
+      <section></section>
+      <nav>
+        <button aria-label="Previous">‹</button
+        ><button aria-label="Next">›</button>
+      </nav>
+    </main>
+    <dialog><button aria-label="Close">×</button></dialog>
+    <script type="module">
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)"),
+        $ = (s) => document.querySelector(s);
+      const rail = $("section"),
+        modal = $("dialog"),
+        [prev, next] = document.querySelectorAll("nav button");
+      for (const [img, tag, title, note] of [
+        [
+          "dunes",
+          "Desert",
+          "Lines of light.",
+          "Follow the crest of a dune just before sunset. Low light brings out every ripple in the sand.",
+        ],
+        [
+          "coast",
+          "Ocean",
+          "A softer tide.",
+          "Frame the shoreline from the shade and wait for a thin sheet of foam to catch the sun.",
+        ],
+        [
+          "forest",
+          "Forest",
+          "Into the green.",
+          "Look through the canopy for a break in the leaves. Expose for the light on the forest floor.",
+        ],
+        [
+          "peaks",
+          "Alpine",
+          "Still waters.",
+          "Arrive before the first breeze. Keep the horizon level to balance the peaks and their reflection.",
+        ],
+      ]) {
+        const card = document.createElement("button");
+        card.innerHTML =
+          '<img src="assets/' +
+          img +
+          '.jpg" alt="">' +
+          tag +
+          "<b>" +
+          title +
+          '</b><i aria-hidden="true">+</i>';
+        rail.append(card);
+        card.onclick = () => {
+          modal.innerHTML =
+            '<img src="assets/' +
+            img +
+            '.jpg" alt="">' +
+            tag +
+            "<h1>" +
+            title +
+            "</h1><p>" +
+            note +
+            '</p><button aria-label="Close">×</button>';
+          modal.showModal();
+          modal.querySelector("button").onclick = () => modal.close();
+          const a = card.getBoundingClientRect(),
+            b = modal.getBoundingClientRect();
+          if (!reduced.matches)
+            modal.animate(
+              [
+                {
+                  transform:
+                    "translate(" +
+                    (a.x + a.width / 2 - b.x - b.width / 2) +
+                    "px," +
+                    (a.y + a.height / 2 - b.y - b.height / 2) +
+                    "px) scale(" +
+                    a.width / b.width +
+                    "," +
+                    a.height / b.height +
+                    ")",
+                  opacity: 0.5,
+                },
+                { transform: "none", opacity: 1 },
+              ],
+              { duration: 420, easing: "cubic-bezier(.2,.8,.2,1)" },
+            );
+        };
+      }
+      modal.onclick = (e) => {
+        if (
+          e.clientX < modal.offsetLeft ||
+          e.clientX > modal.offsetLeft + modal.offsetWidth
+        )
+          modal.close();
+      };
+      const sync = () => {
+        prev.disabled = rail.scrollLeft < 1;
+        next.disabled =
+          rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 1;
+      };
+      rail.onscroll = sync;
+      addEventListener("resize", sync);
+      sync();
+      for (const [index, button] of [prev, next].entries())
+        button.onclick = () =>
+          rail.scrollBy({
+            left:
+              (index ? 1 : -1) *
+              (rail.children[1].offsetLeft - rail.children[0].offsetLeft),
+            behavior: reduced.matches ? "instant" : "smooth",
+          });
+    </script>
+  </body>
+</html>

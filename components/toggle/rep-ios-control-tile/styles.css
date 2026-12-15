@@ -1,0 +1,101 @@
+.ict {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  font:
+    500 15px -apple-system,
+    BlinkMacSystemFont,
+    system-ui,
+    sans-serif;
+  color: #22242a;
+  background: #f3f4f6;
+  position: relative;
+  isolation: isolate;
+}
+.ict,
+.ict * {
+  box-sizing: border-box;
+}
+.ict button {
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+.ict button:focus-visible {
+  outline: 3px solid #739bff;
+  outline-offset: -3px;
+}
+.ict {
+  background:
+    radial-gradient(ellipse at 16% 5%, #60649b, transparent 55%),
+    radial-gradient(ellipse at 88% 90%, #944f66, transparent 56%),
+    linear-gradient(130deg, #252941, #101522 62%, #242036);
+  color: white;
+}
+.ict .meter {
+  position: relative;
+  overflow: hidden;
+  background: #14132069;
+  backdrop-filter: blur(25px);
+  box-shadow:
+    0 12px 32px #08071640,
+    0 0 0 1px #ffffff25,
+    inset 0 1px 2px #ffffff24;
+}
+.ict .fill {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(120deg, #fff, #f3f3fa);
+}
+.ict .meter button,
+.ict input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+.ict .meter button {
+  display: grid;
+  place-items: end center;
+  padding-bottom: 24px;
+  border-radius: inherit;
+  mix-blend-mode: difference;
+}
+.ict span {
+  display: flex;
+  color: #ddd;
+}
+.ict input {
+  opacity: 0;
+  writing-mode: vertical-lr;
+  direction: rtl;
+  cursor: ns-resize;
+  touch-action: none;
+}
+.ict .meter:has(input:focus-visible) {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+.ict output {
+  position: absolute;
+  top: 4%;
+  font-size: 17px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.ict .close {
+  position: absolute;
+  top: 6%;
+  right: 6%;
+  display: grid;
+  place-items: center;
+  background: #ffffff24;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}

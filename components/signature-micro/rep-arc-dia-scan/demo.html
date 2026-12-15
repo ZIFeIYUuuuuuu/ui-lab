@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Arc Dia Scan</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        margin: 0;
+        background: linear-gradient(125deg, #c9d6fa, #f6e1ee);
+      }
+      #root {
+        display: grid;
+        place-items: center;
+        min-height: 100dvh;
+        grid-template-columns: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import React from "react";
+      import { createRoot } from "react-dom/client";
+      import App from "./index.jsx";
+      createRoot(document.querySelector("#root")).render(
+        React.createElement(App),
+      );
+    </script>
+  </body>
+</html>

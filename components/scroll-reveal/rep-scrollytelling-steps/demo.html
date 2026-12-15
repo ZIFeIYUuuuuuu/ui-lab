@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>滚动分步图解</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <main>
+    <header>树荫下的街区<span>↓ 滚动阅读　/　示意</span></header>
+    <section>
+      <article>
+        <button
+          ><b>01　空旷的街道</b
+          >把街区分成一百格。俯瞰街道，只有十二格藏在树冠下。</button
+        >
+        <button
+          ><b>02　沿街种树</b
+          >在路边补种两排树。新的树荫连起了车站和学校。</button
+        >
+        <button
+          ><b>03　枝叶相接</b
+          >树冠逐渐铺开。如今走过半个街区，都能避开正午的阳光。</button
+        >
+      </article>
+      <aside><div></div><output></output><small>树冠覆盖率</small></aside>
+    </section>
+  </main>
+  <script>
+    const story = document.querySelector("article");
+    const buttons = [...story.children];
+    const cells = Array.from({ length: 100 }, () =>
+      document.querySelector("div").appendChild(document.createElement("i")),
+    );
+    function show() {
+      const step = Math.round(
+        story.scrollTop / buttons[0].getBoundingClientRect().height,
+      );
+      const count = [12, 32, 56][step];
+      buttons.forEach((button, i) =>
+        button.setAttribute("aria-current", i === step),
+      );
+      cells.forEach((cell, i) => {
+        const row = Math.floor(i / 10),
+          col = i % 10;
+        const rank =
+          [4, 5, 0, 2, 6, 7, 3, 1, 8, 9][col] * 10 + ((row * 7 + col) % 10);
+        cell.classList.toggle("active", rank < count);
+      });
+      document.querySelector("output").textContent = count + "%";
+    }
+    buttons.forEach(
+      (button, i) =>
+        (button.onclick = () =>
+          story.scrollTo(0, i * button.getBoundingClientRect().height)),
+    );
+    story.onscroll = show;
+    show();
+  </script>
+</html>

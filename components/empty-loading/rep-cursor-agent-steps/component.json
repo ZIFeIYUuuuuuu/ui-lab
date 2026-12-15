@@ -1,0 +1,27 @@
+{
+  "id": "empty-loading/rep-cursor-agent-steps",
+  "category": "empty-loading",
+  "name": "Agent Steps",
+  "zhName": "工具调用流",
+  "summary": "展开各步输出，暂停、继续或重播演示。",
+  "scene": "ai-chat",
+  "scenes": ["ai-chat"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Cursor",
+    "upstreamUrl": "https://www.cursor.com/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "demo.html", "demo.jsx", "styles.css"]
+  },
+  "status": "implemented"
+}

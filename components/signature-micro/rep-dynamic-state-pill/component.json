@@ -1,0 +1,28 @@
+{
+  "id": "signature-micro/rep-dynamic-state-pill",
+  "category": "signature-micro",
+  "name": "Dynamic State Pill",
+  "zhName": "四态弹簧胶囊",
+  "summary": "点按胶囊循环切换状态，或直接选择目标状态。",
+  "scene": "micro",
+  "scenes": ["micro", "ai-chat"],
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Emil Kowalski · Dynamic Island",
+    "upstreamUrl": "https://animations.dev/",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "motion", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html", "demo.jsx"]
+  },
+  "status": "implemented"
+}

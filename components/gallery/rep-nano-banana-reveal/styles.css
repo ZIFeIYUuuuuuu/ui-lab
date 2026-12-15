@@ -1,0 +1,149 @@
+.r10 {
+  width: min(94vw, 142dvh, 820px);
+  height: min(92dvh, 62vw, 530px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: clamp(16px, 3vw, 26px);
+  color: white;
+  background: #191a1c;
+  font:
+    500 clamp(11px, 1.7vw, 14px)/1.2 -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  user-select: none;
+  & * {
+    box-sizing: border-box;
+  }
+  & img,
+  .fill {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+  }
+  & button,
+  .glass {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55em;
+    border: 1px solid #ffffff26;
+    border-radius: 40px;
+    padding: 0.78em 1.1em;
+    color: inherit;
+    background: #11141a99;
+    backdrop-filter: blur(18px);
+    font: inherit;
+  }
+  & button {
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  & button:hover {
+    background: #44474bbb;
+  }
+  & button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -4px;
+  }
+  & svg {
+    width: 1.22em;
+    height: 1.22em;
+  }
+  & footer {
+    position: absolute;
+    bottom: 1.15em;
+    left: 1.15em;
+    right: 1.15em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  & .primary {
+    background: #fafafa;
+    color: #17181b;
+    font-weight: 600;
+  }
+  & .primary:hover {
+    background: #ddd;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    & * {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}
+.r10 {
+  & > img {
+    transition:
+      opacity 0.55s,
+      filter 2.6s cubic-bezier(0.42, 0, 0.22, 1),
+      transform 2.8s;
+  }
+  &.fog > img {
+    filter: blur(26px) brightness(0.62) contrast(0.55);
+    transform: scale(1.2);
+    transition-duration: 0.32s;
+  }
+  .mist {
+    opacity: 0;
+    transition: opacity 2.25s 0.12s;
+    mix-blend-mode: screen;
+  }
+  &.fog .mist {
+    opacity: 1;
+    transition: opacity 0.3s;
+  }
+  .aurora {
+    background:
+      radial-gradient(ellipse at 25% 40%, #6483ff, transparent 45%),
+      radial-gradient(ellipse at 69% 25%, #fb98c6, transparent 43%),
+      radial-gradient(ellipse at 55% 80%, #64ece1, transparent 42%);
+    animation: r1wave 4s infinite alternate ease-in-out;
+  }
+  & i {
+    position: absolute;
+    background: white;
+    border-radius: 100%;
+    width: 3px;
+    height: 3px;
+    box-shadow: 0 0 8px white;
+    animation: r1breath 1.6s infinite alternate;
+  }
+  .choices {
+    padding: 0.35em;
+    gap: 0.35em;
+  }
+  .choices button {
+    position: relative;
+    overflow: hidden;
+    width: 3.4em;
+    height: 2.6em;
+    border-radius: 2em;
+    opacity: 0.65;
+  }
+  .choices [aria-pressed="true"] {
+    opacity: 1;
+    border: 2px solid white;
+  }
+}
+@keyframes r1wave {
+  from {
+    transform: scale(1.5) rotate(-28deg);
+  }
+  to {
+    transform: scale(1.05) rotate(40deg);
+  }
+}
+@keyframes r1breath {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    transform: translateY(-30px) scale(1.5);
+  }
+}
