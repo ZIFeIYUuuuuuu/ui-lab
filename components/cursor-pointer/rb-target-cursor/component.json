@@ -1,0 +1,29 @@
+{
+  "id": "cursor-pointer/rb-target-cursor",
+  "category": "cursor-pointer",
+  "name": "TargetCursor",
+  "zhName": "吸附取景框",
+  "summary": "指针靠近按钮时四角自动框选目标",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · TargetCursor",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/TargetCursor/TargetCursor.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "TargetCursor.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "TargetCursor.jsx",
+      "TargetCursor.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

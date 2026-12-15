@@ -25,6 +25,14 @@ function libraryOf(item) {
   return name.toLowerCase().replaceAll(" ", "-");
 }
 const dialog = $("dialog");
+window.addEventListener("message", event => {
+  if (event.origin !== location.origin || event.data?.type !== "ui-lab-card-stage") return;
+  for (const frame of document.querySelectorAll(".mini-stage iframe")) {
+    if (event.source !== frame.contentWindow) continue;
+    frame.closest(".card").classList.toggle("is-dark-stage", event.data.stage === "dark");
+    break;
+  }
+});
 function syncTheme(frame) {
   const theme = document.documentElement.dataset.uiTheme || "light";
   const root = frame.contentDocument?.documentElement;

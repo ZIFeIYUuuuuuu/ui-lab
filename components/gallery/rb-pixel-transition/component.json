@@ -1,0 +1,32 @@
+{
+  "id": "gallery/rb-pixel-transition",
+  "category": "gallery",
+  "name": "PixelTransition",
+  "zhName": "像素换景",
+  "summary": "悬停时像素块铺开，在山峰和森林之间切换",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PixelTransition",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/PixelTransition/PixelTransition.jsx",
+    "license": "MIT + Commons Clause v1.0",
+    "notes": "演示照片：https://images.unsplash.com/photo-1464822759023-fed622ff2c3b 与 https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PixelTransition.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "PixelTransition.jsx",
+      "PixelTransition.css",
+      "assets/forest.jpg",
+      "assets/ridge.jpg",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

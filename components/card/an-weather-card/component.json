@@ -1,0 +1,21 @@
+{
+  "id": "card/an-weather-card",
+  "category": "card",
+  "name": "Weather Card",
+  "zhName": "天气概览",
+  "summary": "天气图标配合实时读数样式，展示气温、体感与高低温。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Weather Card",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/weather-card.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "weather-card.tsx",
+    "demo": "demo.html"
+  }
+}

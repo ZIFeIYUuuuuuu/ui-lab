@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>横滑日历</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    .scrollbar-hide { scrollbar-width: none; }
+    @media (max-height: 340px) { #root > div { zoom: .8; } }
+  </style>
+</head>
+<body>
+  <script type="module">
+    import React from "react";
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Widget from "./calendar-widget.tsx";
+    window.React = React;
+    const props = {
+      initialSelectedDate: 1,
+      initialShowEvents: true,
+      eventsData: [
+        { date: 3, title: "Project Review", time: "10:00 - 11:00 AM" },
+        { date: 3, title: "Project discussion", time: "11:00 - 12:00 AM" },
+        { date: 5, title: "Client Meeting", time: "9:00 - 9:45 AM" },
+        { date: 18, title: "Walk", time: "6:00 - 7:00 AM" },
+      ],
+      month: 3,
+      year: 2023,
+    };
+    mountReactDemo(Widget, { props });
+  </script>
+</body>
+</html>

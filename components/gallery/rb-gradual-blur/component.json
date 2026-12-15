@@ -1,0 +1,31 @@
+{
+  "id": "gallery/rb-gradual-blur",
+  "category": "gallery",
+  "name": "GradualBlur",
+  "zhName": "渐进模糊",
+  "summary": "照片底部逐层虚化，悬停时恢复清晰",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · GradualBlur",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/GradualBlur/GradualBlur.jsx",
+    "license": "MIT + Commons Clause v1.0",
+    "notes": "演示照片：https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "GradualBlur.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "GradualBlur.jsx",
+      "GradualBlur.css",
+      "assets/alpine.jpg",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

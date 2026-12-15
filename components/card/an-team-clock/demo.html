@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>团队时钟</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root > div { zoom: .86; }
+    @media (max-width: 767px) { #root > div { width: 400px !important; zoom: .35; } }
+    .bg-accent { background-color: hsl(250 32% 46%); }
+    .bg-background { background-color: hsl(40 20% 99%); }
+    .bg-input { background-color: hsl(0 0% 90%); }
+  </style>
+</head>
+<body>
+  <script type="module">
+    import React from "react";
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Widget from "./team-clock.tsx";
+    window.React = React;
+    const props = {
+      users: [
+        {
+          name: "User 1",
+          city: "New York",
+          country: "USA",
+          timeDifference: "-5",
+          pfp: new URL('./assets/new-york.jpg', import.meta.url).href,
+        },
+        {
+          name: "User 2",
+          city: "London",
+          country: "UK",
+          timeDifference: "+5",
+          pfp: new URL('./assets/london.jpg', import.meta.url).href,
+        },
+      ],
+      clockSize: 250,
+      animationDuration: 0.3,
+      accentColor: "#34D399",
+      backgroundColor: "#ECFDF5",
+      textColor: "#065F46",
+      borderColor: "#D1FAE5",
+      hoverBackgroundColor: "#D1FAE5",
+      showSeconds: true,
+      use24HourFormat: false,
+    };
+    mountReactDemo(Widget, { props });
+  </script>
+</body>
+</html>

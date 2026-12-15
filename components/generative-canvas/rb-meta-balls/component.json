@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-meta-balls",
+  "category": "generative-canvas",
+  "name": "MetaBalls",
+  "zhName": "融合液球",
+  "summary": "漂浮小球与指针液球靠近时自然融合",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · MetaBalls",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/MetaBalls/MetaBalls.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "MetaBalls.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "MetaBalls.jsx",
+      "MetaBalls.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

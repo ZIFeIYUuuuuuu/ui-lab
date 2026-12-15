@@ -1,0 +1,29 @@
+{
+  "id": "card/rb-glare-hover",
+  "category": "card",
+  "name": "GlareHover",
+  "zhName": "扫光卡片",
+  "summary": "指针移入时高光沿卡面斜向扫过",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · GlareHover",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/GlareHover/GlareHover.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "GlareHover.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "GlareHover.jsx",
+      "GlareHover.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

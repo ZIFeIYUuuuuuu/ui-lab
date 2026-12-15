@@ -1,0 +1,24 @@
+{
+  "id": "navigation/rb-flowing-menu",
+  "category": "navigation",
+  "name": "Flowing Menu",
+  "zhName": "流动影像菜单",
+  "summary": "指针划过各行，摄影图和文字组成的横幅随之切换。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · FlowingMenu",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/FlowingMenu/FlowingMenu.jsx",
+    "license": "MIT + Commons Clause v1.0",
+    "notes": "assets/0.jpg: https://images.unsplash.com/photo-1464822759023-fed622ff2c3b; assets/1.jpg: https://images.unsplash.com/photo-1470770841072-f978cf4d019e; assets/2.jpg: https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "FlowingMenu.css",
+    "files": [
+      "FlowingMenu.jsx",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg"
+    ]
+  }
+}

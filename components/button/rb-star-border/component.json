@@ -1,0 +1,29 @@
+{
+  "id": "button/rb-star-border",
+  "category": "button",
+  "name": "StarBorder",
+  "zhName": "星光描边",
+  "summary": "流光沿按钮边缘环绕，点击触发光脉冲",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · StarBorder",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/StarBorder/StarBorder.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "StarBorder.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "StarBorder.jsx",
+      "StarBorder.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-cubes",
+  "category": "generative-canvas",
+  "name": "Cubes",
+  "zhName": "立方波阵",
+  "summary": "指针扫过方阵带动翻转，点击扩散波纹",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Cubes",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/Cubes/Cubes.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Cubes.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Cubes.jsx",
+      "Cubes.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

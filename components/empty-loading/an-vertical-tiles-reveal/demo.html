@@ -5,12 +5,27 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>竖向百叶揭幕</title>
   <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root { padding: 0; }
+    button, img { display: block; width: 100vw; height: 100dvh; object-fit: cover; cursor: pointer; }
+  </style>
 </head>
 <body>
   <script type="module">
+    import React from "react";
     import { mountReactDemo } from "../../_shared/mount-react.jsx";
-    import Index from "./Index.jsx";
-    mountReactDemo(Index);
+    import Widget from "./vertical-tiles.tsx";
+    window.React = React;
+    const photo = new URL('./assets/balloons.jpg', import.meta.url).href;
+    const create = React.createElement;
+    function Demo() {
+      const [key, replay] = React.useReducer(count => count + 1, 0);
+      const image = create("img", { src: photo, alt: "" });
+      const content = create(Widget, { key,
+        tileClassName: "bg-linear-to-r from-zinc-100 to-zinc-300 dark:from-zinc-700 dark:to-zinc-900" }, image);
+      return create("button", { onClick: replay, "aria-label": "Replay reveal" }, content);
+    }
+    mountReactDemo(Demo);
   </script>
 </body>
 </html>

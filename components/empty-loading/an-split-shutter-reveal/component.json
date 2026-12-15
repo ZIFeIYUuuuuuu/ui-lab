@@ -3,20 +3,20 @@
   "category": "empty-loading",
   "name": "Split Shutter Reveal",
   "zhName": "上下快门揭幕",
-  "summary": "画面解码后，上下两扇快门从中央拉开。点击「重播快门」再次揭幕。",
+  "summary": "图片载入后上下快门从中央拉开，点击照片重播。",
   "scene": "ai-image",
   "scenes": [
     "ai-image",
     "indie-landing"
   ],
   "source": {
-    "type": "replicated",
-    "upstreamName": "Animata · split-reveal",
-    "upstreamUrl": "https://github.com/codse/animata/blob/7cc1322143c0a0380f8487a8bbfdb6b27b00b29a/animata/loading/split-reveal.tsx",
+    "type": "open-source",
+    "upstreamName": "Animata · Split Reveal",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/loading/split-reveal.tsx",
     "license": "MIT"
   },
   "files": {
-    "entry": "Index.jsx",
+    "entry": "split-reveal.tsx",
     "demo": "demo.html"
   }
 }

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>设备电量</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    .text-foreground\/10 { color: hsl(0 0% 20% / 10%); }
+  </style>
+</head>
+<body>
+  <script type="module">
+    import React from "react";
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Widget from "./battery-level.tsx";
+    window.React = React;
+    mountReactDemo(Widget);
+  </script>
+</body>
+</html>

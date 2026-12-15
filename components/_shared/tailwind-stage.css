@@ -24,5 +24,6 @@
   html { background: var(--gm-bg); color: var(--gm-ink); }
   html[data-stage="dark"] { background: #101624; color: #edf2ff; color-scheme: dark; }
   #root { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 1rem; }
-  html[data-preview="card"], html[data-embed="1"] { overflow: hidden; }
+  html[data-preview="card"], html[data-preview="card"] body { overflow: hidden !important; scrollbar-width: none; }
+  html[data-preview="card"] #root { width: 100%; min-height: 0; grid-template-columns: auto; padding: 0; }
 }
