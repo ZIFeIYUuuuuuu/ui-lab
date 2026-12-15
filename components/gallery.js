@@ -101,7 +101,7 @@ async function init() {
   const sourceParam = params.get("source");
   sourceSelect.value = Object.hasOwn(sources, sourceParam) ? sourceParam : "";
   const { groups, categories, items: allItems } = await loadCatalog();
-  const featured = allItems.filter(item => item.featured);
+  const featured = allItems.filter(item => item.featured && item.source.type !== "original");
   const pools = { signature: featured.filter(item => isSignature(item.id)), featured, all: allItems };
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
@@ -243,7 +243,14 @@ async function init() {
       const footer = element("footer");
       const expand = element("button","放大体验");
       expand.onclick = () => preview(item);
-      footer.append(element("strong",item.zhName),element("small",names.get(item.category).zhLabel),expand);
+      const { type, upstreamName } = item.source;
+      const origin = type === "original" ? "自研补充" : upstreamName.split(" · ")[0];
+      const label = type === "replicated" ? origin + "（复刻）" : origin;
+      const meta = element("small", names.get(item.category).zhLabel + " · " + label);
+      meta.title = type === "original" ? label : upstreamName + " · " + sources[type];
+      const caption = element("div", "", "caption");
+      caption.append(element("strong", item.zhName), meta);
+      footer.append(caption, expand);
       card.append(stage,footer);
       cards.set(item, card);
       grid.insertBefore(card, next);
@@ -288,8 +295,8 @@ async function init() {
       ? featured.filter(item => inScene(item) && (!active || shelfIds.get(item.id).has(active)) && matchesSearch(item)).length
       : 0;
     broaden.hidden = !extra;
-    broaden.textContent = extra ? `在全部 ${featured.length} 个交互中查看 ${extra} 个结果` : "";
-    $("#count").textContent = `${matches.length} 个组件${tier === "all" ? "（含非精选）" : ""}`;
+    broaden.textContent = extra ? `在全部开源库中查看 ${extra} 个结果` : "";
+    $("#count").textContent = `${matches.length} 个组件${tier === "all" ? "（含归档）" : ""}`;
     renderGrid(matches);
   }
   search.oninput = search.oncompositionend = event => {

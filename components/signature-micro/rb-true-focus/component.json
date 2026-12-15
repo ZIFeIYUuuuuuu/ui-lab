@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-true-focus",
+  "category": "signature-micro",
+  "name": "RB True Focus",
+  "zhName": "逐词聚焦",
+  "summary": "焦框自动在单词之间轮转，也可切换为悬停聚焦。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · TrueFocus",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/TrueFocus/TrueFocus.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gesture-physics/rb-tear-ticket",
+  "category": "gesture-physics",
+  "name": "TearTicket",
+  "zhName": "撕票交互",
+  "summary": "拖拽票根撕开入场券",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · TearTicket",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/TearTicket/TearTicket.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "TearTicket.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "TearTicket.jsx",
+      "TearTicket.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

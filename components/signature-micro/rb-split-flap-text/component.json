@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-split-flap-text",
+  "category": "signature-micro",
+  "name": "RB Split Flap Text",
+  "zhName": "机械翻牌",
+  "summary": "机械翻牌依次显示目的地，点击切换下一站。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · SplitFlapText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/SplitFlapText/SplitFlapText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/rb-decrypted-text",
+  "category": "signature-micro",
+  "name": "RB Decrypted Text",
+  "zhName": "悬停解密",
+  "summary": "悬停文字逐字解密，点击重播可再次查看显影过程。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · DecryptedText",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/DecryptedText/DecryptedText.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

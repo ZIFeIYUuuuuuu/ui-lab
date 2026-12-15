@@ -1,0 +1,29 @@
+{
+  "id": "empty-loading/rb-thought-line",
+  "category": "empty-loading",
+  "name": "ThoughtLine",
+  "zhName": "思考进度线",
+  "summary": "展开步骤并切换思考状态",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ThoughtLine",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Micro/ThoughtLine/ThoughtLine.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "ThoughtLine.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ThoughtLine.jsx",
+      "ThoughtLine.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

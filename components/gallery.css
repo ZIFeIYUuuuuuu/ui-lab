@@ -33,7 +33,10 @@ nav{top:84px}
 .mini-stage{height:280px;background:var(--ui-surface)}
 iframe{height:100%}
 .card footer{min-height:84px;padding:12px 16px;display:flex;align-items:center;gap:8px;border-top:1px solid var(--ui-border)}
-.card strong{font-size:16px}.card small{font-size:11px}.card footer button{margin-left:auto;white-space:nowrap;font-size:13px}
+.caption{min-width:0}
+.card strong{font-size:16px}
+.card small{display:block;margin-top:3px;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card footer button{margin-left:auto;white-space:nowrap;font-size:13px}
 dialog[open]{width:min(1120px,94vw);height:min(820px,90dvh);display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto auto}
 .actions{display:flex;align-items:center;gap:10px}
@@ -73,7 +76,9 @@ details{max-height:25dvh;overflow:auto;overflow-wrap:anywhere;border-top:1px sol
 [data-ui-theme=dark] #scope button[aria-pressed=true]{background:#414247;box-shadow:0 1px 4px #0005}
 #broaden{font-size:14px;border-radius:999px;background:var(--ui-surface)}
 #broaden:hover{border-color:var(--ui-border-strong)}
-@media(max-width:900px){
+@media(max-width:1000px){
+  header{flex-wrap:wrap}
+  header input{flex:1 1 160px}
   header{padding-inline:16px;gap:8px;font-size:13px}
   header select,header button,#scope button{padding-inline:8px}
 }
