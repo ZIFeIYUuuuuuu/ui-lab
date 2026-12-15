@@ -1,0 +1,21 @@
+{
+  "id": "card/an-fund-widget",
+  "category": "card",
+  "name": "Fund Widget",
+  "zhName": "基金概览",
+  "summary": "拖动卡片或点击圆点切换资产类别。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Fund Widget",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/fund-widget.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "fund-widget.tsx",
+    "demo": "demo.html"
+  }
+}

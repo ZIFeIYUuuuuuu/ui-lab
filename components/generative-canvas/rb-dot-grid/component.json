@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-dot-grid",
+  "category": "generative-canvas",
+  "name": "DotGrid",
+  "zhName": "弹性点阵",
+  "summary": "指针靠近时圆点发亮并弹性回位",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · DotGrid",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/DotGrid/DotGrid.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "DotGrid.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "DotGrid.jsx",
+      "DotGrid.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

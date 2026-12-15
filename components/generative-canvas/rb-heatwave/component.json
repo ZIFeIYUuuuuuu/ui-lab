@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-heatwave",
+  "category": "generative-canvas",
+  "name": "Heatwave",
+  "zhName": "热浪",
+  "summary": "色带在热浪中扭曲并响应点击",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Heatwave",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Heatwave/Heatwave.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Heatwave.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Heatwave.jsx",
+      "Heatwave.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "tabs/an-gooey-tabs",
+  "category": "tabs",
+  "name": "Gooey Tabs",
+  "zhName": "胶融标签",
+  "summary": "图标与文字在切换时呈现融合动效。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Gooey Tabs",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/navigation/gooey-tabs.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "gooey-tabs.tsx",
+    "demo": "demo.html"
+  }
+}

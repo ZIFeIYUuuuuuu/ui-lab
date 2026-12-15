@@ -1,0 +1,21 @@
+{
+  "id": "card/an-live-score",
+  "category": "card",
+  "name": "Live Score",
+  "zhName": "实时比分",
+  "summary": "并排展示两队名称和动态比分。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Live Score",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/live-score.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "live-score.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>步骤切换器</title>
+  <style>
+    body { margin: 0; background: #100f15; color: #faf9ff; font: 16px system-ui, sans-serif; }
+    #root { display: grid; place-items: center; width: 100vw; height: 100dvh; grid-template-rows: minmax(0, 1fr); grid-template-columns: minmax(0, 1fr); overflow: clip; }
+  </style>
+</head>
+<body>
+<script type="module">
+  import React from "react";
+  import { mountReactDemo } from "../../_shared/mount-react.jsx";
+  import Index from "./Index.jsx";
+  window.React = React;
+  mountReactDemo(Index, { stage: "dark" });
+</script>
+</body>
+</html>

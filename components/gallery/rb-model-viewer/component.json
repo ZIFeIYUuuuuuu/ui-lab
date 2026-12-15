@@ -1,0 +1,23 @@
+{
+  "id": "gallery/rb-model-viewer",
+  "category": "gallery",
+  "name": "Model Viewer",
+  "zhName": "三维模型查看器",
+  "summary": "拖动旋转橡皮鸭，滚轮缩放，双击复位。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ModelViewer",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/ModelViewer/ModelViewer.jsx",
+    "license": "MIT + Commons Clause v1.0",
+    "notes": "Duck © 2006 Sony, SCEA Shared Source License 1.0, unmodified · https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Duck"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "files": [
+      "ModelViewer.jsx",
+      "assets/Duck.glb",
+      "assets/SCEA.txt",
+      "assets/README.md"
+    ]
+  }
+}

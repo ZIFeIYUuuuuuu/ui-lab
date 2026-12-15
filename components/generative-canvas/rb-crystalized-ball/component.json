@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-crystalized-ball",
+  "category": "generative-canvas",
+  "name": "CrystalizedBall",
+  "zhName": "晶体光球",
+  "summary": "光丝与粒子在球体内部流动，随指针偏转",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · CrystalizedBall",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/CrystalizedBall/CrystalizedBall.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "CrystalizedBall.css",
+    "demo": "demo.html",
+    "files": [
+      "CrystalizedBall.css",
+      "CrystalizedBall.jsx",
+      "Index.jsx",
+      "LICENSE.md",
+      "demo.html"
+    ]
+  }
+}

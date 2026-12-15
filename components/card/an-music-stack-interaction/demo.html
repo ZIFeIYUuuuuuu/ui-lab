@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Music Stack Interaction</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <link rel="stylesheet" href="./stage.css">
+  <style>
+    #root > div { zoom: .83; }
+    @media (max-height: 340px) { #root > div { zoom: .46; } }
+  </style>
+</head>
+<body>
+  <script type="module">
+    import React from "react";
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Widget from "./music-stack-interaction.tsx";
+    window.React = React;
+    const props = {
+    albums: [
+      {
+        id: 1,
+        title: "The Dark Side of the Moon",
+        artist: "Pink Floyd",
+        cover: new URL("./assets/cover-1.jpg", import.meta.url).href,
+      },
+      {
+        id: 2,
+        title: "Abbey Road",
+        artist: "The Beatles",
+        cover: new URL("./assets/cover-2.jpg", import.meta.url).href,
+      },
+      {
+        id: 3,
+        title: "Thriller",
+        artist: "Michael Jackson",
+        cover: new URL("./assets/cover-3.jpg", import.meta.url).href,
+      },
+      {
+        id: 4,
+        title: "The Wall",
+        artist: "Pink Floyd",
+        cover: new URL("./assets/cover-4.jpg", import.meta.url).href,
+      },
+    ],
+  };
+    mountReactDemo(p => React.createElement("div", { className: "flex w-auto items-center justify-center rounded-xl border bg-gray-900 p-4 text-white shadow-2xl" }, React.createElement(Widget, p)), { props });
+  </script>
+</body>
+</html>

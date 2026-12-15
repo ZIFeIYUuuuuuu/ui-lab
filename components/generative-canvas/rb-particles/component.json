@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-particles",
+  "category": "generative-canvas",
+  "name": "Particles",
+  "zhName": "粒子星场",
+  "summary": "散落的粒子在纵深空间中漂移",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Particles",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Particles/Particles.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Particles.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Particles.jsx",
+      "Particles.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

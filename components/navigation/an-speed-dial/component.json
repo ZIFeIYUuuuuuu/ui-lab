@@ -1,0 +1,21 @@
+{
+  "id": "navigation/an-speed-dial",
+  "category": "navigation",
+  "name": "Speed Dial",
+  "zhName": "快捷操作菜单",
+  "summary": "从单个按钮展开一排文档操作。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Speed Dial",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/navigation/speed-dial.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "speed-dial.tsx",
+    "demo": "demo.html"
+  }
+}

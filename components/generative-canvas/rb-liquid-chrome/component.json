@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-liquid-chrome",
+  "category": "generative-canvas",
+  "name": "LiquidChrome",
+  "zhName": "液态铬面",
+  "summary": "镜面金属般的波纹随指针移动变形",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · LiquidChrome",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/LiquidChrome/LiquidChrome.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "LiquidChrome.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "LiquidChrome.jsx",
+      "LiquidChrome.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-lightfall",
+  "category": "generative-canvas",
+  "name": "Lightfall",
+  "zhName": "垂落光幕",
+  "summary": "光束向下铺开并随指针偏折",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Lightfall",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Lightfall/Lightfall.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Lightfall.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Lightfall.jsx",
+      "Lightfall.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

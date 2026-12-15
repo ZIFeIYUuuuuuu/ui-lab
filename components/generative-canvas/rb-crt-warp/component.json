@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-crt-warp",
+  "category": "generative-canvas",
+  "name": "CRTWarp",
+  "zhName": "显像管扭曲",
+  "summary": "弯曲的荧光屏上浮现扫描纹理",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · CRTWarp",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/CRTWarp/CRTWarp.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "CRTWarp.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "CRTWarp.jsx",
+      "CRTWarp.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

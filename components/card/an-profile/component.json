@@ -1,0 +1,21 @@
+{
+  "id": "card/an-profile",
+  "category": "card",
+  "name": "Profile",
+  "zhName": "个人名片",
+  "summary": "展示头像、个人信息和社交平台链接。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Profile",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/profile.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "profile.tsx",
+    "demo": "demo.html"
+  }
+}

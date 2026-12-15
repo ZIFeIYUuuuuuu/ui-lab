@@ -1,0 +1,21 @@
+{
+  "id": "empty-loading/an-commit-graph",
+  "category": "empty-loading",
+  "name": "Commit Graph",
+  "zhName": "提交热力图",
+  "summary": "方格颜色深浅表示每日提交次数。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Commit Graph",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/graphs/commit-graph.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "commit-graph.tsx",
+    "demo": "demo.html"
+  }
+}

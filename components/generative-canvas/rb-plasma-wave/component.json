@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-plasma-wave",
+  "category": "generative-canvas",
+  "name": "PlasmaWave",
+  "zhName": "等离子波",
+  "summary": "发光波纹在画面中持续推进",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PlasmaWave",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/PlasmaWave/PlasmaWave.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PlasmaWave.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "PlasmaWave.jsx",
+      "PlasmaWave.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

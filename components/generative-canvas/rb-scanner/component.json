@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-scanner",
+  "category": "generative-canvas",
+  "name": "Scanner",
+  "zhName": "扫描光带",
+  "summary": "移动的光带逐段照亮背景",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Scanner",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Scanner/Scanner.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Scanner.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Scanner.jsx",
+      "Scanner.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

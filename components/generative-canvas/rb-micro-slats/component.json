@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-micro-slats",
+  "category": "generative-canvas",
+  "name": "MicroSlats",
+  "zhName": "微型格栅",
+  "summary": "细密格栅折射出流动的光影",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · MicroSlats",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/MicroSlats/MicroSlats.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "MicroSlats.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "MicroSlats.jsx",
+      "MicroSlats.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

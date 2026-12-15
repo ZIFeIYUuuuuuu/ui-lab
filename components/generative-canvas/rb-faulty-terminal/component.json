@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-faulty-terminal",
+  "category": "generative-canvas",
+  "name": "FaultyTerminal",
+  "zhName": "故障终端",
+  "summary": "扫描线与跳动字符模拟老式屏幕干扰",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · FaultyTerminal",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/FaultyTerminal/FaultyTerminal.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "FaultyTerminal.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "FaultyTerminal.jsx",
+      "FaultyTerminal.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

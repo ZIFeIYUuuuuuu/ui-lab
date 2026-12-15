@@ -1,0 +1,21 @@
+{
+  "id": "badge-avatar/an-battery",
+  "category": "badge-avatar",
+  "name": "Battery",
+  "zhName": "电池电量",
+  "summary": "用电池图标和百分比显示剩余电量。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Battery",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/battery.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "battery.tsx",
+    "demo": "demo.html"
+  }
+}

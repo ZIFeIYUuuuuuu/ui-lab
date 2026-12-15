@@ -1,0 +1,21 @@
+{
+  "id": "data-list/an-transition-list",
+  "category": "data-list",
+  "name": "Transition List",
+  "zhName": "轮播列表",
+  "summary": "列表内容定时切换并带有进出场动画。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Transition List",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/list/transition-list.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "transition-list.tsx",
+    "demo": "demo.html"
+  }
+}

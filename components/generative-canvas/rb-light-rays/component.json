@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-light-rays",
+  "category": "generative-canvas",
+  "name": "LightRays",
+  "zhName": "倾泻光线",
+  "summary": "从画面边缘散开的光线跟随指针偏转",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · LightRays",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/LightRays/LightRays.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "LightRays.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "LightRays.jsx",
+      "LightRays.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

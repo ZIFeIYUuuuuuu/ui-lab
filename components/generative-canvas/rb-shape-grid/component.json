@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-shape-grid",
+  "category": "generative-canvas",
+  "name": "ShapeGrid",
+  "zhName": "几何网格",
+  "summary": "重复的几何单元沿固定方向滑动",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · ShapeGrid",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/ShapeGrid/ShapeGrid.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "ShapeGrid.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ShapeGrid.jsx",
+      "ShapeGrid.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

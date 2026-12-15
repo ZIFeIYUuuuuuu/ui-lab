@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-lightning",
+  "category": "generative-canvas",
+  "name": "Lightning",
+  "zhName": "闪电",
+  "summary": "细长电弧不断分叉闪烁",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Lightning",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Lightning/Lightning.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Lightning.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Lightning.jsx",
+      "Lightning.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

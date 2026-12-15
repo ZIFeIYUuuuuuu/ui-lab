@@ -1,0 +1,21 @@
+{
+  "id": "card/an-mobile-detail",
+  "category": "card",
+  "name": "Mobile Detail",
+  "zhName": "手机详情",
+  "summary": "用进度条展示手机各项指标。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Mobile Detail",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/mobile-detail.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "mobile-detail.tsx",
+    "demo": "demo.html"
+  }
+}

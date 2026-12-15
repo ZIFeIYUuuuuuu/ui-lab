@@ -1,0 +1,21 @@
+{
+  "id": "data-list/an-shopping-list",
+  "category": "data-list",
+  "name": "Shopping List",
+  "zhName": "购物清单",
+  "summary": "点击商品切换采购完成状态。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Shopping List",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/shopping-list.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "shopping-list.tsx",
+    "demo": "demo.html"
+  }
+}

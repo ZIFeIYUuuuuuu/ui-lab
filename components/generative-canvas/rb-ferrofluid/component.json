@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-ferrofluid",
+  "category": "generative-canvas",
+  "name": "Ferrofluid",
+  "zhName": "磁流体",
+  "summary": "液态表面随指针牵引起伏",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Ferrofluid",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Ferrofluid/Ferrofluid.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Ferrofluid.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Ferrofluid.jsx",
+      "Ferrofluid.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

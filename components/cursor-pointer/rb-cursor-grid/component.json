@@ -1,0 +1,29 @@
+{
+  "id": "cursor-pointer/rb-cursor-grid",
+  "category": "cursor-pointer",
+  "name": "CursorGrid",
+  "zhName": "光感网格",
+  "summary": "指针照亮相邻网格，点击扩散光波",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · CursorGrid",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/CursorGrid/CursorGrid.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "CursorGrid.css",
+    "demo": "demo.html",
+    "files": [
+      "CursorGrid.css",
+      "CursorGrid.jsx",
+      "Index.jsx",
+      "LICENSE.md",
+      "demo.html"
+    ]
+  }
+}

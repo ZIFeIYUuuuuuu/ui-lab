@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-pattern-waves",
+  "category": "generative-canvas",
+  "name": "PatternWaves",
+  "zhName": "纹样波浪",
+  "summary": "重复纹样沿波面连续起伏",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PatternWaves",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/PatternWaves/PatternWaves.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PatternWaves.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "PatternWaves.jsx",
+      "PatternWaves.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

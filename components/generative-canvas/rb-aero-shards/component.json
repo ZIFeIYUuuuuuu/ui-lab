@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-aero-shards",
+  "category": "generative-canvas",
+  "name": "AeroShards",
+  "zhName": "飞行碎片",
+  "summary": "成群碎片在指针附近改变飞行轨迹",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · AeroShards",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/AeroShards/AeroShards.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "AeroShards.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "AeroShards.jsx",
+      "AeroShards.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

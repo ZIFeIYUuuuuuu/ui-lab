@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-beams",
+  "category": "generative-canvas",
+  "name": "Beams",
+  "zhName": "光束阵列",
+  "summary": "明暗相间的光束沿平行条带流动",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Beams",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Beams/Beams.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Beams.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Beams.jsx",
+      "Beams.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

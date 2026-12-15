@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-light-pillar",
+  "category": "generative-canvas",
+  "name": "LightPillar",
+  "zhName": "霓虹光柱",
+  "summary": "竖直光柱在暗色空间中旋转变幻",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · LightPillar",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/LightPillar/LightPillar.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "LightPillar.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "LightPillar.jsx",
+      "LightPillar.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

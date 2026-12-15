@@ -1,0 +1,21 @@
+{
+  "id": "empty-loading/an-gauge-chart",
+  "category": "empty-loading",
+  "name": "Gauge Chart",
+  "zhName": "仪表盘",
+  "summary": "弧形刻度展示当前指标。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Gauge Chart",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/graphs/gauge-chart.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "gauge-chart.tsx",
+    "demo": "demo.html"
+  }
+}

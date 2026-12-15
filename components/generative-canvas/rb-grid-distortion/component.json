@@ -1,0 +1,30 @@
+{
+  "id": "generative-canvas/rb-grid-distortion",
+  "category": "generative-canvas",
+  "name": "GridDistortion",
+  "zhName": "网格扭曲",
+  "summary": "拖动指针让山峰照片局部扭曲并逐渐复原",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · GridDistortion",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/GridDistortion/GridDistortion.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "GridDistortion.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "GridDistortion.jsx",
+      "GridDistortion.css",
+      "demo.html",
+      "LICENSE.md",
+      "assets/mountain.jpg"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-dither",
+  "category": "generative-canvas",
+  "name": "Dither",
+  "zhName": "抖色波纹",
+  "summary": "用明暗像素点勾勒连续起伏的波面",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Dither",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Dither/Dither.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Dither.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Dither.jsx",
+      "Dither.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

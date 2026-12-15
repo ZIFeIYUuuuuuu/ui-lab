@@ -1,0 +1,21 @@
+{
+  "id": "card/an-calorie-counter",
+  "category": "card",
+  "name": "Calorie Counter",
+  "zhName": "热量计数",
+  "summary": "用环形图对照已完成热量与目标。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Calorie Counter",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/calorie-counter.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "calorie-counter.tsx",
+    "demo": "demo.html"
+  }
+}

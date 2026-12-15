@@ -1,0 +1,21 @@
+{
+  "id": "card/an-vpn-widget",
+  "category": "card",
+  "name": "VPN Widget",
+  "zhName": "VPN连接",
+  "summary": "切换连接状态并查看服务器及网络指标。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · VPN Widget",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/vpn-widget.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "vpn-widget.tsx",
+    "demo": "demo.html"
+  }
+}

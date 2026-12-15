@@ -1,0 +1,31 @@
+{
+  "id": "gallery/rb-pixel-swap",
+  "category": "gallery",
+  "name": "PixelSwap",
+  "zhName": "像素换景",
+  "summary": "悬停时方块从指针位置扩散，切换风景",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PixelSwap",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/PixelSwap/PixelSwap.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PixelSwap.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "LICENSE.md",
+      "PixelSwap.css",
+      "PixelSwap.jsx",
+      "assets/1470770841072-f978cf4d019e.jpg",
+      "assets/1507525428034-b723cf961d3e.jpg",
+      "demo.html"
+    ]
+  }
+}

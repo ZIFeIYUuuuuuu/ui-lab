@@ -1,0 +1,19 @@
+{
+  "id": "gesture-physics/rb-lanyard",
+  "category": "gesture-physics",
+  "name": "Lanyard",
+  "zhName": "摄影吊牌",
+  "summary": "拖动吊牌后松手，观察吊带和卡片的摆动。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Lanyard",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/Lanyard/Lanyard.jsx",
+    "license": "MIT + Commons Clause v1.0",
+    "notes": "assets/0.jpg: https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=85\nassets/1.jpg: https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=85"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "files": ["Lanyard.jsx", "assets/0.jpg", "assets/1.jpg"],
+    "styles": "Lanyard.css"
+  }
+}

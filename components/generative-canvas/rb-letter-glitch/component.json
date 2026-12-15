@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-letter-glitch",
+  "category": "generative-canvas",
+  "name": "LetterGlitch",
+  "zhName": "字符故障",
+  "summary": "随机字符不断替换并闪现不同颜色",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · LetterGlitch",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/LetterGlitch/LetterGlitch.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "LetterGlitch.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "LetterGlitch.jsx",
+      "LetterGlitch.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

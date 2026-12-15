@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-hyperspeed",
+  "category": "generative-canvas",
+  "name": "Hyperspeed",
+  "zhName": "极速光轨",
+  "summary": "沿道路疾驰的灯光拉出长短不一的轨迹",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Hyperspeed",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Hyperspeed/Hyperspeed.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Hyperspeed.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Hyperspeed.jsx",
+      "Hyperspeed.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

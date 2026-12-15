@@ -1,0 +1,21 @@
+{
+  "id": "card/an-cycling",
+  "category": "card",
+  "name": "Cycling",
+  "zhName": "骑行进度",
+  "summary": "展示骑行目标和当前进度。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Cycling",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/cycling.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "cycling.tsx",
+    "demo": "demo.html"
+  }
+}

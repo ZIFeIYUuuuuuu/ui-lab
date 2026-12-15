@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-molten-metal",
+  "category": "generative-canvas",
+  "name": "MoltenMetal",
+  "zhName": "熔融金属",
+  "summary": "金属高光沿流动的曲面游走",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · MoltenMetal",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/MoltenMetal/MoltenMetal.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "MoltenMetal.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "MoltenMetal.jsx",
+      "MoltenMetal.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

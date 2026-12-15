@@ -1,0 +1,30 @@
+{
+  "id": "gallery/rb-halftone-reveal",
+  "category": "gallery",
+  "name": "HalftoneReveal",
+  "zhName": "网点显影",
+  "summary": "移动指针使印刷网点下的人像显现",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · HalftoneReveal",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/HalftoneReveal/HalftoneReveal.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "HalftoneReveal.css",
+    "demo": "demo.html",
+    "files": [
+      "HalftoneReveal.css",
+      "HalftoneReveal.jsx",
+      "Index.jsx",
+      "LICENSE.md",
+      "assets/1517841905240-472988babdf9.jpg",
+      "demo.html"
+    ]
+  }
+}

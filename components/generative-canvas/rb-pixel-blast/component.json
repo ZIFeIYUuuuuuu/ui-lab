@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-pixel-blast",
+  "category": "generative-canvas",
+  "name": "PixelBlast",
+  "zhName": "像素爆发",
+  "summary": "像素颗粒随噪声聚散成片",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PixelBlast",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/PixelBlast/PixelBlast.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PixelBlast.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "PixelBlast.jsx",
+      "PixelBlast.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "gallery/rb-infinite-spiral",
+  "category": "gallery",
+  "name": "Infinite Spiral",
+  "zhName": "螺旋相册",
+  "summary": "悬停暂停沿螺旋轨道上升的照片。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · InfiniteSpiral",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/InfiniteSpiral/InfiniteSpiral.jsx",
+    "license": "MIT + Commons Clause v1.0",
+    "notes": "assets/0.jpg: https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=85\nassets/1.jpg: https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=85\nassets/2.jpg: https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800&q=85\nassets/3.jpg: https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=85\nassets/4.jpg: https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=85"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "files": [
+      "InfiniteSpiral.jsx",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg",
+      "assets/4.jpg"
+    ],
+    "styles": "InfiniteSpiral.css"
+  }
+}

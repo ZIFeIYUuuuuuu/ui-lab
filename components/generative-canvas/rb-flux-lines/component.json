@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-flux-lines",
+  "category": "generative-canvas",
+  "name": "FluxLines",
+  "zhName": "流动磁力线",
+  "summary": "弯曲线条随指针扰动改变流向",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · FluxLines",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/FluxLines/FluxLines.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "FluxLines.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "FluxLines.jsx",
+      "FluxLines.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "empty-loading/an-progress-ring",
+  "category": "empty-loading",
+  "name": "Progress",
+  "zhName": "进度条",
+  "summary": "水平填充条和百分比同步展示进度。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Progress",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/graphs/progress.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "progress.tsx",
+    "demo": "demo.html"
+  }
+}

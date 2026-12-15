@@ -1,0 +1,21 @@
+{
+  "id": "data-list/an-animated-timeline",
+  "category": "data-list",
+  "name": "Animated Timeline",
+  "zhName": "动态时间线",
+  "summary": "沿时间轴查看事件并高亮当前节点。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Animated Timeline",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/list/animatedtimeline.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "animatedtimeline.tsx",
+    "demo": "demo.html"
+  }
+}

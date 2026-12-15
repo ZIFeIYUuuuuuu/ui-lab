@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-plasma",
+  "category": "generative-canvas",
+  "name": "Plasma",
+  "zhName": "等离子流",
+  "summary": "彩色光流在暗处交织变形",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · Plasma",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Plasma/Plasma.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "Plasma.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "Plasma.jsx",
+      "Plasma.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>纵深轮播</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #100f15; color: white; font-family: system-ui, sans-serif; }
+    #root { position: relative; display: grid; place-items: center; grid-template: minmax(0, 1fr) / minmax(0, 1fr); width: 100vw; height: 100vh; overflow: clip;  }
+  </style>
+</head>
+<body>
+  <script type="module">
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Index from "./Index.jsx";
+    mountReactDemo(Index, { stage: "dark" });
+  </script>
+</body>
+</html>

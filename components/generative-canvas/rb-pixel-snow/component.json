@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rb-pixel-snow",
+  "category": "generative-canvas",
+  "name": "PixelSnow",
+  "zhName": "像素雪",
+  "summary": "像素雪花在不同景深处飘落",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Bits · PixelSnow",
+    "upstreamUrl": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/PixelSnow/PixelSnow.jsx",
+    "license": "MIT + Commons Clause v1.0"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "PixelSnow.css",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "PixelSnow.jsx",
+      "PixelSnow.css",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

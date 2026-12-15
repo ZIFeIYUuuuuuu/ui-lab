@@ -1,0 +1,21 @@
+{
+  "id": "card/an-music-stack-interaction",
+  "category": "card",
+  "name": "Music Stack Interaction",
+  "zhName": "专辑堆叠",
+  "summary": "在网格和堆叠视图之间切换四张专辑封面。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Music Stack Interaction",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/widget/music-stack-interaction.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "music-stack-interaction.tsx",
+    "demo": "demo.html"
+  }
+}
