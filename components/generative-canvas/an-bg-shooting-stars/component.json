@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/an-bg-shooting-stars",
+  "category": "generative-canvas",
+  "name": "Shooting Stars",
+  "zhName": "流星背景",
+  "summary": "在星空中绘制移动的流星。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Shooting Stars",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/background/shooting-stars.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "shooting-stars.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "button/cui-vote-tally",
+  "category": "button",
+  "name": "Vote Tally",
+  "zhName": "票数按钮",
+  "summary": "点击按钮切换投票并更新计数。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Vote Tally",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/vote-tally.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "vote-tally.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "card/cui-pro-display-xdr",
+  "category": "card",
+  "name": "Pro Display XDR",
+  "zhName": "Pro Display XDR 样机",
+  "summary": "点击显示屏轮换壁纸与编辑界面，悬停放大程序坞图标。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Pro Display XDR",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/apple-pro-display-xdr.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "apple-pro-display-xdr.tsx",
+    "demo": "demo.html"
+  }
+}

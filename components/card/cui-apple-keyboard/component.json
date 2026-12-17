@@ -1,0 +1,21 @@
+{
+  "id": "card/cui-apple-keyboard",
+  "category": "card",
+  "name": "Apple Keyboard",
+  "zhName": "苹果键盘",
+  "summary": "逐键呈现苹果键盘的功能图标与按压反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Apple Keyboard",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/apple-keyboard.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "apple-keyboard.tsx",
+    "demo": "demo.html"
+  }
+}

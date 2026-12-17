@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/an-bg-dot",
+  "category": "generative-canvas",
+  "name": "Dot",
+  "zhName": "点阵背景",
+  "summary": "用可调间距的圆点铺满背景。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Dot",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/background/dot.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "dot.tsx",
+    "demo": "demo.html"
+  }
+}

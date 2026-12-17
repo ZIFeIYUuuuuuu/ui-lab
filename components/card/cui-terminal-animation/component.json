@@ -1,0 +1,21 @@
+{
+  "id": "card/cui-terminal-animation",
+  "category": "card",
+  "name": "Terminal Animation",
+  "zhName": "终端动画",
+  "summary": "切换命令标签查看逐行输出动画。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Terminal Animation",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/terminal-animation.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "terminal-animation.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "gallery/sui-photo-stack",
+  "category": "gallery",
+  "name": "Photo Stack",
+  "zhName": "相片叠放",
+  "summary": "点击或拖动最上方的照片，将它移到叠层底部。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Photo Stack",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/photo-stack/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "LICENSE",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg",
+      "cn.ts",
+      "demo.tsx"
+    ]
+  }
+}

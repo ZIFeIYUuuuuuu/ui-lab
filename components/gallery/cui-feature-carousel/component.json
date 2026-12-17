@@ -1,0 +1,26 @@
+{
+  "id": "gallery/cui-feature-carousel",
+  "category": "gallery",
+  "name": "Feature Carousel",
+  "zhName": "功能轮播",
+  "summary": "分步展示图文内容与过渡动画。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Feature Carousel",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/feature-carousel.tsx",
+    "license": "MIT",
+    "notes": "assets/4.jpg: https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900&q=85\nassets/5.jpg: https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&q=85\nassets/6.jpg: https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=85\nassets/7.jpg: https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&q=85"
+  },
+  "files": {
+    "entry": "feature-carousel.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "assets/4.jpg",
+      "assets/5.jpg",
+      "assets/7.jpg",
+      "assets/6.jpg"
+    ],
+    "styles": "demo.css"
+  }
+}

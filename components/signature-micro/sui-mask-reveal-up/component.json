@@ -1,0 +1,30 @@
+{
+  "id": "signature-micro/sui-mask-reveal-up",
+  "category": "signature-micro",
+  "name": "MaskRevealUp",
+  "zhName": "遮罩上移",
+  "summary": "多行文字依次从遮罩下方升起",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · MaskRevealUp",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/mask-reveal-up/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}

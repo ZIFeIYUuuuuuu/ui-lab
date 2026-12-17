@@ -1,0 +1,25 @@
+{
+  "id": "data-list/cui-kanban-board",
+  "category": "data-list",
+  "name": "Kanban Board",
+  "zhName": "拖放看板",
+  "summary": "拖动任务卡片更新工作状态。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Kanban Board",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/kanban-board.tsx",
+    "license": "MIT",
+    "notes": "assets/1.jpg: https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=900&q=85\nassets/2.jpg: https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=900&q=85\nassets/3.jpg: https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900&q=85"
+  },
+  "files": {
+    "entry": "kanban-board.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "assets/2.jpg",
+      "assets/3.jpg",
+      "assets/1.jpg"
+    ],
+    "styles": "demo.css"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "signature-micro/sui-reveal-text",
+  "category": "signature-micro",
+  "name": "RevealText",
+  "zhName": "文字浮现",
+  "summary": "文字向上移动并渐显",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · RevealText",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/reveal-text/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}

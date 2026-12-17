@@ -1,0 +1,21 @@
+{
+  "id": "card/cui-shift-card",
+  "category": "card",
+  "name": "Shift Card",
+  "zhName": "位移卡片",
+  "summary": "悬停或轻触照片卡片，底部信息向上滑出。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Shift Card",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/shift-card.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "shift-card.tsx",
+    "demo": "demo.html"
+  }
+}

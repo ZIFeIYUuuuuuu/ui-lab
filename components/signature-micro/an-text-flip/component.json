@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-flip",
+  "category": "signature-micro",
+  "name": "Text Flip",
+  "zhName": "纵向翻词",
+  "summary": "句尾单词沿纵向循环翻动。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Text Flip",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/text-flip.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "text-flip.tsx",
+    "demo": "demo.html"
+  }
+}

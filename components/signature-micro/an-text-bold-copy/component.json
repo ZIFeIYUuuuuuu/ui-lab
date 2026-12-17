@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-bold-copy",
+  "category": "signature-micro",
+  "name": "Bold Copy",
+  "zhName": "粗体叠字",
+  "summary": "悬停时前后两层文字放大重合。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Bold Copy",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/bold-copy.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "bold-copy.tsx",
+    "demo": "demo.html"
+  }
+}

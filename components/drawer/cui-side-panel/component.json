@@ -1,0 +1,21 @@
+{
+  "id": "drawer/cui-side-panel",
+  "category": "drawer",
+  "name": "Side Panel",
+  "zhName": "侧边面板",
+  "summary": "从左侧展开详情区域，并随内容调整高度。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Side Panel",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/side-panel.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "side-panel.tsx",
+    "demo": "demo.html"
+  }
+}

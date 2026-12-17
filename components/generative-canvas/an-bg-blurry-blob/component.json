@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/an-bg-blurry-blob",
+  "category": "generative-canvas",
+  "name": "Blurry Blob",
+  "zhName": "模糊色团",
+  "summary": "两团模糊色彩循环缩放。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Blurry Blob",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/background/blurry-blob.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "blurry-blob.tsx",
+    "demo": "demo.html"
+  }
+}

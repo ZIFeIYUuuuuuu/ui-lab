@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/cui-timer",
+  "category": "signature-micro",
+  "name": "Timer",
+  "zhName": "计时器",
+  "summary": "启动或停止带毫秒显示的计时器。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Timer",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/timer.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "timer.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

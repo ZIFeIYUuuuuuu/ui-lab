@@ -1,0 +1,21 @@
+{
+  "id": "card/cui-choice-poll",
+  "category": "card",
+  "name": "Choice Poll",
+  "zhName": "选项投票",
+  "summary": "通过单选控件选择下一期主题。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Choice Poll",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/choice-poll.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "choice-poll.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

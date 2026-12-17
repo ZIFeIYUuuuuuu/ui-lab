@@ -1,0 +1,21 @@
+{
+  "id": "popover-menu/cui-floating-panel",
+  "category": "popover-menu",
+  "name": "Floating Panel",
+  "zhName": "浮动面板",
+  "summary": "在触发按钮下方展开可编辑的便笺面板。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Floating Panel",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/floating-panel.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "floating-panel.tsx",
+    "demo": "demo.html"
+  }
+}

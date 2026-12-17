@@ -1,0 +1,25 @@
+{
+  "id": "input/cui-color-picker",
+  "category": "input",
+  "name": "Color Picker",
+  "zhName": "颜色选择器",
+  "summary": "通过浮层编辑色值。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Color Picker",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/color-picker.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "color-picker.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "button.tsx",
+      "input.tsx",
+      "label.tsx",
+      "popover.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

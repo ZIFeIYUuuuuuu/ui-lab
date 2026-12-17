@@ -1,0 +1,23 @@
+{
+  "id": "card/cui-agent-suggest-stack",
+  "category": "card",
+  "name": "Agent Suggest Card Stack",
+  "zhName": "智能建议卡堆栈",
+  "summary": "用叠放卡片展示建议和进度。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Agent Suggest Card Stack",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/agent-suggest-card-stack.tsx",
+    "license": "MIT",
+    "notes": "assets/1.jpg: https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=900&q=85"
+  },
+  "files": {
+    "entry": "agent-suggest-card-stack.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "assets/1.jpg"
+    ],
+    "styles": "demo.css"
+  }
+}

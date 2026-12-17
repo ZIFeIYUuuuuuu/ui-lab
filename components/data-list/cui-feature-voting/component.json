@@ -1,0 +1,21 @@
+{
+  "id": "data-list/cui-feature-voting",
+  "category": "data-list",
+  "name": "Feature Voting",
+  "zhName": "功能投票",
+  "summary": "为路线图中的功能投票或撤票。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Feature Voting",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/feature-voting.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "feature-voting.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

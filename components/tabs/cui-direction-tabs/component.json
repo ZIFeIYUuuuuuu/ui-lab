@@ -1,0 +1,21 @@
+{
+  "id": "tabs/cui-direction-tabs",
+  "category": "tabs",
+  "name": "Direction Aware Tabs",
+  "zhName": "方向感知标签",
+  "summary": "根据标签先后关系决定内容滑入方向。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Direction Aware Tabs",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/direction-aware-tabs.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "direction-aware-tabs.tsx",
+    "demo": "demo.html"
+  }
+}

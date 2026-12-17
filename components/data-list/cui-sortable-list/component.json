@@ -1,0 +1,22 @@
+{
+  "id": "data-list/cui-sortable-list",
+  "category": "data-list",
+  "name": "Sortable List",
+  "zhName": "可排序清单",
+  "summary": "拖动待办事项调整顺序并标记完成。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Sortable List",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/sortable-list.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "sortable-list.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "checkbox.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

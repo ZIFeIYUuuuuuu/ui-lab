@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/an-bg-boids",
+  "category": "generative-canvas",
+  "name": "Boids Ecosystem",
+  "zhName": "群集模拟",
+  "summary": "在画布中模拟群体的聚合与避让。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Boids Ecosystem",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/background/boids-ecosystem.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "boids-ecosystem.tsx",
+    "demo": "demo.html"
+  }
+}

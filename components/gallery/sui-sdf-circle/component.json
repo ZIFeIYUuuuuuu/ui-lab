@@ -1,0 +1,29 @@
+{
+  "id": "gallery/sui-sdf-circle",
+  "category": "gallery",
+  "name": "SDF Circle Transition",
+  "zhName": "SDF圆形",
+  "summary": "点击照片切换风景，观察SDF圆形效果。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · SDF Circle Transition",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/sdf-circle-transition/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Demo.jsx",
+    "styles": "demo.css",
+    "files": [
+      "sdf-circle-transition/index.tsx",
+      "sdf-blob-transition/index.tsx",
+      "assets/1470770841072-f978cf4d019e.jpg",
+      "assets/1518837695005-2083093ee35b.jpg",
+      "assets/1464822759023-fed622ff2c3b.jpg"
+    ]
+  }
+}

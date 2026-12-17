@@ -1,0 +1,26 @@
+{
+  "id": "gallery/cui-loading-carousel",
+  "category": "gallery",
+  "name": "Loading Carousel",
+  "zhName": "加载轮播",
+  "summary": "在等待期间自动轮播摄影提示。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Loading Carousel",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/loading-carousel.tsx",
+    "license": "MIT",
+    "notes": "assets/4.jpg: https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900&q=85\nassets/5.jpg: https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&q=85\nassets/6.jpg: https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=85"
+  },
+  "files": {
+    "entry": "loading-carousel.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "carousel.tsx",
+      "assets/4.jpg",
+      "assets/5.jpg",
+      "assets/6.jpg"
+    ],
+    "styles": "demo.css"
+  }
+}

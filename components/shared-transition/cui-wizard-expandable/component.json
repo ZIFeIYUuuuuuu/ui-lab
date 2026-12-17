@@ -1,0 +1,21 @@
+{
+  "id": "shared-transition/cui-wizard-expandable",
+  "category": "shared-transition",
+  "name": "Wizard Expandable",
+  "zhName": "展开式向导",
+  "summary": "点击步骤展开说明，沿步骤切换内容。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Wizard Expandable",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/wizard-expandable.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "wizard-expandable.tsx",
+    "demo": "demo.html"
+  }
+}

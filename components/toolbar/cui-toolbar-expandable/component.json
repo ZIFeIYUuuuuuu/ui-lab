@@ -1,0 +1,22 @@
+{
+  "id": "toolbar/cui-toolbar-expandable",
+  "category": "toolbar",
+  "name": "Toolbar Expandable",
+  "zhName": "展开式工具栏",
+  "summary": "展开步骤查看各项说明。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Toolbar Expandable",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/toolbar-expandable.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "toolbar-expandable.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "badge.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

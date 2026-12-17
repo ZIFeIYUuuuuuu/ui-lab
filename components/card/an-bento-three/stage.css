@@ -1,0 +1,16 @@
+@import "tailwindcss" source("./");
+@theme {
+  --color-background: white;
+  --color-foreground: hsl(0 0% 20%);
+  --color-card: white;
+  --color-card-foreground: hsl(0 0% 20%);
+  --color-muted: hsl(40 10% 95%);
+  --color-muted-foreground: hsl(0 0% 45%);
+  --color-border: hsl(40 10% 90%);
+  --breakpoint-sm: 0rem;
+}
+html, body { margin: 0; overflow: clip; }
+body { display: grid; place-items: center; height: 100dvh; }
+#root { width: 440px; container-type: inline-size; }
+body { grid-template-columns: 100%; grid-template-rows: 100%; }
+#root > div { margin: auto; }

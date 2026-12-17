@@ -1,0 +1,21 @@
+{
+  "id": "dialog/cui-expandable-screen",
+  "category": "dialog",
+  "name": "Expandable Screen",
+  "zhName": "全屏展开",
+  "summary": "从摄影缩略图平滑展开至全屏浏览，再回到原位。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Expandable Screen",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/expandable-screen.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "expandable-screen.tsx",
+    "demo": "demo.html"
+  }
+}

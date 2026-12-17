@@ -1,0 +1,29 @@
+{
+  "id": "cursor-pointer/sui-parallax-layers",
+  "category": "cursor-pointer",
+  "name": "Parallax Layers",
+  "zhName": "分层视差",
+  "summary": "移动指针，观察山景与文字的位移差。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Parallax Layers",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/parallax-layers/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "LICENSE",
+      "assets/0.jpg",
+      "cn.ts",
+      "demo.tsx",
+      "use-hover-capable.ts"
+    ]
+  }
+}

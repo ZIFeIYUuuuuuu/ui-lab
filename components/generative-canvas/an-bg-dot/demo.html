@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dot</title>
+  <link rel="stylesheet" href="./stage.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React from "react";
+    import { createRoot } from "react-dom/client";
+    import Component from "./dot.tsx";
+    window.React = React;
+    createRoot(document.querySelector("#root")).render(React.createElement(Component, { className: "h-full w-full" }));
+  </script>
+</body>
+</html>

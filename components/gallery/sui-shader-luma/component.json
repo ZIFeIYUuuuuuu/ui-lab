@@ -1,0 +1,29 @@
+{
+  "id": "gallery/sui-shader-luma",
+  "category": "gallery",
+  "name": "Shader Reveal Luma Transition",
+  "zhName": "亮度遮罩",
+  "summary": "点击照片切换风景，观察亮度遮罩效果。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Shader Reveal Luma Transition",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/shader-reveal-luma-transition/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Demo.jsx",
+    "styles": "demo.css",
+    "files": [
+      "shader-reveal-luma-transition/index.tsx",
+      "shader-reveal-transition/index.tsx",
+      "assets/1464822759023-fed622ff2c3b.jpg",
+      "assets/1470770841072-f978cf4d019e.jpg",
+      "assets/1518837695005-2083093ee35b.jpg"
+    ]
+  }
+}

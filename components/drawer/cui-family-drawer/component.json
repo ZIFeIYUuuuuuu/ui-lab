@@ -1,0 +1,21 @@
+{
+  "id": "drawer/cui-family-drawer",
+  "category": "drawer",
+  "name": "Family Drawer",
+  "zhName": "底部抽屉",
+  "summary": "底部面板根据内容高度展开，支持拖动关闭。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Family Drawer",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/family-drawer.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "family-drawer.tsx",
+    "demo": "demo.html"
+  }
+}

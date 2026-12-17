@@ -1,0 +1,31 @@
+{
+  "id": "generative-canvas/sui-pixel-flow",
+  "category": "generative-canvas",
+  "name": "PixelFlowField",
+  "zhName": "像素流场",
+  "summary": "指针扰动组成文字的彩色像素",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · PixelFlowField",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/pixel-flow-field/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "cn.ts",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}

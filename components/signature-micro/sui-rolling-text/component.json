@@ -1,0 +1,30 @@
+{
+  "id": "signature-micro/sui-rolling-text",
+  "category": "signature-micro",
+  "name": "RollingText",
+  "zhName": "字轮滚动",
+  "summary": "多列字符滚动至目标单词",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · RollingText",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/rolling-text/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}

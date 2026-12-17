@@ -1,0 +1,21 @@
+{
+  "id": "card/an-bento-eleven",
+  "category": "card",
+  "name": "Bento Eleven",
+  "zhName": "便当网格·十一格",
+  "summary": "在五列网格中组合十一张卡片。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Bento Eleven",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/bento-grid/eleven.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "eleven.tsx",
+    "demo": "demo.html"
+  }
+}

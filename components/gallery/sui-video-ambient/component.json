@@ -1,0 +1,33 @@
+{
+  "id": "gallery/sui-video-ambient",
+  "category": "gallery",
+  "name": "VideoAmbient",
+  "zhName": "视频氛围光",
+  "summary": "根据视频色彩实时渲染边缘光晕",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · VideoAmbient",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/video-ambient/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/flower.webm",
+      "assets/poster.jpg",
+      "cn.ts",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}

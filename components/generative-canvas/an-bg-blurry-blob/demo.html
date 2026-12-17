@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blurry Blob</title>
+  <link rel="stylesheet" href="./stage.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React from "react";
+    import { createRoot } from "react-dom/client";
+    import Component from "./blurry-blob.tsx";
+    window.React = React;
+    createRoot(document.querySelector("#root")).render(React.createElement(Component, { firstBlobColor: "bg-purple-400", secondBlobColor: "bg-blue-400", className: "rounded-xl opacity-45" }));
+  </script>
+</body>
+</html>

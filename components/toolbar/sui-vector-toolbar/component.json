@@ -1,0 +1,31 @@
+{
+  "id": "toolbar/sui-vector-toolbar",
+  "category": "toolbar",
+  "name": "VectorEditorToolbar",
+  "zhName": "矢量工具栏",
+  "summary": "切换选择、钢笔、形状和文字工具",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · VectorEditorToolbar",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/vector-editor-toolbar/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "cn.ts",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}

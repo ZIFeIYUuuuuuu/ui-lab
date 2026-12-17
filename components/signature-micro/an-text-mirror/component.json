@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-mirror",
+  "category": "signature-micro",
+  "name": "Mirror Text",
+  "zhName": "镜像文字",
+  "summary": "悬停时多层字形沿纵向展开。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Mirror Text",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/mirror-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "mirror-text.tsx",
+    "demo": "demo.html"
+  }
+}

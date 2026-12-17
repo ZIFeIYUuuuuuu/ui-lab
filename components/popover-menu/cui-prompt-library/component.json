@@ -1,0 +1,28 @@
+{
+  "id": "popover-menu/cui-prompt-library",
+  "category": "popover-menu",
+  "name": "Prompt Library",
+  "zhName": "提示词库",
+  "summary": "搜索提示词并插入编辑区。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Prompt Library",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/prompt-library.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "prompt-library.tsx",
+    "demo": "demo.html",
+    "files": [
+      "demo.tsx",
+      "button.tsx",
+      "command.tsx",
+      "dialog.tsx",
+      "hover-card.tsx",
+      "input.tsx",
+      "popover.tsx",
+      "textarea.tsx"
+    ],
+    "styles": "demo.css"
+  }
+}

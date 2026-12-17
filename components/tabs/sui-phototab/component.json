@@ -1,0 +1,30 @@
+{
+  "id": "tabs/sui-phototab",
+  "category": "tabs",
+  "name": "PhotoTab",
+  "zhName": "摄影标签页",
+  "summary": "用底部图标切换山峰、湖泊与林地。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · PhotoTab",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/phototab/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "LICENSE",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "cn.ts",
+      "demo.tsx"
+    ]
+  }
+}

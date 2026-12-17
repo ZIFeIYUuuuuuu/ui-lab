@@ -1,0 +1,21 @@
+{
+  "id": "gallery/cui-3d-carousel",
+  "category": "gallery",
+  "name": "3D Carousel",
+  "zhName": "三维照片轮播",
+  "summary": "横向拖动旋转照片环，点击照片放大查看。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · 3D Carousel",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/three-d-carousel.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "three-d-carousel.tsx",
+    "demo": "demo.html"
+  }
+}

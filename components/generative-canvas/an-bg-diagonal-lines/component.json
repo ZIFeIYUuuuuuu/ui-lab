@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/an-bg-diagonal-lines",
+  "category": "generative-canvas",
+  "name": "Diagonal Lines",
+  "zhName": "斜线背景",
+  "summary": "用重复斜线铺满背景。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Diagonal Lines",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/background/diagonal-lines.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "diagonal-lines.tsx",
+    "demo": "demo.html"
+  }
+}

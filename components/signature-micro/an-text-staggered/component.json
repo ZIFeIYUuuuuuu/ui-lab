@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-staggered",
+  "category": "signature-micro",
+  "name": "Staggered Letter",
+  "zhName": "错落入场",
+  "summary": "字母依次落入遮罩。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Staggered Letter",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/staggered-letter.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "staggered-letter.tsx",
+    "demo": "demo.html"
+  }
+}

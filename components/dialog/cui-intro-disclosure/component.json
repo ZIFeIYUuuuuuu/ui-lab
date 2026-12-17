@@ -1,0 +1,21 @@
+{
+  "id": "dialog/cui-intro-disclosure",
+  "category": "dialog",
+  "name": "Intro Disclosure",
+  "zhName": "功能导览",
+  "summary": "通过摄影示例与进度条逐步浏览功能介绍。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Intro Disclosure",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/intro-disclosure.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "intro-disclosure.tsx",
+    "demo": "demo.html"
+  }
+}

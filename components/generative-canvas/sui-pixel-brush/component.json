@@ -1,0 +1,31 @@
+{
+  "id": "generative-canvas/sui-pixel-brush",
+  "category": "generative-canvas",
+  "name": "PixelBrushCanvas",
+  "zhName": "像素画板",
+  "summary": "选择颜色并在网格上绘制像素图案",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · PixelBrushCanvas",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/pixel-brush-canvas/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "cn.ts",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}
