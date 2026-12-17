@@ -1,0 +1,75 @@
+@font-face {
+  font-family: Inter;
+  src: url("./assets/inter.woff2");
+  font-weight: 100 900;
+}
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  overflow: clip;
+  background: white;
+  text-align: center;
+}
+img {
+  display: block;
+}
+main {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 662px;
+  height: 808px;
+  transform: translate(-50%, -50%) scale(var(--fit, 1));
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 0 32px;
+}
+figure {
+  height: 384px;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f3f4f6;
+  transition: all 0.3s cubic-bezier(0, 0, 0.2, 1);
+}
+img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  object-fit: cover;
+}
+figcaption {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0/0.5);
+  display: flex;
+  align-items: end;
+  text-align: left;
+  padding: 32px 16px;
+  opacity: 0;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+span {
+  background: linear-gradient(#fafafa, #e5e5e5) text;
+  color: transparent;
+  font: 500 24px/32px Inter;
+}
+main:has(figure:hover) figure:not(:hover),
+main:not(:has(figure:hover)):has(:focus-visible) figure:not(:focus-visible) {
+  filter: blur(8px);
+  scale: 0.98;
+}
+figure:hover figcaption,
+main:not(:has(figure:hover)) figure:focus-visible figcaption {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

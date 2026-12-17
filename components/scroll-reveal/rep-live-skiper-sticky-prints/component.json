@@ -1,0 +1,16 @@
+{
+  "id": "scroll-reveal/rep-live-skiper-sticky-prints",
+  "category": "scroll-reveal",
+  "name": "Scroll Images Reveal 003",
+  "zhName": "旋叠摄影画册",
+  "summary": "新照片向上覆盖，旧画框旋转缩小，照片反向旋转保持水平。",
+  "scene": "editorial",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper34",
+    "license": "Skiper UI Free • Asset rights remain with respective authors"
+  },
+  "files": { "entry": "index.js", "styles": "style.css", "demo": "demo.html" },
+  "runtime": { "framework": "vanilla-css", "dependencies": [], "tokens": [] }
+}

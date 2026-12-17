@@ -1,0 +1,37 @@
+{
+  "id": "gesture-physics/rep-live-hover-swipe-cards",
+  "category": "gesture-physics",
+  "name": "Swipe Cards",
+  "zhName": "甩动球鞋卡组",
+  "summary": "横拖顶卡，卡片围绕底边旋转并淡出，短拖松手回弹。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/cards#swipe-cards",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg",
+      "assets/4.jpg",
+      "assets/5.jpg",
+      "assets/6.jpg",
+      "assets/7.jpg"
+    ]
+  }
+}

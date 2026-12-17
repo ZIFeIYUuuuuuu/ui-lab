@@ -1,0 +1,18 @@
+{
+  "id": "gallery/rep-live-skiper-vertical-expand",
+  "category": "gallery",
+  "name": "ExpandOnHover Vertical",
+  "zhName": "纵向海报手风琴",
+  "summary": "悬停在窄幅图像上，将所选海报展开为方形。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper53",
+    "license": "Skiper UI free version requires attribution. Image rights belong to their respective owners."
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

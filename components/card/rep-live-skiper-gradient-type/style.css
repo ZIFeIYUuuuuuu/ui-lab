@@ -1,0 +1,158 @@
+@font-face {
+  font-family: Inter;
+  src: url("./assets/inter.woff2");
+  font-weight: 100 900;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  overflow: hidden;
+  background: #f5f4f3;
+  color: #121212;
+  font:
+    16px/1.5 Inter,
+    sans-serif;
+}
+main {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+section {
+  width: min(822px, 98vw, 155dvh);
+}
+aside {
+  margin: -40px auto 96px;
+  position: relative;
+  max-width: 12ch;
+  font: 12px/15px Inter;
+  text-transform: uppercase;
+  text-align: center;
+  opacity: 0.4;
+}
+aside:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 1px;
+  height: 64px;
+  background: linear-gradient(transparent, #121212);
+}
+article {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  padding: 8px;
+}
+button {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  border-radius: 20px;
+  background: #ffffff1a;
+  padding: 4px;
+  transition: scale 0.15s;
+}
+button:is(:hover, :focus-visible) {
+  scale: 1.01;
+}
+button:active {
+  scale: 0.9;
+}
+i {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  translate: -50% -50%;
+  top: 50%;
+  left: 50%;
+  background: linear-gradient(135deg, #3bc4f2, #7a69f9, #f26378, #f5833f);
+  mask-image: radial-gradient(200px, white, transparent);
+  opacity: 0;
+  transition: scale 0.5s;
+}
+article:hover i {
+  opacity: 1;
+}
+button:is(:hover, :focus-visible) i {
+  scale: 3;
+  opacity: 1;
+}
+button:before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: 19px;
+  background: #fffc;
+  z-index: 1;
+}
+figure,
+p {
+  position: relative;
+  z-index: 2;
+}
+figure {
+  display: grid;
+  place-items: center;
+  background: white;
+  border-radius: 15px;
+  padding: 4px;
+  overflow: hidden;
+}
+img:first-child {
+  height: auto;
+  aspect-ratio: 383/281.5;
+  border-radius: 16px;
+}
+img + img {
+  position: absolute;
+  width: auto;
+  height: calc((100% - 8px) * 0.55);
+  transition: scale 0.3s cubic-bezier(0, 0, 0.2, 1);
+}
+button:last-child img + img {
+  filter: invert(1);
+}
+button:is(:hover, :focus-visible) img + img {
+  scale: 1.2;
+}
+p {
+  text-align: left;
+  padding: 8px 12px;
+  color: #262626;
+}
+@media (max-height: 380px) {
+  aside {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  p {
+    font-size: 11px;
+    padding: 5px;
+  }
+}

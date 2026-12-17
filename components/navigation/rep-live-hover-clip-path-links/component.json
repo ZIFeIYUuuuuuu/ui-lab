@@ -1,0 +1,29 @@
+{
+  "id": "navigation/rep-live-hover-clip-path-links",
+  "category": "navigation",
+  "name": "Clip Path Links",
+  "zhName": "方向裁切品牌矩阵",
+  "summary": "指针穿过九格品牌矩阵时，深色图层沿对角线展开和收起。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/links#clip-path-links",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html"
+    ]
+  }
+}

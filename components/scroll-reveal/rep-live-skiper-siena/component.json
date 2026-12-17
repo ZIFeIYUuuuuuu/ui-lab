@@ -1,0 +1,16 @@
+{
+  "id": "scroll-reveal/rep-live-skiper-siena",
+  "category": "scroll-reveal",
+  "name": "Siena Parallax",
+  "zhName": "黑白纪实影展",
+  "summary": "黑白人像错速上移，预告片画框收拢，镜头同步推进。",
+  "scene": "editorial",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper29",
+    "license": "Skiper UI Free • Asset rights remain with respective authors"
+  },
+  "files": { "entry": "index.js", "styles": "style.css", "demo": "demo.html" },
+  "runtime": { "framework": "vanilla-css", "dependencies": [], "tokens": [] }
+}

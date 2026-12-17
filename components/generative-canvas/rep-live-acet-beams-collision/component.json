@@ -1,0 +1,24 @@
+{
+  "id": "generative-canvas/rep-live-acet-beams-collision",
+  "category": "generative-canvas",
+  "name": "Background Beams With Collision",
+  "zhName": "光束碰撞",
+  "summary": "渐变光束落到底部时散开成紫色火花。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/background-beams-with-collision",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "demo.js",
+      "styles.css",
+      "demo.html",
+      "assets/inter.woff2"
+    ]
+  }
+}

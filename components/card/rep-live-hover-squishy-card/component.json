@@ -1,0 +1,31 @@
+{
+  "id": "card/rep-live-hover-squishy-card",
+  "category": "card",
+  "name": "Squishy Card",
+  "zhName": "弹性挤压卡片",
+  "summary": "悬停放大价格，后方圆形延迟挤压，椭圆向上膨胀。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/cards#squishy-card",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html",
+      "assets/300.woff2",
+      "assets/400.woff2"
+    ]
+  }
+}

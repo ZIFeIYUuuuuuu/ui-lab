@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  overflow: hidden;
+}
+main {
+  height: 100dvh;
+  overflow: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+article {
+  margin: 8px;
+  position: relative;
+  overflow: clip;
+  border-radius: 24px;
+  background: #f5f4f3;
+  color: #121212;
+}
+aside {
+  position: absolute;
+  top: 96px;
+  left: 50%;
+  translate: -50%;
+  font:
+    12px/15px Inter,
+    sans-serif;
+  max-width: 90.84375px;
+  width: 100%;
+  text-align: center;
+  text-transform: uppercase;
+  opacity: 0.4;
+}
+aside:after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 1px;
+  height: 64px;
+  background: linear-gradient(white, currentColor);
+}
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+article {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 50vh 16px 0;
+  gap: 10vh;
+}
+figure {
+  position: sticky;
+  top: 10vh;
+  height: 80vh;
+  width: 100%;
+  max-width: 896px;
+  border-radius: 32px;
+  overflow: hidden;
+  background: #e5e5e5;
+}
+img {
+  scale: 1.25;
+}

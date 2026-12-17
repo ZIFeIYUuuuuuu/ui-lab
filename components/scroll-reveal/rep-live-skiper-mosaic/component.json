@@ -1,0 +1,16 @@
+{
+  "id": "scroll-reveal/rep-live-skiper-mosaic",
+  "category": "scroll-reveal",
+  "name": "Scroll Images Reveal 001",
+  "zhName": "插画波浪与透视拼图",
+  "summary": "插画从中央依次浮起，继续滚动让第二组作品翻入网格。",
+  "scene": "editorial",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper32",
+    "license": "Skiper UI Free • Asset rights remain with respective authors"
+  },
+  "files": { "entry": "index.js", "styles": "style.css", "demo": "demo.html" },
+  "runtime": { "framework": "vanilla-css", "dependencies": [], "tokens": [] }
+}

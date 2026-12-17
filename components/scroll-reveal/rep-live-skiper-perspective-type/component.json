@@ -1,0 +1,16 @@
+{
+  "id": "scroll-reveal/rep-live-skiper-perspective-type",
+  "category": "scroll-reveal",
+  "name": "Perspective Type",
+  "zhName": "橙色透视长卷",
+  "summary": "滚动让橙色粗体沿倾斜的平面靠近视点。",
+  "scene": "editorial",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper28",
+    "license": "Skiper UI Free • Asset rights remain with respective authors"
+  },
+  "files": { "entry": "index.js", "styles": "style.css", "demo": "demo.html" },
+  "runtime": { "framework": "vanilla-css", "dependencies": [], "tokens": [] }
+}

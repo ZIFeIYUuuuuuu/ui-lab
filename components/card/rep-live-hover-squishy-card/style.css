@@ -1,0 +1,146 @@
+@font-face {
+  font-family: Poppins;
+  font-weight: 300;
+  src: url(./assets/300.woff2);
+}
+@font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  src: url(./assets/400.woff2);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100dvh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: #171717;
+  font:
+    16px/24px Poppins,
+    sans-serif;
+}
+#demo {
+  width: 100vw;
+  height: 480px;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background: none;
+}
+svg {
+  display: block;
+}
+#demo {
+  display: grid;
+  place-items: center;
+  color: white;
+}
+.card {
+  width: 320px;
+  height: 384px;
+  position: relative;
+  padding: 32px;
+  background: lab(48.295 38.3129 -81.9673);
+  overflow: hidden;
+  border-radius: 12px;
+}
+.card,
+svg,
+circle,
+ellipse,
+strong {
+  transition: transform 1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.copy {
+  position: relative;
+  z-index: 1;
+}
+span {
+  display: block;
+  width: fit-content;
+  border-radius: 99px;
+  background: #ffffff4d;
+  padding: 2px 12px;
+  margin-bottom: 12px;
+  font: 300 14px/20px Poppins;
+}
+strong,
+button {
+  font:
+    900 60px/1.2 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    monospace;
+}
+strong {
+  display: block;
+  transform-origin: 0 0;
+  transform: scale(0.85);
+  margin: 8px 0;
+}
+p {
+  margin: 0;
+}
+button {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 2;
+  color: #262626;
+  background: white;
+  border: 2px solid white;
+  border-radius: 4px;
+  text-transform: uppercase;
+  padding: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  backdrop-filter: blur(8px);
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+button:hover {
+  background: #ffffff4d;
+  color: white;
+}
+svg {
+  position: absolute;
+  inset: 0;
+}
+circle,
+ellipse {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition-delay: 0.2s;
+}
+.card:is(:hover, :focus-within) {
+  transform: scale(1.05);
+}
+.card:is(:hover, :focus-within) strong {
+  transform: scale(1);
+}
+.card:is(:hover, :focus-within) svg {
+  transform: scale(1.5);
+}
+.card:is(:hover, :focus-within) circle {
+  transform: translateY(-25px) scaleY(0.5);
+}
+.card:is(:hover, :focus-within) ellipse {
+  transform: translateY(-25px) scaleY(2.25);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

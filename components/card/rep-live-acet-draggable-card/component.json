@@ -1,0 +1,31 @@
+{
+  "id": "card/rep-live-acet-draggable-card",
+  "category": "card",
+  "name": "Draggable Card",
+  "zhName": "散落相片",
+  "summary": "拖动七张相片，倾斜卡片并重新排列桌面。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/draggable-card",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "demo.js",
+      "styles.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg",
+      "assets/4.jpg",
+      "assets/5.jpg",
+      "assets/6.jpg",
+      "assets/inter.woff2"
+    ]
+  }
+}

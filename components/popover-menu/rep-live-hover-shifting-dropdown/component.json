@@ -1,0 +1,33 @@
+{
+  "id": "popover-menu/rep-live-hover-shifting-dropdown",
+  "category": "popover-menu",
+  "name": "Shifting Dropdown",
+  "zhName": "滑动共享下拉菜单",
+  "summary": "在三个入口间移动时，尖角跟随入口，面板内容按方向横向滑入。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/dropdown-menu#shifting-dropdown",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html",
+      "assets/4.png",
+      "assets/400.woff2",
+      "assets/5.png",
+      "assets/500.woff2"
+    ]
+  }
+}

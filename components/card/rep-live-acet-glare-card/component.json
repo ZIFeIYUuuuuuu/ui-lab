@@ -1,0 +1,24 @@
+{
+  "id": "card/rep-live-acet-glare-card",
+  "category": "card",
+  "name": "Glare Card",
+  "zhName": "全息炫光卡",
+  "summary": "移动指针，观察全息图层随卡面倾斜而反光。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/glare-card",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "demo.js",
+      "styles.css",
+      "demo.html",
+      "assets/inter.woff2"
+    ]
+  }
+}
