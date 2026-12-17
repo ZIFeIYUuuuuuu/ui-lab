@@ -1,0 +1,30 @@
+{
+  "id": "gallery/cui-hover-video",
+  "category": "gallery",
+  "name": "Hover Video Player",
+  "zhName": "悬停视频",
+  "summary": "悬停花卉封面播放本地短片。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Hover Video Player",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/hover-video-player.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "hover-video-player.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md",
+      "adapter.tsx",
+      "assets/flower.webm",
+      "assets/flower.mp4",
+      "assets/photo.jpg"
+    ]
+  }
+}

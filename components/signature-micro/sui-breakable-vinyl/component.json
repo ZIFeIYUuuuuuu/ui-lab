@@ -1,0 +1,36 @@
+{
+  "id": "signature-micro/sui-breakable-vinyl",
+  "category": "signature-micro",
+  "name": "BreakableVinyl",
+  "zhName": "可碎黑胶唱片",
+  "summary": "SmoothUI 可碎黑胶唱片交互演示",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · BreakableVinyl",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/breakable-vinyl/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/3.jpg",
+      "cn.ts",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx",
+      "material-audio.ts",
+      "peel-sounds.ts",
+      "peelable-sticker.tsx",
+      "vinyl-sounds.ts"
+    ]
+  }
+}

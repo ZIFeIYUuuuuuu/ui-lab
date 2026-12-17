@@ -1,0 +1,32 @@
+{
+  "id": "toggle/ou-expand-radio",
+  "category": "toggle",
+  "name": "Expand Radio",
+  "zhName": "展开单选组",
+  "summary": "选择指定选项后展开补充信息栏",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Origin UI · comp-156",
+    "upstreamUrl": "https://github.com/origin-space/originui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/apps/origin/registry/default/components/comp-156.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "theme.css",
+    "files": [
+      "Index.jsx",
+      "LICENSE.md",
+      "comp-156.tsx",
+      "demo.html",
+      "input.tsx",
+      "label.tsx",
+      "radio-group.tsx",
+      "theme.css"
+    ]
+  }
+}

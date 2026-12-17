@@ -248,6 +248,9 @@ importers:
       antd:
         specifier: ^6.7.2
         version: 6.7.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      border-beam:
+        specifier: ^1.4.1
+        version: 1.4.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       boring-avatars:
         specifier: ^2.0.4
         version: 2.0.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
@@ -293,12 +296,18 @@ importers:
       filepond-plugin-image-preview:
         specifier: ^4.6.12
         version: 4.6.12(filepond@4.32.15)
+      geist:
+        specifier: ^1.10.0
+        version: 1.10.0
       gsap:
         specifier: ^3.15.1
         version: 3.15.1
       hamburger-react:
         specifier: ^2.5.2
         version: 2.5.2(react@19.2.0)
+      input-otp:
+        specifier: ^1.5.0
+        version: 1.5.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       ion-rangeslider:
         specifier: 2.3.1
         version: 2.3.1(jquery@3.7.1)
@@ -338,6 +347,9 @@ importers:
       media-chrome:
         specifier: ^4.19.5
         version: 4.19.5(react@19.2.0)
+      metal-fx:
+        specifier: ^1.0.4
+        version: 1.0.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       motion:
         specifier: 14.14.0
         version: 14.14.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
@@ -353,6 +365,9 @@ importers:
       poly-decomp:
         specifier: ^0.3.0
         version: 0.3.0
+      popmotion:
+        specifier: ^11.0.5
+        version: 11.0.5
       postprocessing:
         specifier: ^6.39.6
         version: 6.39.6(three@0.187.0)
@@ -4529,6 +4544,12 @@ packages:
   boolbase@1.0.0:
     resolution: {integrity: sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww==}
 
+  border-beam@1.4.1:
+    resolution: {integrity: sha512-YyugmKjrhkg1PBC1ZKX7JvFo/zYzha6NXOq24VWrnvBYmDRvGCgFS9oxZoKJ+oS9Kn436l1etYGlAdGiWK+3ag==}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+
   boring-avatars@2.0.4:
     resolution: {integrity: sha512-xhZO/w/6aFmRfkaWohcl2NfyIy87gK5SBbys8kctZeTGF1Apjpv/10pfUuv+YEfVPkESU/h2Y6tt/Dwp+bIZPw==}
     peerDependencies:
@@ -5199,6 +5220,9 @@ packages:
       remix:
         optional: true
 
+  framesync@6.1.2:
+    resolution: {integrity: sha512-jBTqhX6KaQVDyus8muwZbBeGGP0XgujBRbQ7gM7BRdS3CadCZIHiawyzYLnafYcvZIh5j8WE7cxZKFn7dXhu9g==}
+
   fresh@0.5.2:
     resolution: {integrity: sha512-zJ2mQYM18rEFOudeV4GShTGIQ7RbzA7ozbU9I/XBpm7kqgMywgmylMwXHxZJmkVoYkna9d2pVXVXPdYTP9ej8Q==}
     engines: {node: '>= 0.6'}
@@ -5227,6 +5251,14 @@ packages:
     resolution: {integrity: sha512-+5J6MS/5XksCuXq++uFRsnUd7Ovu1XenbeuIuNRJxYWjgQbPuFhT14lAvsWfqfAmnwluf1OwMjz39HjfLPci0Q==}
     engines: {node: '>=10'}
     deprecated: This package is no longer supported.
+
+  geist@1.10.0:
+    resolution: {integrity: sha512-se//HRh8eqvCv5jtWppNgmtAegg9tDHEfLJJcd7uJTDD0PLNwD3HcLQISGXzksmKGEEqSOK2mAxU3foHLI1fjQ==}
+    peerDependencies:
+      next: '>=13.2.0'
+    peerDependenciesMeta:
+      next:
+        optional: true
 
   gensync@1.0.0-beta.2:
     resolution: {integrity: sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==}
@@ -5336,6 +5368,9 @@ packages:
   hermes-compiler@260318099.0.9:
     resolution: {integrity: sha512-nr70mKlNGwd88hfoo8tto9tGI6eqkFwX2Jx14q4+zfWCgbEX9wjHcGh1LnCtcg+KxDdctBfkJ8aSjuZ8Micmug==}
 
+  hey-listen@1.0.8:
+    resolution: {integrity: sha512-COpmrF2NOg4TBWUJ5UVyaCU2A88wEMkUPK4hNqyCkqHbxT92BbvfjoSozkAIIm6XhicGlJHhFdullInrdhwU8Q==}
+
   hls.js@1.7.5:
     resolution: {integrity: sha512-QeE7+eC4fQ5LoeUbfg86tf6M5Nr9LMPMtRCRN42SsKM7AAKGjNULFFlWfKlNZDtBbFBmwQ8VM/pKIcx7TvNE5g==}
 
@@ -5410,6 +5445,12 @@ packages:
 
   inline-style-parser@0.2.9:
     resolution: {integrity: sha512-IttN8BqKLxzUrnTqHI+/hwAJQItBAUjdoHERCDv+oOuX48VP6bzW8+QjOXSfoevzq3YrYAwX1uLHp8TqO9yIeg==}
+
+  input-otp@1.5.0:
+    resolution: {integrity: sha512-3AcfdW1sNG0FmSA5hHMBXG7jNW5CdcdKs8ln8JOmn6S2SRkoXoJx+2UwC+ZvjflfnOdHJx0SfQ9/YjlxVYLtGQ==}
+    peerDependencies:
+      react: ^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc
+      react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc
 
   internmap@1.0.1:
     resolution: {integrity: sha512-lDB5YccMydFBtasVtxnZ3MRBHuaoE8GKsppq+EchKL2U4nK/DmEpPHNH8MZe5HkMtpSiTSOZwfN0tzYjO/lJEw==}
@@ -5872,6 +5913,12 @@ packages:
   meshoptimizer@1.1.1:
     resolution: {integrity: sha512-oRFNWJRDA/WTrVj7NWvqa5HqE1t9MYDj2VaWirQCzCCrAd2GHrqR/sQezCxiWATPNlKTcRaPRHPJwIRoPBAp5g==}
 
+  metal-fx@1.0.4:
+    resolution: {integrity: sha512-Zqxp3df47n2yhp7SPMZtPdKQ7Avag8ITxXX1NtbA0bWdU2GJN8MJPNJ2SKtQ2CfXpAWXtCc0CbM64UtiTor3pw==}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+
   metro-babel-transformer@0.88.2:
     resolution: {integrity: sha512-Q5S8vRsdwpR35oAkcjxE2NZxXrYIBJPSKq7uptPn/YdG7iKD+QmN5rglFHr7dtGuRBEEimWya3uSuyULd+3nDg==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
@@ -6317,6 +6364,9 @@ packages:
 
   poly-decomp@0.3.0:
     resolution: {integrity: sha512-hWeBxGzPYiybmI4548Fca7Up/0k1qS5+79cVHI9+H33dKya5YNb9hxl0ZnDaDgvrZSuYFBhkCK/HOnqN7gefkQ==}
+
+  popmotion@11.0.5:
+    resolution: {integrity: sha512-la8gPM1WYeFznb/JqF4GiTkRRPZsfaj2+kCxqQgr2MJylMmIKUwBfWW8Wa5fml/8gmtlD5yI01MP1QCZPWmppA==}
 
   postcss@8.5.34:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
@@ -7148,6 +7198,9 @@ packages:
   style-to-object@2.0.2:
     resolution: {integrity: sha512-QmbXPUylqU80HAgTOJeEOdbA40W9KtxmjMhQy+tq+b8F2aoh3aQLuy82hh2jm2qsC9hR9eI0+eQidTMydKcqRA==}
 
+  style-value-types@5.1.2:
+    resolution: {integrity: sha512-Vs9fNreYF9j6W2VvuDTP7kepALi7sk0xtk2Tu8Yxi9UoajJdEVpNpCov0HsLTqXvNGKX+Uv09pkozVITi1jf3Q==}
+
   stylis@4.2.0:
     resolution: {integrity: sha512-Orov6g6BB1sDfYgzWfTHDOxamtX1bE/zo104Dh9e6fqJ3PooipYyfJ0pUmrZO2wAvO8YbEyeFrkV91XTsGMSrw==}
 
@@ -7286,6 +7339,9 @@ packages:
 
   ts-morph@28.0.0:
     resolution: {integrity: sha512-Wp3tnZ2bzwxyTZMtgWVzXDfm7lB1Drz+y9DmmYH/L702PQhPyVrp3pkou3yIz4qjS14GY9kcpmLiOOMvl8oG1g==}
+
+  tslib@2.4.0:
+    resolution: {integrity: sha512-d6xOpEDfsi2CZVlPQzGeux8XMwLT9hssAsaPYExaQMuYskwb+x1x7J371tWlbBdWHroy99KnVB6qIkUbs5X3UQ==}
 
   tslib@2.6.2:
     resolution: {integrity: sha512-AEYxH93jGFPn/a2iVAwW87VuUIkR1FVUKB77NwMF7nBTDkDrrT/Hpt/IrCJ0QXhW27jTBDcf5ZY7w6RiqTMw2Q==}
@@ -10610,7 +10666,7 @@ snapshots:
   '@react-native/codegen@0.89.1(@babel/core@7.29.20(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.20(supports-color@8.1.1)
-      '@babel/parser': 7.29.15
+      '@babel/parser': 7.29.20
       flow-parser: 0.336.0
       invariant: 2.2.4
       nullthrows: 1.1.1
@@ -11342,24 +11398,24 @@ snapshots:
 
   '@types/babel__core@7.20.5':
     dependencies:
-      '@babel/parser': 7.29.15
-      '@babel/types': 7.29.15
+      '@babel/parser': 7.29.20
+      '@babel/types': 7.29.20
       '@types/babel__generator': 7.27.1
       '@types/babel__template': 7.4.4
       '@types/babel__traverse': 7.28.0
 
   '@types/babel__generator@7.27.1':
     dependencies:
-      '@babel/types': 7.29.15
+      '@babel/types': 7.29.20
 
   '@types/babel__template@7.4.4':
     dependencies:
-      '@babel/parser': 7.29.15
-      '@babel/types': 7.29.15
+      '@babel/parser': 7.29.20
+      '@babel/types': 7.29.20
 
   '@types/babel__traverse@7.28.0':
     dependencies:
-      '@babel/types': 7.29.15
+      '@babel/types': 7.29.20
 
   '@types/connect@3.4.38':
     dependencies:
@@ -11944,6 +12000,11 @@ snapshots:
       require-from-string: 2.0.2
 
   boolbase@1.0.0: {}
+
+  border-beam@1.4.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0):
+    dependencies:
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
 
   boring-avatars@2.0.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0):
     dependencies:
@@ -12600,6 +12661,10 @@ snapshots:
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
 
+  framesync@6.1.2:
+    dependencies:
+      tslib: 2.4.0
+
   fresh@0.5.2: {}
 
   fs-minipass@2.1.0:
@@ -12630,6 +12695,8 @@ snapshots:
       strip-ansi: 6.0.1
       wide-align: 1.1.5
     optional: true
+
+  geist@1.10.0: {}
 
   gensync@1.0.0-beta.2: {}
 
@@ -12827,6 +12894,8 @@ snapshots:
 
   hermes-compiler@260318099.0.9: {}
 
+  hey-listen@1.0.8: {}
+
   hls.js@1.7.5: {}
 
   hoist-non-react-statics@3.3.2:
@@ -12912,6 +12981,11 @@ snapshots:
   inline-style-parser@0.2.7: {}
 
   inline-style-parser@0.2.9: {}
+
+  input-otp@1.5.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0):
+    dependencies:
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
 
   internmap@1.0.1: {}
 
@@ -13417,10 +13491,15 @@ snapshots:
 
   meshoptimizer@1.1.1: {}
 
+  metal-fx@1.0.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0):
+    dependencies:
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+
   metro-babel-transformer@0.88.2(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.20(supports-color@8.1.1)
-      '@babel/types': 7.29.15
+      '@babel/types': 7.29.20
       '@types/babel__core': 7.20.5
       flow-enums-runtime: 0.0.6
       flow-parser: 0.340.0
@@ -13489,8 +13568,8 @@ snapshots:
   metro-source-map@0.88.2(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.20(supports-color@8.1.1)
-      '@babel/traverse': 7.29.16(supports-color@8.1.1)
-      '@babel/types': 7.29.15
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
+      '@babel/types': 7.29.20
       '@types/babel__core': 7.20.5
       flow-enums-runtime: 0.0.6
       invariant: 2.2.4
@@ -13514,10 +13593,10 @@ snapshots:
   metro-transform-plugins@0.88.2(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.20(supports-color@8.1.1)
-      '@babel/generator': 7.29.16
-      '@babel/template': 7.29.7
-      '@babel/traverse': 7.29.16(supports-color@8.1.1)
-      '@babel/types': 7.29.15
+      '@babel/generator': 7.29.20
+      '@babel/template': 7.29.17
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
+      '@babel/types': 7.29.20
       '@types/babel__core': 7.20.5
       '@types/babel__traverse': 7.28.0
       flow-enums-runtime: 0.0.6
@@ -13528,9 +13607,9 @@ snapshots:
   metro-transform-worker@0.88.2(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.20(supports-color@8.1.1)
-      '@babel/generator': 7.29.16
-      '@babel/parser': 7.29.15
-      '@babel/types': 7.29.15
+      '@babel/generator': 7.29.20
+      '@babel/parser': 7.29.20
+      '@babel/types': 7.29.20
       '@jridgewell/sourcemap-codec': 1.6.0
       flow-enums-runtime: 0.0.6
       metro: 0.88.2(supports-color@8.1.1)
@@ -13548,13 +13627,13 @@ snapshots:
 
   metro@0.88.2(supports-color@8.1.1):
     dependencies:
-      '@babel/code-frame': 7.29.7
+      '@babel/code-frame': 7.29.20
       '@babel/core': 7.29.20(supports-color@8.1.1)
-      '@babel/generator': 7.29.16
-      '@babel/parser': 7.29.15
-      '@babel/template': 7.29.7
-      '@babel/traverse': 7.29.16(supports-color@8.1.1)
-      '@babel/types': 7.29.15
+      '@babel/generator': 7.29.20
+      '@babel/parser': 7.29.20
+      '@babel/template': 7.29.17
+      '@babel/traverse': 7.29.20(supports-color@8.1.1)
+      '@babel/types': 7.29.20
       '@types/babel__core': 7.20.5
       '@types/babel__traverse': 7.28.0
       '@types/connect': 3.4.38
@@ -14059,6 +14138,13 @@ snapshots:
       points-on-curve: 0.2.0
 
   poly-decomp@0.3.0: {}
+
+  popmotion@11.0.5:
+    dependencies:
+      framesync: 6.1.2
+      hey-listen: 1.0.8
+      style-value-types: 5.1.2
+      tslib: 2.4.0
 
   postcss@8.5.34:
     dependencies:
@@ -15160,6 +15246,11 @@ snapshots:
     dependencies:
       inline-style-parser: 0.2.9
 
+  style-value-types@5.1.2:
+    dependencies:
+      hey-listen: 1.0.8
+      tslib: 2.4.0
+
   stylis@4.2.0: {}
 
   stylis@4.4.0: {}
@@ -15290,6 +15381,8 @@ snapshots:
     dependencies:
       '@ts-morph/common': 0.29.1
       code-block-writer: 13.0.3
+
+  tslib@2.4.0: {}
 
   tslib@2.6.2: {}
 

@@ -1,0 +1,10 @@
+@import "tailwindcss" source(none);
+@source "./";
+@theme {
+ --color-foreground:#191b21; --color-background:#fff; --color-brand:#5946da; --color-on-brand:#fff; --color-brand-secondary:#4735ba;
+ --color-muted:#eceef2; --color-muted-foreground:#656775; --color-border:#d8dbe4; --color-ring:#6251db; --color-primary:#22242a; --color-primary-foreground:#737584;
+}
+body{margin:0;display:grid;place-items:center;min-height:100dvh;background:#f5f6fa;color:#191b21}
+main{display:grid;place-items:center}
+button{cursor:pointer}
+main{position:relative;width:100%;height:100dvh}main>div{bottom:50%;transform:translateY(50%)} main:has(table)>div{bottom:14px;transform:none}main img{max-height:36vh;object-fit:cover} @media(max-height:400px){main>div{zoom:.72}}

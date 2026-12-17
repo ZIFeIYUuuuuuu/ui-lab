@@ -1,0 +1,31 @@
+{
+  "id": "popover-menu/sui-morph-surface",
+  "category": "popover-menu",
+  "name": "Morph Surface",
+  "zhName": "变形面板",
+  "summary": "点击 Ask AI 展开输入面板。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Morph Surface",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/morph-surface/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "smooth-button.base.tsx",
+      "siri-orb.tsx",
+      "ai-core.tsx",
+      "use-click-outside.tsx",
+      "cn.ts",
+      "LICENSE",
+      "demo.tsx"
+    ]
+  }
+}

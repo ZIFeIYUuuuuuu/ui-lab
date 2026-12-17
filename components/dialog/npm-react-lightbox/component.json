@@ -1,0 +1,21 @@
+{
+  "id": "dialog/npm-react-lightbox",
+  "category": "dialog",
+  "name": "Photo Lightbox",
+  "zhName": "全屏缩放灯箱",
+  "summary": "打开缩略图后切换照片，双击放大查看细节。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "yet-another-react-lightbox",
+    "upstreamUrl": "https://www.npmjs.com/package/yet-another-react-lightbox",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

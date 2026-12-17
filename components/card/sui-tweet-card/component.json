@@ -1,0 +1,30 @@
+{
+  "id": "card/sui-tweet-card",
+  "category": "card",
+  "name": "Tweet Card",
+  "zhName": "推文卡片",
+  "summary": "展示杰克发布的首条推文。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Tweet Card",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/tweet-card/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "client.tsx",
+      "cn.ts",
+      "LICENSE",
+      "demo.tsx",
+      "assets/avatar.jpg",
+      "assets/post.json"
+    ]
+  }
+}

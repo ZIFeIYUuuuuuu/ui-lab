@@ -1,0 +1,33 @@
+{
+  "id": "button/sui-button-copy",
+  "category": "button",
+  "name": "ButtonCopy",
+  "zhName": "复制按钮",
+  "summary": "SmoothUI 复制按钮交互演示",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · ButtonCopy",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/button-copy/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "cn.ts",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx",
+      "react-global.ts",
+      "smooth-button.base.tsx"
+    ]
+  }
+}

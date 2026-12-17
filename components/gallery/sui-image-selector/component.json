@@ -1,0 +1,18 @@
+{
+  "id": "gallery/sui-image-selector",
+  "category": "gallery",
+  "name": "Interactive Image Selector",
+  "zhName": "交互选图",
+  "summary": "点选多张照片并显示计数。",
+  "scene": "micro",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Interactive Image Selector",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/interactive-image-selector/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html"
+  }
+}

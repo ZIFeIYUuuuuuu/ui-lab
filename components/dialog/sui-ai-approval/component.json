@@ -1,0 +1,18 @@
+{
+  "id": "dialog/sui-ai-approval",
+  "category": "dialog",
+  "name": "AI Approval",
+  "zhName": "操作审批",
+  "summary": "操作审批，在多种授权范围中选择并确认。",
+  "scene": "ai-chat",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · AI Approval",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/ai-approval/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "components/ai-approval/index.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "button/cui-metal-button",
+  "category": "button",
+  "name": "Metal Button",
+  "zhName": "金属按钮",
+  "summary": "金属表面随指针移动反射光线。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Metal Button",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/metal-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "metal-button.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md",
+      "adapter.tsx"
+    ]
+  }
+}

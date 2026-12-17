@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f5f4;
+  color: #202122;
+  font:
+    14px/1.4 -apple-system,
+    BlinkMacSystemFont,
+    Arial,
+    sans-serif;
+}
+#root {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+}
+main {
+  width: min(89vw, 540px);
+  display: grid;
+  gap: clamp(12px, 3vh, 22px);
+  justify-items: center;
+}
+small,
+output {
+  font:
+    600 11px/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+body {
+  background: #16171a;
+  color: #fff;
+}
+main {
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 410px;
+  gap: 14px;
+}
+section {
+  background: #242529;
+  border: 1px solid #ffffff12;
+  width: 100%;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  padding: 14px 0 18px;
+  gap: 6px;
+}
+small {
+  font-size: 10px;
+  color: #acaeb7;
+}
+section:has([aria-expanded="true"]) {
+  color: #bdf77b;
+}

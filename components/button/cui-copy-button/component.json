@@ -1,0 +1,27 @@
+{
+  "id": "button/cui-copy-button",
+  "category": "button",
+  "name": "Copy Button",
+  "zhName": "复制按钮",
+  "summary": "复制命令后图标切换为勾号。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Copy Button",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/copy-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "copy-button.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md",
+      "adapter.tsx"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "empty-loading/sui-ai-loader",
+  "category": "empty-loading",
+  "name": "AI Loader",
+  "zhName": "加载指示器",
+  "summary": "加载指示器，展示点阵、横条和圆点三种动效。",
+  "scene": "ai-chat",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · AI Loader",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/ai-loader/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "components/ai-loader/index.tsx",
+    "demo": "demo.html"
+  }
+}

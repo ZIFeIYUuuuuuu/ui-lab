@@ -1,0 +1,26 @@
+{
+  "id": "button/cui-organic-button",
+  "category": "button",
+  "name": "Organic Button",
+  "zhName": "异形按钮",
+  "summary": "悬停时分段轮廓与箭头协同变化。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Organic Button",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/organic-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "organic-button.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md"
+    ]
+  }
+}

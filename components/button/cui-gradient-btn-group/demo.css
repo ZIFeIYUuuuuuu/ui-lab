@@ -1,0 +1,14 @@
+@import "tailwindcss" source("./");
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+ --color-background:white; --color-foreground:#191919; --color-primary:#191919; --color-primary-foreground:white;
+ --color-muted:#f0f0f2; --color-muted-foreground:#60606b; --color-card:white; --color-card-foreground:#191919;
+ --color-border:#dddde2; --color-input:#dedee2; --color-accent:#db549b; --color-ring:#80808c;
+}
+:root {--border:#8883;--foreground:#191919;--background:white;--muted:#eee}
+body {margin:0;display:grid;place-items:center;min-height:100dvh;background:#f6f6f8;color:#191919;font-family:system-ui}
+#root {width:max-content;max-width:760px}
+button {cursor:pointer}
+@keyframes gold-spin {to {transform:rotate(360deg)}}
+.animate-gold-spin {animation:gold-spin 3s linear infinite}
+@media(max-width:500px){#root{zoom:.67}}

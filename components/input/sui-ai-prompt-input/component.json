@@ -1,0 +1,18 @@
+{
+  "id": "input/sui-ai-prompt-input",
+  "category": "input",
+  "name": "AI Prompt Input",
+  "zhName": "提示词输入框",
+  "summary": "提示词输入框，支持多行输入与提交。",
+  "scene": "ai-chat",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · AI Prompt Input",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/ai-prompt-input/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "components/ai-prompt-input/index.tsx",
+    "demo": "demo.html"
+  }
+}

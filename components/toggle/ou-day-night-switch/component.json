@@ -1,0 +1,31 @@
+{
+  "id": "toggle/ou-day-night-switch",
+  "category": "toggle",
+  "name": "Day Night Switch",
+  "zhName": "日夜开关",
+  "summary": "切换开关内部的日月图标",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Origin UI · comp-183",
+    "upstreamUrl": "https://github.com/origin-space/originui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/apps/origin/registry/default/components/comp-183.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "theme.css",
+    "files": [
+      "Index.jsx",
+      "LICENSE.md",
+      "comp-183.tsx",
+      "demo.html",
+      "label.tsx",
+      "switch.tsx",
+      "theme.css"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "signature-micro/cui-gradient-heading",
+  "category": "signature-micro",
+  "name": "Gradient Heading",
+  "zhName": "渐变标题",
+  "summary": "字形裁切渐变色形成标题层次。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Gradient Heading",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/gradient-heading.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "gradient-heading.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md"
+    ]
+  }
+}

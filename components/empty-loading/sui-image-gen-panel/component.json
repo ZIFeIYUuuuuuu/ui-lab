@@ -1,0 +1,18 @@
+{
+  "id": "empty-loading/sui-image-gen-panel",
+  "category": "empty-loading",
+  "name": "Image Generation Panel",
+  "zhName": "图像生成面板",
+  "summary": "在提示输入框与图片网格间切换画幅。",
+  "scene": "ai-image",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Image Generation Panel",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/image-generation-panel/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "components/image-generation-panel/index.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "card/cui-feature-poll",
+  "category": "card",
+  "name": "Feature Poll",
+  "zhName": "功能投票",
+  "summary": "选择期待优先上线的功能。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Feature Poll",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/feature-poll.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "feature-poll.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md"
+    ]
+  }
+}

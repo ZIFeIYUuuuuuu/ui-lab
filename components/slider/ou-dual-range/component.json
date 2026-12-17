@@ -1,0 +1,32 @@
+{
+  "id": "slider/ou-dual-range",
+  "category": "slider",
+  "name": "Dual Range",
+  "zhName": "双端区间",
+  "summary": "独立调整上下限并实时显示区间",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Origin UI · comp-251",
+    "upstreamUrl": "https://github.com/origin-space/originui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/apps/origin/registry/default/components/comp-251.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "theme.css",
+    "files": [
+      "Index.jsx",
+      "LICENSE.md",
+      "comp-251.tsx",
+      "demo.html",
+      "label.tsx",
+      "slider.tsx",
+      "theme.css",
+      "tooltip.tsx"
+    ]
+  }
+}

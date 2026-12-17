@@ -1,0 +1,18 @@
+{
+  "id": "empty-loading/sui-ai-context-meter",
+  "category": "empty-loading",
+  "name": "AI Context Meter",
+  "zhName": "上下文用量",
+  "summary": "上下文用量，查看令牌占用及分类明细。",
+  "scene": "ai-chat",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · AI Context Meter",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/ai-context-meter/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "components/ai-context-meter/index.tsx",
+    "demo": "demo.html"
+  }
+}

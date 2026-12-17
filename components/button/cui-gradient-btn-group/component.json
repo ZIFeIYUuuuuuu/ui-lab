@@ -1,0 +1,26 @@
+{
+  "id": "button/cui-gradient-btn-group",
+  "category": "button",
+  "name": "Gradient Button Group",
+  "zhName": "渐变按钮组",
+  "summary": "切换导航项时高亮底座随之移动。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Gradient Button Group",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/gradient-button-group.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "gradient-button-group.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md"
+    ]
+  }
+}

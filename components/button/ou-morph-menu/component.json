@@ -1,0 +1,30 @@
+{
+  "id": "button/ou-morph-menu",
+  "category": "button",
+  "name": "Morph Menu",
+  "zhName": "变形菜单",
+  "summary": "点击旋转菜单线条并切换展开状态",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Origin UI · comp-98",
+    "upstreamUrl": "https://github.com/origin-space/originui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/apps/origin/registry/default/components/comp-98.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "theme.css",
+    "files": [
+      "Index.jsx",
+      "LICENSE.md",
+      "button.tsx",
+      "comp-98.tsx",
+      "demo.html",
+      "theme.css"
+    ]
+  }
+}

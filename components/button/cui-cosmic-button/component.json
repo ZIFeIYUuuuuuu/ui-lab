@@ -1,0 +1,26 @@
+{
+  "id": "button/cui-cosmic-button",
+  "category": "button",
+  "name": "Cosmic Button",
+  "zhName": "星环按钮",
+  "summary": "双色锥形渐变沿按钮边缘旋转。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Cosmic Button",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/cosmic-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "cosmic-button.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "input/ou-password-strength",
+  "category": "input",
+  "name": "Password Strength",
+  "zhName": "密码强度",
+  "summary": "逐项检查密码规则并切换明文显示",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Origin UI · comp-51",
+    "upstreamUrl": "https://github.com/origin-space/originui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/apps/origin/registry/default/components/comp-51.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "theme.css",
+    "files": [
+      "Index.jsx",
+      "LICENSE.md",
+      "comp-51.tsx",
+      "demo.html",
+      "input.tsx",
+      "label.tsx",
+      "theme.css"
+    ]
+  }
+}

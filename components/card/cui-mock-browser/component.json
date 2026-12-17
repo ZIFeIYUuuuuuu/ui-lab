@@ -1,0 +1,27 @@
+{
+  "id": "card/cui-mock-browser",
+  "category": "card",
+  "name": "Mock Browser Window",
+  "zhName": "浏览器外框",
+  "summary": "将山林摄影放入浏览器窗口展示。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Mock Browser Window",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/mock-browser-window.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "mock-browser-window.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md",
+      "assets/photo.jpg"
+    ]
+  }
+}

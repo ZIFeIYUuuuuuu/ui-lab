@@ -1,0 +1,18 @@
+{
+  "id": "card/sui-ai-artifact",
+  "category": "card",
+  "name": "AI Artifact",
+  "zhName": "成果预览",
+  "summary": "成果预览，切换预览和源代码并复制。",
+  "scene": "ai-chat",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · AI Artifact",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/ai-artifact/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "components/ai-artifact/index.tsx",
+    "demo": "demo.html"
+  }
+}

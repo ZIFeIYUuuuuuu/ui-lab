@@ -1,0 +1,35 @@
+{
+  "id": "cursor-pointer/sui-cursor-image-trail",
+  "category": "cursor-pointer",
+  "name": "CursorImageTrail",
+  "zhName": "图像拖尾",
+  "summary": "SmoothUI 图像拖尾交互演示",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · CursorImageTrail",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/cursor-image-trail/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg",
+      "cn.ts",
+      "demo.css",
+      "demo.html",
+      "demo.tsx",
+      "index.tsx"
+    ]
+  }
+}

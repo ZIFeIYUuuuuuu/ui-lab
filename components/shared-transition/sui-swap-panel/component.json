@@ -1,0 +1,28 @@
+{
+  "id": "shared-transition/sui-swap-panel",
+  "category": "shared-transition",
+  "name": "Swap Panel",
+  "zhName": "兑换面板",
+  "summary": "输入数量并切换兑换方向。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SmoothUI · Swap Panel",
+    "upstreamUrl": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/packages/smoothui/components/swap-panel/index.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "smooth-button.base.tsx",
+      "cn.ts",
+      "LICENSE",
+      "demo.tsx"
+    ]
+  }
+}

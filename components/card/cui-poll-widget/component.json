@@ -1,0 +1,27 @@
+{
+  "id": "card/cui-poll-widget",
+  "category": "card",
+  "name": "Poll Widget",
+  "zhName": "投票面板",
+  "summary": "选择工作时段并提交本地投票。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Poll Widget",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/poll-widget.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "poll-widget.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md",
+      "adapter.tsx"
+    ]
+  }
+}

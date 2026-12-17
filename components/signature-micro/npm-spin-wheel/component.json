@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/npm-spin-wheel",
+  "category": "signature-micro",
+  "name": "Spin Wheel",
+  "zhName": "幸运转盘",
+  "summary": "按下按钮或拨动转盘，停稳后显示指针选中的奖励。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "spin-wheel",
+    "upstreamUrl": "https://www.npmjs.com/package/spin-wheel",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

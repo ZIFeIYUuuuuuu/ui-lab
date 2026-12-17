@@ -1,0 +1,27 @@
+{
+  "id": "gallery/cui-edge-blur",
+  "category": "gallery",
+  "name": "Edge Blur",
+  "zhName": "边缘虚化",
+  "summary": "多层渐变模糊柔化湖景底部。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Cult UI · Edge Blur",
+    "upstreamUrl": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/apps/www/registry/default/ui/edge-blur.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "edge-blur.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "demo.tsx",
+      "LICENSE.md",
+      "assets/photo.jpg"
+    ]
+  }
+}

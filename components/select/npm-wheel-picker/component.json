@@ -1,0 +1,21 @@
+{
+  "id": "select/npm-wheel-picker",
+  "category": "select",
+  "name": "Wheel Picker",
+  "zhName": "滚轮时间选择器",
+  "summary": "滚动或拖动小时和分钟，体验循环吸附。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "@ncdai/react-wheel-picker",
+    "upstreamUrl": "https://www.npmjs.com/package/@ncdai/react-wheel-picker",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html"
+  }
+}

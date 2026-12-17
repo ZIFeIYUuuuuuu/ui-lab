@@ -6,7 +6,7 @@ const sources = {"open-source":"开源复用", replicated:"旗舰复刻"};
 const libraries = new Map([
   ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"], ["replicated", "旗舰复刻"],
   ["fancy-components", "Fancy Components"], ["kokonut-ui", "Kokonut UI"], ["motion-primitives", "Motion Primitives"],
-  ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"],
+  ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"], ["origin-ui", "Origin UI"],
   ["ai-elements", "AI Elements"], ["prompt-kit", "Prompt Kit"], ["eldora-ui", "Eldora UI"],
   ["dinggao-ui", "Dinggao UI"], ["npm", "npm 真包"],
 ]);
@@ -15,12 +15,17 @@ const packageSources = new Set([
   "Radix Dialog + Motion", "Sonner", "React", "Motion", "Radix Dialog", "cmdk",
   "@floating-ui/react", "noUiSlider", "Floating UI", "dnd kit", "TanStack",
   "vaul", "react-resizable-panels", "Floating UI / cmdk",
+  "@ncdai/react-wheel-picker", "react-compare-slider", "react-colorful", "react-zoom-pan-pinch",
+  "embla-carousel-react", "swiper", "react-confetti-explosion", "hamburger-react",
+  "yet-another-react-lightbox", "react-easy-crop", "react-spinners", "boring-avatars",
+  "react-curved-text", "spin-wheel", "react-photo-view",
 ]);
 function originOf({source}) {
   return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");
 }
 function libraryOf(item) {
   if (item.source?.type === "replicated") return "replicated";
+  if (item.source.upstreamName.startsWith("Origin UI")) return "origin-ui";
   const name = originOf(item);
   if (item.source.type === "open-source" && (packageSources.has(name) || name.startsWith("@radix-ui/"))) return "npm";
   return name.toLowerCase().replaceAll(" ", "-");
