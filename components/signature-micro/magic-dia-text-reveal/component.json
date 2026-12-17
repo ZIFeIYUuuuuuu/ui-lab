@@ -1,0 +1,36 @@
+{
+  "id": "signature-micro/magic-dia-text-reveal",
+  "category": "signature-micro",
+  "name": "Dia Text Reveal",
+  "zhName": "彩带揭字",
+  "summary": "彩色光带横扫字行并轮换短语。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Dia Text Reveal",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dia-text-reveal.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "dia-text-reveal.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "dia-text-reveal.tsx"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "data-list/kk-ai-todo",
+  "category": "data-list",
+  "name": "AI Todo",
+  "zhName": "AI任务清单",
+  "summary": "跟踪任务进度与完成状态",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Todo",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-todo.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-todo.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

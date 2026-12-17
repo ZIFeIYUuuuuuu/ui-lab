@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-typewriter",
+  "category": "signature-micro",
+  "name": "FC Typewriter",
+  "zhName": "循环打字机",
+  "summary": "短词逐字输入、删除并循环切换。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Typewriter",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/typewriter.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

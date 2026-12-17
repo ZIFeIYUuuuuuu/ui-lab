@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-stack-trace",
+  "category": "card",
+  "name": "AI Stack Trace",
+  "zhName": "错误堆栈",
+  "summary": "查看报错位置与调用链",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Stack Trace",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-stack-trace.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-stack-trace.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

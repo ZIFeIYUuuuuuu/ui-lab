@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-underline-out-in",
+  "category": "signature-micro",
+  "name": "FC Underline Goes Out Comes In",
+  "zhName": "滑出下划线",
+  "summary": "悬停时线条滑出，离开后从另一侧返回。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Underline Goes Out Comes In",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/underline-goes-out-comes-in.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

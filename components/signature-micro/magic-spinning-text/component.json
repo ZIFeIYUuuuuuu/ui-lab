@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/magic-spinning-text",
+  "category": "signature-micro",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "name": "Spinning Text",
+  "zhName": "环形旋转文字",
+  "summary": "字符沿圆周排列并持续旋转。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Spinning Text",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/spinning-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "spinning-text.tsx",
+    "styles": "spinning-text.css"
+  }
+}

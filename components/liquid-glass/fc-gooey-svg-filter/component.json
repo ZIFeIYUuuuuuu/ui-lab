@@ -1,0 +1,21 @@
+{
+  "id": "liquid-glass/fc-gooey-svg-filter",
+  "category": "liquid-glass",
+  "name": "FC Gooey SVG Filter",
+  "zhName": "液滴融合",
+  "summary": "悬停时圆形液滴靠近并通过滤镜融合。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Gooey SVG Filter",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/filter/gooey-svg-filter.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

@@ -1,0 +1,16 @@
+@import "../../_shared/tailwind-stage.css";
+
+@theme inline {
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --animate-rippling: rippling var(--duration) ease-out;
+}
+
+:root { --foreground: #171726; --background: white; --border: #d6d7df; --primary: #171726; }
+
+@keyframes rippling {
+  0% { opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}

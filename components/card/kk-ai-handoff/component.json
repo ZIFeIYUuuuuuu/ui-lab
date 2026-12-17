@@ -1,0 +1,30 @@
+{
+  "id": "card/kk-ai-handoff",
+  "category": "card",
+  "name": "AI Handoff",
+  "zhName": "人工接管",
+  "summary": "展示对话转交人工客服的过程",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Handoff",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-handoff.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-handoff.tsx",
+      "demo.html",
+      "LICENSE.md",
+      "assets/Nora.jpg",
+      "assets/Theo.jpg",
+      "assets/Ama.jpg"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cursor-pointer/magic-cool-mode",
+  "category": "cursor-pointer",
+  "name": "Cool Mode",
+  "zhName": "点击粒子",
+  "summary": "按下按钮时彩色粒子从指针周围弹出。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Cool Mode",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/cool-mode.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "cool-mode.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "cool-mode.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

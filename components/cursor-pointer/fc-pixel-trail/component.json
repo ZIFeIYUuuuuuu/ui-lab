@@ -1,0 +1,21 @@
+{
+  "id": "cursor-pointer/fc-pixel-trail",
+  "category": "cursor-pointer",
+  "name": "FC Pixel Trail",
+  "zhName": "像素尾迹",
+  "summary": "指针经过的方格依次亮起并淡出。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Pixel Trail",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/background/pixel-trail.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

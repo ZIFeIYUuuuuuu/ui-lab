@@ -1,0 +1,21 @@
+{
+  "id": "gallery/magic-lens",
+  "category": "gallery",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Lens",
+  "zhName": "局部放大镜",
+  "summary": "移动指针查看照片局部放大细节。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Lens",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/lens.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "lens.tsx"
+  }
+}

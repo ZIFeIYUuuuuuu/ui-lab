@@ -1,0 +1,35 @@
+{
+  "id": "signature-micro/magic-shiny-text",
+  "category": "signature-micro",
+  "name": "Animated Shiny Text",
+  "zhName": "流光文字",
+  "summary": "一道高光周期性扫过公告文字。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Animated Shiny Text",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/animated-shiny-text.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "animated-shiny-text.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "animated-shiny-text.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

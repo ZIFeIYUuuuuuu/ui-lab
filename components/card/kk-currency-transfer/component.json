@@ -1,0 +1,28 @@
+{
+  "id": "card/kk-currency-transfer",
+  "category": "card",
+  "name": "Currency Transfer",
+  "zhName": "跨币种转账",
+  "summary": "查看货币换算和转账进度",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Currency Transfer",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/currency-transfer.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "currency-transfer.tsx",
+      "demo.html",
+      "LICENSE.md",
+      "assets/currency-transfer.jpg"
+    ]
+  }
+}

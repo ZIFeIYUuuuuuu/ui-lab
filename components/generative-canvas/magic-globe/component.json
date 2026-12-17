@@ -1,0 +1,37 @@
+{
+  "id": "generative-canvas/magic-globe",
+  "category": "generative-canvas",
+  "name": "Globe",
+  "zhName": "旋转地球",
+  "summary": "拖动带城市标记的点阵地球改变视角。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Globe",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/globe.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "cobe",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "globe.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "globe.tsx"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "navigation/kk-ai-file-tree",
+  "category": "navigation",
+  "name": "AI File Tree",
+  "zhName": "文件树",
+  "summary": "展开目录并浏览文件层级",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI File Tree",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-file-tree.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-file-tree.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

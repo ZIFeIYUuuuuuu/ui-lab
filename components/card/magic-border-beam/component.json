@@ -1,0 +1,36 @@
+{
+  "id": "card/magic-border-beam",
+  "category": "card",
+  "name": "Border Beam",
+  "zhName": "边框光束",
+  "summary": "渐变光束沿卡片圆角边缘持续巡游。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Border Beam",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/border-beam.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "border-beam.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "border-beam.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

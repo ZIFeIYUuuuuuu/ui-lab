@@ -1,0 +1,21 @@
+{
+  "id": "button/magic-pulsating-button",
+  "category": "button",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Pulsating Button",
+  "zhName": "脉冲按钮",
+  "summary": "按钮边缘反复扩散半透明光圈。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Pulsating Button",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/pulsating-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "pulsating-button.tsx"
+  }
+}

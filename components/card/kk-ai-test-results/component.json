@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-test-results",
+  "category": "card",
+  "name": "AI Test Results",
+  "zhName": "AI测试结果",
+  "summary": "展开测试组查看测试状态与失败详情",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Test Results",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-test-results.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-test-results.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

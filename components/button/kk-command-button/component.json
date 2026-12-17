@@ -1,0 +1,27 @@
+{
+  "id": "button/kk-command-button",
+  "category": "button",
+  "name": "Command Button",
+  "zhName": "命令按钮",
+  "summary": "用键帽动效反馈命令触发",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Command Button",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/command-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "command-button.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

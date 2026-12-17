@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-var-font-proximity",
+  "category": "signature-micro",
+  "name": "FC Variable Font Cursor Proximity",
+  "zhName": "邻近字重",
+  "summary": "字母随指针靠近逐渐加粗。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Variable Font Cursor Proximity",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/variable-font-cursor-proximity.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

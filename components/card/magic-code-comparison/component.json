@@ -1,0 +1,38 @@
+{
+  "id": "card/magic-code-comparison",
+  "category": "card",
+  "name": "Code Comparison",
+  "zhName": "代码对比",
+  "summary": "对照修改前后的代码并高亮差异行。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Code Comparison",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/code-comparison.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "@shikijs/transformers",
+      "lucide-react",
+      "shiki"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "code-comparison.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "code-comparison.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

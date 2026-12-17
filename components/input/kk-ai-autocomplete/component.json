@@ -1,0 +1,27 @@
+{
+  "id": "input/kk-ai-autocomplete",
+  "category": "input",
+  "name": "AI Autocomplete",
+  "zhName": "智能补全",
+  "summary": "输入文本并接受行内补全建议",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Autocomplete",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-autocomplete.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-autocomplete.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

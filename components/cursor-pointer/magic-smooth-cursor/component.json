@@ -1,0 +1,21 @@
+{
+  "id": "cursor-pointer/magic-smooth-cursor",
+  "category": "cursor-pointer",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "name": "Smooth Cursor",
+  "zhName": "弹簧指针",
+  "summary": "箭头平滑跟随鼠标，随移动方向转动。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Smooth Cursor",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/smooth-cursor.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "smooth-cursor.tsx",
+    "styles": "smooth-cursor.css"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-activity-terrain",
+  "category": "card",
+  "name": "Activity Terrain",
+  "zhName": "活动地形图",
+  "summary": "用立体地形展示每日活动强度",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Activity Terrain",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/activity-terrain.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "activity-terrain.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

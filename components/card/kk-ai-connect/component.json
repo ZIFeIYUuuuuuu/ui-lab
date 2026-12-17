@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-connect",
+  "category": "card",
+  "name": "AI Connect",
+  "zhName": "服务连接",
+  "summary": "在会话内管理服务连接",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Connect",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-connect.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-connect.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

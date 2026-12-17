@@ -1,0 +1,29 @@
+{
+  "id": "input/kk-ai-input-search",
+  "category": "input",
+  "name": "AI Input Search",
+  "zhName": "对话搜索",
+  "summary": "编辑搜索请求并选择搜索选项",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Input Search",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-input-search.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-input-search.tsx",
+      "demo.html",
+      "LICENSE.md",
+      "textarea.tsx",
+      "use-auto-resize-textarea.ts"
+    ]
+  }
+}

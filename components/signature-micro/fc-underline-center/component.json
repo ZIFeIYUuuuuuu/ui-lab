@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-underline-center",
+  "category": "signature-micro",
+  "name": "FC Underline Center",
+  "zhName": "中心下划线",
+  "summary": "悬停时下划线从中心向两端展开。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Underline Center",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/underline-center.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

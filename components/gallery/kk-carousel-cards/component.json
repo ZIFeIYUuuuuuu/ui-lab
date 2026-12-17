@@ -1,0 +1,35 @@
+{
+  "id": "gallery/kk-carousel-cards",
+  "category": "gallery",
+  "name": "Carousel Cards",
+  "zhName": "旅行卡片轮播",
+  "summary": "拖动旅行卡片并收藏目的地",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Carousel Cards",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/carousel-cards.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "carousel-cards.tsx",
+      "demo.html",
+      "LICENSE.md",
+      "assets/lisbon.jpg",
+      "assets/dolomites.jpg",
+      "assets/dunes.jpg",
+      "assets/lapland.jpg",
+      "assets/naxos.jpg",
+      "assets/tokyo.jpg",
+      "assets/ubud.jpg",
+      "assets/coast-road.jpg"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/fc-var-font-cursor",
+  "category": "signature-micro",
+  "name": "FC Variable Font And Cursor",
+  "zhName": "双轴可变字体",
+  "summary": "指针横纵位置分别控制字重与字宽。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Variable Font And Cursor",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/text/variable-font-and-cursor.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

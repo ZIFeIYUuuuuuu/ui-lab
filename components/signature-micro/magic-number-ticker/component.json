@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/magic-number-ticker",
+  "category": "signature-micro",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Number Ticker",
+  "zhName": "弹簧计数器",
+  "summary": "数字进入视野后通过弹簧动画递增。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Number Ticker",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/number-ticker.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "number-ticker.tsx"
+  }
+}

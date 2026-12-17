@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PulsatingButton</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root{position:relative;height:100dvh;padding:0;overflow:hidden}
+    .bg-background{background:white}.text-primary-foreground{color:white}
+    .bg-primary{background:#4f46e5}.animate-pulse{animation:ringPulse var(--duration) ease-out infinite}@keyframes ringPulse{0%,100%{box-shadow:0 0 0 0 var(--pulse-color,oklch(from var(--bg) l c h / .5))}50%{box-shadow:0 0 0 var(--distance) var(--pulse-color,oklch(from var(--bg) l c h / .5))}}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {PulsatingButton} from "./pulsating-button.tsx"
+    
+    globalThis.React = React
+    createRoot(document.getElementById("root")).render(h(PulsatingButton,null,"Get started"))
+  </script>
+</body>
+</html>

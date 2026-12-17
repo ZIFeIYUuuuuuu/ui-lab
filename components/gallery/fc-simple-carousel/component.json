@@ -1,0 +1,21 @@
+{
+  "id": "gallery/fc-simple-carousel",
+  "category": "gallery",
+  "name": "FC Simple Carousel",
+  "zhName": "摄影轮播",
+  "summary": "横向循环播放风景照片，支持拖动和悬停减速。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Simple Carousel",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/blocks/simple-carousel.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "button/kk-cart-button",
+  "category": "button",
+  "name": "Cart Button",
+  "zhName": "购物车按钮",
+  "summary": "管理加入购物车的商品数量",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Cart Button",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/cart-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "cart-button.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

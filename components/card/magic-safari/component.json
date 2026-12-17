@@ -1,0 +1,21 @@
+{
+  "id": "card/magic-safari",
+  "category": "card",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "name": "Safari",
+  "zhName": "浏览器相框",
+  "summary": "用浏览器地址栏与窗口边框展示风景摄影。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Safari",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/safari.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "safari.tsx",
+    "styles": "safari.css"
+  }
+}

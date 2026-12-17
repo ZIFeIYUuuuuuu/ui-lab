@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/magic-interactive-grid",
+  "category": "generative-canvas",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Interactive Grid Pattern",
+  "zhName": "感应网格",
+  "summary": "指针经过时点亮方格，移开后渐隐。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Interactive Grid Pattern",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/interactive-grid-pattern.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "interactive-grid-pattern.tsx"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "toggle/magic-theme-toggler",
+  "category": "toggle",
+  "name": "Animated Theme Toggler",
+  "zhName": "主题切换",
+  "summary": "点击日月图标以圆形扩散切换明暗主题。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Animated Theme Toggler",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/animated-theme-toggler.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "animated-theme-toggler.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "animated-theme-toggler.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

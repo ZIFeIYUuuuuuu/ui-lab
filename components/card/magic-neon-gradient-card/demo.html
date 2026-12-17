@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NeonGradientCard</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root{position:relative;height:100dvh;padding:0;overflow:hidden}
+    .bg-background{background:white}.text-primary-foreground{color:white}
+    .before\:animate-background-position-spin:before,.after\:animate-background-position-spin:after{animation:background-position-spin 3000ms infinite alternate}@keyframes background-position-spin{from{background-position:top center}to{background-position:bottom center}}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {NeonGradientCard} from "./neon-gradient-card.tsx"
+    
+    globalThis.React = React
+    createRoot(document.getElementById("root")).render(h(NeonGradientCard,{className:"w-64 text-center"},h("strong",{className:"block py-8 text-4xl"},"Neon")))
+  </script>
+</body>
+</html>

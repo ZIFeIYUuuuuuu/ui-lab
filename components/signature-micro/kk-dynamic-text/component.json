@@ -1,0 +1,27 @@
+{
+  "id": "signature-micro/kk-dynamic-text",
+  "category": "signature-micro",
+  "name": "Dynamic Text",
+  "zhName": "变形文字",
+  "summary": "让多组问候语循环变换",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Dynamic Text",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/dynamic-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "dynamic-text.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

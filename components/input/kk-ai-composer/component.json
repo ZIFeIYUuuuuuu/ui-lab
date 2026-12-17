@@ -1,0 +1,27 @@
+{
+  "id": "input/kk-ai-composer",
+  "category": "input",
+  "name": "AI Composer",
+  "zhName": "消息编辑器",
+  "summary": "选择模型并编辑带附件的消息",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Composer",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-composer.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-composer.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "gallery/magic-pixel-image",
+  "category": "gallery",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Pixel Image",
+  "zhName": "像素显影",
+  "summary": "摄影图像分块浮现，从灰阶恢复色彩。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Pixel Image",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/pixel-image.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "pixel-image.tsx"
+  }
+}

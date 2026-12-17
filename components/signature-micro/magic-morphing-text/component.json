@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/magic-morphing-text",
+  "category": "signature-micro",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Morphing Text",
+  "zhName": "融合文字",
+  "summary": "字形模糊后相互融合，轮换显示短词。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Morphing Text",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/morphing-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "morphing-text.tsx"
+  }
+}

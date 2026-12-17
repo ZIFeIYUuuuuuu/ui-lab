@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-terminal",
+  "category": "card",
+  "name": "AI Terminal",
+  "zhName": "AI终端",
+  "summary": "查看命令执行过程并复制终端输出",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Terminal",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-terminal.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-terminal.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

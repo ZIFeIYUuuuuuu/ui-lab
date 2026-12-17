@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Meteors</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root{position:relative;height:100dvh;padding:0;overflow:hidden}
+    .bg-background{background:white}.text-primary-foreground{color:white}
+    #root{background:#090f22}.animate-meteor{animation:meteor 5s linear infinite}@keyframes meteor{0%{transform:rotate(var(--angle)) translateX(0);opacity:1}70%{opacity:1}100%{transform:rotate(var(--angle)) translateX(-500px);opacity:0}}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {Meteors} from "./meteors.tsx"
+    
+    globalThis.React = React
+    createRoot(document.getElementById("root")).render(h(Meteors,{number:40,className:"bg-white"}))
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "id": "card/kk-account-card",
+  "category": "card",
+  "name": "Account Card",
+  "zhName": "账户卡片",
+  "summary": "查看社交账号的粉丝数量和发帖趋势",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Account Card",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/account-card.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "account-card.tsx",
+      "demo.html",
+      "LICENSE.md",
+      "assets/account.jpg"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/magic-text-3d-flip",
+  "category": "signature-micro",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "name": "Text 3D Flip",
+  "zhName": "立体翻字",
+  "summary": "悬停时字符依次绕轴翻转，露出另一面。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Text 3D Flip",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/text-3d-flip.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "text-3d-flip.tsx",
+    "styles": "text-3d-flip.css"
+  }
+}

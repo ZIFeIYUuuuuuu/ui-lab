@@ -1,0 +1,40 @@
+{
+  "id": "badge-avatar/magic-avatar-circles",
+  "category": "badge-avatar",
+  "name": "Avatar Circles",
+  "zhName": "叠放头像",
+  "summary": "多位成员的圆形头像依次重叠并显示剩余人数。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Avatar Circles",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/avatar-circles.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "avatar-circles.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "assets/17.jpg",
+      "assets/32.jpg",
+      "assets/44.jpg",
+      "assets/46.jpg",
+      "assets/68.jpg",
+      "avatar-circles.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

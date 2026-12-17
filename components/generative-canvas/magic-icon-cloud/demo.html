@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IconCloud</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root{position:relative;height:100dvh;padding:0;overflow:hidden}
+    .bg-background{background:white}.text-primary-foreground{color:white}
+    canvas{width:min(94vh,400px)} button{border-color:#ddd}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {IconCloud} from "./icon-cloud.tsx"
+    import {Star, Zap, Cloud, Atom, Heart, Moon, Sun, Music} from "lucide-react"
+    globalThis.React = React
+    createRoot(document.getElementById("root")).render(h(IconCloud, {icons: Array.from({length: 32}, (_, index) => h([Star, Zap, Cloud, Atom, Heart, Moon, Sun, Music][index % 8], {size: 40, color: ["#2563eb","#ea580c","#059669","#9333ea"][index % 4]}))}))
+  </script>
+</body>
+</html>

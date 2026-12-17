@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/magic-word-rotate",
+  "category": "signature-micro",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "name": "Word Rotate",
+  "zhName": "轮换词语",
+  "summary": "单词交替上移淡出，下一个词从下方进入。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Word Rotate",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/word-rotate.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "word-rotate.tsx",
+    "styles": "word-rotate.css"
+  }
+}

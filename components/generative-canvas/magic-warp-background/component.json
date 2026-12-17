@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/magic-warp-background",
+  "category": "generative-canvas",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "name": "Warp Background",
+  "zhName": "透视网格背景",
+  "summary": "光束沿四面透视网格穿行，突出中央内容。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Warp Background",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/warp-background.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "warp-background.tsx",
+    "styles": "warp-background.css"
+  }
+}

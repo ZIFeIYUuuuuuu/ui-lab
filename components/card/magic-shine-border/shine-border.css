@@ -1,0 +1,17 @@
+@import "../../_shared/tailwind-stage.css";
+
+@theme inline {
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --animate-shine: shine var(--duration) infinite linear;
+}
+
+:root { --foreground: #171726; --background: white; --border: #d6d7df; --primary: #171726; }
+
+@keyframes shine {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  to { background-position: 0% 0%; }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-code-run",
+  "category": "card",
+  "name": "AI Code Run",
+  "zhName": "代码执行",
+  "summary": "查看代码运行过程与结果",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Code Run",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-code-run.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-code-run.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

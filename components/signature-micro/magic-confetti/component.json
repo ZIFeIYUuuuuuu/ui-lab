@@ -1,0 +1,39 @@
+{
+  "id": "signature-micro/magic-confetti",
+  "category": "signature-micro",
+  "name": "Confetti",
+  "zhName": "庆祝彩纸",
+  "summary": "点击按钮从触发点喷射多色纸屑。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Confetti",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/confetti.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge",
+      "canvas-confetti",
+      "radix-ui",
+      "class-variance-authority"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "confetti.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "button.tsx",
+      "confetti.tsx",
+      "demo.css",
+      "demo.html",
+      "demo.jsx"
+    ]
+  }
+}

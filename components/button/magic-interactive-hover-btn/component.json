@@ -1,0 +1,21 @@
+{
+  "id": "button/magic-interactive-hover-btn",
+  "category": "button",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Interactive Hover Button",
+  "zhName": "圆点扩散按钮",
+  "summary": "悬停时圆点铺满按钮，文字与箭头滑入。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Interactive Hover Button",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/interactive-hover-button.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "interactive-hover-button.tsx"
+  }
+}

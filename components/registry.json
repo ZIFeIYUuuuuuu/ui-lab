@@ -2604,6 +2604,761 @@
       "id": "toolbar/mp-core-toolbar-expandable",
       "manifest": "components/toolbar/mp-core-toolbar-expandable/component.json",
       "featured": true
+    },
+    {
+      "id": "badge-avatar/kk-avatar-picker",
+      "manifest": "components/badge-avatar/kk-avatar-picker/component.json",
+      "featured": true
+    },
+    {
+      "id": "badge-avatar/kk-save-status",
+      "manifest": "components/badge-avatar/kk-save-status/component.json",
+      "featured": true
+    },
+    {
+      "id": "badge-avatar/magic-avatar-circles",
+      "manifest": "components/badge-avatar/magic-avatar-circles/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-ai-send",
+      "manifest": "components/button/kk-ai-send/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-ai-suggestions",
+      "manifest": "components/button/kk-ai-suggestions/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-bell-button",
+      "manifest": "components/button/kk-bell-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-cart-button",
+      "manifest": "components/button/kk-cart-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-command-button",
+      "manifest": "components/button/kk-command-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-gradient-button",
+      "manifest": "components/button/kk-gradient-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-helpful-rating",
+      "manifest": "components/button/kk-helpful-rating/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-hold-button",
+      "manifest": "components/button/kk-hold-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-particle-button",
+      "manifest": "components/button/kk-particle-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-save-button",
+      "manifest": "components/button/kk-save-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-slide-text-button",
+      "manifest": "components/button/kk-slide-text-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-tear-button",
+      "manifest": "components/button/kk-tear-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-undo-button",
+      "manifest": "components/button/kk-undo-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/kk-v0-button",
+      "manifest": "components/button/kk-v0-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/magic-interactive-hover-btn",
+      "manifest": "components/button/magic-interactive-hover-btn/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/magic-pulsating-button",
+      "manifest": "components/button/magic-pulsating-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/magic-rainbow-button",
+      "manifest": "components/button/magic-rainbow-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/magic-ripple-button",
+      "manifest": "components/button/magic-ripple-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/magic-shimmer-button",
+      "manifest": "components/button/magic-shimmer-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/magic-shiny-button",
+      "manifest": "components/button/magic-shiny-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "button/magic-subscribe-button",
+      "manifest": "components/button/magic-subscribe-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-account-card",
+      "manifest": "components/card/kk-account-card/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-activity-terrain",
+      "manifest": "components/card/kk-activity-terrain/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-chat",
+      "manifest": "components/card/kk-ai-chat/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-checkout",
+      "manifest": "components/card/kk-ai-checkout/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-code-run",
+      "manifest": "components/card/kk-ai-code-run/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-connect",
+      "manifest": "components/card/kk-ai-connect/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-handoff",
+      "manifest": "components/card/kk-ai-handoff/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-order-status",
+      "manifest": "components/card/kk-ai-order-status/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-post",
+      "manifest": "components/card/kk-ai-post/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-schedule",
+      "manifest": "components/card/kk-ai-schedule/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-stack-trace",
+      "manifest": "components/card/kk-ai-stack-trace/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-terminal",
+      "manifest": "components/card/kk-ai-terminal/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-ai-test-results",
+      "manifest": "components/card/kk-ai-test-results/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-bento-grid",
+      "manifest": "components/card/kk-bento-grid/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-currency-transfer",
+      "manifest": "components/card/kk-currency-transfer/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-metric-card",
+      "manifest": "components/card/kk-metric-card/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-spending-ring",
+      "manifest": "components/card/kk-spending-ring/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-stack-panel",
+      "manifest": "components/card/kk-stack-panel/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-timezone-planner",
+      "manifest": "components/card/kk-timezone-planner/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/kk-uptime-card",
+      "manifest": "components/card/kk-uptime-card/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-backlight",
+      "manifest": "components/card/magic-backlight/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-border-beam",
+      "manifest": "components/card/magic-border-beam/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-card",
+      "manifest": "components/card/magic-card/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-code-comparison",
+      "manifest": "components/card/magic-code-comparison/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-iphone",
+      "manifest": "components/card/magic-iphone/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-neon-gradient-card",
+      "manifest": "components/card/magic-neon-gradient-card/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-safari",
+      "manifest": "components/card/magic-safari/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-shine-border",
+      "manifest": "components/card/magic-shine-border/component.json",
+      "featured": true
+    },
+    {
+      "id": "card/magic-terminal",
+      "manifest": "components/card/magic-terminal/component.json",
+      "featured": true
+    },
+    {
+      "id": "command/kk-action-search-bar",
+      "manifest": "components/command/kk-action-search-bar/component.json",
+      "featured": true
+    },
+    {
+      "id": "cursor-pointer/fc-image-trail",
+      "manifest": "components/cursor-pointer/fc-image-trail/component.json",
+      "featured": true
+    },
+    {
+      "id": "cursor-pointer/fc-pixel-trail",
+      "manifest": "components/cursor-pointer/fc-pixel-trail/component.json",
+      "featured": true
+    },
+    {
+      "id": "cursor-pointer/magic-cool-mode",
+      "manifest": "components/cursor-pointer/magic-cool-mode/component.json",
+      "featured": true
+    },
+    {
+      "id": "cursor-pointer/magic-pointer",
+      "manifest": "components/cursor-pointer/magic-pointer/component.json",
+      "featured": true
+    },
+    {
+      "id": "cursor-pointer/magic-smooth-cursor",
+      "manifest": "components/cursor-pointer/magic-smooth-cursor/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-list/fc-marquee-along-path",
+      "manifest": "components/data-list/fc-marquee-along-path/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-list/kk-ai-message-queue",
+      "manifest": "components/data-list/kk-ai-message-queue/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-list/kk-ai-todo",
+      "manifest": "components/data-list/kk-ai-todo/component.json",
+      "featured": true
+    },
+    {
+      "id": "drawer/kk-smooth-drawer",
+      "manifest": "components/drawer/kk-smooth-drawer/component.json",
+      "featured": true
+    },
+    {
+      "id": "empty-loading/kk-ai-checkpoint",
+      "manifest": "components/empty-loading/kk-ai-checkpoint/component.json",
+      "featured": true
+    },
+    {
+      "id": "empty-loading/kk-ai-context-meter",
+      "manifest": "components/empty-loading/kk-ai-context-meter/component.json",
+      "featured": true
+    },
+    {
+      "id": "empty-loading/kk-empty-state",
+      "manifest": "components/empty-loading/kk-empty-state/component.json",
+      "featured": true
+    },
+    {
+      "id": "empty-loading/kk-loader",
+      "manifest": "components/empty-loading/kk-loader/component.json",
+      "featured": true
+    },
+    {
+      "id": "empty-loading/kk-stacked-empty-state",
+      "manifest": "components/empty-loading/kk-stacked-empty-state/component.json",
+      "featured": true
+    },
+    {
+      "id": "empty-loading/magic-circular-progress",
+      "manifest": "components/empty-loading/magic-circular-progress/component.json",
+      "featured": true
+    },
+    {
+      "id": "gallery/fc-pixelate-svg-filter",
+      "manifest": "components/gallery/fc-pixelate-svg-filter/component.json",
+      "featured": true
+    },
+    {
+      "id": "gallery/fc-simple-carousel",
+      "manifest": "components/gallery/fc-simple-carousel/component.json",
+      "featured": true
+    },
+    {
+      "id": "gallery/kk-carousel-cards",
+      "manifest": "components/gallery/kk-carousel-cards/component.json",
+      "featured": true
+    },
+    {
+      "id": "gallery/kk-lightbox-grid",
+      "manifest": "components/gallery/kk-lightbox-grid/component.json",
+      "featured": true
+    },
+    {
+      "id": "gallery/magic-lens",
+      "manifest": "components/gallery/magic-lens/component.json",
+      "featured": true
+    },
+    {
+      "id": "gallery/magic-pixel-image",
+      "manifest": "components/gallery/magic-pixel-image/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/kk-background-paths",
+      "manifest": "components/generative-canvas/kk-background-paths/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/kk-dot-field",
+      "manifest": "components/generative-canvas/kk-dot-field/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/kk-flow-field",
+      "manifest": "components/generative-canvas/kk-flow-field/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/kk-topo-background",
+      "manifest": "components/generative-canvas/kk-topo-background/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-flickering-grid",
+      "manifest": "components/generative-canvas/magic-flickering-grid/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-globe",
+      "manifest": "components/generative-canvas/magic-globe/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-icon-cloud",
+      "manifest": "components/generative-canvas/magic-icon-cloud/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-interactive-grid",
+      "manifest": "components/generative-canvas/magic-interactive-grid/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-meteors",
+      "manifest": "components/generative-canvas/magic-meteors/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-retro-grid",
+      "manifest": "components/generative-canvas/magic-retro-grid/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-ripple",
+      "manifest": "components/generative-canvas/magic-ripple/component.json",
+      "featured": true
+    },
+    {
+      "id": "generative-canvas/magic-warp-background",
+      "manifest": "components/generative-canvas/magic-warp-background/component.json",
+      "featured": true
+    },
+    {
+      "id": "gesture-physics/kk-slide-to-confirm",
+      "manifest": "components/gesture-physics/kk-slide-to-confirm/component.json",
+      "featured": true
+    },
+    {
+      "id": "hero/kk-shape-hero",
+      "manifest": "components/hero/kk-shape-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-ai-attachment",
+      "manifest": "components/input/kk-ai-attachment/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-ai-autocomplete",
+      "manifest": "components/input/kk-ai-autocomplete/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-ai-composer",
+      "manifest": "components/input/kk-ai-composer/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-ai-input-search",
+      "manifest": "components/input/kk-ai-input-search/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-ai-prompt",
+      "manifest": "components/input/kk-ai-prompt/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-ai-upload",
+      "manifest": "components/input/kk-ai-upload/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-amount-pad",
+      "manifest": "components/input/kk-amount-pad/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-card-field",
+      "manifest": "components/input/kk-card-field/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/kk-file-upload",
+      "manifest": "components/input/kk-file-upload/component.json",
+      "featured": true
+    },
+    {
+      "id": "liquid-glass/fc-gooey-svg-filter",
+      "manifest": "components/liquid-glass/fc-gooey-svg-filter/component.json",
+      "featured": true
+    },
+    {
+      "id": "navigation/kk-ai-file-tree",
+      "manifest": "components/navigation/kk-ai-file-tree/component.json",
+      "featured": true
+    },
+    {
+      "id": "navigation/kk-scroll-index",
+      "manifest": "components/navigation/kk-scroll-index/component.json",
+      "featured": true
+    },
+    {
+      "id": "navigation/magic-file-tree",
+      "manifest": "components/navigation/magic-file-tree/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/kk-ai-sources",
+      "manifest": "components/popover-menu/kk-ai-sources/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/kk-profile-dropdown",
+      "manifest": "components/popover-menu/kk-profile-dropdown/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/kk-location-picker",
+      "manifest": "components/select/kk-location-picker/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/kk-platform-picker",
+      "manifest": "components/select/kk-platform-picker/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/kk-slot-picker",
+      "manifest": "components/select/kk-slot-picker/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/kk-stay-picker",
+      "manifest": "components/select/kk-stay-picker/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/kk-team-selector",
+      "manifest": "components/select/kk-team-selector/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/kk-tip-selector",
+      "manifest": "components/select/kk-tip-selector/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/kk-wheel-picker",
+      "manifest": "components/select/kk-wheel-picker/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-random-letter-pingpong",
+      "manifest": "components/signature-micro/fc-random-letter-pingpong/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-typewriter",
+      "manifest": "components/signature-micro/fc-typewriter/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-underline-center",
+      "manifest": "components/signature-micro/fc-underline-center/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-underline-in-out",
+      "manifest": "components/signature-micro/fc-underline-in-out/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-underline-out-in",
+      "manifest": "components/signature-micro/fc-underline-out-in/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-var-font-cursor",
+      "manifest": "components/signature-micro/fc-var-font-cursor/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-var-font-hover-letter",
+      "manifest": "components/signature-micro/fc-var-font-hover-letter/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-var-font-hover-random",
+      "manifest": "components/signature-micro/fc-var-font-hover-random/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/fc-var-font-proximity",
+      "manifest": "components/signature-micro/fc-var-font-proximity/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-ai-redact",
+      "manifest": "components/signature-micro/kk-ai-redact/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-cradle-text",
+      "manifest": "components/signature-micro/kk-cradle-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-dynamic-text",
+      "manifest": "components/signature-micro/kk-dynamic-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-extruded-text",
+      "manifest": "components/signature-micro/kk-extruded-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-glitch-text",
+      "manifest": "components/signature-micro/kk-glitch-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-marker-text",
+      "manifest": "components/signature-micro/kk-marker-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-plucked-text",
+      "manifest": "components/signature-micro/kk-plucked-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-shadow-text",
+      "manifest": "components/signature-micro/kk-shadow-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-split-flap-text",
+      "manifest": "components/signature-micro/kk-split-flap-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/kk-type-writer",
+      "manifest": "components/signature-micro/kk-type-writer/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-comic-text",
+      "manifest": "components/signature-micro/magic-comic-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-confetti",
+      "manifest": "components/signature-micro/magic-confetti/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-dia-text-reveal",
+      "manifest": "components/signature-micro/magic-dia-text-reveal/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-gradient-text",
+      "manifest": "components/signature-micro/magic-gradient-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-highlighter",
+      "manifest": "components/signature-micro/magic-highlighter/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-hyper-text",
+      "manifest": "components/signature-micro/magic-hyper-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-morphing-text",
+      "manifest": "components/signature-micro/magic-morphing-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-number-ticker",
+      "manifest": "components/signature-micro/magic-number-ticker/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-shiny-text",
+      "manifest": "components/signature-micro/magic-shiny-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-sparkles-text",
+      "manifest": "components/signature-micro/magic-sparkles-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-spinning-text",
+      "manifest": "components/signature-micro/magic-spinning-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-text-3d-flip",
+      "manifest": "components/signature-micro/magic-text-3d-flip/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-text-animate",
+      "manifest": "components/signature-micro/magic-text-animate/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-typing-animation",
+      "manifest": "components/signature-micro/magic-typing-animation/component.json",
+      "featured": true
+    },
+    {
+      "id": "signature-micro/magic-word-rotate",
+      "manifest": "components/signature-micro/magic-word-rotate/component.json",
+      "featured": true
+    },
+    {
+      "id": "tabs/kk-smooth-tab",
+      "manifest": "components/tabs/kk-smooth-tab/component.json",
+      "featured": true
+    },
+    {
+      "id": "toast/kk-inline-alert",
+      "manifest": "components/toast/kk-inline-alert/component.json",
+      "featured": true
+    },
+    {
+      "id": "toast/kk-promise-toast",
+      "manifest": "components/toast/kk-promise-toast/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/kk-switch-button",
+      "manifest": "components/toggle/kk-switch-button/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/magic-theme-toggler",
+      "manifest": "components/toggle/magic-theme-toggler/component.json",
+      "featured": true
+    },
+    {
+      "id": "toolbar/kk-toolbar",
+      "manifest": "components/toolbar/kk-toolbar/component.json",
+      "featured": true
     }
   ]
 }

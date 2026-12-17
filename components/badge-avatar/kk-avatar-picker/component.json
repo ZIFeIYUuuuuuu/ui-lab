@@ -1,0 +1,27 @@
+{
+  "id": "badge-avatar/kk-avatar-picker",
+  "category": "badge-avatar",
+  "name": "Avatar Picker",
+  "zhName": "头像选择器",
+  "summary": "根据姓名生成头像并切换不同造型",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · Avatar Picker",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/avatar-picker.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "avatar-picker.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

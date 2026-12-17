@@ -1,0 +1,27 @@
+{
+  "id": "input/kk-ai-attachment",
+  "category": "input",
+  "name": "AI Attachment",
+  "zhName": "会话附件",
+  "summary": "查看附件读取进度与回答引用的页码",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Attachment",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-attachment.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-attachment.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

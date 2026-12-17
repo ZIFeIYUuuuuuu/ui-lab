@@ -1,0 +1,21 @@
+{
+  "id": "card/magic-iphone",
+  "category": "card",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "iPhone",
+  "zhName": "手机样机",
+  "summary": "将摄影作品嵌入带圆角屏幕的手机外框。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · iPhone",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/iphone.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "iphone.tsx"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "card/kk-ai-chat",
+  "category": "card",
+  "name": "AI Chat",
+  "zhName": "对话窗口",
+  "summary": "浏览消息并输入新消息",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Kokonut UI · AI Chat",
+    "upstreamUrl": "https://github.com/kokonut-labs/kokonutui/blob/b7263539055bee39cb437a64f47515a2ba6d825e/components/kokonutui/ai-chat.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "Index.jsx",
+      "ai-chat.tsx",
+      "demo.html",
+      "LICENSE.md"
+    ]
+  }
+}

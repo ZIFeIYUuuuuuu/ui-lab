@@ -1,0 +1,35 @@
+{
+  "id": "generative-canvas/magic-flickering-grid",
+  "category": "generative-canvas",
+  "name": "Flickering Grid",
+  "zhName": "闪烁网格",
+  "summary": "方格随机改变透明度形成动态点阵背景。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Flickering Grid",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/flickering-grid.tsx",
+    "license": "MIT"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "flickering-grid.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE.md",
+      "demo.css",
+      "demo.html",
+      "demo.jsx",
+      "flickering-grid.tsx"
+    ]
+  }
+}

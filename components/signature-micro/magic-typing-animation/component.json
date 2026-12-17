@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/magic-typing-animation",
+  "category": "signature-micro",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "name": "Typing Animation",
+  "zhName": "打字动画",
+  "summary": "光标跟随逐字输入，删除后切换下一句。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Typing Animation",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/typing-animation.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "typing-animation.tsx",
+    "styles": "typing-animation.css"
+  }
+}

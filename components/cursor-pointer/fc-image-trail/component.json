@@ -1,0 +1,21 @@
+{
+  "id": "cursor-pointer/fc-image-trail",
+  "category": "cursor-pointer",
+  "name": "FC Image Trail",
+  "zhName": "照片尾迹",
+  "summary": "指针移动时依次展开风景照片。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fancy Components · Image Trail",
+    "upstreamUrl": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/src/fancy/components/image/image-trail.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

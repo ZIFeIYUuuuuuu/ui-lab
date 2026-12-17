@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/magic-ripple",
+  "category": "generative-canvas",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "name": "Ripple",
+  "zhName": "同心波纹",
+  "summary": "多层同心圆错时缩放，向下渐隐。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Ripple",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/ripple.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "ripple.tsx",
+    "styles": "ripple.css"
+  }
+}
