@@ -1,0 +1,122 @@
+body {
+  background: #101115;
+  color: #fafafa;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  font:
+    15px/1.4 -apple-system,
+    BlinkMacSystemFont,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+* {
+  box-sizing: border-box;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button {
+  cursor: pointer;
+}
+button:active {
+  filter: brightness(0.87);
+}
+img {
+  object-fit: cover;
+  display: block;
+}
+main {
+  position: relative;
+  width: min(90vw, 390px);
+}
+.panel {
+  background: linear-gradient(155deg, #26272d, #17181c);
+  border-radius: 23px;
+  padding: 23px;
+  box-shadow:
+    0 24px 55px #0004,
+    inset 0 1px 1px #ffffff26;
+  border: 1px solid #ffffff0e;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.spread {
+  justify-content: space-between;
+}
+small {
+  display: block;
+  opacity: 0.64;
+  font-size: 12px;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  letter-spacing: -0.055em;
+}
+main {
+  width: min(82vw, 520px);
+}
+button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border-bottom: 1px solid #444;
+  font-size: min(13vw, 13vh, 67px);
+  position: relative;
+  color: #888;
+  letter-spacing: -0.065em;
+}
+b {
+  display: inline-block;
+  transition: 0.32s;
+}
+em {
+  float: right;
+  font-size: 0.6em;
+}
+img {
+  position: absolute;
+  left: var(--x, 63%);
+  width: 124px;
+  height: 115%;
+  top: -8%;
+  border-radius: 9px;
+  pointer-events: none;
+  transform: translateX(-50%) scale(0);
+  transition:
+    transform 0.42s cubic-bezier(0.17, 1.65, 0.28, 1),
+    left 0.22s;
+  z-index: 2;
+}
+button:is(:hover, :focus) b {
+  transform: translate(10px, -6px);
+  color: white;
+}
+button:is(:hover, :focus) img {
+  transform: translateX(-50%) scale(1) rotate(9deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+  }
+}

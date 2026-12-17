@@ -1,0 +1,159 @@
+.rep-magicpro-bento-workflow {
+  position: relative;
+  isolation: isolate;
+  width: min(490px, 94vw);
+  color: #f6f7fb;
+  font:
+    14px/1.5 Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: -0.015em;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(38px, 7vw, 82px);
+    letter-spacing: -0.065em;
+    line-height: 1.02;
+  }
+  h2 {
+    font-size: 28px;
+    letter-spacing: -0.045em;
+    line-height: 1.13;
+  }
+  p,
+  small {
+    color: #a1a6b6;
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid #8dcaff;
+    outline-offset: -3px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .panel {
+    border-radius: 21px;
+    border: 1px solid #ffffff20;
+    background: linear-gradient(140deg, #171920, #0a0b10);
+    box-shadow: 0 20px 60px #0005;
+    overflow: hidden;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 13px;
+    border-radius: 30px;
+    background: #10121bd9;
+    border: 1px solid #ffffff25;
+    font-size: 12px;
+  }
+  .dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #65f4bf;
+    box-shadow: 0 0 12px #32ffb4;
+    animation: rep-bento-workflow-pulse 1.6s infinite alternate;
+  }
+  article {
+    padding: 24px;
+  }
+  .pill {
+    margin-left: auto;
+  }
+  div {
+    height: 235px;
+    position: relative;
+    margin: 14px auto 22px;
+    background: radial-gradient(#ffffff14 1px, transparent 1px) 0 0/16px 16px;
+  }
+  div > svg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: #343640;
+  }
+  path + path {
+    stroke: #b6a3ff;
+    stroke-width: 2;
+    stroke-dasharray: 18 100;
+    animation: rep-bento-workflow-send 2.8s linear infinite;
+    filter: drop-shadow(0 0 4px #7248ff);
+  }
+  div span {
+    position: absolute;
+    translate: -50% -50%;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 15px;
+    background: linear-gradient(#252630, #111117);
+    border: 1px solid #ffffff26;
+  }
+  div span:nth-of-type(4) {
+    background: #7654ee;
+    box-shadow: 0 0 40px #7755ff88;
+    width: 62px;
+    height: 62px;
+  }
+  p {
+    margin-top: 7px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@keyframes rep-bento-workflow-send {
+  from {
+    stroke-dashoffset: 18;
+  }
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+@keyframes rep-bento-workflow-pulse {
+  to {
+    opacity: 0.45;
+  }
+}

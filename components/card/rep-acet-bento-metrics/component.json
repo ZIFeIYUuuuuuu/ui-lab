@@ -1,0 +1,19 @@
+{
+  "id": "card/rep-acet-bento-metrics",
+  "category": "card",
+  "name": "Bento Metrics",
+  "zhName": "实时动态Bento仪表格",
+  "summary": "扫描雷达与滚动采样图表同步更新",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity Pro",
+    "upstreamUrl": "https://ui.aceternity.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "signature-micro/rep-skiper-gravity-tags",
+  "category": "signature-micro",
+  "name": "Gravity Tags",
+  "zhName": "弹性标签池",
+  "summary": "点击上方按钮逐个释放彩色标签，弹跳落位后可重新排列。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

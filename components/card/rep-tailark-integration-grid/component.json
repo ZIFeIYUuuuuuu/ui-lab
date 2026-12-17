@@ -1,0 +1,19 @@
+{
+  "id": "card/rep-tailark-integration-grid",
+  "category": "card",
+  "name": "Integration Grid",
+  "zhName": "集成矩阵",
+  "summary": "聚焦应用点亮行列连线",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tailark Pro",
+    "upstreamUrl": "https://tailark.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

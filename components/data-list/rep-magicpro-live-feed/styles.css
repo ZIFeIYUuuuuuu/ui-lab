@@ -1,0 +1,129 @@
+.rep-magicpro-live-feed {
+  position: relative;
+  isolation: isolate;
+  width: min(395px, 94vw);
+  color: #f6f7fb;
+  font:
+    14px/1.5 Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: -0.015em;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(38px, 7vw, 82px);
+    letter-spacing: -0.065em;
+    line-height: 1.02;
+  }
+  h2 {
+    font-size: 28px;
+    letter-spacing: -0.045em;
+    line-height: 1.13;
+  }
+  p,
+  small {
+    color: #a1a6b6;
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid #8dcaff;
+    outline-offset: -3px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .panel {
+    border-radius: 21px;
+    border: 1px solid #ffffff20;
+    background: linear-gradient(140deg, #171920, #0a0b10);
+    box-shadow: 0 20px 60px #0005;
+    overflow: hidden;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 13px;
+    border-radius: 30px;
+    background: #10121bd9;
+    border: 1px solid #ffffff25;
+    font-size: 12px;
+  }
+  .dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #65f4bf;
+    box-shadow: 0 0 12px #32ffb4;
+    animation: rep-live-feed-pulse 1.6s infinite alternate;
+  }
+  header {
+    font-size: 18px;
+    margin: 0 6px 18px;
+  }
+  .pill,
+  small {
+    margin-left: auto;
+  }
+  article.panel {
+    padding: 14px 18px;
+    margin-top: 10px;
+    border-radius: 17px;
+  }
+  article span {
+    display: grid;
+    place-items: center;
+    width: 41px;
+    height: 41px;
+    border-radius: 12px;
+    background: color-mix(in srgb, currentColor 12%, transparent);
+  }
+  p {
+    font-size: 12px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@keyframes rep-live-feed-pulse {
+  to {
+    opacity: 0.45;
+  }
+}

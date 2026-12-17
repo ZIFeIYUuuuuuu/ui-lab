@@ -1,0 +1,20 @@
+{
+  "id": "toast/rep-twplus-action-toast",
+  "category": "toast",
+  "name": "Action Toast",
+  "zhName": "操作通知",
+  "summary": "回复消息与撤销归档",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tailwind Plus",
+    "upstreamUrl": "https://tailwindcss.com/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["assets/2.jpg"]
+  }
+}

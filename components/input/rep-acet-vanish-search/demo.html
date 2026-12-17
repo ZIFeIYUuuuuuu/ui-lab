@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><link rel="icon" href="data:," /><title>粒子消散输入框</title
+  ><style>
+    body {
+      margin: 0;
+      background: #050609;
+      display: grid;
+      place-items: center;
+      min-height: 100dvh;
+    }
+  </style>
+  <div id="root"></div>
+  <script type="module">
+    import { mountReactDemo } from "../../_shared/mount-react.jsx";
+    import Demo from "./demo.jsx";
+    mountReactDemo(Demo, { stage: "dark" });
+  </script>
+</html>

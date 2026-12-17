@@ -1,0 +1,19 @@
+{
+  "id": "tabs/rep-twplus-underline-badge",
+  "category": "tabs",
+  "name": "Underline Badge",
+  "zhName": "任务分栏",
+  "summary": "带计数与弹性指示条的任务列表",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tailwind Plus",
+    "upstreamUrl": "https://tailwindcss.com/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "card/rep-craft-stripe-globe-card",
+  "category": "card",
+  "name": "Stripe Globe Card",
+  "zhName": "全球交易脉冲卡",
+  "summary": "本地演示不同城市的交易流与累计金额，可暂停。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

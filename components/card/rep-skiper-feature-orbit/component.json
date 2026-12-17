@@ -1,0 +1,20 @@
+{
+  "id": "card/rep-skiper-feature-orbit",
+  "category": "card",
+  "name": "Feature Orbit",
+  "zhName": "环形特性切换盘",
+  "summary": "点击节点将其旋至顶部，同步切换中心详情。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

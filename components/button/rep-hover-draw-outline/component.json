@@ -1,0 +1,20 @@
+{
+  "id": "button/rep-hover-draw-outline",
+  "category": "button",
+  "name": "Draw Outline",
+  "zhName": "四边接力描边",
+  "summary": "悬停或聚焦后，从顶部开始顺时针绘制光边。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

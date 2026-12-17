@@ -1,0 +1,20 @@
+{
+  "id": "gallery/rep-skiper-vinyl-shelf",
+  "category": "gallery",
+  "name": "Vinyl Shelf",
+  "zhName": "黑胶唱片抽拉陈列架",
+  "summary": "悬停或点选唱片封套，旋转唱片滑出并更新曲目。",
+  "scene": "editorial",
+  "scenes": ["editorial"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

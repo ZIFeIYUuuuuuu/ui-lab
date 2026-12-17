@@ -1,0 +1,162 @@
+.rep-acet-3d-pin {
+  position: relative;
+  isolation: isolate;
+  width: min(372px, 94vw);
+  color: #f6f7fb;
+  font:
+    14px/1.5 Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: -0.015em;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(38px, 7vw, 82px);
+    letter-spacing: -0.065em;
+    line-height: 1.02;
+  }
+  h2 {
+    font-size: 28px;
+    letter-spacing: -0.045em;
+    line-height: 1.13;
+  }
+  p,
+  small {
+    color: #a1a6b6;
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid #8dcaff;
+    outline-offset: -3px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .panel {
+    border-radius: 21px;
+    border: 1px solid #ffffff20;
+    background: linear-gradient(140deg, #171920, #0a0b10);
+    box-shadow: 0 20px 60px #0005;
+    overflow: hidden;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 13px;
+    border-radius: 30px;
+    background: #10121bd9;
+    border: 1px solid #ffffff25;
+    font-size: 12px;
+  }
+  button {
+    width: 100%;
+    position: relative;
+    perspective: 950px;
+    text-align: left;
+    padding: 68px 14px;
+  }
+  .panel {
+    padding: 20px;
+    transition: 0.52s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  img {
+    margin-top: 18px;
+    height: 196px;
+    border-radius: 12px;
+  }
+  aside {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    opacity: 0;
+    transition: 0.45s;
+    translate: 0 32px;
+  }
+  aside:before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    height: 162px;
+    width: 2px;
+    background: linear-gradient(transparent, #62dcff);
+    box-shadow: 0 0 12px #31c9ff;
+  }
+  i {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    left: -90px;
+    top: -90px;
+    border-radius: 50%;
+    background: #38bdf82a;
+    border: 1px solid #7addff77;
+    rotate: x 64deg;
+    animation: rep-3d-pin-ring 6s infinite linear;
+  }
+  i + i {
+    animation-delay: -2s;
+  }
+  i + i + i {
+    animation-delay: -4s;
+  }
+  .pill {
+    position: absolute;
+    bottom: 154px;
+    translate: -50%;
+    white-space: nowrap;
+  }
+  button:is(:hover, :focus-visible, [aria-pressed="true"]) {
+    .panel {
+      transform: rotateX(40deg) scale(0.88);
+      border-color: #5ddcff77;
+    }
+    aside {
+      opacity: 1;
+      translate: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@keyframes rep-3d-pin-ring {
+  0% {
+    scale: 0.04;
+  }
+  100% {
+    scale: 1.6;
+    opacity: 0;
+  }
+}

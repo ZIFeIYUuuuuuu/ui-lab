@@ -1,0 +1,134 @@
+.rep-magicpro-orbit-stack {
+  overflow: clip;
+  overflow-clip-margin: 6px;
+  position: relative;
+  isolation: isolate;
+  width: min(470px, 94vw);
+  color: #f6f7fb;
+  font:
+    14px/1.5 Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: -0.015em;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(38px, 7vw, 82px);
+    letter-spacing: -0.065em;
+    line-height: 1.02;
+  }
+  h2 {
+    font-size: 28px;
+    letter-spacing: -0.045em;
+    line-height: 1.13;
+  }
+  p,
+  small {
+    color: #a1a6b6;
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid #8dcaff;
+    outline-offset: -3px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  .system {
+    position: relative;
+    width: 86%;
+    height: 86%;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle, #5945af2e, transparent 65%);
+  }
+  strong,
+  button {
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #282931, #080a0d);
+    border: 1px solid #ffffff30;
+    width: clamp(38px, 11vw, 50px);
+    aspect-ratio: 1;
+  }
+  strong {
+    width: 17%;
+    box-shadow: 0 0 36px #8163ff66;
+  }
+  .orbit {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 1px dashed #ffffff35;
+    animation: rep-orbit-stack-spin 32s linear infinite;
+    pointer-events: none;
+  }
+  .orbit + .orbit {
+    width: 55%;
+    height: 55%;
+    animation: rep-orbit-stack-spin 19s linear infinite reverse;
+  }
+  button {
+    pointer-events: auto;
+    position: absolute;
+    translate: -50% -50%;
+    animation: rep-orbit-stack-spin 32s linear infinite reverse;
+    transition: 0.3s;
+  }
+  .orbit + .orbit button {
+    animation: rep-orbit-stack-spin 19s linear infinite;
+  }
+  button:is(:hover, :focus-visible) {
+    box-shadow: 0 0 28px #8663ff99;
+    color: #c6acff;
+    border-color: #957fff;
+    scale: 1.18;
+  }
+  .system:is(:hover, :focus-within) :is(.orbit, button) {
+    animation-play-state: paused;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@keyframes rep-orbit-stack-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

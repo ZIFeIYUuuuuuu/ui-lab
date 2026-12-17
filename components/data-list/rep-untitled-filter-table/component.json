@@ -1,0 +1,19 @@
+{
+  "id": "data-list/rep-untitled-filter-table",
+  "category": "data-list",
+  "name": "Filter Table",
+  "zhName": "客户列表",
+  "summary": "搜索筛选与批量变更订阅状态",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Untitled UI Pro",
+    "upstreamUrl": "https://www.untitledui.com/react",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

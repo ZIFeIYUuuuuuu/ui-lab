@@ -1,0 +1,20 @@
+{
+  "id": "navigation/rep-skiper-scroll-spy",
+  "category": "navigation",
+  "name": "Scroll Spy",
+  "zhName": "迷你章节进度条导航",
+  "summary": "滚动章节或点按胶囊，跟踪阅读位置。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

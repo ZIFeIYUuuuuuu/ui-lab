@@ -1,0 +1,20 @@
+{
+  "id": "navigation/rep-hover-stagger-drawer",
+  "category": "navigation",
+  "name": "Stagger Drawer",
+  "zhName": "折角导航抽屉",
+  "summary": "点击角标展开全屏导航，菜单项错峰沿弧线弹入。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

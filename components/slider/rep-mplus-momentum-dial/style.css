@@ -1,0 +1,127 @@
+body {
+  background: #101115;
+  color: #fafafa;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  font:
+    15px/1.4 -apple-system,
+    BlinkMacSystemFont,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+* {
+  box-sizing: border-box;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button {
+  cursor: pointer;
+}
+button:active {
+  filter: brightness(0.87);
+}
+img {
+  object-fit: cover;
+  display: block;
+}
+main {
+  position: relative;
+  width: min(90vw, 390px);
+}
+.panel {
+  background: linear-gradient(155deg, #26272d, #17181c);
+  border-radius: 23px;
+  padding: 23px;
+  box-shadow:
+    0 24px 55px #0004,
+    inset 0 1px 1px #ffffff26;
+  border: 1px solid #ffffff0e;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.spread {
+  justify-content: space-between;
+}
+small {
+  display: block;
+  opacity: 0.64;
+  font-size: 12px;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  letter-spacing: -0.055em;
+}
+main {
+  text-align: center;
+  overflow: hidden;
+}
+h1 {
+  font-size: 58px;
+  font-variant-numeric: tabular-nums;
+}
+div:not(#root) {
+  mask-image: linear-gradient(90deg, transparent, black 25% 75%, transparent);
+  position: relative;
+}
+main > div:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 2px;
+  height: 45px;
+  background: coral;
+  top: 0;
+  pointer-events: none;
+}
+article {
+  display: flex;
+  width: max-content;
+  margin-left: calc(50% - 6px);
+  cursor: ew-resize;
+  touch-action: none;
+}
+i {
+  width: 12px;
+  text-indent: -4px;
+  font: 11px monospace;
+  color: #aaa;
+}
+i:before {
+  content: "";
+  display: block;
+  margin: 8px auto;
+  width: 1px;
+  height: 19px;
+  background: #888;
+}
+i:nth-child(5n + 1):before {
+  height: 32px;
+  background: white;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+  }
+}

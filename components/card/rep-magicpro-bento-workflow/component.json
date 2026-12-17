@@ -1,0 +1,19 @@
+{
+  "id": "card/rep-magicpro-bento-workflow",
+  "category": "card",
+  "name": "Bento Workflow",
+  "zhName": "节点连线工作流卡",
+  "summary": "脉冲光束从输入节点汇聚并分发至输出节点",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Magic UI Pro",
+    "upstreamUrl": "https://pro.magicui.design",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

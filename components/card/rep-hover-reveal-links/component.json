@@ -1,0 +1,26 @@
+{
+  "id": "card/rep-hover-reveal-links",
+  "category": "card",
+  "name": "Reveal Links",
+  "zhName": "巨字浮图列表",
+  "summary": "悬停标题错峰推移字母，照片跟随横向指针。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "assets/city.jpg",
+      "assets/desert.jpg",
+      "assets/peak.jpg",
+      "assets/sea.jpg"
+    ]
+  }
+}

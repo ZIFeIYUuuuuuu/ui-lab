@@ -1,0 +1,20 @@
+{
+  "id": "command/rep-craft-raycast-calc",
+  "category": "command",
+  "name": "Raycast Calc",
+  "zhName": "实时计算栏",
+  "summary": "四则运算和单位换算，汇率用输入的自定义比例。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

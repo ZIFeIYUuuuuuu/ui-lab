@@ -1,0 +1,19 @@
+{
+  "id": "card/rep-tailark-compare-table",
+  "category": "card",
+  "name": "Compare Table",
+  "zhName": "方案比较",
+  "summary": "切换使用场景高亮推荐方案",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tailark Pro",
+    "upstreamUrl": "https://tailark.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hero/rep-tailark-ai-hero",
+  "category": "hero",
+  "name": "AI Hero",
+  "zhName": "智能工作台",
+  "summary": "网格首屏与可运行的本地文本分析控制台",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tailark Pro",
+    "upstreamUrl": "https://tailark.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

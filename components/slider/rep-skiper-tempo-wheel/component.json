@@ -1,0 +1,20 @@
+{
+  "id": "slider/rep-skiper-tempo-wheel",
+  "category": "slider",
+  "name": "Tempo Wheel",
+  "zhName": "阻尼滚轮节拍器",
+  "summary": "拖动或滚动标尺改变速度，指示灯随拍速闪动。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

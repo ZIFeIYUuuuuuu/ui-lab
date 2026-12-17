@@ -1,0 +1,20 @@
+{
+  "id": "input/rep-craft-linear-issue",
+  "category": "input",
+  "name": "Linear Issue",
+  "zhName": "极速创建 Issue",
+  "summary": "快捷键切换状态、优先级和标签，提交后在本地列表显示。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

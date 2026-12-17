@@ -1,0 +1,21 @@
+{
+  "id": "liquid-glass/rep-craft-airdrop-pulse",
+  "category": "liquid-glass",
+  "name": "Airdrop Pulse",
+  "zhName": "隔空传输波纹",
+  "summary": "点击头像演示同心波扩散与环形进度。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": ["assets/face.jpg"]
+  }
+}

@@ -1,0 +1,187 @@
+.rep-acet-bento-metrics {
+  position: relative;
+  isolation: isolate;
+  width: min(540px, 94vw);
+  color: #f6f7fb;
+  font:
+    14px/1.5 Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: -0.015em;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(38px, 7vw, 82px);
+    letter-spacing: -0.065em;
+    line-height: 1.02;
+  }
+  h2 {
+    font-size: 28px;
+    letter-spacing: -0.045em;
+    line-height: 1.13;
+  }
+  p,
+  small {
+    color: #a1a6b6;
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid #8dcaff;
+    outline-offset: -3px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .panel {
+    border-radius: 21px;
+    border: 1px solid #ffffff20;
+    background: linear-gradient(140deg, #171920, #0a0b10);
+    box-shadow: 0 20px 60px #0005;
+    overflow: hidden;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 13px;
+    border-radius: 30px;
+    background: #10121bd9;
+    border: 1px solid #ffffff25;
+    font-size: 12px;
+  }
+  .dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #65f4bf;
+    box-shadow: 0 0 12px #32ffb4;
+    animation: rep-bento-metrics-pulse 1.6s infinite alternate;
+  }
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 12px;
+  header,
+  footer {
+    grid-column: 1/-1;
+  }
+  header {
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+  .pill,
+  footer small {
+    margin-left: auto;
+  }
+  .panel {
+    padding: 18px;
+  }
+  h2 {
+    font-size: 36px;
+    margin: 4px 0;
+  }
+  .bars {
+    display: flex;
+    height: 96px;
+    align-items: end;
+    gap: 2%;
+    margin-top: 16px;
+  }
+  b {
+    flex: 1;
+    background: linear-gradient(#71edcb, #125e55);
+    border-radius: 3px;
+    transition: 0.45s;
+  }
+  aside {
+    display: grid;
+    place-items: center;
+  }
+  .radar {
+    width: min(150px, 26vw);
+    aspect-ratio: 1;
+    position: relative;
+    border-radius: 50%;
+    background: repeating-radial-gradient(#44e5af09 0 20%, #44e5af44 21% 22%);
+    overflow: hidden;
+  }
+  .radar:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: conic-gradient(#49ffd375, transparent 28%);
+    animation: rep-bento-metrics-spin 3s linear infinite;
+  }
+  .radar i {
+    width: 6px;
+    height: 6px;
+    background: #6fffd0;
+    box-shadow: 0 0 10px #40ffc4;
+    position: absolute;
+    left: 25%;
+    top: 36%;
+    border-radius: 50%;
+  }
+  .radar i + i {
+    left: 52%;
+    top: 77%;
+  }
+  .radar i:last-child {
+    left: 76%;
+    top: 28%;
+  }
+  footer div {
+    padding: 6px 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@keyframes rep-bento-metrics-pulse {
+  to {
+    opacity: 0.45;
+  }
+}
+@keyframes rep-bento-metrics-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

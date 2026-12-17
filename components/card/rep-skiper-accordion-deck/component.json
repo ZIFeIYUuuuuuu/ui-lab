@@ -1,0 +1,20 @@
+{
+  "id": "card/rep-skiper-accordion-deck",
+  "category": "card",
+  "name": "Accordion Deck",
+  "zhName": "竖向风琴照片卡组",
+  "summary": "悬停或点击展开全景，竖排标题转向水平。",
+  "scene": "editorial",
+  "scenes": ["editorial"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

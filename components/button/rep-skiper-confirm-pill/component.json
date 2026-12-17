@@ -1,0 +1,20 @@
+{
+  "id": "button/rep-skiper-confirm-pill",
+  "category": "button",
+  "name": "Confirm Pill",
+  "zhName": "两段式防误触确认胶囊",
+  "summary": "首次点击展开取消和确认，完成后可重置。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

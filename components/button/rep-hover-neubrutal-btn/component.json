@@ -1,0 +1,20 @@
+{
+  "id": "button/rep-hover-neubrutal-btn",
+  "category": "button",
+  "name": "Neubrutal Btn",
+  "zhName": "硬阴影位移按钮",
+  "summary": "按下压平硬阴影，松开回弹并轮换配色。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

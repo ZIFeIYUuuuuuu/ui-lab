@@ -1,0 +1,20 @@
+{
+  "id": "card/rep-craft-vercel-deploy",
+  "category": "card",
+  "name": "Vercel Deploy",
+  "zhName": "部署流水线",
+  "summary": "本地计时演示构建、检查与边缘发布，支持重新运行。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

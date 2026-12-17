@@ -1,0 +1,139 @@
+body {
+  background: #101115;
+  color: #fafafa;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  font:
+    15px/1.4 -apple-system,
+    BlinkMacSystemFont,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+* {
+  box-sizing: border-box;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button {
+  cursor: pointer;
+}
+button:active {
+  filter: brightness(0.87);
+}
+img {
+  object-fit: cover;
+  display: block;
+}
+main {
+  position: relative;
+  width: min(90vw, 390px);
+}
+.panel {
+  background: linear-gradient(155deg, #26272d, #17181c);
+  border-radius: 23px;
+  padding: 23px;
+  box-shadow:
+    0 24px 55px #0004,
+    inset 0 1px 1px #ffffff26;
+  border: 1px solid #ffffff0e;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.spread {
+  justify-content: space-between;
+}
+small {
+  display: block;
+  opacity: 0.64;
+  font-size: 12px;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  letter-spacing: -0.055em;
+}
+main {
+  width: 100vw;
+  height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  place-items: center;
+}
+nav.row {
+  background: #ffffff42;
+  backdrop-filter: blur(20px);
+  padding: 12px 14px 18px;
+  border: 1px solid #fff7;
+  border-radius: 27px;
+  box-shadow: 0 15px 50px #1125;
+  gap: min(3vw, 18px);
+}
+button {
+  position: relative;
+}
+span {
+  display: grid;
+  place-items: center;
+  width: min(13vw, 59px);
+  aspect-ratio: 1;
+  font-size: min(9vw, 39px);
+  border-radius: 25%;
+  background: linear-gradient(#6de1ff, #0871fb);
+  box-shadow:
+    0 4px 6px #0003,
+    inset 0 1px 2px white;
+  transition: scale 0.18s;
+  transform-origin: 50% 100%;
+}
+button:nth-child(2) span {
+  background: radial-gradient(#76e6ff, #056bc9 62%, white 63%);
+  rotate: -45deg;
+  color: #ff4654;
+}
+button:nth-child(3) span {
+  background: linear-gradient(#ff7886, #ef003a);
+}
+button:nth-child(4) span {
+  background: white;
+  color: #ff8722;
+}
+button:nth-child(5) span {
+  background: linear-gradient(#ffcf34 27%, white 28%);
+  color: #aaa;
+}
+button[aria-pressed="true"]:after {
+  content: "";
+  position: absolute;
+  bottom: -11px;
+  width: 5px;
+  height: 5px;
+  background: white;
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+  }
+}

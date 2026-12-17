@@ -1,0 +1,20 @@
+{
+  "id": "cursor-pointer/rep-skiper-lens-cursor",
+  "category": "cursor-pointer",
+  "name": "Lens Cursor",
+  "zhName": "反色聚焦圈光标",
+  "summary": "在标题上移动鼠标，反色圆形光标阻尼放大。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

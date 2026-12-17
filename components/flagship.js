@@ -1,19 +1,105 @@
 export const flagshipLibraries = new Map([
   ["", "全部旗舰"], ["batch-1", "本批新复刻"], ["skiper", "Skiper UI"],
-  ["acet", "Aceternity Pro"], ["mplus", "Motion+"], ["hover", "Hover.dev"],
-  ["craft", "Craft Lab"], ["early", "早期 AI / 旗舰产品"],
+  ["acet", "Aceternity Pro"], ["craft", "Craft Lab"], ["mplus", "Motion+"], ["hover", "Hover.dev"],
+  ["tailark", "Tailark Pro"], ["untitled", "Untitled UI Pro"],
+  ["twplus", "Tailwind Plus"], ["magicpro", "Magic UI Pro"],
+  ["early", "早期 AI / 旗舰产品"],
 ]);
 
 export function flagshipSource(item) {
   const slug = item.id.split("/")[1];
   if (/^rep-acet(?:ernity)?-/.test(slug)) return "acet";
   if (slug.startsWith("rep-skiper-") || /^Skiper UI\b/i.test(item.source.upstreamName)) return "skiper";
-  return slug.match(/^rep-(mplus|hover|craft)-/)?.[1] ?? "early";
+  return slug.match(/^rep-(mplus|hover|craft|tailark|untitled|twplus|magicpro)-/)?.[1] ?? "early";
 }
 
 // Keep batch membership stable as new replications arrive. The first rows mix
 // sources and stage colors, followed by the rest of this release by category.
+const latestBatch = new Set([
+  "gallery/rep-skiper-vinyl-shelf",
+  "hero/rep-acet-spotlight-hero",
+  "card/rep-tailark-feature-tabs",
+  "card/rep-untitled-revenue-chart",
+  "liquid-glass/rep-craft-macos-dock",
+  "card/rep-acet-3d-pin",
+  "card/rep-twplus-bento-stats",
+  "gallery/rep-skiper-split-compare",
+  "card/rep-magicpro-bento-workflow",
+  "card/rep-hover-bento-grid",
+  "gesture-physics/rep-mplus-rubber-sheet",
+  "card/rep-tailark-security-shield",
+  "button/rep-hover-draw-outline",
+  "button/rep-hover-neubrutal-btn",
+  "button/rep-skiper-confirm-pill",
+  "button/rep-skiper-split-cta",
+  "card/rep-acet-bento-metrics",
+  "card/rep-acet-direction-hover",
+  "card/rep-acet-meteors-insight",
+  "card/rep-acet-pricing-glow",
+  "card/rep-craft-stripe-globe-card",
+  "card/rep-craft-vercel-deploy",
+  "card/rep-hover-reveal-links",
+  "card/rep-magicpro-pricing-toggle",
+  "card/rep-skiper-accordion-deck",
+  "card/rep-skiper-feature-orbit",
+  "card/rep-skiper-layered-ticket",
+  "card/rep-skiper-thermal-card",
+  "card/rep-tailark-compare-table",
+  "card/rep-tailark-integration-grid",
+  "card/rep-tailark-testimonial-bento",
+  "card/rep-untitled-activity-feed",
+  "card/rep-untitled-storage-donut",
+  "command/rep-craft-raycast-calc",
+  "cursor-pointer/rep-skiper-lens-cursor",
+  "data-list/rep-magicpro-live-feed",
+  "data-list/rep-untitled-filter-table",
+  "dialog/rep-twplus-command-search",
+  "drawer/rep-twplus-slideover-detail",
+  "empty-loading/rep-acet-multi-loader",
+  "gallery/rep-acet-infinite-cards",
+  "gallery/rep-acet-layout-grid",
+  "gallery/rep-skiper-kinetic-strip",
+  "gallery/rep-skiper-mask-portal",
+  "generative-canvas/rep-acet-sparkles-core",
+  "generative-canvas/rep-acet-wavy-aurora",
+  "gesture-physics/rep-mplus-spring-throw",
+  "hero/rep-acet-grid-beams-hero",
+  "hero/rep-magicpro-saas-hero",
+  "hero/rep-tailark-ai-hero",
+  "input/rep-acet-vanish-search",
+  "input/rep-craft-linear-issue",
+  "input/rep-untitled-date-range",
+  "input/rep-untitled-tag-combobox",
+  "liquid-glass/rep-craft-airdrop-pulse",
+  "navigation/rep-acet-mega-menu",
+  "navigation/rep-acet-sidebar-expand",
+  "navigation/rep-hover-stagger-drawer",
+  "navigation/rep-skiper-corner-drawer",
+  "navigation/rep-skiper-scroll-spy",
+  "navigation/rep-tailark-glass-header",
+  "navigation/rep-twplus-catalyst-sidebar",
+  "popover-menu/rep-craft-context-radial",
+  "popover-menu/rep-skiper-radial-share",
+  "scroll-reveal/rep-skiper-chapter-cards",
+  "select/rep-untitled-member-assign",
+  "shared-transition/rep-mplus-card-expand",
+  "signature-micro/rep-craft-sound-wave",
+  "signature-micro/rep-magicpro-orbit-stack",
+  "signature-micro/rep-mplus-cursor-trail",
+  "signature-micro/rep-skiper-flip-clock",
+  "signature-micro/rep-skiper-gravity-tags",
+  "slider/rep-mplus-momentum-dial",
+  "slider/rep-skiper-audio-eq",
+  "slider/rep-skiper-tempo-wheel",
+  "tabs/rep-skiper-morph-pill-tabs",
+  "tabs/rep-twplus-underline-badge",
+  "toast/rep-twplus-action-toast",
+  "toolbar/rep-craft-arc-tabs-bar",
+  "tooltip/rep-craft-link-unfurl",
+]);
+
 const batchOrder = new Map([
+  ...latestBatch,
   "gallery/rep-skiper-film-strip",
   "hero/rep-acet-aurora-hero",
   "card/rep-craft-untitled-kpi",
@@ -96,7 +182,8 @@ const batchOrder = new Map([
   "toolbar/rep-craft-figma-island"
 ].map((id, index) => [id, index]));
 
-export const inFirstBatch = item => batchOrder.has(item.id);
+// gallery.js uses the legacy batch-1 key for the first group displayed.
+export const inFirstBatch = item => latestBatch.has(item.id);
 export function orderFlagship(items) {
   const rank = item => batchOrder.get(item.id) ?? batchOrder.size;
   return [...items].sort((a, b) => rank(a) - rank(b));

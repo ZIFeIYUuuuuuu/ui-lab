@@ -1,0 +1,141 @@
+.rep-acet-sidebar-expand {
+  position: relative;
+  isolation: isolate;
+  width: min(570px, 94vw);
+  color: #f6f7fb;
+  font:
+    14px/1.5 Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: -0.015em;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(38px, 7vw, 82px);
+    letter-spacing: -0.065em;
+    line-height: 1.02;
+  }
+  h2 {
+    font-size: 28px;
+    letter-spacing: -0.045em;
+    line-height: 1.13;
+  }
+  p,
+  small {
+    color: #a1a6b6;
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid #8dcaff;
+    outline-offset: -3px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .panel {
+    border-radius: 21px;
+    border: 1px solid #ffffff20;
+    background: linear-gradient(140deg, #171920, #0a0b10);
+    box-shadow: 0 20px 60px #0005;
+    overflow: hidden;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .panel {
+    gap: 0;
+  }
+  nav {
+    background: #101116;
+    border-right: 1px solid #ffffff18;
+    flex: none;
+    width: 68px;
+    transition: width 0.38s cubic-bezier(0.22, 0.76, 0.25, 1);
+    overflow: hidden;
+    padding: 12px;
+  }
+  nav:is(:hover, :focus-within) {
+    width: min(198px, 48vw);
+  }
+  button,
+  strong {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    height: 44px;
+    gap: 16px;
+    padding: 12px;
+    border-radius: 10px;
+    color: transparent;
+    transition: 0.25s;
+    white-space: nowrap;
+  }
+  nav:is(:hover, :focus-within) :is(strong, button) {
+    color: #eee;
+  }
+  strong {
+    margin-bottom: 22px;
+  }
+  svg {
+    width: 20px;
+    flex: none;
+    color: #bfc3d1;
+  }
+  strong svg {
+    color: #9689ff;
+  }
+  button:hover,
+  button[aria-pressed="true"] {
+    background: #282836;
+  }
+  article {
+    flex: auto;
+    padding: 5%;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  h2 {
+    margin: 9px 0 22px;
+  }
+  article div {
+    padding: 10px 0;
+    border-top: 1px solid #ffffff14;
+  }
+  div small {
+    margin-left: auto;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
