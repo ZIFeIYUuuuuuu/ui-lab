@@ -157,7 +157,7 @@ async function init() {
     return {id, button, count};
   });
   const requested = params.get("tier");
-  let tier = Object.hasOwn(pools, requested) ? requested : requested === "all" || params.get("all") === "1" ? "featured" : "signature";
+  let tier = requested === "signature" ? "signature" : "featured";
   const scenes = ["全部", ...sceneLabels];
   let scene = sceneLabel(params.get("scene")) ?? "全部";
   function syncFilters() {
@@ -169,7 +169,7 @@ async function init() {
       q: search.value,
       source: "",
       all: "",
-      tier: tier === "signature" ? "" : tier,
+      tier: tier === "featured" ? "" : tier,
     };
     for (const [key, value] of Object.entries(filters)) {
       if (value) url.searchParams.set(key, value);
@@ -186,15 +186,12 @@ async function init() {
     $("#scenes").append(button);
     return {name, button, count};
   });
-  $("#scope [data-tier=featured]").textContent = "全部组件";
   $("#libraries").setAttribute("aria-label", "来源库筛选");
-  const tierButtons = document.querySelectorAll("#scope button");
   const broaden = $("#broaden");
   function selectTier(value) {
     tier = value;
     render();
   }
-  for (const button of tierButtons) button.onclick = () => selectTier(button.dataset.tier);
   broaden.onclick = () => selectTier("featured");
   // A broader search can push a live card below the viewport without scrolling.
   // Keep those frames alive through filtering, then resume recycling on scroll.
@@ -311,9 +308,6 @@ async function init() {
     clearTimeout(searchTimer);
     syncFilters();
     const query = search.value.trim().toLowerCase();
-    for (const button of tierButtons) {
-      button.setAttribute("aria-pressed", String(button.dataset.tier === tier));
-    }
     const matchesSearch = item => {
       if (!query) return true;
       const cats = shelves(item).map(id => names.get(id));
@@ -336,7 +330,7 @@ async function init() {
         ? featured.filter(item => libraryOf(item) === id && matchesSearch(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active))).length
         : id ? totals.get(id) || 0 : eligible.length;
       count.textContent = total;
-      button.disabled = !!id && !total && id !== lib;
+      button.hidden = !!id && !total && id !== lib;
       button.setAttribute("aria-pressed", String(id === lib));
     }
     renderNav(filtered.filter(inScene));
@@ -350,7 +344,7 @@ async function init() {
     for (const { name, button, count } of sceneButtons) {
       const total = name === "全部" ? candidates.length : counts.get(name) || 0;
       count.textContent = total;
-      button.disabled = !total && name !== "全部" && name !== scene;
+      button.hidden = !total && name !== "全部" && name !== scene;
       button.setAttribute("aria-pressed", String(scene === name));
     }
     const matches = sortByCuratedOrder(candidates.filter(inScene));

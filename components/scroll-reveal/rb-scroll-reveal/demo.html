@@ -8,4 +8,14 @@ import Index from "./Index.jsx";
 // The local demo server compiles upstream JSX with the classic runtime.
 window.React = React;
 mountReactDemo(Index, { stage: "dark" });
+if (document.documentElement.dataset.preview === "card") {
+  const root = document.getElementById("root");
+  const observer = new MutationObserver(() => {
+    const text = root.querySelector(".scroll-reveal");
+    if (!text) return;
+    observer.disconnect();
+    text.scrollIntoView({ block: "center", behavior: "instant" });
+  });
+  observer.observe(root, { childList: true, subtree: true });
+}
 </script></body></html>

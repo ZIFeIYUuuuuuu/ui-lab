@@ -14,11 +14,19 @@ function darkBackground(target) {
 function fitCard(target, stage) {
   for (const node of [document.documentElement, document.body]) {
     node.style.setProperty("overflow", "hidden", "important");
-    node.style.scrollbarWidth = "none";
+  }
+  // Some standalone demos do not load tailwind-stage.css.
+  if (!getComputedStyle(document.documentElement).getPropertyValue("--card-scrollbars")) {
+    const style = document.createElement("style");
+    style.textContent = `
+      html, body, body * { scrollbar-width: none; -ms-overflow-style: none; }
+      ::-webkit-scrollbar { display: none; }
+    `;
+    document.head.append(style);
   }
   const viewport = document.createElement("div");
   Object.assign(viewport.style, {
-    position: "fixed", inset: "0", padding: "8px", display: "grid",
+    position: "fixed", inset: "0", padding: "4px", display: "grid",
     gridTemplateColumns: "minmax(min-content, 1fr)", placeContent: "center", placeItems: "center", overflow: "clip",
   });
   target.replaceWith(viewport);
@@ -31,7 +39,7 @@ function fitCard(target, stage) {
     pending = null;
     const width = Math.max(target.offsetWidth, target.scrollWidth, 1);
     const height = Math.max(target.offsetHeight, target.scrollHeight, 1);
-    const scale = Math.min((viewport.clientWidth - 16) / width, (viewport.clientHeight - 16) / height, 1);
+    const scale = Math.min((viewport.clientWidth - 8) / width, (viewport.clientHeight - 8) / height, 1);
     target.style.transform = `scale(${scale})`;
     const tone = stage === "dark" || darkBackground(target) ? "dark" : "light";
     if (tone !== reported) {

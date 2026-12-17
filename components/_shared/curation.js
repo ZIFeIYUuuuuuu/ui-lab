@@ -67,7 +67,6 @@ export const SIGNATURE_IDS = Object.freeze([
   "card/an-swap-text-card",
   "toast/rb-swipe-toast",
   "card/an-glowing-card",
-  "card/an-flip-card",
   "card/an-card-stack-profile",
   "liquid-glass/floating-dock",
   "signature-micro/vae-persona-orb",

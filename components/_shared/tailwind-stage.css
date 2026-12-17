@@ -24,6 +24,17 @@
   html { background: var(--gm-bg); color: var(--gm-ink); }
   html[data-stage="dark"] { background: #101624; color: #edf2ff; color-scheme: dark; }
   #root { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 1rem; }
-  html[data-preview="card"], html[data-preview="card"] body { overflow: hidden !important; scrollbar-width: none; }
+  html[data-preview="card"], html[data-preview="card"] body { overflow: hidden !important; }
   html[data-preview="card"] #root { width: 100%; min-height: 0; grid-template-columns: auto; padding: 0; }
+}
+
+html[data-preview="card"] { --card-scrollbars: hidden; }
+html[data-preview="card"], html[data-preview="card"] * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html[data-preview="card"]::-webkit-scrollbar,
+html[data-preview="card"] *::-webkit-scrollbar { display: none; }
+html[data-preview="card"] .parallax:has(> .scroller) {
+  mask-image: linear-gradient(to right, transparent, black 10% 90%, transparent);
 }
