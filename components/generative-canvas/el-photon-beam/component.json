@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/el-photon-beam",
+  "category": "generative-canvas",
+  "name": "Photon Beam",
+  "zhName": "光子束",
+  "summary": "明亮信号沿弯曲的空间轨道穿行。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Photon Beam",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/photon-beam.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "photon-beam.tsx",
+    "demo": "demo.html"
+  }
+}

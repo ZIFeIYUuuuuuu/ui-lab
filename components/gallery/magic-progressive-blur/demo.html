@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Progressive Blur</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root { position:relative; padding:0; height:100dvh;overflow:hidden;background:#f8fafc }
+    
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {ProgressiveBlur} from "./progressive-blur.tsx"
+    
+    globalThis.React = React
+    const photo = h('img',{src:'./assets/photo.jpg',alt:'Mountain landscape',className:'size-full object-cover'})
+    createRoot(document.getElementById("root")).render(h('div',{className:'relative h-[80vh] w-[84vw] overflow-hidden rounded-2xl'},photo,h(ProgressiveBlur,{height:'55%'})))
+  </script>
+</body>
+</html>

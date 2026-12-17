@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/el-hacker-bg",
+  "category": "generative-canvas",
+  "name": "Hacker Background",
+  "zhName": "字符雨",
+  "summary": "绿色字符沿暗色画布逐列滑落。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Hacker Background",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/hacker-background.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "hacker-background.tsx",
+    "demo": "demo.html"
+  }
+}

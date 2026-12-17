@@ -1,0 +1,21 @@
+{
+  "id": "hero/an-hero-shape-shifter",
+  "category": "hero",
+  "name": "Shape Shifter",
+  "zhName": "变形影窗",
+  "summary": "图片在不断改变宽高的窗口中滚动。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Shape Shifter",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/hero/shape-shifter.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "shape-shifter.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-mask",
+  "category": "signature-micro",
+  "name": "Mask Text",
+  "zhName": "光圈换字",
+  "summary": "指针移动时透过光圈查看另一行文字。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Mask Text",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/mask-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "mask-text.tsx",
+    "demo": "demo.html"
+  }
+}

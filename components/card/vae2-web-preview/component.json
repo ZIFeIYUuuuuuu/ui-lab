@@ -1,0 +1,27 @@
+{
+  "id": "card/vae2-web-preview",
+  "category": "card",
+  "name": "Web Preview",
+  "zhName": "网页预览",
+  "summary": "在内嵌页面中操作原生折叠面板。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Web Preview",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/web-preview.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "ui.tsx",
+      "LICENSE",
+      "demo.tsx"
+    ]
+  }
+}

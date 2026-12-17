@@ -1,0 +1,21 @@
+{
+  "id": "card/vae2-agent",
+  "category": "card",
+  "name": "Agent",
+  "zhName": "智能体配置",
+  "summary": "查看助手指令并展开输出结构。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Agent",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/agent.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "agent.tsx",
+    "demo": "demo.html"
+  }
+}

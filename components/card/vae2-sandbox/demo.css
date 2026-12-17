@@ -1,0 +1,22 @@
+@import "tailwindcss" source(none);
+@source "./";
+@theme {
+  --color-background: white;
+  --color-foreground: #172033;
+  --color-muted: #eef2f7;
+  --color-muted-foreground: #667085;
+  --color-accent: #edf3ff;
+  --color-primary: #2457c5;
+  --color-destructive: #c42642;
+  --color-border: #dbe1ea;
+}
+@layer base {
+  * { border-color: var(--color-border); }
+  body { display:grid; place-items:center; min-height:100dvh; background:#f6f8fb; color:var(--color-foreground); font:14px/1.5 system-ui; }
+  #root { width:min(380px, 92vw); padding:14px; border-radius:16px; background:white; box-shadow:0 6px 24px #1720330d; }
+  button, [cmdk-item] { cursor:pointer; }
+  button:hover, [cmdk-item][data-selected=true] { background:#8498bc22; }
+  [role=dialog] { background:white; border:1px solid #dae0eb; border-radius:10px; }
+  [role=dialog]:not([data-side]) { position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); width:min(340px,90vw); }
+  [cmdk-input], [cmdk-item] { padding:10px 14px; width:100%; }
+}

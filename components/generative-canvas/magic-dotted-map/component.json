@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/magic-dotted-map",
+  "category": "generative-canvas",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Dotted Map",
+  "zhName": "点阵地图",
+  "summary": "用密集圆点描绘世界陆地轮廓。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Dotted Map",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dotted-map.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "dotted-map.tsx"
+  }
+}

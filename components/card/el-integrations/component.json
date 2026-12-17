@@ -1,0 +1,21 @@
+{
+  "id": "card/el-integrations",
+  "category": "card",
+  "name": "Integrations",
+  "zhName": "集成图标墙",
+  "summary": "Eldora UI 的集成图标墙，展示多行反向滚动图标。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Integrations",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/integrations.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "files": [
+      "integrations.tsx",
+      "marquee.tsx"
+    ]
+  }
+}

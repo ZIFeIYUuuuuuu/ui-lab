@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-ticker",
+  "category": "signature-micro",
+  "name": "Ticker",
+  "zhName": "滚轮数字",
+  "summary": "每列数字独立滚动并减速停靠。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Ticker",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/ticker.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "ticker.tsx",
+    "demo": "demo.html"
+  }
+}

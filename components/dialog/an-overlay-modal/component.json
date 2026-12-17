@@ -1,0 +1,21 @@
+{
+  "id": "dialog/an-overlay-modal",
+  "category": "dialog",
+  "name": "Modal",
+  "zhName": "旋入弹窗",
+  "summary": "点击按钮打开带旋转弹簧动效的确认弹窗。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Modal",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/overlay/modal.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "modal.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/magic-particles",
+  "category": "generative-canvas",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Particles",
+  "zhName": "交互粒子",
+  "summary": "粒子随指针位置产生细微偏移。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Particles",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/particles.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "particles.tsx"
+  }
+}

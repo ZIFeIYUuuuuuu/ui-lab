@@ -1,0 +1,21 @@
+{
+  "id": "gallery/magic-progressive-blur",
+  "category": "gallery",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Progressive Blur",
+  "zhName": "渐进模糊",
+  "summary": "让山林照片向底部逐层失焦。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Progressive Blur",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/progressive-blur.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "progressive-blur.tsx"
+  }
+}

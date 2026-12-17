@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-per-char",
+  "category": "signature-micro",
+  "name": "Per Character Rise",
+  "zhName": "逐字上升",
+  "summary": "字符错时上升组成短句。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Per Character Rise",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/per-character-rise.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "per-character-rise.tsx",
+    "demo": "demo.html"
+  }
+}

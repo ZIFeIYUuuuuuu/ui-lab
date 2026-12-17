@@ -1,0 +1,20 @@
+{
+  "id": "card/el-terminal",
+  "category": "card",
+  "name": "Terminal",
+  "zhName": "终端演示",
+  "summary": "Eldora UI 的终端演示，展示命令输入和逐步输出。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Terminal",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/terminal.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "files": [
+      "terminal.tsx"
+    ]
+  }
+}

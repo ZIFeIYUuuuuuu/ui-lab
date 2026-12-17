@@ -1,0 +1,23 @@
+{
+  "id": "card/el-tweet-card",
+  "category": "card",
+  "name": "Tweet Card",
+  "zhName": "推文卡片",
+  "summary": "Eldora UI 的推文卡片，展示公开推文的作者及正文。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Tweet Card",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/tweet-card.tsx",
+    "license": "MIT",
+    "notes": "https://pbs.twimg.com/profile_images/1661201415899951105/azNjKOSH_normal.jpg\nhttps://x.com/jack/status/20"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "files": [
+      "tweet-card.tsx",
+      "tweet.json",
+      "assets/0.jpg"
+    ]
+  }
+}

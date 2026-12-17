@@ -1,0 +1,23 @@
+{
+  "id": "card/el-browser",
+  "category": "card",
+  "name": "Browser",
+  "zhName": "互动浏览器",
+  "summary": "Eldora UI 的互动浏览器，展示标签页、书签和地址栏操作。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Browser",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/browser.tsx",
+    "license": "MIT",
+    "notes": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&q=85"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "files": [
+      "browser.tsx",
+      "ui.jsx",
+      "assets/0.jpg"
+    ]
+  }
+}

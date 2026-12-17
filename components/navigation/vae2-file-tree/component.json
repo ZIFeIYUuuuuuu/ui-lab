@@ -1,0 +1,21 @@
+{
+  "id": "navigation/vae2-file-tree",
+  "category": "navigation",
+  "name": "File Tree",
+  "zhName": "文件树",
+  "summary": "展开源码目录浏览组件文件。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · File Tree",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/file-tree.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "file-tree.tsx",
+    "demo": "demo.html"
+  }
+}

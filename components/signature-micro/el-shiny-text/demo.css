@@ -1,0 +1,7 @@
+@import "tailwindcss" source(none);
+@source "./";
+#root { display: grid; min-height: 100dvh; place-items: center; font: 750 min(14vw, 88px)/1.2 system-ui; letter-spacing: -.04em; }
+@theme {
+  --animate-shiny-text: shiny-text 8s infinite;
+}
+@keyframes shiny-text { from { background-position: calc(-1 * var(--shiny-width)) 0; } to { background-position: calc(100% + var(--shiny-width)) 0; } }

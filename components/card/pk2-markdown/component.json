@@ -1,0 +1,20 @@
+{
+  "id": "card/pk2-markdown",
+  "category": "card",
+  "name": "Prompt Kit Markdown",
+  "zhName": "富文本排版",
+  "summary": "在 AI 对话中展示富文本排版，使用 Prompt Kit 原版 Markdown 组件。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Prompt Kit · Markdown",
+    "upstreamUrl": "https://github.com/ibelick/prompt-kit/blob/5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a/components/prompt-kit/markdown.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

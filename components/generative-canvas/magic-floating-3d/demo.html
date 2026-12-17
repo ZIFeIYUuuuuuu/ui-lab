@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Floating 3D Particles</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root { position:relative; padding:0; height:100dvh;overflow:hidden;background:#090e20 }
+    
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {Floating3DParticles} from "./floating-3d-particles.tsx"
+    
+    globalThis.React = React
+    
+    createRoot(document.getElementById("root")).render(h(Floating3DParticles,{className:'absolute inset-0 size-full',quantity:260}))
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hero Video Dialog</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root { position:relative; padding:0; height:100dvh;overflow:hidden;background:#f8fafc }
+    img{width:100%;aspect-ratio:16/9;object-fit:cover} [role=button] button{top:8px;right:8px;z-index:4}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {HeroVideoDialog} from "./hero-video-dialog.tsx"
+    
+    globalThis.React = React
+    
+    createRoot(document.getElementById("root")).render(h(HeroVideoDialog,{thumbnailSrc:'./assets/photo.jpg',videoSrc:'./player.html',className:'w-[78vw]'}))
+  </script>
+</body>
+</html>

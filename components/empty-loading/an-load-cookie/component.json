@@ -1,0 +1,21 @@
+{
+  "id": "empty-loading/an-load-cookie",
+  "category": "empty-loading",
+  "name": "Cookie Banner",
+  "zhName": "Cookie提示骨架",
+  "summary": "用文字占位和操作区预示隐私提示内容。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Cookie Banner",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/loading/cookie-banner.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "cookie-banner.tsx",
+    "demo": "demo.html"
+  }
+}

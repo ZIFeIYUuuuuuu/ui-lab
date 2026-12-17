@@ -1,0 +1,21 @@
+{
+  "id": "button/vae2-open-in-chat",
+  "category": "button",
+  "name": "Open In Chat",
+  "zhName": "外部对话菜单",
+  "summary": "展开菜单选择用于继续提问的服务。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Open In Chat",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/open-in-chat.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "open-in-chat.tsx",
+    "demo": "demo.html"
+  }
+}

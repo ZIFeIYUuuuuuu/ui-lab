@@ -1,0 +1,21 @@
+{
+  "id": "card/el-github-inline-comments",
+  "category": "card",
+  "name": "GitHub Inline Comments",
+  "zhName": "行内代码评论",
+  "summary": "Eldora UI 的行内代码评论，展示差异行的讨论和解决状态。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · GitHub Inline Comments",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/github-inline-comments.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "files": [
+      "github-inline-comments.tsx",
+      "ui.jsx"
+    ]
+  }
+}

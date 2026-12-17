@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-underline-hover",
+  "category": "signature-micro",
+  "name": "Underline Hover Text",
+  "zhName": "悬停下划线",
+  "summary": "指针悬停时文字上移并展开下划线。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Underline Hover Text",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/underline-hover-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "underline-hover-text.tsx",
+    "demo": "demo.html"
+  }
+}

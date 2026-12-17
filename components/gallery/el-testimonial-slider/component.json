@@ -1,0 +1,23 @@
+{
+  "id": "gallery/el-testimonial-slider",
+  "category": "gallery",
+  "name": "Testimonial Slider",
+  "zhName": "人物引言轮播",
+  "summary": "Eldora UI 的人物引言轮播，展示头像与引言的切换。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Testimonial Slider",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/testimonal-slider.tsx",
+    "license": "MIT",
+    "notes": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=1200&q=85\nhttps://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&q=85"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "files": [
+      "testimonal-slider.tsx",
+      "assets/0.jpg",
+      "assets/1.jpg"
+    ]
+  }
+}

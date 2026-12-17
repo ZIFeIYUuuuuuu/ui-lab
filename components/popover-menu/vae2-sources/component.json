@@ -1,0 +1,27 @@
+{
+  "id": "popover-menu/vae2-sources",
+  "category": "popover-menu",
+  "name": "Sources",
+  "zhName": "引用来源",
+  "summary": "展开访问组件原始代码。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Sources",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/sources.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "ui.tsx",
+      "LICENSE",
+      "demo.tsx"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-metis",
+  "category": "signature-micro",
+  "name": "Metis Text",
+  "zhName": "双向划线",
+  "summary": "悬停展开下划线并从另一端收回。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Metis Text",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/metis-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "metis-text.tsx",
+    "demo": "demo.html"
+  }
+}

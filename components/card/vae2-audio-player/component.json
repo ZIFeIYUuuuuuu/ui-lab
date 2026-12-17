@@ -1,0 +1,27 @@
+{
+  "id": "card/vae2-audio-player",
+  "category": "card",
+  "name": "Audio Player",
+  "zhName": "音频播放器",
+  "summary": "播放本地合成音并拖动进度条。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Audio Player",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/audio-player.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "ui.tsx",
+      "LICENSE",
+      "demo.tsx"
+    ]
+  }
+}

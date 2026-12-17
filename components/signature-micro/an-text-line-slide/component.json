@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-line-slide",
+  "category": "signature-micro",
+  "name": "Line By Line Slide",
+  "zhName": "逐行滑入",
+  "summary": "多行文字按阅读顺序滑入。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Line By Line Slide",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/line-by-line-slide.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "line-by-line-slide.tsx",
+    "demo": "demo.html"
+  }
+}

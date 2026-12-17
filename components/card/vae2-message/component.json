@@ -1,0 +1,21 @@
+{
+  "id": "card/vae2-message",
+  "category": "card",
+  "name": "Message",
+  "zhName": "消息气泡",
+  "summary": "在消息气泡中切换",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Message",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/message.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "message.tsx",
+    "demo": "demo.html"
+  }
+}

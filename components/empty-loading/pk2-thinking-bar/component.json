@@ -1,0 +1,20 @@
+{
+  "id": "empty-loading/pk2-thinking-bar",
+  "category": "empty-loading",
+  "name": "Prompt Kit Thinking Bar",
+  "zhName": "思考控制栏",
+  "summary": "在 AI 对话中展示思考控制栏，使用 Prompt Kit 原版 Thinking Bar 组件。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Prompt Kit · Thinking Bar",
+    "upstreamUrl": "https://github.com/ibelick/prompt-kit/blob/5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a/components/prompt-kit/thinking-bar.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

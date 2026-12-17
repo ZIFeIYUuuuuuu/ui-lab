@@ -1,0 +1,21 @@
+{
+  "id": "data-list/vae2-queue",
+  "category": "data-list",
+  "name": "Queue",
+  "zhName": "任务队列",
+  "summary": "折叠或展开待处理的文档任务。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Queue",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/queue.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "queue.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "navigation/magic-dock",
+  "category": "navigation",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "name": "Dock",
+  "zhName": "放大程序坞",
+  "summary": "指针掠过时相邻图标随距离放大。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Magic UI · Dock",
+    "upstreamUrl": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dock.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "dock.tsx"
+  }
+}

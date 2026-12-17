@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-shimmer",
+  "category": "signature-micro",
+  "name": "Shimmer Sweep",
+  "zhName": "掠光文字",
+  "summary": "文字从左侧模糊滑入，向右淡出并交叠换句。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Shimmer Sweep",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/shimmer-sweep.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "shimmer-sweep.tsx",
+    "demo": "demo.html"
+  }
+}

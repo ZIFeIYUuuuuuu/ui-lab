@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/el-cobe-globe",
+  "category": "generative-canvas",
+  "name": "Cobe Globe",
+  "zhName": "拖动地球",
+  "summary": "Eldora UI 的拖动地球，展示球面旋转和指针拖动。",
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Cobe Globe",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/cobe-globe.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "style.css",
+    "files": [
+      "cobe-globe.tsx",
+      "ui.jsx"
+    ]
+  }
+}

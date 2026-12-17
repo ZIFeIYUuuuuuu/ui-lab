@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-top-down",
+  "category": "signature-micro",
+  "name": "Top Down Letters",
+  "zhName": "自上落字",
+  "summary": "字母从上方依次落入。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Top Down Letters",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/top-down-letters.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "top-down-letters.tsx",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "card/vae2-sandbox",
+  "category": "card",
+  "name": "Sandbox",
+  "zhName": "代码沙箱",
+  "summary": "展开查看沙箱中的代码。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Sandbox",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/sandbox.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "tool.tsx",
+      "ui.tsx",
+      "LICENSE",
+      "demo.tsx"
+    ]
+  }
+}

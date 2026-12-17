@@ -1,0 +1,21 @@
+{
+  "id": "generative-canvas/el-novatrix-bg",
+  "category": "generative-canvas",
+  "name": "Novatrix",
+  "zhName": "流光背景",
+  "summary": "指针扰动着色器生成的彩色光纹。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Novatrix",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/novatrix-background.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "novatrix-background.tsx",
+    "demo": "demo.html"
+  }
+}

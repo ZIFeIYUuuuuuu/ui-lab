@@ -1,0 +1,21 @@
+{
+  "id": "hero/an-hero-slack-intro",
+  "category": "hero",
+  "name": "Slack Intro",
+  "zhName": "彩条开场",
+  "summary": "彩色圆点与胶囊条从两侧滑入。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Slack Intro",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/hero/slack-intro.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "slack-intro.tsx",
+    "demo": "demo.html"
+  }
+}

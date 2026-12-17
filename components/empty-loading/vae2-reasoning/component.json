@@ -1,0 +1,21 @@
+{
+  "id": "empty-loading/vae2-reasoning",
+  "category": "empty-loading",
+  "name": "Reasoning",
+  "zhName": "推理折叠栏",
+  "summary": "展开查看推理说明的排版方式。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Reasoning",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/reasoning.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "reasoning.tsx",
+    "demo": "demo.html"
+  }
+}

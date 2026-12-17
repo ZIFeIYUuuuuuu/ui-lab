@@ -1,0 +1,27 @@
+{
+  "id": "card/vae2-stack-trace",
+  "category": "card",
+  "name": "Stack Trace",
+  "zhName": "调用堆栈",
+  "summary": "展开查看当前浏览器调用栈。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Vercel AI Elements · Stack Trace",
+    "upstreamUrl": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/stack-trace.tsx",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "ui.tsx",
+      "LICENSE",
+      "demo.tsx"
+    ]
+  }
+}

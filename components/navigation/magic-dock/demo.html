@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dock</title>
+  <link rel="stylesheet" href="../../_shared/tailwind-stage.css">
+  <style>
+    #root { position:relative; padding:0; height:100dvh;overflow:hidden;background:#f8fafc }
+    
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import React, {createElement as h} from "react"
+    import {createRoot} from "react-dom/client"
+    import {Dock, DockIcon} from "./dock.tsx"
+    import {Home, Mountain, Waves, Camera, Music} from "lucide-react"
+    globalThis.React = React
+    
+    createRoot(document.getElementById("root")).render(h(Dock,{iconSize:42,iconMagnification:68},...[Home,Mountain,Waves,Camera,Music].map((Icon,index)=>h(DockIcon,{key:index,className:'bg-indigo-100 text-indigo-900'},h(Icon,{size:22})))))
+  </script>
+</body>
+</html>

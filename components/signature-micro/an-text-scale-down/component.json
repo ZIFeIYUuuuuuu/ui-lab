@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-scale-down",
+  "category": "signature-micro",
+  "name": "Scale Down Fade",
+  "zhName": "缩小淡入",
+  "summary": "文字从放大状态缩回并渐显。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Scale Down Fade",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/scale-down-fade.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "scale-down-fade.tsx",
+    "demo": "demo.html"
+  }
+}

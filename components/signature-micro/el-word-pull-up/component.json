@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/el-word-pull-up",
+  "category": "signature-micro",
+  "name": "Word Pull Up Text",
+  "zhName": "逐词上提",
+  "summary": "短句按单词依次向上浮现。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Eldora UI · Word Pull Up Text",
+    "upstreamUrl": "https://github.com/karthikmudunuri/eldoraui/blob/6bb8fd211ecbdfa983f5780bead27d9f3890f20a/apps/www/registry/eldoraui/word-pull-up-text.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "word-pull-up-text.tsx",
+    "demo": "demo.html"
+  }
+}

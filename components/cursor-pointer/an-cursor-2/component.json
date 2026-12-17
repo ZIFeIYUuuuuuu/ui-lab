@@ -1,0 +1,21 @@
+{
+  "id": "cursor-pointer/an-cursor-2",
+  "category": "cursor-pointer",
+  "name": "Trailing Image",
+  "zhName": "照片拖尾",
+  "summary": "移动指针沿轨迹依次浮现风景照片。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Trailing Image",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/cursor/trailing-image.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "trailing-image.tsx",
+    "demo": "demo.html"
+  }
+}

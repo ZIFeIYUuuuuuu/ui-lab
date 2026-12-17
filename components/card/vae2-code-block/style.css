@@ -1,0 +1,30 @@
+@import "tailwindcss" source("./");
+@theme {
+ --color-background:white;
+ --color-foreground:#18181b;
+ --color-muted:#f4f4f5;
+ --color-muted-foreground:#62626c;
+ --color-primary:#18181b;
+ --color-primary-foreground:white;
+ --color-secondary:#f4f4f5;
+ --color-border:#e4e4e7;
+ --color-accent:#eeeef0;
+}
+@layer base {
+ * {border-color:#e4e4e7}
+ body {background:#f7f7f8;color:#18181b;font:14px/1.5 system-ui}
+ #root {display:grid;place-items:center;min-height:100dvh}
+ main {width:min(380px,94vw);padding:16px;background:white;border:1px solid #e4e4e7;border-radius:16px;box-shadow:0 4px 16px #18181b08;overflow-wrap:anywhere}
+ button,summary,[role=menuitem],[cmdk-item] {cursor:pointer}
+ button,[data-badge],[role=menuitem],[cmdk-item] {display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;background:#f4f4f5}
+ button:hover,[cmdk-item][data-selected=true],button[aria-pressed=true] {background:#dedee4}
+ [role=switch] {width:36px;padding:3px;border-radius:20px;background:#ddd}
+ [role=switch] span {width:14px;height:14px;background:white;border-radius:50%}
+ [role=switch][data-state=checked] {background:#222;justify-content:flex-end}
+ [role=dialog],[role=menu],[data-radix-popper-content-wrapper]>div {background:white;padding:12px;border:1px solid #ddd;border-radius:12px;box-shadow:0 6px 18px #0001}
+ [role=dialog] {position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(320px,90vw)}
+ [role=menuitem],[cmdk-item],textarea,input {display:flex;width:100%;padding:10px}
+ [data-slot=input-group] {border:1px solid #ddd;border-radius:12px;padding:8px}
+ hr {flex:1}
+ output {display:block;max-height:60px;overflow:auto}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-soft-blur",
+  "category": "signature-micro",
+  "name": "Soft Blur In",
+  "zhName": "柔焦入场",
+  "summary": "文字从轻柔模糊中浮现。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Soft Blur In",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/soft-blur-in.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "soft-blur-in.tsx",
+    "demo": "demo.html"
+  }
+}

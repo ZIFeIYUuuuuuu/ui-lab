@@ -1,0 +1,20 @@
+{
+  "id": "input/pk2-prompt-input",
+  "category": "input",
+  "name": "Prompt Kit Prompt Input",
+  "zhName": "多行提问",
+  "summary": "在 AI 对话中展示多行提问，使用 Prompt Kit 原版 Prompt Input 组件。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Prompt Kit · Prompt Input",
+    "upstreamUrl": "https://github.com/ibelick/prompt-kit/blob/5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a/components/prompt-kit/prompt-input.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "Index.jsx"
+  }
+}

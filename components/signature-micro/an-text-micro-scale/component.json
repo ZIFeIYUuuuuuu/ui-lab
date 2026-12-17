@@ -1,0 +1,21 @@
+{
+  "id": "signature-micro/an-text-micro-scale",
+  "category": "signature-micro",
+  "name": "Micro Scale Fade",
+  "zhName": "微缩渐显",
+  "summary": "字句轻微缩放并淡入淡出。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Animata · Micro Scale Fade",
+    "upstreamUrl": "https://github.com/codse/animata/blob/660e134586ae006371098520065be7d44bcf3293/animata/text/micro-scale-fade.tsx",
+    "license": "MIT"
+  },
+  "files": {
+    "entry": "micro-scale-fade.tsx",
+    "demo": "demo.html"
+  }
+}
