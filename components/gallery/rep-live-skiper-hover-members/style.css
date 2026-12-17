@@ -1,0 +1,16 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f4f3 }
+main { position: relative; height: 100dvh; display: grid; place-items: center; overflow: clip; grid-template-columns: 100% }
+@font-face { font-family: Thunder; src: url(assets/thunder.woff2) }
+main { background: #121212; color: white; --accent: oklch(.637 .237 25.331) }
+nav { position: absolute; top: calc(10% + 6.4px); height: 120px; display: flex; align-items: center; justify-content: center; z-index: 1 }
+button { border: none; background: none; padding: 5px; cursor: pointer; width: min(60px, 9vw); aspect-ratio: 1; transition: width .3s cubic-bezier(.2,.8,.25,1) }
+button.selected { width: min(120px, 18vw) }
+img { width: 100%; height: 100%; border-radius: 8px; object-fit: cover; display: block }
+i { position: absolute; top: 0; left: 0; border-radius: 50%; background: var(--accent); display: grid; place-items: center; width: min(120px, 18vw); aspect-ratio: 1; font: bold 24px Arial; pointer-events: none; transform-origin: top left; scale: 0; transition: scale .25s, translate .15s ease-out }
+nav:hover i { scale: 1 }
+section { width: 100%; height: 22vw; overflow: hidden; position: relative; user-select: none }
+h1 { margin: 0; position: absolute; width: 100%; text-align: center; font: 28vw/1 Thunder,sans-serif; text-transform: uppercase; white-space: nowrap }
+span { display: inline-block }
+@media (max-width: 767px) { button { padding: 2.5px } nav { top: 4% } }
+@media (prefers-reduced-motion: reduce) { button, i { transition: none } }

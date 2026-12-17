@@ -1,0 +1,20 @@
+{
+  "id": "tabs/rep-live-rauno-flashlight-tabs",
+  "category": "tabs",
+  "name": "Flashlight Tabs",
+  "zhName": "底部光晕标签",
+  "summary": "选中标签时，模糊光源沿深色轨道滑动。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Craft",
+    "upstreamUrl": "https://rauno.me/craft/flashlight-tabs",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": ["index.js", "style.css", "demo.html"]
+  }
+}

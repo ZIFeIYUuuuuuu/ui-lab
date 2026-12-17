@@ -1,0 +1,33 @@
+{
+  "id": "tabs/rep-live-motion-shared-tabs",
+  "category": "tabs",
+  "name": "Shared Layout Animation",
+  "zhName": "共享下划线标签页",
+  "summary": "点击食材标签，蓝色下划线滑向新位置，食材图标先退出再进入。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Motion Examples",
+    "upstreamUrl": "https://examples.motion.dev/react/shared-layout-animation",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "style.css",
+      "demo.html",
+      "assets/OFL.txt",
+      "assets/tasa.woff2"
+    ]
+  }
+}

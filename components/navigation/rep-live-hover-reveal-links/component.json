@@ -1,0 +1,31 @@
+{
+  "id": "navigation/rep-live-hover-reveal-links",
+  "category": "navigation",
+  "name": "Reveal Links",
+  "zhName": "逐字翻滚链接",
+  "summary": "悬停任意社交链接，两层粗体字母按顺序向上翻滚，移出后回落。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/links#reveal-links",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html",
+      "assets/OFL.txt",
+      "assets/poppins.woff2"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "card/rep-live-acet-3d-pin",
+  "category": "card",
+  "name": "3D Pin",
+  "zhName": "立体定位卡",
+  "summary": "悬停卡片向后倾斜，青色光柱串联定位标签与波纹。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/3d-pin",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html"
+    ]
+  }
+}

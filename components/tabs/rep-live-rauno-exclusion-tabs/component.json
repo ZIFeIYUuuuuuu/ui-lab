@@ -1,0 +1,20 @@
+{
+  "id": "tabs/rep-live-rauno-exclusion-tabs",
+  "category": "tabs",
+  "name": "Exclusion Tabs",
+  "zhName": "反色滑动标签",
+  "summary": "点击标签，白色滑块以排除混合模式反转文字与底色。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Craft",
+    "upstreamUrl": "https://rauno.me/craft/exclusion-tabs",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": ["index.js", "style.css", "demo.html"]
+  }
+}

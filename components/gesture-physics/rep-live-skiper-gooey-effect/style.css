@@ -1,0 +1,11 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f4f3 }
+main { position: relative; height: 100dvh; display: grid; place-items: center; overflow: clip; grid-template-columns: 100% }
+main { color: #121212 }
+svg, span { position: absolute }
+span { top: calc(20% + 4.8px); width: 12ch; font: 12px/15px Inter, sans-serif; text-align: center; text-transform: uppercase; opacity: .4 }
+span::after { content: ""; display: block; margin: auto; width: 1px; height: 64px; background: linear-gradient(transparent, currentColor) }
+div { display: flex; flex-direction: column; justify-content: end; filter: url(#goo) }
+button { touch-action: none; user-select: none; cursor: grab; border: 0; background: currentColor; color: inherit; width: 48px; height: 48px; border-radius: 50% }
+button:active { cursor: grabbing }
+button:first-child { position: absolute; bottom: 60px; width: min(200px, 55vw); height: 100px; border-radius: 10px }

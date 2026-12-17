@@ -1,0 +1,20 @@
+body { margin: 0; background: lab(86.9953 -47.2691 25.0054); }
+#root { display: grid; place-items: center; min-height: 100dvh; }
+@font-face { font-family: Poppins; src: url('./assets/poppins.woff2'); font-weight: 900; }
+#demo {
+  display: grid; place-content: center; gap: 8px; width: min(100%,1216px);
+  height: min(600px,100dvh); font: 900 min(36px,14dvh,14vw)/.75 Poppins,sans-serif;
+}
+@media (min-width: 640px) { #demo { font-size: min(72px,14dvh); } }
+@media (min-width: 768px) { #demo { font-size: min(96px,14dvh); } }
+@media (min-width: 1024px) { #demo { font-size: min(128px,14dvh); } }
+a { position: relative; overflow: hidden; color: black; white-space: nowrap; text-transform: uppercase; text-decoration: none; }
+a div + div { position: absolute; inset: 0; }
+span { display: inline-block; transition: transform .25s ease-in-out; }
+div + div span { transform: translateY(100%); }
+a:is(:hover,:focus-visible) span { transform: translateY(-100%); }
+a:is(:hover,:focus-visible) div + div span { transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  span { transition: none; }
+  a:is(:hover,:focus-visible) { color: #17492a; }
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gooey Effect</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<main><svg width="0" height="0" aria-hidden="true"><defs><filter id="goo">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="4.4" result="soft"/>
+  <feColorMatrix in="soft" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 20 -7" result="merge"/>
+  <feBlend in="SourceGraphic" in2="merge"/>
+</filter></defs></svg>
+<span>Drag the elements to see the effect</span>
+<div><button aria-label="Drag rectangle"></button><button aria-label="Drag circle"></button></div></main>
+<script type="module" src="./index.js"></script>
+</html>

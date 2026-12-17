@@ -1,0 +1,20 @@
+{
+  "id": "toast/rep-live-emil-toast",
+  "category": "toast",
+  "name": "Sonner Toast",
+  "zhName": "堆叠通知",
+  "summary": "添加通知后从下方浮入，悬停展开堆叠。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Emil Kowalski",
+    "upstreamUrl": "https://emilkowal.ski/ui/great-animations",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": ["index.js", "style.css", "demo.html"]
+  }
+}

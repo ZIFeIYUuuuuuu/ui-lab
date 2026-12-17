@@ -1,0 +1,23 @@
+body { margin: 0; background: #171717; }
+#root { display: grid; place-items: center; min-height: 100dvh; }
+#demo { width: min(100%,1216px); min-height: min(200px,100dvh); display: grid; place-content: center; }
+button {
+  position: relative; overflow: hidden; cursor: pointer; background: #404040;
+  color: #d4d4d4; border: 1px solid #737373; border-radius: 8px; padding: 8px 16px;
+  font: 500 16px/24px ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  text-transform: uppercase; transition: color .15s, transform .1s;
+}
+button div { position: relative; z-index: 1; display: flex; gap: 8px; align-items: center; }
+.scan {
+  position: absolute; inset: 0; scale: 1.25; opacity: 0; transition: opacity .3s cubic-bezier(.4,0,.2,1);
+  background: linear-gradient(to top, transparent 40%, lab(59.866 22.4834 -64.4485), transparent 60%);
+  animation: scan 1s linear infinite;
+}
+@keyframes scan { from { transform: translateY(100%); } to { transform: translateY(-100%); } }
+button:is(:hover,:focus-visible) { color: lab(74.0235 8.54138 -41.6075); transform: scale(1.025); }
+button:is(:hover,:focus-visible) .scan { opacity: 1; }
+button:active { transform: scale(.975); }
+@media (prefers-reduced-motion: reduce) {
+  button:is(:hover,:focus-visible) { transform: none; }
+  .scan { display: none; }
+}

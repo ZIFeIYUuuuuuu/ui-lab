@@ -1,0 +1,31 @@
+{
+  "id": "gallery/rep-live-acet-compare",
+  "category": "gallery",
+  "name": "Compare",
+  "zhName": "代码对比滑块",
+  "summary": "移动或拖动发光分隔线，比较两版代码。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/compare",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "assets/problem.png",
+      "assets/solution.png"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "gallery/rep-live-skiper-creative-carousel-001",
+  "category": "gallery",
+  "name": "Creative Carousel 001",
+  "zhName": "对开折页",
+  "summary": "左右拖拽或点选分页，让海报绕两侧纵轴翻转。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper50",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "swiper"
+    ],
+    "tokens": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dialog/rep-live-emil-steps",
+  "category": "dialog",
+  "name": "Multi-step Dialog",
+  "zhName": "多步切换对话框",
+  "summary": "前进或后退，内容横向交替，底部操作区随内容高度移动。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Emil Kowalski",
+    "upstreamUrl": "https://emilkowal.ski/ui/great-animations",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": ["index.js", "style.css", "demo.html"]
+  }
+}

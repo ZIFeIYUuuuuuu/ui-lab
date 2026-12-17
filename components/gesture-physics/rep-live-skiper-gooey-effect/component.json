@@ -1,0 +1,24 @@
+{
+  "id": "gesture-physics/rep-live-skiper-gooey-effect",
+  "category": "gesture-physics",
+  "name": "Gooey Effect",
+  "zhName": "液滴融合",
+  "summary": "拖动圆点或方块，观察靠近时的黏合与分离。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper64",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

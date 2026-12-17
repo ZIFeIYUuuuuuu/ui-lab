@@ -1,0 +1,24 @@
+{
+  "id": "gallery/rep-live-skiper-hover-members",
+  "category": "gallery",
+  "name": "Hover Members",
+  "zhName": "成员肖像字幕",
+  "summary": "悬停肖像，放大头像并逐字切换成员名。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper6",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

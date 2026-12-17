@@ -1,0 +1,26 @@
+{
+  "id": "gallery/rep-live-skiper-card-swipe-carousel",
+  "category": "gallery",
+  "name": "Card Swipe Carousel",
+  "zhName": "旋转卡叠",
+  "summary": "拖动顶层海报，翻出下一张或松手回弹。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper48",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "swiper"
+    ],
+    "tokens": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "button/rep-live-hover-encrypt",
+  "category": "button",
+  "name": "Encrypt Button",
+  "zhName": "解密扫光按钮",
+  "summary": "悬停时字符随机跳动并从左向右解密，靛蓝光带向上扫过。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/buttons#encrypt-button",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html"
+    ]
+  }
+}
