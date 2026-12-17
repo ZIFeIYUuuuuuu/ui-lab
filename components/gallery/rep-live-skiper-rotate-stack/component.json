@@ -1,0 +1,24 @@
+{
+  "id": "gallery/rep-live-skiper-rotate-stack",
+  "category": "gallery",
+  "name": "Rotating Card Stack",
+  "zhName": "旋转画框",
+  "summary": "滚动时前景上推，上一幅作品旋转缩小。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper17",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "gallery/rep-live-acet-lens",
+  "category": "gallery",
+  "name": "Lens",
+  "zhName": "光学放大镜",
+  "summary": "圆形镜片跟随指针放大照片局部，下方说明轻微虚化。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/lens",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "style.css",
+      "assets/Inter-LICENSE.txt",
+      "assets/Inter.woff2",
+      "assets/light0.svg",
+      "assets/light1.svg",
+      "assets/vision.avif"
+    ]
+  }
+}

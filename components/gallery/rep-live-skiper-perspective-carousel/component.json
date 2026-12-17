@@ -1,0 +1,27 @@
+{
+  "id": "gallery/rep-live-skiper-perspective-carousel",
+  "category": "gallery",
+  "name": "Perspective Carousel",
+  "zhName": "纵深海报廊",
+  "summary": "拖动海报，前后层随距离推远或拉近。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "license": "Skiper UI Free · Attribution required",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper47",
+    "notes": "Illustrations by AarzooAly."
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "swiper"
+    ],
+    "tokens": []
+  }
+}

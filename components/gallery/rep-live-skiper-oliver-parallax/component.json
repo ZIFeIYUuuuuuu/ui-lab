@@ -1,0 +1,24 @@
+{
+  "id": "gallery/rep-live-skiper-oliver-parallax",
+  "category": "gallery",
+  "name": "Oliver Parallax",
+  "zhName": "四列摄影视差",
+  "summary": "滚动画廊，四列摄影作品以不同速度穿过视窗。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper30",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

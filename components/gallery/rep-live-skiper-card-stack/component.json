@@ -1,0 +1,24 @@
+{
+  "id": "gallery/rep-live-skiper-card-stack",
+  "category": "gallery",
+  "name": "Card Stack Scroll",
+  "zhName": "摄影叠卡",
+  "summary": "滚动将五张摄影卡逐层压缩叠放。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper16",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

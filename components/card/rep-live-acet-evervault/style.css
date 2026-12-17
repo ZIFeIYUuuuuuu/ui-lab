@@ -1,0 +1,99 @@
+@font-face {
+  font-family: AcetInter;
+  src: url("./assets/Inter.woff2");
+  font-weight: 100 900;
+}
+.ac-evervault {
+  font:
+    400 16px/24px AcetInter,
+    sans-serif;
+  position: relative;
+  box-sizing: border-box;
+}
+.ac-evervault :is(h2, p) {
+  margin: 0;
+}
+.ac-evervault {
+  width: 384px;
+  height: 480px;
+  color: black;
+  border: 1px solid #0003;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.ac-evervault .cipher {
+  width: 346px;
+  flex-shrink: 0;
+  height: 346px;
+  margin: 2px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 24px;
+  isolation: isolate;
+}
+.cipher :is(i, code) {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  mask-image: radial-gradient(250px at var(--spot, 0 0), white, transparent);
+  opacity: 0;
+}
+.cipher i {
+  background: linear-gradient(
+    to right,
+    oklch(0.723 0.219 149.579),
+    oklch(0.488 0.243 264.376)
+  );
+  transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.cipher code {
+  color: white;
+  font:
+    700 12px/16px ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    monospace;
+  overflow-wrap: break-word;
+  mix-blend-mode: overlay;
+}
+.cipher:hover :is(i, code) {
+  opacity: 1;
+}
+.cipher strong {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 176px;
+  height: 176px;
+  font: 700 36px/40px AcetInter;
+  isolation: isolate;
+}
+.cipher strong:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #fffc;
+  filter: blur(8px);
+  z-index: -1;
+}
+.ac-evervault :is(h2, p) {
+  font: 300 14px/20px AcetInter;
+  margin-top: 16px;
+}
+.ac-evervault p {
+  border: 1px solid #0003;
+  border-radius: 50px;
+  padding: 2px 8px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cipher i {
+    transition: none;
+  }
+}

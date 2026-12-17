@@ -1,0 +1,29 @@
+{
+  "id": "gallery/rep-live-skiper-clip-path-carousel",
+  "category": "gallery",
+  "name": "Clip Path Carousel",
+  "zhName": "变幅取景框",
+  "summary": "拖动画廊或点按箭头，焦点海报上下展开，浮现标题。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "license": "Skiper UI Free · Attribution required",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper54",
+    "notes": "Illustrations by AarzooAly."
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "embla-carousel-react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  }
+}

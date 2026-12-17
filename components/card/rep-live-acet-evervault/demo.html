@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Evervault Card</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        margin: 0;
+      }
+      #root {
+        height: 100dvh;
+        display: grid;
+        place-items: center;
+        overflow: clip;
+        width: 100%;
+      }
+      html[data-preview] #root {
+        height: calc(100dvh - 8px);
+      }
+      main {
+        position: absolute;
+        transform-origin: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import React from "react";
+      import { mountReactDemo } from "../../_shared/mount-react.jsx";
+      import Component from "./index.jsx";
+      function Demo() {
+        const ref = React.useRef(null);
+        React.useLayoutEffect(() => {
+          const node = ref.current,
+            root = node.parentElement;
+          function fit() {
+            node.style.transform =
+              "scale(" +
+              Math.min(
+                1,
+                root.clientWidth / 742,
+                root.clientHeight / node.offsetHeight,
+              ) +
+              ")";
+          }
+          const obs = new ResizeObserver(fit);
+          obs.observe(root);
+          fit();
+          return () => obs.disconnect();
+        }, []);
+        return React.createElement(
+          "main",
+          {
+            ref,
+            style: {
+              width: 742,
+              height: 560,
+              display: "grid",
+              placeItems: "center",
+            },
+          },
+          React.createElement(Component),
+        );
+      }
+      mountReactDemo(Demo, { stage: "light" });
+    </script>
+  </body>
+</html>

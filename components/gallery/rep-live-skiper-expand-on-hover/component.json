@@ -1,0 +1,25 @@
+{
+  "id": "gallery/rep-live-skiper-expand-on-hover",
+  "category": "gallery",
+  "name": "Expand on Hover",
+  "zhName": "海报手风琴",
+  "summary": "指向竖条，画幅展开并显出作品编号。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "license": "Skiper UI Free · Attribution required",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper52",
+    "notes": "Illustrations by AarzooAly."
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

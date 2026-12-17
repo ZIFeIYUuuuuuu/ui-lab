@@ -1,5 +1,0 @@
-body { margin: 0; background: #0b1012; }
-#root { display: grid; place-items: center; min-height: 100dvh; }
-#demo { width: min(300px, 92vw, 92dvh); aspect-ratio: 1; background: #ff008844; border-radius: 10px; }
-#demo div { width: 33.333333%; aspect-ratio: 1; background: #ff0088; border-radius: inherit; touch-action: none; }
-#root { overflow: clip; }

@@ -1,0 +1,25 @@
+{
+  "id": "card/rep-live-hover-tilt",
+  "category": "card",
+  "name": "Hover Tilt Card",
+  "zhName": "悬浮景深卡",
+  "summary": "移动指针让白色面板、光标和文字分层倾斜，移出后弹回。",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/cards#hover-tilt-card",
+    "license": "Hover.dev free preview · rights retained by respective owners"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "demo.html",
+      "styles.css",
+      "main.js",
+      "assets/bold.woff2"
+    ]
+  }
+}

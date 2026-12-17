@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;place-items:center;overflow:hidden;background:#0a0a0a;font:16px/24px Poppins,sans-serif}
+main{width:100%;position:relative}
+svg{display:block}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@font-face{font-family:Poppins;font-weight:700;src:url(assets/bold.woff2)}
+
+body{background:linear-gradient(to bottom right,lab(48.295 38.3129 -81.9673),lab(49.9355 55.1776 -81.8963));color:lab(7.78673 1.82345 -15.0537)}
+main,.face{display:grid;place-content:center}
+.card,.face{border-radius:12px;transform-style:preserve-3d}
+.card{position:relative;width:288px;height:384px;background:linear-gradient(to bottom right,lab(74.0235 8.54138 -41.6075),lab(76.7419 18.3911 -37.0706))}
+.face{position:absolute;inset:16px;background:white;transform:translateZ(75px);box-shadow:0 10px 15px -3px #0001,0 4px 6px -4px #0002}
+svg{margin:auto;transform:translateZ(75px)}
+p{margin:0;font:700 24px/32px Poppins;transform:translateZ(50px)}

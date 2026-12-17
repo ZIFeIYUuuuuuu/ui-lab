@@ -1,0 +1,24 @@
+{
+  "id": "gallery/rep-live-skiper-hover-expand",
+  "category": "gallery",
+  "name": "Hover Expand",
+  "zhName": "折页作品集",
+  "summary": "指针划过竖排项目名，展开对应作品。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper35",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

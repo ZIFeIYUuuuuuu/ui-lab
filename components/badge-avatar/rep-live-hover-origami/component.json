@@ -1,0 +1,29 @@
+{
+  "id": "badge-avatar/rep-live-hover-origami",
+  "category": "badge-avatar",
+  "name": "Logo Origami",
+  "zhName": "折纸徽标翻页",
+  "summary": "上下半片沿中轴交替翻折，循环展示五枚品牌徽标。",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/other#logo-origami",
+    "license": "Hover.dev free preview · rights retained by respective owners"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "demo.html",
+      "styles.css",
+      "main.js",
+      "assets/Amazon.svg",
+      "assets/Github.svg",
+      "assets/Google.svg",
+      "assets/Meta.svg",
+      "assets/Twitch.svg"
+    ]
+  }
+}

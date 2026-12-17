@@ -1,0 +1,27 @@
+{
+  "id": "gallery/rep-live-skiper-inverted-perspective",
+  "category": "gallery",
+  "name": "Inverted Perspective Carousel",
+  "zhName": "反向透视展墙",
+  "summary": "拖动黑白肖像，两侧海报向观众折出。",
+  "scene": "ai-image",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "license": "Skiper UI Free · Attribution required",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper49",
+    "notes": "Illustrations by AarzooAly."
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "swiper"
+    ],
+    "tokens": []
+  }
+}

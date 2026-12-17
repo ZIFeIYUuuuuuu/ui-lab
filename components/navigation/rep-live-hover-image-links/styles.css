@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;place-items:center;overflow:hidden;background:#0a0a0a;font:16px/24px Poppins,sans-serif}
+main{width:100%;position:relative}
+svg{display:block}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@font-face{font-family:Poppins;font-weight:700;src:url(assets/bold.woff2)}
+
+@font-face{font-family:Poppins;src:url(assets/regular.woff2)}
+main{padding:32px}
+a{margin:auto;max-width:1024px;position:relative;display:flex;justify-content:space-between;align-items:center;padding:32px 0;border-bottom:2px solid #404040;color:#737373;text-decoration:none;transition:color .5s,border-color .5s}
+a:is(:hover,:focus-visible){color:#fafafa;border-color:currentColor}
+a div,svg{position:relative;z-index:1}
+strong{display:block;font-size:60px;line-height:1;margin-bottom:8px}
+span{display:inline-block}
+img{position:absolute;left:65%;top:50%;width:256px;height:192px;object-fit:cover;border-radius:8px;transform:translate(-50%,-50%) scale(0);pointer-events:none}
+svg{padding:16px;opacity:0;color:#fafafa;flex:none}
+@media(max-width:767px){
+ main{padding:16px}a{padding:16px 0}strong{font-size:36px;line-height:40px}img{width:128px;height:96px}
+}

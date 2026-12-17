@@ -1,0 +1,31 @@
+{
+  "id": "navigation/rep-live-hover-image-links",
+  "category": "navigation",
+  "name": "Hover Image Links",
+  "zhName": "跟随浮图链接",
+  "summary": "悬停展开倾斜照片，标题逐字弹出，移动鼠标让图片反向跟随。",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/links#hover-image-links",
+    "license": "Hover.dev free preview · rights retained by respective owners"
+  },
+  "files": {
+    "entry": "demo.html",
+    "demo": "demo.html",
+    "styles": "styles.css",
+    "files": [
+      "demo.html",
+      "styles.css",
+      "main.js",
+      "assets/10.jpg",
+      "assets/11.jpg",
+      "assets/4.jpg",
+      "assets/5.jpg",
+      "assets/6.jpg",
+      "assets/bold.woff2",
+      "assets/regular.woff2"
+    ]
+  }
+}

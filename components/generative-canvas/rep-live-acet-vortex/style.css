@@ -1,0 +1,77 @@
+@font-face {
+  font-family: AcetInter;
+  src: url("./assets/Inter.woff2");
+  font-weight: 100 900;
+}
+.ac-vortex {
+  font:
+    400 16px/24px AcetInter,
+    sans-serif;
+  position: relative;
+  box-sizing: border-box;
+}
+.ac-vortex :is(h2, p) {
+  margin: 0;
+}
+.ac-vortex {
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+  color: white;
+  background: black;
+  border-radius: 6px;
+  overflow: hidden;
+  width: 598px;
+  height: 480px;
+  padding: 16px 40px;
+}
+.ac-vortex canvas {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  animation: acetFade 0.3s ease-out;
+}
+@keyframes acetFade {
+  from {
+    opacity: 0;
+  }
+}
+.ac-vortex h2 {
+  font: 700 60px/60px AcetInter;
+}
+.ac-vortex p {
+  font: 400 24px/32px AcetInter;
+}
+.ac-vortex div {
+  display: flex;
+  gap: 16px;
+}
+.ac-vortex button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.ac-vortex button:first-child {
+  background: #155dfc;
+  box-shadow: inset 0 2px #ffffff40;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+.ac-vortex button:first-child:hover {
+  background: #1447e6;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ac-vortex canvas {
+    animation: none;
+  }
+  .ac-vortex button:first-child {
+    transition: none;
+  }
+}

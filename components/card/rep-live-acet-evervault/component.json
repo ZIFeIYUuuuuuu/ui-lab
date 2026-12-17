@@ -1,0 +1,29 @@
+{
+  "id": "card/rep-live-acet-evervault",
+  "category": "card",
+  "name": "Evervault Card",
+  "zhName": "加密字符卡",
+  "summary": "指针在四角十字框内移动，渐变光斑揭示不断变化的随机字符。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/evervault-card",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "style.css",
+      "assets/Inter-LICENSE.txt",
+      "assets/Inter.woff2"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f4f3;
+  font:
+    16px/24px Arial,
+    sans-serif;
+}
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  overflow: clip;
+}
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+button {
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  background: none;
+}
+.swiper.swiper-horizontal {
+  box-sizing: border-box;
+  padding-bottom: 50px;
+}
+.swiper .swiper-pagination {
+  bottom: 8px;
+  --swiper-theme-color: #007aff;
+}
+.swiper {
+  width: min(856px, 100%);
+  height: min(350px, 96dvh);
+}
+.swiper .swiper-slide {
+  width: min(300px, 55vw);
+}
+.swiper .swiper-pagination-bullet {
+  background: black;
+}

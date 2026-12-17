@@ -1,0 +1,31 @@
+{
+  "id": "generative-canvas/rep-live-acet-vortex",
+  "category": "generative-canvas",
+  "name": "Vortex",
+  "zhName": "霓虹涡旋",
+  "summary": "蓝紫粒子沿噪声流场运动，在标题与双按钮背后发光。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/vortex",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "style.css",
+      "assets/Inter-LICENSE.txt",
+      "assets/Inter.woff2",
+      "noise.js",
+      "simplex-LICENSE.txt"
+    ]
+  }
+}
