@@ -1,0 +1,27 @@
+{
+  "id": "input/rep-craft-notion-slash",
+  "category": "input",
+  "name": "Notion Slash",
+  "zhName": "斜杠块编辑器",
+  "summary": "输入斜杠搜索分组菜单，用回车或点击转换当前块。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

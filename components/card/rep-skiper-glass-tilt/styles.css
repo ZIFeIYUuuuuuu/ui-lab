@@ -1,0 +1,76 @@
+@scope (.glass-tilt) {
+  :scope {
+    font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  }
+  button,
+  :scope:is(button) {
+    cursor: pointer;
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+  }
+  :scope {
+    width: min(74vw, 60vh);
+    height: 76vh;
+    perspective: 850px;
+  }
+  article {
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    border-radius: 26px;
+    padding: 6px;
+    background: linear-gradient(135deg, #fff9, #fff1, #fff6);
+    box-shadow:
+      0 25px 45px #0007,
+      inset 0 0 0 1px #fff7;
+  }
+  img {
+    border-radius: 21px;
+  }
+  div {
+    position: absolute;
+    inset: 14px;
+    border: 1px solid #fff6;
+    border-radius: 18px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    background: linear-gradient(transparent 55%, #0006);
+    backdrop-filter: blur(1px);
+  }
+  small {
+    margin-top: auto;
+    letter-spacing: 0.18em;
+    font-size: 10px;
+  }
+  strong {
+    font: italic 11vh Georgia;
+    line-height: 1;
+  }
+  i {
+    position: absolute;
+    top: -25%;
+    height: 150%;
+    width: 90%;
+    background: linear-gradient(
+      105deg,
+      transparent 22%,
+      #fff5,
+      transparent 65%
+    );
+    mix-blend-mode: screen;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :scope,
+    * {
+      transition-duration: 0s !important;
+      animation: none !important;
+      transition-delay: 0s !important;
+    }
+  }
+}

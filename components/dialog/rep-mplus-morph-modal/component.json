@@ -1,0 +1,21 @@
+{
+  "id": "dialog/rep-mplus-morph-modal",
+  "category": "dialog",
+  "name": "Morph Modal",
+  "zhName": "触发源变形弹窗",
+  "summary": "卡片扩展成模态框，关闭时沿原路径收回。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Motion+",
+    "upstreamUrl": "https://motion.dev/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": ["assets/1470071459604-3b5ec3a7fe05.jpg"]
+  }
+}

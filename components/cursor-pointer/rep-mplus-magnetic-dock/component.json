@@ -1,0 +1,20 @@
+{
+  "id": "cursor-pointer/rep-mplus-magnetic-dock",
+  "category": "cursor-pointer",
+  "name": "Magnetic Dock",
+  "zhName": "矢量磁吸按钮组",
+  "summary": "靠近的图标吸向指针，相邻图标轻微退让。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Motion+",
+    "upstreamUrl": "https://motion.dev/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

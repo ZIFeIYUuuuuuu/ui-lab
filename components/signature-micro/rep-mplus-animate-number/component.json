@@ -1,0 +1,20 @@
+{
+  "id": "signature-micro/rep-mplus-animate-number",
+  "category": "signature-micro",
+  "name": "Animate Number",
+  "zhName": "连续物理数字流",
+  "summary": "加减金额或切换币种，各数位按最近方向连续滚动。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Motion+",
+    "upstreamUrl": "https://motion.dev/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

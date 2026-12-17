@@ -1,0 +1,20 @@
+{
+  "id": "navigation/rep-skiper-radial-menu",
+  "category": "navigation",
+  "name": "Radial Menu",
+  "zhName": "环形径向展开菜单",
+  "summary": "点击加号扇形弹出工具，选择后收拢至中心。",
+  "scene": "indie-landing",
+  "scenes": ["indie-landing"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

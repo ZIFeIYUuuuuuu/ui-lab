@@ -1,0 +1,20 @@
+{
+  "id": "card/rep-hover-origami-flip",
+  "category": "card",
+  "name": "Origami Flip",
+  "zhName": "折纸翻页徽标卡",
+  "summary": "上半页沿中线向下折叠，翻过正面后露出下一枚徽标。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

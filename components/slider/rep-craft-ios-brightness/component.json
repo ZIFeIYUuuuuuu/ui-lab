@@ -1,0 +1,27 @@
+{
+  "id": "slider/rep-craft-ios-brightness",
+  "category": "slider",
+  "name": "Ios Brightness",
+  "zhName": "弹性亮度柱",
+  "summary": "上下拖动超界拉伸，松手回到边界。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

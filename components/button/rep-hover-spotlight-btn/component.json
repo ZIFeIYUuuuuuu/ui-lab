@@ -1,0 +1,20 @@
+{
+  "id": "button/rep-hover-spotlight-btn",
+  "category": "button",
+  "name": "Spotlight Btn",
+  "zhName": "聚光圆斑跟随按钮",
+  "summary": "反色圆形光斑跟随指针，在边缘裁切。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

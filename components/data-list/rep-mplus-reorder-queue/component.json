@@ -1,0 +1,26 @@
+{
+  "id": "data-list/rep-mplus-reorder-queue",
+  "category": "data-list",
+  "name": "Reorder Queue",
+  "zhName": "拖拽重排播放队列",
+  "summary": "按住曲目拖动排序，点击切换播放状态。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Motion+",
+    "upstreamUrl": "https://motion.dev/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "assets/1518837695005-2083093ee35b.jpg",
+      "assets/1464822759023-fed622ff2c3b.jpg",
+      "assets/1470071459604-3b5ec3a7fe05.jpg",
+      "assets/1470770841072-f978cf4d019e.jpg"
+    ]
+  }
+}

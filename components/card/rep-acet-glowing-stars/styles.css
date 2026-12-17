@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+body {
+  margin: 0;
+  background: #06070b;
+  color: white;
+  font:
+    500 clamp(12px, 2.2vmin, 18px)/1.45 "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+main {
+  width: 100vw;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: clip;
+  isolation: isolate;
+  --x: 50%;
+  --y: 50%;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1,
+h2 {
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+}
+h1 {
+  font-size: clamp(27px, 9vmin, 96px);
+}
+h2 {
+  font-size: clamp(21px, 5vmin, 48px);
+}
+p {
+  opacity: 0.7;
+  margin-top: 1em;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+  background: #ffffff12;
+  border: 1px solid #fff3;
+  border-radius: 40px;
+  padding: 0.55em 1.3em;
+}
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  pointer-events: none;
+}
+small {
+  font-size: 0.7em;
+  letter-spacing: 0.17em;
+}
+article {
+  width: min(84vw, 60vh, 430px);
+  aspect-ratio: 4/5;
+  border-radius: 3vmin;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #ffffff30;
+  transition: transform 0.22s ease-out;
+  box-shadow: 0 3vmin 6vmin #0009;
+}
+article {
+  width: min(88vw, 98vh, 550px);
+  aspect-ratio: 1.5;
+  background: linear-gradient(145deg, #18181b, #0c0c0d);
+  padding: 4vmin;
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  height: 59%;
+  place-items: center;
+  margin-bottom: 3vmin;
+}
+i {
+  width: 2px;
+  height: 2px;
+  background: #fff5;
+  border-radius: 100%;
+  animation: pulse 7s infinite;
+}
+i.on {
+  background: white;
+  box-shadow: 0 0 9px 3px #93afff;
+  scale: 1.7;
+}
+h2 {
+  font-size: min(5vw, 5vh);
+}
+p {
+  margin-top: 0.3em;
+}
+@keyframes pulse {
+  3%,
+  100% {
+    transform: scale(1);
+  }
+  94% {
+    background: #fff5;
+    box-shadow: none;
+  }
+  98% {
+    background: white;
+    box-shadow: 0 0 9px 3px #919aff;
+    transform: scale(1.8);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

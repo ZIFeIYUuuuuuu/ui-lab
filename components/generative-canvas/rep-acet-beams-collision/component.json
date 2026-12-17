@@ -1,0 +1,19 @@
+{
+  "id": "generative-canvas/rep-acet-beams-collision",
+  "category": "generative-canvas",
+  "name": "Beams Collision",
+  "zhName": "碰撞光束雨",
+  "summary": "斜向光束撞击底部平台，火花沿抛物线散开。",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity Pro",
+    "upstreamUrl": "https://ui.aceternity.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "navigation/rep-acet-floating-navbar",
+  "category": "navigation",
+  "name": "Floating Navbar",
+  "zhName": "悬浮收缩导航栏",
+  "summary": "向下滚动收起导航，向上滚动或点击顶部按钮展开。",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity Pro",
+    "upstreamUrl": "https://ui.aceternity.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

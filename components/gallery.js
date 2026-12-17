@@ -1,9 +1,11 @@
+import { flagshipLibraries, flagshipSource, inFirstBatch, orderFlagship } from "./flagship.js";
 import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
 
 const $ = selector => document.querySelector(selector);
 const sources = {"open-source":"开源复用", replicated:"旗舰复刻"};
-const libraries = new Map([
+const flagship = document.body.dataset.gallery === "flagship";
+const libraries = flagship ? flagshipLibraries : new Map([
   ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"], ["replicated", "旗舰复刻"],
   ["fancy-components", "Fancy Components"], ["kokonut-ui", "Kokonut UI"], ["motion-primitives", "Motion Primitives"],
   ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"], ["origin-ui", "Origin UI"],
@@ -24,6 +26,7 @@ function originOf({source}) {
   return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");
 }
 function libraryOf(item) {
+  if (flagship) return flagshipSource(item);
   if (item.source?.type === "replicated") return "replicated";
   if (item.source.upstreamName.startsWith("Origin UI")) return "origin-ui";
   const name = originOf(item);
@@ -133,7 +136,7 @@ async function init() {
   const search = $("#query");
   search.value = params.get("q") || "";
   const { groups, categories, items: allItems } = await loadCatalog();
-  const featured = allItems.filter(item => item.featured && Object.hasOwn(sources, item.source?.type));
+  const featured = allItems.filter(item => flagship ? item.source?.type === "replicated" : item.featured && Object.hasOwn(sources, item.source?.type));
   const pools = { signature: featured.filter(item => isSignature(item.id)), featured };
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
@@ -157,7 +160,7 @@ async function init() {
     return {id, button, count};
   });
   const requested = params.get("tier");
-  let tier = requested === "signature" ? "signature" : "featured";
+  let tier = !flagship && requested === "signature" ? "signature" : "featured";
   const scenes = ["全部", ...sceneLabels];
   let scene = sceneLabel(params.get("scene")) ?? "全部";
   function syncFilters() {
@@ -218,7 +221,7 @@ async function init() {
   let showEmpty = false;
   const toggle = element("button", "");
   toggle.onclick = () => { showEmpty = !showEmpty; render(); };
-  $("nav").append(toggle);
+  if (!flagship) $("nav").append(toggle);
   const navButtons = new Map();
   function navButton(id, label, style) {
     const button = element("button", "", style);
@@ -314,7 +317,7 @@ async function init() {
       const words = [item.id,item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
       return words.join(" ").toLowerCase().includes(query);
     };
-    const inLibrary = item => !lib || libraryOf(item) === lib;
+    const inLibrary = item => lib === "batch-1" ? inFirstBatch(item) : !lib || libraryOf(item) === lib;
     const pool = pools[tier].filter(matchesSearch);
     const filtered = pool.filter(inLibrary);
     // Count each filter against the other filters, leaving its own options available.
@@ -325,12 +328,13 @@ async function init() {
       const id = libraryOf(item);
       totals.set(id, (totals.get(id) || 0) + 1);
     }
+    if (flagship) totals.set("batch-1", eligible.filter(inFirstBatch).length);
     for (const {id, button, count} of libraryButtons) {
       const total = id === "replicated" && tier === "signature" && lib !== id
         ? featured.filter(item => libraryOf(item) === id && matchesSearch(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active))).length
         : id ? totals.get(id) || 0 : eligible.length;
       count.textContent = total;
-      button.hidden = !!id && !total && id !== lib;
+      button.hidden = !!id && !total && (flagship || id !== lib);
       button.setAttribute("aria-pressed", String(id === lib));
     }
     renderNav(filtered.filter(inScene));
@@ -347,7 +351,8 @@ async function init() {
       button.hidden = !total && name !== "全部" && name !== scene;
       button.setAttribute("aria-pressed", String(scene === name));
     }
-    const matches = sortByCuratedOrder(candidates.filter(inScene));
+    const curated = sortByCuratedOrder(candidates.filter(inScene));
+    const matches = flagship ? orderFlagship(curated) : curated;
     const extra = tier === "signature" && query && !matches.length
       ? featured.filter(item => inLibrary(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active)) && matchesSearch(item)).length
       : 0;

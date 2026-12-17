@@ -1,0 +1,43 @@
+@scope (.range-pill) {
+  :scope {
+    font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  }
+  button,
+  :scope:is(button) {
+    cursor: pointer;
+  }
+
+  :scope {
+    width: min(70vw, 390px);
+    cursor: ew-resize;
+    touch-action: none;
+    user-select: none;
+  }
+  div {
+    position: relative;
+    background: #47474b;
+    overflow: hidden;
+    border-radius: 60px;
+  }
+  i {
+    position: absolute;
+    inset: 0;
+    background: #fafafa;
+    border-radius: 0 6px 6px 0;
+  }
+  span {
+    color: white;
+    mix-blend-mode: difference;
+    padding: 23px 28px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :scope,
+    * {
+      transition-duration: 0s !important;
+      animation: none !important;
+      transition-delay: 0s !important;
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "navigation/rep-hover-shifting-dropdown",
+  "category": "navigation",
+  "name": "Shifting Dropdown",
+  "zhName": "滑动共享下拉菜单",
+  "summary": "切换导航项时共享面板平移并调整大小，内容按方向滑入。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

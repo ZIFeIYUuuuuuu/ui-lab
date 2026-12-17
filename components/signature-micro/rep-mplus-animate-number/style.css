@@ -1,0 +1,88 @@
+body:has(.r-animate-number) {
+  margin: 0;
+  background: #101013;
+  color: #fafafa;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+.r-animate-number {
+  font:
+    500 15px/1.4 Arial,
+    sans-serif;
+  display: grid;
+  place-items: center;
+  width: min(92vw, 650px);
+  & * {
+    box-sizing: border-box;
+  }
+  & button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    padding: 0;
+  }
+  & button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+  }
+  & img {
+    display: block;
+    object-fit: cover;
+  }
+  & small {
+    font: 600 11px monospace;
+    letter-spacing: 0.12em;
+  }
+  & .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  & .amount {
+    display: flex;
+    font: 600 min(9vw, 65px)/1 Arial;
+    font-variant-numeric: tabular-nums;
+    margin: 24px 0;
+    & button {
+      color: #ff5699;
+    }
+    & div {
+      width: 1ch;
+      position: relative;
+      overflow: hidden;
+      height: 1em;
+    }
+    & i {
+      position: absolute;
+      inset: 0;
+      font-style: normal;
+    }
+  }
+  & small {
+    color: #aaa;
+  }
+  & .row button {
+    display: grid;
+    place-items: center;
+    border-radius: 40px;
+    background: #29292f;
+    height: 46px;
+    min-width: 46px;
+    padding: 0 14px;
+    &:hover {
+      background: #414147;
+    }
+  }
+}
+animate-numbermedia(prefers-reduced-motion:reduce) {
+  .r-animate-number *,
+  .r-animate-number *::before,
+  .r-animate-number *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

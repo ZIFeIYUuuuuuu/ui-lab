@@ -1,0 +1,20 @@
+{
+  "id": "shared-transition/rep-mplus-tabs-layout",
+  "category": "shared-transition",
+  "name": "Tabs Layout",
+  "zhName": "动态高度共享标签内容",
+  "summary": "切换标签时高亮胶囊滑动，外壳随内容高度弹性变化。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Motion+",
+    "upstreamUrl": "https://motion.dev/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

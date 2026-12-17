@@ -1,0 +1,27 @@
+{
+  "id": "empty-loading/rep-craft-ai-thinking",
+  "category": "empty-loading",
+  "name": "Ai Thinking",
+  "zhName": "思考进度链",
+  "summary": "展开查看本地文本统计的实际处理步骤和结果。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

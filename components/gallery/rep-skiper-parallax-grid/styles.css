@@ -1,0 +1,50 @@
+@scope (.parallax-grid) {
+  :scope {
+    font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  }
+  button,
+  :scope:is(button) {
+    cursor: pointer;
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+  }
+  :scope {
+    width: 96vw;
+    height: 94vh;
+    align-items: center;
+    gap: 1vw;
+  }
+  div {
+    width: 33%;
+    flex: none;
+  }
+  img {
+    height: 63vh;
+    border-radius: 12px;
+    margin: 1vw 0;
+  }
+  div:nth-child(2) {
+    padding-top: 32vh;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :scope,
+    * {
+      transition-duration: 0s !important;
+      animation: none !important;
+      transition-delay: 0s !important;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .parallax-grid:hover img:not(:hover) {
+    filter: brightness(0.64);
+  }
+  .parallax-grid img:hover {
+    outline: 3px solid white;
+    outline-offset: -4px;
+  }
+}

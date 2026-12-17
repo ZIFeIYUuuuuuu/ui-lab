@@ -1,0 +1,20 @@
+{
+  "id": "signature-micro/rep-skiper-split-hover",
+  "category": "signature-micro",
+  "name": "Split Hover",
+  "zhName": "字母错位翻滚标题",
+  "summary": "悬停标题，字母依次绕横轴翻转并换色。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

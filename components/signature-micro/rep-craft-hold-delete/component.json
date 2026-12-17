@@ -1,0 +1,27 @@
+{
+  "id": "signature-micro/rep-craft-hold-delete",
+  "category": "signature-micro",
+  "name": "Hold Delete",
+  "zhName": "长按删除",
+  "summary": "长按或按住空格完成删除，提前释放取消，支持撤销。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

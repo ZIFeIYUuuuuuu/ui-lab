@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>旗舰复刻专页 · UI Lab</title>
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./gallery.css">
+</head>
+<body data-gallery="flagship">
+  <header>
+    <strong>UI Lab / 组件库</strong>
+    <div class="page-switch" role="navigation" aria-label="展厅切换">
+      <a href="./index.html">全部组件库</a>
+      <a href="./flagship.html" aria-current="page">旗舰复刻专页</a>
+    </div>
+    <input type="search" id="query" aria-label="搜索组件" placeholder="搜索组件、品类或动效">
+    <button id="theme" title="切换展厅和支持主题切换的组件">展厅深色</button>
+  </header>
+  <div class="layout">
+    <nav aria-label="货架"></nav>
+    <main>
+      <div class="title-row"><h1>旗舰复刻专页</h1><span id="count" role="status">正在读取组件…</span></div>
+      <div id="scenes" role="group" aria-label="应用场景筛选"></div>
+      <div id="libraries" role="group" aria-label="旗舰来源筛选"></div>
+      <button id="broaden" hidden></button>
+      <div id="grid"></div>
+    </main>
+  </div>
+  <dialog aria-labelledby="preview-title">
+    <div class="bar">
+      <strong id="preview-title"></strong>
+      <div class="actions">
+        <a id="open-demo" target="_blank" rel="noopener">新窗口打开 ↗</a>
+        <button id="copy-id" aria-live="polite">复制 ID</button>
+        <a id="use-reference" target="_blank" rel="noopener">用作抽卡参考</a>
+      </div>
+      <button id="close" autofocus>关闭</button>
+      <span id="copy-fallback" role="status" hidden></span>
+    </div>
+    <section id="stage"></section>
+    <details><summary>知识规则、动效与源码</summary><div id="refs"></div></details>
+  </dialog>
+  <script type="module" src="./gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "id": "card/rep-craft-tailark-bento",
+  "category": "card",
+  "name": "Tailark Bento",
+  "zhName": "推理性能便当盒",
+  "summary": "调节本地计算批量并实时记录每批耗时。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "scroll-reveal/rep-skiper-zoom-stage",
+  "category": "scroll-reveal",
+  "name": "Zoom Stage",
+  "zhName": "滚动居中镜头推进",
+  "summary": "滚动画幅由圆角照片扩展至全屏，景物缓慢推进。",
+  "scene": "editorial",
+  "scenes": ["editorial"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

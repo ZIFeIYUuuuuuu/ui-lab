@@ -1,0 +1,87 @@
+body:has(.r-reorder-queue) {
+  margin: 0;
+  background: #101013;
+  color: #fafafa;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+.r-reorder-queue {
+  font:
+    500 15px/1.4 Arial,
+    sans-serif;
+  display: grid;
+  place-items: center;
+  width: min(92vw, 650px);
+  & * {
+    box-sizing: border-box;
+  }
+  & button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    padding: 0;
+  }
+  & button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+  }
+  & img {
+    display: block;
+    object-fit: cover;
+  }
+  & small {
+    font: 600 11px monospace;
+    letter-spacing: 0.12em;
+  }
+  & .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  & section {
+    width: min(360px, 90vw);
+    font-size: 18px;
+  }
+  & ul {
+    padding: 0;
+    margin: 14px 0 0;
+  }
+  & li {
+    position: relative;
+    touch-action: none;
+    user-select: none;
+    cursor: grab;
+    background: #242428;
+    border-radius: 15px;
+    padding: 10px 16px 10px 10px;
+    margin: 7px 0;
+    color: #999;
+    font-size: 14px;
+    & strong {
+      color: white;
+    }
+    & button {
+      margin-left: auto;
+      padding: 6px;
+      color: white;
+    }
+    & img {
+      width: 52px;
+      height: 52px;
+      border-radius: 9px;
+      pointer-events: none;
+    }
+  }
+}
+reorder-queuemedia(prefers-reduced-motion:reduce) {
+  .r-reorder-queue *,
+  .r-reorder-queue *::before,
+  .r-reorder-queue *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

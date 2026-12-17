@@ -1,0 +1,20 @@
+{
+  "id": "button/rep-hover-wet-paint",
+  "category": "button",
+  "name": "Wet Paint",
+  "zhName": "液滴垂落按钮",
+  "summary": "悬停时底部液体黏连拉伸，错时凝聚成滴落下。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "signature-micro/rep-mplus-split-stagger",
+  "category": "signature-micro",
+  "name": "Split Stagger",
+  "zhName": "逐词物理波浪入场",
+  "summary": "逐词错开起跳与回弹，点击重播。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Motion+",
+    "upstreamUrl": "https://motion.dev/plus",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "card/rep-skiper-glass-tilt",
+  "category": "card",
+  "name": "Glass Tilt",
+  "zhName": "折光玻璃倾斜卡",
+  "summary": "移动指针，玻璃封面倾转并随角度扫过高光。",
+  "scene": "indie-landing",
+  "scenes": ["indie-landing"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

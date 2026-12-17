@@ -1,0 +1,20 @@
+{
+  "id": "gallery/rep-skiper-film-strip",
+  "category": "gallery",
+  "name": "Film Strip",
+  "zhName": "胶片卷轴画廊",
+  "summary": "悬停或点选底片，展开对应画幅。",
+  "scene": "editorial",
+  "scenes": ["editorial"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

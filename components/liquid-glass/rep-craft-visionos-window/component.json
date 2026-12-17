@@ -1,0 +1,34 @@
+{
+  "id": "liquid-glass/rep-craft-visionos-window",
+  "category": "liquid-glass",
+  "name": "Visionos Window",
+  "zhName": "空间相册窗口",
+  "summary": "悬浮侧栏切换实拍风景，指针驱动边缘高光。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg"
+    ]
+  },
+  "status": "implemented"
+}

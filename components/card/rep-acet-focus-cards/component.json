@@ -1,0 +1,19 @@
+{
+  "id": "card/rep-acet-focus-cards",
+  "category": "card",
+  "name": "Focus Cards",
+  "zhName": "景深聚焦卡片组",
+  "summary": "聚焦一张照片时，其余照片缩小并模糊。",
+  "scene": "indie-landing",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity Pro",
+    "upstreamUrl": "https://ui.aceternity.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "demo.jsx",
+    "demo": "demo.html",
+    "styles": "styles.css"
+  }
+}

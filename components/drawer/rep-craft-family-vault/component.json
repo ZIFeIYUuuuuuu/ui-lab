@@ -1,0 +1,27 @@
+{
+  "id": "drawer/rep-craft-family-vault",
+  "category": "drawer",
+  "name": "Family Vault",
+  "zhName": "钱包安全抽屉",
+  "summary": "在菜单、密钥说明和确认页间连续变形。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

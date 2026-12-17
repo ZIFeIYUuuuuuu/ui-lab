@@ -1,0 +1,136 @@
+.craft-skish-toggle {
+  font:
+    14px/1.45 -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    sans-serif;
+  letter-spacing: -0.02em;
+  color: #fafafa;
+  max-width: 94vw;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  button,
+  input {
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+    transition: all 0.24s ease;
+  }
+  button:active {
+    scale: 0.96;
+  }
+  button:hover {
+    filter: brightness(1.09);
+  }
+  svg {
+    width: 19px;
+    height: 19px;
+    vertical-align: middle;
+    flex: none;
+  }
+  small {
+    opacity: 0.62;
+    font-size: 12px;
+  }
+  strong {
+    font-size: 21px;
+    letter-spacing: -0.045em;
+  }
+  kbd {
+    display: inline-block;
+    font: 12px system-ui;
+    border-radius: 5px;
+    background: #8882;
+    padding: 2px 6px;
+    box-shadow: 0 1px 1px #0002;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .end {
+    margin-left: auto;
+  }
+  .box {
+    border-radius: 22px;
+    background: #252528;
+    box-shadow:
+      0 12px 36px #0001,
+      0 2px 5px #0001,
+      0 0 0 1px #8883,
+      inset 0 1px #fff2;
+    padding: 20px;
+  }
+  .pop {
+    animation: skish-toggle-in 0.34s cubic-bezier(0.2, 0.8, 0.2, 1.12);
+  }
+  .primary {
+    padding: 12px 18px;
+    background: #216fff;
+    color: white;
+    font-weight: 600;
+    border-radius: 14px;
+  }
+  button {
+    width: 116px;
+    height: 66px;
+    border-radius: 40px;
+    background: #39393f;
+    box-shadow:
+      inset 0 3px 6px #0004,
+      0 1px #fff3;
+    position: relative;
+  }
+  button[aria-checked="true"] {
+    background: #35cd72;
+    box-shadow:
+      0 0 36px #35cd722d,
+      inset 0 2px 3px #0002;
+  }
+  i {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 56px;
+    height: 56px;
+    border-radius: 35px;
+    background: linear-gradient(white, #eee);
+    box-shadow:
+      0 3px 7px #0004,
+      inset 0 -2px 2px #0001;
+    transition: 0.41s cubic-bezier(0.22, 1.65, 0.41, 1);
+  }
+  [aria-checked="true"] i {
+    left: 55px;
+  }
+  button:active i {
+    width: 72px;
+    transition: 0.14s;
+  }
+  [aria-checked="true"]:active i {
+    left: 39px;
+  }
+}
+@keyframes skish-toggle-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px) scale(0.96);
+    filter: blur(3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .craft-skish-toggle,
+  .craft-skish-toggle * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

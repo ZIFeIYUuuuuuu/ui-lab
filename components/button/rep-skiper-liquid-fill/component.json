@@ -1,0 +1,20 @@
+{
+  "id": "button/rep-skiper-liquid-fill",
+  "category": "button",
+  "name": "Liquid Fill",
+  "zhName": "液面涌升填充按钮",
+  "summary": "从不同边缘进入按钮，圆弧从入口涌入并向出口退去。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

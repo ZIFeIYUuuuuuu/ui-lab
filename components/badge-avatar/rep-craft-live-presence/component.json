@@ -1,0 +1,35 @@
+{
+  "id": "badge-avatar/rep-craft-live-presence",
+  "category": "badge-avatar",
+  "name": "Live Presence",
+  "zhName": "协作成员叠环",
+  "summary": "悬停或聚焦头像展开成员与在线状态。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "styles.css",
+      "demo.html",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg"
+    ]
+  },
+  "status": "implemented"
+}

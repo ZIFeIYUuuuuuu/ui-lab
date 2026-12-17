@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>目录悬停浮窗预览</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html,
+      body {
+        background: #efeee9;
+        margin: 0;
+        overflow: hidden;
+      }
+      #root {
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      import { mountReactDemo } from "../../_shared/mount-react.jsx";
+      import Index from "./Index.jsx";
+      mountReactDemo(Index, { stage: "light" });
+    </script>
+  </body>
+</html>

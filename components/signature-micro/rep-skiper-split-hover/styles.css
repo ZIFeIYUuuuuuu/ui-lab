@@ -1,0 +1,56 @@
+@scope (.split-hover) {
+  :scope {
+    font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  }
+  button,
+  :scope:is(button) {
+    cursor: pointer;
+  }
+
+  :scope {
+    font-size: 17vw;
+    font-weight: 700;
+    letter-spacing: -0.083em;
+    line-height: 1.12;
+  }
+  span {
+    perspective: 4em;
+  }
+  b {
+    display: block;
+    position: relative;
+    transform-style: preserve-3d;
+    transform-origin: 50% 50% -0.56em;
+    transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.15, 1);
+    backface-visibility: hidden;
+  }
+  i {
+    position: absolute;
+    inset: 0;
+    transform: translateY(100%) rotateX(-90deg);
+    transform-origin: top;
+    color: #fb4c15;
+    backface-visibility: hidden;
+    font-style: normal;
+  }
+  :scope:is(:hover, :focus-visible) b {
+    transform: rotateX(90deg);
+  }
+  svg {
+    width: 0.48em;
+    height: 0.48em;
+    margin: 0.12em 0 0 0.15em;
+    transition: transform 0.5s;
+  }
+  :scope:hover svg {
+    transform: rotate(45deg);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :scope,
+    * {
+      transition-duration: 0s !important;
+      animation: none !important;
+      transition-delay: 0s !important;
+    }
+  }
+}

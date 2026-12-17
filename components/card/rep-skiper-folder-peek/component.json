@@ -1,0 +1,20 @@
+{
+  "id": "card/rep-skiper-folder-peek",
+  "category": "card",
+  "name": "Folder Peek",
+  "zhName": "文件夹弹出三联卡",
+  "summary": "悬停文件夹，三张照片向上弹开成扇形。",
+  "scene": "indie-landing",
+  "scenes": ["indie-landing"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "toggle/rep-craft-skish-toggle",
+  "category": "toggle",
+  "name": "Skish Toggle",
+  "zhName": "果冻开关",
+  "summary": "按压拉长滑块，释放后弹性归位。",
+  "scene": "micro",
+  "tier": "craft-study",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Craft Lab",
+    "upstreamUrl": "https://rauno.me/craft",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["react", "lucide-react"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "styles.css",
+    "demo": "demo.html",
+    "files": ["index.jsx", "styles.css", "demo.html"]
+  },
+  "status": "implemented"
+}

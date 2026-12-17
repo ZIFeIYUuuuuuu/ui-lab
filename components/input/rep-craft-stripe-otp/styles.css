@@ -1,0 +1,142 @@
+.craft-stripe-otp {
+  font:
+    14px/1.45 -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    sans-serif;
+  letter-spacing: -0.02em;
+  color: #202125;
+  max-width: 94vw;
+  &,
+  * {
+    box-sizing: border-box;
+  }
+  button,
+  input {
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+  }
+  button {
+    cursor: pointer;
+    transition: all 0.24s ease;
+  }
+  button:active {
+    scale: 0.96;
+  }
+  button:hover {
+    filter: brightness(1.09);
+  }
+  svg {
+    width: 19px;
+    height: 19px;
+    vertical-align: middle;
+    flex: none;
+  }
+  small {
+    opacity: 0.62;
+    font-size: 12px;
+  }
+  strong {
+    font-size: 21px;
+    letter-spacing: -0.045em;
+  }
+  kbd {
+    display: inline-block;
+    font: 12px system-ui;
+    border-radius: 5px;
+    background: #8882;
+    padding: 2px 6px;
+    box-shadow: 0 1px 1px #0002;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .end {
+    margin-left: auto;
+  }
+  .box {
+    border-radius: 22px;
+    background: #fff;
+    box-shadow:
+      0 12px 36px #0001,
+      0 2px 5px #0001,
+      0 0 0 1px #8883,
+      inset 0 1px #fff2;
+    padding: 20px;
+  }
+  .pop {
+    animation: stripe-otp-in 0.34s cubic-bezier(0.2, 0.8, 0.2, 1.12);
+  }
+  .primary {
+    padding: 12px 18px;
+    background: #216fff;
+    color: white;
+    font-weight: 600;
+    border-radius: 14px;
+  }
+  .box {
+    color: #263b57;
+    padding: 24px;
+  }
+  label.row {
+    position: relative;
+    margin: 22px 0 12px;
+    gap: 5px;
+  }
+  input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    opacity: 0;
+    cursor: text;
+  }
+  span {
+    width: min(11vw, 43px);
+    height: 53px;
+    border: 1px solid #d4dce6;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+  }
+  span:nth-child(5) {
+    margin-left: 7px;
+  }
+  label:focus-within .current {
+    box-shadow: 0 0 0 3px #635bff22;
+    border-color: #635bff;
+  }
+  .ok {
+    animation: confirmDigit 0.42s both;
+  }
+  @keyframes confirmDigit {
+    50% {
+      translate: 0 -6px;
+    }
+    100% {
+      color: #087756;
+      background: #e4fbf1;
+      border-color: #50cf99;
+    }
+  }
+}
+@keyframes stripe-otp-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px) scale(0.96);
+    filter: blur(3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .craft-stripe-otp,
+  .craft-stripe-otp * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

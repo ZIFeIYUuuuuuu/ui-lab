@@ -96,3 +96,15 @@ h1{font-size:clamp(28px,3vw,40px);letter-spacing:-.045em;margin:0}
   #grid{grid-template-columns:minmax(0,1fr)}
   .mini-stage{height:clamp(260px,48vw,360px)}
 }
+
+header strong{margin-right:8px}
+.page-switch{display:flex;gap:2px;margin-right:auto;white-space:nowrap}
+.page-switch a{padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--ui-fg-muted);font-size:13px}
+.page-switch a:hover{background:var(--ui-surface);color:var(--ui-fg)}
+.page-switch a[aria-current]{background:var(--ui-accent);color:var(--ui-accent-fg)}
+@media(max-width:779px){
+  header strong{margin-right:auto}
+  .page-switch{margin-right:0}
+  .page-switch a{padding:5px 8px;font-size:12px}
+  header input{flex-basis:60%}
+}

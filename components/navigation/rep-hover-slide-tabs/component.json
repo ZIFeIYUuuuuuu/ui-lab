@@ -1,0 +1,20 @@
+{
+  "id": "navigation/rep-hover-slide-tabs",
+  "category": "navigation",
+  "name": "Slide Tabs",
+  "zhName": "悬停滑块黑胶囊导航",
+  "summary": "悬停或聚焦时滑块跟随，移出返回选中项。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}

@@ -1,0 +1,62 @@
+@scope (.zoom-stage) {
+  :scope {
+    font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  }
+  button,
+  :scope:is(button) {
+    cursor: pointer;
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+  }
+  :scope {
+    height: 96vh;
+    width: 96vw;
+    overflow: auto;
+    scrollbar-width: none;
+    overscroll-behavior: contain;
+  }
+  section {
+    height: 265vh;
+  }
+  article {
+    height: 96vh;
+    position: sticky;
+    top: 0;
+    display: grid;
+    place-items: center;
+  }
+  div {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: white;
+    overflow: hidden;
+  }
+  img {
+    position: absolute;
+    filter: brightness(0.78);
+  }
+  h2 {
+    position: relative;
+    font: italic 10vw Georgia;
+    letter-spacing: -0.065em;
+  }
+  small {
+    position: absolute;
+    bottom: 22%;
+    font-size: 22px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :scope,
+    * {
+      transition-duration: 0s !important;
+      animation: none !important;
+      transition-delay: 0s !important;
+    }
+  }
+}

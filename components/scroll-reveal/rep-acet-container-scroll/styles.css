@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+body {
+  margin: 0;
+  background: #06070b;
+  color: white;
+  font:
+    500 clamp(12px, 2.2vmin, 18px)/1.45 "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+main {
+  width: 100vw;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: clip;
+  isolation: isolate;
+  --x: 50%;
+  --y: 50%;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1,
+h2 {
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+}
+h1 {
+  font-size: clamp(27px, 9vmin, 96px);
+}
+h2 {
+  font-size: clamp(21px, 5vmin, 48px);
+}
+p {
+  opacity: 0.7;
+  margin-top: 1em;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+  background: #ffffff12;
+  border: 1px solid #fff3;
+  border-radius: 40px;
+  padding: 0.55em 1.3em;
+}
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  pointer-events: none;
+}
+small {
+  font-size: 0.7em;
+  letter-spacing: 0.17em;
+}
+section {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+section > div {
+  position: sticky;
+  top: 0;
+  height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  perspective: 1000px;
+}
+header {
+  text-align: center;
+  margin-bottom: 4vh;
+}
+h1 {
+  font-size: min(10vw, 9vh);
+}
+h2 {
+  font-size: 4vmin;
+  font-weight: 400;
+}
+aside {
+  height: 90vh;
+}
+article {
+  width: min(88vw, 101vh);
+  aspect-ratio: 1.65;
+  background: #101012;
+  border: 0.9vmin solid #363638;
+  box-shadow:
+    0 0 0 2px #777,
+    0 6vmin 8vmin #000;
+  border-radius: 4vmin;
+  padding: 2%;
+  display: grid;
+  grid-template-rows: 10% 65% 21%;
+  gap: 2%;
+  overflow: hidden;
+  transition: 0.18s;
+}
+small {
+  font-size: min(1.4vw, 1.5vh);
+}
+img {
+  min-height: 0;
+  border-radius: 1vmin;
+}
+footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2%;
+  min-height: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

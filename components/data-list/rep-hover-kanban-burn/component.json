@@ -1,0 +1,20 @@
+{
+  "id": "data-list/rep-hover-kanban-burn",
+  "category": "data-list",
+  "name": "Kanban Burn",
+  "zhName": "拖拽看板与焚毁区",
+  "summary": "拖动任务跨列移动，放入底部火焰区域删除，可撤销。",
+  "scene": "micro",
+  "scenes": ["micro"],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "Index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css"
+  }
+}
