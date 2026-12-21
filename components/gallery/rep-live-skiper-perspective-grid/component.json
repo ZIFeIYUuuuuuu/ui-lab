@@ -1,0 +1,24 @@
+{
+  "id": "gallery/rep-live-skiper-perspective-grid",
+  "category": "gallery",
+  "name": "Perspective Grid",
+  "zhName": "透视摄影墙",
+  "summary": "两列照片随滚动翻转，从虚焦逐渐变清晰。",
+  "scene": "editorial",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper33",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

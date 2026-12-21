@@ -1,0 +1,55 @@
+@font-face {
+  font-family: Inter;
+  src: url("./assets/inter.woff2");
+  font-weight: 100 900;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  background: #f5f4f3;
+  color: #121212;
+  font:
+    16px/24px Inter,
+    sans-serif;
+}
+main {
+  height: 100dvh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+}
+.scene {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+}
+section {
+  width: 100%;
+  perspective: 500px;
+}
+ul,
+li {
+  position: relative;
+  transform-style: preserve-3d;
+}
+li {
+  list-style: none;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  backface-visibility: hidden;
+  white-space: nowrap;
+  font: 600 48px/48px Inter;
+  letter-spacing: -0.05em;
+}

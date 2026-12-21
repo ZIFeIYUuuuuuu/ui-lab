@@ -1,0 +1,30 @@
+{
+  "id": "button/rep-live-hover-spotlight",
+  "category": "button",
+  "name": "Spotlight Button",
+  "zhName": "聚光反色按钮",
+  "summary": "浅色圆斑追随指针横移，与文字重叠的部分实时反色。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/buttons#spotlight-button",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html",
+      "assets/poppins.woff2"
+    ]
+  }
+}

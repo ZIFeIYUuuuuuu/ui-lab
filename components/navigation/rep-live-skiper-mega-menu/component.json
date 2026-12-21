@@ -1,0 +1,24 @@
+{
+  "id": "navigation/rep-live-skiper-mega-menu",
+  "category": "navigation",
+  "name": "Mega Menu",
+  "zhName": "摄影下拉菜单",
+  "summary": "悬停不同栏目展开分组导航，背景摄影同步虚化。",
+  "scene": "editorial",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper38",
+    "license": "Recreation"
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  }
+}

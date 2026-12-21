@@ -1,0 +1,29 @@
+{
+  "id": "generative-canvas/rep-live-acet-sparkles",
+  "category": "generative-canvas",
+  "name": "Sparkles",
+  "zhName": "星尘光幕",
+  "summary": "蓝色光线下方的星尘随机闪烁并逐渐淡出。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/sparkles",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "assets/inter.woff2"
+    ]
+  }
+}

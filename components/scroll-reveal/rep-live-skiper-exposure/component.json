@@ -1,0 +1,18 @@
+{
+  "id": "scroll-reveal/rep-live-skiper-exposure",
+  "category": "scroll-reveal",
+  "name": "Image Reveal",
+  "zhName": "暗房显影",
+  "summary": "滚动逐张揭示五幅海报，曝光随展开回落。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Skiper UI",
+    "upstreamUrl": "https://skiper-ui.com/v1/skiper71",
+    "license": "Skiper UI free version requires attribution. Image rights belong to their respective owners."
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

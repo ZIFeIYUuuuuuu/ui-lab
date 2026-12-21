@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{margin:0}
+main{display:grid;place-items:center;height:100dvh;position:relative;overflow:hidden;background:linear-gradient(to bottom right in oklab,#8d54ff,#625fff)}
+button{position:relative;border:0;padding:0;cursor:pointer;font:500 16px/24px Poppins,sans-serif;background:none}
+
+button{width:80px;height:80px;border-radius:50%;transition:background .15s}
+button:hover{background:#fff3}
+span{position:absolute;background:white;width:40px;height:4px;top:50%;left:50%;translate:-50% -50%;transition:rotate .25s ease-in-out,top .25s ease-in-out .25s,left .25s ease-in-out}
+span:first-child{top:35%}
+span:last-child{top:65%;left:calc(50% + 10px);width:20px}
+[aria-pressed=true] span{top:50%;left:50%;rotate:45deg;transition-delay:.25s,0s,.25s}
+[aria-pressed=true] span:nth-child(2){rotate:-45deg}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

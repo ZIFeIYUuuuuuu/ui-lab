@@ -1,0 +1,103 @@
+@font-face {
+  font-family: Inter;
+  src: url("./assets/inter.woff2");
+  font-weight: 100 900;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  background: #f5f4f3;
+  color: #121212;
+  font:
+    16px/24px Inter,
+    sans-serif;
+}
+main {
+  height: 100dvh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+}
+.scene {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 80px;
+  width: 1280px;
+  flex: none;
+  position: relative;
+  --orange: oklch(0.705 0.213 47.604);
+}
+article {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+figure {
+  height: 240px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  position: absolute;
+}
+img + img {
+  height: 55%;
+  width: auto;
+  border-radius: 0;
+}
+span {
+  display: grid;
+  place-items: center;
+  background: var(--orange);
+  width: 32px;
+  height: 32px;
+  color: white;
+  transform: scale(var(--p));
+}
+h2 {
+  font: 600 24px/32px Inter;
+  letter-spacing: -0.05em;
+}
+p {
+  opacity: 0.65;
+  margin-top: 12px;
+}
+aside {
+  position: absolute;
+  top: 296px;
+  left: 16px;
+  height: 4px;
+  width: 100%;
+  background: var(--orange);
+  transform-origin: left;
+}
+figure,
+article div {
+  opacity: var(--p);
+  transform: translateY(calc(-50px * (1 - var(--p))));
+}
+article div {
+  transform: translateY(calc(50px * (1 - var(--p))));
+}

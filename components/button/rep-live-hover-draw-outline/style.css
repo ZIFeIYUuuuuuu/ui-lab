@@ -1,0 +1,19 @@
+@font-face{font-family:Poppins;font-weight:500;src:url("./assets/poppins.woff2")}
+*{box-sizing:border-box}
+body{margin:0}
+main{display:grid;place-items:center;height:100dvh;position:relative;overflow:hidden;background:#0f172b}
+button{position:relative;border:0;padding:0;cursor:pointer;font:500 16px/24px Poppins,sans-serif;background:none}
+
+button{padding:8px 16px;color:#f1f5f9;transition:color .4s cubic-bezier(.4,0,.2,1)}
+i{position:absolute;background:#a4b3ff;transition:all .1s cubic-bezier(.4,0,.2,1)}
+i:nth-child(odd){height:2px;width:0}
+i:nth-child(even){width:2px;height:0}
+i:first-child{top:0;left:0}
+i:nth-child(2){top:0;right:0;transition-delay:.1s}
+i:nth-child(3){bottom:0;right:0;transition-delay:.2s}
+i:last-child{bottom:0;left:0;transition-delay:.3s}
+button:is(:hover,:focus-visible,.pressed){color:#a4b3ff}
+button:is(:hover,:focus-visible,.pressed) i:nth-child(odd){width:100%}
+button:is(:hover,:focus-visible,.pressed) i:nth-child(even){height:100%}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

@@ -1,0 +1,31 @@
+{
+  "id": "card/rep-live-acet-wobble-card",
+  "category": "card",
+  "name": "Wobble Card",
+  "zhName": "弹性三格卡",
+  "summary": "指针带动卡片轻移，内容反向放大，叠加细微噪点。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/wobble-card",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "assets/inter.woff2",
+      "assets/noise.webp",
+      "assets/photo.webp"
+    ]
+  }
+}

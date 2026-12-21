@@ -1,0 +1,31 @@
+{
+  "id": "card/rep-live-acet-comet-card",
+  "category": "card",
+  "name": "Comet Card",
+  "zhName": "彗星邀请卡",
+  "summary": "星空邀请函随指针倾斜，镜面高光追随指针。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/comet-card",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "tailwindcss",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "assets/inter.woff2",
+      "assets/photo.jpg"
+    ]
+  }
+}

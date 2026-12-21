@@ -1,0 +1,12 @@
+@font-face{font-family:Poppins;font-weight:500;src:url("./assets/poppins.woff2")}
+*{box-sizing:border-box}
+body{margin:0}
+main{display:grid;place-items:center;height:100dvh;position:relative;overflow:hidden;background:#1d293d}
+button{position:relative;border:0;padding:0;cursor:pointer;font:500 16px/24px Poppins,sans-serif;background:none}
+
+main{padding:0 16px}
+button{width:min(320px,100%);padding:12px 16px;background:#020618;border-radius:8px;overflow:hidden;color:white;font-size:18px;line-height:28px}
+span{position:relative;z-index:1;mix-blend-mode:difference}
+i{position:absolute;top:50%;left:var(--x,50%);translate:-50% -50%;width:128px;height:128px;border-radius:50%;background:#f1f5f9;transition:left .25s ease-out}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

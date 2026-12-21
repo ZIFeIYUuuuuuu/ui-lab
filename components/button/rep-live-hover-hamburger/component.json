@@ -1,0 +1,29 @@
+{
+  "id": "button/rep-live-hover-hamburger",
+  "category": "button",
+  "name": "Hamburger Button",
+  "zhName": "折叠菜单按钮",
+  "summary": "三条白线先向中心收拢，再旋成交叉符号，再次点击逆向展开。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/buttons#hamburger-button",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html"
+    ]
+  }
+}

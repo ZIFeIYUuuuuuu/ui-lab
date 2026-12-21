@@ -1,0 +1,30 @@
+{
+  "id": "button/rep-live-hover-draw-outline",
+  "category": "button",
+  "name": "Draw Outline Button",
+  "zhName": "四边描线按钮",
+  "summary": "从左上角开始，四条靛蓝细线依次沿顺时针方向画出边框。",
+  "scene": "micro",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Hover.dev",
+    "upstreamUrl": "https://www.hover.dev/components/buttons#draw-outline-button",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "index.js",
+      "style.css",
+      "demo.html",
+      "assets/poppins.woff2"
+    ]
+  }
+}

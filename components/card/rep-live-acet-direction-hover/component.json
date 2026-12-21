@@ -1,0 +1,30 @@
+{
+  "id": "card/rep-live-acet-direction-hover",
+  "category": "card",
+  "name": "Direction Aware Hover",
+  "zhName": "四向感应图卡",
+  "summary": "根据进入边缘反向移动山景与房价文字。",
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Aceternity UI",
+    "upstreamUrl": "https://ui.aceternity.com/components/direction-aware-hover",
+    "license": "Recreation"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "index.jsx",
+      "demo.html",
+      "assets/inter.woff2",
+      "assets/photo.jpg"
+    ]
+  }
+}
