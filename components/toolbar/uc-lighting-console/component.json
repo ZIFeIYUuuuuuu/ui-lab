@@ -1,0 +1,50 @@
+{
+  "id": "toolbar/uc-lighting-console",
+  "category": "toolbar",
+  "name": "Lighting Console",
+  "zhName": "舞台灯光控制台",
+  "summary": "推拉通道或切换场景，实时观察八盏灯的亮度、颜色和朝向。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Lighting Console",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/lighting-console/lighting-console.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。只控制画面中的灯具，不连接硬件。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "lighting-console.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "desk-button.tsx",
+      "desk-label.tsx",
+      "desk-output.ts",
+      "desk-screen.tsx",
+      "encoder.tsx",
+      "fader.tsx",
+      "look.ts",
+      "preview.tsx",
+      "rig-renderer.ts",
+      "rig-shader.ts",
+      "rig.tsx",
+      "use-desk.ts"
+    ]
+  }
+}

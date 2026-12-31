@@ -1,0 +1,55 @@
+{
+  "id": "hero/uc-mars-poster",
+  "category": "hero",
+  "name": "Mars Poster",
+  "zhName": "火星着陆点海报",
+  "summary": "切换火星着陆地点，联动旋转星球和任务票据。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Mars Poster",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/mars-poster/mars-poster.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 所需字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "mars-poster.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/abrilfatface-OFL.txt",
+      "assets/spacemono-OFL.txt",
+      "assets/syne-OFL.txt",
+      "fonts.css",
+      "globe-engine.ts",
+      "globe-shader.ts",
+      "ground.tsx",
+      "mars-globe.tsx",
+      "poster-parts.tsx",
+      "preview.tsx",
+      "sites.ts",
+      "ticket-dialog.tsx",
+      "use-tour.ts",
+      "vector.ts",
+      "assets/abrilfatface.woff2",
+      "assets/spacemono.woff2",
+      "assets/syne.woff2"
+    ]
+  }
+}

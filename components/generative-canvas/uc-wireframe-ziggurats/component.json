@@ -1,0 +1,38 @@
+{
+  "id": "generative-canvas/uc-wireframe-ziggurats",
+  "category": "generative-canvas",
+  "name": "Wireframe Ziggurats",
+  "zhName": "线织阶梯地形",
+  "summary": "拖动旋转交织的线框地形，按住单座阶梯塔使它升起。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Wireframe Ziggurats",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/wireframe-ziggurats/wireframe-ziggurats.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "wireframe-ziggurats.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "field.ts",
+      "preview.tsx",
+      "use-reduced-motion.ts"
+    ]
+  }
+}

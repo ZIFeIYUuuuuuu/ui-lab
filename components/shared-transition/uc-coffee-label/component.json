@@ -1,0 +1,49 @@
+{
+  "id": "shared-transition/uc-coffee-label",
+  "category": "shared-transition",
+  "name": "Coffee Label",
+  "zhName": "水彩咖啡标签",
+  "summary": "切换产地，观察水彩晕染和双语活版文字交替显现。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Coffee Label",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/coffee-label/coffee-label.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 所需字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "coffee-label.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/cormorantgaramond-OFL.txt",
+      "assets/eczar-OFL.txt",
+      "assets/gotu-OFL.txt",
+      "fonts.css",
+      "origins.ts",
+      "preview.tsx",
+      "wash.ts",
+      "assets/cormorantgaramond-italic.woff2",
+      "assets/cormorantgaramond.woff2",
+      "assets/eczar-devanagari.woff2",
+      "assets/eczar.woff2",
+      "assets/gotu-devanagari.woff2",
+      "assets/gotu.woff2"
+    ]
+  }
+}

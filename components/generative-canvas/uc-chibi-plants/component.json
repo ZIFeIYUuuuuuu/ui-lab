@@ -1,0 +1,37 @@
+{
+  "id": "generative-canvas/uc-chibi-plants",
+  "category": "generative-canvas",
+  "name": "Chibi Plants",
+  "zhName": "弹性桌面盆栽",
+  "summary": "拖拽、抛起或挤压盆栽，叶片和表情随软体运动变化。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Chibi Plants",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/chibi-plants/chibi-plants.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "cn",
+      "three",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "chibi-plants.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "chibi-rig.ts",
+      "preview.tsx"
+    ]
+  }
+}

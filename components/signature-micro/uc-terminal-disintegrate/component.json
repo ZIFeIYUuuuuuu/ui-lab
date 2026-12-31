@@ -1,0 +1,41 @@
+{
+  "id": "signature-micro/uc-terminal-disintegrate",
+  "category": "signature-micro",
+  "name": "Terminal Disintegrate",
+  "zhName": "字符余烬转场",
+  "summary": "拖动屏幕切换字符画，火星分解又聚合，反向拖动可倒放。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Terminal Disintegrate",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/terminal-disintegrate/terminal-disintegrate.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。终端内容为上游排版示意，不提供实时行情或交易。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "cn",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "terminal-disintegrate.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx",
+      "terminal-data.ts",
+      "terminal-frames.ts",
+      "terminal-grid.ts",
+      "terminal-particles.ts",
+      "terminal-random.ts",
+      "terminal-uint32.ts"
+    ]
+  }
+}
