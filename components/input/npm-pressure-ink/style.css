@@ -1,0 +1,77 @@
+.pressure-ink {
+  width: min(392px, calc(100vw - 20px));
+  background: #fff;
+  border: 1px solid #0001;
+  box-shadow:
+    0 12px 36px #3927180c,
+    0 3px 6px #39271808;
+  border-radius: 22px;
+  overflow: hidden;
+}
+.pressure-ink > svg {
+  display: block;
+  width: 100%;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  background: radial-gradient(circle, #dadbe1 0.85px, transparent 1px) center / 15px 15px;
+}
+.pressure-ink text {
+  fill: #727581;
+  font-size: 12px;
+  font-weight: 500;
+}
+.ink-controls {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 11px 14px;
+  border-top: 1px solid #eee;
+}
+.ink-controls button {
+  border: none;
+  background: transparent;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: #333744;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+.ink-controls button:disabled {
+  color: #bcbfc7;
+}
+.ink-controls button:hover:not(:disabled) {
+  background: #f1f3f7;
+}
+.ink-controls button[aria-pressed]::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.ink-controls button[aria-pressed="true"]::after {
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 4px var(--ink);
+}
+.ink-controls button svg {
+  width: 17px;
+}
+.ink-controls input {
+  margin: 0 10px;
+  min-width: 30px;
+  flex: 1;
+  cursor: ew-resize;
+}
+@media (max-width: 356px) {
+  .ink-controls {
+    padding-inline: 7px;
+    gap: 0;
+  }
+  .ink-controls button {
+    width: 29px;
+  }
+}

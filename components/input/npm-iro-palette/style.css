@@ -1,0 +1,64 @@
+.iro-palette {
+  width: min(394px, calc(100vw - 24px));
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  align-items: center;
+  gap: clamp(12px, 4vw, 24px);
+  padding: clamp(14px, 4vw, 22px);
+  background: white;
+  border-radius: 26px;
+  box-shadow:
+    0 14px 35px #1c243210,
+    0 2px 5px #1b23300a;
+}
+.iro-spectrum {
+  min-width: 0;
+}
+.iro-spectrum .IroHandle {
+  filter: drop-shadow(0 2px 2px #2225);
+}
+.iro-spectrum .IroHandle--isActive {
+  filter: drop-shadow(0 0 2px black);
+}
+.iro-stops {
+  display: grid;
+  gap: 5px;
+}
+.iro-gradient {
+  border-radius: 14px;
+  height: clamp(54px, 20vw, 88px);
+  margin-bottom: 6px;
+}
+.iro-stops button {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: none;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #34363d;
+  padding: 7px 8px;
+  font:
+    500 12px ui-monospace,
+    monospace;
+}
+.iro-stops button:hover {
+  background: #f6f7fa;
+}
+.iro-stops button[aria-pressed="true"] {
+  border-color: #ced0da;
+  background: #f2f3f6;
+}
+.iro-stops span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+@media (max-width: 355px) {
+  .iro-stops button {
+    font-size: 11px;
+    padding: 5px;
+    gap: 6px;
+  }
+}

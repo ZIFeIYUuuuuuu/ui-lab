@@ -1,0 +1,32 @@
+{
+  "id": "slider/npm-bezier-curve",
+  "category": "slider",
+  "name": "Easing Editor",
+  "zhName": "缓动曲线编辑器",
+  "summary": "拖动两枚控制点或用方向键修改坐标，回放小球检查运动节奏。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "react-bezier-curve-editor · Easing Editor",
+    "upstreamUrl": "https://github.com/LiahMartens/react-bezier-curve-editor/blob/41175ae1e24c1b15529aa4e8c76dd03a2b4db5b0/src/components/BezierCurveEditor/BezierCurveEditor.tsx",
+    "license": "ISC",
+    "notes": "2.1.0，按发布包的 ISC 声明使用 npm 依赖，不搬运仓库源码。曲线编辑使用原包，坐标微调和回放为本地实现。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react-bezier-curve-editor",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

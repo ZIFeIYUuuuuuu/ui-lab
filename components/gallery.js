@@ -21,6 +21,7 @@ const packageSources = new Set([
   "embla-carousel-react", "swiper", "react-confetti-explosion", "hamburger-react",
   "yet-another-react-lightbox", "react-easy-crop", "react-spinners", "boring-avatars",
   "react-curved-text", "spin-wheel", "react-photo-view",
+  "@jaames/iro", "scrubtime", "react-bezier-curve-editor", "perfect-freehand", "react-moveable",
 ]);
 function originOf({source}) {
   return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");

@@ -1,0 +1,36 @@
+{
+  "id": "gesture-physics/npm-moveable-photo",
+  "category": "gesture-physics",
+  "name": "Photo Transform",
+  "zhName": "图片变换框",
+  "summary": "拖动照片移动，拖四角等比缩放，拉上方手柄旋转并吸附到常用角度。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "react-moveable · Photo Transform",
+    "upstreamUrl": "https://github.com/daybrush/moveable/blob/7722addf758da09480808f1e03c5b9e3061f855b/packages/react-moveable/src/Moveable.tsx",
+    "license": "MIT",
+    "notes": "0.56.0，使用原包控制框、拖动、旋转、缩放与吸附，本地补充键盘和复位。照片：https://images.unsplash.com/photo-1502680390469-be75c86b636f"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react-moveable",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "assets/surf.jpg",
+      "LICENSE"
+    ]
+  }
+}
