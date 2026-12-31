@@ -1,0 +1,39 @@
+{
+  "id": "button/uc-playful-icons",
+  "category": "button",
+  "name": "Playful Icons",
+  "zhName": "手绘动效图标组",
+  "summary": "悬停或点按一组线稿图标，分别触发图形变化与回弹。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Playful Icons",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/playful-icons/playful-icons.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "playful-icons.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "drawings.tsx",
+      "performance.tsx",
+      "preview.tsx"
+    ]
+  }
+}

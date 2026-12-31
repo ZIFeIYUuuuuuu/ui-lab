@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PiP Window</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./demo.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import React from "react";
+      import { MotionConfig } from "motion/react";
+      import { mountReactDemo } from "../../_shared/mount-react.jsx";
+      window.React = React;
+      const { default: Preview } = await import("./preview.tsx");
+      function unscalePoint({ x, y }) {
+        const area = document.querySelector('[data-slot="pip-window"]');
+        const scale = area?.getBoundingClientRect().width / area?.offsetWidth || 1;
+        return { x: x / scale, y: y / scale };
+      }
+      function Demo() {
+        return React.createElement(MotionConfig, { transformPagePoint: unscalePoint }, React.createElement(Preview));
+      }
+      mountReactDemo(Demo, { stage: "light" });
+    </script>
+  </body>
+</html>

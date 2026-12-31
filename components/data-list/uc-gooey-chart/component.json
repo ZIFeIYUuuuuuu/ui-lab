@@ -1,0 +1,45 @@
+{
+  "id": "data-list/uc-gooey-chart",
+  "category": "data-list",
+  "name": "Gooey Chart",
+  "zhName": "黏连占比图",
+  "summary": "点图例拆开对应的彩色液团，拖动观察液团分合和占比。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Gooey Chart",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/gooey-chart/gooey-chart.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 拉丁字形已本地化，附 OFL。上游示意数值用于展示图形关系，不代表实际监控数据。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "gooey-chart.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/inter-OFL.txt",
+      "assets/jetbrainsmono-OFL.txt",
+      "fonts.css",
+      "goo-engine.ts",
+      "goo-renderer.ts",
+      "goo-simulation.ts",
+      "preview.tsx",
+      "assets/inter.woff2",
+      "assets/jetbrainsmono.woff2"
+    ]
+  }
+}
