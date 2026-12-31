@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-system="govuk" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GOV.UK / Addresses · Error Messages</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><fieldset class="govuk-fieldset">
+
+  <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+
+    <h1 class="govuk-fieldset__heading">
+      What is your address?
+    </h1>
+
+  </legend>
+
+<div class="govuk-form-group govuk-form-group--error">
+  <label class="govuk-label" for="address-line-1">
+    Address line 1
+  </label>
+
+  <p id="address-line-1-error" class="govuk-error-message">
+
+    <span class="govuk-visually-hidden">Error:</span> Enter address line 1, typically the building and street
+
+  </p>
+
+  <input class="govuk-input govuk-input--error" id="address-line-1" name="addressLine1" type="text" aria-describedby="address-line-1-error" autocomplete="address-line1">
+
+</div>
+
+<div class="govuk-form-group">
+  <label class="govuk-label" for="address-line-2">
+    Address line 2 (optional)
+  </label>
+
+  <input class="govuk-input" id="address-line-2" name="addressLine2" type="text" autocomplete="address-line2">
+
+</div>
+
+<div class="govuk-form-group govuk-form-group--error">
+  <label class="govuk-label" for="address-town">
+    Town or city
+  </label>
+
+  <p id="address-town-error" class="govuk-error-message">
+
+    <span class="govuk-visually-hidden">Error:</span> Enter town or city
+
+  </p>
+
+  <input class="govuk-input govuk-!-width-two-thirds govuk-input--error" id="address-town" name="addressTown" type="text" aria-describedby="address-town-error" autocomplete="address-level2">
+
+</div>
+
+<div class="govuk-form-group">
+  <label class="govuk-label" for="address-county">
+    County (optional)
+  </label>
+
+  <input class="govuk-input govuk-!-width-two-thirds" id="address-county" name="addressCounty" type="text">
+
+</div>
+
+<div class="govuk-form-group govuk-form-group--error">
+  <label class="govuk-label" for="address-postcode">
+    Postcode
+  </label>
+
+  <p id="address-postcode-error" class="govuk-error-message">
+
+    <span class="govuk-visually-hidden">Error:</span> Enter postcode
+
+  </p>
+
+  <input class="govuk-input govuk-input--width-10 govuk-input--error" id="address-postcode" name="addressPostcode" type="text" aria-describedby="address-postcode-error" autocomplete="postal-code">
+
+</div>
+
+</fieldset></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

@@ -34,6 +34,13 @@ html {
 [data-format="control"] #specimen {
   --sample-width: 342px;
 }
+/* Keep absolutely positioned screen-reader text inside the scrollable preview. */
+:is([data-system="govuk"], [data-system="nhs"], [data-system="ariaapg"]) #system-stage {
+  position: relative;
+}
+:is([data-system="govuk"], [data-system="nhs"])[data-preview="card"] #specimen {
+  zoom: .82;
+}
 [data-format="canvas"] #specimen {
   --sample-width: 1060px;
 }

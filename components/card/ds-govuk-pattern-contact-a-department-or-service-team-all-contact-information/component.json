@@ -1,0 +1,34 @@
+{
+  "id": "card/ds-govuk-pattern-contact-a-department-or-service-team-all-contact-information",
+  "category": "card",
+  "name": "Contact A Department Or Service Team · All Contact Information",
+  "zhName": "联系服务部门 · 多种联系方式",
+  "summary": "查看 GOV.UK 的联系服务部门示例，比较不同窗口中标题、主要信息和后续操作的顺序。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "GOV.UK · Contact A Department Or Service Team · All Contact Information",
+    "upstreamUrl": "https://github.com/alphagov/govuk-design-system/blob/8887eebf00765a5f545cbcd4c1166c439f7b553c/src/patterns/contact-a-department-or-service-team/all-contact-information/index.njk",
+    "license": "MIT",
+    "notes": "从官方设计手册的 Nunjucks 示例调用原版组件宏，保留 HTML 结构与前端增强行为。使用 Arial 系统字体，去掉文档站外框、品牌标识和外部流程。预览只演示本地输入与交互，表单不会提交。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "govuk-frontend"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

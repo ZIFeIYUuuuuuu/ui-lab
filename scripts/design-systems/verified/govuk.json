@@ -1,0 +1,643 @@
+{
+  "system": "govuk",
+  "source": "alphagov/govuk-design-system",
+  "revision": "8887eebf00765a5f545cbcd4c1166c439f7b553c",
+  "candidates": 143,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "card/ds-govuk-pattern-confirmation-pages-default",
+      "implementation": "165332fbe69ae07d1304845317322480f11f46cf97816c9874ed7e8a9507a1ae",
+      "visual": "e5452393e003977f744111c6d290913af2d434f6ef3b631df5d8ca295b8074b1",
+      "mode": "presentation",
+      "file": "src/patterns/confirmation-pages/default/index.njk"
+    },
+    {
+      "id": "card/ds-govuk-pattern-contact-a-department-or-service-team-all-contact-information",
+      "implementation": "9a7dedd4b6dff500a9f10b674a7cb35839d262218134e69940a34cf40eb5ed0c",
+      "visual": "ec4babcbd1943a599aa481c9800464251d3d49d85f6ac29eb7edb96ee97b00c7",
+      "mode": "presentation",
+      "file": "src/patterns/contact-a-department-or-service-team/all-contact-information/index.njk"
+    },
+    {
+      "id": "card/ds-govuk-pattern-contact-a-department-or-service-team-expanding-contact-information",
+      "implementation": "5f4a50db27ecaa5689cdcc95b53db0a58b77739cc15aed5bcec2e644b469b606",
+      "visual": "6498012a2282f3bd8f020dcdcf0a480c5ef6b9313b839e8dff655ef2f97d3880",
+      "mode": "presentation",
+      "file": "src/patterns/contact-a-department-or-service-team/expanding-contact-information/index.njk"
+    },
+    {
+      "id": "card/ds-govuk-pattern-interruption-pages-default",
+      "implementation": "98435679bd59b8ebcae4c9875c348f854830e0c42bd9a06c5b8286a48b674347",
+      "visual": "7a2845e66d32f8e341f9bf99b3dc1af9131f7c84386b635ee11c66879162d617",
+      "mode": "presentation",
+      "file": "src/patterns/interruption-pages/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-accordion-default",
+      "implementation": "463feeb3ecf913c325c2b201982df9e6263538889d7e7883f7f09e2059cf8668",
+      "visual": "764a122c060bf60f109e0febf55f6d2c337b8f7c2f443ea09ba0e4c3b65ad189",
+      "mode": "observed",
+      "file": "src/components/accordion/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-accordion-with-summary-section",
+      "implementation": "db446d8d5bd5332186dce4b234d4cb4bc0e0a0e667373962ddb33318c0487fbd",
+      "visual": "b09038ae39028498fc805e7d84ce995a8dc4acfe6bf0b84bb2cb887f5542b753",
+      "mode": "observed",
+      "file": "src/components/accordion/with-summary-section/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-details-default",
+      "implementation": "a2ff070cd024fb12ea1c189d5b3683a02bbbaf048fac3ed8c23bec0f86e239e2",
+      "visual": "4178d5d2a3eecc202a792a3c8566c0a9b75e25648e482feb536f64946f1e4fe1",
+      "mode": "presentation",
+      "file": "src/components/details/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-pattern-check-answers-default",
+      "implementation": "ad9b6c663a8292d8e2d954952317e9a4d2925ae6d6c45eb2cf617a79460e50b2",
+      "visual": "4c230b62498224b3cdbcc1296be25feb8482afc272d97c433e159153c8095e5e",
+      "mode": "presentation",
+      "file": "src/patterns/check-answers/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-pattern-complete-multiple-tasks-default",
+      "implementation": "e302f39794360c505bc242850cc76db1bc5268b67a0ca8f6fafaba5462ff063f",
+      "visual": "f9977e549ca70734e439a0e02a73e831abc1602ac3c2ddd137f96e99f4d50fa2",
+      "mode": "presentation",
+      "file": "src/patterns/complete-multiple-tasks/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-pattern-complete-multiple-tasks-have-you-completed-this-section",
+      "implementation": "f8a07b3c6ccf462a0449187ae4439b202fefdc55be1e8b9a475f5f80e6040e4f",
+      "visual": "69fb81e0a98c351ebc50af9e7114cacb4b60c1fcb52a4dec604e9ef3e1dda6d0",
+      "mode": "observed",
+      "file": "src/patterns/complete-multiple-tasks/have-you-completed-this-section/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-pattern-complete-multiple-tasks-task-list-statuses",
+      "implementation": "872b03cd32424e47a19859057720b783ed17a9bca434e7bd0030eb34586264d1",
+      "visual": "f9b74fdc5ed2764ccdf35cf257e365d7fada5e90f0c746b8943666e04f8db33f",
+      "mode": "presentation",
+      "file": "src/patterns/complete-multiple-tasks/task-list-statuses/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-summary-list-card-with-actions",
+      "implementation": "53b9e952d6b4b08f3ede95d15f189f3975546f525beea69a0e6f0709ad6b4af2",
+      "visual": "db06dda0420b970fcf1f93390e545268f30bd171dc73ee724233e428663cdaff",
+      "mode": "presentation",
+      "file": "src/components/summary-list/card-with-actions/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-summary-list-card-with-title",
+      "implementation": "606ed15c8c74994501744a2b870e2cfd02ad19ca01e88de0042857e3e2177f28",
+      "visual": "07ac8e75a0235c9b1566a4221f2a05e475b2a3b72a7d4fc781eb9523fb87d0d2",
+      "mode": "presentation",
+      "file": "src/components/summary-list/card-with-title/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-summary-list-default",
+      "implementation": "04eba46e5895e1654b9cbc62f45c57bf2d31ea4e420f2015f1fcf09e1b5ab905",
+      "visual": "68dd6842f4bbe3cb6543832bfc0652c1742f4b8b3a0c0012f075a1eddcafe8ec",
+      "mode": "presentation",
+      "file": "src/components/summary-list/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-summary-list-mixed-actions",
+      "implementation": "4dda2cbd370b2ab4fc957b84d3db273472d7f739d8a9342e864d286b1b91491f",
+      "visual": "97b811cc24472561aa8f28c5bb554f1aa7c51c0bd715d217933f26233e02195e",
+      "mode": "presentation",
+      "file": "src/components/summary-list/mixed-actions/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-summary-list-with-missing-information",
+      "implementation": "c872a3940896c4dcaa6e31ac499bd685b002b7c94a24fe00a048951d5d085a17",
+      "visual": "9f2f6d05df96e4d207ef88ba120a321f1ef1e638f7bab6738d6194d04614e1c6",
+      "mode": "presentation",
+      "file": "src/components/summary-list/with-missing-information/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-table-default",
+      "implementation": "675dec537eaa8f4264fea3597a5cb33e05b84e55b94196cdc3c71e76b93c21a0",
+      "visual": "893db59c15cfe6128c27ae60ad22b4081fac280afafdb069669633613f15594c",
+      "mode": "presentation",
+      "file": "src/components/table/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-table-lots-of-data",
+      "implementation": "143a49070cc9a7262034d73910e52673f87de01a062c33a48dad33a41b1644e4",
+      "visual": "bb25d5ea4ccd5deb6d93d766b9ce3c0582e0207a165a7226ff691e800357edaf",
+      "mode": "presentation",
+      "file": "src/components/table/lots-of-data/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-table-numbers",
+      "implementation": "e6f4968b72cbe521524f347af3206f44c6dd39a5cf02380cf03f9a563d6c0450",
+      "visual": "c080ed4dea0a2fa31b985103d082ab59eaa037197cfbdaf3395cce16a8fc5633",
+      "mode": "presentation",
+      "file": "src/components/table/numbers/index.njk"
+    },
+    {
+      "id": "data-list/ds-govuk-task-list-default",
+      "implementation": "47a5f7a91d01c89494f9d5f8def909759a1bd2a43a17302a362af010d454054b",
+      "visual": "5d43123822fb7373419492f9de5a17cd6e8a8a76a422529e20edd3e79da161db",
+      "mode": "presentation",
+      "file": "src/components/task-list/default/index.njk"
+    },
+    {
+      "id": "empty-loading/ds-govuk-pattern-page-not-found-pages-default",
+      "implementation": "778d9a52d537d2c0580138f222e33339160ba7719191e54f528336c976007fa5",
+      "visual": "f94cdad9a80a25aedd49803536c3d8df91b4c5e67391a3923ccd9dfed69506f7",
+      "mode": "presentation",
+      "file": "src/patterns/page-not-found-pages/default/index.njk"
+    },
+    {
+      "id": "empty-loading/ds-govuk-pattern-problem-with-the-service-pages-link-to-another-service",
+      "implementation": "4dbf3d71ce104591661a42754f9d3884ab4f42ab1a82d6d42d913112a9da2302",
+      "visual": "0e340cbabbba01c3e201f08e53aa2ba52638c003126ae91383c012d71b7cb116",
+      "mode": "presentation",
+      "file": "src/patterns/problem-with-the-service-pages/link-to-another-service/index.njk"
+    },
+    {
+      "id": "empty-loading/ds-govuk-pattern-problem-with-the-service-pages-offline-support",
+      "implementation": "898cfbabb379c8f644e057ca63e5c8cf060a8cf7028f2dab205f9c86fac1a567",
+      "visual": "9e7e60ed6e4930f3aabf829006f5964955ee50e1eed21bef26bc0d7353686372",
+      "mode": "presentation",
+      "file": "src/patterns/problem-with-the-service-pages/offline-support/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-character-count-default",
+      "implementation": "284dd32a52db99d89daec3a40254a5c07c88c9b171955690ae23d1d870142b9e",
+      "visual": "004ad4c03827e43eb9078f0fca37a2970e1185fb691f0ec0aeec1ee770018e09",
+      "mode": "exercised",
+      "file": "src/components/character-count/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-character-count-threshold",
+      "implementation": "4a71196003ce0fb6e78041c2ea6061c404c3d3f39475db07e1fb4b7ffe046941",
+      "visual": "e8abeebbbe62a7b595499154acbcafbe9063efcfac07ba995933eb7968354195",
+      "mode": "exercised",
+      "file": "src/components/character-count/threshold/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-character-count-word-count",
+      "implementation": "5d592fd37fae58853b41c749052ba9b43125e7d3ace52bc816e921f25632303b",
+      "visual": "8d5a95410ce83fadaed3069a8f92fc5732f368ca41e53f68831b6afe9dfb6b36",
+      "mode": "exercised",
+      "file": "src/components/character-count/word-count/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-date-input-default",
+      "implementation": "1dee4bd2b4d990473579d9d35936e5cb9344efa7604f5d11f610dc5c5451a3f5",
+      "visual": "22eb0aabdf2babb3649e1cfdb532ae9a9d832156fb2bff13b2b97ca565bfdc57",
+      "mode": "exercised",
+      "file": "src/components/date-input/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-date-input-error-single",
+      "implementation": "366b0bfa96ffa0b41cc96b43285eecd628798c68a5418ec9dda7283be72cc69c",
+      "visual": "c4bfb5a9cfe09c34c10d499fc0e60fc598bec6eff2c8e5759043c921edc0590a",
+      "mode": "exercised",
+      "file": "src/components/date-input/error-single/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-error-message-label",
+      "implementation": "b2abd0c27c90a2cba89da17847ad77954c5a40f735513ad1b8798ac8bef30b52",
+      "visual": "b8b4b96188525357313c1d9f3d4a24bddbb83a68beaa8a6fe60a49153f8038ff",
+      "mode": "exercised",
+      "file": "src/components/error-message/label/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-error-message-legend",
+      "implementation": "b006fdf068129207e16988717c58bbbe686150c676e8dd8c9f7c54cdad14c0ad",
+      "visual": "ce6b59d76f3cfe5f178affccc60016f26a9fbd06d6bb50f4958a326979b5feac",
+      "mode": "observed",
+      "file": "src/components/error-message/legend/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-fieldset-address-group",
+      "implementation": "f584c3bd639c3934b837450feaacc9ed10a38c1ab1c4f8d3b5ba79ecd4f2a899",
+      "visual": "f5dc93e2985c183c8aae3e49800ed1d1040f9fe5649d9c3dbab19a986a45df11",
+      "mode": "exercised",
+      "file": "src/components/fieldset/address-group/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-fieldset-default",
+      "implementation": "537d9e26cd669e2862327b4552085705542bc84a371d2eb9c8d81159328b9afb",
+      "visual": "54889d84f470e1e5b7902bb8858fdb5efb04a71940730929f2f90e0de1de9764",
+      "mode": "presentation",
+      "file": "src/components/fieldset/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-file-upload-default",
+      "implementation": "e629fb695f7756b8e3c5f4edea0b765c57a468c83f9124c4f57ef8393e24a460",
+      "visual": "8fd8398d19e962b5f88fc770623666f9f26dcc6020d032914fd77b0c8257e89d",
+      "mode": "presentation",
+      "file": "src/components/file-upload/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-file-upload-enhanced",
+      "implementation": "238b3f440257f56f83ae9b2c58f6b1f0137e29d61228f67fb564d523c5153bcf",
+      "visual": "0a9144ac993a2c32e60a13e55abbaa40d1fad92aed8cac61e71e4e98152a981e",
+      "mode": "exercised",
+      "file": "src/components/file-upload/enhanced/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-password-input-default",
+      "implementation": "ec8c0df30c12d37ac6a56664375909606e57dfa6f9c2e7b902f3aabb5e872eff",
+      "visual": "d1bc5d1f7c1a3e8d72925b32d86cec5cae34702b553312d8837febba6b5b5772",
+      "mode": "observed",
+      "file": "src/components/password-input/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-addresses-error-messages",
+      "implementation": "c62ce5b8dd44951c3e8b315248d3d99abff937c73699c656bcfd405856783b7b",
+      "visual": "11d1524fc7ee62aff53986ca68afaf9a0867e47f748f87b8b686a6cfd3a7da79",
+      "mode": "exercised",
+      "file": "src/patterns/addresses/error-messages/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-addresses-error-postcode",
+      "implementation": "da2c7723677408015ee04f981f16ede94bd5e3390b631f96306e93b884c7b23a",
+      "visual": "37d68cb02bf895d8ec491884c67aee34427e61ef227945e7a7c76a857f86cb90",
+      "mode": "exercised",
+      "file": "src/patterns/addresses/error-postcode/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-addresses-multiple",
+      "implementation": "2991ae50cd57325b2aabe1ab771f2b16c74d82e46dc9dbce4dd7eda5dda201f8",
+      "visual": "d1586cbaeb482fdef68ff7c82b74d40a2f367e2d6a9e2d4dfd0389d425c4084c",
+      "mode": "exercised",
+      "file": "src/patterns/addresses/multiple/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-addresses-textarea",
+      "implementation": "448d4c01f3c5f5e7de66b7c70ff600f73f883d3b2a2318f315ad6d0bd5b1e941",
+      "visual": "aaf4b89237e1508d132506e4773fa87f1131f404453c838d5e3068b40b0399b4",
+      "mode": "exercised",
+      "file": "src/patterns/addresses/textarea/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-bank-details-branch",
+      "implementation": "65eb6f6f10a0bc18ab8a191bc4def01bcc296b9d32bef360dfd32ca37d6a89b0",
+      "visual": "d3bab0b65447973aa9b7543cb794367769ecbdcdcff1309dee02fd877217bfe8",
+      "mode": "observed",
+      "file": "src/patterns/bank-details/branch/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-bank-details-default",
+      "implementation": "6adcdb39a8ab7f4c85ae40f0161a10a9cd49c14015bc961f202d5616f445574a",
+      "visual": "1126b53f100c2603e6c29aa1d29db550681286ed1df1c3d064cf76a3b28ff2a3",
+      "mode": "exercised",
+      "file": "src/patterns/bank-details/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-bank-details-international",
+      "implementation": "da89319551bea3650775f99dd9442d99cbbb5fbff43bff7d4a00ca6b554f1172",
+      "visual": "ab59fb88752b5f2b8eb0d33524e1f0148b30f48a69d5d8b8e7c650908d78d648",
+      "mode": "exercised",
+      "file": "src/patterns/bank-details/international/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-check-a-service-is-suitable-result",
+      "implementation": "a2aa7e1026a915271cc3819859f643ff5d464d145cfb212122215ed0d63d7faf",
+      "visual": "ae6872f274bfa316451fbf8baea9644f0661f5d94ade223cc98454262869f9ba",
+      "mode": "presentation",
+      "file": "src/patterns/check-a-service-is-suitable/result/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-email-addresses-default",
+      "implementation": "1bf9f04290fdedb759fca96a7a330ac71b893e720a9fe608aad5a482703bb0e5",
+      "visual": "b48989db46e5e7d7ba8e1a4c58372d12de6252066ef4299aa23e6513c05123f0",
+      "mode": "exercised",
+      "file": "src/patterns/email-addresses/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-names-default",
+      "implementation": "9e397e6562779dfb4997a1fb3f6a4040a56dadc59b1ebbe1e13ca91f4fc7ccae",
+      "visual": "cb341839f776158feeba6d6922685273bf2133f1231d567cd28a2a21afd7eec2",
+      "mode": "exercised",
+      "file": "src/patterns/names/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-national-insurance-numbers-default",
+      "implementation": "679b950652e492d867a3a9c0ca2741ead5d694f946447dec4739dbcecd9d5729",
+      "visual": "9a7b87408063dbe552019e5fa1e61a80436813549de1817d577e5a5f0ce78fc1",
+      "mode": "exercised",
+      "file": "src/patterns/national-insurance-numbers/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-phone-numbers-default",
+      "implementation": "8313a71979830a9c05dc09c81f3fe71142dc5ea366be7d19a6e1f50d7a01344c",
+      "visual": "f482b6c0b0c4b24ece5f4c2906d05807000c4144164b774b94e6580a7e49ebfb",
+      "mode": "exercised",
+      "file": "src/patterns/phone-numbers/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-phone-numbers-international",
+      "implementation": "ec21ecf946450e3a4c11198bab42a5d9c8c90e2dd621b6273f827898207f97f1",
+      "visual": "ab2d941e93153c45b7783f4369ed045de38b4950e98fc9fa63972aed2f5da0d8",
+      "mode": "exercised",
+      "file": "src/patterns/phone-numbers/international/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-question-pages-date-of-birth",
+      "implementation": "81a71514a28438cf41be4274e81a382ab0518a43c78517da8bbd22420e09cfbc",
+      "visual": "dac46d5c3e4efa6178fa634adb79fca6855c5403d008cbfe3b410b22c5ab0929",
+      "mode": "presentation",
+      "file": "src/patterns/question-pages/date-of-birth/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-question-pages-default",
+      "implementation": "8674996e52b8a2b02a4e53be5ca9671571655a70630130352a68732ae49aa9b7",
+      "visual": "10c1bcbbc9f418867c8a7264d2c9f6b3c2a3ba157b88f4b518febb291d33763c",
+      "mode": "presentation",
+      "file": "src/patterns/question-pages/default/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-question-pages-explanatory-text",
+      "implementation": "32f7b865e087a20ca279a0b0c069cfa4dd2db6a35cd4fe7d9c75f9072b4e5de6",
+      "visual": "2a4335e0328c230f48b793c8c5103ec62e4691276a92a6d60009a4d2b2e0c252",
+      "mode": "presentation",
+      "file": "src/patterns/question-pages/explanatory-text/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-question-pages-passport",
+      "implementation": "edf05729f3c1ba254cec791f10c6b5e261881ef90184877ae81cba519b1e312b",
+      "visual": "eb2d668b9c68f22ca40332c2d326df35acafe87ffe2f2ea727dea88a5b8c337f",
+      "mode": "presentation",
+      "file": "src/patterns/question-pages/passport/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-pattern-question-pages-postcode",
+      "implementation": "6a8055b9a7dd0b6ea19efb9c585db5aa92f3fff10386c47af87d2770291fd826",
+      "visual": "54bd097c5ce32f4a3943b6a231b98d94889075f3b3bff26284e7f2a287cf9b8a",
+      "mode": "presentation",
+      "file": "src/patterns/question-pages/postcode/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-text-input-code-sequence",
+      "implementation": "dd68adf5a5f468e1141bed406f0de0a3281e13de87b9ba2ab5afe2f649423a5a",
+      "visual": "78e171aee1b68a4dcf3a68e5aea8ef4bc76cc2f9e58fcda6ad774b8e2df9f92b",
+      "mode": "exercised",
+      "file": "src/components/text-input/code-sequence/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-text-input-decimal-input",
+      "implementation": "bc46504f45108fb097cd3bbe2fd9d33f9f94e31ebd0cdd6c5778f5457e0e8988",
+      "visual": "35c4ffc3f7d1e9376934f38a154d719f2974e8155ac925d5a4db7e63904b190d",
+      "mode": "exercised",
+      "file": "src/components/text-input/decimal-input/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-text-input-input-autocomplete-attribute",
+      "implementation": "90c928f3f1f1353f6e56231747ba87f5b462850873a77d253f7475079aa7f0e8",
+      "visual": "b1e9e488caf5f811769f2a4956978d7a32c42378c780822e54426d8a94037ca3",
+      "mode": "exercised",
+      "file": "src/components/text-input/input-autocomplete-attribute/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-text-input-input-prefix-suffix",
+      "implementation": "602c206bc02bf8a5a772252d763c27c21c345139f5574e4c1a6ee546e22e1289",
+      "visual": "8a0836aeb81b171d9a369e928634e92626f660860286df3a22cfa6bb06300d2e",
+      "mode": "exercised",
+      "file": "src/components/text-input/input-prefix-suffix/index.njk"
+    },
+    {
+      "id": "input/ds-govuk-textarea-default",
+      "implementation": "6b5f767dc53ca6109ebad9bc590a70d4a90825c7432612ce8006cf7000b24209",
+      "visual": "0cd727bb10364a44afb8cd8d9258ba415b7541075aa8a719782318e81141813d",
+      "mode": "exercised",
+      "file": "src/components/textarea/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-breadcrumbs-collapse-mobile",
+      "implementation": "fb143e68a7c3bb779fa69811235372a0f11d7894e2a704a507273b3934f2900a",
+      "visual": "c9223a0103951fd0dfafa84d9a46b6c7518ea7a751d83b1b2af659fd0a0bb87a",
+      "mode": "presentation",
+      "file": "src/components/breadcrumbs/collapse-mobile/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-breadcrumbs-default",
+      "implementation": "307b3afbdb033b0dbaa66139474d208b2208023dbf4f9f064b382b5198d14015",
+      "visual": "4577b4fa9ffd8f67bbe9aaa9a3635cee2dbebee99cc305ca6193307bb48e96b0",
+      "mode": "presentation",
+      "file": "src/components/breadcrumbs/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-language-navigation-default",
+      "implementation": "ed9a1f63e9c67683814cb8337c20fb7bc591df0b2c6275049facd488d90d84bb",
+      "visual": "b86dffee6d4202045d6a80ed5ec72b99cdaf2fef734a1ca04dabcfef24cffdcf",
+      "mode": "presentation",
+      "file": "src/components/language-navigation/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-pagination-default",
+      "implementation": "a75284a6b3af6c9525a939a3c5a97dd3aada436b4ce87e76877d8bcf94c48aca",
+      "visual": "ed91de9a21467f6d859d1e55cbf893b53b33e170f1e9879d0ea2b4776e2f36d1",
+      "mode": "presentation",
+      "file": "src/components/pagination/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-pagination-ellipses",
+      "implementation": "fde275463e46cf4b7b77dd8a1ffbedd765dc297adcd2a2f699538f515f40023f",
+      "visual": "eb03053cd2d61900aaedef9010296400cc99e6a9f2b1ae94e1257e7c3b2df03f",
+      "mode": "presentation",
+      "file": "src/components/pagination/ellipses/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-pagination-for-content-pages",
+      "implementation": "844e76974a223648762f391b1ced98ea8d27b87f6755941e1ca92c675718d405",
+      "visual": "851931a87217d20d6998910bac879190632fda2c31e7a70802537d00dbac1dea",
+      "mode": "presentation",
+      "file": "src/components/pagination/for-content-pages/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-pagination-for-list-pages",
+      "implementation": "60e4948b801ca3209581c0cd291719eecbf339e8bc4dee2a72d658a5927c926b",
+      "visual": "b1470ef704bc530d9442b1e3d52e5492d9300ae1f6e0f003ac3bc7b9828a353d",
+      "mode": "presentation",
+      "file": "src/components/pagination/for-list-pages/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-pagination-in-page",
+      "implementation": "dbca5208c7c04cb26787911835a0ad7c13900be75bc8857a6792b32209d68b96",
+      "visual": "8f0f9ba7aa68b86079ef303558ec1021731c3249bc852c2ae317847e9a5d1ff7",
+      "mode": "presentation",
+      "file": "src/components/pagination/in-page/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-service-navigation-default",
+      "implementation": "4438b7af0c843a02d4d34b82d5c602521ed18a2c03cf7fb75e56826a5a50a585",
+      "visual": "627286d05c14e4470fc2c78c70576391b5292b997083ff3db5a5957bac8569b0",
+      "mode": "presentation",
+      "file": "src/components/service-navigation/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-service-navigation-with-inline-end-slot",
+      "implementation": "97d46fdc072f22db49366e425c07ea96a32deceba29d30bbe5523d0e829dc26b",
+      "visual": "46d04dd447a0b7c7a01abf57ab187c51c30a6240827d6b2251c83a76fee244d8",
+      "mode": "presentation",
+      "file": "src/components/service-navigation/with-inline-end-slot/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-service-navigation-with-service-name-and-navigation",
+      "implementation": "6f03c0212c1fbf878d2a6bdadf87a4ad4eee6e35aa3e84a8d48cb29fb8021630",
+      "visual": "f3b4ff6473a31486dfef1b9e2ac3e98fbb82e0cacd8d1f216ba2a81730593a16",
+      "mode": "presentation",
+      "file": "src/components/service-navigation/with-service-name-and-navigation/index.njk"
+    },
+    {
+      "id": "navigation/ds-govuk-service-navigation-with-slots",
+      "implementation": "1f3b8fc7084aa7d2c593fd0da803dfc3daf819f302b4f8befb561a99a5ffb1fd",
+      "visual": "fd6f8bae898d5991eab76cb27cf6897824a355b4f52afa2bb5a855ef3ada474d",
+      "mode": "presentation",
+      "file": "src/components/service-navigation/with-slots/index.njk"
+    },
+    {
+      "id": "select/ds-govuk-select-default",
+      "implementation": "783ecabd2d432f6899876058d63342c301bad570c993db87037a253d7e7756e3",
+      "visual": "0e64a67f15bdbbdcae64106f993a284a9fc8cd6ce9f494aed8626dc6faad42cf",
+      "mode": "exercised",
+      "file": "src/components/select/default/index.njk"
+    },
+    {
+      "id": "tabs/ds-govuk-tabs-default",
+      "implementation": "049e601c28a09ecca523dfe29bacb9e4a15c8939126eb9efc8cc1d837f54d996",
+      "visual": "bba290adb06084bfa7296b472366c1378e153a89d95c062979283eda6382df96",
+      "mode": "presentation",
+      "file": "src/components/tabs/default/index.njk"
+    },
+    {
+      "id": "toast/ds-govuk-cookie-banner-default",
+      "implementation": "7842f332c8e6d8a111c847ff1c002ac356cfb7b00a304132d748baf7793cdee4",
+      "visual": "6c62b84b4aa3802217e1717ab48a28a2f4bb248397ad9113372a43ac824515a0",
+      "mode": "exercised",
+      "file": "src/components/cookie-banner/default/index.njk"
+    },
+    {
+      "id": "toast/ds-govuk-error-summary-default",
+      "implementation": "93544b98e3fe4a4628fc39d859e41dd2183ec6915ddff25b9db3dc146b132bcd",
+      "visual": "4b08bea3101b6bc0c230b8ae8ca959eb1968db7094bdd43ce02534abe78657c7",
+      "mode": "presentation",
+      "file": "src/components/error-summary/default/index.njk"
+    },
+    {
+      "id": "toast/ds-govuk-error-summary-full-page-example",
+      "implementation": "127a66b59c63ee838f8d2e98f54df5979f5d6e094ae891599a867cf98a2355de",
+      "visual": "5c5628986728b6c1497ad8022b248ad568ef0fe60ebc0e13d6e022ec5db31635",
+      "mode": "presentation",
+      "file": "src/components/error-summary/full-page-example/index.njk"
+    },
+    {
+      "id": "toast/ds-govuk-error-summary-linking",
+      "implementation": "9ae862ccf45db4297d932aff0b2a1493c9e9661e61f3fc60e9511d511a3c41af",
+      "visual": "0aec98cd60ee7b39b7d2c8930f6a94e08d5f7975a82be755b62f6282d7a7188d",
+      "mode": "exercised",
+      "file": "src/components/error-summary/linking/index.njk"
+    },
+    {
+      "id": "toast/ds-govuk-error-summary-linking-checkboxes-radios",
+      "implementation": "eda1bbb7fed9d09a77ea95ee6b23e8c76e8f43d8352e46f33d35f37a2974d122",
+      "visual": "25092775bbcafee9e5b41d6dd90b2c292ba15f86a379fdea1b46e271f53fee66",
+      "mode": "observed",
+      "file": "src/components/error-summary/linking-checkboxes-radios/index.njk"
+    },
+    {
+      "id": "toast/ds-govuk-error-summary-linking-multiple-fields",
+      "implementation": "6b6018e42480c2ff82106dc73b0bf7f1954d5aadb87410634cd35e874d9b90ba",
+      "visual": "8bbaf14466b124ceeff8a320c7c3d6f613720b24b4c5b4bd67e5ccc465c372d2",
+      "mode": "exercised",
+      "file": "src/components/error-summary/linking-multiple-fields/index.njk"
+    },
+    {
+      "id": "toast/ds-govuk-notification-banner-default",
+      "implementation": "21df7033a89b798eb8767b5252c61c904f9448c72f85440c5442969c1264e785",
+      "visual": "e12bfc76b99b88502d1e7927875a1aaec9e5bfc2913dd0d00bf7ff6cf1886ca2",
+      "mode": "presentation",
+      "file": "src/components/notification-banner/default/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-checkboxes-conditional-reveal",
+      "implementation": "236d66938c287975bf2d5475cf5aae4a6d0d678694dcd0154414ccade8d68038",
+      "visual": "dd074a5e51ac3b0a19d1e5e52fbce3d7f153d0a15e35a682e0e5f27fc7f68146",
+      "mode": "observed",
+      "file": "src/components/checkboxes/conditional-reveal/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-checkboxes-default",
+      "implementation": "b191f18625209e7cf7abc0009e3b15e8ed7b93372b31b7e26e362dc40c669736",
+      "visual": "33bfa3fac8200e7d1d9c2e3e330b26dbe17f72f17ad3c035386c48fb15cfb104",
+      "mode": "observed",
+      "file": "src/components/checkboxes/default/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-checkboxes-hint",
+      "implementation": "aa9829112009b86130d0f8360b9102b93db8dde9715ff8a72388ee0f54f615be",
+      "visual": "f7687e74f7bef2d51a48e0a3b6725799d2eda060fbd0d67d2b7111dcbef63f09",
+      "mode": "observed",
+      "file": "src/components/checkboxes/hint/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-checkboxes-with-none-option",
+      "implementation": "e2ce0f7c2561d418eff4193c8162bdde647f1840816004665909d0a33e79bf40",
+      "visual": "f1c44bd78d353cf6f8bf9a2b57d082d82f6630232e6543313908b6dd4d2684c7",
+      "mode": "observed",
+      "file": "src/components/checkboxes/with-none-option/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-pattern-cookies-page-cookies-form",
+      "implementation": "b8d0dd60a6ed3c0b88f437868a58324e636d7efbdff8200914468e29b8b19c40",
+      "visual": "bb995d8f410ec27203789c3a9f7b33da3a8cd19db01d13335704fd54b2334ac1",
+      "mode": "presentation",
+      "file": "src/patterns/cookies-page/cookies-form/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-pattern-cookies-page-full-page",
+      "implementation": "49527e631445c285aec1fc1c4170699fa9cb5eac54e21f86a29f7279cc9defdd",
+      "visual": "4220d838bd66de9dbefb2b63ec421dddf88ea441fbdc813efb0737e211c30320",
+      "mode": "presentation",
+      "file": "src/patterns/cookies-page/full-page/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-radios-conditional-reveal",
+      "implementation": "1c5e57a491bb4cac755297a6eac8f9b4704cdb82b30165c48c4b5026f2263dc2",
+      "visual": "ebfdfa210bbec41c264dc50d6f9dcfbfe994f3afa8671a44779b3b2a162306b8",
+      "mode": "observed",
+      "file": "src/components/radios/conditional-reveal/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-radios-default",
+      "implementation": "13da2b8add25cda426d1e5c97dfedac9492eee4e771bcf0445f3107b2fe45644",
+      "visual": "c66ca4e3ab95877ae4a703c9c41ed0d5185e46a5319ffe6dcb5eb5e69351a4a6",
+      "mode": "observed",
+      "file": "src/components/radios/default/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-radios-divider",
+      "implementation": "5564ccbede373c9c208f32cb05aa1e6c6075f6dc862927a2f330f9d7a4b545d5",
+      "visual": "5ecb9afc98337c1b1cfe29e08596b2ef65a513c56c4e4a7c91a9ddcd2b9b9fc7",
+      "mode": "observed",
+      "file": "src/components/radios/divider/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-radios-hint",
+      "implementation": "4e1c9e15f3dc3bf5ed6f00b4df16ca1943ff71c3d453fa3fe2a89ef91a6ce9bb",
+      "visual": "2de42f09bb92ad429f07649cd7b2e5dde9cce8f629392ffcf670c35023d69e10",
+      "mode": "observed",
+      "file": "src/components/radios/hint/index.njk"
+    },
+    {
+      "id": "toggle/ds-govuk-radios-inline",
+      "implementation": "808a1231e1edc883df5f86c7f23ffcc27fa97b3e1965d0b76d215f26b2d602cb",
+      "visual": "fa686e5ebc49d70efd916a94124f0be5ee29774a218c7d2f947a7baffba39676",
+      "mode": "observed",
+      "file": "src/components/radios/inline/index.njk"
+    }
+  ]
+}

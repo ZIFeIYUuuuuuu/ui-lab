@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-system="govuk" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GOV.UK / Bank Details · Branch</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="govuk-form-group">
+
+  <fieldset class="govuk-fieldset">
+
+  <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+
+    <h1 class="govuk-fieldset__heading">
+      How do you want to be paid?
+    </h1>
+
+  </legend>
+
+  <div class="govuk-radios" data-module="govuk-radios">
+
+    <div class="govuk-radios__item">
+      <input class="govuk-radios__input" id="methodOfPayment" name="methodOfPayment" type="radio" value="bank-account-or-building-society">
+      <label class="govuk-label govuk-radios__label" for="methodOfPayment">
+        UK bank or building society account
+      </label>
+
+    </div>
+
+    <div class="govuk-radios__item">
+      <input class="govuk-radios__input" id="methodOfPayment-2" name="methodOfPayment" type="radio" value="non-uk-bank-account">
+      <label class="govuk-label govuk-radios__label" for="methodOfPayment-2">
+        Non-UK bank account
+      </label>
+
+    </div>
+
+    <div class="govuk-radios__item">
+      <input class="govuk-radios__input" id="methodOfPayment-3" name="methodOfPayment" type="radio" value="cheque">
+      <label class="govuk-label govuk-radios__label" for="methodOfPayment-3">
+        Cheque
+      </label>
+
+    </div>
+
+    <div class="govuk-radios__item">
+      <input class="govuk-radios__input" id="methodOfPayment-4" name="methodOfPayment" type="radio" value="none" aria-describedby="methodOfPayment-4-item-hint">
+      <label class="govuk-label govuk-radios__label" for="methodOfPayment-4">
+        None of the above
+      </label>
+
+      <div id="methodOfPayment-4-item-hint" class="govuk-hint govuk-radios__hint">
+        We'll contact you to arrange payment
+      </div>
+
+    </div>
+
+  </div>
+
+</fieldset>
+
+</div>
+
+<button type="submit" class="govuk-button" data-module="govuk-button">
+  Continue
+</button></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

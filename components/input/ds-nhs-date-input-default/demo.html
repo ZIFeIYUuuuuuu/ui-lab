@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-system="nhs" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>NHS Service Manual / Date Input · Default</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="nhsuk-form-group">
+  <fieldset class="nhsuk-fieldset" role="group" aria-describedby="appointment-date-hint">
+    <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--l">
+      <h1 class="nhsuk-fieldset__heading">
+
+        When was your appointment?
+
+      </h1>
+    </legend>
+
+    <div class="nhsuk-hint" id="appointment-date-hint">
+      For example, ((dateLastMonth))
+    </div>
+
+    <div class="nhsuk-date-input" id="appointment-date">
+      <div class="nhsuk-date-input__item">
+        <div class="nhsuk-form-group">
+          <label class="nhsuk-label nhsuk-date-input__label" for="appointment-date-day">
+
+            Day
+
+          </label>
+
+          <input class="nhsuk-input nhsuk-input--width-2 nhsuk-date-input__input" id="appointment-date-day" name="appointmentDate[day]" type="text" inputmode="numeric">
+
+        </div>
+      </div>
+
+      <div class="nhsuk-date-input__item">
+        <div class="nhsuk-form-group">
+          <label class="nhsuk-label nhsuk-date-input__label" for="appointment-date-month">
+
+            Month
+
+          </label>
+
+          <input class="nhsuk-input nhsuk-input--width-2 nhsuk-date-input__input" id="appointment-date-month" name="appointmentDate[month]" type="text" inputmode="numeric">
+
+        </div>
+      </div>
+      <div class="nhsuk-date-input__item">
+        <div class="nhsuk-form-group">
+          <label class="nhsuk-label nhsuk-date-input__label" for="appointment-date-year">
+
+            Year
+
+          </label>
+
+          <input class="nhsuk-input nhsuk-input--width-4 nhsuk-date-input__input" id="appointment-date-year" name="appointmentDate[year]" type="text" inputmode="numeric">
+
+        </div>
+      </div>
+    </div>
+
+  </fieldset>
+
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

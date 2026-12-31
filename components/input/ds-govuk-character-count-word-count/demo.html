@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-system="govuk" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GOV.UK / Character Count · Word Count</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="govuk-form-group govuk-character-count" data-module="govuk-character-count" data-maxlength="150" data-count-type="words">
+  <h1 class="govuk-label-wrapper">
+    <label class="govuk-label govuk-label--l" for="word-count">
+      Enter a job description
+    </label>
+  </h1>
+
+  <textarea class="govuk-textarea govuk-js-character-count" id="word-count" name="wordCount" rows="5" aria-describedby="word-count-info"></textarea>
+
+  <div id="word-count-info" class="govuk-hint govuk-character-count__message">
+    You can enter up to 150 words
+  </div>
+
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

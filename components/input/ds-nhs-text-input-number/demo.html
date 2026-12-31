@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-system="nhs" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>NHS Service Manual / Text Input · Number</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="nhsuk-form-group">
+  <h1 class="nhsuk-label-wrapper">
+    <label class="nhsuk-label nhsuk-label--l" for="account-number">
+
+      What is your account number?
+
+    </label>
+  </h1>
+
+  <div class="nhsuk-hint" id="account-number-hint">
+    Must be between 6 and 8 digits long
+  </div>
+
+  <input class="nhsuk-input nhsuk-input--code nhsuk-input--width-10" id="account-number" name="accountNumber" type="text" spellcheck="false" aria-describedby="account-number-hint" inputmode="numeric">
+
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>
