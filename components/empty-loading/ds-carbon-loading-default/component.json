@@ -1,0 +1,35 @@
+{
+  "id": "empty-loading/ds-carbon-loading-default",
+  "category": "empty-loading",
+  "name": "Loading Default",
+  "zhName": "Loading · 标准交互",
+  "summary": "查看Loading的标准交互，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Carbon · Loading Default",
+    "upstreamUrl": "https://github.com/carbon-design-system/carbon/blob/8d12690183204c70a3dbcad291e1871f3fe7bb37/packages/web-components/src/components/loading/loading.stories.ts#L37",
+    "license": "Apache-2.0",
+    "notes": "来自 IBM Carbon 官方 Web Components 示例。保留 Lit 模板、事件和默认参数，按需注册发布包中的组件，去除 Storybook 外层控制面板。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@carbon/web-components",
+      "lit"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

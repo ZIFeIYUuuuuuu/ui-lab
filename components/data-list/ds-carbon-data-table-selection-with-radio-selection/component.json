@@ -1,0 +1,35 @@
+{
+  "id": "data-list/ds-carbon-data-table-selection-with-radio-selection",
+  "category": "data-list",
+  "name": "Data Table selection With Radio Selection",
+  "zhName": "Data Table · Selection With Radio Selection",
+  "summary": "查看Data Table的Selection With Radio Selection如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Carbon · Data Table selection With Radio Selection",
+    "upstreamUrl": "https://github.com/carbon-design-system/carbon/blob/8d12690183204c70a3dbcad291e1871f3fe7bb37/packages/web-components/src/components/data-table/stories/data-table-selection.stories.ts#L150",
+    "license": "Apache-2.0",
+    "notes": "来自 IBM Carbon 官方 Web Components 示例。保留 Lit 模板、事件和默认参数，按需注册发布包中的组件，去除 Storybook 外层控制面板。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@carbon/web-components",
+      "lit"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

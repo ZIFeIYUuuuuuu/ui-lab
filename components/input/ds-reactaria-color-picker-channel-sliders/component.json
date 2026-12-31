@@ -1,0 +1,36 @@
+{
+  "id": "input/ds-reactaria-color-picker-channel-sliders",
+  "category": "input",
+  "name": "Color Picker · Channel sliders",
+  "zhName": "颜色选择 · Channel Sliders",
+  "summary": "查看颜色选择的Channel Sliders，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Aria · Color Picker · Channel sliders",
+    "upstreamUrl": "https://github.com/adobe/react-spectrum/blob/5b5b089cd856dbf76a2b893fb75a588fb381838c/packages/dev/s2-docs/pages/react-aria/ColorPicker.mdx#L69",
+    "license": "Apache-2.0",
+    "notes": "Adobe React Aria 官方文档。将独立 JSX 示例连接到同一版本的 starters/docs 原语与样式，保留选择、键盘和状态处理。复用时一并带上 components/_shared/react-aria-starter。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-aria-components",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

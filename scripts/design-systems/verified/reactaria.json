@@ -1,0 +1,1218 @@
+{
+  "system": "reactaria",
+  "source": "adobe/react-spectrum",
+  "revision": "5b5b089cd856dbf76a2b893fb75a588fb381838c",
+  "candidates": 184,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-reactaria-tag-group-content-tag-group",
+      "implementation": "87df6b37f0cfb2a5b83058534ef57ef42af5c4e1b04e29555fee81499fa22b97",
+      "visual": "39cc92e011823e410cf86b0b7552e0ce4edf6201a3791b7fc714518c084af856",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TagGroup.mdx#L50"
+    },
+    {
+      "id": "badge-avatar/ds-reactaria-tag-group-selection-and-actions",
+      "implementation": "0ed235d531de188d1f49395b23994e7f495e89193f740996fde0a29fd1f61197",
+      "visual": "9518051af2a500c48e5511fff0c1be0f85a79577d820ae4e0981a41a760491a8",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TagGroup.mdx#L108"
+    },
+    {
+      "id": "button/ds-reactaria-toggle-button-selection",
+      "implementation": "20fbc681732d46353bf8039b01ff8ee5b2a64e7686493c9f131a395f104f157e",
+      "visual": "41906e8e855cc550529b066d2f81952feca0e1ae108cf0679e9f5ca4f0c64c30",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ToggleButton.mdx#L41"
+    },
+    {
+      "id": "card/ds-reactaria-collections-combining-collections",
+      "implementation": "704d50bd58429301b1898f992d7b3416cb3d9a80a36a509f516d2868e010e73b",
+      "visual": "1ad94cccb627dea609fa82e69f1e939103e1d3f02fd3f6a0b727848c59c547f9",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/collections.mdx#L239"
+    },
+    {
+      "id": "card/ds-reactaria-collections-dependencies",
+      "implementation": "22bb0fbc5a8bd50c069686ec8ddbdd3c5278a19cabe1a2a908564516f8a48f28",
+      "visual": "9091108fb0e4e44d7392652c6e3db00c5c8f6c67e1dceb1a053a79b9548ef0bd",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/collections.mdx#L162"
+    },
+    {
+      "id": "card/ds-reactaria-collections-dynamic-collections",
+      "implementation": "8be133840daeac6c1f0e3f9696c3d9f3a91f8cd93d63c9a7e8494875c569f690",
+      "visual": "21d160ae8a0af2e29a90a615914124cc51396c65e87ae6aa5f840aad1e19bd7c",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/collections.mdx#L93"
+    },
+    {
+      "id": "card/ds-reactaria-collections-sections",
+      "implementation": "ebb8098d6d19a90a31696be38164e5aa919b9c16846b05f11a743da0dce46df0",
+      "visual": "01116a8829fca434d53a3f2e5e1327b0716c574bf937bead27d7482ace18f6ec",
+      "after": "50b5f102a10c290656a98aa539063f3737f6396ea3b10f08cb8c976291b09f54",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/collections.mdx#L39"
+    },
+    {
+      "id": "card/ds-reactaria-collections-static-collections",
+      "implementation": "52aa34a76e01e202fb8b417b98bb3b7a135b90f8cfa468130f4abeb1d5f4fe8e",
+      "visual": "01116a8829fca434d53a3f2e5e1327b0716c574bf937bead27d7482ace18f6ec",
+      "after": "065859a6c6675e8cafe5df9e6f9cb04af56e350f85274800aad8f561328f520a",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/collections.mdx#L18"
+    },
+    {
+      "id": "card/ds-reactaria-dnd-files",
+      "implementation": "2971c4a5c3030df1824ad5afb842989220865e457f067627efcc626f44133c5b",
+      "visual": "dfa91396ddf385ca59a82f2427a2128bfb95a080b7b920ded4065624cfc616d3",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/dnd.mdx#L227"
+    },
+    {
+      "id": "card/ds-reactaria-forms-constraint-validation",
+      "implementation": "54d485c8dc53ae763aba8a99a9bbe3406441bc4ab5266bd4b28583bf0dbe3d24",
+      "visual": "075b73aaa2f1c2737c684ae8e3aa7ad521b3e1568a4cb6bd4e1f77fe8653431c",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/forms.mdx#L140"
+    },
+    {
+      "id": "card/ds-reactaria-forms-custom-validation",
+      "implementation": "2e4f9ff3718ef7d2f5acfc2b9c2842839193b5f03ff59d514ea5e7d6f54e3658",
+      "visual": "4f24d5e22039fc57ce738e6d97dc98b1f8f4296a0c3448bf91a6746dba607cc8",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/forms.mdx#L205"
+    },
+    {
+      "id": "card/ds-reactaria-forms-customizing-error-messages",
+      "implementation": "dcff4fca5607d8c1bf1781eb8f88ae0b46ac77e83a4e6317e27feda50eb329bd",
+      "visual": "95e0156e2069f04c0da8723ae87be7dadd21594f2aaee7a7b380fa94c347be3d",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/forms.mdx#L174"
+    },
+    {
+      "id": "card/ds-reactaria-forms-labels-and-help-text",
+      "implementation": "d0d64bd26139e5ac8adcf1ca20c4053c41c57e80c09d6b030053f578f6152998",
+      "visual": "9af3b3afbced21ce61516e4c9faea819e423cb72235f0ed2af24d7e5b7195e3d",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/forms.mdx#L18"
+    },
+    {
+      "id": "card/ds-reactaria-forms-realtime-validation",
+      "implementation": "dfd2ff13094765781bc607024da52f0a847c9fafa41a03e0babcacee30c0b81b",
+      "visual": "06b5ce94fc7541d86a288deff2a749213915dd7485a5cdd93cd1f9a0e5c85a50",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/forms.mdx#L228"
+    },
+    {
+      "id": "card/ds-reactaria-preview-trigger-interactions",
+      "implementation": "a70a7e28658ee072f401ced11064db979f03e732f91c706f811c9a4d946eacc0",
+      "visual": "381393bab989df1fd47a2f73497f82e85ee3d20cd70d529be136c4451c5a32ff",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/PreviewTrigger.mdx#L128"
+    },
+    {
+      "id": "card/ds-reactaria-progress-list-current-step",
+      "implementation": "26714c09fd6749da83513d3a57fa82783427d5e2b58fcbee10678d4df9b9758a",
+      "visual": "7283c5a6a41f95fc4924310d92c2a7fd530cbbb700e435efef30db439f8373be",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ProgressList.mdx#L82"
+    },
+    {
+      "id": "card/ds-reactaria-selection-multiple-selection",
+      "implementation": "a3692c818433d24e34b5dd15a9a0c77234d7141c9048fb6ac110576e7ed7ceb9",
+      "visual": "314ef90a3031cb151a045e07de436092da61984a64a4b3871078d84d4ebbcc95",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/selection.mdx#L21"
+    },
+    {
+      "id": "card/ds-reactaria-selection-selection-behavior",
+      "implementation": "8f7896826a63ac5f8f8e8a83b2d915900a7481fa41e843a1698d859214821434",
+      "visual": "b02a168a28dbc3d021ee42947d7131277921ce94abe0254e942bae2ad0d8c6bd",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/selection.mdx#L300"
+    },
+    {
+      "id": "card/ds-reactaria-sheet-animation",
+      "implementation": "679722d942fd002c9b472656d8ddf2628680cd9adbad4a72ed56b8cf33394452",
+      "visual": "444ed702a366a5c33e73232f285ecd62d9c5e4c7adbc40b5426ddfaef74d528c",
+      "after": "60c52f0f958f5ff074a63ba7a1fbbec893995b17b33e7b923e38b280d286619d",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Sheet.mdx#L261"
+    },
+    {
+      "id": "card/ds-reactaria-sheet-position",
+      "implementation": "f23ccc9f9afa6fa038733706ec3f10130df6b2aeae5585979b67c69dfa221126",
+      "visual": "2aa60452e5cd9f35fb8c1eb84a1144387abecf5dd30d4cae87ffd7547c19e45c",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Sheet.mdx#L155"
+    },
+    {
+      "id": "card/ds-reactaria-sheet-scrolling-is-all-you-need-building-a-swipeable-sheet",
+      "implementation": "f835d3e0a9359d507344379f93014cdd6311d2f05a6e839812dbba4a00bc8b16",
+      "visual": "9d916770706b94c9b69f5828e778e284db1032487e1657b06006aa0a8cca46e4",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/blog/sheet.mdx#L34"
+    },
+    {
+      "id": "card/ds-reactaria-sheet-stacking",
+      "implementation": "62f0488444d0a6210f04654420fa822aa4b53121455da2af39295d447650c1c1",
+      "visual": "444ed702a366a5c33e73232f285ecd62d9c5e4c7adbc40b5426ddfaef74d528c",
+      "after": "207b33b06f0b90ad7b871bf087ad23e28ac7345d262fb7de15087a0dcbda5eab",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Sheet.mdx#L301"
+    },
+    {
+      "id": "card/ds-reactaria-token-field-search",
+      "implementation": "7dbb7e2fb03d0eae2ba6cd4804f568b5c1b11daad1cb05fbcf2c6c5b2188cc31",
+      "visual": "0026e8b18e160e9a1bd5e0ba8ac198e6aa6a5cc80f05312b4971c45045b1eb3a",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TokenField.mdx#L261"
+    },
+    {
+      "id": "card/ds-reactaria-token-field-value",
+      "implementation": "3901d9cf5e16866060d305a0a3343217ca7d85be0b9ee2522b9301f143779da3",
+      "visual": "ee8f6ab514f7cf7e77e457ce3693f891afd82932e87213da1eb65198d91719fc",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TokenField.mdx#L52"
+    },
+    {
+      "id": "card/ds-reactaria-use-collator-example",
+      "implementation": "96b9b801d680bec05f5d128f04461cd25f260e454f80222a38541331494c2594",
+      "visual": "4b6bad522edf70524f3e24627ec7cc8e7eea51825a3fa42bfda6daa87c8d2cd2",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useCollator.mdx#L35"
+    },
+    {
+      "id": "card/ds-reactaria-use-context-menu-use-context-menu",
+      "implementation": "7dc482ff629e463bb0ccc53a713a2194a616e424e8b985ef8c79a8dc9bbb37ea",
+      "visual": "3e2bb422060a193e95af7fc2fd8190cd98cc42214e76eff0e484a9d6af31ce69",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/useContextMenu.mdx#L23"
+    },
+    {
+      "id": "card/ds-reactaria-use-field-example",
+      "implementation": "52ac61318c1286bfbac34033eb7981898c62cd8bfa5d27ae804f178a24e8a6be",
+      "visual": "8d646b499f85ed4c8a66350b8963fe678359483639a5b031d31e73bac71d31a8",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useField.mdx#L33"
+    },
+    {
+      "id": "card/ds-reactaria-use-filter-example",
+      "implementation": "10fc818cb63140758e34997ed32af8906eb08534d804440e3c217f639639435d",
+      "visual": "094d5c15270be357e0ca2ab18c9a5de35350fcfe8f9b89a2d916708bc0d79b14",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useFilter.mdx#L35"
+    },
+    {
+      "id": "card/ds-reactaria-use-focus-ring-use-focus-ring",
+      "implementation": "77c1365f6701a91a93b67be85c94c846613be19411fc385acf0c7924a7163755",
+      "visual": "0aa5ec200f5699bca56cedcfd6d50496ac410159a7f9e620c28dd3038645090f",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useFocusRing.mdx#L23"
+    },
+    {
+      "id": "card/ds-reactaria-use-focus-use-focus",
+      "implementation": "a3893c76933b76cc44cd9bb783584873ed21021b793a8898a35e3a46912b90e2",
+      "visual": "2e2b220daab3ab8ce830d191a0b3763250cad257c4b1f81c15cf2946a4251f42",
+      "after": "7e0e3622d81c42e6009671bde66002198a67159530970d5b22bc2ee5f8055535",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/useFocus.mdx#L22"
+    },
+    {
+      "id": "card/ds-reactaria-use-focus-visible-use-focus-visible",
+      "implementation": "5fc62397b989e58277d821450bfcd897263fd0bc5ec668daad3991d41dcee9c5",
+      "visual": "02bbb5f0365fbb084d0912b3310d15a7b7ccefc41f91d3e9724bc595d2f00906",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useFocusVisible.mdx#L23"
+    },
+    {
+      "id": "card/ds-reactaria-use-focus-within-use-focus-within",
+      "implementation": "0f4c6986d8080d3d3d2b85db9e626a89743d48a7e7e72877a4e579c0c2b62697",
+      "visual": "65796c377dd854d4c11067c34c01edced2aa883cb8b3865b198b3bf16ffd79ff",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/useFocusWithin.mdx#L22"
+    },
+    {
+      "id": "card/ds-reactaria-use-hover-use-hover",
+      "implementation": "4eff39ee6c8063866076b8b34612c1a66db3ca401e0e29d7963db053fbf0ec1c",
+      "visual": "b564f5288de3cbbe842aaee7e10934f4005bb31c5af0140adc1d8ba754d591a8",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/useHover.mdx#L25"
+    },
+    {
+      "id": "card/ds-reactaria-use-keyboard-shortcuts",
+      "implementation": "9ad61dc062baf62a3fad50d3b5a960a44884ada6180328dc3b48e6e95d2f132c",
+      "visual": "86fbf752b757c034d3a8f34cc21ca630ac21cc75b2221d39d1dadf7fdf8e497f",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/useKeyboard.mdx#L82"
+    },
+    {
+      "id": "card/ds-reactaria-use-keyboard-use-keyboard",
+      "implementation": "79bf1be4099f3c502ba6b94fe2237a78c928733d64f557b0b6f58ff0565f4d20",
+      "visual": "2e2b220daab3ab8ce830d191a0b3763250cad257c4b1f81c15cf2946a4251f42",
+      "after": "359c0ce55855f7ede91e787d32296c22bce5b60be35fe6b2fa5207803f0dcc35",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/useKeyboard.mdx#L22"
+    },
+    {
+      "id": "card/ds-reactaria-use-label-example",
+      "implementation": "ab332db97fac4129ab5a29093efd2d98e27dcb83141307ec24853617c33f32f6",
+      "visual": "8fa212e456de639a60f1dc3f8c99e3ecb67fbc2ad868be9b19d637456f39c1fa",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useLabel.mdx#L28"
+    },
+    {
+      "id": "card/ds-reactaria-use-landmark-use-landmark",
+      "implementation": "1bea5afcf8d60d8221959f732a385da3fe0fcf57bcd191eb55c673f78da138b0",
+      "visual": "17572e5b9abd4f56ce7d26dfe8344c55c04ca06b6de5963b6cf62d4ac41477a1",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/useLandmark.mdx#L22"
+    },
+    {
+      "id": "card/ds-reactaria-use-long-press-use-long-press",
+      "implementation": "8cd1f775aff878cbb8000196be5be0be35345fb00134e225614fcfd98c28e594",
+      "visual": "4806d6c10fc0b80509c8c66dd5f399d6bc8dd84214cb7b9b959e70db4314962f",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/useLongPress.mdx#L25"
+    },
+    {
+      "id": "card/ds-reactaria-use-move-use-move",
+      "implementation": "5de63014db6eadc72930bf7e1a4d2165e3db7b871c721ed6f8c220dfb2d3e4f7",
+      "visual": "676dd876c2a3d0b5489f32339e41da2ecb629509f90b6c740c33137b21e1ef84",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/useMove.mdx#L23"
+    },
+    {
+      "id": "card/ds-reactaria-use-press-use-press",
+      "implementation": "b93ba0d1ee66bbb7e639092999066f6c73fe0fbce02c9391a964dfee053cc448",
+      "visual": "57367e75bff62ad53b2bbd9e36c98b5dd11c1201570146a2e47e7ba245bcfe52",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/usePress.mdx#L23"
+    },
+    {
+      "id": "data-list/ds-reactaria-disclosure-content",
+      "implementation": "9fe1206b3c37da6a6326d4d116f2f370b9688e01c0647604218a692d7831df87",
+      "visual": "c917f2168ef07111a1def8f1ae480fd93f420c4b8b543f99c314078e7f277597",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Disclosure.mdx#L68"
+    },
+    {
+      "id": "data-list/ds-reactaria-disclosure-expanding",
+      "implementation": "4683daef84d36a37e75212d09d96133654c3e47ccc41dead7a0112ea4b64e708",
+      "visual": "e8beb624aa13687d868ca54652d8820087f51b81c6b62f21bb36c9c13fff5afe",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Disclosure.mdx#L43"
+    },
+    {
+      "id": "data-list/ds-reactaria-disclosure-group-expanding",
+      "implementation": "9bc5b2a6817e25895b662370e25c1dd8882d90500ce42c9e34083e65adc762d2",
+      "visual": "de570aff03e6797c047ef13847e4b369bd7cf47fa9ac105e3a957ca97eb01aa8",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/DisclosureGroup.mdx#L56"
+    },
+    {
+      "id": "data-list/ds-reactaria-grid-list-empty-state",
+      "implementation": "16e52b47eb2c666e2600cc85b5635b787d722d9f4a9bf1eccab35bc3d209604a",
+      "visual": "dcd583f0f48a33c4f85881994cbd81407c736202bd1796bf78478a649315052a",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/GridList.mdx#L527"
+    },
+    {
+      "id": "data-list/ds-reactaria-table-column-resizing",
+      "implementation": "811312cf26c659b1bf8384a366ef029e3f64af7b49c0f4394db6054a98fc8907",
+      "visual": "27fd7a92d40ea73c6e7847cb8b69e89ebba5cad93119ad753ceb76a8b1b87d2b",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Table.mdx#L588"
+    },
+    {
+      "id": "data-list/ds-reactaria-table-content-table",
+      "implementation": "9a5ae39ba49048a281b35df59fa7d7fbd85678e3ae460507d73f048a1d2e7431",
+      "visual": "3c5d5f5646749d65daa2626d04f56f8d26786f9f1f78bfea15174302e52107b0",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Table.mdx#L160"
+    },
+    {
+      "id": "data-list/ds-reactaria-table-drag-and-drop",
+      "implementation": "f0c4f69bc25beb6210df97a7fe60af684632509e4f4f1d6aed105ddcc9a0556a",
+      "visual": "7376229ec0da5bf255eba597d76531ae2ffb58f8f5ca51d6d082a8fec13c3ec2",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Table.mdx#L778"
+    },
+    {
+      "id": "data-list/ds-reactaria-table-empty-state",
+      "implementation": "29012b5a43107352bf2d13882eab12b93513466bd0a4c591daf41debc1c5cbce",
+      "visual": "31b8fca8b44cc59fea76c0aa4e0c814d3b1c71b6b6f66743f50367970e4239d2",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Table.mdx#L442"
+    },
+    {
+      "id": "data-list/ds-reactaria-table-expandable-rows",
+      "implementation": "62c5e59a4acefc8c961282734f637dbbf3f7080065d993603f82a3f8469974af",
+      "visual": "27d6d2620d8bfc05e60a6c4d48c8aa7ee5e817dc3950d5c424bbdaa12b95bc47",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Table.mdx#L251"
+    },
+    {
+      "id": "data-list/ds-reactaria-table-keyboard-navigation",
+      "implementation": "76674838b877f0d218eb247113ba20f2c5e65971be19a8664aa4ea265812561f",
+      "visual": "5da066f120b4c036519c79c020fc14ef6c5e530eb4499e6e6a2e845ad24a3946",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Table.mdx#L733"
+    },
+    {
+      "id": "data-list/ds-reactaria-table-sorting",
+      "implementation": "5d6393c946cc35394d4cea1de9943c40b2af6ac83489b6bc4ea72eb205581cb3",
+      "visual": "0a452dcf3999ef6943c4d72c2103226c513faaa7ab5ca0bf5a6f8e386c76bd76",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Table.mdx#L523"
+    },
+    {
+      "id": "data-list/ds-reactaria-tree-content-tree",
+      "implementation": "92994dc255b25100853ecef30411b429825b19e7d77e4d75c81c47bae7dec8a3",
+      "visual": "496bf621d453e4f9d60ebcd8da53942045a5f0dae57b735cd5a2bc95c7c3f73d",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Tree.mdx#L67"
+    },
+    {
+      "id": "data-list/ds-reactaria-tree-drag-and-drop",
+      "implementation": "7696e3476575ad66a8c6db8c1ad946faf9e2185ee98c5717db307759ffdbff8f",
+      "visual": "0cf139070f5dba612278098ebd5c94846d4947611c297d3048874477572e5fd7",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Tree.mdx#L376"
+    },
+    {
+      "id": "data-list/ds-reactaria-tree-empty-state",
+      "implementation": "9772c6369760369b9c827b57530ca2b1938955082d1d55a377e7a5350bc5d619",
+      "visual": "a803605c816dc81f5fdea4909c5b8dd7ddc7d7708e3bc85df613ce7b37abe7aa",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Tree.mdx#L231"
+    },
+    {
+      "id": "data-list/ds-reactaria-tree-keyboard-navigation",
+      "implementation": "bec8db0202219ffef6fb91fbec49a0e1045db2da3678e2319a7ad827ebb259a2",
+      "visual": "70506e09ec0543fd59de228a48206950838ede855759b96f2f9f319c0d012881",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Tree.mdx#L330"
+    },
+    {
+      "id": "data-list/ds-reactaria-tree-sections-version-badge-version-alpha",
+      "implementation": "abfcdfc67553b1ec9cffeabb3b6fb90a36f6d6f0e12e9f7eee5ee565347d3fcd",
+      "visual": "7388ce01b11b9c32338eea10be98e3deebcdb6483eebf4df8d64c2a7b33c95a3",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Tree.mdx#L246"
+    },
+    {
+      "id": "data-list/ds-reactaria-virtualizer-list",
+      "implementation": "46e083ac155cc02ec2f732ee1b9b01a018a9b28d68fe5dd524c3f29cb4d92be6",
+      "visual": "4f45a232672148835006b3553f7adf9ee1e30e2c1d91afc392c056a91253fea1",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Virtualizer.mdx#L48"
+    },
+    {
+      "id": "data-list/ds-reactaria-virtualizer-table",
+      "implementation": "d803edeede9bd7085f910170d4fbf2e9af0f2d2882daa5a2a3eb3aaf86cf77e8",
+      "visual": "ff49407cb3d7835d9044be804dd467465912dc2c113225aeaf836758abefcc46",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Virtualizer.mdx#L673"
+    },
+    {
+      "id": "data-list/ds-reactaria-virtualizer-virtualizer",
+      "implementation": "10f1cae1954df53dd49b29ae6eee55c89d0c398ea4bd79a6d227b2638ae7544f",
+      "visual": "34b6445d99b07fac36eb0c2567a6d8de4b24c33b19e095dc43f453da15cb60bb",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Virtualizer.mdx#L14"
+    },
+    {
+      "id": "dialog/ds-reactaria-modal-controlled",
+      "implementation": "8a5f0ebd085e7d393ee0e96da17c9fa8d6a6e9b159601118a61afe5fe2e6f792",
+      "visual": "01116a8829fca434d53a3f2e5e1327b0716c574bf937bead27d7482ace18f6ec",
+      "after": "01b869c3a3979317c01c6a91157d87e05a0449620da74a395d3e8717c6c4a5f2",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Modal.mdx#L90"
+    },
+    {
+      "id": "dialog/ds-reactaria-modal-custom-trigger",
+      "implementation": "55960edd8f2dd00236163e5a410ec51f12b64787b5f704808ea938d415cf8ef6",
+      "visual": "9435399fc98bddf37a99531b9702136bc7bb65086dfa8445567e41efdb6d2226",
+      "after": "2b77188c7d55cacf8032b00edcd9a3090fed399a1dfced9acd7c87b7a534a773",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Modal.mdx#L124"
+    },
+    {
+      "id": "dialog/ds-reactaria-modal-restoring-focus",
+      "implementation": "8446173bafd758c8aae865c6a63f8aa33818f4fe8496d8e0f0fc600fa13bd79a",
+      "visual": "06ab934a43457f91ff6280c41780fd3c381fb75f20311f7caf3eeb1dd1f82bdd",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Modal.mdx#L162"
+    },
+    {
+      "id": "gesture-physics/ds-reactaria-use-drag-disabling-dragging",
+      "implementation": "a68372a62b107c647292565ce6f1cce74428fd5ac22baf6271563c69af8d2f50",
+      "visual": "cee2b9703f9785f1f168a5f3d09c9b87291afa644c31d79a58f151588ebdf728",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useDrag.mdx#L288"
+    },
+    {
+      "id": "gesture-physics/ds-reactaria-use-draggable-collection-use-draggable-collection",
+      "implementation": "a9323a28eb5487b9847c562537c37774e4a56f96fd4979902d25f619e11144b2",
+      "visual": "781ac96a34cd339ddfb07b78673fb11b69286c4497b38e867531f6c2f134784d",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useDraggableCollection.mdx#L24"
+    },
+    {
+      "id": "gesture-physics/ds-reactaria-use-drop-files",
+      "implementation": "d06a31689b0ab09137e88f80fb5230bb6ac87d7bd03111399163a81b4651bc75",
+      "visual": "a380912b1edcd219b2b87fe71b6022f17eb30c5ef84e14d3212a7ed9a01ce96c",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/useDrop.mdx#L120"
+    },
+    {
+      "id": "input/ds-reactaria-calendar-controlling-the-focused-date",
+      "implementation": "c48ea0859d3212944cac39543a33b4e8692dc126a4cf410f2f72076e53d46242",
+      "visual": "fb597d6b3b288de0a0fec6ec9509c7337fb22de755a449bd6deecc5ed85226fa",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Calendar.mdx#L230"
+    },
+    {
+      "id": "input/ds-reactaria-calendar-custom-calendar-systems",
+      "implementation": "39837d583a33ec114059fc8327fba86b0d9243500a4cd88d29354739fe90051f",
+      "visual": "c883be5de11645ceb1f927bd6db63eb7bf3d34f19aed324f03a98921dea8474a",
+      "after": "11bbd6d7f3693a410b2349dd82f5efa17be3cb8cee1536a72c362703bde3922b",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Calendar.mdx#L84"
+    },
+    {
+      "id": "input/ds-reactaria-calendar-display-options",
+      "implementation": "8ace2dc9001b2ad6101775f6e61413e9e43cab356667ba6bce17b1af3c146bde",
+      "visual": "38a70e9864c32eefe5c7eed1733bec7977b41ab5a49b4e1ada2dcaa5f16a01af",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Calendar.mdx#L209"
+    },
+    {
+      "id": "input/ds-reactaria-calendar-international-calendars",
+      "implementation": "b43f9d910dc69d53a1725ff9a8a020f80b817131af2c0af819658124bcf884ba",
+      "visual": "eebaa6e82649a744c50e88cc4a94f671dbe30bb520407cec8012f98371c1fccc",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Calendar.mdx#L69"
+    },
+    {
+      "id": "input/ds-reactaria-calendar-month-and-year-pickers",
+      "implementation": "727e6aab8b256ebe280588f70ff83bdeb421707fec8160d7d9faf837ef870b74",
+      "visual": "e8b84c8a2e3f054722e1a383ae1d540f871d5334bbca0d8d62adfea2db5f617b",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Calendar.mdx#L263"
+    },
+    {
+      "id": "input/ds-reactaria-calendar-validation",
+      "implementation": "a4fd3e0fbc50fe6f96b303a474ed4799a7f8ef97a6acf74a9631f560ee4602b8",
+      "visual": "646b8394b2a95c52bb8e853820b6a2446dea9bd322ef2d0f18cbcc2fdda0128a",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Calendar.mdx#L172"
+    },
+    {
+      "id": "input/ds-reactaria-calendar-value-calendar",
+      "implementation": "cf5382b3c7a09048c08bfdf495c1c623093784b09b39e1db7a8f4e9e95bb44af",
+      "visual": "62855b4ad5a61007c63f42adb4f00d57de17ba934151cc59070a4f8835b3915e",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Calendar.mdx#L40"
+    },
+    {
+      "id": "input/ds-reactaria-color-area-value-color-area",
+      "implementation": "b3a54b416507a7d17bbb8d00c2d7bc3b009d2fd7445b3c914c68ad1d29f7f172",
+      "visual": "374311aff89507bf63090e709ca651a3f519c10e7f365b82cdfe5cd0a2fa7519",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorArea.mdx#L43"
+    },
+    {
+      "id": "input/ds-reactaria-color-field-channel",
+      "implementation": "a24bdfd23acea09f87b0208e48a4f3ebfe86345478d74c94aa89ad3df98c2c42",
+      "visual": "7b099551927c0cdb09012dc61d392d47073c937a6d0aea26504d8513d1449988",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorField.mdx#L68"
+    },
+    {
+      "id": "input/ds-reactaria-color-field-forms",
+      "implementation": "75a360e2b5f67d08845d59fa5347e45a1d68c77e5b55cffef93a79048533ff9e",
+      "visual": "da76c118f0693a4acfc1194b9dcb29f89244f6a9b05b400cb96069400c978877",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorField.mdx#L110"
+    },
+    {
+      "id": "input/ds-reactaria-color-field-value",
+      "implementation": "8c88c7a86e118636863787c4b3db1e6ce8eb7a5199f9b3810f2837805499fbe5",
+      "visual": "a057ba3dfb42083a5fff2fe2d0ba64737c184ffe5a1e17516881cc5018e7f240",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorField.mdx#L42"
+    },
+    {
+      "id": "input/ds-reactaria-color-picker-channel-fields",
+      "implementation": "5c64023cecc462d3df0f1b54ebf80a0e59bc80d446083530e79ac6710bc416c2",
+      "visual": "72cf2f12ccb94ef25cc5418bf95651f6821c72d8ce27bee1d16cb9460d1202eb",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorPicker.mdx#L128"
+    },
+    {
+      "id": "input/ds-reactaria-color-picker-channel-sliders",
+      "implementation": "f6c1186643cfe81192e74f92387260edb71f5c38fbfd31718536f976820ad02b",
+      "visual": "13a7c48c18c1996dc739bc9a95c84ad542c568a5f25d6f1f0a887ee3d75f07af",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorPicker.mdx#L69"
+    },
+    {
+      "id": "input/ds-reactaria-color-picker-color-wheel",
+      "implementation": "9d4f7fc1082a87e04327d939f7ab033a1db57e135e3a411e8082d5abc31a1242",
+      "visual": "67dbea905fc10bc62fb6d3e9a7b7efde60ce2f013702e46d59e2718798d7109a",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorPicker.mdx#L103"
+    },
+    {
+      "id": "input/ds-reactaria-color-picker-swatches",
+      "implementation": "39ff8c4b473482d6a73f81aa8573d02738e084a1641eb97c656ad331c6082410",
+      "visual": "ffde29e7331b918c29fa26dacd9ca3b66ef889e749f594be4d0ddbe5a0fb91d7",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorPicker.mdx#L168"
+    },
+    {
+      "id": "input/ds-reactaria-color-picker-value",
+      "implementation": "299f3c96be2a4e854afdd635a9dbd1569eaeac3386228c175c3cfd4b31f53850",
+      "visual": "a344932d7ea77e85ac175a013e7f40d790bd58dc355b3af181fb64935fcc44a7",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorPicker.mdx#L40"
+    },
+    {
+      "id": "input/ds-reactaria-color-wheel-value-color-wheel",
+      "implementation": "17d1cc238b6a4ecbc2cb511b1cc05a4c2d23ae519180f84b71af9487dbbd340f",
+      "visual": "bed6cb529cb9c5ea5755db747268f90bc808a3a75213db79ba79ea48b3eb5402",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorWheel.mdx#L41"
+    },
+    {
+      "id": "input/ds-reactaria-date-field-format-options",
+      "implementation": "8cd8f7c66c9689518e79ec903b41bd2e8791942cc145d7c04e26a8908dc996c0",
+      "visual": "26a58d36d7f60d2203c6013169a7a9a47e0af92eacdd7eaf8ac99b4a3c5cbda5",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateField.mdx#L70"
+    },
+    {
+      "id": "input/ds-reactaria-date-field-forms",
+      "implementation": "b8d7ead632449c722771737521c2b9cafef7a44f685ae6bd285b4ffb58d35b79",
+      "visual": "d29a922a5d86aa77ddf4fef9f685355f3267cb1d5f5b67ccb0e643b3d25509b4",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateField.mdx#L99"
+    },
+    {
+      "id": "input/ds-reactaria-date-field-international-calendars",
+      "implementation": "b4936195b4e7b5d62534422fff30d5c65333598975ec3a0175454eb24040f5c1",
+      "visual": "1f10a597fe999baa716ecba0bc223de0db6beeb458f09cab92c2d7ad9dcc4c5f",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateField.mdx#L84"
+    },
+    {
+      "id": "input/ds-reactaria-date-field-value",
+      "implementation": "300a5a1ae7a8ff2da05ee2d7eb0d979a200d062b72f505cb0ee908ba99753ded",
+      "visual": "1f6f66616e96bfcfcef0e61ba613ce0ca49ce717f433a64f2f32aa2768a7a946",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateField.mdx#L42"
+    },
+    {
+      "id": "input/ds-reactaria-date-picker-format-options",
+      "implementation": "bf14e1c96a354958c00d8da73e631635daa2b0c2f70b91912b42767860c1ab43",
+      "visual": "3025bb4e8d937b0b4e4cbcaa4e8e23e385a7cc87d0b6a1be2a766e6cb766425f",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/DatePicker.mdx#L70"
+    },
+    {
+      "id": "input/ds-reactaria-date-picker-forms",
+      "implementation": "44935777f04dd8e87bc6427ff0e9a9f6479d6f2ec9c35eee0776bd1bc2a7d291",
+      "visual": "81cde917bada91d12fdbb0a9a48d8610edc0c01f6a4b77d76f489b522e969385",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/DatePicker.mdx#L99"
+    },
+    {
+      "id": "input/ds-reactaria-date-picker-international-calendars",
+      "implementation": "9e7913c7c211e96f45e9cf93e5860f7d0b560e28051bde2b563ff8006038495a",
+      "visual": "4e1cb549d014a3d1d9baf3959bf30bab25e162ca078e3803f670ddadce6d3ac9",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/DatePicker.mdx#L84"
+    },
+    {
+      "id": "input/ds-reactaria-date-picker-value",
+      "implementation": "96310b2f6aecea39e06ea8c534089f44b555880869134a28bcb6b296e5699c7b",
+      "visual": "9aeaba3ccba6ead75979beaec76077edd766629c07fb756d6d0f8924ece54301",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/DatePicker.mdx#L42"
+    },
+    {
+      "id": "input/ds-reactaria-date-range-picker-format-options",
+      "implementation": "e7113591757480f2f4705946c98f16679be07ad2758605eed625958762e38825",
+      "visual": "e38c0c1b8fbac09e7c52111babf12d976ca0953bcabf75143ac52224e3745ee4",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateRangePicker.mdx#L77"
+    },
+    {
+      "id": "input/ds-reactaria-date-range-picker-forms",
+      "implementation": "a03a80d26fa545e289e37c0aecd4c476000c8f374f204619740185cac015a381",
+      "visual": "b00feeb8427c400491ab2817c4bc4fa38b8e6ce65e20a491cbbc2badf8744586",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateRangePicker.mdx#L113"
+    },
+    {
+      "id": "input/ds-reactaria-date-range-picker-international-calendars",
+      "implementation": "20830f4329bf971328edebd423ef76fe404c0a647e9b25b1c8a9dcb5877f7440",
+      "visual": "6ee1c8e5975c307cd409457a58bde6702d1e40eaffea84462ce7298ea5d74322",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateRangePicker.mdx#L94"
+    },
+    {
+      "id": "input/ds-reactaria-date-range-picker-value-date-range-picker",
+      "implementation": "b4c37dd98dd061ba153e661c1189a95dd95d98fe408df590caa1368b1b6644f2",
+      "visual": "08fc9934764c8b94181b88d00f882da353b38a5bcdf15ee477e79fa9e78b7f67",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/DateRangePicker.mdx#L42"
+    },
+    {
+      "id": "input/ds-reactaria-drop-zone-file-trigger",
+      "implementation": "a875db9f2e8703875d64782a620f0275d404e013030f038d510d9d13d301459a",
+      "visual": "cc6f794196ad9bdaf0218239ddc399ad8e71f6eed0291d3bcb06a75f0b11161f",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/DropZone.mdx#L99"
+    },
+    {
+      "id": "input/ds-reactaria-file-trigger-file-trigger",
+      "implementation": "5a05a8a2e35b7d9951f77a829aa67224fd939583b36e6267a18d4a5f24c13ea9",
+      "visual": "cfe8bf422db0522cc0ae5895582d7e11dd739641d9f951c39ce8c4917a39d187",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/FileTrigger.mdx#L15"
+    },
+    {
+      "id": "input/ds-reactaria-form-validation",
+      "implementation": "27eadf7dcaa282c65fdf0a8928fb71c1841dc6d0edbe592d2095cd8b06f3e1fa",
+      "visual": "383b6e93f051e366e54de765e436db62ee78e3fcdbef684000897a0ad39a6594",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Form.mdx#L106"
+    },
+    {
+      "id": "input/ds-reactaria-group-group",
+      "implementation": "ed0050f96544be9c2215f354ae6395248b22de62bb4334d5f20d5b028c4df652",
+      "visual": "a006e7a9abb6970eeb71959715ad126cd9a2822cafb46ebde1a6652981d3fb6d",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/Group.mdx#L15"
+    },
+    {
+      "id": "input/ds-reactaria-number-field-forms",
+      "implementation": "9673f18a1b9f315542a966a3f1ff394afd0a6dd30093c204299de36725b72435",
+      "visual": "d4404874c6ad1d65d79af318b054f53ef66f94c8b338179d385d18d66e240047",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/NumberField.mdx#L117"
+    },
+    {
+      "id": "input/ds-reactaria-number-field-numbering-system",
+      "implementation": "a7697ad321851fe14c6fd4eff98bb9850dc2e822e3b36a81032d2bbf01018696",
+      "visual": "807367044fc0fdbb51d95418654079c6afeb44ac75d174dd953c55e2b64658ec",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/NumberField.mdx#L103"
+    },
+    {
+      "id": "input/ds-reactaria-number-field-value-number-field",
+      "implementation": "1ca7782227cca9ee32ea756fb4f2b789a93bf3d1ea808b66e0e831fca68e7fa5",
+      "visual": "8570f2cdb71cfd79907c28c62a885e8e5aba36f502c3a179ce1d6dc774f0d670",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/NumberField.mdx#L42"
+    },
+    {
+      "id": "input/ds-reactaria-range-calendar-controlling-the-focused-date",
+      "implementation": "d8be1283b5e841ab95caafb862011116d82d2b195aeaff829e94b8f0e79159fc",
+      "visual": "cdb2040211de0d8dc3601411d70b06a79e978defd7d113095eb004cd468ded08",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/RangeCalendar.mdx#L249"
+    },
+    {
+      "id": "input/ds-reactaria-range-calendar-display-options",
+      "implementation": "1e49b89ef2bd3220231b694e6d5094091a764d006a597a1c7691c1f0e8521f5d",
+      "visual": "2ee77fc32aaf4fe1234b443e0291f6b9964529ac31783e368e00b0601893e52a",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/RangeCalendar.mdx#L227"
+    },
+    {
+      "id": "input/ds-reactaria-range-calendar-international-calendars",
+      "implementation": "ae840e589e1aaec12ce6f299ed622e20ffbe3617916906cb4c86f9261252ab1e",
+      "visual": "c4500ac58243f631780c550a614e539baf16fca3d36d04ac019cf30cae2a7abd",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/RangeCalendar.mdx#L75"
+    },
+    {
+      "id": "input/ds-reactaria-range-calendar-month-and-year-pickers",
+      "implementation": "9ee181e901e666f2b9c59da20468cba179d53d59851b68f76aaace079d49d18e",
+      "visual": "dfb7f8b493c69fe7b596efa44f98bb15d2815cbf1df97c168dd403ce85ea886a",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/RangeCalendar.mdx#L282"
+    },
+    {
+      "id": "input/ds-reactaria-range-calendar-validation",
+      "implementation": "ec03f50e219b1a0ad573605d3e10a68c48f7f2c2bacfa56d0b69dc07697bd389",
+      "visual": "7fd8b3e2f14bacb6b8f9a56a61375f60b30259a90b2bc639feb443531edc495d",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/RangeCalendar.mdx#L182"
+    },
+    {
+      "id": "input/ds-reactaria-range-calendar-value",
+      "implementation": "16a50c3e1e6f0e657adce603980a6f0ab3818d165c48bd51d0f19f2d73ae73ac",
+      "visual": "477c53abb4fc24a851e3d62997ad9416030e71524ae6d4cb73aa5358c204c242",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/RangeCalendar.mdx#L40"
+    },
+    {
+      "id": "input/ds-reactaria-search-field-forms",
+      "implementation": "8fcf365f518f994e59e977334527101e8cbc5a085c5e449dc94ad938e5b91933",
+      "visual": "0826d204d9757bbf0beee55b642ffdc91dff7ffe19cebaa6b558ed9649d43eb3",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/SearchField.mdx#L74"
+    },
+    {
+      "id": "input/ds-reactaria-search-field-value",
+      "implementation": "fe78dd06706d96c5a93e5cd85a72478b2c1b5c803551df70256cb3ba2fce7783",
+      "visual": "1d116b2bb4fc338a9a2680fbd085eed4b887235d0c3a0648ad660d39b0fa9899",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/SearchField.mdx#L42"
+    },
+    {
+      "id": "input/ds-reactaria-text-field-forms",
+      "implementation": "0bccf289d085bb769fa91a76b11a64760ce2c5eaef006652b7d4c359ff97e95f",
+      "visual": "359a5085cb77e36d3887f19ffabade49610b43ceb64eec19ea61607038ea8ed3",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TextField.mdx#L69"
+    },
+    {
+      "id": "input/ds-reactaria-text-field-text-area",
+      "implementation": "a03a6471facebbb54ce2a5570253fa65b3de3a8456acc9df3023bac9393f7209",
+      "visual": "eaf2dbf467be1e06158e1ae5f81bc786920ba718eb8f001bafdcc95cc8dfa4e7",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/TextField.mdx#L97"
+    },
+    {
+      "id": "input/ds-reactaria-text-field-value",
+      "implementation": "4acb61f246902e2502da96de5d2de182f761cb62e9b48a63e96c0b8a5b959bb5",
+      "visual": "69fccf7b1c7a26eb7cfb39a1096aefab08ae46eb5b5e29561bad1f61680150aa",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/TextField.mdx#L42"
+    },
+    {
+      "id": "input/ds-reactaria-time-field-format-options",
+      "implementation": "4211e82824445dcf4449be842347d5a3dfff287fd1f5020586f1a5d9fb9904c2",
+      "visual": "d924170d363eeb00b9e83fdfc242bff18581903470eccb38d7d4ace0212ac6f7",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TimeField.mdx#L68"
+    },
+    {
+      "id": "input/ds-reactaria-time-field-forms",
+      "implementation": "1073d2cb50a074de102e91a1125f93039a9739922edd717fc2b9a157bc108285",
+      "visual": "4170079ae5165a79e6d903f40b4cfed9668a0210c5ed703bf63ce781a4696936",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TimeField.mdx#L82"
+    },
+    {
+      "id": "input/ds-reactaria-time-field-value",
+      "implementation": "c7ba8fed1b10562b20fcab462495613c49eaa7f7141e6e857ecde28a24a6ccd5",
+      "visual": "f2eb41dcc9e4d7967a7f6ee78a035ff6989a176498d6a2ea1c7e61c4162f338a",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/TimeField.mdx#L42"
+    },
+    {
+      "id": "navigation/ds-reactaria-breadcrumbs-content",
+      "implementation": "6390f0a95d49fdab25564024c806a9593b13b1c8ba005f3236915bda55d4e92c",
+      "visual": "be30eceeba94187f8db6fa358047990d9b5ac48128cc23f1c3db8441afbdbd64",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Breadcrumbs.mdx#L46"
+    },
+    {
+      "id": "navigation/ds-reactaria-wizard-current-step",
+      "implementation": "c178f1ebba07196c8ad7f1158ec995a24e91a698f45705297145e83b516328bc",
+      "visual": "9b36b1e6d8aad87c226a6e7cb8ba35617c8fcff61410b38bc1430fe994ecddab",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Wizard.mdx#L219"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-autocomplete",
+      "implementation": "7cd8f4790c8ae2fcb0826534db701d4a2b4e6623dad0b6130a8255eb626452d1",
+      "visual": "190312b22aa3b48f53d07ed3189e74d2a8335686e5e79eac2ba889bb16854f44",
+      "after": "99e167b1550b0859e06ab539d77d9f6b4dc17e917e8194b941fde51765c6ac50",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L383"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-content-menu",
+      "implementation": "fde081e874345b626ff18f8a98f25abc5b87ee496b6abd9b548c3b451cd8e6ac",
+      "visual": "ca6ddfb5f9e8916f338826587709b7d7a5575567a2059d52b87bd14d6467a024",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L121"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-context-menu",
+      "implementation": "cefc5ab2eeb937dee84f4b5632d2f69128ada33f166370766b77db136e501523",
+      "visual": "0876479b730b632469d5c9f1f9fcd03851f24ba22b819abcede54e9c94a2b9b9",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L568"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-custom-trigger",
+      "implementation": "f5e386f13632b36309fbbf8e70fea315caf5b07a9d8f84d770ba85cef9207aa0",
+      "visual": "9435399fc98bddf37a99531b9702136bc7bb65086dfa8445567e41efdb6d2226",
+      "after": "80dd2328afb984869b1f75b53b3a736eb690e8365ebc023c90fa7ccd10a98624",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L510"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-empty-state",
+      "implementation": "01aef55207aacdab6abc6ab675f35ea05cc13018a87418d49bd480578fbe81ef",
+      "visual": "84f8811d463c0f4a210cf2f87a8cd3627718a92e5ef5e6ad06caa2ef6c460070",
+      "after": "023904a78a943b65a9c6dc3b85fd9bf2a09c8b7c17abf758dc16bb5e76f3848a",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L364"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-section-level-selection",
+      "implementation": "e7dbd9163a04881773cf1cb330d9c00026c84d5dbfbe1e3736e26b8446c39f84",
+      "visual": "759451ef655ac6d6bf60356cf192a4d872502cf62311c8467437a4b20e59240b",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L461"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-sections",
+      "implementation": "1c8f881c0906fdf14e32fef5ae13217f20570b96d10f2cc3758fc68c3fd38cfe",
+      "visual": "9e8a0462e5b44f4ab2946029f6509ea3768b39203575a5c51a93b4f57aef5253",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L194"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-selection",
+      "implementation": "7834cf307837e46d46bc2fceb693b6e45d8f91f1dfc8ccee809689d0f75574f5",
+      "visual": "ff557ed509228d1c31af89eb57d850e033695692e3f1210dd7b2ec918cc22f4a",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L423"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-separators",
+      "implementation": "d8e0ba1ea037838c1bba8519b3e0d8c06d024cff9dde7c447078ede9276004ae",
+      "visual": "84f8811d463c0f4a210cf2f87a8cd3627718a92e5ef5e6ad06caa2ef6c460070",
+      "after": "3c07a67e96ae0113fa88e3570305df5c115d7f280bb45fe74d61c463449cc28c",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L259"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-submenus",
+      "implementation": "799713cd62b427ac6f30fc2e321b7b7925670105642c47dd2aa8d2983ca9bc84",
+      "visual": "84f8811d463c0f4a210cf2f87a8cd3627718a92e5ef5e6ad06caa2ef6c460070",
+      "after": "a932ad09ad90dacc0051b7183b3e42d1cb9c39a6fb7af5e83fbac024244ce401",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L224"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-menu-text-slots",
+      "implementation": "28be2712e11ea1bfbf4ae23fe55b112e9e2efe455dea2c8d1547b025073ecb4d",
+      "visual": "9ce80aedccd15e33ac2acc901240c47e3f3b208b36694ede760fd686c8ff4e03",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Menu.mdx#L156"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-popover-custom-anchor",
+      "implementation": "a4660afcef467e04bf5b712ef76055a0e0be539e9a0ddd511126ffff20676225",
+      "visual": "3697a03464bcd3ba7913aa974b7bbeb1504de700be8801107d7b614b55f5c34e",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Popover.mdx#L114"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-popover-custom-trigger",
+      "implementation": "d0bed9c3245ca7a8e66fac0acae7f9b4fb21ae64692610fbf335973421dd06fc",
+      "visual": "9435399fc98bddf37a99531b9702136bc7bb65086dfa8445567e41efdb6d2226",
+      "after": "074244ad50cf5d43f87a7130e1b7928fd8e05dbd405be949d526210bb66fe34d",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Popover.mdx#L82"
+    },
+    {
+      "id": "popover-menu/ds-reactaria-popover-restoring-focus",
+      "implementation": "a495700de364a95def53a9c64599c079e28edc17a023241b76c73ac19366402b",
+      "visual": "d6b524409f7fb43ead64a084fa8aeb6d9259e1742925f8d5ca5fddcc32200c31",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Popover.mdx#L146"
+    },
+    {
+      "id": "select/ds-reactaria-autocomplete-content-list-box",
+      "implementation": "5fec4c7c2ea12d9bf45e1864cf54f19b0a5aa37d28c1a7c4adbfe8ab5537a328",
+      "visual": "b10474978f939db1994ded3362e80a64c56d0e2e29a6942f064012e79a87438a",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/Autocomplete.mdx#L264"
+    },
+    {
+      "id": "select/ds-reactaria-autocomplete-content-select",
+      "implementation": "4d69750710bd9e111b9533d31ba477682fffeda4fd7c4e6cf259da05807f4bd4",
+      "visual": "70c3db52a712aa0f73910e9d9c2eb2a1d5aa9ddb2d0d949e9d1157e51e3993ac",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Autocomplete.mdx#L166"
+    },
+    {
+      "id": "select/ds-reactaria-autocomplete-content-table",
+      "implementation": "3db14fc864dff7af16b2429d12751bcf34864b62e51ba56b3dd8cefb59357c6c",
+      "visual": "f0c167e42282f1ebb115375a87cc0b61d5b2f6f5a0593e0eb4d7e3205ab94ce4",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Autocomplete.mdx#L603"
+    },
+    {
+      "id": "select/ds-reactaria-autocomplete-content-tag-group",
+      "implementation": "d21b0c30d8770eec7efeb98dd4d0f454542747084f1090892015d347bf452bf5",
+      "visual": "f0882e18b0168c86b8a1059e7d93ee30658372b39125470181846cff8ac195f9",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/Autocomplete.mdx#L301"
+    },
+    {
+      "id": "select/ds-reactaria-color-swatch-picker-value",
+      "implementation": "6253192f404a09c1ba4fe9153188bfc7ee23fbd61a3b39e567624d268191ba36",
+      "visual": "acb048c5be823b8a95370f580cbb7e88b6027aefb4580a0078259f327883497b",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorSwatchPicker.mdx#L51"
+    },
+    {
+      "id": "select/ds-reactaria-combo-box-content-combo-box",
+      "implementation": "60c1f13667b036ad715e67684a5403a6925170295d880c1fc278e375ed85cf5a",
+      "visual": "2b66c267421a558be87f8473f345daf30c7fdf9f7ad8f911b3da40f3fa728277",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx#L64"
+    },
+    {
+      "id": "select/ds-reactaria-combo-box-forms",
+      "implementation": "aa7e25459437985336dd3d305387c9f5b8663c08885a88f2c5b0d601a399ae9a",
+      "visual": "f6353c80af9b0ae8a96843276a42e59a09b4a277ef24119be4e664de7ba8ecb7",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx#L399"
+    },
+    {
+      "id": "select/ds-reactaria-combo-box-fully-controlled",
+      "implementation": "481fe3f896be01e6c7755d71afe5931d79403a3792c732fceccdf1c213a42fe8",
+      "visual": "d2d17385b8426b9f322f2755428b66c17b4d2c530c629473f162c5c6959fcdee",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx#L293"
+    },
+    {
+      "id": "select/ds-reactaria-combo-box-input-value",
+      "implementation": "b53f9ec1dcab62e9f5391447a34cbb7e03e380f78ed3d77e466606eaabf22443",
+      "visual": "05365a162e2e565728cbfa2613cb4786aadc93efec0029acf5f50cd6f85f44fe",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx#L257"
+    },
+    {
+      "id": "select/ds-reactaria-combo-box-popover",
+      "implementation": "78a813add8c76a5a3edb9792e154bf7f5e38f662af90a0cb7c8d84b20bdfc3d8",
+      "visual": "30b7500e67cfedbd26c0592a8878a88dbb84ec1e1c1a4bd4049bcd746e9e9b2c",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx#L435"
+    },
+    {
+      "id": "select/ds-reactaria-combo-box-tag-group",
+      "implementation": "699a83c5fc95d33f149606ef2150fc487b31a9f1ed1fa481397185af32d8c4b9",
+      "visual": "6ad37758b91ac09f2aefc8dd7963082772d4c4245171171edd46aaafabfece7a",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx#L120"
+    },
+    {
+      "id": "select/ds-reactaria-combo-box-value-combo-box",
+      "implementation": "6221f38ef4430f2a315c4c07b11890fb9683348fa89c9a981af6a23fd8ae2e80",
+      "visual": "c61b61c5c8754f9c13db61baba6f3091d2c8995140021cb879c24444f4cb5b7c",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ComboBox.mdx#L222"
+    },
+    {
+      "id": "select/ds-reactaria-list-box-content-list-box",
+      "implementation": "9397999b62ea05f1cf21ee71eef332068c170e4c46caa0865f3affbf912f06ca",
+      "visual": "ae383fc92e6eb84c025c3bf47687328cef8898d79d8d06eda574ae31e240a31e",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ListBox.mdx#L57"
+    },
+    {
+      "id": "select/ds-reactaria-list-box-drag-and-drop",
+      "implementation": "c18823c63f6b8becebbaa85b0660e7b9dfd30819f9276ab28a546d9cb1dd71d1",
+      "visual": "9404fd36b785837e64b58a2123a4453f844152a1611c914ebb78001577a83d1b",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ListBox.mdx#L353"
+    },
+    {
+      "id": "select/ds-reactaria-list-box-empty-state",
+      "implementation": "65656f6f800fc1019140a9f82d88d23ed588cacc1c53967ee42819179b0df908",
+      "visual": "38b3ee2d090c16054293bf65b38cd6bf5eeb11a42f27e8287516060a3bab9c93",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ListBox.mdx#L232"
+    },
+    {
+      "id": "select/ds-reactaria-list-box-layouts",
+      "implementation": "62a76d2ec0e8fa488b704fc4bdb21756eddbe81305b8300423db86415dd55948",
+      "visual": "61028cdb9af6a473d59b9cc34115a143ba2151e5187e491e02984963ef49ee70",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ListBox.mdx#L284"
+    },
+    {
+      "id": "select/ds-reactaria-list-box-sections",
+      "implementation": "38eb0f10ec3c68aa0d8aad24bba5e99a3f79ed93fe29b3b3b488f9cec9cbe016",
+      "visual": "a2cc8b5122ab808037aa181ae361ff53a744e85a5c68a895ce0a5feede733aa2",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ListBox.mdx#L119"
+    },
+    {
+      "id": "select/ds-reactaria-list-box-selection",
+      "implementation": "a065ff81ca3ac5eb9adf34e924f8e16321ec9f05dc386d80e3c6e1aff6e454d3",
+      "visual": "95092cee88ffeb71fe2e7955ed8dd8ac58f0e6f105ae00f11c1320f2780a6e5e",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ListBox.mdx#L247"
+    },
+    {
+      "id": "select/ds-reactaria-list-box-text-slots",
+      "implementation": "3c8dba093da93759e69d0a274d04951e7be255572b3f142720db901052db4396",
+      "visual": "6e137efbfd14b0c40361b7774da81b668b44ae53e712c99f9bf0f1791b1a82ac",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/ListBox.mdx#L88"
+    },
+    {
+      "id": "select/ds-reactaria-select-autocomplete",
+      "implementation": "8d15c6cf8ed10712506b1dba6377de156c69638e183034110efd8009935adee0",
+      "visual": "dbd74241c39ee47c3c16404bb7bda678751e43637a7d43c03f522023c45d6dd5",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Select.mdx#L109"
+    },
+    {
+      "id": "select/ds-reactaria-select-content-select",
+      "implementation": "ecf25726a5ed21331115953ceaa0b940b900dce17b71911013355357b15ac967",
+      "visual": "f3606c3296c198ba0982b5ffbdffd4297469b1d7ebf2f9dbd82329ca0dd5a89b",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Select.mdx#L58"
+    },
+    {
+      "id": "select/ds-reactaria-select-forms",
+      "implementation": "16abf97cd332020c658ecae69f93d32ea29975973d65242d4c2166c745a69329",
+      "visual": "a9a484e56862b71dd0beca4e7eba8393890338b1d88bd67e64f781a32ea69781",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Select.mdx#L313"
+    },
+    {
+      "id": "select/ds-reactaria-select-value-select",
+      "implementation": "5f8f0ef6917940ebc871c8f80b7e0fbc32350b28e67a8e7e7f0939cbbad92148",
+      "visual": "1ed8b74b5d2682b1ba7c9cb8d57e02454d20c488827cded53d566af69e854880",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Select.mdx#L277"
+    },
+    {
+      "id": "slider/ds-reactaria-color-slider-value",
+      "implementation": "0a001fd136a6b6cc73ea46baf74f5c172e6e673cdf12b0bd1176ef7254594ab7",
+      "visual": "add28b05af6950ca4b2480861a02d5cdddfe4b51d4f68b5daa54217a9164eb72",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ColorSlider.mdx#L44"
+    },
+    {
+      "id": "slider/ds-reactaria-slider-editable",
+      "implementation": "41efd0e32cf000619c182f76f8877931e7a11d7f274ef118a447ca1732f0bc88",
+      "visual": "f4c294e9828200d72ce9fbfdb17dbbc4145bd69803cf42afc3a7d8592c3d2166",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Slider.mdx#L106"
+    },
+    {
+      "id": "slider/ds-reactaria-slider-multi-thumb",
+      "implementation": "153e1d39c6dc94df5d83345b0bc79d44e0ea81d161fa07ecf017d2ad2484a2f6",
+      "visual": "be7b2f57e770a53b4da50c929c41c858a75d91927e19c01219c19cc175200d00",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Slider.mdx#L74"
+    },
+    {
+      "id": "slider/ds-reactaria-slider-value",
+      "implementation": "dc811efc0136dfe9d3368d3aa3c72e2b9125dc73becc7451e60aa65f6e5f1304",
+      "visual": "051888f06807a576230ec94c362d3a0159852ee24bd67022d3346ccf9e2a581b",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Slider.mdx#L43"
+    },
+    {
+      "id": "tabs/ds-reactaria-tabs-content",
+      "implementation": "a3ef2f91a1ee7d1fe9fb13bce3304b41a938de9e6fe4b0274f2f6ddee3fe5556",
+      "visual": "d173e3df511158a8a4208a3c3abe8724e7349d06b5fff80b0efd16ac21a1eb28",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/Tabs.mdx#L119"
+    },
+    {
+      "id": "toggle/ds-reactaria-checkbox-forms",
+      "implementation": "c9d8321610eed4e75c4db4835de639325502863dc32fdc05f001cc4b6289cd83",
+      "visual": "d064030ef08a199f054014abb7f5e4a6d7dd1783f56fa2d6bd0a6a131e47e102",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Checkbox.mdx#L72"
+    },
+    {
+      "id": "toggle/ds-reactaria-checkbox-group-forms",
+      "implementation": "d6ed1002b3af3da73d2678d507bbbac171c116e6e2212a4e185eb057c0d3f4f5",
+      "visual": "af98b1e3664c37c134327f50dd9510438dbd1011a9c68584d26a65590c22d837",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/CheckboxGroup.mdx#L106"
+    },
+    {
+      "id": "toggle/ds-reactaria-checkbox-group-value",
+      "implementation": "1b325169246350d634beac4a092c4cfcabec717ac769b22fc687ebf5315867b4",
+      "visual": "f2bf16ed396b60771477c5d2ec660a4ea5369e6c27119960cc657c5645cee79b",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/CheckboxGroup.mdx#L75"
+    },
+    {
+      "id": "toggle/ds-reactaria-checkbox-selection",
+      "implementation": "fe1ddc3987ce24f5438b43a4176c86bd4df7149781dd8c2902e626ba258131aa",
+      "visual": "79f23974a102a90af8e1fa10268985e23a882633fb730a197d524e9d4414c391",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Checkbox.mdx#L42"
+    },
+    {
+      "id": "toggle/ds-reactaria-radio-group-forms",
+      "implementation": "9faee6191d186a59f963cacf2b153a1e8a506eaaa119a47e67d463536613f039",
+      "visual": "29532a7598eaf0f3b3fe0ffbbf17242c80f03b253b5249a9fbb5f7270a0a5955",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/RadioGroup.mdx#L103"
+    },
+    {
+      "id": "toggle/ds-reactaria-radio-group-value",
+      "implementation": "d9f3aeea04275ff4ad27594df7877ea35c6a0df406afe5b174c6cf48de816357",
+      "visual": "5304d9ce411e6e01d3c176a6211e490e6b563f29a830d9e19d45daa0c2d39e90",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/RadioGroup.mdx#L73"
+    },
+    {
+      "id": "toggle/ds-reactaria-switch-forms",
+      "implementation": "94a0639bd30cce84f65f8953f39066c9f31f435dd17248af7de0d66691dd640f",
+      "visual": "4cc9ee940e7fbdbf0061fc316ff1f09645fcfc52ff451995e9a97a1117706166",
+      "mode": "presentation",
+      "file": "packages/dev/s2-docs/pages/react-aria/Switch.mdx#L71"
+    },
+    {
+      "id": "toggle/ds-reactaria-switch-selection",
+      "implementation": "e13dcd28003a59353455c429034be87c048a6ff8051016817fac9ccce3ad44c2",
+      "visual": "1024b8dac43ac45722841585f7e0c3a012a89211bfeda8f6a5047accb4219850",
+      "mode": "rendered",
+      "file": "packages/dev/s2-docs/pages/react-aria/Switch.mdx#L42"
+    },
+    {
+      "id": "toggle/ds-reactaria-toggle-button-group-animation",
+      "implementation": "48b044069d1579e81222e1ab321af71146ac84cbc531e36311e73cfbdf693962",
+      "visual": "11deb12eca4d17494db14a6755bfbc24a48295a84c87930006ff4d64d4b0ddfe",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/ToggleButtonGroup.mdx#L90"
+    },
+    {
+      "id": "toggle/ds-reactaria-toggle-button-group-selection",
+      "implementation": "c017e1cded5b2921ec047f7b33d38fd6b1833f9e46ede1fd582e116f2509249d",
+      "visual": "f29a44eb48d787370a5ccb2d6efe87a0357b483a5cead4c8c165d707486b0ea4",
+      "mode": "observed",
+      "file": "packages/dev/s2-docs/pages/react-aria/ToggleButtonGroup.mdx#L46"
+    },
+    {
+      "id": "tooltip/ds-reactaria-tooltip-interactions",
+      "implementation": "cb91ebc14ae650982367bbd6f65e0a47c810adba0180617c874e957fa221783a",
+      "visual": "1e3af942524239d8676978e040710f6a49a0077eaf4a6dcc3b871ea4d433327c",
+      "mode": "exercised",
+      "file": "packages/dev/s2-docs/pages/react-aria/Tooltip.mdx#L70"
+    }
+  ]
+}

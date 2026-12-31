@@ -1,0 +1,832 @@
+{
+  "system": "carbon",
+  "source": "carbon-design-system/carbon",
+  "revision": "8d12690183204c70a3dbcad291e1871f3fe7bb37",
+  "candidates": 164,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-carbon-tag-dismissible",
+      "implementation": "c56db9128cf1440b7bcc34d59b49c082a545be2ac7f96ef37e9d4aefed6acc5e",
+      "visual": "b51d00b0ec057d6cd425f3af1398eaedaaa4881ceed6456f82a92034ff131f92",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/tag/tag.stories.ts#L109"
+    },
+    {
+      "id": "badge-avatar/ds-carbon-tag-operational",
+      "implementation": "10bbe90360947acdfda7e8b378073dde31ebbe9f95ecbe8f671de6d4f4595ffe",
+      "visual": "1f81011b26849ac8e3d0e301170b91bb5b1ceb2fa3fda4de3c03c96527d377a7",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/tag/tag.stories.ts#L292"
+    },
+    {
+      "id": "badge-avatar/ds-carbon-tag-selectable",
+      "implementation": "fb19f3f25ee820c269ce62ebcb32043249d5041a0c4b86650eb648e47105f359",
+      "visual": "8ec69626838dd09bd7e5376d0bbc5da55adbcc7142c2027a8216de68d321ba11",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/tag/tag.stories.ts#L238"
+    },
+    {
+      "id": "button/ds-carbon-icon-button-default",
+      "implementation": "d2c733058008578e2f431a758227a74bf02254521ca095351c7384376d297171",
+      "visual": "d6faa7e9c2858acafacbb2c096f1f6899eb67b448daa6f927027e8e84ed76d80",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/icon-button/icon-button.stories.ts#L111"
+    },
+    {
+      "id": "button/ds-carbon-icon-button-with-badge-indicator",
+      "implementation": "a574bc524e9f77c5f6cab1eb50d6b671d5cd99c6be4dd2e6126725633d8e2cea",
+      "visual": "f1725bf67644f8b2851926414b366ae59647a8dfddd30cc24ca5488d2b9d5efd",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/icon-button/icon-button.stories.ts#L146"
+    },
+    {
+      "id": "card/ds-carbon-code-snippet-inline",
+      "implementation": "fe2c7dc40942be91727d29dc20281dd27a62968cec2baa16974b67e2a827b589",
+      "visual": "8dad81ddbaccbe53b4c970de03092d70c446a78ebc2767cb312cac495f70d4e4",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/code-snippet/code-snippet.stories.ts#L128"
+    },
+    {
+      "id": "card/ds-carbon-code-snippet-singleline",
+      "implementation": "f8c3b9d594623f7b37f7cd108cff747a90f948cd1f8e866c76f4cada02dc7a26",
+      "visual": "00e84f07ab44abe77a32be8b1156ad38dbe8d2fcaf3043e789e35e789fe91def",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/code-snippet/code-snippet.stories.ts#L380"
+    },
+    {
+      "id": "card/ds-carbon-combo-button-default",
+      "implementation": "d4ae7883bc713241d1f2e38a2e222a97c386aa9a7f4b5eb4f848af99bca3fdb7",
+      "visual": "46eaa7b94b176fe2a441800e4cbf9a1f96e7f59d8e552e49fef03371934e09f2",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/combo-button/combo-button.stories.ts#L105"
+    },
+    {
+      "id": "card/ds-carbon-fluid-password-input-default",
+      "implementation": "25594e9827ccf3632ef4af5b596d3ed73b74f948b3d4ba2a8c4f3519bc7df61b",
+      "visual": "6443774a6dd5d366ac73e78b77bf18db4701110c893fa047c54668639e8d6a67",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/fluid-password-input/fluid-password-input.stories.ts#L122"
+    },
+    {
+      "id": "data-list/ds-carbon-accordion-default",
+      "implementation": "b09f4107b5e5bd63c75d42c97451577b556c1b7ac5c908095ef0ac91f3408256",
+      "visual": "feb542abec88f1298bc8f8fba3f2038a011379766e507222b64f2effc0a8b2c8",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/accordion/accordion.stories.ts#L61"
+    },
+    {
+      "id": "data-list/ds-carbon-contained-list-default",
+      "implementation": "57d33b0bf7eaaaa3ef20c24b28f4e5ba25effb8ef5e271ae23190009e734c1b0",
+      "visual": "c38725f14b929bb4a8ff839c9d5b6ba21c0e9d327c0f0d971b4721f245c1eb4c",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/contained-list/contained-list.stories.ts#L95"
+    },
+    {
+      "id": "data-list/ds-carbon-contained-list-disclosed",
+      "implementation": "32a87885d7b7dfac91528d58def1eb7286dd587c1a7f6d3deec81c0c4c380f72",
+      "visual": "757a0d3b5906ea7e267adf6272a0f0de5fa830cbefc317a709530294ebf83377",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/contained-list/contained-list.stories.ts#L120"
+    },
+    {
+      "id": "data-list/ds-carbon-contained-list-with-expandable-search",
+      "implementation": "20d530471803399b3a6159bbfd5727db967fe1ccd98a827a8a7c5b04a762351a",
+      "visual": "de9019177ba9237f2d6d4c77bbd86100832873b49d3cee4e0e0c5aa7c2739cfa",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/contained-list/contained-list.stories.ts#L225"
+    },
+    {
+      "id": "data-list/ds-carbon-contained-list-with-interactive-items",
+      "implementation": "b160d7c3b786afef57554b918013c0c59d998e2ad5b558be1429f0b70304822f",
+      "visual": "1d1c0f36f44d6e79993d2026faf285eea36a15508554d13266217aa03c5acb07",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/contained-list/contained-list.stories.ts#L155"
+    },
+    {
+      "id": "data-list/ds-carbon-contained-list-with-interactive-items-and-actions",
+      "implementation": "457e53776d731b93e99764dde86392ffb9ccbf17333ef066b41bdeb9a66bfdf8",
+      "visual": "a0febe9cc9e3f92d18fa81e5b5ec341354b984c6ddf2af0faa03339b814daeff",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/contained-list/contained-list.stories.ts#L303"
+    },
+    {
+      "id": "data-list/ds-carbon-contained-list-with-persistent-search",
+      "implementation": "786f3457ccc6d038b8b73623faa1007edd94f7c8e2dfce0f4f0181663d40c4d0",
+      "visual": "6952dd7dd7d6805a3295e89edfec2a5c7cba9c7b7225be16889106a659e09ac5",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/contained-list/contained-list.stories.ts#L265"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-ai-label-ai-label-with-selection-and-expansion",
+      "implementation": "834ce9979e0743a72893808b9feda9747fee67754465ca401e0d69c3d848ab1a",
+      "visual": "dea41d64872d6b04c5319f08df6db26c0b694c8fe43dbdc8a14d8a08f8b55a44",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-ai-label.stories.ts#L415"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-ai-label-column-ai-label-sort",
+      "implementation": "049ea1c073b63d4af7823e80c317c279bbfe24b83dfb819b1b0adb2fb691b69b",
+      "visual": "c4f7fa5b84e3a49a91ea9324ffa0b8b94e1a7b2c3f1defd4e24ba900ce0861af",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-ai-label.stories.ts#L537"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-ai-label-column-ai-label-with-selection-and-expansion",
+      "implementation": "69a54debe000d46a9d7ce7d370462046361a29bd3397a25fd0d9be0c4155b2d0",
+      "visual": "d0a13b60e527922a322826b36d6cf2e0073e1c27ee49e366dd55df6d718666d6",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-ai-label.stories.ts#L631"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-basic-default",
+      "implementation": "a07e10b1363fc59e36824c187d1d8e19a2b1d0a16d11adc5aa95cbbbc0cf74be",
+      "visual": "4f1c9416950cb38212e58c2ac98e460995046fd9fe92dd23c3a566869edce25f",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-basic.stories.ts#L48"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-basic-xl-with-two-lines",
+      "implementation": "5433f7a93a31c1d872c594ae2e2e96c26aadba8bddba38c7fa8fe39d903d3244",
+      "visual": "a583b8980ad35b25bc340778643b13280d2e14ced9b3a6d229bda986a57826e3",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-basic.stories.ts#L121"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-expansion-batch-expansion",
+      "implementation": "b36fffe58a18af7c75f46b4c2005ab21c1174f7798526b64bdd3b350608d8abd",
+      "visual": "a9755267dea1c0ced5148f1b89a1b73d7eba11ad91df4a634381e7c403f55b87",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-expansion.stories.ts#L167"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-selection-default",
+      "implementation": "7c7ea5706bb7613ad3c7d9da88026c46f9a981ccfe1f45c4e8be9f0d3527f4d3",
+      "visual": "d12c003f1c7639f39627f98dd48c7be294a16090bccbbdab1038b53d48d29e3f",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-selection.stories.ts#L59"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-selection-with-radio-selection",
+      "implementation": "d2063c93fddacf71c1d79f3b1c786969c165f62c83d3b87ddd3bdb45970a3acb",
+      "visual": "d7cc22b4fff44a4289dd38e783f52edb81e472347ac07417e09f05478283ba01",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-selection.stories.ts#L150"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-selection-with-selection-and-sorting",
+      "implementation": "6934b83fdebf872191701c7efa67b866ebed079a130adfcb9fd50863299a7f43",
+      "visual": "3125366aefffb3615191b1831436ed19205ef442f9f58079787c7f3964980ae3",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-selection.stories.ts#L245"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-skeleton-default",
+      "implementation": "7b2d4fca54b98565a4bb6d8b15116bab83df6288b99faa34114f4725e4a20edc",
+      "visual": "f6464f9ed6c6a5004442bb8cf905ee48919c1adcad9a195d4e4b1f96e146744f",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-skeleton.stories.ts#L65"
+    },
+    {
+      "id": "data-list/ds-carbon-data-table-sorting-default",
+      "implementation": "7818ce90fc5af7aea62fbc50d7bd8fba789461c723b15fc9dbfebd6158f84d86",
+      "visual": "5d5e302c89672056d29274fb94d5588f5523ce2aede243717205f630940a3872",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/data-table/stories/data-table-sorting.stories.ts#L54"
+    },
+    {
+      "id": "data-list/ds-carbon-list-default",
+      "implementation": "9c63c1e1aeb0b975577fe2f584cbc897ee86a2ef0f6fa089936a60293514b5d0",
+      "visual": "6c59d38cb00cd486f4ac520a68beac23cb101ce4c48b8bb478e43e8c5477a283",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/list/ordered-list.stories.ts#L34"
+    },
+    {
+      "id": "data-list/ds-carbon-list-nested",
+      "implementation": "47371808d32aa94d23f10cf4df24066f09b23f72b0c1b32521fb2c65c10ad38b",
+      "visual": "ad5c5ac72104c4213c5cc44f21c7eb6e77278e727843095075ad3cb65ac579a2",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/list/ordered-list.stories.ts#L96"
+    },
+    {
+      "id": "data-list/ds-carbon-structured-list-default",
+      "implementation": "e15c92e54b8302b8dea1b31da19a3758b4bbd3716013672e24decce2c0ba9890",
+      "visual": "8efa7b607ce85318e892a83af5881b590e3b55c7463b4e9e9e6569663aa17161",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/structured-list/structured-list.stories.ts#L68"
+    },
+    {
+      "id": "data-list/ds-carbon-structured-list-selection",
+      "implementation": "76bb1f3e5436dd8d21c62b693957edd67241a52136e9d8f40ae1689e8e8d8750",
+      "visual": "3902b565ca703cfb4f753564139168e66277072158c59761cb1f1ef1d14bfa77",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/structured-list/structured-list.stories.ts#L124"
+    },
+    {
+      "id": "data-list/ds-carbon-tree-view-default",
+      "implementation": "cb8d2e586d04080f1c57d68bc946b6fbedee689be4e3af8947c0f92b1adf17f0",
+      "visual": "cd02555ab534dc1807410b9c34bfde4aa1c261a9e878e89dd0124cf2f569a59b",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/tree-view/tree-view.stories.ts#L51"
+    },
+    {
+      "id": "data-list/ds-carbon-tree-view-with-controlled-expansion",
+      "implementation": "32f95927b017bb26dd9dd468fc6d4440a25a39b18995359ceff0623b08d94087",
+      "visual": "9ad517eef23124ccdf64352d74138d97656372db0c98a1758decd4e49a006d26",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/tree-view/tree-view.stories.ts#L92"
+    },
+    {
+      "id": "data-list/ds-carbon-tree-view-with-links",
+      "implementation": "db8a2c0cd04699309838770bd3e3367347a082c6b1a62d303d642d3416ae997b",
+      "visual": "ef62d64c90b57c16904f5d70b408395e510ecb799e544a6ed95cd8e337bf4f33",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/tree-view/tree-view.stories.ts#L223"
+    },
+    {
+      "id": "dialog/ds-carbon-dialog-modal",
+      "implementation": "34521368b185c9ffd8c3127835c8cd11692cd65e9a6b78d3712d933567032e62",
+      "visual": "f570bca4080d3d18e601215dc1309ab6b791c753c71d7e226c873caf8d044486",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/dialog/dialog.stories.ts#L93"
+    },
+    {
+      "id": "dialog/ds-carbon-dialog-non-modal",
+      "implementation": "a37695cb64dd3df6d37e8fc760dc22b0cee9cd1f9093f866fce0306b9f75d44a",
+      "visual": "3c507f49763f091fdb273dfd3017cde13d0cd974b466755fa560d03b0649f6bf",
+      "mode": "rendered",
+      "file": "packages/web-components/src/components/dialog/dialog.stories.ts#L187"
+    },
+    {
+      "id": "dialog/ds-carbon-dialog-passive-dialog",
+      "implementation": "9ab49429be1df4a6369f7e3e9284ed0a10c50650c05a621e6297639f1aeecee9",
+      "visual": "e9c9232fbd149561b0f8002dc1e5a27fee8ae46bd9eb691a97dbae04d84ee06d",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/dialog/dialog.stories.ts#L245"
+    },
+    {
+      "id": "dialog/ds-carbon-dialog-with-scrolling-content",
+      "implementation": "b6435021cde3c983f1872454a9b5a28368647fd8fc1067077d974246008136c3",
+      "visual": "9ce801da93d53cad595539593e9bf2e7edbb18ebf9c2bb8768718ff8a2b8aadf",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/dialog/dialog.stories.ts#L276"
+    },
+    {
+      "id": "dialog/ds-carbon-modal-default",
+      "implementation": "416808fbe305ee2f2f95adb3ead334ea000c40023b691ae375f272fc96feb589",
+      "visual": "10c2a84b00e99e2106709b4b6b2d852445fe14c65daa9ced5f745e33da7589f0",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/modal/modal.stories.ts#L143"
+    },
+    {
+      "id": "dialog/ds-carbon-modal-passive-modal",
+      "implementation": "990c4b056d6ba38218b5c22c7175bca1525601c6623f04d41226622a92763947",
+      "visual": "54d64e5dccb34ea289de5322277d278886cb500a88bfee3a7da66bb94122b7b9",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/modal/modal.stories.ts#L481"
+    },
+    {
+      "id": "dialog/ds-carbon-modal-with-scrolling-content",
+      "implementation": "5024728a64dc3b698e0834797cc247cd4bca8e12270cb0e03bd6713cb6472e53",
+      "visual": "ccde087c8f35ed3180aceba7573fc4848e5897146a026d926fbc9a0a27b8abcd",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/modal/modal.stories.ts#L731"
+    },
+    {
+      "id": "dialog/ds-carbon-modal-with-state-manager",
+      "implementation": "0162a501160ae2b927f0523c1fae247f3d19f725ea515a3d9cbf47a03bf85726",
+      "visual": "ed6fe441f255793d4bc357eb64a22239cadbbf6225fa736a6abeed8c6d614775",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/modal/modal.stories.ts#L864"
+    },
+    {
+      "id": "empty-loading/ds-carbon-inline-loading-default",
+      "implementation": "3f329464eac2b7c92e040aa7d1f8a916f4f8ff9990f756cce819f39ea9ca5a32",
+      "visual": "d096fd25bb7dd3f1b887b6a25cd6392706d16802164da34780fabdeccc94ca82",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/inline-loading/inline-loading.stories.ts#L46"
+    },
+    {
+      "id": "empty-loading/ds-carbon-loading-default",
+      "implementation": "be3cd55b8a5cd23a897bbb9d70b4bd830433eeb6f07239ea596f642694030763",
+      "visual": "c7a11e53d59027ad71ffe1af7c65ae577850fef4955e27cc2bf0a48ce73109b5",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/loading/loading.stories.ts#L37"
+    },
+    {
+      "id": "input/ds-carbon-date-picker-default",
+      "implementation": "2eea135de9a1460357a449cfa13cabaf1b7cceaa5c4ba8f8f4e1087b9325176c",
+      "visual": "2301f2a4ecc5a7ba05bc971f6d8f4b2e11b6ab9b432c967177569f98e17eb11d",
+      "after": "a9d9e8c74c6e58d99fcb5c42da09a6f75c88066c75f4c563691200788740b783",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/date-picker/date-picker.stories.ts#L106"
+    },
+    {
+      "id": "input/ds-carbon-date-picker-range-with-calendar",
+      "implementation": "4fd57248cc5a52ab01e1cc7ccdaf7a40684f2dd202bfe9a965ebb6d72365a7a5",
+      "visual": "bcaa3de7b57795355b88ef0bd8021685edbef5771e1a0a4d952a6930ebc69f59",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/date-picker/date-picker.stories.ts#L181"
+    },
+    {
+      "id": "input/ds-carbon-date-picker-simple",
+      "implementation": "22ec9616730bd235cf855f68645638764764160e45c2ab39a2701f6261ac0414",
+      "visual": "e7c9c247f5130f0fdc79d1d0bbcc06b6330fc6a72fc0f7be3b0978fdf8e066d1",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/date-picker/date-picker.stories.ts#L289"
+    },
+    {
+      "id": "input/ds-carbon-file-uploader-default",
+      "implementation": "74525407ba59fc3540ca983ceb61aecc11d5d1165c54e04caacbfe005c6b4cec",
+      "visual": "fa7ea4c36e99f5ca750b1c218425256b491a076c38702d184c5b93d8c3e20c73",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/file-uploader/file-uploader.stories.ts#L172"
+    },
+    {
+      "id": "input/ds-carbon-file-uploader-drag-and-drop-upload-container-example-application",
+      "implementation": "420d4c81be6978f9f4600dec5e0fb6ba180c52b6873d32383e377a85a66a93ac",
+      "visual": "6c0e5bf6f0c94677dae67d36086dbf68e34bee53352d5ab0ce9e5a992738df96",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/file-uploader/file-uploader.stories.ts#L208"
+    },
+    {
+      "id": "input/ds-carbon-file-uploader-drag-and-drop-upload-single-container-example-application",
+      "implementation": "9d69f70842be882b8b6e72b9b6c05b08e195a9c18cae7b2e352a1c1dbe400827",
+      "visual": "a2767741ae6b7a1cbaf50a53fad63124ccfbe3123ac458545c6c37958e724013",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/file-uploader/file-uploader.stories.ts#L239"
+    },
+    {
+      "id": "input/ds-carbon-fluid-date-picker-range-with-calendar",
+      "implementation": "e4cc6b205b50860a3b94a567a7d7dac6ad550250b44e65ec3db244dde6543eec",
+      "visual": "e0a85321b7e31c6480336cec6ca80fe48607f0bb862abe005a8520ec2a7fb7bd",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-date-picker/fluid-date-picker.stories.ts#L117"
+    },
+    {
+      "id": "input/ds-carbon-fluid-date-picker-simple",
+      "implementation": "33df5a194dcff9eaa1a834b7c2efef2c91d61289cf4f90fd02f6d38ae846afef",
+      "visual": "514dc8ac016921094fdacbf23634d6820b85d1735a042a650eb29f6b9356b17f",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-date-picker/fluid-date-picker.stories.ts#L51"
+    },
+    {
+      "id": "input/ds-carbon-fluid-date-picker-single",
+      "implementation": "3357b1f8d44db6345d453c13b8b3e1d6347b05e1e3324a50c6be19ba7c778f86",
+      "visual": "4170e51ecf5b9eae86e030e2d55c9a694e8f957a3fb1c6912f7f2951dcb16533",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-date-picker/fluid-date-picker.stories.ts#L87"
+    },
+    {
+      "id": "input/ds-carbon-fluid-number-input-default",
+      "implementation": "4f0445ad76d439e5f76f43087ddbcb7e2efedba00823aac5ce5dfd3f0528f00a",
+      "visual": "582e706e7b61f2912180d4462f8cc287946ae7a2ad0fc5dbc7651d1c300d58f6",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/fluid-number-input/fluid-number-input.stories.ts#L124"
+    },
+    {
+      "id": "input/ds-carbon-fluid-number-input-default-with-toggletip",
+      "implementation": "884b45fe4ee92096fd75979558b73bafadd289a4e95766064454e3122a819536",
+      "visual": "239b6618e0de3765503e87a8fa823d26f1a856e7b1c4641be79b0cb2fd22b613",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-number-input/fluid-number-input.stories.ts#L178"
+    },
+    {
+      "id": "input/ds-carbon-fluid-search-default",
+      "implementation": "df09731072cf5b18414bb9543584ea1c47d9b4791738cb5f77313fea7c260e00",
+      "visual": "31bed9ab222f6df0be3054b31b5aa988468fe029b945b16604de5d538b81593b",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/fluid-search/fluid-search.stories.ts#L72"
+    },
+    {
+      "id": "input/ds-carbon-fluid-text-input-default",
+      "implementation": "a8d28a144bba798ff8182dfa59cdac14057306f620b912a0fbf02114edc24c53",
+      "visual": "dc0494ef148baf94d0c6b5af2f34ce2cb852cb45e34819ac5a1f5a320f0c03ed",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/fluid-text-input/fluid-text-input.stories.ts#L135"
+    },
+    {
+      "id": "input/ds-carbon-fluid-text-input-default-with-toggletip",
+      "implementation": "e4c38c6c0160f1492dce75bc6d93e8eea90325c718008432f877abb9c0c4739e",
+      "visual": "92885b64644b7c6dfde6f334f2a7f39fd85c80543fb0fece266de795133237c8",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-text-input/fluid-text-input.stories.ts#L146"
+    },
+    {
+      "id": "input/ds-carbon-fluid-textarea-default",
+      "implementation": "bc231bc1fd27dd9a487741e79b6d692d527ba494803f3ae826991338c619f07d",
+      "visual": "a3c702961e36316e2514faf7aa574eeb23112f644948a697f3a5b3b09c619d4a",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/fluid-textarea/fluid-textarea.stories.ts#L141"
+    },
+    {
+      "id": "input/ds-carbon-fluid-textarea-default-with-toggletip",
+      "implementation": "3caff218bc5140115e0d15b161099ce35acbb53fe8ae68dd365ff7d771c7387d",
+      "visual": "7afa0f2d43f94fe8bcb5676e556b5b1d6baadaa7d246f2b8547ad23d4179f9e3",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-textarea/fluid-textarea.stories.ts#L175"
+    },
+    {
+      "id": "input/ds-carbon-fluid-time-picker-default",
+      "implementation": "ded0a0c72cde150251a825cb450ed163176978b741607a3f02b25b14e0b454cc",
+      "visual": "3fedd2c9c84be8a451774e09ccb48e316f07820f4661d7360d810e9bcd0805b2",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-time-picker/fluid-time-picker.stories.ts#L111"
+    },
+    {
+      "id": "input/ds-carbon-form-group-default",
+      "implementation": "5774323e0595a9aa48b06374d1e83b0587cf698ac1e58b0568defaaa1d627bab",
+      "visual": "6bab4340e8a41fa633ef7b0585c6fea6b81df8b43b268ee4f4eff0e48d676f74",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/form-group/form-group.stories.ts#L62"
+    },
+    {
+      "id": "input/ds-carbon-number-input-default",
+      "implementation": "cba18af9b42953165f9d2b6f1777e59985e441b3634655419263256ca5a8dcbf",
+      "visual": "6c681aaecb108a35359830213eaf0d0ede3780a062ecbfcc3b0459ec52aa800a",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/number-input/number-input.stories.ts#L279"
+    },
+    {
+      "id": "input/ds-carbon-number-input-with-type-of-custom-validation",
+      "implementation": "cd2bd6e7cfab85d1352f7ff1361529819853293888440ba10394c769eeedb254",
+      "visual": "5cd10b472ba63bbc8ca87f49a4e9fe7f93b560810621e2431b5b87da340bc49b",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/number-input/number-input.stories.ts#L347"
+    },
+    {
+      "id": "input/ds-carbon-number-input-with-type-of-text-controlled",
+      "implementation": "2bc2f2dbfd2a24b65b74f3cd82e6fd9238e4da8d8852981e691cded6cd260c57",
+      "visual": "e1648d3eb9f338a6809fb23efeafbfd61aa2ff2e64fa37a309080f0407e9f907",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/number-input/number-input.stories.ts#L508"
+    },
+    {
+      "id": "input/ds-carbon-password-input-default",
+      "implementation": "86d5c6f387b52c7ad741dd24895d773c204a36bc0b2e375407ac9c2d584aa6a6",
+      "visual": "0497c93d788ed5c429d7171dce4dd11fdd379ea736004e81fdf7606d0bab3796",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/password-input/password-input.stories.ts#L143"
+    },
+    {
+      "id": "input/ds-carbon-search-default",
+      "implementation": "fa036f47c57107871ec7c5062f088f972e08492836ffdcd8f425d503f8204376",
+      "visual": "c6c2cf7b61ecae4e38459abb0a3d881306f6ab51722e2ce87af8f7f412384fe3",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/search/search.stories.ts#L95"
+    },
+    {
+      "id": "input/ds-carbon-search-expandable",
+      "implementation": "c47ddba3cfe13d10a718760535314e1ac9e4dfb47d91ff973a13e4bafcc463d6",
+      "visual": "8b47730304ae4ca77b7f26e5a553540db158a37407f55a2bafb2709a7c41d749",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/search/search.stories.ts#L134"
+    },
+    {
+      "id": "input/ds-carbon-text-input-default",
+      "implementation": "3fd7aa3d77638a036397bb5cdbc832239c1b9fefe53bdeada04c7a3cd2fc9189",
+      "visual": "9b3f08324f0a7eb9ac69ec6a899221c85aa9c5d6939f94bcd35eef55df9ba69b",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/text-input/text-input.stories.ts#L209"
+    },
+    {
+      "id": "input/ds-carbon-text-input-inline",
+      "implementation": "a786d3e112b75e4abfd461c84b194464983a624c53c5595235acfaef8e8a813b",
+      "visual": "415dd7ddb473a6241cfe04c48d6313ec22582372f732df339caaa717b7f8c994",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/text-input/text-input.stories.ts#L216"
+    },
+    {
+      "id": "input/ds-carbon-textarea-default",
+      "implementation": "e9615df33dddbd97c2ab771587a57a6c655935e1ee473cb679e38b3d534a9aa8",
+      "visual": "0d6973103fa2e776810a9931ec22d70dc95b649246b43b2f17e1e8b363b6977a",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/textarea/textarea.stories.ts#L144"
+    },
+    {
+      "id": "navigation/ds-carbon-breadcrumb-default",
+      "implementation": "bd6f874d6cc19c7c748a58c0ecdd509d670dcedcba6f09a6d0e2fb24492a3009",
+      "visual": "8d2b4f68db260e31c6bd7ab4ef8b0eec8d175def945362f8cb473f3a69965e4f",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/breadcrumb/breadcrumb.stories.ts#L55"
+    },
+    {
+      "id": "popover-menu/ds-carbon-menu-button-default",
+      "implementation": "8afc7ccff0ee48e4d12dc40f6fd868d44371b3241c1da29327daac7eb2d59ea7",
+      "visual": "a76c8198bf74ff64b91437fa3035b746ad9bd2cb6c9b8280d263e4d884738ddd",
+      "after": "d474c400a8a2cb810437e53cd3e85ebdd4a213f54b77a0b4926152453e48b8fe",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/menu-button/menu-button.stories.ts#L77"
+    },
+    {
+      "id": "popover-menu/ds-carbon-menu-button-with-dividers",
+      "implementation": "a6c3a9204f9637940cc1a4004201175ad844cc68cbbe5cfc073e575199399fe7",
+      "visual": "a76c8198bf74ff64b91437fa3035b746ad9bd2cb6c9b8280d263e4d884738ddd",
+      "after": "44f304412d4b4e80d9f3d535a8021e43b6daca6013de7deebcf4ad5bf8f01c79",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/menu-button/menu-button.stories.ts#L178"
+    },
+    {
+      "id": "popover-menu/ds-carbon-menu-button-with-nested-menu",
+      "implementation": "17cd455c2b21c282e971673d48632cacf4182fcba3f069369b7609f050cf4512",
+      "visual": "a76c8198bf74ff64b91437fa3035b746ad9bd2cb6c9b8280d263e4d884738ddd",
+      "after": "6ead0420da7a31af0c51df807587cd016f10429951c9aa9302774b4a93664a76",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/menu-button/menu-button.stories.ts#L254"
+    },
+    {
+      "id": "popover-menu/ds-carbon-overflow-menu-default",
+      "implementation": "6b82bc4c292b44e61697365e312227295554bb40c8a56ba1f986af15106a13e1",
+      "visual": "40128a3f466960a0991a1ae452238eba59c5b7e750e618c99f26535551773073",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/overflow-menu/overflow-menu.stories.ts#L114"
+    },
+    {
+      "id": "popover-menu/ds-carbon-popover-toggletip",
+      "implementation": "eb6e03d44cec58e167dbfdfb94a2e86ef8b13a52c8b3e27ed2af697fff1ea68b",
+      "visual": "1d1c8fd104c4d10bb8e532674305c08cc2cdb9392ad0c8aa7895d8511546f244",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/popover/autoalign.stories.ts#L158"
+    },
+    {
+      "id": "select/ds-carbon-combo-box-allow-custom-value",
+      "implementation": "8b792788c33a25566bb5b85ed545dd77a2d8b40b2c3e0d84ca1e7900f431ce09",
+      "visual": "81161dfece4437c55542d7428fbc413a9ce6c478e96db9af26b9a499b515b920",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/combo-box/combo-box.stories.ts#L238"
+    },
+    {
+      "id": "select/ds-carbon-combo-box-autocomplete-with-typeahead",
+      "implementation": "38afeecbac31604f45517f3ce9d2c7d5d61d346be5c4beb91570d5b727a1ee71",
+      "visual": "3c8af585ea9b004a4fb95f8d83ee0bc8c91abde9596c6299f809a2a06f45beef",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/combo-box/combo-box.stories.ts#L308"
+    },
+    {
+      "id": "select/ds-carbon-combo-box-default",
+      "implementation": "36ae1e837ee775772ae728f6bd2e85bb06e9ee5e7a9ca78f1e15a6dcdff3ae72",
+      "visual": "6135c3c2fe7b3681a88d6338fea44fd05bd6e30369da53dea0217ea1e791295a",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/combo-box/combo-box.stories.ts#L150"
+    },
+    {
+      "id": "select/ds-carbon-dropdown-default",
+      "implementation": "0d905d6dd86280d7458549a52b4e59aac720a8b522f94b3407981522093fc518",
+      "visual": "441923d0a6911008cd8844ebe58bb2e231397aa109ab8be7fbe3219905d699f6",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/dropdown/dropdown.stories.ts#L194"
+    },
+    {
+      "id": "select/ds-carbon-dropdown-inline",
+      "implementation": "20b309a8f009f5934b997f603d170db9e2b322b3b4ab9b62a6a294833bed3446",
+      "visual": "54081530389e0076e17ee9dfce47f6031f6448d432f481fa288ec574d9f8eafa",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/dropdown/dropdown.stories.ts#L317"
+    },
+    {
+      "id": "select/ds-carbon-dropdown-with-toggletip-label",
+      "implementation": "28343a47fde91ec49d26324188ee6d229b2933c572129828540e3841d614fab7",
+      "visual": "8e919d8b117a9781ec1f2a7b351361fdfbc683dc8c57997d3b2f6a6bf0cefaa2",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/dropdown/dropdown.stories.ts#L607"
+    },
+    {
+      "id": "select/ds-carbon-fluid-combo-box-default",
+      "implementation": "746bfda5b6a4222db65a4dcd9fabf2cfc84659831607430bdfa1ca93360846a6",
+      "visual": "c4fad8aafa520855a72aebf7611b100e94fd3380db1279c47eb87ebc7c637779",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-combo-box/fluid-combo-box.stories.ts#L159"
+    },
+    {
+      "id": "select/ds-carbon-fluid-dropdown-default",
+      "implementation": "8293f3d0318c76cb8714397f4bedabe7fdf43e148851c3521c5d0c82f33efae3",
+      "visual": "4684c471d9c40bd26c87ad20ec36690573433ceb31aa4cacada5137839d0cf73",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/fluid-dropdown/fluid-dropdown.stories.ts#L160"
+    },
+    {
+      "id": "select/ds-carbon-fluid-multi-select-default",
+      "implementation": "347bcd27ae0965baa90ef41570158ecb84ed8b1c05765357a06e5886c5f26d1b",
+      "visual": "143e202af9387ac4d25de22d13f469af63b784bfe2226cdeb9760ae55ee29f79",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/fluid-multi-select/fluid-multi-select.stories.ts#L183"
+    },
+    {
+      "id": "select/ds-carbon-fluid-multi-select-filterable",
+      "implementation": "77e6e3deeef161ca44c6c962c5986cf540363434023131fcf28e417e2f249e29",
+      "visual": "62eb0f63d5f3be30cae04370a0c68a9c95c562f17549082b0817ba77fdc848c9",
+      "after": "8f2739842035480e11839cef60604887751dd62100c6de15d91194d4dee6229d",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-multi-select/fluid-multi-select.stories.ts#L313"
+    },
+    {
+      "id": "select/ds-carbon-fluid-select-default",
+      "implementation": "291d1bd97b20ea93c94ad577ec6ccb86a6e0d3927acacf33177e3df4e1ce4e69",
+      "visual": "d37d77d88b654c117aa8bbb1b03b9393b8fae1d35f4cfba5fd4e16bec0caa81a",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/fluid-select/fluid-select.stories.ts#L119"
+    },
+    {
+      "id": "select/ds-carbon-fluid-select-with-toggletip",
+      "implementation": "7e9d0608e37d19544320855945476e9a0aafa964439de6e1edc3381024c72f49",
+      "visual": "5469888b1b46bc2e734cd656ba87af29f2cfce9ae5df7bbbeb9b6184138208d3",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/fluid-select/fluid-select.stories.ts#L163"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-controlled",
+      "implementation": "25dfdce87b95a575e63cf8a7ffe5342d1ebee6b9bf150d6aad5b3f95d1c17ebc",
+      "visual": "9e5082c3f6b64ffeb9a1cc75712d59c9c386b070eb301fc732f8827b3d3a285f",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L294"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-default",
+      "implementation": "e98a93a1e9a8422bfec667aba92d073eb3e62b303feb48d2f53923597d000ba3",
+      "visual": "782e9ab997515748f6cb49286a64836f08889f3dc74c28c73afa95121baff11a",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L230"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-filterable",
+      "implementation": "2ec1dc912c655b67714fe6fd7f53f2fe98efd1d0a69eace5febd1334f5015c96",
+      "visual": "6c28eb72fa6070976b3553c28fd20c7c1863dc7d3ae5aaf9b584b2167c7c06b2",
+      "after": "6b57477acad82cafe803cce241b30bc3510825536b1712efa2bfcff1883430b1",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L407"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-filterable-with-select-all",
+      "implementation": "2c23e72a90990e0c13b222fb85c31b641f2dc5d30a7f1ace6b56098884677183",
+      "visual": "6c28eb72fa6070976b3553c28fd20c7c1863dc7d3ae5aaf9b584b2167c7c06b2",
+      "after": "c0014b158a977a3fd0076ae397030525adf5d5b506c6018008a156a09dbd749e",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L473"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-select-all",
+      "implementation": "04ff580a1521139ff51068ebe8dd10d13710dc5029d41105d2d17af159b81b88",
+      "visual": "129bfaa9c68c310649d29c97315a1f99bb6d3e6a6f65ed57ec8de4e221c970e9",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L676"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-select-all-with-dynamic-items",
+      "implementation": "b56ce811159796b95f61f059e0f3f269940a5c5bf14f1dbede4f1ab7b008e8d0",
+      "visual": "94e83ae9bc05e8d23bb061b37e61694f664b2d0aece29470ed96f85773cd2641",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L746"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-with-custom-sorting",
+      "implementation": "e005db4b4133e081c369de1d856db0ef12b4e42755ac3cb11356400f89d520e7",
+      "visual": "09f7f174593b5b3c1e5d741ab319c905fe52ec3925132c2a2d97ce42128ce306",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L1119"
+    },
+    {
+      "id": "select/ds-carbon-multi-select-with-toggletip-label",
+      "implementation": "2eb4865ce9b62291bfe8ca86f9aef5a5be40a15c04c9d8dc61d6ca60a3a9f74a",
+      "visual": "8322919421e4d5ae7914be74331507082d2c561b41c6873ea136091f455624f4",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/multi-select/multi-select.stories.ts#L1039"
+    },
+    {
+      "id": "select/ds-carbon-select-default",
+      "implementation": "845cb212ef571142ce6f017483b2763c0ef43781564572cae83b5c5acf949042",
+      "visual": "255a16ef426fb55d9c19a2c10a6507c81769893a87f97f4263938b13ef19b1d1",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/select/select.stories.ts#L167"
+    },
+    {
+      "id": "select/ds-carbon-select-inline",
+      "implementation": "9bdc6fea49082a1fafa7f9d5098ab835a61e9e90d92db8318db6718874443c28",
+      "visual": "68280e8f5eebb728452608b825e663fa6c26b5430e95b3a11a5784d1152e978b",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/select/select.stories.ts#L220"
+    },
+    {
+      "id": "slider/ds-carbon-slider-controlled-slider",
+      "implementation": "be4ebc60d778981f896cb1a4e3d0225586a3b518b5b38dbeb88b45240c81de72",
+      "visual": "44b2e989e79eba97593a7aed0fca23f0e4853d4fcfe0b6db1088767d15f50064",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/slider/slider.stories.ts#L341"
+    },
+    {
+      "id": "slider/ds-carbon-slider-default",
+      "implementation": "bc432f43f37357e95c1d055ec2ad67be897507a1ded423deda6b5b9a3dcea5ed",
+      "visual": "d4e61cc44908979b911067d06de70e4c85984040ff73f5240807741521abb29e",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/slider/slider.stories.ts#L300"
+    },
+    {
+      "id": "slider/ds-carbon-slider-slider-with-custom-value-label",
+      "implementation": "292851d50f01ab26861d1aa5165826b0e25c0ac9b14777d3330501ab1464e0ba",
+      "visual": "18abbd84c0fb0f35bd8c0835a3f6ea4cf9c09c9fa217b79f4b59f22334076b62",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/slider/slider.stories.ts#L317"
+    },
+    {
+      "id": "slider/ds-carbon-slider-two-handle-slider",
+      "implementation": "1d900609d9bb586b42ab406d72724b66954faaf6a7f671faadb6f8c1864a1c22",
+      "visual": "61d66e1647627ce2b503b7be4aa8cf44033b7ccd1f7f4bc7ab24c69b2a3f6f46",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/slider/slider.stories.ts#L376"
+    },
+    {
+      "id": "toast/ds-carbon-notification-default",
+      "implementation": "61304260d912d0d14167f28a2499feba9e2f11b5d4d3b5c8473654fc589dad2b",
+      "visual": "8c2fef641c717ad5e53f73e6ac2bb745f3b6a73c3c857724d40a13cad85abeb1",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/notification/callout-notification.stories.ts#L67"
+    },
+    {
+      "id": "toast/ds-carbon-notification-with-interactive-elements",
+      "implementation": "86f09debc0e2257780f58507b3af105438376d17b32b38a83445d82a66ffb2df",
+      "visual": "3e15271d575befa8711a26887a1f3bf88b5f50de7599d6c6503595d92c06fb37",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/notification/callout-notification.stories.ts#L97"
+    },
+    {
+      "id": "toggle/ds-carbon-checkbox-default",
+      "implementation": "15a472b09eff3fed9de80c04d13959631d0d66247670450e1453afbf58a5d388",
+      "visual": "0143e4b99bd92cdd33ae4da07a8a0df0a65ef3b318d5c13079ecf908a8c6fa8b",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/checkbox/checkbox.stories.ts#L189"
+    },
+    {
+      "id": "toggle/ds-carbon-checkbox-horizontal",
+      "implementation": "3f260fad85c56a125ff990582fbf4dd2eb07405b2e7f16376e635345588bcac9",
+      "visual": "f5f2d089ceb1464409551607017d4338e72316426e96af629cc2e1d3335c651c",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/checkbox/checkbox.stories.ts#L229"
+    },
+    {
+      "id": "toggle/ds-carbon-content-switcher-default",
+      "implementation": "cbbcb4d7e020d82d790e055f1e8327952b0bf290a0923b83cdc3917f68d570ab",
+      "visual": "ce51187090fd73a9ac14b546cd85351440f05046b65483a60c9446dbdb0092ef",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/content-switcher/content-switcher.stories.ts#L97"
+    },
+    {
+      "id": "toggle/ds-carbon-radio-button-default",
+      "implementation": "86030e295b4174d4a72b83727504a36934698a5217437f7d96fe9b0647871602",
+      "visual": "be3e29a16a8f284201c76eb4c819607fb6704a8583f80fde031d333494809548",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/radio-button/radio-button.stories.ts#L230"
+    },
+    {
+      "id": "toggle/ds-carbon-toggle-default",
+      "implementation": "0a6ab118767df6ea742b5966e027dabbe64a7671276b778e9ca1de97ec3a8370",
+      "visual": "117746f852b973acf7896671e10fc009638d4a10d5768f132e116581373e0439",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/toggle/toggle.stories.ts#L72"
+    },
+    {
+      "id": "toggle/ds-carbon-toggle-with-accessible-labels",
+      "implementation": "44fc3044a40180505ba5b0b72e296590a73f240d4105eb21411fbc914e4a687b",
+      "visual": "2b6be6c085e3b9174dbca9abfca7bce48fb4a80e6264d621bd2bbf5729e1baa2",
+      "mode": "presentation",
+      "file": "packages/web-components/src/components/toggle/toggle.stories.ts#L131"
+    },
+    {
+      "id": "toolbar/ds-carbon-action-set-default",
+      "implementation": "9927e13519e6a37a0e81f2942342edc7ed3f2fc9464210067fb4c9e371afc2da",
+      "visual": "63d4fab87ad5201dfb6cc2df7093e4de5fb63fccb50b9c77f144a8f746705ee1",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/action-set/action-set.stories.ts#L145"
+    },
+    {
+      "id": "toolbar/ds-carbon-action-set-with-slotted-buttons",
+      "implementation": "ce384e56dc3e233cab53a1914d196ecdcf5d83f1a212f8c2171ee430f5bc4311",
+      "visual": "49daad98047e31dc336279929dad3da7807514b528ddbd2d75fb657c70431a81",
+      "mode": "exercised",
+      "file": "packages/web-components/src/components/action-set/action-set.stories.ts#L168"
+    },
+    {
+      "id": "tooltip/ds-carbon-toggle-tip-default",
+      "implementation": "6b0a216bc472bf867f381cfaddfdfaa96a2449d12bfe5581730723fde1adbddd",
+      "visual": "8589800ccf11b86563ccf19755f13613c3c44c865f5c16a7bf865bd3a35cb108",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/toggle-tip/toggletip.stories.ts#L109"
+    },
+    {
+      "id": "tooltip/ds-carbon-tooltip-default",
+      "implementation": "54332fb28e658a8e21446bc33bd11058e153ff2a16a2ddc8b73da4539c9225d8",
+      "visual": "2dfb7f2ad09bc7de4be6414267478724867f12680f48b0e272433757425415ca",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/tooltip/definition-tooltip.stories.ts#L73"
+    },
+    {
+      "id": "tooltip/ds-carbon-tooltip-duration",
+      "implementation": "2a2d107c1773e8a80656b8df311ed4ddc68a3799b0eb2c741b3627e5db4502a7",
+      "visual": "8edf841aa7904618a3a787b2be15de826f0c68182f9dd49359dae04cc9ea8b8e",
+      "mode": "observed",
+      "file": "packages/web-components/src/components/tooltip/tooltip.stories.ts#L152"
+    }
+  ]
+}
