@@ -1,0 +1,12 @@
+#specimen { font: 1rem/1.5 Arial, sans-serif; color:#222; }
+#specimen button, #specimen input, #specimen select, #specimen textarea { font-family:inherit; }
+[role="alert"] {
+  padding: 10px;
+  border: 2px solid hsl(206deg 74% 54%);
+  border-radius: 4px;
+  background: hsl(206deg 74% 90%);
+}
+
+[role="alert"]:empty {
+  display: none;
+}

@@ -1,6 +1,13 @@
 export function compatibility(id, initial) {
   let code = initial;
   const notes = [];
+  if (id === "slider/ds-ariaapg-slider-multithumb") {
+    code = code.replace(
+      "this.rangeNode.setAttribute('width', width);",
+      "this.rangeNode.setAttribute('width', Math.max(0, width));",
+    );
+    notes.push("两端滑块在初始化时依次定位。第二端就绪前将临时的 SVG 选区宽度限制在非负范围。");
+  }
   if (id === "card/ds-patternfly-patterns-interactive-area-chart") {
     code = code.replace(
       "cloneElement(cursorVoronoiContainer",

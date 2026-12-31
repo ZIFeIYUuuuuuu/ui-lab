@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-system="ariaapg" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ARIA APG / Simple List of Links</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="ex1">
+            <h4 id="grid1_label">Related Documents</h4>
+            <div id="ex1-grid" role="grid" class="list-links" aria-labelledby="grid1_label" data-wrap-cols="true" data-wrap-rows="true" data-restructure="true">
+              <div role="row">
+                <span role="gridcell" class="list-link"><a tabindex="-1" href="#">ARIA 1.1 Specification</a></span>
+                <span role="gridcell" class="list-link"><a tabindex="-1" href="#">Core Accessibility API Mappings 1.1</a></span>
+                <span role="gridcell" class="list-link"><a tabindex="-1" href="#">WAI-ARIA Overview</a></span>
+                <span role="gridcell" class="list-link"><a tabindex="-1" href="#">WCAG Overview</a></span>
+                <span role="gridcell" class="list-link"><a tabindex="-1" href="#">HTML Specification</a></span>
+                <span role="gridcell" class="list-link"><a tabindex="-1" href="#">SVG 2 Specification</a></span>
+              </div>
+            </div>
+            <div id="grid-nux" class="grid-nux hidden" role="region" aria-label="Grid Instructions" tabindex="0">
+              <p class="grid-nux-header">Move keyboard focus inside a grid with arrow keys.</p>
+              <p class="indicator_description">
+                <img src="assets/black_keys.png" width="100" alt="Arrow keypad" class="indicator_graphic">
+              </p>
+              <p>
+                This focus ring means arrow key navigation is available.
+                Press arrow keys to move inside the component.
+                Press Tab to jump to the next component.
+                <span class="indicator_description">As a reminder, an arrow keypad graphic also appears in the lower left corner of the page.</span>
+              </p>
+              <p>Components that support arrow keys often enable additional keys that make navigation easier, such as Home, End, Ctrl-Home, Ctrl-End, Page Up, and Page Down.</p>
+              <a id="close-nux-button" class="close-nux-button" role="button" tabindex="0">Close Tutorial</a>
+            </div>
+          </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

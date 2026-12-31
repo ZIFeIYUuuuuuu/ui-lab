@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-system="ariaapg" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ARIA APG / Radio Group Example Using Roving tabindex</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="ex1">
+          <div role="radiogroup" aria-labelledby="group_label_1" id="rg1">
+            <h3 id="group_label_1">Pizza Crust</h3>
+
+            <div role="radio" aria-checked="false" tabindex="0">Regular crust</div>
+            <div role="radio" aria-checked="false" tabindex="-1">Deep dish</div>
+            <div role="radio" aria-checked="false" tabindex="-1">Thin crust</div>
+          </div>
+
+          <div role="radiogroup" aria-labelledby="group_label_2" id="rg2">
+            <h3 id="group_label_2">Pizza Delivery</h3>
+            <div role="radio" aria-checked="false" tabindex="0">Pickup</div>
+
+            <div role="radio" aria-checked="false" tabindex="-1">Home Delivery</div>
+
+            <div role="radio" aria-checked="false" tabindex="-1">Dine in</div>
+          </div>
+        </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

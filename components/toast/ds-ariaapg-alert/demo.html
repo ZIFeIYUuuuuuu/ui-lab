@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-system="ariaapg" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ARIA APG / Alert</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="ex1">
+          <button type="button" id="alert-trigger">Trigger Alert</button>
+
+          <div id="example" role="alert"></div>
+
+          <!--  The following script element contains the content that will be inserted into the alert element. -->
+          <script type="text/template" id="alert-template">
+            <p>Hello</p>
+          </script>
+        </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

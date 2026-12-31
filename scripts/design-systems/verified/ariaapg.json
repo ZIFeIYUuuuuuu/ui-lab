@@ -1,0 +1,288 @@
+{
+  "system": "ariaapg",
+  "source": "w3c/aria-practices",
+  "revision": "cd214bd34a458293874367971d546c7c08c0e5d7",
+  "candidates": 43,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "data-list/ds-ariaapg-accordion",
+      "implementation": "37e1721c7816c3816ec788f998cf43795389e74d8d3e7f3cdcee027f7a997da0",
+      "visual": "67e41636dbc2bbf68fe02630302c2b3df3580bf45fab68b00ad1ee128546b242",
+      "mode": "observed",
+      "file": "content/patterns/accordion/examples/accordion.html#L39"
+    },
+    {
+      "id": "data-list/ds-ariaapg-data-grids-1",
+      "implementation": "5738ab4bc6f909b59ca7d5b872ff7b6046a63869a58a8f6ce1cd7d5bbc08e26f",
+      "visual": "cb90ec1d31f1ce1a83c3d4ae8033dc653dca7219622226db8d3320b478ad95d1",
+      "mode": "presentation",
+      "file": "content/patterns/grid/examples/data-grids.html#L56"
+    },
+    {
+      "id": "data-list/ds-ariaapg-data-grids-2",
+      "implementation": "eb5f55075723321c6104ff062a19f0e968182e48da03abf5cb4dd8044d9de221",
+      "visual": "204583e904ee2e5f6e3056a8572f9c8c6d8211216c0083c5a2bd10cf16969796",
+      "mode": "observed",
+      "file": "content/patterns/grid/examples/data-grids.html#L140"
+    },
+    {
+      "id": "data-list/ds-ariaapg-data-grids-3",
+      "implementation": "cc6550d9bbb05ab01de4da2b62f2dea3c7aabb4d13b21414624c08f5a57a2e36",
+      "visual": "ca494313f2e4e0034b390ebca7e8f4705f2a5e68c637459755f9e009adfe6953",
+      "mode": "observed",
+      "file": "content/patterns/grid/examples/data-grids.html#L331"
+    },
+    {
+      "id": "data-list/ds-ariaapg-disclosure-faq",
+      "implementation": "6800d3fded5397567763aa16aa61461a231e8e83f981f107c22625f2fcc6e117",
+      "visual": "913e3291c0ac1d95b86793efed5c93fdf00b81a978556d8253df034d72c6344e",
+      "mode": "observed",
+      "file": "content/patterns/disclosure/examples/disclosure-faq.html#L53"
+    },
+    {
+      "id": "data-list/ds-ariaapg-disclosure-image-description",
+      "implementation": "5e7d351624962d769b8513c52234da7b38b6ba886e196e64bf0104dafda1086b",
+      "visual": "6541a5073b24f904e0ae68604efd637cd1d51cc3f7b8f98279aab7e2ab196646",
+      "mode": "presentation",
+      "file": "content/patterns/disclosure/examples/disclosure-image-description.html#L53"
+    },
+    {
+      "id": "data-list/ds-ariaapg-layout-grids-1",
+      "implementation": "ca6567b5704ddddeca6cce07f4ede52e081bf1d6e23587b9aa4b3f52642d80ec",
+      "visual": "fc3d335c2a4eb1a98e28c40213c3de6240a203d90905372e40b1943674391330",
+      "mode": "presentation",
+      "file": "content/patterns/grid/examples/layout-grids.html#L65"
+    },
+    {
+      "id": "data-list/ds-ariaapg-layout-grids-2",
+      "implementation": "2835818ec5e945ed722ae1eca760cedf683f5556ab6937653cef824bc82bcb01",
+      "visual": "394dea4d52738acddad7541629cb52390ee1f13a2a94201263dc53a4cd3e4afa",
+      "mode": "exercised",
+      "file": "content/patterns/grid/examples/layout-grids.html#L127"
+    },
+    {
+      "id": "data-list/ds-ariaapg-layout-grids-3",
+      "implementation": "c155786792931bee4457725b30f8a8daaa666d05f9b6f91837cf3b2f8321eb48",
+      "visual": "b3afdb0b825533121d866f1cf6ac01d0e5dac91628f8e3ac18b9793eae6aae84",
+      "mode": "presentation",
+      "file": "content/patterns/grid/examples/layout-grids.html#L184"
+    },
+    {
+      "id": "data-list/ds-ariaapg-sortable-table",
+      "implementation": "7a5878659e339c584578b9cb23f0e589837f9210ff5ae12d4d0c1c731462a9a8",
+      "visual": "1cb98483d59800b145adb1ab3a691080c7892b79e3cf29eb78f0b19e078fdbef",
+      "mode": "observed",
+      "file": "content/patterns/table/examples/sortable-table.html#L63"
+    },
+    {
+      "id": "data-list/ds-ariaapg-table",
+      "implementation": "574dca1e13e453baf04ed89a832276b172b2fb27eea2e612317cd56b05f18668",
+      "visual": "4fd5e1fd5a9ebbcb369d4f991c15a2669eb8126e5de9dbd56409ab7f8e18212d",
+      "mode": "presentation",
+      "file": "content/patterns/table/examples/table.html#L47"
+    },
+    {
+      "id": "data-list/ds-ariaapg-treeview-1a",
+      "implementation": "8ae0845c451478b012b9da0f5571250755f848786d1b6f10faf8dc59df72ba44",
+      "visual": "67472237565201d659beb9622020b14a4e29a19fd805d5f2ac1b59fc6c4058c9",
+      "mode": "observed",
+      "file": "content/patterns/treeview/examples/treeview-1a.html#L60"
+    },
+    {
+      "id": "data-list/ds-ariaapg-treeview-navigation",
+      "implementation": "68dfa68782b3bfff946e2424a6194c0c7bd7aa3ec94126b90f8ed1370f5c6c58",
+      "visual": "f8c2d374dc8dc486f48899e601d3b5f91812176857cebd904d28849aba9e08f2",
+      "mode": "presentation",
+      "file": "content/patterns/treeview/examples/treeview-navigation.html#L68"
+    },
+    {
+      "id": "input/ds-ariaapg-quantity-spinbutton",
+      "implementation": "870587474fb473f08bea5d9a78134de8941799ce1cdbec8ef3b5354baddd0d51",
+      "visual": "0a5d1dc7385f28e8f77dc7b333b4856841546e222aaf6e5a2417f517f988e25c",
+      "mode": "exercised",
+      "file": "content/patterns/spinbutton/examples/quantity-spinbutton.html#L47"
+    },
+    {
+      "id": "navigation/ds-ariaapg-breadcrumb",
+      "implementation": "b22def008ba249a12f2981fde3b1e181a9db26a778ab9f6806024d16531f9bce",
+      "visual": "fbfae8f002f191498e3c9c9afa49d78ef3f945768c97abe5659a996500086156",
+      "mode": "presentation",
+      "file": "content/patterns/breadcrumb/examples/breadcrumb.html#L39"
+    },
+    {
+      "id": "popover-menu/ds-ariaapg-menu-button-actions",
+      "implementation": "16fdee79150ddda9eb513414713229ae33364e3ad34b9ecc96093275c22b61ea",
+      "visual": "5b271d7a8d884186fa0d058bdfe01295e252f7d6c9759094d036df0d571819cc",
+      "after": "cf7650d7c0ab7d87c94574d8c5fd534558a7744e0e1b7c77005a1177561eef05",
+      "mode": "observed",
+      "file": "content/patterns/menu-button/examples/menu-button-actions.html#L52"
+    },
+    {
+      "id": "select/ds-ariaapg-combobox-autocomplete-both",
+      "implementation": "9631e8bb251906e46df027437a4f6b641de1dcfa49685bf14b6909d73b5334cd",
+      "visual": "f8d73d47d819c16a1eaf8a37ddf1cbf57e22c2a0247553623712732bb1d80fd0",
+      "after": "b66872b477cefd1c3634c2d839f1243a5793a77c9257109d69942f1b7ab6e6cf",
+      "mode": "observed",
+      "file": "content/patterns/combobox/examples/combobox-autocomplete-both.html#L56"
+    },
+    {
+      "id": "select/ds-ariaapg-combobox-autocomplete-none",
+      "implementation": "9707de7e58a76da09b396a68b703a6512c800dea821c8d0f4d1ef040571ec6a2",
+      "visual": "fd19450103215e0e5db2924d29a479f09ea497b4d37db7e2da188322c61590d8",
+      "mode": "observed",
+      "file": "content/patterns/combobox/examples/combobox-autocomplete-none.html#L54"
+    },
+    {
+      "id": "select/ds-ariaapg-combobox-select-only",
+      "implementation": "5b42ea86d4ac1f0a127b3edada38ad0c057098f19384cf21b48ab0ebbeebef64",
+      "visual": "a55a7adf8e78d7835fa0e59f0106477d3b34a2e38a89d1462626e15f89bf3d11",
+      "mode": "presentation",
+      "file": "content/patterns/combobox/examples/combobox-select-only.html#L52"
+    },
+    {
+      "id": "select/ds-ariaapg-grid-combo",
+      "implementation": "1c7538b3745147f973cc29eeb5db8bf5b46736ed8193fa05b4aa044efd16765a",
+      "visual": "5c7c6f017e135dc26403615b165d694624deb9645d93a789fad8b70fdf705993",
+      "mode": "exercised",
+      "file": "content/patterns/combobox/examples/grid-combo.html#L61"
+    },
+    {
+      "id": "select/ds-ariaapg-listbox-grouped",
+      "implementation": "623b8c244e8c9b006820be9acad9cacdf72fd08032182471f9367108d7698bed",
+      "visual": "1ac5d783cb0bc73f7c18c704cf07a179c062045e2474c51a9918594297c85270",
+      "mode": "presentation",
+      "file": "content/patterns/listbox/examples/listbox-grouped.html#L49"
+    },
+    {
+      "id": "select/ds-ariaapg-listbox-rearrangeable-1",
+      "implementation": "b4da2529fb3dadb74cef71fd73eb1efaf84cf532a6ed18b63cc7cb73483dda08",
+      "visual": "33b2dd03defc460e9038927e8c82c363d3ca983707c1353e72b54f505d5898fa",
+      "mode": "presentation",
+      "file": "content/patterns/listbox/examples/listbox-rearrangeable.html#L53"
+    },
+    {
+      "id": "select/ds-ariaapg-listbox-rearrangeable-2",
+      "implementation": "d64695d09aceeba5d46a5b0ad885d9bd2cf52977be72a8b832fb7f413e79ae26",
+      "visual": "802f4f7c45445b8af85f5d7b1141f1312e36e99fc44dc7f194f1447dc934780a",
+      "mode": "presentation",
+      "file": "content/patterns/listbox/examples/listbox-rearrangeable.html#L151"
+    },
+    {
+      "id": "select/ds-ariaapg-listbox-scrollable",
+      "implementation": "34473acd507d4c8a651fba4213b5d2ea6f99a89d1b63b4304ce0d086c6a151c1",
+      "visual": "c89624599bef08080b4cc030f92cc34d1bb9e952abf365c761ceb9c584f47119",
+      "mode": "presentation",
+      "file": "content/patterns/listbox/examples/listbox-scrollable.html#L49"
+    },
+    {
+      "id": "slider/ds-ariaapg-slider-color-viewer",
+      "implementation": "15abb6f0e8b8b36ee8d037cf09ef08e99afa1385e5738126f09d52c99086ed41",
+      "visual": "112c86832c888149fd6954c10ee5ff0439635d2bc2d410e4b312996ecc48a176",
+      "mode": "observed",
+      "file": "content/patterns/slider/examples/slider-color-viewer.html#L60"
+    },
+    {
+      "id": "slider/ds-ariaapg-slider-multithumb",
+      "implementation": "1fe0fbc9c5431c8a8de548deca088c83ef48eede831417566bbcc4d922bf8ef3",
+      "visual": "24ea8219ef531f5d80d3419f6c38bf605f51028b28e634c5fa969927c817d34c",
+      "mode": "observed",
+      "file": "content/patterns/slider-multithumb/examples/slider-multithumb.html#L59"
+    },
+    {
+      "id": "slider/ds-ariaapg-slider-seek",
+      "implementation": "04dee0de0bc0d9f413e6ad033669ea26a7a6e19a5bf0161611f6bbb2eb5268e8",
+      "visual": "210d9e1605dc1b51a3555e0290e25ddf12826d3a27e30f1862c387364a4ded38",
+      "mode": "observed",
+      "file": "content/patterns/slider/examples/slider-seek.html#L63"
+    },
+    {
+      "id": "slider/ds-ariaapg-slider-temperature",
+      "implementation": "f5e812929274cce652aef368d613c2a5f89cd0523037e073c14d516c617144fa",
+      "visual": "2e72324f535ae43003674bb0b93d59333da9844ef3c736caf0863aba05cc1388",
+      "mode": "observed",
+      "file": "content/patterns/slider/examples/slider-temperature.html#L59"
+    },
+    {
+      "id": "tabs/ds-ariaapg-tabs-automatic",
+      "implementation": "638496bfa5b4afaf7633137237bf025a9e21487279bf41a2978997d6c6d81262",
+      "visual": "a6b1f75fe8679acf882f89633e9f35f8e1e10be00f65e1975eca566396bb812b",
+      "mode": "observed",
+      "file": "content/patterns/tabs/examples/tabs-automatic.html#L49"
+    },
+    {
+      "id": "tabs/ds-ariaapg-tabs-manual",
+      "implementation": "90d57a5edbb614701b4398cd5ac295791c468b71c2b1fcc09ad00f244bfa12ea",
+      "visual": "938a37e98c560e789b500d5c86c0df315ad82f1da140622307452abe4fe05ca1",
+      "mode": "observed",
+      "file": "content/patterns/tabs/examples/tabs-manual.html#L51"
+    },
+    {
+      "id": "toast/ds-ariaapg-alert",
+      "implementation": "508724c5cf9612d6deb03c09d189050e8146c336b7ab7063b0438eaed7839fa1",
+      "visual": "02b6abcce3a5e6ccd1385a8f9040574fe4ea84b2c54c43afcf8abba57bb2d6d7",
+      "mode": "observed",
+      "file": "content/patterns/alert/examples/alert.html#L48"
+    },
+    {
+      "id": "toggle/ds-ariaapg-checkbox",
+      "implementation": "88ca3338d917047a1723244bd73b900d9e15148fbb1197198b1b9a22f8cf1867",
+      "visual": "4a7ee36cf120aaab8f81c135534aab82a558b132101ca5c1945b87404419547f",
+      "mode": "observed",
+      "file": "content/patterns/checkbox/examples/checkbox.html#L45"
+    },
+    {
+      "id": "toggle/ds-ariaapg-checkbox-mixed",
+      "implementation": "f8aa6f2f0388047f697d23b4643cd497fa876cff3a29fcf1d0d3b59e65849d31",
+      "visual": "6be36ebb4084ff53a76bfc5843ca3860d7339c45f8f0f1dd84056591caa70e7b",
+      "mode": "observed",
+      "file": "content/patterns/checkbox/examples/checkbox-mixed.html#L50"
+    },
+    {
+      "id": "toggle/ds-ariaapg-radio",
+      "implementation": "4f5059f8cba2d903d86de81a06570aad00bbd6aaed91b619e5b0609ffef3cf0a",
+      "visual": "7364fe6dd6d2abc91052142b33662244d17fba75a2ce9ca06f89b7edf31047d9",
+      "mode": "presentation",
+      "file": "content/patterns/radio/examples/radio.html#L48"
+    },
+    {
+      "id": "toggle/ds-ariaapg-radio-activedescendant",
+      "implementation": "bd4c588ca2308430e3a563e1b4381f5a175d34c31c41f78c49fad1e4c67c4645",
+      "visual": "e619444578de8a5c2bb26fa524fa04684f99014f8060a21e4fe4d75c0e770df3",
+      "mode": "presentation",
+      "file": "content/patterns/radio/examples/radio-activedescendant.html#L48"
+    },
+    {
+      "id": "toggle/ds-ariaapg-radio-rating",
+      "implementation": "7199a8d5a4e1c7f42f753a53f1dd9b41ef2b2a501acbe0f4cceb9cee823e6c65",
+      "visual": "3cb0f6e236ead600f84c21b665fc15335d11af53ab276559088dfa83de86a8f7",
+      "mode": "presentation",
+      "file": "content/patterns/radio/examples/radio-rating.html#L49"
+    },
+    {
+      "id": "toggle/ds-ariaapg-switch",
+      "implementation": "5327fa44971d45e21e2425b240bcea097f6040564c51480985f71eee64c531f4",
+      "visual": "a9edca2a0f96a54a632095e5c392fe4f8da03cf19f2d22010e9489e383ad806f",
+      "mode": "observed",
+      "file": "content/patterns/switch/examples/switch.html#L48"
+    },
+    {
+      "id": "toggle/ds-ariaapg-switch-checkbox",
+      "implementation": "9627f2e078bcf5f82d959600736063e27d55fe87a02112de5672a7537980a385",
+      "visual": "bf75d359d720b92f9d63ced3744e3fe01e9f87ed6bd3ac48a897b126012f3eeb",
+      "mode": "observed",
+      "file": "content/patterns/switch/examples/switch-checkbox.html#L48"
+    },
+    {
+      "id": "toolbar/ds-ariaapg-menubar-navigation",
+      "implementation": "8d2f669a64a13cb0c5e2252c2ffd820edbce3b6fae084a473ff65ad456faf1e8",
+      "visual": "d6095d8a444b5f0fe00c17112f3cba47b2c309040876f201d1d6dea6bd025d81",
+      "mode": "presentation",
+      "file": "content/patterns/menubar/examples/menubar-navigation.html#L63"
+    }
+  ]
+}

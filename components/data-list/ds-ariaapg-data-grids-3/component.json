@@ -1,0 +1,35 @@
+{
+  "id": "data-list/ds-ariaapg-data-grids-3",
+  "category": "data-list",
+  "name": "Scrollable Data Grid With Column Hiding",
+  "zhName": "可隐藏列的滚动数据表",
+  "summary": "用 Tab 进入可隐藏列的滚动数据表，尝试方向键，比较当前焦点、选中状态和内容区域之间的对应关系。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "ARIA APG · Scrollable Data Grid With Column Hiding",
+    "upstreamUrl": "https://github.com/w3c/aria-practices/blob/cd214bd34a458293874367971d546c7c08c0e5d7/content/patterns/grid/examples/data-grids.html#L331",
+    "license": "W3C Software and Document License",
+    "notes": "摘自 W3C WAI-ARIA Authoring Practices Guide。移除说明站点的导航、源码高亮与外部跳转，保留示例结构、键盘行为和本地样式。示例供对照学习，使用前请结合实际辅助技术复核。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "notice.txt",
+      "assets/pencil-icon.png",
+      "assets/black_keys.png"
+    ]
+  }
+}

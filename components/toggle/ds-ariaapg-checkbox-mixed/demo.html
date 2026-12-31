@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-system="ariaapg" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ARIA APG / Checkbox Example (Mixed-State)</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="ex1">
+          <fieldset class="checkbox-mixed">
+            <legend>Sandwich Condiments</legend>
+            <div role="checkbox" class="group_checkbox" aria-checked="mixed" aria-controls="cond1 cond2 cond3 cond4" tabindex="0">All condiments</div>
+            <ul class="checkboxes">
+              <li>
+                <label><input type="checkbox" id="cond1">Lettuce</label>
+              </li>
+              <li>
+                <label><input type="checkbox" id="cond2" checked>Tomato</label>
+              </li>
+              <li>
+                <label><input type="checkbox" id="cond3">Mustard</label>
+              </li>
+              <li>
+                <label><input type="checkbox" id="cond4">Sprouts</label>
+              </li>
+            </ul>
+          </fieldset>
+        </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

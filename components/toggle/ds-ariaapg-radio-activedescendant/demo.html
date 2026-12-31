@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-system="ariaapg" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ARIA APG / Radio Group Example Using aria-activedescendant</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="ex1">
+          <h3 id="group_label_1">Pizza Crust</h3>
+
+          <ul class="radiogroup-activedescendant" role="radiogroup" aria-labelledby="group_label_1" aria-activedescendant="rb11" tabindex="0">
+            <li id="rb11" role="radio" aria-checked="false">Regular crust</li>
+            <li id="rb12" role="radio" aria-checked="false">Deep dish</li>
+            <li id="rb13" role="radio" aria-checked="false">Thin crust</li>
+          </ul>
+
+          <h3 id="group_label_2">Pizza Delivery</h3>
+
+          <ul class="radiogroup-activedescendant" role="radiogroup" aria-labelledby="group_label_2" aria-activedescendant="rb21" tabindex="0">
+            <li id="rb21" role="radio" aria-checked="false">Pick up</li>
+            <li id="rb22" role="radio" aria-checked="false">Home Delivery</li>
+            <li id="rb23" role="radio" aria-checked="false">Dine in Restaurant</li>
+          </ul>
+        </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>
