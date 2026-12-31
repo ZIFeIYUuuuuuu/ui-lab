@@ -1,5 +1,14 @@
 export const proSources = [
   {
+    library: "prime",
+    repo: "primefaces/primevue",
+    stars: 14444,
+    captured: "2026-12-31",
+    evidence: "https://primeui.store/primeui",
+    offering: "PrimeUI 商业版中的 PrimeBlocks",
+    ids: ["dialog/rep-live-prime-quickview"],
+  },
+  {
     library: "heroui",
     repo: "heroui-inc/heroui",
     stars: 31509,

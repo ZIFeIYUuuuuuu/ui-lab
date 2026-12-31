@@ -1,4 +1,5 @@
 export const discoveries = [
+  "dialog/rep-live-prime-quickview",
   "generative-canvas/rep-live-heroui-routes",
   "select/rep-live-heroui-emoji",
   "data-list/rep-live-aggrid-charts",

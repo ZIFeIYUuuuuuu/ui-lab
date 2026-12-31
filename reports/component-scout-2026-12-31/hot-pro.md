@@ -20,6 +20,7 @@
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) | 40,841 | [区块 01](https://pro.chakra-ui.com/explore/application/application-all/property-panel-01)、[区块 02](https://pro.chakra-ui.com/explore/application/application-all/property-panel-02) 的 Get the code 均指向[收费页](https://pro.chakra-ui.com/pricing) | 联动主题、标题排版和实时预览。既有拾色器只处理单个色值。 |
 | [ag-grid/ag-grid](https://github.com/ag-grid/ag-grid) | 15,730 | [区域图表](https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/)明确标为 Enterprise，[官方在线演示](https://www.ag-grid.com/example/)可直接操作 | 在真实选区上创建可移动、可缩放的浮动图表，区别于已有虚拟过滤表。开源社区版与 Enterprise 功能分别授权。 |
 | [heroui-inc/heroui](https://github.com/heroui-inc/heroui) | 31,509 | [HeroUI Pro 授权](https://heroui.com/pricing)与[付费组件目录](https://heroui.pro/docs/react/components) | 可旋转的航线地球和可浏览、检索、调肤色的表情选择器。已有点阵地图和少量回应按钮不具备这些功能。文件树、看板、全息卡与基线重叠，未重复收录。 |
+| [primefaces/primevue](https://github.com/primefaces/primevue) | 14,444 | 选用 [PrimeBlocks 商品快览](https://primeblocks.dev/ecommerce/productquickview) 的 Vue 预览，[PrimeUI 订购页](https://primeui.store/primeui)将区块和源码列在商业版。星标只对应 PrimeVue。 | 规格选择与图片联动，结合本地购物袋。历史上的简单商品卡已由此前精简提交移除。 |
 
 ## 候选与去重记录
 

@@ -1,0 +1,38 @@
+{
+  "id": "dialog/rep-live-prime-quickview",
+  "category": "dialog",
+  "name": "Product Quickviews",
+  "zhName": "商品规格快览",
+  "summary": "在同一个弹窗里切换商品照片、款色和尺码，把所选规格加入可修改的本地购物袋。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "PrimeBlocks · Product Quickviews",
+    "upstreamUrl": "https://primeblocks.dev/ecommerce/productquickview",
+    "license": "Recreation",
+    "notes": "观察 PrimeBlocks 商品快览的公开 Vue 示范及其他框架预览，独立实现尺码格、色样、图集和模态框。采用本地摄影与演示价格，收藏和购物袋在本页有效，不连接商户、库存或支付。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "assets/SOURCES.md",
+      "assets/coral-angle.jpg",
+      "assets/coral-side.jpg",
+      "assets/graphite.jpg",
+      "assets/lime.jpg"
+    ]
+  }
+}

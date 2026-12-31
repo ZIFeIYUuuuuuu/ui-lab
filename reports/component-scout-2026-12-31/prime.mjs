@@ -1,0 +1,44 @@
+import { expect } from "@playwright/test";
+import assert from "node:assert/strict";
+import { verify, drag } from "./browser.mjs";
+await verify({
+  "dialog/rep-live-prime-quickview": async (page, frame, mode) => {
+    const button = (name) => frame.getByRole("button", { name, exact: true });
+    const item = frame.getByRole("dialog");
+    await expect(item).toHaveAccessibleName("Air runner");
+    const picture = frame.locator('.shoe-image img[aria-hidden="false"]');
+    const first = await picture.getAttribute("src");
+    await button("View 2").click();
+    assert.notEqual(await picture.getAttribute("src"), first);
+    await drag(page, frame.getByLabel("Product photos"), 46, 0);
+    await expect(picture).toHaveAttribute("src", first);
+    await expect(button("Size 42")).toBeDisabled();
+    await expect(button("Add to bag")).toBeDisabled();
+    if (mode === "narrow") await button("Size 43").tap();
+    else await button("Size 43").click();
+    await button("Favorite").click();
+    await expect(button("Favorite")).toHaveAttribute("aria-pressed", "true");
+    await button("Graphite").click();
+    await expect(button("Size 43")).toBeDisabled();
+    await expect(button("Add to bag")).toBeDisabled();
+    await button("Lime").click();
+    await expect(item).toHaveAccessibleName("Tempo runner");
+    await button("Coral").click();
+    await expect(button("Size 43")).toHaveAttribute("aria-pressed", "true");
+    await button("Add to bag").click();
+    await expect(item).toHaveAccessibleName("Shopping bag");
+    await button("Continue browsing").click();
+    await button("Add to bag").click();
+    await expect(item.locator("article")).toHaveCount(1);
+    await expect(item.locator("footer")).toContainText("$250.00");
+    await button("Fewer Coral 43").click();
+    await expect(item.locator("footer")).toContainText("$125.00");
+    await button("Remove Coral 43").click();
+    await expect(item).toContainText("Your bag is empty.");
+    await button("Close quick view").click();
+    await button("Quick view Lime").click();
+    await expect(item).toHaveAccessibleName("Tempo runner");
+    await item.press("Escape");
+    await expect(item).toHaveCount(0);
+  },
+});
