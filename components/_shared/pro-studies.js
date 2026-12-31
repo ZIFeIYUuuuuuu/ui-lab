@@ -1,5 +1,14 @@
 export const proSources = [
   {
+    library: "tiptap",
+    repo: "ueberdosis/tiptap",
+    stars: 39432,
+    captured: "2026-12-31",
+    evidence: "https://tiptap.dev/docs/ui-components/components/slash-dropdown-menu",
+    offering: "Tiptap 付费 UI 组件",
+    ids: ["input/rep-live-tiptap-blocks"],
+  },
+  {
     library: "xyflow",
     repo: "xyflow/xyflow",
     stars: 39563,

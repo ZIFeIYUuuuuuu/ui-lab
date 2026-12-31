@@ -1,0 +1,38 @@
+{
+  "id": "input/rep-live-tiptap-blocks",
+  "category": "input",
+  "name": "Drag Context Menu & Slash Commands",
+  "zhName": "段落手柄与斜杠编辑器",
+  "summary": "拖手柄重排正文，点开菜单转换段落或改色，输入 / 筛选、选择标题与列表。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Tiptap UI · Drag Context Menu & Slash Commands",
+    "upstreamUrl": "https://tiptap.dev/docs/ui-components/components/drag-context-menu",
+    "license": "Recreation",
+    "notes": "Tiptap 官网标为 Paid 的段落菜单和斜杠菜单公开行为复刻。用 MIT 版 Tiptap StarterKit 处理真实文档，独立编写菜单、拖放和键盘逻辑。只移动顶层块，未接入协作、AI、图片或锚点服务。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "@tiptap/react",
+      "@tiptap/starter-kit",
+      "@tiptap/pm"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "blocks.js",
+      "TIPTAP-LICENSE"
+    ]
+  }
+}

@@ -1,5 +1,6 @@
 export const flagshipLibraries = new Map([
   ["", "真实浏览器复刻"],
+  ["tiptap", "Tiptap UI"],
   ["fullcalendar", "FullCalendar Premium"],
   ["skiper", "Skiper UI"],
   ["acet", "Aceternity UI"],
@@ -19,6 +20,7 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "input/rep-live-tiptap-blocks",
   "data-list/rep-live-fullcalendar-resources",
   "gesture-physics/rep-live-xyflow-group",
   "toolbar/rep-live-xyflow-control",

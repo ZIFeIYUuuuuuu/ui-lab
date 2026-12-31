@@ -15,6 +15,7 @@
 | --- | ---: | --- | --- |
 | [xyflow/xyflow](https://github.com/xyflow/xyflow) | 39,563 | [React Flow Pro 示例列表](https://reactflow.dev/examples/pro-examples) | 拖入与移出分组、可编辑连线控制点、避开移动节点、可新增子节点的折叠树。已有光束图只表现路径动画。 |
 | [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar) | 20,865 | [Premium 说明](https://fullcalendar.io/docs/premium)和[资源时间轴](https://fullcalendar.io/demos#timeline) | 房间和时间同时变化、叠放冲突条、拉伸预订、折叠资源。已有日程拖选不涉及资源调度。 |
+| [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) | 39,432 | [段落工具](https://tiptap.dev/docs/ui-components/components/drag-context-menu)和[斜杠菜单](https://tiptap.dev/docs/ui-components/components/slash-dropdown-menu)均标有 Paid | 两种入口合并进同一份文档，可拖放、改变块类型、撤销并输入命令。未采用卡在连接界面的协作模板。 |
 
 ## 候选与去重记录
 
@@ -24,10 +25,9 @@
 | [shadcn/ui](https://github.com/shadcn-ui/ui) | 132,148 | [示例](https://ui.shadcn.com/examples)可公开查看。第三方同名付费区块不自动视为官方产品。 |
 | [Ant Design](https://github.com/ant-design/ant-design) | 100,860 | [Ant Design Pro](https://github.com/ant-design/ant-design-pro)是可获取的开源项目，名字中的 Pro 不能证明收费。 |
 | [Material UI](https://github.com/mui/material-ui) / [MUI X](https://github.com/mui/mui-x) | 99,622 / 5,898 | [主从详情行](https://mui.com/x/react-data-grid/master-detail/)属于 MUI X，须对照[独立授权](https://mui.com/x/introduction/licensing/)，仅使用后者星标。 |
-| [daisyUI](https://github.com/saadeghi/daisyui) | 43,315 | [Nexus 模板](https://daisyui.com/store/244268/)包含公开预览。向导、表格筛选与现有组件重叠，继续看文件管理操作。 |
+| [daisyUI](https://github.com/saadeghi/daisyui) | 43,315 | [Nexus 模板](https://daisyui.com/store/244268/)包含公开预览。向导、表格筛选与现有组件重叠。文件页点击 Grid、输入文件名和 Show file 后，列表未见实质变化；上传弹窗可打开，单独的选择文件行为已覆盖。 |
 | [Swiper](https://github.com/nolimits4web/swiper) | 41,954 | 已有 Swiper 卡堆。[Premium 指南](https://swiperjs.com/premium-guide)有其他交互，当前 Shutters 与 Shaders 的预览未能获取可操作画面。 |
 | [Chakra UI](https://github.com/chakra-ui/chakra-ui) | 40,841 | [Pro 区块目录](https://pro.chakra-ui.com/explore)有公开展示，需要逐项区分付费、免费和只有截图的例子。 |
-| [Tiptap](https://github.com/ueberdosis/tiptap) | 39,432 | 整页协作模板停在连接状态。[段落菜单](https://tiptap.dev/docs/ui-components/components/drag-context-menu)和[斜杠菜单](https://tiptap.dev/docs/ui-components/components/slash-dropdown-menu)有独立的可用预览。 |
 | [TanStack Table](https://github.com/TanStack/table) | 28,928 | 现有库已有同引擎排序和虚拟表格，未重复收录。 |
 | [Headless UI](https://github.com/tailwindlabs/headlessui) | 28,879 | [Tailwind Plus](https://tailwindcss.com/plus/ui-blocks)有账号限制，普通弹层和切换器已覆盖。 |
 | [AG Grid](https://github.com/ag-grid/ag-grid) | 15,730 | [区域联动图表](https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/)明确标注 Enterprise，计划检查真实数据范围与图表的双向关系。 |

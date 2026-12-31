@@ -1,0 +1,265 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: white !important;
+}
+html[data-preview] #root {
+  transform: none !important;
+}
+.paper {
+  width: 100vw;
+  height: 100dvh;
+  position: relative;
+  overflow: auto;
+  overscroll-behavior: contain;
+  color: #131416;
+  background: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  scrollbar-width: thin;
+}
+.paper * {
+  box-sizing: border-box;
+}
+.paper-content {
+  max-width: 758px;
+  padding: 30px 50px 100px 91px;
+  margin: auto;
+}
+.paper .tiptap {
+  font-size: 16px;
+  line-height: 1.6;
+  outline: none;
+  min-height: calc(100dvh - 145px);
+  overflow-wrap: anywhere;
+}
+.paper .tiptap > * {
+  position: relative;
+  margin: 0 0 16px;
+  border-radius: 6px;
+}
+.paper .tiptap [data-active-block="true"] {
+  background: #ece8ff;
+  box-shadow: 0 0 0 3px #ece8ff;
+}
+.paper .tiptap h1 {
+  font-size: 24px;
+  line-height: 1.5;
+  letter-spacing: -0.6px;
+  font-weight: 690;
+  margin-bottom: 20px;
+}
+.paper .tiptap h2 {
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: -0.45px;
+  font-weight: 680;
+  margin-top: 36px;
+}
+.paper .tiptap h3 {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 670;
+  margin-top: 26px;
+}
+.paper .tiptap p {
+  min-height: 1.6em;
+}
+.paper .tiptap ul,
+.paper .tiptap ol {
+  padding-left: 24px;
+}
+.paper .tiptap li p,
+.paper .tiptap blockquote p {
+  margin: 0;
+}
+.paper .tiptap blockquote {
+  border-left: 3px solid #cec9db;
+  padding-left: 14px;
+}
+.paper .tiptap code {
+  background: #f1f1f2;
+  border: 1px solid #dfdfe1;
+  border-radius: 5px;
+  padding: 1px 5px;
+  font-size: 0.84em;
+}
+.paper .tiptap pre {
+  white-space: pre-wrap;
+  padding: 12px;
+  background: #f4f4f5;
+  border-radius: 8px;
+}
+.paper .tiptap pre code {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+.paper .tiptap ::selection {
+  background: #e7e0ff;
+}
+.paper button {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  border: 0;
+  height: 32px;
+  border-radius: 9px;
+  padding: 0;
+  line-height: 1;
+}
+.paper button:focus-visible {
+  outline-offset: -1px;
+  outline-color: #876aff;
+}
+.paper-grip {
+  position: fixed;
+  display: flex;
+  z-index: 2;
+  color: #676875;
+}
+.paper-grip button {
+  width: 24px;
+}
+.paper-grip button:hover,
+.paper-grip button[aria-expanded="true"] {
+  background: #f3f3f5;
+}
+.paper-grip button:last-child {
+  cursor: grab;
+  touch-action: none;
+}
+.paper-popover {
+  position: fixed;
+  z-index: 6;
+  display: flex;
+  align-items: flex-start;
+}
+.paper-options {
+  padding: 6px;
+  background: white;
+  border: 1px solid #1213320d;
+  border-radius: 20px;
+  box-shadow:
+    0 15px 46px #242d4514,
+    0 5px 8px #242d4509;
+  max-height: var(--menu-space);
+  overflow: auto;
+  color: #515560;
+  width: min(240px, calc(100vw - 16px));
+  scrollbar-width: thin;
+}
+.paper-options.context {
+  width: min(254px, calc(100vw - 16px));
+}
+.paper-options header {
+  padding: 7px 8px 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #32353b;
+}
+.paper-options header button {
+  width: 24px;
+  height: 24px;
+}
+.paper-options > button {
+  padding: 0 8px;
+  justify-content: flex-start;
+  width: 100%;
+  gap: 8px;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+.paper-options > button + button {
+  margin-top: 1px;
+}
+.paper-options > button span {
+  flex: 1;
+}
+.paper-options > button.rule {
+  margin-top: 15px;
+  position: relative;
+}
+.paper-options .rule::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #ededee;
+}
+.paper-options > button[data-current="true"],
+.paper-options > button[data-expanded="true"] {
+  background: #f3f3f4;
+  color: #222329;
+}
+.paper-options:not(.context) > button[data-current="true"] svg {
+  color: #8050ff;
+}
+.paper-options kbd {
+  border: 1px solid #e6e6e7;
+  border-radius: 5px;
+  padding: 3px 5px;
+  font:
+    600 10px -apple-system,
+    sans-serif;
+  color: #808186;
+}
+.paper-drop,
+.paper-ghost,
+.paper-notice {
+  position: fixed;
+  pointer-events: none;
+  z-index: 5;
+}
+.paper-drop {
+  height: 2px;
+  background: #8362fc;
+  border-radius: 2px;
+}
+.paper-ghost {
+  opacity: 0.44;
+  font-size: 16px;
+  line-height: 1.6;
+  max-height: 130px;
+  overflow: hidden;
+}
+.paper-notice {
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #212023;
+  border-radius: 12px;
+  padding: 8px 15px;
+  color: white;
+  font-size: 13px;
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .paper-content {
+    padding: 22px 18px 90px 60px;
+  }
+  .paper .tiptap {
+    font-size: 15px;
+  }
+  .paper .tiptap h1 {
+    font-size: 22px;
+    margin-bottom: 13px;
+  }
+  .paper .tiptap h2 {
+    font-size: 18px;
+    margin-top: 23px;
+  }
+  .paper .tiptap > * {
+    margin-bottom: 10px;
+  }
+}
