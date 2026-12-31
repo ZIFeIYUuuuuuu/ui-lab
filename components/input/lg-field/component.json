@@ -1,0 +1,40 @@
+{
+  "id": "input/lg-field",
+  "category": "input",
+  "name": "Glass Input",
+  "zhName": "玻璃校验输入框",
+  "summary": "输入邮箱格式的文字，可清除或检查格式，观察错误反馈与提示收回。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Liquid Glass UI · Glass Input",
+    "upstreamUrl": "https://github.com/bilalgursen/liquid-glass/blob/64e81488d06060c6e5d3a4625a25d8fcf31afc0b/src/components/liquid-glass/glass-input.tsx",
+    "license": "MIT",
+    "notes": "上游组件只调整相对导入，共用 components/_shared/liquid-glass 中的原版引擎。本地交互示例，不接外部服务。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@ui-sdk/core",
+      "@ui-sdk/react",
+      "tailwindcss",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-input.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

@@ -1,4 +1,13 @@
 export const discoveries = [
+  "navigation/lg-tab-bar",
+  "select/lg-date-reel",
+  "select/lg-city-select",
+  "popover-menu/lg-view-menu",
+  "data-list/lg-accordion",
+  "gesture-physics/lg-slide",
+  "input/lg-field",
+  "toast/lg-stack",
+  "gallery/lg-carousel",
   "card/uc-cloth-book",
   "gesture-physics/uc-drafting-ruler",
   "slider/uc-tidal-shift",

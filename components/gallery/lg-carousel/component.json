@@ -1,0 +1,45 @@
+{
+  "id": "gallery/lg-carousel",
+  "category": "gallery",
+  "name": "Glass Carousel",
+  "zhName": "透镜摄影轮播",
+  "summary": "横拖摄影画廊，切换玻璃分页指示器或启停自动轮播。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Liquid Glass UI · Glass Carousel",
+    "upstreamUrl": "https://github.com/bilalgursen/liquid-glass/blob/64e81488d06060c6e5d3a4625a25d8fcf31afc0b/src/components/liquid-glass/glass-carousel.tsx",
+    "license": "MIT",
+    "notes": "上游组件只调整相对导入，共用 components/_shared/liquid-glass 中的原版引擎。本地交互示例，不接外部服务。照片见 ASSETS.md。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@ui-sdk/core",
+      "@ui-sdk/react",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-carousel.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx",
+      "ASSETS.md",
+      "assets/0.jpg",
+      "assets/1.jpg",
+      "assets/2.jpg",
+      "assets/3.jpg",
+      "assets/4.jpg"
+    ]
+  }
+}

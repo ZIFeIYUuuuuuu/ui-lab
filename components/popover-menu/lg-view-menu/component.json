@@ -1,0 +1,41 @@
+{
+  "id": "popover-menu/lg-view-menu",
+  "category": "popover-menu",
+  "name": "Glass Menu",
+  "zhName": "玻璃视图菜单",
+  "summary": "从触发器拉出菜单，切换多选显示项和单选排序方式。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Liquid Glass UI · Glass Menu",
+    "upstreamUrl": "https://github.com/bilalgursen/liquid-glass/blob/64e81488d06060c6e5d3a4625a25d8fcf31afc0b/src/components/liquid-glass/glass-menu.tsx",
+    "license": "MIT",
+    "notes": "上游组件只调整相对导入，共用 components/_shared/liquid-glass 中的原版引擎。预览来自 src/docs/demos/glass-menu-options.tsx。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@ui-sdk/core",
+      "@ui-sdk/react",
+      "tailwindcss",
+      "@hugeicons/react",
+      "@hugeicons/core-free-icons"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-menu.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

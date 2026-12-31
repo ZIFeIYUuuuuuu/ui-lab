@@ -62,14 +62,9 @@ async function visit(page, item, mode, action) {
   const slug = item.id.split("/")[1];
   if (mode === "gallery") {
     const gallery = item.source.type === "replicated" ? "flagship.html" : "index.html";
+    const brands = { npm: "npm", uc: "uicapsule", lg: "liquid-glass-ui" };
     const library =
-      gallery === "flagship.html"
-        ? slug.split("-")[2]
-        : slug.startsWith("npm-")
-          ? "npm"
-          : slug.startsWith("uc-")
-            ? "uicapsule"
-            : "";
+      gallery === "flagship.html" ? slug.split("-")[2] : (brands[slug.split("-")[0]] ?? "");
     await page.goto(
       new URL("/components/" + gallery + "?lib=" + library + "&q=" + encodeURIComponent(item.id), base)
         .href,

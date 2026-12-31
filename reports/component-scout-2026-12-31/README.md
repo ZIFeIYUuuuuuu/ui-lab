@@ -79,3 +79,11 @@
 - Coin Flip：56px 直径、正反面各偏出 3px，CSS 绕 Y 轴匀速循环 2 秒。本地补了暂停/恢复和减少动态效果下的翻面。演示币只是可替换的装饰，不涉及交易。
 
 暂不重复收录相似的长按确认、动态岛和批注弹层。Motion+ 部分示例要求注册，未登录、未获取其实现。
+
+## 06 · Liquid Glass UI
+
+[上游 64e81488](https://github.com/bilalgursen/liquid-glass/tree/64e81488d06060c6e5d3a4625a25d8fcf31afc0b/src/components/liquid-glass)，MIT。共用原版 `components/_shared/liquid-glass/`，导出单个组件时请同时带上该目录。锁定上游所用的 UI SDK 0.1.0-beta.13。运行 `node reports/component-scout-2026-12-31/check-glass.mjs /path/to/liquid-glass` 核对 9 个主文件、5 个上游演示及 12 份共享文件（含许可）。仅改相对导入。另外为滑动确认、本地表单、收藏通知、摄影轮播制作了能真正改变页面状态的演示，未接入第三方服务。
+
+`node reports/component-scout-2026-12-31/liquid-glass.mjs`，九项 36 个场景通过。验证标签鼠标和键盘切换、日期快捷选择与分钟步进、城市搜索与选取、勾选和排序状态、手风琴开合、短拖回弹与越阈值改变海浪照片色彩、表单必填和格式错误、收藏撤销、轮播分页与拖动。
+
+窄屏修正包括：为标签栏释放最小宽度、为城市列表传递本层可用高度、限制菜单内部卷动区、让日期滚筒按舞台比例缩放。快速打开再立即关闭时观察到原版 `glass-hold` 可能在空透明层上继续运行 60 秒；预览层将退出保留上限缩至 1.1 秒，并断言快速关闭后菜单实际卸载。
