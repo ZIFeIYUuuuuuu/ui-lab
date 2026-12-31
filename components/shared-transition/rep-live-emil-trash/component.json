@@ -1,0 +1,39 @@
+{
+  "id": "shared-transition/rep-live-emil-trash",
+  "category": "shared-transition",
+  "name": "Trash Interaction",
+  "zhName": "批量移入回收筒",
+  "summary": "多选照片，再点 Trash，看选中照片叠入筒中，确认后可恢复。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Emil Kowalski · Trash Interaction",
+    "upstreamUrl": "https://animations.dev/gallery#:~:text=Trash%20interaction",
+    "license": "Recreation",
+    "notes": "根据公开页面独立实现多选、集束、投放和沉降；将 Report 换成全选，提供恢复，只改变当前页面的照片集合。照片来源见 ASSETS.md。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "ASSETS.md",
+      "assets/photo-1.jpg",
+      "assets/photo-2.jpg",
+      "assets/photo-3.jpg",
+      "assets/photo-4.jpg"
+    ]
+  }
+}

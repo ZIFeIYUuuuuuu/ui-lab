@@ -16,6 +16,9 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "shared-transition/rep-live-emil-trash",
+  "signature-micro/rep-live-emil-morph",
+  "signature-micro/rep-live-emil-coin",
   "slider/rep-live-rauno-graph",
   "shared-transition/rep-live-rauno-copy",
   "data-list/rep-live-rauno-schedule",

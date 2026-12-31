@@ -1,0 +1,31 @@
+{
+  "id": "signature-micro/rep-live-emil-morph",
+  "category": "signature-micro",
+  "name": "Text Morphing",
+  "zhName": "共享字符变形",
+  "summary": "编辑起止词，观察相同字符如何移动到新位置，其余字符淡入淡出。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Emil Kowalski · Text Morphing",
+    "upstreamUrl": "https://animations.dev/gallery#:~:text=Text%20morphing",
+    "license": "Recreation",
+    "notes": "依据原型重建共享字符、字距和透明度转场。用字素分段处理重复字符与组合 emoji，支持暂停和手动切换。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}
