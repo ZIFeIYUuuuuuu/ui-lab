@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Stepper · Description</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><wa-stepper active="shipping">
+  <wa-step name="cart" completed>
+    Cart
+    <span slot="description">3 items</span>
+  </wa-step>
+  <wa-step name="shipping">
+    Shipping
+    <span slot="description">Enter your address</span>
+  </wa-step>
+  <wa-step name="payment">
+    Payment
+    <span slot="description">Add a card</span>
+  </wa-step>
+</wa-stepper></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

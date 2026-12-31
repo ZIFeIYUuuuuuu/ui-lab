@@ -1,0 +1,1048 @@
+{
+  "system": "shoelace",
+  "source": "shoelace-style/shoelace",
+  "revision": "25bd8ec776609670a932f21390be59a495df497d",
+  "candidates": 236,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-shoelace-avatar-initials",
+      "implementation": "cdd4f61c6b8c54ce3bfadddf317cb641ee016301d370c1ea6082c7121246f7b7",
+      "visual": "d8c9450abf6b0c81b1441f5af51d262d78e8da33b3d75a60274810a5a7c432c7",
+      "mode": "presentation",
+      "file": "docs/pages/components/avatar.md#L59"
+    },
+    {
+      "id": "button/ds-shoelace-button-group-dropdowns-in-button-groups",
+      "implementation": "e9be9121edc8efdc7069831f59637869d60fec35f91d0c6260f1e2ff502a16b3",
+      "visual": "194b1c9bf3610a32be1d00151a9e02a01d5afb8616457356834eb9b0eea43493",
+      "mode": "exercised",
+      "file": "docs/pages/components/button-group.md#L270"
+    },
+    {
+      "id": "button/ds-shoelace-button-group-split-buttons",
+      "implementation": "04fa1def5a8403f965645e35a3d4ce522647e271fe4dd59adb44a0eb427e87a1",
+      "visual": "3630b0817eb1620c5fd76cdbd63cefb00adc92ce75cff4a9a4814f0d8bd04f18",
+      "mode": "exercised",
+      "file": "docs/pages/components/button-group.md#L314"
+    },
+    {
+      "id": "button/ds-shoelace-button-group-toolbar-example",
+      "implementation": "f9eb458ce5597e9dc9921f45ca37f3b88daaf736c90b233fd1d633375e275d6a",
+      "visual": "479c801602947adbc70aacbfd28f581d0012ba1a2c709328ad726ca983f9c744",
+      "mode": "exercised",
+      "file": "docs/pages/components/button-group.md#L400"
+    },
+    {
+      "id": "button/ds-shoelace-button-group-tooltips-in-button-groups",
+      "implementation": "410eee2d811d51b874f63a402ee663b7001f76ccdb5e9224ed48c5c21bc5f269",
+      "visual": "9309ff6daca9e66da47c471b0bb44018cd240df0b2e26af1343c506ea1b9f709",
+      "after": "45e82f5b047bce9f94530e996741d3b94329873a989e560e7c55727435511ec5",
+      "mode": "exercised",
+      "file": "docs/pages/components/button-group.md#L356"
+    },
+    {
+      "id": "button/ds-shoelace-copy-button-custom-labels",
+      "implementation": "a9950c2bd38673018a5789d96c68caaf3eaaffc9e6e94c1ede5f1018034cc6b7",
+      "visual": "074dcfad5f053c56d3234994be39ed19e4e078d79364f5c6fa3b7853a0fe0679",
+      "after": "3aaec9d027df4a7048a0b9d69e8fbbdccff20f0ab4d8af23bec767632684c227",
+      "mode": "observed",
+      "file": "docs/pages/components/copy-button.md#L26"
+    },
+    {
+      "id": "button/ds-shoelace-copy-button-overview",
+      "implementation": "fac29b3ab2f3bf81e06cff08fe14c22dee9189ff3cb2b3963fc811697661f546",
+      "visual": "074dcfad5f053c56d3234994be39ed19e4e078d79364f5c6fa3b7853a0fe0679",
+      "after": "6fd2a3eb8eb33b0cb248144c8acedb25762666167311c84831e20d53c4e9bc05",
+      "mode": "observed",
+      "file": "docs/pages/components/copy-button.md#L8"
+    },
+    {
+      "id": "button/ds-shoelace-icon-button-icon-button-with-tooltip",
+      "implementation": "afde75507ea36481cadd2990d906f6b9658d3ca89dc3c48b678d3a7a3f739ea3",
+      "visual": "4ca986ee9f75a77bb6ec49688501bd6b26daa18ea84b4d92eafc2cc74b678f04",
+      "mode": "exercised",
+      "file": "docs/pages/components/icon-button.md#L124"
+    },
+    {
+      "id": "card/ds-shoelace-card-basic-card",
+      "implementation": "399466b2104ae0db010aa659cc5df8746fd00cad3d4096f6893e591c25544cc4",
+      "visual": "bbfdc985e0c4a4d13175cebab8443da885f7a6bea4ddecf3ba597680e08c974d",
+      "mode": "presentation",
+      "file": "docs/pages/components/card.md#L96"
+    },
+    {
+      "id": "card/ds-shoelace-card-card-with-footer",
+      "implementation": "f68746cb8e0a1f84254b565b910441d0a7155ad155db96addef05ecfec7984d7",
+      "visual": "8d8e04aeed80fa302abb1952ccb6e4d6db13abf24be4309dcb6915c36ff8d6bb",
+      "mode": "observed",
+      "file": "docs/pages/components/card.md#L206"
+    },
+    {
+      "id": "card/ds-shoelace-card-card-with-header",
+      "implementation": "22acb1e362fea37e66e6276cf96aa6f50b09180bac2a50be1936f21d3e5541f9",
+      "visual": "8908160734763f214db5063524cd9853a1c58bb5082299d553389783f89068ba",
+      "mode": "exercised",
+      "file": "docs/pages/components/card.md#L132"
+    },
+    {
+      "id": "card/ds-shoelace-mutation-observer-child-list",
+      "implementation": "8c7e0651cb2735bdd48eb3f9e6f6cb4cc3571cfa77cfe725226ba4a5bb2ae21a",
+      "visual": "a740ab367b69dd21fe185c1fd3ba64a28695da0798fc7227669870fca262f64f",
+      "mode": "observed",
+      "file": "docs/pages/components/mutation-observer.md#L97"
+    },
+    {
+      "id": "card/ds-shoelace-qr-code-error-correction",
+      "implementation": "f94f6669abe64369238fb843278cdbc950f1baf7bc01bfd0100b8ab7287c0497",
+      "visual": "a689370dc9bed25cc72671f15fa9bd50b79b12adc278ed2ca05857d09c9e716b",
+      "mode": "presentation",
+      "file": "docs/pages/components/qr-code.md#L121"
+    },
+    {
+      "id": "card/ds-shoelace-qr-code-overview",
+      "implementation": "465dd155c8527fcf1e828c260c1319b7c50e01fb1018ded270b7939f6a03edcb",
+      "visual": "0dceccbef9d6b051fdde54227d9de95f88ec7958d89862a899d3e42c5645bfe5",
+      "mode": "exercised",
+      "file": "docs/pages/components/qr-code.md#L10"
+    },
+    {
+      "id": "data-list/ds-shoelace-details-grouping-details",
+      "implementation": "cb3312e8192c4d44f833a9f7dc57af0b86e8b9052f6a8353ab48bcc99570870b",
+      "visual": "f156a75004070b58d8d7996736005d258b6966ceed59e6ec668889162c28301b",
+      "mode": "observed",
+      "file": "docs/pages/components/details.md#L103"
+    },
+    {
+      "id": "data-list/ds-shoelace-details-overview",
+      "implementation": "569c29e91edd79c753519a57d14f8ec0809e2156cf3d46b677aa2d369e9ae88c",
+      "visual": "b6711d945e17dd486f38fd6bff9bd3985f91dbab9b24056faf9b96ccc4cda442",
+      "mode": "observed",
+      "file": "docs/pages/components/details.md#L10"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-bytes-formatting-bits",
+      "implementation": "97a490b6019bcafba07e1f59e21dab2d803aa449fedef01491c0e798bf34fa72",
+      "visual": "65e065c48272c1244c8daf9711df8e8f9758516e18ab7a74a9301430625ac497",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-bytes.md#L86"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-bytes-formatting-bytes",
+      "implementation": "b3009efe04d73620bb72f97431bba5cad720fbf5561278fd4113e15cdb7b646c",
+      "visual": "72d8bf90dbbbbf93f60c7ab63082c4e78437e6cbfa9967d2fb03b4e93e906825",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-bytes.md#L59"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-bytes-localization",
+      "implementation": "76c85812838130a094c2ef41869e51371291de9a692114965e0ed892eea1259c",
+      "visual": "15f5af27bc402614b1a5474f7bc6e2a35b74b67f0455d815f4e41604c8e66b1a",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-bytes.md#L113"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-bytes-overview",
+      "implementation": "ec1bebeefa73b1509eb3124ec5e98e4d774baeb39c137df2f459ed5eefaaa151",
+      "visual": "61d3738167dee0633fcdd06e65708850978e56df1d01a8cb33997ffbe6aa90f0",
+      "mode": "exercised",
+      "file": "docs/pages/components/format-bytes.md#L8"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-date-date-time-formatting",
+      "implementation": "e0cba9e3a5c7b7f829de785116c475f10de6e4cd5fa67ea0f7dc5b0370a83847",
+      "visual": "aa2069312407de68bd68c8e3b31f2bd590f0827db53d32b51d4071a648fe62ed",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-date.md#L33"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-date-hour-formatting",
+      "implementation": "407f2c2586f510494b4aea99125e6ad650d4f56016f8becafdac296f4f7a453b",
+      "visual": "05b292ec4b27fea4e2e777f9cd4d79db32a22a16a818efb1e79380ede8770ce5",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-date.md#L88"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-date-localization",
+      "implementation": "e4b2478495034802b7041fb96e280150605cd07ebe122d671bce09f7acd90506",
+      "visual": "55a5a573053449a1e79b71db67e8113b8a480b5f490e304a5adccfdcaa41c4dc",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-date.md#L109"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-date-overview",
+      "implementation": "f7b5274c59e8170f00883c79e01b0f46ea415fb8224d1aa9d1920e98a38c436b",
+      "visual": "ed31a6b9b1de1831cb8724036fed627bc68d50ad434d79bac8a2f3e4c0e33572",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-date.md#L10"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-number-currency",
+      "implementation": "d8ba1c6dd831236d7b0e55e60a97f4020db36b00503b17cc01e9a7320d6e0b9b",
+      "visual": "96a09800eb14ea6691d8643cb5bb4612efc077e81a60d27215cd759540e16d28",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-number.md#L115"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-number-localization",
+      "implementation": "33279d9cd7a355ea80da93d64e6ae90a25e3af4a4bab18ca5495ba0e405179c3",
+      "visual": "f6e72c5278e654f9f1a2b5c22377192af0e8a4ef09e2f5bcce8bb87991a8e873",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-number.md#L91"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-number-overview",
+      "implementation": "de6050a05c0fa878721273e93ebcf464bbf9dd94fbb518cf3f6e94b2d5c48755",
+      "visual": "44e52dd3b1b72606fdc356ae073f1fb5ae85be11765ef8908ef8d8b1867c9d9a",
+      "mode": "exercised",
+      "file": "docs/pages/components/format-number.md#L10"
+    },
+    {
+      "id": "data-list/ds-shoelace-format-number-percentages",
+      "implementation": "c2cb8d2659d69f42d205c713dc25c4ea325bec8c5dd19e108d60eb57d46fc662",
+      "visual": "c5cbfa0b527e09dcca828f1a42ebcecf8352094f04fc1af295737fc2a89c2d7e",
+      "mode": "presentation",
+      "file": "docs/pages/components/format-number.md#L61"
+    },
+    {
+      "id": "data-list/ds-shoelace-relative-time-keeping-time-in-sync",
+      "implementation": "92650715d2672007f42c9ed7adeeff09429aaea7800256cbb64cf51857d273bc",
+      "visual": "ed396c68dcd27e240541f6aba985800bc47ba759b12fb8fe9008d8d3053a9dd0",
+      "mode": "presentation",
+      "file": "docs/pages/components/relative-time.md#L33"
+    },
+    {
+      "id": "data-list/ds-shoelace-relative-time-localization",
+      "implementation": "f6d44d01ff1515319b336445cb70ed5737278c26e8d75b46c9f0414ae6f848c1",
+      "visual": "3e9ad0c06d0d1ade87577240398ca2ed103e06affc2e42bbca93ef167dc02843",
+      "mode": "presentation",
+      "file": "docs/pages/components/relative-time.md#L82"
+    },
+    {
+      "id": "data-list/ds-shoelace-relative-time-overview",
+      "implementation": "727e782ba4083b51e638b184584b2ba221714ba14709a59f81fcb7e7cfa84c59",
+      "visual": "9d4ee422f57cf51d1ca6c5928257167fa4d590baeaff370d74ba6921f8dfc372",
+      "mode": "presentation",
+      "file": "docs/pages/components/relative-time.md#L10"
+    },
+    {
+      "id": "data-list/ds-shoelace-tree-item-nested-tree-items",
+      "implementation": "5a5372d07348135c6269012b6af927cf14c8cab8513e8717d16ee61a566f3dd4",
+      "visual": "df3155b95a6f8b513dd2c1dbc7c207b5a754a72867f18846653d0194acb93df9",
+      "after": "22d49a63b2d14f93e159812e47da7a409c29308000f60e669f40e1f05a6f882f",
+      "mode": "observed",
+      "file": "docs/pages/components/tree-item.md#L46"
+    },
+    {
+      "id": "data-list/ds-shoelace-tree-overview",
+      "implementation": "3e9e0a1273d1a2d0e4ac0ae1080403b986332ac00d50d87be5a3db3f60527bcb",
+      "visual": "016e8377c483e74f99001ae732397b1f76b8cae8e8f8878262d2768b8d90a370",
+      "mode": "observed",
+      "file": "docs/pages/components/tree.md#L8"
+    },
+    {
+      "id": "data-list/ds-shoelace-tree-selection-modes",
+      "implementation": "a645ff353583de14b07348cc5c47403f1d5e5a0a0e7461dea1e2f3af8cb72931",
+      "visual": "9c15be967525ffb9c34f318a9c13200e96fb24908d5e34bd4421491042ca79bd",
+      "mode": "observed",
+      "file": "docs/pages/components/tree.md#L84"
+    },
+    {
+      "id": "dialog/ds-shoelace-dialog-customizing-initial-focus",
+      "implementation": "3457050666f9b602446e17efdd390f96eced2722d7e9608f74d1a1db0cdd6fed",
+      "visual": "ad78dcbcfdb4feb6ec1a0edc3cfe7acba1bd80b8f95d36ec3637500b97cfcfbd",
+      "after": "c6c0335ee29c02ebcbef51676d2fdd2753e864daff7d6cb9fa74c23187c5afe5",
+      "mode": "observed",
+      "file": "docs/pages/components/dialog.md#L284"
+    },
+    {
+      "id": "dialog/ds-shoelace-dialog-overview",
+      "implementation": "67ed6c5a395908e5e9d39d8447c0b9d53e9534f2e1d15cf915236de67be00bd5",
+      "visual": "ad78dcbcfdb4feb6ec1a0edc3cfe7acba1bd80b8f95d36ec3637500b97cfcfbd",
+      "after": "b86bb165171ceb8893dcef3ea2592ec19b16df5e49d7df2b83aacbc4aadaef03",
+      "mode": "observed",
+      "file": "docs/pages/components/dialog.md#L10"
+    },
+    {
+      "id": "dialog/ds-shoelace-dialog-preventing-the-dialog-from-closing",
+      "implementation": "74e79f7ad41b09dca772e6ed9d9ad8ef7aab37fd2df5c0d26b74ba179af145a6",
+      "visual": "ad78dcbcfdb4feb6ec1a0edc3cfe7acba1bd80b8f95d36ec3637500b97cfcfbd",
+      "after": "db990d036d0873e5c55517d2be8782bb125103bcef9ffd20750b70d80c957ddf",
+      "mode": "observed",
+      "file": "docs/pages/components/dialog.md#L225"
+    },
+    {
+      "id": "dialog/ds-shoelace-dialog-scrolling",
+      "implementation": "a68d17961383c9834659078a32fd630e78d399f6c653edfbe960e2efa002a9d3",
+      "visual": "ad78dcbcfdb4feb6ec1a0edc3cfe7acba1bd80b8f95d36ec3637500b97cfcfbd",
+      "after": "ffc05d2835306a0d1308f80fd1c69ef38f9beff115d47f41b4c0a90bf2347afb",
+      "mode": "observed",
+      "file": "docs/pages/components/dialog.md#L106"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-contained-to-an-element",
+      "implementation": "642c7d5aa666630b852f86dfbd2680bd4fed923db267aa460b6acc20db195e85",
+      "visual": "80213af684ba6d32f0f642556a8d6a6424cc27395b78768100b5266df00cf397",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L194"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-customizing-initial-focus",
+      "implementation": "20cec86f4c4502b3ad7a60c9b812c29f606d41707ca3c290a9535132dd07f3b5",
+      "visual": "9f110d4f212a8826909f0f3b70b9424745525f27e3577e6c7050a96951f6c86b",
+      "after": "cf008faafe5a233cc16ad3af96c214421469dc0aff994d8edd2aa09408a6b531",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L489"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-overview",
+      "implementation": "58dab55f1b5eae6f4ed7556b707d87c45e3cf9ed9318cd6457b5e5ac20d59407",
+      "visual": "9f110d4f212a8826909f0f3b70b9424745525f27e3577e6c7050a96951f6c86b",
+      "after": "4bf1c448d7e77eff0b0c5a3da7fc5df8a64c7f91461be1b83f553f4263b8a96f",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L10"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-preventing-the-drawer-from-closing",
+      "implementation": "63ef2f9d12071d679eff2c942a8b1f6ba9c962aa6f142bfe2386a9414d45307d",
+      "visual": "9f110d4f212a8826909f0f3b70b9424745525f27e3577e6c7050a96951f6c86b",
+      "after": "8beaedd2d2f3d9b5e3506acdb3f02e62c8f010fd0eb4a3506d70ca3bf87bc94f",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L430"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-scrolling",
+      "implementation": "f143c0dd2bd3476038e1220da05e7d1dd20d482a740778927976376781548815",
+      "visual": "9f110d4f212a8826909f0f3b70b9424745525f27e3577e6c7050a96951f6c86b",
+      "after": "806e4025927b53a84b5aa8b7e22891f60a4c06925c11e3cb2ef349cf9faa1a31",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L317"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-slide-in-from-bottom",
+      "implementation": "c869bee91ed8a9082ebb3974e8c29b09904baab43b498b58c85665382df48932",
+      "visual": "9f110d4f212a8826909f0f3b70b9424745525f27e3577e6c7050a96951f6c86b",
+      "after": "ab257d3f63d158a3a6e4d229024e97c61b5b7f7673861a55d71c9d5c769686bd",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L147"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-slide-in-from-start",
+      "implementation": "e467dd473d5ba31a4529e7bc66a163e7596984ce6d56fd48e6c9039ac1d1bcdb",
+      "visual": "9f110d4f212a8826909f0f3b70b9424745525f27e3577e6c7050a96951f6c86b",
+      "after": "0f78fe578b179c5c92003b9160314d9a698f1c1e181e030515660267981eabff",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L57"
+    },
+    {
+      "id": "drawer/ds-shoelace-drawer-slide-in-from-top",
+      "implementation": "d6784144c1bceed0685fabeb53c12e1112644857d2dc6d725e84fc5e59f912ec",
+      "visual": "9f110d4f212a8826909f0f3b70b9424745525f27e3577e6c7050a96951f6c86b",
+      "after": "79640c5b9efe0245d9e568193615da7e48e1d7de0b26d54b58ddd377aab09e90",
+      "mode": "observed",
+      "file": "docs/pages/components/drawer.md#L102"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-progress-bar-indeterminate",
+      "implementation": "e05b752784dd3b9330c90e1edf40f3cb60910094e3333a8419a9671755a30082",
+      "visual": "81f4f12b8e7374111519d8e91938ac6c32931b8509ec4abf199b25f567e1c95e",
+      "mode": "presentation",
+      "file": "docs/pages/components/progress-bar.md#L121"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-progress-bar-overview",
+      "implementation": "867b99271c3f150792ef4aa3d4971345cb049a28568803eb5b025fefa8775f61",
+      "visual": "41bef93753693f79909f315ffc81f19764741156876af41d849f1aa976be2802",
+      "mode": "presentation",
+      "file": "docs/pages/components/progress-bar.md#L8"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-progress-bar-showing-values",
+      "implementation": "7cc3dd695b80cab277b8291cdddbb59a615d15d596b6e5b189adc8ef7cd93a1f",
+      "visual": "c8ed1778d0e6442a9d6e2ce26d8115666e5c932d55ce957280a7a7fa65c7c765",
+      "mode": "observed",
+      "file": "docs/pages/components/progress-bar.md#L56"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-progress-ring-overview",
+      "implementation": "51b5f1e98dd9663a8ac8d48551d18e46856d8f64e288ba60c6313ef2490a1af2",
+      "visual": "5b02c9bff9ab1c840d2bfb84550924003f0b8eb296788828d92b57b83e067034",
+      "mode": "presentation",
+      "file": "docs/pages/components/progress-ring.md#L8"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-progress-ring-showing-values",
+      "implementation": "a1a1ae149c90a7b372a8ee5ef7f832dac5c23d3681e7e96837b9d522492d3250",
+      "visual": "218bbef555087d3177d4e549ee2d411f0941ed1d283dc0d92ec2bacc00439e50",
+      "mode": "observed",
+      "file": "docs/pages/components/progress-ring.md#L106"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-skeleton-avatars",
+      "implementation": "83a439907a02a6064319f01ba54fb643c9ce337935838c199500a6bbe3ca8e3f",
+      "visual": "1a00a989cc37f71b0aeefbed69b022f55681026d597656d31b381a765351ce50",
+      "mode": "presentation",
+      "file": "docs/pages/components/skeleton.md#L242"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-skeleton-overview",
+      "implementation": "37d58bcbe70022f0641aacbae64f8020b6923fc28ba370eba2680b357d8752c6",
+      "visual": "0c32c435631a4acdb2939693ef040409b5a5dc64fe97863d3d600155cd3f515e",
+      "mode": "presentation",
+      "file": "docs/pages/components/skeleton.md#L12"
+    },
+    {
+      "id": "empty-loading/ds-shoelace-skeleton-paragraphs",
+      "implementation": "3b44b596ff168c238df3475ff88c3dcba4bb5343cbae16f1570f079412238609",
+      "visual": "ee4bd3d34c4f8c9d1182d0b15406b9a50c84256c1766ec73c1a94c78f4cb1ed9",
+      "mode": "presentation",
+      "file": "docs/pages/components/skeleton.md#L174"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-adding-and-removing-slides",
+      "implementation": "3ce26a9a901bf5ffc4ba8e7d4613dd583267f9f8bdfee8ffc3e5ee791459d733",
+      "visual": "31dc6829e7780cceedccd637825470975d4de6bf57912ebc07a7c36b80357d4f",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L554"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-autoplay",
+      "implementation": "a1ba8afeea2ce75c33639779ecb5fbe55cf3e5d859e07c73f654cfea2b7bfc1c",
+      "visual": "fa8fff2c8383b1c56d6e4122dbaabf0a3a7860e4ca0ec75666b0937f15eb7982",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L328"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-gallery-example",
+      "implementation": "9a6e8400f46a28409850b4ecd7b13d22b331c798f7661c032094d78d4ef44ca5",
+      "visual": "0f6f8fbcd614b5b956025fbfa85c11373653004e804b70c2dd02e10b29b5a9aa",
+      "mode": "exercised",
+      "file": "docs/pages/components/carousel.md#L1023"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-looping",
+      "implementation": "76d4afc1825918bd47a9a736264511a66f300c8f5207a0adcb0caf0a364cde4b",
+      "visual": "e158566ca0fa55e1bdcd720f974d2f8ee7c5b69a861b4ecd6c541ae2e4ba71a0",
+      "after": "12249f3e3cb6adb3a30779c97bc63b805f551fb102f606aea8476ad913a404c8",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L249"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-mouse-dragging",
+      "implementation": "1f6e0966c50a7024abbbcc4d3996ff550acd25d1b1d8103dfc362805029a3feb",
+      "visual": "8c4bc5eb83d6199cf32e893fc052649bf264f41d58f7df0f8df72604d356d325",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L409"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-multiple-slides-per-view",
+      "implementation": "5d0abf761b47fddd38a265b5943b8dd675209ed92a550b49b4e9c0bd3b7d89de",
+      "visual": "43fb5e67986f0319fa3a328e8cdcdae945c13eb3410de6e2a5003e57df840a89",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L519"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-navigation",
+      "implementation": "adb84b3b32803fc3c3dbf2c8c20efc05fa6c5597e52a8fb57c2e8e45b5fd2b1a",
+      "visual": "d62cdcf5b1d601415a2c35de42bfe50dc0118527db4fc2f06e7d9eb263cb4f55",
+      "mode": "exercised",
+      "file": "docs/pages/components/carousel.md#L170"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-pagination",
+      "implementation": "bca7d4f4c8adaa5932a9e1daae28412f72f1d1c96c966e0db5b842fd2a5060b1",
+      "visual": "ab320432c612098c1ccf9ab1edce3d411e02255fc7e847326785bdd9dfa2de2a",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L91"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-scroll-hint",
+      "implementation": "2011b31aa8847d050c18523c6086af56000fac79878e771f00fc598c2f9cd274",
+      "visual": "6007eddc4b068b891b2f59ac4a56c3b4a86c9a29e0f94d84f52b5b27cee61386",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L935"
+    },
+    {
+      "id": "gallery/ds-shoelace-carousel-vertical-scrolling",
+      "implementation": "5cf2fb66d8acd8d886e3c8b65894f8173ee483c034297a21ccead19ee2dc74d0",
+      "visual": "74594cda5227fec394ba286e230df8acf422d6b078632083b63c4f85c4fe29ad",
+      "mode": "observed",
+      "file": "docs/pages/components/carousel.md#L689"
+    },
+    {
+      "id": "gesture-physics/ds-shoelace-split-panel-initial-position-in-pixels",
+      "implementation": "a79699f0844f71eab069f2de196fa2d7a9d928104b7ee9b16257acda0705e165",
+      "visual": "3956089fb126e5c9864ae4754a42f46c677d0005a8fd62cac97014049ddcdb6e",
+      "mode": "presentation",
+      "file": "docs/pages/components/split-panel.md#L89"
+    },
+    {
+      "id": "gesture-physics/ds-shoelace-split-panel-min-max",
+      "implementation": "50a7d62e6f40bc649d65a44f6a8f494afa8e3ca47356527e809079b2524d93ff",
+      "visual": "382c28598439b80acdc8b67072ed66dec9d0dcd8328827c44f07fb112c910bf2",
+      "mode": "presentation",
+      "file": "docs/pages/components/split-panel.md#L575"
+    },
+    {
+      "id": "gesture-physics/ds-shoelace-split-panel-nested-split-panels",
+      "implementation": "a780518658231f7680d2e9261da79de19101c6891c948d4dc26f9d03a3db9364",
+      "visual": "eeb28c07193934faed312db3c68a8a018f7b2aa7e569c95f72af31caeff09d50",
+      "mode": "presentation",
+      "file": "docs/pages/components/split-panel.md#L633"
+    },
+    {
+      "id": "gesture-physics/ds-shoelace-split-panel-setting-the-primary-panel",
+      "implementation": "dccbc9e9b563f653315aefd64f8c8e15957a758fa07437741142b22664c39d05",
+      "visual": "6bff13a1418d40b93a46c4ddf5597534512025ee18439028eeb359c490a5ad02",
+      "mode": "observed",
+      "file": "docs/pages/components/split-panel.md#L479"
+    },
+    {
+      "id": "gesture-physics/ds-shoelace-split-panel-snapping",
+      "implementation": "9169b58a9e38ae3e45cb13f505c928bce1394e788fef7c648d6024c660bbae01",
+      "visual": "60142091717a428ade6ef7142cdbcac79976ed23d5eabdddc4a64d029a4c85fc",
+      "mode": "presentation",
+      "file": "docs/pages/components/split-panel.md#L207"
+    },
+    {
+      "id": "gesture-physics/ds-shoelace-split-panel-using-a-custom-snap-function",
+      "implementation": "1d1a078d2b7a27c6770e5ab1e9ee538371cd4be5c45de2b7518129b9f502768a",
+      "visual": "85677232ae453d362f5ab9755aee7e4190d969cfd376e98ec4219e6aa080adb5",
+      "mode": "presentation",
+      "file": "docs/pages/components/split-panel.md#L291"
+    },
+    {
+      "id": "input/ds-shoelace-input-clearable",
+      "implementation": "fc32ece21931f2ab8bb6773a47c86e49ff1d3ca3b2a6710c71b9c3e75872a39f",
+      "visual": "20625317de5c47e886029e0519410fdcaac63d8a43dcbd35005ef887d8b87779",
+      "mode": "exercised",
+      "file": "docs/pages/components/input.md#L72"
+    },
+    {
+      "id": "input/ds-shoelace-input-input-types",
+      "implementation": "2950406700added1c309a3208fabcb1d8dfb2f1416a512a9ac6edc3a935a6cbe",
+      "visual": "16bc10ec87e89807af8e2584dcb25f4bb4fb0c5327059cfe95872040e443106f",
+      "mode": "exercised",
+      "file": "docs/pages/components/input.md#L180"
+    },
+    {
+      "id": "input/ds-shoelace-input-overview",
+      "implementation": "3a54a4c73a9b6de37ce9d61bd8073146656c942927b995e145d2290c4f69f5e5",
+      "visual": "f47605a9353d393fad1b5663b69afc2bb1483f1f561941c8eebfb4628f4d160c",
+      "mode": "exercised",
+      "file": "docs/pages/components/input.md#L8"
+    },
+    {
+      "id": "input/ds-shoelace-input-toggle-password",
+      "implementation": "79bd460330b172563929593a580b82e561c6629e8e7cc55d32db9a6dde44b279",
+      "visual": "17cf66926b258159001b8705df12726a5f481681d86a6abb2180357fa2368789",
+      "mode": "exercised",
+      "file": "docs/pages/components/input.md#L86"
+    },
+    {
+      "id": "input/ds-shoelace-textarea-expand-with-content",
+      "implementation": "2a360973432c2f7dacf79a2c4fcd5043160a059cf7f7305c7f6d869df4761c73",
+      "visual": "cd48d38b81608f5660b51cf50854643953c2641fb05dac8edfe1836e9d850945",
+      "mode": "exercised",
+      "file": "docs/pages/components/textarea.md#L152"
+    },
+    {
+      "id": "input/ds-shoelace-textarea-overview",
+      "implementation": "b60a72bfa61d7d1bdd877c118a213ed23be69855ab1b51a71023f09991963327",
+      "visual": "283deb0902feacdce206b39eaf79dfe2245c7b030aa8e42828c96b1e07905fc5",
+      "mode": "exercised",
+      "file": "docs/pages/components/textarea.md#L8"
+    },
+    {
+      "id": "input/ds-shoelace-textarea-rows",
+      "implementation": "6f35f7f49df5f0fdce454d1bf01d40d4f2730242f25176583dd709e9ef5682f0",
+      "visual": "d9745c5bef1c1527afc4000de1026649a28b9b5b7101c0463bde7895c8bcabe5",
+      "mode": "exercised",
+      "file": "docs/pages/components/textarea.md#L56"
+    },
+    {
+      "id": "navigation/ds-shoelace-breadcrumb-custom-separators",
+      "implementation": "3f3bd74d328add80a51b4ad9c5fbd7c75c66bbf89156310acba2ee648b0751c1",
+      "visual": "f3cbd118963edb6b7d46c539f4351b86d1b2435008b89b114896ea2a0df6eab3",
+      "mode": "exercised",
+      "file": "docs/pages/components/breadcrumb.md#L74"
+    },
+    {
+      "id": "navigation/ds-shoelace-breadcrumb-item-overview",
+      "implementation": "36db7877d305dcf653af26ccef5afeb81fe6cf9705c846447a697bd4414a8b49",
+      "visual": "b2f0580c67d89fa9400a08af8385eb51ce25b3e4464845cf6fbc0b4648c263a1",
+      "mode": "exercised",
+      "file": "docs/pages/components/breadcrumb-item.md#L8"
+    },
+    {
+      "id": "navigation/ds-shoelace-breadcrumb-overview",
+      "implementation": "ee4614996ccd15a0552caa6a3d02e0f83d7d58df3a3c21671ca4fce72556534e",
+      "visual": "f7ab00b0ecd80aaf310be61d636020f789a627c958a8d9a819ae1e360e905acb",
+      "mode": "exercised",
+      "file": "docs/pages/components/breadcrumb.md#L10"
+    },
+    {
+      "id": "navigation/ds-shoelace-breadcrumb-prefixes",
+      "implementation": "950d0d12910639b9f49af3acfdb7641f243da65388e04b164a11689636d51370",
+      "visual": "23f616bc24be02884761bd961b46533ba085b6cc1f5115c65441a3da5bc3ecf4",
+      "mode": "exercised",
+      "file": "docs/pages/components/breadcrumb.md#L140"
+    },
+    {
+      "id": "navigation/ds-shoelace-breadcrumb-suffixes",
+      "implementation": "76a1e1f77be28b6dd463882d70e93ac741a68e60e02d345a88e47b2de71639fd",
+      "visual": "b91bf5b5b17d726c1b2a2d97fb8c9af2ee6643769f6709d3b088b4427017b269",
+      "mode": "exercised",
+      "file": "docs/pages/components/breadcrumb.md#L172"
+    },
+    {
+      "id": "navigation/ds-shoelace-breadcrumb-with-dropdowns",
+      "implementation": "20023956a9cfe0122b6fdc4a30f2d35a515225bee5a3625a761448242a9185a2",
+      "visual": "db8334863f539f9b9a3f0e085b9acebdfe9e943cf6e207ff528ef9ff53ffa859",
+      "mode": "exercised",
+      "file": "docs/pages/components/breadcrumb.md#L204"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-menu-in-dropdowns",
+      "implementation": "753d256668ebb1f7baf80ea5abbde9d8dc590251369da0ab2593b7bf56cfb9d6",
+      "visual": "ebc8ba6a91c9c19f6bc5be82a640db441318e1f248572c3f962cd6d80d14cb82",
+      "mode": "observed",
+      "file": "docs/pages/components/menu.md#L54"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-menu-item-checkbox-menu-items",
+      "implementation": "8fcb0ff39eae41aa534d79c617fbb32ecf7fb8075eeb5416842afb47a6ac8c87",
+      "visual": "a8e20e4d0aaaf574ee079ba2e6b1d6eff66063302c253ca4b68034461e8dcddf",
+      "mode": "presentation",
+      "file": "docs/pages/components/menu-item.md#L189"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-menu-item-overview",
+      "implementation": "9773653a62cf0c5494db24b6e011b3a7ab586e2ce0444279d7cf34cff7dbfc15",
+      "visual": "9f2d3b45f61bb56d6302c0dbf6d9f5b34673f11061ae550980fef22017aff474",
+      "mode": "presentation",
+      "file": "docs/pages/components/menu-item.md#L8"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-menu-overview",
+      "implementation": "3eaa57b8248c024510d56d8e80480f5b8d5e23886bc4a742c8cf1bbfd70a8b3c",
+      "visual": "d5eb8fa5d44c1e374403a1aad709d54b3e27a4420aa246abbbb7ca959efec465",
+      "mode": "presentation",
+      "file": "docs/pages/components/menu.md#L10"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-menu-submenus",
+      "implementation": "830a102b97392d2165a4134aabd277e8bb35fd4db0ea2724c984f05d95a6d8e3",
+      "visual": "cdb50719cde23cfd4bd183f5dddad506297f2e1d9039392c81120e9a076124b3",
+      "mode": "presentation",
+      "file": "docs/pages/components/menu.md#L87"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-popup-activating",
+      "implementation": "dce54e375846b3ec7ed317f4cd99da2e1ea56b3a197b0d2617901839065c8ae1",
+      "visual": "afaec0a5f6fd7a473411e78d071e8f1d54b5805131ef2be763efb1d45542739d",
+      "mode": "rendered",
+      "file": "docs/pages/components/popup.md#L237"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-popup-hover-bridge",
+      "implementation": "68e28c0949af164845ae311f039bfd1a994e40f3320c072da8f6f606ca0a6e8e",
+      "visual": "a51a3ac30a5d7565b93bda4c0b228098ee7052a38859c561c54e3dbfbc365d5f",
+      "mode": "rendered",
+      "file": "docs/pages/components/popup.md#L1537"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-popup-overview",
+      "implementation": "0c94ec24b2a4bc842cd6bd8ddb2eb7f4d69fa6f2c771a01916539f186c40d943",
+      "visual": "d28a7ff4104351238899dbe68a324d5d6f290fd8f6d0dd25cfdd842c87d6c513",
+      "mode": "observed",
+      "file": "docs/pages/components/popup.md#L16"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-popup-shift",
+      "implementation": "15c86fbccce1ecfa6b91c66c4a5487f8e6d9a4ef881de8216025999ed44decff",
+      "visual": "15631e4335dab47c51a096ac012e4c9a54f9526e9238dffb0f90916653677196",
+      "mode": "rendered",
+      "file": "docs/pages/components/popup.md#L1315"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-popup-skidding",
+      "implementation": "c939a9c875cfcf8c0ae72967850d19c77a7a1c8be8bda1621be083fddd842b94",
+      "visual": "c9f250a6c53327245110911256fb61e59dc52869a40e73dfd837dee1980e972f",
+      "mode": "observed",
+      "file": "docs/pages/components/popup.md#L603"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-popup-syncing-with-the-anchor-s-dimensions",
+      "implementation": "f98bb2d7d83104a8baceccee21885bdc9dd83c26fd127f5d5651423abb106f2f",
+      "visual": "c37dd581847c7f5eb0efffd31567be0fccf694b646bf7402e35351d3bce046ce",
+      "mode": "observed",
+      "file": "docs/pages/components/popup.md#L895"
+    },
+    {
+      "id": "popover-menu/ds-shoelace-popup-virtual-elements",
+      "implementation": "53f6172ec8971db43efe0606df4483c14d14c306b2678e9729278eefcbe1df5b",
+      "visual": "06adb74fec764e5f82117966c13c972aa6ca81ab475b0dfa52ccf7d0e41d8601",
+      "mode": "rendered",
+      "file": "docs/pages/components/popup.md#L1682"
+    },
+    {
+      "id": "select/ds-shoelace-color-picker-formats",
+      "implementation": "ab0e02a4fdf7af50ae07a3d4016e9c85c23803f909e7f6398a9d2ab65fea9c6d",
+      "visual": "55f4f630af0696dd92aa485df41eed0a967843810fac07416144c1d03e2af2e5",
+      "mode": "observed",
+      "file": "docs/pages/components/color-picker.md#L58"
+    },
+    {
+      "id": "select/ds-shoelace-color-picker-opacity",
+      "implementation": "3e188c5eadf7ef179d734f6476f1d716509927d278121b6711a2e11dadf7c891",
+      "visual": "ebabfd8988460608a0da961a05e460ecd2a550128f46d191d6b4b82b4a7eb87b",
+      "mode": "observed",
+      "file": "docs/pages/components/color-picker.md#L42"
+    },
+    {
+      "id": "select/ds-shoelace-color-picker-overview",
+      "implementation": "a7b4e88cffb31abae7e0f97ac27a5e28e66e46571f5ad6848fa59f40e0d728ea",
+      "visual": "6d848fad10589da19b1fcf67c267c1b6d98df22b73e971f20bfdddaed79e5e49",
+      "after": "99708b80acd8cd10a47bed93e65c7515529acb84bce1dc1ded80b56645464db4",
+      "mode": "observed",
+      "file": "docs/pages/components/color-picker.md#L8"
+    },
+    {
+      "id": "select/ds-shoelace-dropdown-getting-the-selected-item",
+      "implementation": "ff396d3a246cd4f410c3150b4de5690a77c1331b7886767178fd3253a241a468",
+      "visual": "9f1c1521529252c76726fd663ef25575a8e62c431c27eaa8dae71f071325a6e5",
+      "after": "9c1cd03fd9eb15e67111bec38a71323fc52def6d2f8b0f7f4a80ed7bf8fd449c",
+      "mode": "observed",
+      "file": "docs/pages/components/dropdown.md#L77"
+    },
+    {
+      "id": "select/ds-shoelace-dropdown-hoisting",
+      "implementation": "c952f957f3c28b8cefde835272ff461dc4ed99da3f91d337624bd3e498e1abea",
+      "visual": "6ef1caef52628cbf81c4492d6e479e83f504aa120dec2a8eb8d703828fc2c945",
+      "mode": "observed",
+      "file": "docs/pages/components/dropdown.md#L407"
+    },
+    {
+      "id": "select/ds-shoelace-dropdown-overview",
+      "implementation": "1e77c963d403705e9b3301401eab21e342b31092d876bd77033b08cb643c68b0",
+      "visual": "accbc397507685d3c5d6fe6aaf520b4be762100bdff327a6db9e9016f8331bd3",
+      "mode": "observed",
+      "file": "docs/pages/components/dropdown.md#L12"
+    },
+    {
+      "id": "select/ds-shoelace-dropdown-skidding",
+      "implementation": "c6fcbfe79ffbf0fc3251745382ff8dfb89aee9b1a5839e9d31bf9bb918dee091",
+      "visual": "9f1c1521529252c76726fd663ef25575a8e62c431c27eaa8dae71f071325a6e5",
+      "after": "8f48050d716cef780eb510aa3f33e7051a07d581a47f0b7cce6251a28a47cad6",
+      "mode": "observed",
+      "file": "docs/pages/components/dropdown.md#L275"
+    },
+    {
+      "id": "select/ds-shoelace-dropdown-submenus",
+      "implementation": "eab88096e27453171cf4b19d76e1b1b321cb65efea8e5e1936931e7cd553b59b",
+      "visual": "9f1c1521529252c76726fd663ef25575a8e62c431c27eaa8dae71f071325a6e5",
+      "after": "cd1b1ab978af7ba54f191b177e82b96b1a6d9a4f6dca81f812334dc2f420b355",
+      "mode": "observed",
+      "file": "docs/pages/components/dropdown.md#L317"
+    },
+    {
+      "id": "select/ds-shoelace-select-clearable",
+      "implementation": "7e33a1e414f939c782798c80ca12bb90c608204b17b5b055ec55bb87a863114e",
+      "visual": "d00b85f5f808b265173a2a5804a9f31234c6b0bf0e1eb3ce0675937f2a12011a",
+      "mode": "observed",
+      "file": "docs/pages/components/select.md#L120"
+    },
+    {
+      "id": "select/ds-shoelace-select-custom-tags",
+      "implementation": "677a5a5fead491d82ed1b9a7fa460e04a02ebf6e9f5f85a031284cc62284f0a0",
+      "visual": "8fa653c8fba088fd2332744efaeb2ae6805e5ca55ace9917fcd8f39b69a1a0f4",
+      "mode": "rendered",
+      "file": "docs/pages/components/select.md#L465"
+    },
+    {
+      "id": "select/ds-shoelace-select-grouping-options",
+      "implementation": "55b6268c7e72ac36903df47a7776fb52553955e10942c9aa2ea1658e0fd5cee7",
+      "visual": "34f07a4f633a9c8414285c6c717b00904fbbfd0a855711403b2eeb06ea4703cb",
+      "after": "244eb124725266f048226df95cbc4e8bb66c6f1a2b86f2f62c24051ff5ffe532",
+      "mode": "observed",
+      "file": "docs/pages/components/select.md#L284"
+    },
+    {
+      "id": "select/ds-shoelace-select-lazy-loading-options",
+      "implementation": "d1890379a19814a5dc24f7199fa92ef1f5905fe04e38a386f7026b577d4dfa93",
+      "visual": "ce0feb1c400e8f0c515e35fded8464ffb674c12b8312dd0f9a2b0796c05d61dd",
+      "mode": "observed",
+      "file": "docs/pages/components/select.md#L519"
+    },
+    {
+      "id": "select/ds-shoelace-select-multiple",
+      "implementation": "90abf3354494047a7410062723594f399c4bd91e6f099592ed11157e33a24fbb",
+      "visual": "80619016a8e8d33aedb53d694b17c6d756573c242bde77d0c8fa0f56542c2731",
+      "mode": "rendered",
+      "file": "docs/pages/components/select.md#L220"
+    },
+    {
+      "id": "select/ds-shoelace-select-overview",
+      "implementation": "2b3f50ebc5c43f4a80417634ca6b55fedc4558307bc2421c4a29d88f8972dd26",
+      "visual": "34f07a4f633a9c8414285c6c717b00904fbbfd0a855711403b2eeb06ea4703cb",
+      "after": "62256e299ee08aa1832bd5e06fd5e2c81251b2c707fb7a2ea51b4bee3b8d8ced",
+      "mode": "observed",
+      "file": "docs/pages/components/select.md#L8"
+    },
+    {
+      "id": "select/ds-shoelace-select-setting-initial-values",
+      "implementation": "d6ffe6343391129704234f5833b98617ac90f22b7359c432b3aa83df010dedec",
+      "visual": "0efa195be44bb6440cf062963d8a1e728cf193d1d7ff04127fbdb72d1c4b5178",
+      "mode": "rendered",
+      "file": "docs/pages/components/select.md#L257"
+    },
+    {
+      "id": "shared-transition/ds-shoelace-animation-playing-animations-on-demand",
+      "implementation": "fe3bc7411c1e0d7f5ea2d75338815ba0e43586133273b8e03590a19f3bca7d64",
+      "visual": "b858bff692127874c0b42722606a97df90d47fc3d50adbb51cac9a7a8dc4334a",
+      "mode": "exercised",
+      "file": "docs/pages/components/animation.md#L312"
+    },
+    {
+      "id": "slider/ds-shoelace-range-custom-tooltip-formatter",
+      "implementation": "68de4351ecc80e6b06e59ce31928f3241655939f43e8ca6b0cbcae0c697d4ffb",
+      "visual": "6434ae1bb6e9b872180ec50e55808a5c53f1625537b53e239ed3800eb2eb7f74",
+      "after": "36ce9d175fa4c815d7b1b22c50ec2a0c6e2c9ef36afae0b3de286de54001773b",
+      "mode": "observed",
+      "file": "docs/pages/components/range.md#L178"
+    },
+    {
+      "id": "slider/ds-shoelace-range-custom-track-offset",
+      "implementation": "fa746d626e593cad900eafe3a1ccf4a7dec80c048f242a1ad0d9ef0454b3a993",
+      "visual": "b86e3591ea2331e336ff0eb1fad09c16a0d6edb4ff12bd5af83a1217b19e9ce4",
+      "mode": "observed",
+      "file": "docs/pages/components/range.md#L142"
+    },
+    {
+      "id": "tabs/ds-shoelace-tab-group-closable-tabs",
+      "implementation": "70c793609dd82f6bc81ceadc2409041e67797d7a2c98d0a52447ac05b068a365",
+      "visual": "42ff3c57e4d3a17f202dc4aa5b72f7b47b76e6c5b3dca56f80c91f893e9d9185",
+      "mode": "observed",
+      "file": "docs/pages/components/tab-group.md#L196"
+    },
+    {
+      "id": "tabs/ds-shoelace-tab-group-fixed-scroll-controls",
+      "implementation": "da154d7e309f0a75db11442a43c301a42de9c5a22f14410a89b013717847bf6d",
+      "visual": "a42d1619cdfda67d2b877344cd4a3e20c05f489e910d7993e31590dcaaa0e870",
+      "mode": "observed",
+      "file": "docs/pages/components/tab-group.md#L418"
+    },
+    {
+      "id": "tabs/ds-shoelace-tab-group-manual-activation",
+      "implementation": "19d5db13e173c1f2fc08f8e2b12c7d55f12948b450a1ccdfac7f69cf9c0d83c2",
+      "visual": "e9cb660664ef04df6b247db94633911bfebb9883ce4240920c0ecd78affb601b",
+      "after": "3f819f5d6714429508c5eac5ffbf873e440631667cb5ab37b378c27339ecd792",
+      "mode": "observed",
+      "file": "docs/pages/components/tab-group.md#L560"
+    },
+    {
+      "id": "tabs/ds-shoelace-tab-group-scrolling-tabs",
+      "implementation": "390f003192b155a12d31df2507c28ef32b9100320c87973d7dc5b0a2ee93ce73",
+      "visual": "daad7d84911127701352a8de59447055ef7462aefe102886b4bd78267af82803",
+      "mode": "observed",
+      "file": "docs/pages/components/tab-group.md#L276"
+    },
+    {
+      "id": "tabs/ds-shoelace-tab-group-tabs-on-bottom",
+      "implementation": "304058162920fe41f8483f019c3f8474c24dd1873560147f45bf729e95c62289",
+      "visual": "40dbc6bc1711c4737a3f932535512b719478ccf9b1c99062c8d2bcc04368b7b1",
+      "mode": "observed",
+      "file": "docs/pages/components/tab-group.md#L58"
+    },
+    {
+      "id": "tabs/ds-shoelace-tab-group-tabs-on-end",
+      "implementation": "fc9f22577b4fbbfc978a3443b43c4fb20a151bba791ddee314b3cacba943c9a3",
+      "visual": "3577ff51c8296a60608778b96af68a717d7c540e9a1936f947f71c0a1bacc667",
+      "mode": "observed",
+      "file": "docs/pages/components/tab-group.md#L150"
+    },
+    {
+      "id": "tabs/ds-shoelace-tab-group-tabs-on-start",
+      "implementation": "8e5f65a2b49915fde963c53e1c72e16b5e64e7bce77b2791b74d40b945a7bf8d",
+      "visual": "a65c5ebd625de77295d052533a30285e282413077bb7f2c0aa1fd781b298f17d",
+      "mode": "observed",
+      "file": "docs/pages/components/tab-group.md#L104"
+    },
+    {
+      "id": "toast/ds-shoelace-alert-countdown",
+      "implementation": "c5c519db22402e6692422b2339c2e8ba9a73cf1a9799d4a315c0c4238840d3f9",
+      "visual": "aee1f146ef8dec59f1d6965c5bc2fde594965564175310e682b6f28c9cbe5af0",
+      "after": "86743f873af1d922e167e78ab2d49581667c331a1304ef45bbbeb618d35244fa",
+      "mode": "observed",
+      "file": "docs/pages/components/alert.md#L254"
+    },
+    {
+      "id": "toast/ds-shoelace-alert-duration",
+      "implementation": "da12494fb5db8d18807aefdf8a11cde7660ada959f997a204d6111c63d08ea8e",
+      "visual": "aee1f146ef8dec59f1d6965c5bc2fde594965564175310e682b6f28c9cbe5af0",
+      "after": "ceaa9db6fad994c6cadaa1a5a03fccb92421353f25c9c9d8d9652189008b41f0",
+      "mode": "observed",
+      "file": "docs/pages/components/alert.md#L191"
+    },
+    {
+      "id": "toast/ds-shoelace-alert-overview",
+      "implementation": "d04c90bbaa60569da221cf4a00bed6db8762d04d3f459c911084127c15ded0dc",
+      "visual": "059659a90de893e0133d850244c8c0b1eaad3746f92f822b3b6b027c72bae2da",
+      "mode": "presentation",
+      "file": "docs/pages/components/alert.md#L8"
+    },
+    {
+      "id": "toast/ds-shoelace-alert-toast-notifications",
+      "implementation": "915c330ad0a06b1ddf2e518c92e58519c125eddb38011ecc33fd72c81f89d285",
+      "visual": "1c73146cfdc8014cdf1e9ccdad9dc39a43c71d5e92948ca8670dd81839f56b03",
+      "mode": "observed",
+      "file": "docs/pages/components/alert.md#L319"
+    },
+    {
+      "id": "toggle/ds-shoelace-checkbox-checked",
+      "implementation": "4b834988fd9e96045f3c046d50d49c5f3bf30f9eb3ec7a5dc8842addbe02115d",
+      "visual": "b58634557ef1e1a92e05b73c6b24ac6431f557546b6c8e0b99e360f2092059f7",
+      "mode": "rendered",
+      "file": "docs/pages/components/checkbox.md#L28"
+    },
+    {
+      "id": "toggle/ds-shoelace-checkbox-indeterminate",
+      "implementation": "46e6c13d0460f3c13114a1addd19dc79ca4e2c2470ce58669f79203c0a59085f",
+      "visual": "2f8c5524bf2647bee98d3a3f6ec97851e0afaab1c789e6a3a54a47f2afd7f655",
+      "mode": "rendered",
+      "file": "docs/pages/components/checkbox.md#L42"
+    },
+    {
+      "id": "toggle/ds-shoelace-checkbox-overview",
+      "implementation": "1662b6c6a182b1446292f03729f2a0fbcfb6fe5796bf79cb8f3e3cd41e0461d9",
+      "visual": "cd83f4f2d0a13774814cb5140fdd8b0f13bbaf8c9864c319099cd75e20e7b45f",
+      "mode": "rendered",
+      "file": "docs/pages/components/checkbox.md#L8"
+    },
+    {
+      "id": "toggle/ds-shoelace-radio-button-overview",
+      "implementation": "7616addc5ea8be7f8752085ee84aea0ab3a282a9bf6e94ff951ab0cba7261bde",
+      "visual": "f55e5df7a42c0da496a7a938b653627acff44d8c9ef792fe119cff6ad5b0d8e5",
+      "mode": "exercised",
+      "file": "docs/pages/components/radio-button.md#L10"
+    },
+    {
+      "id": "toggle/ds-shoelace-radio-button-prefix-and-suffix-icons",
+      "implementation": "51ae932aff53e64e35f8df103e5658b3e428ce28b315a19c21387b6f4a19afb9",
+      "visual": "b88b0d5e51ad987bb3242c49b4722d9c03a5d1b9664a2587d3f4c8e19bec2ff3",
+      "mode": "exercised",
+      "file": "docs/pages/components/radio-button.md#L203"
+    },
+    {
+      "id": "toggle/ds-shoelace-radio-group-disabling-options",
+      "implementation": "5cb356c3988a3fc9a84e35124ea775970d40f1b4b5cd32085da78df04632749e",
+      "visual": "d6336489fb0634931d398a4f157b0d79d3120013eff3f796c5dc7550e661a392",
+      "mode": "presentation",
+      "file": "docs/pages/components/radio-group.md#L85"
+    },
+    {
+      "id": "toggle/ds-shoelace-radio-group-overview",
+      "implementation": "81e7f7e251e92aa09ffc9299267a19ace03854707a8ac1e2b73a6669317d7382",
+      "visual": "8af46f441787c124d3de2a73d30d9b22c841f89071aaaec1129722bee654e8a3",
+      "mode": "presentation",
+      "file": "docs/pages/components/radio-group.md#L8"
+    },
+    {
+      "id": "toggle/ds-shoelace-radio-group-radio-buttons",
+      "implementation": "15fdd8f4f688b881e688b02ee4abde1bc88228e74a3037f2eb62d547a6561f4a",
+      "visual": "c3426a1bd07f96901e3090c5995981386eca7f237ac814a280ae823b2b8f5ec7",
+      "mode": "exercised",
+      "file": "docs/pages/components/radio-group.md#L60"
+    },
+    {
+      "id": "toggle/ds-shoelace-radio-group-sizing-options",
+      "implementation": "c9e6daea46dda8bc2bee6cdd50ae81722cae86c359d97d2c70e269a95fcd9547",
+      "visual": "94665cb6b5bd996f95f30b4b80d0edd3c41568d9973ca25ff59ba5c414b41c7c",
+      "mode": "presentation",
+      "file": "docs/pages/components/radio-group.md#L112"
+    },
+    {
+      "id": "toggle/ds-shoelace-rating-detecting-hover",
+      "implementation": "a1bb26bb7b6530a430ee86b8d2bc481a1dc59e140010cef588ba547be3825a79",
+      "visual": "a19f6e9e6bf03c63c5beefac29ed8847064e089364462a0c24dcb85470c72302",
+      "mode": "observed",
+      "file": "docs/pages/components/rating.md#L114"
+    },
+    {
+      "id": "toggle/ds-shoelace-rating-overview",
+      "implementation": "dc2beed6f213fed465cea10c46beb98e58645f418e5b39b8bc8433fdd393a037",
+      "visual": "05e388bff3511cdda5c728615b8e500a48dd257b0c8072b17cd30a69571ff493",
+      "after": "4767da6e9c8dc5e9ead086000529545b92b3ec7740378000dfe62a5f70395e95",
+      "mode": "observed",
+      "file": "docs/pages/components/rating.md#L8"
+    },
+    {
+      "id": "toggle/ds-shoelace-rating-precision",
+      "implementation": "d20c4b065327527f0e46f2c27ca9a8b9d7a0631aea40eccca84218d7260c403e",
+      "visual": "69f016bd4649460623bbafd9453b0e5ca1ab7eb3d3de2eb3b76997be834e3304",
+      "mode": "observed",
+      "file": "docs/pages/components/rating.md#L52"
+    },
+    {
+      "id": "toggle/ds-shoelace-switch-checked",
+      "implementation": "548e5e3adb2a8f0d95cced2dccbd456e06f2bc91590f2800a1753124199ffc3d",
+      "visual": "646e1d2fa733a67f7d921573fc3034646e2ee6b64bf42f664e08048d08c03365",
+      "mode": "rendered",
+      "file": "docs/pages/components/switch.md#L28"
+    },
+    {
+      "id": "toggle/ds-shoelace-switch-overview",
+      "implementation": "87e82f603318fdfa8e638119cb9b909f54a7d7879e39a4a057670beb199433f7",
+      "visual": "a84909e59ca52801fbbb5f4a44ea482e8bf99205b4e3969bfe1a927af88b826e",
+      "mode": "rendered",
+      "file": "docs/pages/components/switch.md#L8"
+    },
+    {
+      "id": "tooltip/ds-shoelace-tooltip-click-trigger",
+      "implementation": "3d104f965213780f4ac46ecbc411e1aaf29ae39ba8701704e6e31b6e35fb3885",
+      "visual": "92558e6611a094f899bdf905c1f8a51ae18efb7daf44e9bdb649c63655f2ca74",
+      "mode": "observed",
+      "file": "docs/pages/components/tooltip.md#L233"
+    },
+    {
+      "id": "tooltip/ds-shoelace-tooltip-hoisting",
+      "implementation": "486ec2f4247e270e86234b0c5dd50e857a5328e3e0b01b86eb75a3a22182bd0e",
+      "visual": "2dcce588d3aba7e957a86a742d044a0198dd85ae39f132a3b3608d82218fbfff",
+      "mode": "exercised",
+      "file": "docs/pages/components/tooltip.md#L391"
+    },
+    {
+      "id": "tooltip/ds-shoelace-tooltip-html-in-tooltips",
+      "implementation": "247b21e682e6be3ac23864fa4f836014385d288ce33de2ce3344ce594a5f03c5",
+      "visual": "8b64d89535170faf8149a1eaf6da06e07ffdf801c96a09f046ab57bd23251327",
+      "mode": "observed",
+      "file": "docs/pages/components/tooltip.md#L339"
+    },
+    {
+      "id": "tooltip/ds-shoelace-tooltip-manual-trigger",
+      "implementation": "1338ad344f6769f6bb095a47d01e4b0d7b18298ea124a8570bb49f362dca5357",
+      "visual": "f4891fe3ca68c1b76947829b4298fcc84807cf4c0be1868857cdfbb0b8338297",
+      "mode": "observed",
+      "file": "docs/pages/components/tooltip.md#L254"
+    },
+    {
+      "id": "tooltip/ds-shoelace-tooltip-overview",
+      "implementation": "9cfe92e455aac504f4101e93dd8a14cf4c6a67ee53e1ffa101c53defec1570b3",
+      "visual": "adc635599cce8bfbd1c8a005cd44448410304845a96d1425c71d9accde06fa95",
+      "mode": "observed",
+      "file": "docs/pages/components/tooltip.md#L12"
+    },
+    {
+      "id": "tooltip/ds-shoelace-tooltip-removing-arrows",
+      "implementation": "2c52bb16183ed20ac4653e7a776bb952f4033da289be6c5c7b7d437536c421d8",
+      "visual": "bc5fa821df2250dc35193d3a25e16b503382a9e04c23fd1fb17d01895226e659",
+      "mode": "exercised",
+      "file": "docs/pages/components/tooltip.md#L300"
+    }
+  ]
+}

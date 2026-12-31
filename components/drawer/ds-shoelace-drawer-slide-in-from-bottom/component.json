@@ -1,0 +1,34 @@
+{
+  "id": "drawer/ds-shoelace-drawer-slide-in-from-bottom",
+  "category": "drawer",
+  "name": "Drawer · Slide in From Bottom",
+  "zhName": "抽屉 · Slide In From Bottom",
+  "summary": "查看抽屉的Slide In From Bottom，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Shoelace · Drawer · Slide in From Bottom",
+    "upstreamUrl": "https://github.com/shoelace-style/shoelace/blob/25bd8ec776609670a932f21390be59a495df497d/docs/pages/components/drawer.md#L147",
+    "license": "MIT",
+    "notes": "Shoelace 官方文档的公开示例。所需图标、主题及轮播照片在本地加载。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@shoelace-style/shoelace"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

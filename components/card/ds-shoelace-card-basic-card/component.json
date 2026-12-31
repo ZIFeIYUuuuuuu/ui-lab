@@ -1,0 +1,34 @@
+{
+  "id": "card/ds-shoelace-card-basic-card",
+  "category": "card",
+  "name": "Card · Basic Card",
+  "zhName": "卡片 · Basic Card",
+  "summary": "查看卡片的Basic Card，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Shoelace · Card · Basic Card",
+    "upstreamUrl": "https://github.com/shoelace-style/shoelace/blob/25bd8ec776609670a932f21390be59a495df497d/docs/pages/components/card.md#L96",
+    "license": "MIT",
+    "notes": "Shoelace 官方文档的公开示例。所需图标、主题及轮播照片在本地加载。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@shoelace-style/shoelace"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

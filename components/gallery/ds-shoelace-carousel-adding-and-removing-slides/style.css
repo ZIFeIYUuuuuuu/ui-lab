@@ -1,0 +1,21 @@
+#specimen{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.dynamic-carousel {
+    --aspect-ratio: 3 / 2;
+  }
+
+  .dynamic-carousel ~ .carousel-options {
+    display: flex;
+    justify-content: center;
+    gap: var(--sl-spacing-x-small);
+    margin-top: var(--sl-spacing-large);
+  }
+
+  .dynamic-carousel sl-carousel-item {
+    flex: 0 0 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--sl-font-size-2x-large);
+  }

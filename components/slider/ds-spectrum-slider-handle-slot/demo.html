@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Slider · Handle slot</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-slider step="1" min="0" max="255">
+  Output Levels
+  <sp-slider-handle
+    slot="handle"
+    name="low"
+    label="Low"
+    value="5"
+    max="next"
+  ></sp-slider-handle>
+  <sp-slider-handle
+    slot="handle"
+    name="mid"
+    label="Mid"
+    value="100"
+    min="previous"
+    max="next"
+  ></sp-slider-handle>
+  <sp-slider-handle
+    slot="handle"
+    name="high"
+    label="High"
+    value="250"
+    min="previous"
+  ></sp-slider-handle>
+</sp-slider></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

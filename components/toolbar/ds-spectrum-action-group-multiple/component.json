@@ -1,0 +1,37 @@
+{
+  "id": "toolbar/ds-spectrum-action-group-multiple",
+  "category": "toolbar",
+  "name": "Action Group · Multiple",
+  "zhName": "操作组 · 多项展开",
+  "summary": "查看操作组的多项展开，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Action Group · Multiple",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/action-group/README.md#L122",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/action-button",
+      "@spectrum-web-components/action-group",
+      "@spectrum-web-components/icons-workflow",
+      "@spectrum-web-components/theme"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

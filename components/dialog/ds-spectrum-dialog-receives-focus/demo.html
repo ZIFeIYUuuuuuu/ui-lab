@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Dialog · Receives focus</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-button id="focus">Overlay Trigger</sp-button>
+<sp-overlay trigger="focus@click" type="modal" receives-focus="auto">
+  <sp-popover>
+    <sp-dialog>
+      <h2 slot="heading">Dialog Heading</h2>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua. Auctor augue mauris
+      augue neque gravida. Libero volutpat sed ornare arcu.
+    </sp-dialog>
+  </sp-popover>
+</sp-overlay></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

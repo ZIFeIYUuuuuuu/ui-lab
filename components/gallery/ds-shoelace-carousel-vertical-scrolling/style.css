@@ -1,0 +1,19 @@
+#specimen{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.vertical {
+    max-height: 400px;
+  }
+
+  .vertical::part(base) {
+    grid-template-areas: 'slides slides pagination';
+  }
+
+  .vertical::part(pagination) {
+    flex-direction: column;
+  }
+
+  .vertical::part(navigation) {
+    transform: rotate(90deg);
+    display: flex;
+  }

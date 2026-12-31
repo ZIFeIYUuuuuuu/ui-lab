@@ -1,0 +1,15 @@
+#specimen{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#kd-form-demo-output {
+    margin-block-start: 1rem;
+    margin-block-end: 0;
+    padding: 0.75rem;
+    background: var(--wa-color-surface-lowered);
+    border-radius: var(--wa-border-radius-m);
+    font-size: 0.875em;
+  }
+
+  #kd-form-demo-output:empty {
+    display: none;
+  }

@@ -1,0 +1,34 @@
+{
+  "id": "badge-avatar/ds-webawesome-counter-reacting-to-completion",
+  "category": "badge-avatar",
+  "name": "Counter · Reacting to Completion",
+  "zhName": "数值计数 · Reacting To Completion",
+  "summary": "查看数值计数的Reacting To Completion，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Web Awesome · Counter · Reacting to Completion",
+    "upstreamUrl": "https://github.com/shoelace-style/webawesome/blob/605f941bf8d705fa160bd688c0ce86575c88fec9/packages/webawesome/docs/docs/components/counter.md#L374",
+    "license": "MIT",
+    "notes": "Web Awesome 开源组件文档的独立示例。与 Shoelace 同名同用途条目已合并筛选。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@awesome.me/webawesome"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

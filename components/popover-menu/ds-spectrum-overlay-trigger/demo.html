@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Overlay · trigger</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-button id="my-button">Open Overlay</sp-button>
+
+
+<sp-overlay trigger="my-button@click" placement="top-start">
+  <sp-popover>Click popover</sp-popover>
+</sp-overlay>
+
+
+<sp-overlay trigger="my-button@hover" placement="right-start">
+  <sp-popover>Hover popover</sp-popover>
+</sp-overlay>
+
+
+<sp-overlay trigger="my-button@longpress" placement="bottom-start">
+  <sp-popover>Longpress popover</sp-popover>
+</sp-overlay></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

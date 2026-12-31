@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Side Navigation · Multi-level side navigation icon usage</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-sidenav>
+  <sp-sidenav-item value="Section Title 1" label="Section Title 1">
+    <sp-icon-star slot="icon"></sp-icon-star>
+    <sp-sidenav-item value="Typography" label="Typography"></sp-sidenav-item>
+  </sp-sidenav-item>
+  <sp-sidenav-item value="Section Title 2" label="Section Title 2" expanded>
+    <sp-icon-star slot="icon"></sp-icon-star>
+    <sp-sidenav-item value="Iconography" label="Iconography"></sp-sidenav-item>
+  </sp-sidenav-item>
+  <sp-sidenav-item value="Section Title 3" label="Section Title 3" expanded>
+    <sp-icon-star slot="icon"></sp-icon-star>
+    <sp-sidenav-item value="Patterns" label="Patterns" expanded>
+      <sp-sidenav-item value="Forms" label="Forms"></sp-sidenav-item>
+      <sp-sidenav-item value="Cards" label="Cards"></sp-sidenav-item>
+    </sp-sidenav-item>
+  </sp-sidenav-item>
+</sp-sidenav></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

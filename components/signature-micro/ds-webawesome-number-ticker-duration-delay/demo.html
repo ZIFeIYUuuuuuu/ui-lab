@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Number Ticker · Duration &amp; Delay</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="number-ticker-duration" class="wa-stack wa-align-items-start">
+  <p>4 seconds: <wa-number-ticker value="500" duration="4000"></wa-number-ticker></p>
+  <p>
+    1 second, after a 1 second delay: <wa-number-ticker value="500" duration="1000" delay="1000"></wa-number-ticker>
+  </p>
+
+  <wa-divider class="wa-align-self-stretch"></wa-divider>
+
+  <wa-button appearance="filled">Restart</wa-button>
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "id": "input/ds-spectrum-helper-text-negative",
+  "category": "input",
+  "name": "Helper Text · Negative",
+  "zhName": "帮助说明 · Negative",
+  "summary": "检查帮助说明的Negative，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Helper Text · Negative",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/help-text/README.md#L97",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/field-label",
+      "@spectrum-web-components/help-text",
+      "@spectrum-web-components/textfield",
+      "@spectrum-web-components/theme"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

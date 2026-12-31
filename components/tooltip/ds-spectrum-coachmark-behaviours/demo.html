@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Coachmark · Behaviours</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-coachmark
+  id="coachmark-action"
+  open
+  current-step="2"
+  total-steps="8"
+  primary-cta="Asset added"
+  secondary-cta="Previous"
+>
+  <div slot="title">Coachmark with user action</div>
+  <div slot="content">
+    This coachmark waits for the user to complete a specific action.
+  </div>
+  <sp-action-menu
+    label="More Actions"
+    placement="bottom-end"
+    quiet
+    slot="actions"
+  >
+    <sp-menu-item>Skip tour</sp-menu-item>
+    <sp-menu-item>Restart tour</sp-menu-item>
+  </sp-action-menu>
+</sp-coachmark></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

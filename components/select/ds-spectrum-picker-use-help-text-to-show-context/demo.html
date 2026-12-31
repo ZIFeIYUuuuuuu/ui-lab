@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Picker · Use help text to show context</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-field-label for="text">Preferred contact method:</sp-field-label>
+<sp-picker id="text" label="Select contact method" aria-describedby="help-text">
+  <sp-menu-item>Phone</sp-menu-item>
+  <sp-menu-item>Text</sp-menu-item>
+  <sp-menu-item>Email</sp-menu-item>
+</sp-picker>
+<sp-help-text id="help-text">
+  Choose the best way to contact you in case there's an issue with your account.
+</sp-help-text></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

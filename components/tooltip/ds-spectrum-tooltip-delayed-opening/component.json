@@ -1,0 +1,36 @@
+{
+  "id": "tooltip/ds-spectrum-tooltip-delayed-opening",
+  "category": "tooltip",
+  "name": "Tooltip · Delayed Opening",
+  "zhName": "工具提示 · Delayed Opening",
+  "summary": "在独立画布中体验工具提示的Delayed Opening，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Tooltip · Delayed Opening",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/tooltip/README.md#L144",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/action-button",
+      "@spectrum-web-components/theme",
+      "@spectrum-web-components/tooltip"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

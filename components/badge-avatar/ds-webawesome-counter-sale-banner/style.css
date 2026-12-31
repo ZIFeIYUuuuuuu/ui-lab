@@ -1,0 +1,19 @@
+#specimen{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#counter-sale {
+    text-align: center;
+  }
+
+  #counter-sale wa-counter::part(unit) {
+    min-inline-size: 4em;
+    padding: var(--wa-space-s);
+    border-radius: var(--wa-border-radius-m);
+    background: var(--wa-color-brand-fill-quiet);
+    color: var(--wa-color-brand-on-quiet);
+  }
+
+  #counter-sale wa-counter::part(value) {
+    font-size: var(--wa-font-size-2xl);
+    font-weight: var(--wa-font-weight-bold);
+  }

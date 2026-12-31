@@ -70,6 +70,10 @@ async function inspect(page) {
     await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
     const stage = document.getElementById("system-stage");
     const issues = [];
+    const unregistered = [...new Set(Array.from(target.querySelectorAll("*"))
+      .map(element=>element.localName)
+      .filter(name=>/^(?:ui5|wa|sl|md|sp|cds|calcite)-/.test(name)&&!customElements.get(name)))];
+    if(unregistered.length)issues.push("undefined custom elements: "+unregistered.join(", "));
     if (
       document.documentElement.scrollWidth > innerWidth + 1 ||
       document.documentElement.scrollHeight > innerHeight + 1
@@ -139,6 +143,7 @@ async function inspect(page) {
         ];
       });
     if (!visible.length) issues.push("nothing visible");
+    if (visible.some(element=>element.matches("sl-icon,wa-icon")&&element.hasAttribute("name")&&!element.shadowRoot?.querySelector("svg,img")))issues.push("missing icon artwork");
     if (
       !controls.length &&
       !text &&
@@ -391,8 +396,10 @@ async function run() {
 }
 try {
   await Promise.all(Array.from({ length: Math.min(concurrency, total) }, run));
+  console.log(key, total - failures, "passed", failures, "need attention");
+  if(completed!==total)throw Error("Incomplete browser run");
+  if (failures) process.exitCode = 1;
 } finally {
+  await Promise.all(contexts.map(context=>context.close()));
   await browser.close();
 }
-console.log(key, total - failures, "passed", failures, "need attention");
-if (failures) process.exitCode = 1;

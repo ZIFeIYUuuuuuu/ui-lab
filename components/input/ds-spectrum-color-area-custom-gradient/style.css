@@ -1,0 +1,23 @@
+#specimen>sp-theme{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>sp-theme>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.textured-gradient {
+    width: 100%;
+    height: 100%;
+    background:
+        /* Subtle texture overlay */
+      radial-gradient(
+        circle at 20% 80%,
+        rgba(255, 255, 255, 0.1) 0%,
+        transparent 90%
+      ),
+      radial-gradient(
+        circle at 80% 20%,
+        rgba(0, 0, 0, 0.1) 0%,
+        transparent 50%
+      ),
+      /* Standard HSV gradients */
+      linear-gradient(to bottom, transparent 0%, black 100%),
+      linear-gradient(to right, white 0%, transparent 100%),
+      hsl(180, 100%, 50%);
+  }

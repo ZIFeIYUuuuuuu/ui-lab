@@ -83,7 +83,7 @@ function prepareSap(root, accept, skip) {
           return "./assets/" + name;
         },
       );
-    let markup = localize(body);
+    let markup = localize(body.replaceAll("/images/banner-back4.jpg","../assets/images/banner-back4.jpg"));
     let code = localize(source).replaceAll("Assets-fetch.js", "Assets.js");
     const use = new Set();
     if (

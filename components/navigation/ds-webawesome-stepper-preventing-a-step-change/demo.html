@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Stepper · Preventing a Step Change</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="stepper-guard-demo">
+  <wa-stepper id="stepper-guard" active="shipping">
+    <wa-step name="cart" completed>Cart</wa-step>
+    <wa-step name="shipping">Shipping</wa-step>
+    <wa-step name="payment">Payment</wa-step>
+  </wa-stepper>
+
+  <wa-divider></wa-divider>
+
+  <div class="wa-cluster wa-align-items-center">
+    <wa-switch id="stepper-guard-unsaved" checked>Unsaved changes</wa-switch>
+    <wa-button appearance="filled" data-stepper="next stepper-guard">Continue</wa-button>
+    <small id="stepper-guard-output"></small>
+  </div>
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

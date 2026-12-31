@@ -1,0 +1,14 @@
+#specimen>sp-theme{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>sp-theme>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+sp-underlay:not([open]) + sp-dialog {
+    display: none;
+  }
+  sp-underlay + sp-dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    background: var(--spectrum-gray-100);
+  }

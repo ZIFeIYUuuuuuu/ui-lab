@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Picker · Advanced icon management</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-field-label for="picker-icons-value">Choose an action...</sp-field-label>
+<sp-picker
+  label="What would you like to do?"
+  value="save"
+  id="picker-icons-value"
+  icons="only"
+>
+  <sp-menu-item value="save">
+    <sp-icon-save-floppy slot="icon"></sp-icon-save-floppy>
+    Save
+  </sp-menu-item>
+  <sp-menu-item value="finish">
+    <sp-icon-stopwatch slot="icon"></sp-icon-stopwatch>
+    Finish
+  </sp-menu-item>
+  <sp-menu-item value="review">
+    <sp-icon-user-activity slot="icon"></sp-icon-user-activity>
+    Review
+  </sp-menu-item>
+</sp-picker></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

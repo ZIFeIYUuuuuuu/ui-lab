@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Tooltip · Overlay</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><overlay-trigger triggered-by="hover">
+  <sp-button slot="trigger" variant="secondary">Hover me</sp-button>
+  <sp-tooltip slot="hover-content" placement="bottom">
+    Tooltip overlay triggered by hover
+  </sp-tooltip>
+</overlay-trigger></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

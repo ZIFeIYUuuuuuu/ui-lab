@@ -1,0 +1,34 @@
+{
+  "id": "popover-menu/ds-webawesome-popover-overview",
+  "category": "popover-menu",
+  "name": "Popover · Overview",
+  "zhName": "浮层 · 概览",
+  "summary": "在独立画布中体验浮层的概览，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Web Awesome · Popover · Overview",
+    "upstreamUrl": "https://github.com/shoelace-style/webawesome/blob/605f941bf8d705fa160bd688c0ce86575c88fec9/packages/webawesome/docs/docs/components/popover.md#L17",
+    "license": "MIT",
+    "notes": "Web Awesome 开源组件文档的独立示例。与 Shoelace 同名同用途条目已合并筛选。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@awesome.me/webawesome"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

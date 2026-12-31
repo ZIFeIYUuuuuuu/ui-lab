@@ -1,0 +1,991 @@
+{
+  "system": "spectrum",
+  "source": "adobe/spectrum-web-components",
+  "revision": "60b3c22158f815825bfcf17b039b6bae8fc22b47",
+  "candidates": 179,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-spectrum-status-light-anatomy",
+      "implementation": "a7bad49ad92c16fca2b15c6b08e38eec88374154dd551b93870189394fa0bb9e",
+      "visual": "967e211016faf9d572dba98290c43f1d56bb49d4a6493b799d578dba619a1e1b",
+      "mode": "presentation",
+      "file": "1st-gen/packages/status-light/README.md#L31"
+    },
+    {
+      "id": "button/ds-spectrum-action-bar-example",
+      "implementation": "2b0f9fcbee8bf4f91c6376af1bb017e8489dbcfeeaec2d01b391d5d41523105b",
+      "visual": "c6d19ab3d6abb4179b600952aa29d3b520115a466dc41c8b6182d24173982559",
+      "mode": "exercised",
+      "file": "1st-gen/packages/action-bar/README.md#L29"
+    },
+    {
+      "id": "button/ds-spectrum-action-bar-fixed",
+      "implementation": "ebc26ce1951c6c26f953e1ccc4cad807351a3a981ddae31ab0d005558a92cb37",
+      "visual": "099d37a7b5da53ac75d80c8fac357edfdfba7016fa504382ee7c381653e859ca",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-bar/README.md#L63"
+    },
+    {
+      "id": "button/ds-spectrum-action-bar-sticky",
+      "implementation": "5d9c25d7127bf5d89768e4d2ffc1bb5496744c1a766dac686f88279f319fb9ae",
+      "visual": "98fb6f62ac0e6ac61d51491e0e6ae152ae7b7c97245b264d6fb9c1c9455a875a",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-bar/README.md#L77"
+    },
+    {
+      "id": "button/ds-spectrum-action-button-anatomy",
+      "implementation": "64384a32c3151b3ee78d093294a32fe17d9121eee9806cccfb9f4df96416a7bd",
+      "visual": "3ad85c792a104eaf3c5a07752b524f69318ae4a20678b54061aec9f6b6664a88",
+      "mode": "exercised",
+      "file": "1st-gen/packages/action-button/README.md#L29"
+    },
+    {
+      "id": "button/ds-spectrum-action-button-content",
+      "implementation": "705d5ce0db235ab5ad5fc37694e9b94b6e56db6e3da704451f46e82f77ea9128",
+      "visual": "29ae9d4c471ac7d9b1522ebfe666bc6fba34288ed3d03326bd827ceedb5a7e52",
+      "mode": "exercised",
+      "file": "1st-gen/packages/action-button/README.md#L49"
+    },
+    {
+      "id": "button/ds-spectrum-action-button-toggles",
+      "implementation": "356871ed1ed59277b5de5663c5523fe1b237b19622e4ff41b155b822d01629a0",
+      "visual": "fb58555d407987d93f0b88150589da25aa1767b92d01f6d4c28f4689366cdedb",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-button/README.md#L601"
+    },
+    {
+      "id": "button/ds-spectrum-button-autofocus",
+      "implementation": "bba81c18bbe5e13c9979093c5932f73b250fdf0af974d0cb756b555f21e9654e",
+      "visual": "560c7afb766ac43fc99507c3ec0bae846ea592c9e9b23801869c39e51dc6d564",
+      "mode": "observed",
+      "file": "1st-gen/packages/button/README.md#L378"
+    },
+    {
+      "id": "button/ds-spectrum-picker-button-open",
+      "implementation": "8a779daf51847a4adef352c574d13236bd180c45fc5ae9ce7ac4ddf9017d7f38",
+      "visual": "3768f2071c9993631f2fed181579e51eae978b8e565e841195dc6885e9e8a2be",
+      "mode": "exercised",
+      "file": "1st-gen/packages/picker-button/README.md#L137"
+    },
+    {
+      "id": "button/ds-spectrum-picker-button-position",
+      "implementation": "6ae78610449143ec4ed9f7f5b4730e98674c6632ef58d2e7efaac4fe7adcaa22",
+      "visual": "c5c7f26853a0dce3dd06861f794269aed75ac361283ac7678b34e8fef25a3fae",
+      "mode": "exercised",
+      "file": "1st-gen/packages/picker-button/README.md#L123"
+    },
+    {
+      "id": "button/ds-spectrum-picker-button-quiet",
+      "implementation": "09431a6ce5f3e70e0a2d9cffead92e7b1650cfc89a4c613a095d07ac7d28024e",
+      "visual": "853bd80239e2d65799027381b4f3437fb57b8812f7e7cfc574392bbcf771cba8",
+      "mode": "exercised",
+      "file": "1st-gen/packages/picker-button/README.md#L113"
+    },
+    {
+      "id": "card/ds-spectrum-card-asset",
+      "implementation": "7d46a737e87780ee1dddcfc42743648b9b07f899c5320e803793462b4268a73f",
+      "visual": "7ea7e4a42a25772424e03f8116caa707ace41c40eced1ac7d0a7a1ba0db948e1",
+      "mode": "presentation",
+      "file": "1st-gen/packages/card/README.md#L222"
+    },
+    {
+      "id": "card/ds-spectrum-card-no-preview-image",
+      "implementation": "2f78dd10eedd7cb3b7741d0562d670ba09a85a9c29b9ff05b6d81df251e06544",
+      "visual": "ab0a11a67288b656d690cb9079eeabdd05b17c76c57df4b095a743f07b306944",
+      "mode": "presentation",
+      "file": "1st-gen/packages/card/README.md#L128"
+    },
+    {
+      "id": "data-list/ds-spectrum-accordion-allow-multiple",
+      "implementation": "b16aa8b2db29b87af3e33e0d941f0ce5e6323f7e62db0e141cc939ab17f3172f",
+      "visual": "dbab5a6ee313f1d605959f33cded76e6aff868c585e2c5325f09492ae5ac1bc9",
+      "mode": "observed",
+      "file": "1st-gen/packages/accordion/README.md#L332"
+    },
+    {
+      "id": "data-list/ds-spectrum-accordion-anatomy",
+      "implementation": "35d6b34fea49f3db1da5351dd525ca80de6ec807a117747fc0b8d7fc0504b849",
+      "visual": "7220e5b3ede6a09e7bb948f1f440ee2b043e266bbb6029be143bea55f38a14e7",
+      "mode": "observed",
+      "file": "1st-gen/packages/accordion/README.md#L37"
+    },
+    {
+      "id": "data-list/ds-spectrum-accordion-density",
+      "implementation": "6bb3c59d4fa441fcf02710b557c7f80e6502c6feccca4d65877fcdcfb3d71483",
+      "visual": "cc4305c233a228526d1f08e50a51fe2ae6fb1bf79e85204100525dc8f291e53d",
+      "mode": "observed",
+      "file": "1st-gen/packages/accordion/README.md#L202"
+    },
+    {
+      "id": "data-list/ds-spectrum-table-accessible-labels-for-virtualized-tables",
+      "implementation": "8aba69e13550fb23bcfe76098581280d662c49cccfd7cf6a5635376ea25ce164",
+      "visual": "6d24163c0544dce8c69d9c0f141f2511fbdde20f0ec6e7d1157c1210c15d2bd7",
+      "mode": "observed",
+      "file": "1st-gen/packages/table/README.md#L513"
+    },
+    {
+      "id": "data-list/ds-spectrum-table-anatomy",
+      "implementation": "654fdc1093136cf18b260fa90fdd35a9abdf2eb466a98e2054642d4a609e7ec6",
+      "visual": "03d9fb9e038a7137bd755d4a2b114248cc3d403b5624b4532d2e6853111270e7",
+      "mode": "presentation",
+      "file": "1st-gen/packages/table/README.md#L57"
+    },
+    {
+      "id": "data-list/ds-spectrum-table-behaviors",
+      "implementation": "b9cbd62bd7998df54270933e1c03fa799a4755e36a2e3e18872479afc7fa29e5",
+      "visual": "c79b7e6892b58767e5eccaf556920ff205a96369b01ce8c3005173ce475ff56c",
+      "mode": "presentation",
+      "file": "1st-gen/packages/table/README.md#L383"
+    },
+    {
+      "id": "data-list/ds-spectrum-table-checkbox-labeling",
+      "implementation": "b655bd7cdd216f0825dc86b609eadd9cbd267d822d8991a93d00f5e01c8f063a",
+      "visual": "cdf289e0b11b341722df3a0724ad1c89f72fa349e9bc62ad893fbc3d3eaf481e",
+      "mode": "presentation",
+      "file": "1st-gen/packages/table/README.md#L882"
+    },
+    {
+      "id": "data-list/ds-spectrum-table-row-types",
+      "implementation": "a92da86f4cfad94b2955f84824694e7a631f926b72292c52d155e35b734fe9b7",
+      "visual": "68edd2992c53dc4854f2eabc11b99c6f257cf9f10b1dc58062e9d3bf020112eb",
+      "mode": "observed",
+      "file": "1st-gen/packages/table/README.md#L615"
+    },
+    {
+      "id": "data-list/ds-spectrum-table-sorting-on-the-virtualized-table",
+      "implementation": "d4a8e19a2be0585b1f16f9ea49301502948649ede1da731fa85b7736a87a9baa",
+      "visual": "432257331e9731c5f4cb8aff2c1017bb00708e1df24bb7bb6cb5c11bf318c0fa",
+      "mode": "presentation",
+      "file": "1st-gen/packages/table/README.md#L727"
+    },
+    {
+      "id": "dialog/ds-spectrum-alert-dialog-anatomy",
+      "implementation": "4ead62e68c3c0dbdc26617f16770d5bbdbab7d6190d49adb0c9ae8ba0cc0de4c",
+      "visual": "61b8cf4275c4171f536271bd92c23c26cc906ff729a6975a206b90939b5acd46",
+      "mode": "exercised",
+      "file": "1st-gen/packages/alert-dialog/README.md#L35"
+    },
+    {
+      "id": "dialog/ds-spectrum-alert-dialog-buttons",
+      "implementation": "2ca4239e4b64765949daa2a943667e684a6df0e7290b872b9d154f8283941769",
+      "visual": "68d6a012ba1073857f6fd7d7b35eda81270ecddf298a8cf6f5bb7ea22a94c00f",
+      "mode": "exercised",
+      "file": "1st-gen/packages/alert-dialog/README.md#L74"
+    },
+    {
+      "id": "dialog/ds-spectrum-alert-dialog-context",
+      "implementation": "0c2f197262c178f969f87cd6e44a7c8db9e8ab9c8d35b5837c2b979753d637af",
+      "visual": "4cbbd7db1e8773e8627dc219a56be077c460d90e242c8446971a5f213bf394f1",
+      "after": "0ab8ea9dbae709fabe66a4eec4a4e04f6c3300a907c6535d8eee6929a7d7308c",
+      "mode": "observed",
+      "file": "1st-gen/packages/alert-dialog/README.md#L306"
+    },
+    {
+      "id": "dialog/ds-spectrum-dialog-dismissable",
+      "implementation": "d13d3cba8b861b5372678406ebc959efb082176f6cccf171438e612ee3c732c0",
+      "visual": "8fa403ee624dfe5269d53da159b655fca3c0dccd7b052964cf1dcf66924e9f91",
+      "mode": "exercised",
+      "file": "1st-gen/packages/dialog/README.md#L127"
+    },
+    {
+      "id": "dialog/ds-spectrum-dialog-no-divider",
+      "implementation": "096e40c4b9694b34512e468132f6f37be81e7488ac7de28cf1a584e87ac5a1df",
+      "visual": "e731d14a745709616fc84cd07e17a4b932f350bde5610dbff55170a68d7a6476",
+      "mode": "exercised",
+      "file": "1st-gen/packages/dialog/README.md#L145"
+    },
+    {
+      "id": "dialog/ds-spectrum-dialog-receives-focus",
+      "implementation": "3805089e690893ffb14309762491f97c2c75f6a74290250972a97f77c3b26014",
+      "visual": "28b06da68842e9b66e06a22e1940e1a7163a5aa80f060f4fb8be096f784d4e54",
+      "after": "2614abb8f5381dde4568c7388b71c2785fe4b0afdb57d57a1dc30bcdb9d7160a",
+      "mode": "observed",
+      "file": "1st-gen/packages/dialog/README.md#L203"
+    },
+    {
+      "id": "drawer/ds-spectrum-tray-anatomy",
+      "implementation": "085dca2b95bafaf0787d13f76b516e00e11f71a0a01a289ed17d8c76b7b5d2b9",
+      "visual": "1d4d0c235e837e132e79bb4f39f6c5cc4ab6393abe9b0951faaa52a5f78874bd",
+      "mode": "rendered",
+      "file": "1st-gen/packages/tray/README.md#L30"
+    },
+    {
+      "id": "drawer/ds-spectrum-tray-auto-detection-behavior",
+      "implementation": "15f50831f290bf3a70cf0409b7b5e1e6a3eaa0ee96e1747d9d8100149667e628",
+      "visual": "5e8519a4d627ebef526ec1ddd038ebdad1d5084eb8e9a2c4d863c72d50a505d9",
+      "mode": "rendered",
+      "file": "1st-gen/packages/tray/README.md#L64"
+    },
+    {
+      "id": "empty-loading/ds-spectrum-meter-anatomy",
+      "implementation": "9435c9caa044d35213ab3ce319ae03333512d17b8269e702d1c93306f8981a42",
+      "visual": "6c5b162104d43a4078ffad1b0c06aa680d7093c4e6f0e4146b90fea7bf4d22f0",
+      "mode": "presentation",
+      "file": "1st-gen/packages/meter/README.md#L36"
+    },
+    {
+      "id": "empty-loading/ds-spectrum-progress-bar-anatomy",
+      "implementation": "c0279dd33cf781333e41147df91fe75e4cf5384e21c7da19ea3e03ab4e7da196",
+      "visual": "6820719b94d0b5d0246fe6a89a3aae0333eea4f1ee1e83f7e56c206730feb442",
+      "mode": "presentation",
+      "file": "1st-gen/packages/progress-bar/README.md#L34"
+    },
+    {
+      "id": "empty-loading/ds-spectrum-progress-ring-anatomy",
+      "implementation": "3105fc193337723cda0e9452bda7454255b04eee5497e9c7562447a2cfb947f1",
+      "visual": "022d20479a909e00e1b876bf22ef713a8c2dfccd373d0d205718b3587f7ab7ff",
+      "mode": "presentation",
+      "file": "1st-gen/packages/progress-circle/README.md#L35"
+    },
+    {
+      "id": "empty-loading/ds-spectrum-progress-ring-indeterminate-progress",
+      "implementation": "5a4766df531a6719bb7865e39c4f93992c4300ad597cec4818e5db1d2af7f453",
+      "visual": "60cf02941f4412268193e72026d69470a68c5564ca1c7f0dd9562d6c62421bf6",
+      "mode": "presentation",
+      "file": "1st-gen/packages/progress-circle/README.md#L104"
+    },
+    {
+      "id": "input/ds-spectrum-color-area-anatomy",
+      "implementation": "640a11e9e3fdf97e95f79a5ea7f8d8e8875ee485cf89add37ccdabb406827631",
+      "visual": "c56a64c8362b758d01515ded63559df5178628a1266d5ee35aa635e0f26f5f3a",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-area/README.md#L36"
+    },
+    {
+      "id": "input/ds-spectrum-color-area-color-values",
+      "implementation": "1f33d69c8ec4927d05eae000f7be013076be6937b0ce20cb6334d2ff9f372656",
+      "visual": "26e0027c06df8ee99c9e708471a71f152db89480e51653201ea1ce7c52897e10",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-area/README.md#L91"
+    },
+    {
+      "id": "input/ds-spectrum-color-area-custom-gradient",
+      "implementation": "6aacb2c05509fa8ab083abb2ae6a8ba1b7a23cc40d1aaf202117b6217030016c",
+      "visual": "3439192c1f7ba974edb078f9fa93abcdff69d6e2a2b945a2a5899e6317012a9e",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-area/README.md#L44"
+    },
+    {
+      "id": "input/ds-spectrum-color-area-custom-sizing",
+      "implementation": "1bc99677b1008b0c547d69f99dfad9bf78dcf02b2b80dd66eae348eca1dc3822",
+      "visual": "9ac1569a695359f1ab136b3f7da770ccc18f2345da6e407af4e883656497e587",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-area/README.md#L161"
+    },
+    {
+      "id": "input/ds-spectrum-color-area-hue",
+      "implementation": "ef083b99a3e0281426ef8e1b8cc225f30fdca1ed8ae1b48fb9b471331d82352a",
+      "visual": "bb279dd3957b39b6c52214c121debc1bf3a74de74a1c597f2c892bde130bf276",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-area/README.md#L83"
+    },
+    {
+      "id": "input/ds-spectrum-color-wheel-anatomy",
+      "implementation": "b92c68e100ad052c5093f65861d3b5f8db9f57186fbd25af37b46cf19e84d702",
+      "visual": "f5da105a0a0b609bcbbdbbfad09eebbcdb7cc2b2370ce1d1e88c6546f83e0049",
+      "mode": "observed",
+      "file": "1st-gen/packages/color-wheel/README.md#L36"
+    },
+    {
+      "id": "input/ds-spectrum-color-wheel-focused",
+      "implementation": "ff078e48edef8b384ac8ed31d03c2e1af37664990412dbbe62addc5f252d5ac2",
+      "visual": "55451e560c6edc7c078e93b0032275b37eb355223b85e52c4097b31ebca9845b",
+      "mode": "observed",
+      "file": "1st-gen/packages/color-wheel/README.md#L250"
+    },
+    {
+      "id": "input/ds-spectrum-color-wheel-using-mod-tokens",
+      "implementation": "e1c1f9df04898a110c22c7be868cee434df5dd11680c8ca13305f05bef858f4b",
+      "visual": "69dd9291383b037df2dc4a53ddcbd0ffa2f8e523b8cec50b6e9b8238f5c1e316",
+      "mode": "observed",
+      "file": "1st-gen/packages/color-wheel/README.md#L228"
+    },
+    {
+      "id": "input/ds-spectrum-dropzone-examples",
+      "implementation": "2b55fb84a57d0626228c6b60abf36d4b238fb8e549e80ef85abfa658102a6a91",
+      "visual": "72134d803eb750572f2e296602dc804f484b105cdcaa493af88d3637b935c792",
+      "mode": "exercised",
+      "file": "1st-gen/packages/dropzone/README.md#L82"
+    },
+    {
+      "id": "input/ds-spectrum-field-group-anatomy",
+      "implementation": "4279185b36f57799c507177756d2c36a3cc0a71c6b4858392f5f90c8e1ec34ca",
+      "visual": "5cd92f0f3491ca55101041198ed67a679e30ade0f238b4335f27207e038ff478",
+      "mode": "observed",
+      "file": "1st-gen/packages/field-group/README.md#L28"
+    },
+    {
+      "id": "input/ds-spectrum-field-label-anatomy",
+      "implementation": "c704095f3885ea711bea76d7105b8268469ab814b6716952544d9e641d189e60",
+      "visual": "235321be6ec41fd7a0ddeadea1f5a630174f3afa2e5ba0a63eeadb0c56a2f3ec",
+      "mode": "exercised",
+      "file": "1st-gen/packages/field-label/README.md#L31"
+    },
+    {
+      "id": "input/ds-spectrum-field-label-label-position",
+      "implementation": "4e37bc2f0a0380e097daf83223e095e72bb168fa3f5f3e3611a69e5f8f0a1582",
+      "visual": "f9c2302c2eef6f284463790770872d235c045d7c7f68ef5277aad3a777b13134",
+      "mode": "exercised",
+      "file": "1st-gen/packages/field-label/README.md#L118"
+    },
+    {
+      "id": "input/ds-spectrum-field-label-necessity-indicator",
+      "implementation": "8c60644bbfe6c29cf478ac2ecbc140c59d31c2e6999d6a864f524873d9c85dd4",
+      "visual": "523a31c755727984770b0d08f1684a2b571a09e9a9325a141a779acbcdae1849",
+      "mode": "exercised",
+      "file": "1st-gen/packages/field-label/README.md#L208"
+    },
+    {
+      "id": "input/ds-spectrum-field-label-text-overflow",
+      "implementation": "7036a421e51782ada65b85a921f89a381d89aba8798345b8d50156f88beb992b",
+      "visual": "3edff2ad22aca349fe3d0b5eb16cd5064aff87826c90bb1d8755ea4deb75c30a",
+      "mode": "exercised",
+      "file": "1st-gen/packages/field-label/README.md#L255"
+    },
+    {
+      "id": "input/ds-spectrum-helper-text-negative",
+      "implementation": "057e6bd5ed8c2b813c6fc98637a248a50782ef71c8f294968851e3bdd7d24d26",
+      "visual": "84869939d3ad29a1dea969a76f4064b67b5461bb2cc01f3a9c2f9444b6314f26",
+      "mode": "presentation",
+      "file": "1st-gen/packages/help-text/README.md#L97"
+    },
+    {
+      "id": "input/ds-spectrum-number-field-anatomy",
+      "implementation": "b7d55393e6a49764f8dab53cd4eaefea9b82732150ecb1fcd5cbc504133d8849",
+      "visual": "2a10e5c288e9545da33a77be642ac10a6102d2b5c6a0062ef9f4b453fa40dbd9",
+      "mode": "observed",
+      "file": "1st-gen/packages/number-field/README.md#L31"
+    },
+    {
+      "id": "input/ds-spectrum-number-field-formatting",
+      "implementation": "1d276631fdf1440fa9ad222fa3819e38ee28f5a7589fa01e332f8b79c38b4e31",
+      "visual": "a8191710a1d9777119b3074502fe86a83f5ba13571cec8dd397c729e74060a0e",
+      "mode": "observed",
+      "file": "1st-gen/packages/number-field/README.md#L96"
+    },
+    {
+      "id": "input/ds-spectrum-number-field-required",
+      "implementation": "69c8b6df41da4e9704477294b05bbf6ef8a3c1fc1309f7de61d39ebbc6f30805",
+      "visual": "b48b7a09b2ffb5781a7962f949a30321db042000e6a007a293b222ba92051238",
+      "mode": "observed",
+      "file": "1st-gen/packages/number-field/README.md#L308"
+    },
+    {
+      "id": "input/ds-spectrum-number-field-truncated-value-tooltip",
+      "implementation": "ae62cdf7d28600cfd379c149e832f5101f0c1fe514e17894751ab90b57045533",
+      "visual": "4b2666926812f26a9a5cdb2f4ee505bab917577740fbc6c653631ff5042af10d",
+      "mode": "observed",
+      "file": "1st-gen/packages/number-field/README.md#L350"
+    },
+    {
+      "id": "input/ds-spectrum-number-field-valid",
+      "implementation": "5c7f36eaec119c8c185ee523ed4b9dcd5cbd0eb03b3340caf5dbf0017b7e38d0",
+      "visual": "1b87aca0e24a374268642ec3ebc04f985aa2c875e797ee078c47eeafa5d0c85d",
+      "mode": "observed",
+      "file": "1st-gen/packages/number-field/README.md#L281"
+    },
+    {
+      "id": "input/ds-spectrum-search-clear-button",
+      "implementation": "2131d0298e8b42f59c287433748d0be6204c6e44bde5c29af498921e51330cc3",
+      "visual": "1b2fab44b4db31694da11626ee7fcebbe52b65ad10af1033b51912bacaf07f1e",
+      "mode": "presentation",
+      "file": "1st-gen/packages/search/README.md#L111"
+    },
+    {
+      "id": "input/ds-spectrum-text-field-anatomy",
+      "implementation": "72caf5056be92926481b93aa452ea7de743ba37748013be9dcdd3e059838891f",
+      "visual": "cf46e616329329c23820cc92ce32ffd38f53e2eff782cb5f7adf5d7e20d08096",
+      "mode": "exercised",
+      "file": "1st-gen/packages/textfield/README.md#L29"
+    },
+    {
+      "id": "input/ds-spectrum-text-field-autocomplete",
+      "implementation": "34924e8160b260eb8e8096423a4c90c210ff331637fe1ff102907bf720b3381a",
+      "visual": "0341cdea5105b7169494a0f5476e3339bb37c0fcf69677d4bbefbf55299e5cbf",
+      "mode": "exercised",
+      "file": "1st-gen/packages/textfield/README.md#L262"
+    },
+    {
+      "id": "input/ds-spectrum-text-field-quiet",
+      "implementation": "fb52e6c5c6b80df0132cb12879e2094ee71c98322b89f0b558dd001f39eb4e87",
+      "visual": "3bb967a4998dc9dc0746c953259f6c07da204d4daa8b69c4b73fb62e5ec09073",
+      "mode": "exercised",
+      "file": "1st-gen/packages/textfield/README.md#L185"
+    },
+    {
+      "id": "input/ds-spectrum-text-field-truncated-value-tooltip",
+      "implementation": "2ea7a4fdf839b2bd911b1bcb009f2393cded69d303351e41ae9cf4a6a279fcba",
+      "visual": "c908e190bcbec8cd53f52462b28ed0cbef18937a821488fcefc0d0ee94977a41",
+      "mode": "observed",
+      "file": "1st-gen/packages/textfield/README.md#L228"
+    },
+    {
+      "id": "input/ds-spectrum-text-field-types",
+      "implementation": "96d7595c73542961147a8af1acf299a431871f61955a043e472217845e2712ee",
+      "visual": "d5540d5bb99d59d93299afbd162c050e4e37dc945642d694ad12090e0076a723",
+      "mode": "exercised",
+      "file": "1st-gen/packages/textfield/README.md#L163"
+    },
+    {
+      "id": "navigation/ds-spectrum-breadcrumbs-anatomy",
+      "implementation": "694bd21cb68da2987c46305cc3b100a5e8072e3b8485248fb6acca12a6180564",
+      "visual": "86a40689b75d92767bad0efafd64c347bc5556b56ed46f46c4145cba0ab73fdb",
+      "mode": "presentation",
+      "file": "1st-gen/packages/breadcrumbs/README.md#L40"
+    },
+    {
+      "id": "navigation/ds-spectrum-breadcrumbs-custom-action-menu",
+      "implementation": "92dd07ce73293622cd1b65b85e5c9245a62c81033355adafb9ab102d3cf52e27",
+      "visual": "9aee38f8a5b9a1e104daf2a376ce278d18ceb6655f003b2a11b33644a664e8dc",
+      "mode": "observed",
+      "file": "1st-gen/packages/breadcrumbs/README.md#L207"
+    },
+    {
+      "id": "navigation/ds-spectrum-breadcrumbs-overflowing",
+      "implementation": "c8ad27626af147119c2a0ac99f0f257aa57800b9c56e6727d2067eed91afc2e5",
+      "visual": "245ca7aa198f6923065ec7378c7893a65269a23c9e20f315b28eb73a65a382b8",
+      "mode": "observed",
+      "file": "1st-gen/packages/breadcrumbs/README.md#L72"
+    },
+    {
+      "id": "navigation/ds-spectrum-breadcrumbs-show-root",
+      "implementation": "6cc05775db4bbf2a5f96afb0cb9a235bacd3b8ff2c961ad515a0137da61d3e39",
+      "visual": "5615a974bc0c297875f5d7a66432ef89cd9c303cc5362526d0111a575ff1e588",
+      "mode": "observed",
+      "file": "1st-gen/packages/breadcrumbs/README.md#L151"
+    },
+    {
+      "id": "navigation/ds-spectrum-side-navigation-anatomy",
+      "implementation": "c60a07052559810fce1e7b504f6bdce97802784515a3a1e6d978207c927755fa",
+      "visual": "ebb097c7280dc01447f1c5744f76cd7ff2ade8dfea7ea00d47b6462e64a65606",
+      "mode": "presentation",
+      "file": "1st-gen/packages/sidenav/README.md#L51"
+    },
+    {
+      "id": "navigation/ds-spectrum-side-navigation-multi-level-side-navigation-icon-usage",
+      "implementation": "b57d931bbf1bcd6b7b735d98c5811929afb22beac3b71e81a86a571a8b1d6f91",
+      "visual": "3134db6701d3888b858718ee564a892784d9f0b0bddae92a28bac4b6f342ddb9",
+      "mode": "presentation",
+      "file": "1st-gen/packages/sidenav/README.md#L194"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-action-menu-adding-tootip-in-action-menu",
+      "implementation": "3b5331f4c2a4f347a6181b738747f54e2f0ba63c96b7f624266d92478f24927e",
+      "visual": "cb3d61c58bfcda9e56f030439fc927426e2c2fe0b9dcb728742eeec7d406bca5",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-menu/README.md#L305"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-action-menu-alternate-icon",
+      "implementation": "ce2170759271abb1ff2f2dee927af30cf13c398968b8fff04772e1a1ac52f8f6",
+      "visual": "d3fceb5aec81d68d84bd295b9ad055498eac957ca4a47a7863d2245b250b8020",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-menu/README.md#L228"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-action-menu-force-popover-on-mobile-devices",
+      "implementation": "5c2ac7b4454f4076a5d1839eed7ae8017cdf2b5d63d93b5dd1674bd3fb3b695e",
+      "visual": "cf5999184ea642ed8335fe04ec641c9f551dbc27a957b752ab069686a6f7ceda",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-menu/README.md#L288"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-action-menu-no-visible-label",
+      "implementation": "13fe4b6704b5ed4bbc7b6501d874b60d23f40fdd33f209d8ba3593e99d18d8a9",
+      "visual": "72e9cc944dd9a1341d2ff713c94cd894c55ca5b6be3a6b93395b971252cfa3ec",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-menu/README.md#L197"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-action-menu-selection",
+      "implementation": "207773967f568ba53029d33e80a9bac4019dc48d279ec628d6d0451c786ddb1e",
+      "visual": "0f530a3f0e90fdb7ba86c52226bd9095aefd2edba4636c1ae6b845b0d7dd72ab",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-menu/README.md#L258"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-menu-anatomy",
+      "implementation": "b5e6d1375ccd28d9002649ffad1adfd94b6cc9ad90019959a13865a5cbc260cd",
+      "visual": "054b3ddf21c7dba9a13590ba3687a2fe6f4b25a48b34b2848188a924b4a31a45",
+      "mode": "presentation",
+      "file": "1st-gen/packages/menu/README.md#L38"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-menu-mobile-view-drill-down-navigation",
+      "implementation": "7aaff09c4b6a6fc1179d79543575a298aea91d15f0077489a3a9e47bbe09765b",
+      "visual": "8700e94e2d5e8be578e85868249f094563ad2b805c010973150969ffcc58c7bd",
+      "mode": "rendered",
+      "file": "1st-gen/packages/menu/README.md#L331"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-menu-popover-menus",
+      "implementation": "f614caad6dc13976c6be39457a97f2ce6c5c933d94b40861809fe32e3953b01d",
+      "visual": "905e91acadafc1e7a985b7973fbc619edea44fccdc2116aa03e5f41f3935a8f2",
+      "mode": "presentation",
+      "file": "1st-gen/packages/menu/README.md#L65"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-menu-selection",
+      "implementation": "856af4694766ab37e4e6746ed4e29139f9371d730fd46e65959a5d35f8c3c5d3",
+      "visual": "fbd2ad41e8770aabbccf82b84d6c83746539e88898bb307ac698a489b6ddc30d",
+      "mode": "presentation",
+      "file": "1st-gen/packages/menu/README.md#L246"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-action-bar-system",
+      "implementation": "06e66075b39a9ad98cf5d67b4199538058fd8b86e3f5fd4250abf159236a592a",
+      "visual": "c8613616a8c795be536fee42b5ea1f3b9aa7cb33c4feb996aa7dc103df3be654",
+      "mode": "presentation",
+      "file": "1st-gen/packages/overlay/README.md#L452"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-clip-pathed",
+      "implementation": "ef13828619fd3900d4ad325ccc66dc5597778af2b0a75091d372ec9cd923004c",
+      "visual": "237856dcd6cc22e3e9d91dbb5218e7bed44d509e1b32108540078cb4689394ac",
+      "mode": "exercised",
+      "file": "1st-gen/packages/overlay/README.md#L704"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-complex-layered",
+      "implementation": "afd060a36d9bb3e325670ac65d946b3795189ff7c1fc89b0daefe330e84826df",
+      "visual": "d8e0158da7d95c8172a3830090c219c0de5447008e2c809204c1492c3c15de6d",
+      "mode": "observed",
+      "file": "1st-gen/packages/overlay/README.md#L624"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-example",
+      "implementation": "c68b5e8bee307892cb5cdc42a5c19913120333798dc7a93965d21c1473dd45e0",
+      "visual": "28b06da68842e9b66e06a22e1940e1a7163a5aa80f060f4fb8be096f784d4e54",
+      "after": "0e9595120db7bb222adbc54f1dc5d854d224bcb840f9253376818d25753297ee",
+      "mode": "observed",
+      "file": "1st-gen/packages/overlay/README.md#L30"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-focus-management",
+      "implementation": "caa6aadd34e86ea3fe6ca28d41adf6cb3c331109ffbb86d5947590e32cee2cd7",
+      "visual": "cc64bfd7e4e23ac629ad1452ad48ef00b212fa186fe6e64e7156029b79b1f611",
+      "mode": "observed",
+      "file": "1st-gen/packages/overlay/README.md#L795"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-nested-overlays",
+      "implementation": "9fd3fda7a09f632ed3cb4e8b6b2f7540cea81ab4f96ff56c8e9fbaa303c6456f",
+      "visual": "d59f79823654e459ae37a28cbcf162229473176f1cc700f0e675e858a2e4b703",
+      "mode": "observed",
+      "file": "1st-gen/packages/overlay/README.md#L755"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-screen-reader-considerations",
+      "implementation": "41a13f2ce40f9f7cdc38268f2d8a8042b2d7d78f8f4ab2cab935131273b1b84d",
+      "visual": "a753530b38d2ad7199189b794e86aa1813000cb619d5534fa5b96821ed731c7b",
+      "mode": "exercised",
+      "file": "1st-gen/packages/overlay/README.md#L864"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-trigger",
+      "implementation": "626df51ff5b7d506e2d305b86d92a985be9b114aa84272a940e09d0feb505d5e",
+      "visual": "745f5488705b6246a29e10a1f97cb5fb22e17b75815d065cd03c37316b9bbeba",
+      "mode": "observed",
+      "file": "1st-gen/packages/overlay/README.md#L279"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-overlay-type",
+      "implementation": "b2a755c28f44ab923972c570cf2d188777254ee0f892d90a2841b8d8cd242702",
+      "visual": "4cbbd7db1e8773e8627dc219a56be077c460d90e242c8446971a5f213bf394f1",
+      "after": "543b4accb6ec135ce9739dc02fcd4a95d7105eb7e0b8eb3e048d5807eff675da",
+      "mode": "observed",
+      "file": "1st-gen/packages/overlay/README.md#L316"
+    },
+    {
+      "id": "popover-menu/ds-spectrum-underlay-basic-usage",
+      "implementation": "aba3a7bcdb1f3bf5a4f51dd2a76f103f79b87e26aa5b4f3d98825e066f0a791c",
+      "visual": "2f96855c7413fe299683398f2af5c6e7211941f5456e8422501eaf5fb42c0c5b",
+      "mode": "observed",
+      "file": "1st-gen/packages/underlay/README.md#L32"
+    },
+    {
+      "id": "select/ds-spectrum-color-picker-anatomy",
+      "implementation": "ca1a5007549b0c2b014a3db16cc159f758e71db9c3ad28aa6f54652045f618fe",
+      "visual": "41ae62a9785507335e8128770c708b5f858ebcb3df1a4fd1aaf16807428233e9",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-field/README.md#L35"
+    },
+    {
+      "id": "select/ds-spectrum-color-picker-color-format-support",
+      "implementation": "8fdce135bef2ea510a87156f0a36f527997ba1cd00638d03d6f291e169f7b5e2",
+      "visual": "3105828c051b2cf15179b696413b5602b8d64431b93280463075e1b7cf0c9ec8",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-field/README.md#L136"
+    },
+    {
+      "id": "select/ds-spectrum-color-picker-invalid-input",
+      "implementation": "70a76f51cdf00483c4489af3d4a58ac8694922237f7befbffad8ca2bd3aab727",
+      "visual": "f9bb4cf97f003ef5f6bb667bcafd628584b01bcd195768915f538ba258e6f521",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-field/README.md#L118"
+    },
+    {
+      "id": "select/ds-spectrum-color-picker-quiet",
+      "implementation": "eea2366d7d3b34846fecb3c7a887462f89adec10a7448c7af64256ea8b07cd9f",
+      "visual": "b40064d8319948662b93d257df83002979103f284531bbe3ecaa6b278a5f9dd1",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-field/README.md#L92"
+    },
+    {
+      "id": "select/ds-spectrum-color-picker-read-only",
+      "implementation": "7f70d470181f8090b694006fbfa9988fe7adc88d29b2941edfcb738c33e563c4",
+      "visual": "188e9cdd0a9799850afae76ca9af4dbf7e2e81606c591aaa34d229d0adbebef7",
+      "mode": "exercised",
+      "file": "1st-gen/packages/color-field/README.md#L110"
+    },
+    {
+      "id": "select/ds-spectrum-combobox-list",
+      "implementation": "844ad5a2a978ca09f3724d83323e711d948cc98066b6d1923902e6ffcff55a00",
+      "visual": "0092393aec296e3f32da1c6d5ad0cb0e5044886d2a2e68d16f2fdfb0a7146e5a",
+      "after": "e8bee65a3170c29776fe32b12653bd8392c5854041249c3fc33807568a863796",
+      "mode": "observed",
+      "file": "1st-gen/packages/combobox/README.md#L157"
+    },
+    {
+      "id": "select/ds-spectrum-combobox-provide-help-text-and-tooltips-in-the-correct-location",
+      "implementation": "85e164cc0aa7b91da882b16b850cb10355067d0f7e58001c18cdec1c5e3d88e6",
+      "visual": "d1bf00799a394b9ab7c6049e7a7423795039a8546e4c8acca38feb7e6cd92818",
+      "mode": "observed",
+      "file": "1st-gen/packages/combobox/README.md#L247"
+    },
+    {
+      "id": "select/ds-spectrum-combobox-quiet",
+      "implementation": "0f59ccfcddb7db83275f77d1a1fc208635fcfad4384e591bbf80d4dd4e51ff16",
+      "visual": "6118344da71b54093b6aeec0c5d0d180879bff62f333f6d954d4196fdc781e95",
+      "mode": "observed",
+      "file": "1st-gen/packages/combobox/README.md#L122"
+    },
+    {
+      "id": "select/ds-spectrum-picker-advanced-icon-management",
+      "implementation": "63ee44d1ec2c2e1f880f57ee4a75b04ccee5473d04bebdb2c839e98650d8fdd5",
+      "visual": "cae8240d5dab92434af3c51bd309a1ff791a56b1c8a3ca607972976f1edda47a",
+      "mode": "presentation",
+      "file": "1st-gen/packages/picker/README.md#L175"
+    },
+    {
+      "id": "select/ds-spectrum-picker-force-popover-on-mobile-devices",
+      "implementation": "31cd527aba1fee41b140ecf9514e596da16c58b99329eeec706b0f76c09c5c30",
+      "visual": "115e4cc9671117bb1308073de37a3b471b97b4c747d080e6d4ed2a0326f64299",
+      "mode": "observed",
+      "file": "1st-gen/packages/picker/README.md#L605"
+    },
+    {
+      "id": "select/ds-spectrum-picker-menu",
+      "implementation": "6acf3294558c4092f10b87708aef74a955f38a2a2598de76fe6ebf5dea7ac438",
+      "visual": "a1299cb85e2d17e2922eabd2387c2e169045fe504ec35f212beb883cc8ba4777",
+      "mode": "observed",
+      "file": "1st-gen/packages/picker/README.md#L102"
+    },
+    {
+      "id": "select/ds-spectrum-picker-pending",
+      "implementation": "82e1c9b5b9b89b388b5d1695668cac8b7270b360b539a1865e6e14c6a0cd4ba9",
+      "visual": "eff870539285631371e468ba6a0f46a55795e90bf6ce5999c80e7fbc0afa5a77",
+      "mode": "exercised",
+      "file": "1st-gen/packages/picker/README.md#L555"
+    },
+    {
+      "id": "select/ds-spectrum-picker-side-label",
+      "implementation": "b0448f1de308487065faf91e486c7bd7e655059210844df7346f64d9ea81a0f3",
+      "visual": "a8ac839f3541417272a3e6f89a5e833bd0b46701ad498b1fffbee8d9f3284a74",
+      "mode": "observed",
+      "file": "1st-gen/packages/picker/README.md#L405"
+    },
+    {
+      "id": "select/ds-spectrum-picker-use-help-text-to-show-context",
+      "implementation": "26724fe136db83022b2a6f6af6eb45a97444d941ec6691ccbda570c477e59d7b",
+      "visual": "b35466e95fb0941670fd7bd055f5da552e451d009f77a92c8226615e073f2734",
+      "mode": "observed",
+      "file": "1st-gen/packages/picker/README.md#L649"
+    },
+    {
+      "id": "select/ds-spectrum-picker-value",
+      "implementation": "5da7d72c8933474b5d7ae25e124d72094411a0091fa23d9b4bc95bad92f25b44",
+      "visual": "da178ebbef74b0ff5379432c6fb30929c93c959eda55b274616c177cb0e1a890",
+      "mode": "observed",
+      "file": "1st-gen/packages/picker/README.md#L236"
+    },
+    {
+      "id": "select/ds-spectrum-swatch-use-the-selects-property-for-proper-aria-semantics",
+      "implementation": "99115e3060be241de7e8a94503c40468b5603643a3eebcb81c0a7741533432ad",
+      "visual": "69029ef14c4c22401ff423f46629a880c980e5abcfa1c31a40856d2bde0c3eb0",
+      "mode": "observed",
+      "file": "1st-gen/packages/swatch/README.md#L247"
+    },
+    {
+      "id": "slider/ds-spectrum-color-slider-anatomy",
+      "implementation": "a138a32426acf32f8a423888e8df018afa3f895cc99b5df269d99927d6d5e27a",
+      "visual": "b7066dc8aa40bbc0699f8ccee92f9e2df13844117a36a9a754855ca07918f8f1",
+      "mode": "observed",
+      "file": "1st-gen/packages/color-slider/README.md#L35"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-anatomy",
+      "implementation": "5113d057328970ede33fd241a475c98c3fbcbcfed6a0ac300743ee7386543084",
+      "visual": "f661f8801af246f31aedf32af690e1ddfd5526537a66be36827bebd6550cfd28",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L35"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-editable",
+      "implementation": "b3ec2544ada30a968eefd3db018da8b90ad53c18c8e012a33396dafe94ef513c",
+      "visual": "7264f0ec697ad7886866bb9b1a27f1c7af729b37baaba091dd59ad50a7e2a060",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L164"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-fill-start",
+      "implementation": "477133ea2931906707fb6c5618d19bb25f512d504a4b62f80e76e85d06de0edb",
+      "visual": "0b3f73697fff363cf88dd3f808fa1c7accbf9c3a436dc92366d176927edfb4cd",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L245"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-format-options-for-labels",
+      "implementation": "b56d5e9dc589e4240a2749cc89f92f3c5a28ea67ded859bb00c5455fdc2800d0",
+      "visual": "9cf2509c91149491979e7c86bf3717b0e92a0225608d49dea50a38fd74a460c2",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L398"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-handle-slot",
+      "implementation": "9bb1e484cb2f9b51f65a496884c4f486ec4e04e4b08a6a1374d1eb836a9cd107",
+      "visual": "df9195e18ec6b9fdc86e900d6e284b04a4b145a4959ed1d3c29ac639b69aba4c",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L83"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-indeterminate",
+      "implementation": "69a3141432331b1767812cd578da581d084f806801421292802b4b627f881c96",
+      "visual": "bc661b61a8ea5cc5ae02cc3771e9a230f4495e3a98fca87ec7d6330acaf45da1",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L477"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-multi-handle-slider-labels",
+      "implementation": "f8d567510d00a593041495adbf715ab2551e1e0d1e232a563b8bb8e08fbf4cad",
+      "visual": "2f3105d875d50af579c319e80fd21be42f0bda9906e97fd387af46979e7c1d63",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L531"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-ramp",
+      "implementation": "0d384f711087b9ca00acb8c341dad2a1208573581d35e568599a691d85708e77",
+      "visual": "3a13b6222b5afc33a992a06e540cc646f1e3cb03acfc55999d02be8a1dacf716",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L365"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-range",
+      "implementation": "4995a796e1247cdcf2cb981d6f4429dc935c72e433d307df5285201491b0ebeb",
+      "visual": "4b2830ced206f6fe33306b701dea954f6cb79aef72af01355ce34bb9bc63cb83",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L374"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-tick",
+      "implementation": "2a1fcba3286a31c98c0c106031d7fca0d25d63b80d95b640b2dc786d717f1ee4",
+      "visual": "f440030327682f5d954571f29b8f7f6667b75474931e62aaaf801eaaf515ea4d",
+      "mode": "observed",
+      "file": "1st-gen/packages/slider/README.md#L328"
+    },
+    {
+      "id": "slider/ds-spectrum-slider-units-not-included-in-intl-number-format-options",
+      "implementation": "631a9cb4d218cee6a1ac882193c134345cbd56dd7f2494a47137492117997e5d",
+      "visual": "7bc537929651b4d84fd694c5d330faddd2819eccd0a6f5237d12a7b4d2751887",
+      "mode": "exercised",
+      "file": "1st-gen/packages/slider/README.md#L421"
+    },
+    {
+      "id": "slider/ds-spectrum-split-view-multiple-levels",
+      "implementation": "3dc594afcd06235b34de273e276d5813cf6c38251d3b3f16435e06affd0fe82b",
+      "visual": "2b7c72a68b33e520101b25675dc90b401f77fb0ac4925d9594927dd0433ce04a",
+      "mode": "presentation",
+      "file": "1st-gen/packages/split-view/README.md#L208"
+    },
+    {
+      "id": "tabs/ds-spectrum-tabs-anatomy",
+      "implementation": "88c555b19113ca02111fa850f0dde55625f9f03fed122a647e6ff373df07cbe5",
+      "visual": "3371223b02097bbbbb059e4cc959027df32ac3bdf3513a08702e9b05917f75d4",
+      "mode": "observed",
+      "file": "1st-gen/packages/tabs/README.md#L41"
+    },
+    {
+      "id": "toast/ds-spectrum-alert-banner-action",
+      "implementation": "48a214a377aec9808445546271778ef1dd2427d07dbf7bf6067bfcb387dda4c1",
+      "visual": "03542f6e28ea8bc9779ca552dc18ec481087b56952e2c70f32c007fbb0a1bbac",
+      "mode": "exercised",
+      "file": "1st-gen/packages/alert-banner/README.md#L38"
+    },
+    {
+      "id": "toast/ds-spectrum-alert-banner-content",
+      "implementation": "c7d7b46054cd66ffae00ef7307a584f33106e623a39678607a0cecec9bbe3e2c",
+      "visual": "fc8878e0d64113de7eca5dd626ced042ac81c787e84d0866f5ae0bcb85986aec",
+      "mode": "presentation",
+      "file": "1st-gen/packages/alert-banner/README.md#L28"
+    },
+    {
+      "id": "toast/ds-spectrum-alert-banner-dismissable",
+      "implementation": "2042c20bac6b7799cee55acca3edff4d607a7e5b07a9274e665dea6e38ac3188",
+      "visual": "c06f648884a76b0bf38cfce89d5a77f1363460e52510938b6e4fd15bb2861d25",
+      "mode": "observed",
+      "file": "1st-gen/packages/alert-banner/README.md#L59"
+    },
+    {
+      "id": "toast/ds-spectrum-toast-action-button",
+      "implementation": "de505bf3d49b0a981f2c049b22ae7b88f9f5889f3d7e94fdad0991ff2022c9d7",
+      "visual": "339ba4293717e78e933e59490fc79b6756117706b70daac3aa9bea44a0ae53f3",
+      "mode": "exercised",
+      "file": "1st-gen/packages/toast/README.md#L48"
+    },
+    {
+      "id": "toast/ds-spectrum-toast-content",
+      "implementation": "73a0dfcb5970f747b1fd5fca5a18c398ff626d039d939a0b046a359b111f862d",
+      "visual": "1577a5c9ba245911a184b36573b1725ed60c6d761932f4ecc0749d27dd9865ae",
+      "mode": "observed",
+      "file": "1st-gen/packages/toast/README.md#L38"
+    },
+    {
+      "id": "toast/ds-spectrum-toast-place-toasts-in-a-region",
+      "implementation": "d72516f8ab0f7bcb3f208efc2381a6adbf1296e9e93121e4b029b35612a6fa2b",
+      "visual": "72279ad810cb3d49d0f70ac58ebeadaf923c4c5cc8c188f547f914d3b8792b09",
+      "mode": "observed",
+      "file": "1st-gen/packages/toast/README.md#L156"
+    },
+    {
+      "id": "toast/ds-spectrum-toast-provide-appropriate-labels",
+      "implementation": "23949b16f48eaa910e5cd50c10f522ff80e4c5313f65cb7b649f8240f42c74c1",
+      "visual": "7bf7f9e2dec875f4d3859d1e2b472842a4c50d2d4bde95aca9e5702d21166c5a",
+      "mode": "exercised",
+      "file": "1st-gen/packages/toast/README.md#L179"
+    },
+    {
+      "id": "toast/ds-spectrum-toast-timeout",
+      "implementation": "a5f1a8be8c78315f9fdef3e89eee213c5fe48936b2cc4fc7134b68bb3068af55",
+      "visual": "da1177dd66e9aea1535890ecd474912406456cc5054aca7ebbafb1ba574026be",
+      "mode": "observed",
+      "file": "1st-gen/packages/toast/README.md#L133"
+    },
+    {
+      "id": "toast/ds-spectrum-toast-width-and-wrapping",
+      "implementation": "b0f5ef4309a718b1bc4bebf7dc1dedadc241f6538840a8bac7b4e4b08bc31af6",
+      "visual": "053a22d634d40c76e726e402e8ac17f1862de6e5ddc651126d94e36cfdee403b",
+      "mode": "exercised",
+      "file": "1st-gen/packages/toast/README.md#L68"
+    },
+    {
+      "id": "toggle/ds-spectrum-checkbox-indeterminate",
+      "implementation": "25fe046f0a5d22a80d9648b0e4ca78153286acec63e89394d7476caae08dc867",
+      "visual": "659967d8289dfbfa5b37dd3158df40f3c960a90994c62342b9f3b50c8190e328",
+      "mode": "observed",
+      "file": "1st-gen/packages/checkbox/README.md#L207"
+    },
+    {
+      "id": "toggle/ds-spectrum-checkbox-label-groups-of-related-checkboxes",
+      "implementation": "b5e0e2d43a9f574a20ff9572d8648982ad7f2421e24c0a61ef34eda334cfc9c7",
+      "visual": "2f90f0ada7339c7a655c5944fad8e55985dec6945870fee77dafab79b98d9356",
+      "mode": "observed",
+      "file": "1st-gen/packages/checkbox/README.md#L329"
+    },
+    {
+      "id": "toggle/ds-spectrum-radio-anatomy",
+      "implementation": "f91e9a6c3712eccb4a0f4f2413d0739b5b2f7f5a23bf16f75792f39bdafd00d7",
+      "visual": "37c3b9967d7af42eeec501b38c0c627cd4f5e72b742b2ffba67dea79365ecce8",
+      "mode": "presentation",
+      "file": "1st-gen/packages/radio/README.md#L32"
+    },
+    {
+      "id": "toggle/ds-spectrum-switch-anatomy",
+      "implementation": "506d169d0d95a8e2ea4e03a7a3c98017b29e0e8da56dde815b93f3e7dcb73b7a",
+      "visual": "d2072dfdd538f8c5690d3dce91c338bce51be6ef9c8227f695ef5e330613715f",
+      "mode": "observed",
+      "file": "1st-gen/packages/switch/README.md#L31"
+    },
+    {
+      "id": "toggle/ds-spectrum-switch-checked",
+      "implementation": "8d52ab61bd0f01792612ec0e6b6c0aaa262e1e207b29b02c4e82843791877868",
+      "visual": "c29518cc734b9c1a8578005b138740b5c36fba1994b529d3fc98a6eb87ecf4a7",
+      "mode": "observed",
+      "file": "1st-gen/packages/switch/README.md#L39"
+    },
+    {
+      "id": "toggle/ds-spectrum-switch-include-a-label",
+      "implementation": "5fd66f1c6708132c75209270dd8c8ca29a193a0009383256bff724590fc428ba",
+      "visual": "488696b383d2c2f643025280faa8fb8196991767fcbecec58d6a8fb2950e79ce",
+      "mode": "observed",
+      "file": "1st-gen/packages/switch/README.md#L142"
+    },
+    {
+      "id": "toolbar/ds-spectrum-action-group-justified",
+      "implementation": "39a96d74c9ab914c86b1bafbb2b41a0ffb9d8e924e2f7f3f0e9db41436dbca35",
+      "visual": "75886ffdeb0761b84debcc06dbf0c705285ff716d97512ba6a6f43d33e0125e1",
+      "mode": "exercised",
+      "file": "1st-gen/packages/action-group/README.md#L297"
+    },
+    {
+      "id": "toolbar/ds-spectrum-action-group-multiple",
+      "implementation": "e196d1c64984e4d10966cf861c21b0dbedbb8309ce16d4fb60dca5349baf035a",
+      "visual": "8b4f621a79e147a47463ac38acd1251589da706f78792fddd29955cb6bbd5b12",
+      "mode": "observed",
+      "file": "1st-gen/packages/action-group/README.md#L122"
+    },
+    {
+      "id": "toolbar/ds-spectrum-action-group-single",
+      "implementation": "7c72d2291ef811d2e6a774c641de9ed5e775cd4f139c7fb481908a4ee9d93898",
+      "visual": "dda5fbc22a0fff0ed6c91b5d95ace024b5ab69e83fe3b4a9617508b843a4ead9",
+      "mode": "presentation",
+      "file": "1st-gen/packages/action-group/README.md#L97"
+    },
+    {
+      "id": "tooltip/ds-spectrum-coachmark-behaviours",
+      "implementation": "b3804843d78576f9f90f1830fe823a6a7d2a08c0af57a1ffa93cbf4c0b1a706f",
+      "visual": "781a996e820aa912f1602d8a773fdd46de3936a9edd26bbbf98ecd0127ce8be6",
+      "mode": "observed",
+      "file": "1st-gen/packages/coachmark/README.md#L237"
+    },
+    {
+      "id": "tooltip/ds-spectrum-contextual-help-custom-max-width",
+      "implementation": "dda14b567769ab6c92b84940365aff63d727cf20aa463f0119170f94dadc4ea7",
+      "visual": "565aae4a87da05e38aecf251acf29a9587b8ded93dfa09d4800724c9736e929e",
+      "mode": "observed",
+      "file": "1st-gen/packages/contextual-help/README.md#L108"
+    },
+    {
+      "id": "tooltip/ds-spectrum-tooltip-anatomy",
+      "implementation": "bd1ce65348b72e7acb3d9eebb6def9798c3a982205cf42590716e11264ae7fa2",
+      "visual": "beda6519568554934ee972da9ff95c723b46f46eae02bdf2de7dd44b5e51fd20",
+      "mode": "presentation",
+      "file": "1st-gen/packages/tooltip/README.md#L35"
+    },
+    {
+      "id": "tooltip/ds-spectrum-tooltip-delayed-opening",
+      "implementation": "7fe21dd0461ff307096ed9a394d38da7f531258cbe88d75177f7d67cf874171a",
+      "visual": "4a1a0f1bd95c7cde9f1b2524e2198927534944d6be62021c621399ed3016894d",
+      "mode": "observed",
+      "file": "1st-gen/packages/tooltip/README.md#L144"
+    },
+    {
+      "id": "tooltip/ds-spectrum-tooltip-overlay",
+      "implementation": "96536c64b7f5d9ba66b0d09281f18aefbbac13dfeb43c8d30a2c4ec5cf161630",
+      "visual": "95169c9057cfcee023a4489b2e5fb430ed6db5b1d26e2052ebf8e56630c41bd0",
+      "mode": "exercised",
+      "file": "1st-gen/packages/tooltip/README.md#L113"
+    },
+    {
+      "id": "tooltip/ds-spectrum-tooltip-use-tooltips-to-describe-icons",
+      "implementation": "bd4dc572d5083b9d87ea8e0e7f07fcb0cd61e55da73e61f05cf8c2b8265d20ed",
+      "visual": "819598c15ae9e0693d587b9b11b52b0f2c029bb8f55a725c02bbbeca80f2e4ac",
+      "mode": "observed",
+      "file": "1st-gen/packages/tooltip/README.md#L178"
+    }
+  ]
+}

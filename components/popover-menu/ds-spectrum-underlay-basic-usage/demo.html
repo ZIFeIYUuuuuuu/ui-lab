@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Underlay · Basic Usage</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-button
+  onclick="
+        console.log(this.nextElementSibling);
+        this.nextElementSibling.open = true;
+    "
+>
+  Open dialog with underlay element
+</sp-button>
+
+<sp-underlay></sp-underlay>
+<sp-dialog size="s">
+  <h1 slot="heading">Hello, I'm an overlay!</h1>
+  <p>Enjoy your day...</p>
+  <sp-button
+    slot="button"
+    onclick="
+            this.parentElement.previousElementSibling.open = false;
+        "
+  >
+    Close
+  </sp-button>
+</sp-dialog></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

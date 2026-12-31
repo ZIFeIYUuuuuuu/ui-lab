@@ -1,0 +1,18 @@
+#specimen{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.price-filter-demo .price-filter-list {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-height: 13rem;
+  }
+
+  .price-filter-demo .price-filter-list li {
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--wa-border-radius-m);
+    background-color: color-mix(in srgb, var(--wa-color-brand-fill-loud) 10%, transparent);
+  }

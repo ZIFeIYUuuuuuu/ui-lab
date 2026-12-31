@@ -46,8 +46,29 @@ const words = Object.entries(families).flatMap(([category, entries]) =>
   }),
 );
 export const familyMap = new Map(words);
+for(const [category,items]of Object.entries({
+ "input":"FieldGroup 字段组|FieldLabel 字段标签|Dropzone 拖放上传区|OtpInput 验证码输入|Textfield 文本字段|ColorField 色值字段|TagInput 标签输入|TimeInput 时间输入|ColorArea 饱和度面板|ColorWheel 色相轮",
+ "data-list":"FormatBytes 字节格式化|FormatDate 日期格式化|FormatNumber 数值格式化|RelativeTime 相对时间|KnownDate 时区日期|TreeItem 树节点|MenuLabel 菜单分组说明|Counter 数值计数|CodeHighlighter 代码高亮",
+ "popover-menu":"ActionMenu 操作菜单|MenuItem 菜单项|Overlay 浮层|Underlay 遮罩层",
+ "tooltip":"Coachmark 功能指引|ContextualHelp 上下文帮助",
+ "drawer":"Tray 触底面板",
+ "card":"Asset 资源预览|MutationObserver 内容变化监听|IntersectionObserver 可见性监听|QrCode 二维码生成器",
+ "button":"ClearButton 清空按钮|CloseButton 关闭按钮|PickerButton 选择按钮",
+ "gallery":"Lightbox 灯箱|CarouselItem 轮播条目|AnimatedImage 动画图片|ImageComparer 图像对照|ZoomableFrame 可缩放画框",
+ "badge-avatar":"StatusLight 状态灯|Tags 标签集合",
+ "navigation":"BreadcrumbItem 导航路径|Scroller 滚动导航",
+ "empty-loading":"Meter 量表",
+ "signature-micro":"NumberTicker 数值滚动",
+ "select":"Swatch 色样|Option 选项",
+ "slider":"ColorSlider 色彩滑杆|SplitView 分栏视图",
+ "toast":"Callout 信息提示|AlertBanner 警示横幅",
+ "shared-transition":"Animation 过渡动画",
+})){
+ for(const entry of items.split("|")){const [name,zh]=entry.split(" ");familyMap.set(name,{zh,category})}
+}
 
 const phrases = {
+  Anatomy:"结构与用法",AllowMultiple:"允许多选",Content:"内容组合",HandlingEvents:"事件响应",Formatting:"格式化",Label:"标签关联",Labels:"标签关联",Duration:"显示时间",Countdown:"自动关闭计时",Closable:"手动关闭",HelpText:"帮助说明",Usage:"基本用法",Removable:"逐项移除",Toggle:"切换",ShowPassword:"查看密码",Clearable:"一键清除",CharacterCounter:"字符计数",Localization:"本地化",NestedAccordions:"多层折叠",Filterable:"可筛选",Dropdowns:"下拉选项",CustomContent:"自定义内容",ButtonGroup:"组合按钮",Toggles:"开关操作",MaxLength:"字数限制",NestedMenus:"多层菜单",InputType:"输入类型",Density:"信息密度",Single:"单项选择",Events:"事件处理",Options:"选项组合",Customizing:"扩展行为",Responsive:"响应式排版",HorizontalScrolling:"横向滚动",ValueLabel:"数值提示",Orientation:"方向切换",PrefixAndSuffix:"前后缀",SupportingText:"辅助说明",WithClearButton:"清除输入",AllowEmpty:"允许清空",ConstraintValidation:"约束校验",ManualValidation:"手动校验",Submenus:"二级菜单",FormatOptions:"格式选项",StepSize:"步长调整",MinAndMax:"限制范围",LoadingState:"加载状态",ErrorHandling:"错误处理",CustomValidation:"自定义校验",ScrollableContent:"滚动内容",SelectionMode:"选择模式",ControllingTheSelection:"受控选取",EmptyState:"空结果",Animation:"动画切换",Dismissal:"关闭操作",UsingForms:"表单联动",Controls:"播放控制",Mode:"切换模式",Dynamic:"动态内容",Vertical:"纵向排布",ExpandedInitially:"初始展开",HelpTextSlot:"帮助插槽",
   Basic: "基础用法",
   Default: "标准交互",
   Controlled: "受控状态",

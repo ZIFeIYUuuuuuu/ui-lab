@@ -1,0 +1,36 @@
+{
+  "id": "navigation/ds-spectrum-side-navigation-multi-level-side-navigation-icon-usage",
+  "category": "navigation",
+  "name": "Side Navigation · Multi-level side navigation icon usage",
+  "zhName": "侧边导航 · Multi Level Side Navigation Icon Usage",
+  "summary": "查看侧边导航的Multi Level Side Navigation Icon Usage如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Side Navigation · Multi-level side navigation icon usage",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/sidenav/README.md#L194",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/icons-workflow",
+      "@spectrum-web-components/sidenav",
+      "@spectrum-web-components/theme"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}
