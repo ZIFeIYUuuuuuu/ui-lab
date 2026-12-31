@@ -96,6 +96,8 @@ function ruleFor(entry, row) {
   const stage = entry.manifest;
   const directory = verifyId(id);
   const code = read(path.join(directory, stage.files.entry));
+  if(/\b(?:TODO|FIXME|not implemented|coming soon)\b/i.test(code))return "unfinished upstream example";
+  if(key==="primer"&&/(?:issue-label-variant|state-label-(?:pull|issue|alert)|skeleton-(?:avatar|text)|text-(?:normal|semibold|bold|weight|font|decoration|small|italic|light)|small-action-bar|simple-button|height-(?:initial|medium|small|large)|button-(?:size|variant|custom-color)|(?:^|-)with-border|(?:^|-)has-bottom-border|(?:^|-)variant-flush|\.performance\.)/.test(id))return "single style or component state";
   const markup =
     stage.runtime.framework === "react"
       ? ""

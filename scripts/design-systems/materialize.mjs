@@ -41,6 +41,11 @@ function reactEntry(code, key) {
     example = "<FluentProvider theme={webLightTheme}><Example /></FluentProvider>";
   }
   if (key === "patternfly") before = 'import "@patternfly/patternfly/patternfly-base.css";\n' + before;
+  if (key === "primer") {
+    before += '\nimport { BaseStyles } from "@primer/react";\nimport "@primer/primitives/dist/css/functional/themes/light.css";\nimport "@primer/primitives/dist/css/base/size/size.css";\nimport "@primer/primitives/dist/css/functional/size/size.css";\nimport "@primer/primitives/dist/css/functional/typography/typography.css";\n';
+    before += 'document.documentElement.dataset.lightTheme="light";\ndocument.documentElement.dataset.colorMode="light";\n';
+    example = '<BaseStyles><Example /></BaseStyles>';
+  }
   return (
     before +
     '\nimport "../../_shared/system-stage.js";\n\ncreateRoot(document.getElementById("specimen")).render(' +

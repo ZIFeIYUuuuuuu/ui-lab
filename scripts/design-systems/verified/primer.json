@@ -1,0 +1,2068 @@
+{
+  "system": "primer",
+  "source": "primer/react",
+  "revision": "6f0fa7894d8b91285cdf14bb4265a0aa752f4d82",
+  "candidates": 511,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-primer-issue-label-group-of-labels",
+      "implementation": "49f45021545f7e292bc54dc319a3cafffe5f70133d2cff6f9cd0cbe64f81da18",
+      "visual": "db17360c3b0dd10880c6a66a8c9adb9f15ad6b193f8a69ba0e8f6d28b499c71e",
+      "mode": "presentation",
+      "file": "packages/react/src/experimental/IssueLabel/IssueLabel.features.stories.tsx#L105"
+    },
+    {
+      "id": "badge-avatar/ds-primer-token-default",
+      "implementation": "facf7d374419afc7610ca32cd6623014b178ed2470573f46d7469349598ad6a4",
+      "visual": "ab5e2d719e9dfd60d99db3e977582ad0cc0db1e1e171a62f5dc3ffbdb818a81d",
+      "mode": "presentation",
+      "file": "packages/react/src/Token/Token.stories.tsx#L22"
+    },
+    {
+      "id": "badge-avatar/ds-primer-topic-tag-default",
+      "implementation": "f763ded1aa36b9a4604f2a611d3d89a1221fd56106814b312b4ebf17d38a20ca",
+      "visual": "70b826b5f0db38b3014437e30560d872049ef95cb005cc4fd2e17c2dd06fba43",
+      "mode": "presentation",
+      "file": "packages/react/src/TopicTag/TopicTag.stories.tsx#L9"
+    },
+    {
+      "id": "button/ds-primer-button-group-default",
+      "implementation": "35b0273395efc71d340f1fafbf2d5ff5e2bb9ebe255f4c396c42e9dffd630c09",
+      "visual": "c4d9258215e7bf7124db11065ccfd30f5584046129759dc2183bf78efecf97d2",
+      "mode": "exercised",
+      "file": "packages/react/src/ButtonGroup/ButtonGroup.stories.tsx#L27"
+    },
+    {
+      "id": "button/ds-primer-button-group-icon-buttons-with-tooltip",
+      "implementation": "93a53d9ae9a64801d1137c48bf908ee054033e096bcab5f41552a5ef55f739b0",
+      "visual": "b428ae2fe3005f8f3968309762b140fab792a32969d027c39db7711da0b29c87",
+      "mode": "observed",
+      "file": "packages/react/src/ButtonGroup/ButtonGroup.features.stories.tsx#L38"
+    },
+    {
+      "id": "button/ds-primer-button-group-loading-buttons",
+      "implementation": "c72921f949a1df15416edf7c50d9105d5cadbc643ff4de9e5a5dab6d9a6f7fe8",
+      "visual": "aad8c4fcad7c3267575a74505539253c07294215f1668145f29f7478809c7128",
+      "mode": "exercised",
+      "file": "packages/react/src/ButtonGroup/ButtonGroup.features.stories.tsx#L23"
+    },
+    {
+      "id": "button/ds-primer-button-inactive-button-with-tooltip",
+      "implementation": "2c69649e91c3fc90d28ca11fd7f28689d72de7bee3cc48fa62f644d4f390b083",
+      "visual": "6a16f35e86b61d31fbb48a2aa749d01cfae57e4a702e1528ababd6dd1f133d80",
+      "mode": "observed",
+      "file": "packages/react/src/Button/Button.features.stories.tsx#L288"
+    },
+    {
+      "id": "button/ds-primer-button-label-wrap",
+      "implementation": "d2cd870148ef0cef62fedab0b4f3b1e1cc74c646117f3bf5ecceadada66c9416",
+      "visual": "32ea92abe62a9b320c494d7238a9d645de9d83c64efb748bbe7ca4a145edbd6d",
+      "mode": "exercised",
+      "file": "packages/react/src/Button/Button.features.stories.tsx#L271"
+    },
+    {
+      "id": "button/ds-primer-button-link",
+      "implementation": "fc2986ac442f59dff0972c4809ce6344c45023af8a7c6f46029b7d60eb360c6f",
+      "visual": "058dfc47b0e4f0c86c5442db95c25f010e50b8d62af5174996c3296999be5388",
+      "mode": "exercised",
+      "file": "packages/react/src/Button/Button.features.stories.tsx#L30"
+    },
+    {
+      "id": "button/ds-primer-button-loading-trigger",
+      "implementation": "6c445b5d0f7388a595c64cfc6d3185c885f79e68d9c7bb94ad1e79cddb3bdf74",
+      "visual": "30f76098f4eb900318a9db7f6d82e8eaa23a09e37d1ea142f278d0d6dab382c0",
+      "mode": "observed",
+      "file": "packages/react/src/Button/Button.features.stories.tsx#L257"
+    },
+    {
+      "id": "button/ds-primer-button-notification-indicator",
+      "implementation": "520df1b1e3c5de9f97de86a8bb08d401ebdb6a9eb8d4c9eb294982aa176cc60d",
+      "visual": "4b7918c41294615f6ba55453c8b1cc1346eec7d92a7571b8571fd28e055feb89",
+      "mode": "observed",
+      "file": "packages/react/src/Button/Button.features.stories.tsx#L36"
+    },
+    {
+      "id": "button/ds-primer-button-trailing-action",
+      "implementation": "410a4d191ad5098bdff348e0b3acedc22f356905b48a712fe6156c2c9393e7e2",
+      "visual": "e4256c904c8ce7ff38c9c479b7556e27df81603cb793828a8320dd38ed2f596b",
+      "mode": "exercised",
+      "file": "packages/react/src/Button/Button.features.stories.tsx#L155"
+    },
+    {
+      "id": "button/ds-primer-button-trailing-counter-with-human-format",
+      "implementation": "006bfb9cdface7ea61c3f14417e0eb5185af5c6fd5df009ef97bbfc8e8974584",
+      "visual": "e6fada12328598028539938ebc6ff5cb4f73ee863c057b60490fbe2dc6c5eade",
+      "mode": "exercised",
+      "file": "packages/react/src/Button/Button.features.stories.tsx#L111"
+    },
+    {
+      "id": "button/ds-primer-icon-button-default",
+      "implementation": "aaebe5e45b4337b70f74c1555ed739bfc170896dc60bba8fc3266f0b440ebd83",
+      "visual": "0248690c2ae50de06c8f2f772c529c278757794b4a021ddf08f7da10f79414bf",
+      "after": "f83a4d862eaaa747cb94b0fdf5d3677d94bfad6e0a70dd5ae5d14ce719562311",
+      "mode": "observed",
+      "file": "packages/react/src/Button/IconButton.stories.tsx#L68"
+    },
+    {
+      "id": "button/ds-primer-icon-button-keybinding-hint",
+      "implementation": "1f1d3c01d960a56ee5fe649028c7590db0b681e47d961f162d5564c5f0a521a8",
+      "visual": "c6d9183f5325d8cd751868e2bbca8b3585ed45e5274781c0814addafc62d2982",
+      "after": "e7aacdd8ac17a2999ffc1e4f1fd3a45b35a8f49cd7dfac0292964b50f4ea4e3d",
+      "mode": "observed",
+      "file": "packages/react/src/Button/IconButton.features.stories.tsx#L91"
+    },
+    {
+      "id": "button/ds-primer-icon-button-with-description",
+      "implementation": "1c0aa2b282603db52c6843a7157c441d0ae9a27f9163ab214573d6b7730097e0",
+      "visual": "5166d4d48e3b7ea873fbd3084c191eb2ae83dd12fa8cfcb24492c8c0a0b3a1c3",
+      "after": "24e0adf75f62cf138ba35446037c277fd94e97209f43a14ca6bbb2ebf6c86bfd",
+      "mode": "observed",
+      "file": "packages/react/src/Button/IconButton.features.stories.tsx#L27"
+    },
+    {
+      "id": "button/ds-primer-link-default",
+      "implementation": "d86c7c48e22aa957b417056dbb71ed78a61e26aafa8b2ff612f78eea2af3c8f1",
+      "visual": "c6886579ee2e2bb39812629e516e06140f1de3bfa363cf95a842ca8fa50b0256",
+      "mode": "presentation",
+      "file": "packages/react/src/Link/Link.stories.tsx#L20"
+    },
+    {
+      "id": "card/ds-primer-card-custom-content",
+      "implementation": "5b7447e59fce0d218735f8bf2317dd92ce0411be43eaa4690b79fd87c367ff69",
+      "visual": "5db653666f33b079df77235f2bcf4daf61461bf34e600f836397a15e6aa551ca",
+      "mode": "observed",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L92"
+    },
+    {
+      "id": "card/ds-primer-card-default",
+      "implementation": "acb81397faf9d38443a16b50de5dce3f326d1a5b6ae18f5311bb899dea75403b",
+      "visual": "6402fd3364d5d735b7f0aab0a97d6abf3dc65c049dcc4e3674ba347f48f328a8",
+      "mode": "presentation",
+      "file": "packages/react/src/Card/Card.stories.tsx#L29"
+    },
+    {
+      "id": "card/ds-primer-card-in-list",
+      "implementation": "70112e420c3b79f93f7b3cbf6b447665ec88cf4c067289be190125748fa87309",
+      "visual": "ceb5a01c72e4497ee4d9e08885ef17080ef29fad774adaf57c22a400e15b56f2",
+      "mode": "presentation",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L236"
+    },
+    {
+      "id": "card/ds-primer-card-interactive-content",
+      "implementation": "05193050a9756ca313c559b6d5069d400c3b2d89dc9e589b5e57746a2d07f810",
+      "visual": "474a6835d933e6604df43ec88203e8e5df0599b883272218cb61d86911224334",
+      "mode": "exercised",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L278"
+    },
+    {
+      "id": "card/ds-primer-card-standalone-section",
+      "implementation": "a163495d505c39a880c052140d02a7b5482974b25716f360dcb07c16bbbfd901",
+      "visual": "2b9357f229c3323266d5e15db44a07aa370ac6ce0052d24030fccfb97e82a034",
+      "mode": "presentation",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L224"
+    },
+    {
+      "id": "card/ds-primer-card-with-button",
+      "implementation": "0cbabe6f24a1f4ff6604e70f781c387cc975f3259da5f0d5223951fced9abe2e",
+      "visual": "69a63d7b75a095c915731886872caf9789b8cbf53f4ed07400205d7858474a93",
+      "mode": "observed",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L50"
+    },
+    {
+      "id": "card/ds-primer-card-with-link",
+      "implementation": "17c0cf9203c74c8e285e1ca4640eb53b997a6c03d55c4c2228a21de511fcd2b6",
+      "visual": "a765fa1cb3e0a7c51a31fb66b4081a46cfdd63825d1ba459b1c4ab98d95b7cd8",
+      "mode": "exercised",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L25"
+    },
+    {
+      "id": "card/ds-primer-card-with-menu",
+      "implementation": "16d23bb80d86cca740daf0c6a81cfc47d6840c35d4a0dd68a243158da217f2f1",
+      "visual": "40f4a913dec87b7f9d8a13c4b9bef58048670f6c946b544c6a1102ac6aa5d12e",
+      "mode": "observed",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L198"
+    },
+    {
+      "id": "card/ds-primer-card-with-metadata",
+      "implementation": "b2f89334000a107c56d6db1a70d61cd4b5796cb19376ddffa6b3660c5f9cf144",
+      "visual": "dcb062db5c277a06e66a6cd8ebd307861da1a5344a7cb85beca5bada973a3f05",
+      "mode": "presentation",
+      "file": "packages/react/src/Card/Card.features.stories.tsx#L182"
+    },
+    {
+      "id": "card/ds-primer-stack-default",
+      "implementation": "1a72986fd5f18d637d4d69f09c0ca7bacd01b66170aaebe0cc9bf9ec3a0a39b1",
+      "visual": "d797614953649b6c14edc91ef751aecaa419182c633b9c8f841a1315da0b263d",
+      "mode": "presentation",
+      "file": "packages/react/src/Stack/Stack.stories.tsx#L11"
+    },
+    {
+      "id": "card/ds-primer-stack-gap-scale",
+      "implementation": "14a38c7bd14cece696976ee3e5e7587b28209c512b2de463e611469cf9b1e757",
+      "visual": "1d6fd346f13c4bebc7e08d044fb6e76c91b230110a1fd56f3911f2f90c693c23",
+      "mode": "presentation",
+      "file": "packages/react/src/Stack/Stack.features.stories.tsx#L24"
+    },
+    {
+      "id": "card/ds-primer-stack-padding-scale",
+      "implementation": "0eee2224caac2b48d1c6d0b2b8eb9ba386e78f9745e2b4eec9f5af9b639d041f",
+      "visual": "9e521256e97cb313b6b98d2fd1259a2a416bc733a223ca99d0f13389a3194e46",
+      "mode": "presentation",
+      "file": "packages/react/src/Stack/Stack.features.stories.tsx#L55"
+    },
+    {
+      "id": "card/ds-primer-stack-shrinking-stack-items",
+      "implementation": "fd883d5838e0c4a4e1a72b1e10461aad2efdf91e1c12d0cb0f2e01a8d5dc7950",
+      "visual": "c54fde0d8d89852ac8601631a129a71e6fb70c5fb82cae2ccebc10737286734a",
+      "mode": "presentation",
+      "file": "packages/react/src/Stack/Stack.features.stories.tsx#L70"
+    },
+    {
+      "id": "card/ds-primer-truncate-default",
+      "implementation": "8b43e96896cba85e1d6008a75ac6f76495d1d04dff9a06b0a1e4b21b88286ab5",
+      "visual": "d37c106f0dedc43134a1d18edb8e4d4d9a73a4bbba910285231c340be8f3ef81",
+      "mode": "presentation",
+      "file": "packages/react/src/Truncate/Truncate.stories.tsx#L10"
+    },
+    {
+      "id": "card/ds-primer-truncate-expandable",
+      "implementation": "a01b5f5fe16b8ca307bb9f7f41222cd1c971cfd2df2e5623d6bd31ebfabafdc0",
+      "visual": "e2694e508517431cae819e2a8bdea12ee7048705a1b75c2fb49c352e46163b71",
+      "mode": "presentation",
+      "file": "packages/react/src/Truncate/Truncate.features.stories.tsx#L11"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-custom-item-rendering",
+      "implementation": "36723f3f5776f3cea0ba575404fcfa5567fa9e162ea2cc852308aaea49c4eb8e",
+      "visual": "6cc60ca766b8ba7cd278cfde97beccfe9ab8f6f37c76cc38216bcad2899f5006",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L469"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-default",
+      "implementation": "c3a38183a4cfec2f9d659e4e905f7e60b22c59410c12859328f5dc63230dbff7",
+      "visual": "8744d8f54cc31127c89e18faac47813f5c32bf7dd7515c70712cfc587c06e0d8",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.stories.tsx#L40"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-default-empty-state",
+      "implementation": "6c22ea994b5bad012002e0652b4ff48b6eaec2e1ab36eb86457e1c27dc3c7af0",
+      "visual": "5c25c565c1925298305105af1a7e576dc8f89baaf66fc69d9fc2c1734c90adfa",
+      "mode": "exercised",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L452"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-loading-in-input",
+      "implementation": "5b8eb7372ef3c6cf9a52078d020551fa33d94e019803de4eeed5ecef6cae3b95",
+      "visual": "683faa0931f44d320583524f0e0e50483cfdbe8d9aab9f031d249a1b59c5d5f1",
+      "mode": "exercised",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L496"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-multi-select-with-select-all",
+      "implementation": "697dc97a246dd66c71572c4cf19016bcba70336fb9f0202e943e65e3ea1fc01d",
+      "visual": "81ca136d580755835a49eae04de3a09329053eea6d145de2781e56414b22ef59",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L220"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-radio-select",
+      "implementation": "54ffc7993ea51e1469d28ede89ea989ad4b1522f68e64adb918c05e7ee36304c",
+      "visual": "880d25ae03e0a57c6793f1fe27de940f1c7d9ee7420bd205b37606b20f48cc71",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L293"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-select-all-selected",
+      "implementation": "7ea147da134907f07a5524d86c00ce21fe08484339a716210e9939a572261d48",
+      "visual": "23b7a56d00dd8007bf68bb83b6c3023a900bb4c434b73a9d6eb7b6e3b3db9f01",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L325"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-single-select",
+      "implementation": "5a7dfadedaa0f21b2cd8a295d524ffb679cb3dfafe43469e691c6f97ef5c0dec",
+      "visual": "724f1c163a0ba1b669437d97972fee5db2bfbcf0248b43ab034dd8a36eeaf763",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L261"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-virtualized-list",
+      "implementation": "fe18abfe88ff2215e33277231c18830398bf526fb213eda7abfdf966df910f24",
+      "visual": "47a706868a2469f618a255f82bc4a15932a8267a64307e4925a6e1710e4fec9f",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L562"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-with-groups",
+      "implementation": "4afac3591eac077e301860836a22a3686ec6e057968fcd371e1c27a4bd6b7e17",
+      "visual": "3bb573aca51480d6337f01805e98dc989d3b107d719f7ab8a4b89aa84b5cc640",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L395"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-with-long-items",
+      "implementation": "0266eb2d927c574aeb3e60326d9a5a28d4ace1469c031173cdee60f41f5e67d2",
+      "visual": "69f4d1a9695318182a9e551d110bf1d332ee262eede26e5fc0e84f70a2f4c09d",
+      "mode": "observed",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.examples.stories.tsx#L16"
+    },
+    {
+      "id": "command/ds-primer-filtered-action-list-with-no-results-message",
+      "implementation": "64ffdb52874abafcfe22a36ddff66662c9465317daafba16292ba5e40f6dc25f",
+      "visual": "710c96f9bcce68dce9e420c863381057698204ee22da36a32a7ebd0c3810ed50",
+      "mode": "exercised",
+      "file": "packages/react/src/FilteredActionList/FilteredActionList.features.stories.tsx#L418"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-all-combinations",
+      "implementation": "a1f28677ce463edcbfe01e64d3e2c4973f6c54f779903c6d14b39a1beb451ff2",
+      "visual": "7e02d3ecf3089692ae0fcd53f9c5e18a9ee6c281493d4126a2fc3d0ebba396f6",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.examples.stories.tsx#L243"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-custom-item-children",
+      "implementation": "d1514c7a60b7885ae7de1ccd51d768a987624c2acc22edc2d68aa2fcfd07cce3",
+      "visual": "ed470cc69a260f70a82150d0a25871481702bd066ab1adea28cc5240f067a736",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L567"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-default",
+      "implementation": "0a7d141ecf66fb6031779188db5e75f7370b4991113bde296b2e52bc459a1233",
+      "visual": "f72ebf8a2a046766e50b00e79e0b614e72bd4126fabde035720aa19aa98d1bba",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.stories.tsx#L17"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-disable-item-gap",
+      "implementation": "06bbf635f9d5a586e9f9efd5010cd11c4d3540bd32061a23619318364a1687ee",
+      "visual": "8902b6e525620afa3edec1121ec46b292a94b7bce6da7d5c7390c3b2b24cafae",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L215"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-full-variant",
+      "implementation": "ec20a5b931b0d4046e82ad7d9f8ea4bb72435afbfc2b3b45142bf98768f28466",
+      "visual": "49f7c197b0d57b41cf84bb9a5596d0c8d4359e6ebf9d33cacd329d5642aa03b1",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L1090"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-inactive-item",
+      "implementation": "21e71382807f211f966a5bc96718f10d643cd52dce79043b243c492d9c7a9413",
+      "visual": "20e7ce64c1849f63106a8bf1dbbb8ad07389651a52fde8364ea952404cfe5a52",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L500"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-inside-overlay",
+      "implementation": "567632366fc504346becb0cb631ff60e3497721a5a303adc2373f2a5f40570b0",
+      "visual": "e56b5c5d20257e49ab06bee9dad95aa801c79acbbf4da8f7f1d95759659c2792",
+      "mode": "observed",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L721"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-item-dividers",
+      "implementation": "1ce26a296eab00e2c1dfecfde21b28a16bb7bad50d4521696197cd1f5e443c6f",
+      "visual": "1dfd0494779fc0f2ce5f108e5e55697b53a4de0ae7151878f47c2e9377ea763c",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L207"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-large-item",
+      "implementation": "01c5f3523125215cfcca4a91718fc769f98a7f253902a279dc7428a0bf40f167",
+      "visual": "cc27f949c2a65664a883ec28374433cc3f7dbf55fa1bac5958963c7a9d695c3c",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L1100"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-listbox-multi-select",
+      "implementation": "acdf3d208e7920b39be9d6b916189a9e40db929b259c56fd59598103551a9b9d",
+      "visual": "3f86d494438197fb0ca1bd3e1c6149e2276c2f9b029566dd0f5a842663103327",
+      "mode": "presentation",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L382"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-listbox-single-select",
+      "implementation": "f5f90867d0d11f56d6fb2a84818db5575d1af5f8adb0ede6904183974331554a",
+      "visual": "de58c4be458c4b5d2256ffd2d4a37b82379877f87fafc62483449df66782870c",
+      "mode": "presentation",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L354"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-loading-item",
+      "implementation": "17e0133f8d75e5d62ee526b4d7f35cab4d41be04268ac8e4be9e32ff4337051a",
+      "visual": "3d09bdf7dd3a03bcd15c37202b117dbd5b8a29a99da0fe192cd7d7f78279a5f2",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L516"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-mixed-selection",
+      "implementation": "b2fdad939fbdce0f68abdd7ec9436b6929d0f90f0979ff0e1e17ca9d0f401c13",
+      "visual": "09aa1febf2a25a1cc8be456e8494cefdeac94dcac0c3393a20c113c84a44ad99",
+      "mode": "observed",
+      "file": "packages/react/src/ActionList/ActionList.examples.stories.tsx#L129"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-multi-select",
+      "implementation": "1c1658ea536c95edcb54cb4ba2137e00e3a8d78ce4562b374316636caf04edf5",
+      "visual": "e288714092f94c9fe44c15e09eb50e5b2d3a429d25a6dddaa4574e10c907a02b",
+      "mode": "presentation",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L323"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-simple-list",
+      "implementation": "6a10540b4161fc83ead4099222e0df608375b79d46f1c9bb2a7c1ad86564f47c",
+      "visual": "2a0b1e8c87bee58e28a614883ee0d833e654170dc4c37d9e31f596f3880aa613",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L43"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-single-select",
+      "implementation": "687adb4d8c5b2b18f512f1403cb72679abdc27483909cc4d9cb489a76ee63681",
+      "visual": "cde794961d08cb39222a2518e58788b2eb490d628b8795617f111da8ba74f82c",
+      "mode": "presentation",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L280"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-small-item",
+      "implementation": "3563ce014352f21071f29a7f24670a852bd2a574954eee5ab9f052a160e6ac92",
+      "visual": "fa6bd3aaa8eff638cfdb30ef09d882c39b92a4ef8ee89ea55d278095a8733697",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L1114"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-text-wrap-and-truncation",
+      "implementation": "fcf5526e2e593fb0074194c49727a4722a2132bdb8b4a347fc647fd732222ad5",
+      "visual": "a19f2b9b9e160d25f2e1823c275fd573d5c77816cd51e68f3172829412217bbb",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L581"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-with-custom-trailing-visuals",
+      "implementation": "dcdf78de44291c42f648fc28f4e51e56ac8ad80ecfe6afbf56c3e6367d5abbd5",
+      "visual": "868c793de43f048571d642509a41f3e21e0d6b0b5f556f9918259bc05a971d95",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L826"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-with-dynamic-content",
+      "implementation": "aa56a8665e3cb377c28fbc21eaf6b7bbaa0e3891d5c80597099b298d3783efd0",
+      "visual": "217539ec9a79fece57550b20e0da1c318d1a4208ac298d43fff9c3b60aa86449",
+      "mode": "observed",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L411"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-with-keyboard-shortcuts",
+      "implementation": "73efa5bd1a7471096baa678dc69339dd33a6902112e6f89ac6dd71cf81050b24",
+      "visual": "e31968cc45c3fe743a2bc475cc362f1f738af9e0c604c71e44d6141758909a6d",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L858"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-with-leading-visual-on-group-heading",
+      "implementation": "f3fcf8234881eb3e5c7b0123731b8a1c0a307835c9f2ca992b311bf408566123",
+      "visual": "0c5e31e4e90db9f248a59d43fbc15d9d6f34cf9417f9ab1961282283ef87aa29",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L1058"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-with-trailing-action-on-group-heading",
+      "implementation": "977cf30b7e94e88bc569d677b2d8b1e46ea15e35a845202cb0f6de83a73da248",
+      "visual": "3de08fe760970d19813cbea07894d4168ce1a323e5c410d9d9e619533b433de5",
+      "mode": "observed",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L1022"
+    },
+    {
+      "id": "data-list/ds-primer-action-list-with-trailing-count",
+      "implementation": "150bccc34eb9c6820e60dd942ce560e1d68847cd6d00a3f3d5a07fb7af27dcf0",
+      "visual": "28e12f4996a55ee9a3467fbbc1b03a91793ff9dd5c8854f1b0ef94e8a86fe497",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionList/ActionList.features.stories.tsx#L888"
+    },
+    {
+      "id": "data-list/ds-primer-data-table-default",
+      "implementation": "190a76a72ccf803fb63fb4f1c03181fbc483166882afd662cdf584b7be3d2ce2",
+      "visual": "003d1674ba71e9e2dfa00bb7b968445f94b0f8c04d88d9c3df846e25dd00e797",
+      "mode": "presentation",
+      "file": "packages/react/src/DataTable/DataTable.stories.tsx#L146"
+    },
+    {
+      "id": "data-list/ds-primer-data-table-with-bulk-actions",
+      "implementation": "5ff32bc07e750ed517e05906cd6a5ed0576b5acfda23c4ada147645c988f81c1",
+      "visual": "cc9ec9a1a5360842542bb9f08cbbfdfac2a87c1b4f248183aa3ad71e686aee0d",
+      "mode": "observed",
+      "file": "packages/react/src/DataTable/DataTable.features.stories.tsx#L1776"
+    },
+    {
+      "id": "data-list/ds-primer-data-table-with-collapsible-groups",
+      "implementation": "6fedad3ad205bde0975810adc3355aea7fd260407f49b983e70c2dae92061ce8",
+      "visual": "3044d83fbea76cf97aefeda0032737a7f75d52a6684e95399fa279658408f0b8",
+      "mode": "observed",
+      "file": "packages/react/src/DataTable/DataTable.features.stories.tsx#L1894"
+    },
+    {
+      "id": "data-list/ds-primer-data-table-with-groups",
+      "implementation": "4e2777a2716958a105020445bb5eac4f34c428dd2d4eb9ad09a30e8db1ef2726",
+      "visual": "4a08b6b37ec5eeecbbb8921c1bfafcf7146e361406bde81f61ec7b0f751d7e9a",
+      "mode": "exercised",
+      "file": "packages/react/src/DataTable/DataTable.features.stories.tsx#L2018"
+    },
+    {
+      "id": "data-list/ds-primer-data-table-with-no-content",
+      "implementation": "d8e8604343c392e9c95da34542b413add68a71d15c7267bc20f27108bd65b592",
+      "visual": "4f1f303ec8a5faeb0f194ce97a35a781ab09b7e0986040b57bb00cd51b982753",
+      "mode": "presentation",
+      "file": "packages/react/src/DataTable/DataTable.features.stories.tsx#L1085"
+    },
+    {
+      "id": "data-list/ds-primer-data-table-with-paginated-row-selection",
+      "implementation": "6bd4646f4681f7c4614eab276f6f75efed3cb130a6b40f7b5b4d7f95064183d2",
+      "visual": "5202c172622d0b4ca2b7eed2c6843adf77dce5f32f27a38af7dcf6e0d74db345",
+      "mode": "observed",
+      "file": "packages/react/src/DataTable/DataTable.features.stories.tsx#L2049"
+    },
+    {
+      "id": "data-list/ds-primer-details-default",
+      "implementation": "494b3ccf451ccf870c11fb6a36b43d7477139cc3c524ac6e14f188f5b9fe2b79",
+      "visual": "1562833d6e1267c86c2bbfe97f2ddad119e3e91647d508d58fa528972932b46d",
+      "mode": "presentation",
+      "file": "packages/react/src/Details/Details.stories.tsx#L10"
+    },
+    {
+      "id": "data-list/ds-primer-details-with-custom-summary",
+      "implementation": "de98b651d3abe4fcdfefeccc7cc92756cf1f8769c29c9836cdeb0e5fbd1641ad",
+      "visual": "7ff87a76c3d4785dd8ff3f61d10363bde2c18eb60053db5f3b8e8e2d261eabe0",
+      "mode": "presentation",
+      "file": "packages/react/src/Details/Details.features.stories.tsx#L10"
+    },
+    {
+      "id": "data-list/ds-primer-relative-time-count-down-timer",
+      "implementation": "cc73761558f58a3ed120ed17172c4135633c4239766d22094c3c681542011609",
+      "visual": "1409491618b3745a46adcab7e22858f2e4ee7a9e1d2d7cd6a95347f71b026b83",
+      "mode": "presentation",
+      "file": "packages/react/src/RelativeTime/RelativeTime.features.stories.tsx#L196"
+    },
+    {
+      "id": "data-list/ds-primer-relative-time-default",
+      "implementation": "b5319f16b7b81fd05e7751ab9617cec2919a5fd17758a22c1370734dd37e0cb6",
+      "visual": "e90141d09f8c317d45f9d0d53477fbc8ffbc27c99458720834fc58ac1b789d06",
+      "mode": "presentation",
+      "file": "packages/react/src/RelativeTime/RelativeTime.stories.tsx#L65"
+    },
+    {
+      "id": "data-list/ds-primer-relative-time-dynamic-relative-time",
+      "implementation": "3f896320ff8800377c8c22a2a8e0f944f46c122942c2f953ed74a27d14551d63",
+      "visual": "f8122ab704d822e0c844805956526d4d5e620ffb5be654b1efdd691d10b79f9c",
+      "mode": "observed",
+      "file": "packages/react/src/RelativeTime/RelativeTime.examples.stories.tsx#L16"
+    },
+    {
+      "id": "data-list/ds-primer-scrollable-region-default",
+      "implementation": "0058fb7c396139b4b9741bb20263fd3eb47444df1a693e8cfd98645600c5b53d",
+      "visual": "aae5c33c34694d875ff7df0a483614c838b36d0e271849ef2fa1cf2cf63b1f95",
+      "mode": "presentation",
+      "file": "packages/react/src/ScrollableRegion/ScrollableRegion.stories.tsx#L9"
+    },
+    {
+      "id": "data-list/ds-primer-table-with-collapsible-groups",
+      "implementation": "7b87676914b20ec3876f787b4e50dc0615cff3ec1352b083cc4ed2b692906376",
+      "visual": "6f0cdc06eff90c58d0dee60b466c1051f05249c8bf8b5926ed394b06fddf050c",
+      "mode": "observed",
+      "file": "packages/react/src/DataTable/Table.features.stories.tsx#L65"
+    },
+    {
+      "id": "data-list/ds-primer-table-with-groups",
+      "implementation": "f7f117e86f251f143a963de815b760b332de6f6e280c4eb41834aa41ef036fc5",
+      "visual": "2a106c6c25ab242277a4b1ec5d269977e9c90a6a49a11b0503b870f32aff38ca",
+      "mode": "presentation",
+      "file": "packages/react/src/DataTable/Table.features.stories.tsx#L26"
+    },
+    {
+      "id": "data-list/ds-primer-table-with-row-selection",
+      "implementation": "5de8d6b43ed8f339900189d171ce126db32d5b799676b07619597abf5b864574",
+      "visual": "53839eee712c9a58d8e37437cbc356fb81a7501cf9d82280c3d81506083c638f",
+      "mode": "observed",
+      "file": "packages/react/src/DataTable/Table.features.stories.tsx#L104"
+    },
+    {
+      "id": "data-list/ds-primer-timeline-clip-sidebar",
+      "implementation": "613e941254c392c6851f90c29285eab03ff434eb52967791be612879145e08c9",
+      "visual": "060df7c38f392ab8ac00c0a1dd5b793cc6fea7c374e2cd520738100958d8c913",
+      "mode": "presentation",
+      "file": "packages/react/src/Timeline/Timeline.features.stories.tsx#L46"
+    },
+    {
+      "id": "data-list/ds-primer-timeline-condensed-items",
+      "implementation": "ae9beebf41870800f3a635035b16694181789cd88fdcead825200b6c86e11587",
+      "visual": "8900cf17d16992a2f5dac262485639b2d077824a95c57653e6609b854015368e",
+      "mode": "presentation",
+      "file": "packages/react/src/Timeline/Timeline.features.stories.tsx#L97"
+    },
+    {
+      "id": "data-list/ds-primer-timeline-default",
+      "implementation": "6e4103db25c1fac544f73f2dbd0fc9d6931a2528e59a6db31468868320fefd27",
+      "visual": "6d88716afd245997742aef9c08f7217b08eae9b0fc8f0aaf7d4bf1d91c48358a",
+      "mode": "presentation",
+      "file": "packages/react/src/Timeline/Timeline.stories.tsx#L78"
+    },
+    {
+      "id": "data-list/ds-primer-timeline-timeline-break",
+      "implementation": "522f33c84cf42cf4421f240d3ba1d5afbc08c3c345a305a0717178b6f565e9af",
+      "visual": "63aa8676983628c21355093446aee28625b1db6082158e4dd6002227432d2d70",
+      "mode": "presentation",
+      "file": "packages/react/src/Timeline/Timeline.features.stories.tsx#L178"
+    },
+    {
+      "id": "data-list/ds-primer-timeline-with-inline-links",
+      "implementation": "b344b58b2360818ab6699342f220e4eb71f78d74009ae55f5c079561770de2a0",
+      "visual": "f5ff69857b6bbc824bd667baf8059a66256149c9265998ab4ae087de63e9645b",
+      "mode": "presentation",
+      "file": "packages/react/src/Timeline/Timeline.features.stories.tsx#L427"
+    },
+    {
+      "id": "data-list/ds-primer-timeline-with-list-semantics",
+      "implementation": "889c6443ea43b1c4e0c3125f66119eed7190a1370939edda0fbe91c5944e1097",
+      "visual": "3251b3020e4836f0bf4d3c80d93b495f77da6c2f69e84151ead78e03741e991d",
+      "mode": "presentation",
+      "file": "packages/react/src/Timeline/Timeline.features.stories.tsx#L602"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-as-prop",
+      "implementation": "9c9c48bea3e097243176051cda7f0b755bb69049802e94d3221e010c3c00c7a1",
+      "visual": "73d774724d4af2b0be288179a8b200e312d1f488dee3f500f886fdfb94f4e042",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.features.stories.tsx#L1132"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-contain-intrinsic-size",
+      "implementation": "4b388b04ffa09b69c08047e938de5171821e730ed4c14cae17c08de76be3a682",
+      "visual": "a9ec7d8821dfc0a592de1dd49e986d93bc36389e2508dec883d5015a85ac207a",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.features.stories.tsx#L776"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-controlled",
+      "implementation": "d28cd5b6eaf9d2fa517ec0cc81ff1351888a4012536a3245ce9cb71ec8453424",
+      "visual": "5ac0def81605dab6c38a60d49bad0e2b2472fd88541a96ae0b438e5ff46abd44",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.features.stories.tsx#L287"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-current-item-with-contain-intrinsic-size",
+      "implementation": "5a093408451a53cb3747fa2c33f3dbd0ae46e25f8e2ab5b7c0043cc33af8181d",
+      "visual": "90ca23848004d5d24b2ab1273d73736c27bfe015f0c0654af54eb5c77840f872",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.features.stories.tsx#L803"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-draggable-list-item",
+      "implementation": "49fe0dafe728c63c0c9fe0465c00b72ab7b6430b23a65ac5f15093bd78828941",
+      "visual": "22b8a95e388bfdee3def795d8dfdb2b84f3dc1068e50ab12a5110e131d201542",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.examples.stories.tsx#L24"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-files",
+      "implementation": "0fcb5061d50f69dee4c40a6f9379d38b105ce56428c0324ebfaeb882e10c287d",
+      "visual": "395f94ec386fc3680033477cee0dd7773e2811fabd8a4ad79a07314cb59cfaa4",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.features.stories.tsx#L46"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-focus-management",
+      "implementation": "fc9337e10b9ec5c02918143d9d9baa1f2d28e125baf65357470a5aaa31bba506",
+      "visual": "bfc60f39cbc871f0e147e64d8f5c53943755655d05b6301b2aeccb3d5cfbd6a9",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.features.stories.tsx#L949"
+    },
+    {
+      "id": "data-list/ds-primer-tree-view-initial-focus",
+      "implementation": "f63c5c5f15e94d58d405ead8cf8f84015289de6296decea9e402a602c63cef8e",
+      "visual": "b730000dc7989c9fb2e3264b706b4a85d79e72c8b451b618d762c29eeeeff9fe",
+      "mode": "observed",
+      "file": "packages/react/src/TreeView/TreeView.features.stories.tsx#L828"
+    },
+    {
+      "id": "dialog/ds-primer-confirmation-dialog-default",
+      "implementation": "260223c0d4376312c7fdd866469522df4dc36e3aa5a819267a646f9eed5d1beb",
+      "visual": "3d05b49ec6d6f13d8808574c92edc10002357008f80f55a6ab7dcf666aabd84f",
+      "after": "24c53d906def512c837d4465cc74afd7eb49be63c3951287056e3ad98026e590",
+      "mode": "observed",
+      "file": "packages/react/src/ConfirmationDialog/ConfirmationDialog.stories.tsx#L20"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-align-bottom",
+      "implementation": "6869dc307f1aad4c2a32ca3c81431c8cd102f60de05abc94014e1ec2c8c8ec9a",
+      "visual": "851fab0835b43fbb9c70806d6a9c69481daebd03540f9f14665ac62362a91e56",
+      "mode": "rendered",
+      "file": "packages/react/src/Dialog/Dialog.features.stories.tsx#L642"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-align-top",
+      "implementation": "9a837815faa7133888dc29309fb3cfb9c4c3aa7b3611cbd5220292d1ada7bf8c",
+      "visual": "43b61890bbb44bbfee78626c535158304dc27517b7b7c24d8ee01d2caccfd980",
+      "mode": "rendered",
+      "file": "packages/react/src/Dialog/Dialog.features.stories.tsx#L620"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-bottom-sheet-narrow",
+      "implementation": "ea8e8aa7c41abcfd6f706a55da6344e5c4da618376bf192ce3a322b3567cec77",
+      "visual": "d5186e561e30c716dc63de1d54b481c7f73f84bcf2214bdabf4600582b2175e2",
+      "mode": "rendered",
+      "file": "packages/react/src/Dialog/Dialog.features.stories.tsx#L308"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-default",
+      "implementation": "5e5d1c7fc1837bc9b6533c2d236ab6341103163c2a8809dccd695cf5f4b9540d",
+      "visual": "3d05b49ec6d6f13d8808574c92edc10002357008f80f55a6ab7dcf666aabd84f",
+      "after": "08a1f482e77b129e54b113166c959bd56933d1cf6277e64cfe13c02e7e6bdef4",
+      "mode": "observed",
+      "file": "packages/react/src/Dialog/Dialog.stories.tsx#L71"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-full-screen-narrow",
+      "implementation": "43ec7cab3982daf2b93ac0a101cea15d2389ed3dcfbdd12c82840ecb360b9186",
+      "visual": "e91de15e050c635575cca227b1ee2472a0878d5e387302139608d0325d95a188",
+      "mode": "rendered",
+      "file": "packages/react/src/Dialog/Dialog.features.stories.tsx#L330"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-retains-focus-trap-with-dynamic-content",
+      "implementation": "9c5cf6a8d2318956d930f4c49a9da7f0ae90896cf43c09df06adf4f95870c2f1",
+      "visual": "3d05b49ec6d6f13d8808574c92edc10002357008f80f55a6ab7dcf666aabd84f",
+      "after": "a70f0fbbb7bc31e25c40937a522d2a73dc948c11967436759b803caafe11c23a",
+      "mode": "observed",
+      "file": "packages/react/src/Dialog/Dialog.features.stories.tsx#L424"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-return-focus-ref",
+      "implementation": "1b984726a148d56c5d313397b5aa3009507ea6aed5c1d2fca00400c413898e2b",
+      "visual": "f0e237ce9a55d0d6b91e0d399126bff495c27708b43f6c7a860de65e1ec60d7a",
+      "mode": "observed",
+      "file": "packages/react/src/Dialog/Dialog.features.stories.tsx#L374"
+    },
+    {
+      "id": "dialog/ds-primer-dialog-side-sheet",
+      "implementation": "07310fa1826482b9ba155a28a44b0e85c42760f8301edf6dbfcf4261e73b30a8",
+      "visual": "09cdf0c526ddc2ff694a60dc2e4ec8b691450127e178864c95548fd633ff62b9",
+      "mode": "rendered",
+      "file": "packages/react/src/Dialog/Dialog.features.stories.tsx#L352"
+    },
+    {
+      "id": "dialog/ds-primer-use-focus-trap-custom-initial-focus",
+      "implementation": "07335e7f10c2ee614ef409c7d3d7a346280dbbfd9663c59872f0840c782dcef3",
+      "visual": "4a4aff7b9893a3f7575ae3a73ff7f6e9fc2d7a4326b80020329098c483a448f4",
+      "mode": "exercised",
+      "file": "packages/react/src/stories/useFocusTrap.stories.tsx#L213"
+    },
+    {
+      "id": "dialog/ds-primer-use-focus-trap-dynamic-focus-trap-contents",
+      "implementation": "6900cb60f9a1e1b3869bb79165476fe0ff5b1fdb65b3be2807a5bb8021cec3a4",
+      "visual": "c77979709480e53d7126bda500abedaf5434a2b7867d0a7538adced4c2dedd2f",
+      "mode": "exercised",
+      "file": "packages/react/src/stories/useFocusTrap.stories.tsx#L296"
+    },
+    {
+      "id": "dialog/ds-primer-use-focus-trap-focus-trap",
+      "implementation": "a9afd57c36dbea19498e42465d03be50f9d0d084a7d62ac85d43002e02061207",
+      "visual": "e8eec31980c3cab9349265c98bfb7d9802759e0877ec623c1e8525610bd4b82a",
+      "mode": "exercised",
+      "file": "packages/react/src/stories/useFocusTrap.stories.tsx#L38"
+    },
+    {
+      "id": "dialog/ds-primer-use-focus-trap-multiple-focus-traps",
+      "implementation": "6c15f92b8249d965e2c0ad93f18f347a6496c2b31205c2819671047736e9aa10",
+      "visual": "a0bc3445356df78bb7b9b4ed3f747ce580e38145c5229f12b1038497a6e5d518",
+      "mode": "exercised",
+      "file": "packages/react/src/stories/useFocusTrap.stories.tsx#L328"
+    },
+    {
+      "id": "dialog/ds-primer-use-focus-trap-restore-focus-minimal",
+      "implementation": "7e5ba313523c59a00586b53f9f801938b33e02fccf26492740d2ef6566c44cae",
+      "visual": "8d20b751ad757239b0481d53b1a4554950a41adc393118e8f20ac536e67ea603",
+      "mode": "observed",
+      "file": "packages/react/src/stories/useFocusTrap.stories.tsx#L124"
+    },
+    {
+      "id": "empty-loading/ds-primer-blankslate-default",
+      "implementation": "017e1efd8262ddd0b75632f2ffc59ffbdbf52d9aa0ac526060f0f975c64a5399",
+      "visual": "79c3ee925274cf7f526a8ad1044c0931fd8ed14e7da803a1efb67282d2b6b8c7",
+      "mode": "presentation",
+      "file": "packages/react/src/Blankslate/Blankslate.stories.tsx#L20"
+    },
+    {
+      "id": "empty-loading/ds-primer-blankslate-with-all-actions",
+      "implementation": "727afc851ba0d639992c70e5eee8e0b4253386a371e514d916d078eed7e4bcae",
+      "visual": "1588e6ec871292cd71ea95a1c6b684bc0ca6ba5155730596f7a6b62ee5576400",
+      "mode": "exercised",
+      "file": "packages/react/src/Blankslate/Blankslate.features.stories.tsx#L105"
+    },
+    {
+      "id": "empty-loading/ds-primer-blankslate-with-all-actions-narrow",
+      "implementation": "b1273d22a91d473d0c1c420e2dc091791e151c45c107566cf9a19906067e13be",
+      "visual": "7f84e86587b12a6972542f236048f98ded59f465f4ccfecd03c517ab6d2e2e41",
+      "mode": "exercised",
+      "file": "packages/react/src/Blankslate/Blankslate.features.stories.tsx#L117"
+    },
+    {
+      "id": "empty-loading/ds-primer-blankslate-with-default-action-as-button",
+      "implementation": "946e233e4bb59a25d075d238b0840667d3d14795b0b8fe13559725c71e4ae4df",
+      "visual": "9c8c1cd625160054889eb03e5a7dc921edbe8f43cd6bd24aadb38505ee8c89fb",
+      "mode": "exercised",
+      "file": "packages/react/src/Blankslate/Blankslate.features.stories.tsx#L83"
+    },
+    {
+      "id": "empty-loading/ds-primer-blankslate-with-primary-action-as-button",
+      "implementation": "fba2fdfd37f097a81c268ea6d3c9be3985078638c78364d5f2f537fc4566622e",
+      "visual": "b58e0fd9899b234f69430ead7eb6331d2aa70c62416771b09eff6a93ad04f983",
+      "after": "047dac99730eb3867cb9a7e7113327cc28568e7753571bf21c7991a6d3e2e9e6",
+      "mode": "observed",
+      "file": "packages/react/src/Blankslate/Blankslate.features.stories.tsx#L43"
+    },
+    {
+      "id": "empty-loading/ds-primer-progress-bar-animated",
+      "implementation": "f6c3552d8fe0663d3ae0e76b0e96a82815770875d5daeedca19a589a7fa35e40",
+      "visual": "af07f5692a40ad0e6b678ba52dbab70ca76da222e3ef72ffc8ce7428a691dea4",
+      "mode": "presentation",
+      "file": "packages/react/src/ProgressBar/ProgressBar.features.stories.tsx#L40"
+    },
+    {
+      "id": "empty-loading/ds-primer-progress-bar-multiple-items",
+      "implementation": "29515d424350c943bc10eaa8dd2238cdb436c6483dff463d4545b6b07dbc9c7f",
+      "visual": "45a29c07a71446663a4c83b8a08c95969b5c11b525eb760aa15c27a0bbace851",
+      "mode": "presentation",
+      "file": "packages/react/src/ProgressBar/ProgressBar.features.stories.tsx#L32"
+    },
+    {
+      "id": "empty-loading/ds-primer-progress-bar-with-visible-text-value",
+      "implementation": "ea5ed4018815a596fcf4f0aac9fe3fbc5df4d0435c2288216cbc8dd8c23c2521",
+      "visual": "a4723565dc2fe54a2752ff525c244e069e2a9b681982a3f5c2394548f79d24ea",
+      "mode": "presentation",
+      "file": "packages/react/src/ProgressBar/ProgressBar.examples.stories.tsx#L11"
+    },
+    {
+      "id": "empty-loading/ds-primer-spinner-default",
+      "implementation": "a205bbc10a78bb9370557d6bab704b9d79f13c0293ac3daf9264efa411f403dd",
+      "visual": "829253c3f848dd782c4ecf28855a4e32d2a39e9fa556c362ab0525e774673080",
+      "mode": "presentation",
+      "file": "packages/react/src/Spinner/Spinner.stories.tsx#L9"
+    },
+    {
+      "id": "empty-loading/ds-primer-spinner-suppress-screen-reader-text",
+      "implementation": "63580936c17e09883c12a1c2c45cb605b1b7ab50d5361c85e0da13bea1c6f9e7",
+      "visual": "c3d48692efb46deb54e895ffa896251fec2c5f27b439b392571318a18fc1eab3",
+      "mode": "presentation",
+      "file": "packages/react/src/Spinner/Spinner.features.stories.tsx#L16"
+    },
+    {
+      "id": "input/ds-primer-form-control-custom-required",
+      "implementation": "beca5e4d8f1c6068ef8dce5ed7330c20efba0b75a30d3fd67d5d6f2cdb75c1b7",
+      "visual": "a32e63415797c7b4f1ef8a0559e5edb8ee4da255adaca2d5d7c267186a95363d",
+      "mode": "exercised",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L390"
+    },
+    {
+      "id": "input/ds-primer-form-control-default",
+      "implementation": "e1b21a757bc8b5e94093fe79147f5e066d280c90f728b6779fc75dce7e65743e",
+      "visual": "c22c7a80f8ddb534561c8e83958db7675e7601688cfe58c9fd99b8c2d2316fb4",
+      "mode": "observed",
+      "file": "packages/react/src/FormControl/FormControl.stories.tsx#L55"
+    },
+    {
+      "id": "input/ds-primer-form-control-validation-example",
+      "implementation": "8e882cf8dcf9d8dddb2bd33008abf3fa84938d2ba2f956d892be88b112c1c850",
+      "visual": "bf1f984764c69517c71c45464400d0d423827449d44059f78bc6050c5416809c",
+      "mode": "exercised",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L236"
+    },
+    {
+      "id": "input/ds-primer-form-control-with-caption",
+      "implementation": "d574ff4e6531f497a9cb38bde4bf30730e0fff801b2132d1deec46074dc7ddca",
+      "visual": "64ce7b60d60f844a357aab7848a15f0db019662c068ed72878a4efb81171a50b",
+      "mode": "exercised",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L415"
+    },
+    {
+      "id": "input/ds-primer-form-control-with-checkbox-and-radio-inputs",
+      "implementation": "d407b53ba54c3898bbfdb78501bee1bfa3bae876cf9b8104c1fd14fcba023c65",
+      "visual": "f0f741dc75e65f85936111091c6e7d157f9af886c48d836bd5e7f5c2811c7680",
+      "mode": "observed",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L188"
+    },
+    {
+      "id": "input/ds-primer-form-control-with-custom-input",
+      "implementation": "a78d282bb5bc4537e113688d85594d6b26c2e700ef6f92b377f60602ddbf1e94",
+      "visual": "4ed55ea0664186b8efddbb28e4c4d07bd5c1bc393ddabb2697c7d49870cfd8ab",
+      "mode": "observed",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L119"
+    },
+    {
+      "id": "input/ds-primer-form-control-with-error-validation",
+      "implementation": "ca5db1a1c1bbda06304bd190078d74d03846cf2b9c32573e6ba6fa01a2e5a019",
+      "visual": "951cb12a8478467265c5a0119a50eb031a202d70515505f565461dfc7b47539f",
+      "mode": "exercised",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L453"
+    },
+    {
+      "id": "input/ds-primer-form-control-with-hidden-label",
+      "implementation": "9b2f6fff9443ccafbec5d7e22032a7a144586aff20abf571fa894c3e6cf1ccfa",
+      "visual": "6e9f66bdd71cd48684d947735753517913f3cbaa943888609acab0ffe56e1d34",
+      "mode": "exercised",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L431"
+    },
+    {
+      "id": "input/ds-primer-form-control-with-required-indicator",
+      "implementation": "ce6dee2fc6fcfb39fb4af17f75714fed724c3d8f685cc6b9fb09c95a78b4ca71",
+      "visual": "2e5bee95a83b59262cff037e37920eee9514c2a96dae6513752cabd20a3b80b7",
+      "mode": "exercised",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L438"
+    },
+    {
+      "id": "input/ds-primer-form-control-with-success-validation",
+      "implementation": "63a932b66aa1dc5ee10ca70b3b7db85835bee581b80ee1e6fe9ffed4a2379da4",
+      "visual": "7f1123e3134860915cc6dccad05dedb69d71e02ff771645d5b5accb3e7aa45a7",
+      "mode": "exercised",
+      "file": "packages/react/src/FormControl/FormControl.features.stories.tsx#L445"
+    },
+    {
+      "id": "input/ds-primer-text-input-default",
+      "implementation": "1ba172c52d5aef87cdbacb136b60c1df9f5f91d578ff3fefdb9b183e7e0f0d51",
+      "visual": "3078002abc289bfe06727c79eac9d08f3e28d2ba09ca025fd6e45cc410fb9545",
+      "mode": "presentation",
+      "file": "packages/react/src/TextInput/TextInput.stories.tsx#L64"
+    },
+    {
+      "id": "input/ds-primer-text-input-required",
+      "implementation": "6d25c9dfc68804a071dbb579a76c20cff417d4643333fdfb1aca5218e14e4e63",
+      "visual": "4b1632b5ba4e8d66492c70c7001275b2f343679830a3de873c74f63329fb6e1e",
+      "mode": "presentation",
+      "file": "packages/react/src/TextInput/TextInput.features.stories.tsx#L96"
+    },
+    {
+      "id": "input/ds-primer-text-input-with-autocomplete-attribute",
+      "implementation": "a14cf71e79e904d436af07df0327deaf9258e715623e0476023e01c8e248373a",
+      "visual": "e625d5bcd0df8611dcf3a75bb640f31fed048c21aba8bf8a6021829972632551",
+      "mode": "presentation",
+      "file": "packages/react/src/TextInput/TextInput.features.stories.tsx#L312"
+    },
+    {
+      "id": "input/ds-primer-text-input-with-caption",
+      "implementation": "3f648b2064c67e08506f3c9ba42dda930799c7b7857b2fcc3b75ec2a33d4be77",
+      "visual": "1e871f4c5e379e3f6447bd98437b3945ecf0684949f991ff8c1efa4d24002f42",
+      "mode": "presentation",
+      "file": "packages/react/src/TextInput/TextInput.features.stories.tsx#L26"
+    },
+    {
+      "id": "input/ds-primer-text-input-with-character-limit",
+      "implementation": "c352986bb877f671f550aaa2dc76e0872861177ebfd5229bedcaf28fef0c2106",
+      "visual": "b047b1d8298203589977a5ace0256ce3e085b1d2ce600115664d5b18d0972176",
+      "mode": "presentation",
+      "file": "packages/react/src/TextInput/TextInput.features.stories.tsx#L325"
+    },
+    {
+      "id": "input/ds-primer-text-input-with-tokens-using-issue-label-tokens",
+      "implementation": "eed0bf6b4e8350f300d393b80a48d0de8e749cca6fce076caed8c0b63fe706a4",
+      "visual": "2497d244395179925722f4307a04cc8e3c51a5b07921bbfa7c39fb1fed8b9b32",
+      "mode": "presentation",
+      "file": "packages/react/src/TextInputWithTokens/TextInputWithTokens.features.stories.tsx#L118"
+    },
+    {
+      "id": "input/ds-primer-text-input-with-tooltip-direction",
+      "implementation": "fa2924601b492fb019ceea9660a13846278cf21708d8c99dc86084a622b9f4b6",
+      "visual": "38338f773f7bfe70d1740244ace66152ebb7662356871d90cf2d78afebb80b40",
+      "mode": "presentation",
+      "file": "packages/react/src/TextInput/TextInput.features.stories.tsx#L165"
+    },
+    {
+      "id": "input/ds-primer-textarea-auto-size",
+      "implementation": "d7581c827380f801c99818c032cc8b7921b8076bd311b0fc57893ea95bba932c",
+      "visual": "e8d271363214088e2e77aeb9b68abbb8916dd023c06be5d48608f899bfca2db7",
+      "mode": "presentation",
+      "file": "packages/react/src/Textarea/Textarea.features.stories.tsx#L112"
+    },
+    {
+      "id": "input/ds-primer-textarea-custom-resize-behavior",
+      "implementation": "71a581086f73e15f5736f191f69593f8b00d5c59777e29612d6830ade5d4351e",
+      "visual": "7c89b2faac06c29e20e8a1a1bae271bff694dfb05b1f9900f70c67be31eaad57",
+      "mode": "presentation",
+      "file": "packages/react/src/Textarea/Textarea.features.stories.tsx#L91"
+    },
+    {
+      "id": "input/ds-primer-textarea-default",
+      "implementation": "27ede7a90857fa144a251a0a9d988edf041ebe92834aa13f0142f1ab2e99411a",
+      "visual": "4595d2d58495323d4d1aa509ebde75334b057eb4341ccc845fe969915626a4a8",
+      "mode": "presentation",
+      "file": "packages/react/src/Textarea/Textarea.stories.tsx#L71"
+    },
+    {
+      "id": "input/ds-primer-textarea-with-caption",
+      "implementation": "5ff63630908823615096165dd6ecc053ac0d8ab3cdeb9d40f8f7b38099837ff2",
+      "visual": "62063a6c8b0b7d80d7b92f82fc131ed0aca9afa9612858e91bcc9c5c8225ea9d",
+      "mode": "presentation",
+      "file": "packages/react/src/Textarea/Textarea.features.stories.tsx#L21"
+    },
+    {
+      "id": "input/ds-primer-textarea-with-character-limit",
+      "implementation": "1ad79e6b71016f4af98616f43b7a8589835978d907dfe032048bb9b9f1abebe7",
+      "visual": "959ad4cada6a4a5da14ae303b84e27fa3a005a79a1892931eee7b8316a3f52f5",
+      "mode": "presentation",
+      "file": "packages/react/src/Textarea/Textarea.features.stories.tsx#L139"
+    },
+    {
+      "id": "navigation/ds-primer-breadcrumbs-default",
+      "implementation": "4a474a86c2c91fa91584f44b5b753813054dc5e151402b1b59ec58d14eb3ddae",
+      "visual": "8cf6246f9dfd4af767cf46fbf1c6b2cde3ae0710b18dfea4265f7d796d0e3df6",
+      "mode": "presentation",
+      "file": "packages/react/src/Breadcrumbs/Breadcrumbs.stories.tsx#L11"
+    },
+    {
+      "id": "navigation/ds-primer-breadcrumbs-overflow-menu",
+      "implementation": "6c401dc1f2b7e884dca85112fdabf2fea2f415d4308b48775910ecf793faf202",
+      "visual": "fca6a3b8cd70eecdc439d415830a8c9be0c9d84df332a511dc6e9b17e1831b48",
+      "mode": "observed",
+      "file": "packages/react/src/Breadcrumbs/Breadcrumbs.features.stories.tsx#L25"
+    },
+    {
+      "id": "navigation/ds-primer-breadcrumbs-overflow-menu-with-root",
+      "implementation": "946a10f44d3d68127f7aafa03a368de4f152a558718e839f99f1c373bdf8aef4",
+      "visual": "e568da4e4377ddb1de89586dfd0753d85ae662f956afc45079c2f11b733e2676",
+      "mode": "observed",
+      "file": "packages/react/src/Breadcrumbs/Breadcrumbs.features.stories.tsx#L39"
+    },
+    {
+      "id": "navigation/ds-primer-breadcrumbs-overflow-wrap",
+      "implementation": "6131954f81ae207121a900105a7605d8000ab0dd672bf615433ec52fd696485f",
+      "visual": "1889815f3d447ada141bab2740eccde2c8472c529ad23a4781c8771cc1e0571a",
+      "mode": "presentation",
+      "file": "packages/react/src/Breadcrumbs/Breadcrumbs.features.stories.tsx#L11"
+    },
+    {
+      "id": "navigation/ds-primer-breadcrumbs-spacious-variant-with-overflow-menu",
+      "implementation": "7bd9c4c587b75bc135f2f92c9e89f7006b9ba1d852e2f2c1317cbea80ad66553",
+      "visual": "6b93c0fc4d02e71146acdf22d04cbc781935ef5dfcd52b0deeb7a3a2b17a99f2",
+      "mode": "observed",
+      "file": "packages/react/src/Breadcrumbs/Breadcrumbs.features.stories.tsx#L52"
+    },
+    {
+      "id": "navigation/ds-primer-breadcrumbs-two-items-with-overflow-menu",
+      "implementation": "fd538241bc51de1efefb488650c9023f45af7a7cfaa940b0335fe9dbe624c21d",
+      "visual": "683f16bde3fe5af0835f1a34d19d88effc8b6e56cb81e7141c5aad1dfbe52a5c",
+      "mode": "presentation",
+      "file": "packages/react/src/Breadcrumbs/Breadcrumbs.features.stories.tsx#L80"
+    },
+    {
+      "id": "navigation/ds-primer-header-with-full-size-item",
+      "implementation": "88300e63abbf66872c1a318f36f4d922e82b28f92521055436af307de6d52ead",
+      "visual": "bc5e6e669f31abe9d16627846a8087c87cac0d35734c7c15e3a0de8de8adbde2",
+      "mode": "presentation",
+      "file": "packages/react/src/Header/Header.features.stories.tsx#L12"
+    },
+    {
+      "id": "navigation/ds-primer-header-with-links",
+      "implementation": "fa2ca2a240c1d0d8731b2472cb964f8f686343e4c737bb798b8373d453eb29d8",
+      "visual": "aedb3020aeca46009d2289f55c964d3cefd2aedc13c60dddb3013e9fe6f94566",
+      "mode": "presentation",
+      "file": "packages/react/src/Header/Header.features.stories.tsx#L20"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-default",
+      "implementation": "0514f9ba6cf28c86c4aa92c2afaa158aff88da281c07e0ca51c55dcf31576c65",
+      "visual": "616fe1398efa002f5c03ed03eb454fe88b8ec9041cf71da4e893f413bd1f4e54",
+      "mode": "presentation",
+      "file": "packages/react/src/NavList/NavList.stories.tsx#L14"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-expand-with-pages",
+      "implementation": "e7bd1b22e30f31a79d3ace3b6165a098c0b6266f1138af835dab909da2d9e2d5",
+      "visual": "74c1682a4bbf99f3ce58e2b067255bd49c5c531e705a45990df46f52078f19af",
+      "after": "e1eee6f1bf32362c43c771e87101b318cc30d002f2ace05bc33b0ff6d15e7aa5",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L488"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-description",
+      "implementation": "62a2b6097e7d1408977650b3f294cef2193f07d9eeff0c1ea655eb3a313f22aa",
+      "visual": "9872a0b060320d6da7e54f294f5cd586add1da876dd433ab7e802895504c1101",
+      "mode": "presentation",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L631"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-expand",
+      "implementation": "69be2276afc70dcacbd8f1a0c147249fda9d974d798d7e5ba36b3d4bfe162754",
+      "visual": "74c1682a4bbf99f3ce58e2b067255bd49c5c531e705a45990df46f52078f19af",
+      "after": "833bc23846ae509d51ffc9571c088db47ab18b5a5ec3260a5cd7ed92aefc6683",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L366"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-expand-and-icons",
+      "implementation": "4c3d1922afcbc028c852e4f1d2d9e0114ca6dc8e71ccf4011698f8c96cb33f45",
+      "visual": "65b7c9b175755ae7fcc0563097e22d45d7c1a0218af5d9dbbf8607cb37db6156",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L393"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-group",
+      "implementation": "19dc5c471a1e0f1382ffb5a105eb495cc9b66a3251ba961d2d5ef031ae5e3bc1",
+      "visual": "1dbd20e6b685e231a44b0a118e35e3fc20d19c035d3124ab2a4813bf68a43281",
+      "mode": "presentation",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L263"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-group-expand",
+      "implementation": "731b1c128db46a611d5eef4673a7e32fff9aa6ec6d0de1fb80681a320beed499",
+      "visual": "d95c9d2e73c2a6d6d5debe2af2c521d9517659098b3ed45b6fd748c65cc727ae",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L515"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-group-heading-links",
+      "implementation": "6b59fda9c4873f5255c0dee704f7dbf9da27540a903a9e43886f51d7842b9711",
+      "visual": "81931c14b9d5fb4640ee46cf9c639884ccab77381f9af5ada4d78f83b665e5b1",
+      "mode": "presentation",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L285"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-heading",
+      "implementation": "e5f0dc0dbfad9fe3cc14941fb2feb968e0f8d5c8be361701899fedf131b6dbed",
+      "visual": "73e3730c12831932c06ebbd8ef5bc3d078c90c67720a9325724d97e68ff664a0",
+      "mode": "presentation",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L751"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-inactive-items",
+      "implementation": "6c43b3843ae0da09ad5f0096cb5e0045ad8e905c4f63501da70710a823d37c86",
+      "visual": "5c97cb1c27b21980408219d626bf6744d6c6ef0ff2fbe4b850593256ba2460e0",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L238"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-item-gap",
+      "implementation": "1b4f37fb6034ff4f08a957005c22b406287a884cc7bbe0d2c1b031f4df656593",
+      "visual": "62d5af625f2b94830feec836af54027aee7d48b4a674c27cbf9df1b6a6bafdfd",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L676"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-nested-sub-items",
+      "implementation": "2f1c2449138ac4da838283e0b141cd89bfeaa8f837a7fb1ed46ac22c1c5de2b3",
+      "visual": "dd38f76823ef6f19420dcd2d63d5b58d161f06d33dea4fed8897887f4ea223c3",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L94"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-sub-items",
+      "implementation": "2f2aed24a4ce2a0a4228d4de7b043722f5e4912e2e0cbfb0029753810fda9715",
+      "visual": "63e1dcfb5eaa9bc726407fa2fe28ae8848dd5034da70866ba790956bdba3f8e6",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L35"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-sub-items-and-icons",
+      "implementation": "b55c09a19ae8f539eaf09ffc996f4e8190dcfae5efccf0139bd63ef1ee8d5335",
+      "visual": "b3c2e51054f436ad3f21d7b4d119fa1781779ceb125c8f6a9fef4e3562bcc3f0",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L56"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-trailing-action",
+      "implementation": "4140eaaad2828ec32a1a54adaf860df276d0bc69b7736e9011bd4bacebe68767",
+      "visual": "3d5053cc1c65cee5432ab5fecc7adcd5840612fefe7466f465d2cd6aada3cb78",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L313"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-with-trailing-action-in-sub-item",
+      "implementation": "c0bfe9ef909cd235049455a04c94f032e90bc0b5edee1c5a673bf614eaa295aa",
+      "visual": "562bcb448e888096ab13f1fd8675f41f2616cc8413340bbbb69ce5b87e43215f",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L335"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-without-divider",
+      "implementation": "bbdb739f2f258522550f5d2bf7bd8d61f512e97bc690078ffc884fc2a226537a",
+      "visual": "f46f8492a317e9fb05acb3a35846565d72b3e06b1bf3e7cd6897029473b1822f",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L726"
+    },
+    {
+      "id": "navigation/ds-primer-nav-list-without-item-gap",
+      "implementation": "16c5e32f7f7fda3c77ec64895214dee1d32f8dc33d3310b6a88d6c4727b93106",
+      "visual": "0587e75dd84cd68ff1208389590f7318782fdcf075226e1b0f40b254c441d3d2",
+      "mode": "observed",
+      "file": "packages/react/src/NavList/NavList.features.stories.tsx#L701"
+    },
+    {
+      "id": "navigation/ds-primer-page-header-title-area-size-responsive",
+      "implementation": "ccfa8757184304e952a0f9b044b0477cff58fa5d97c788b27a166db62eb00535",
+      "visual": "f5e0cda23d7d7293bca776505244ad6628d082d88e7221fdca9e5ff5f619dbcb",
+      "mode": "presentation",
+      "file": "packages/react/src/PageHeader/PageHeader.responsive.stories.tsx#L17"
+    },
+    {
+      "id": "navigation/ds-primer-page-header-with-actions",
+      "implementation": "a7c813683e13b3af0da176faee5b025d247f940a170c7a312bc55e01b13fb17b",
+      "visual": "991eedb25f45003ac03f75d59c26cd1126866e2b1d30def4d208ff6757375f71",
+      "mode": "observed",
+      "file": "packages/react/src/PageHeader/PageHeader.features.stories.tsx#L97"
+    },
+    {
+      "id": "navigation/ds-primer-page-header-with-actions-that-have-responsive-content",
+      "implementation": "2bd9627e50273794a17203db15f09bd89b597b7682fee0444e06bf65d00ce7a2",
+      "visual": "5d95683c92714019f90609b2991e9f8cf18ecb18b307f227a2e4878a8cde3bd8",
+      "mode": "exercised",
+      "file": "packages/react/src/PageHeader/PageHeader.features.stories.tsx#L263"
+    },
+    {
+      "id": "navigation/ds-primer-page-header-with-leading-and-trailing-actions",
+      "implementation": "3e03a6f9191a6669e04808d1dc9bf8f682b183439539b4ca931de67a8be37483",
+      "visual": "0590f4500001e55ce5282a26e48775c19ffcc1aac55b08809cdb3ea700291fc2",
+      "after": "6704899658e66e2087f6fc6eb3e5d59a72e46bdc81c2e51dd2a139831c89e985",
+      "mode": "observed",
+      "file": "packages/react/src/PageHeader/PageHeader.features.stories.tsx#L181"
+    },
+    {
+      "id": "navigation/ds-primer-page-header-with-leading-visual-hidden-on-regular-viewport",
+      "implementation": "63bb8da30f1e6d63ca6c908ea1b273395654b5a0e8cf7ae4b5deaf9a65378b5e",
+      "visual": "0c5f276c770edce1a68599e35351005e4393ecba31eb4ef04b1096eaae31c936",
+      "mode": "presentation",
+      "file": "packages/react/src/PageHeader/PageHeader.features.stories.tsx#L73"
+    },
+    {
+      "id": "navigation/ds-primer-page-header-with-navigation-slot",
+      "implementation": "5a963d51f4d7a6e9e6ba2aa55b1512cc2fbb8a653727912d6c91d0dac5795857",
+      "visual": "ae6f2c2862ec8a9740f283f0ee5873730f3d7a5bfcad543dcae3bb9f3882917c",
+      "mode": "presentation",
+      "file": "packages/react/src/PageHeader/PageHeader.features.stories.tsx#L133"
+    },
+    {
+      "id": "navigation/ds-primer-page-layout-baseline-light",
+      "implementation": "98f033592742699781083ec91a1ce7eadb3a250867187f4c805425d573dd9591",
+      "visual": "908646a299482d3ca66cb3fec8aec4528668f7ce5847496660fb43a6c18e9fa9",
+      "mode": "exercised",
+      "file": "packages/react/src/PageLayout/PageLayout.performance.stories.tsx#L61"
+    },
+    {
+      "id": "navigation/ds-primer-page-layout-heavy-content",
+      "implementation": "5738f2e9a7ac5b784c18861fca85497ac8402a80352f057a506b170ed4c2cca8",
+      "visual": "b701a30a18a80f4453ba9cbecf88f127b48bcf3876fd8bf9019ed7531fe7ecdf",
+      "mode": "exercised",
+      "file": "packages/react/src/PageLayout/PageLayout.performance.stories.tsx#L215"
+    },
+    {
+      "id": "navigation/ds-primer-page-layout-medium-content",
+      "implementation": "3418285ce0523a4f94dd24dbc080073c317c342ccfe461a1711ff31d4f28243d",
+      "visual": "de59ffae4588b1bbcc7b3a47985ad68aeea803504f483eb438400c4a07ee57ba",
+      "mode": "exercised",
+      "file": "packages/react/src/PageLayout/PageLayout.performance.stories.tsx#L92"
+    },
+    {
+      "id": "navigation/ds-primer-page-layout-resizable-pane-re-render-counter",
+      "implementation": "45c1102f007b925504192bfebf61a372a1ca500dca241124bd388df4f172dd88",
+      "visual": "8d9746b6a6f4d55bdbb0f2ee6a2ed9098d4b73cb164e7ffeca22034c3e364397",
+      "mode": "exercised",
+      "file": "packages/react/src/PageLayout/PageLayout.performance.stories.tsx#L543"
+    },
+    {
+      "id": "navigation/ds-primer-pagination-default",
+      "implementation": "2f2cc4cb71be1435b15130590c8112ed679d8e0cc489fc521e315e39a55ce199",
+      "visual": "84f81ae0af84e2df18dff4a0094c11a896e61342aa507ed885c2a39bdb31ed51",
+      "mode": "presentation",
+      "file": "packages/react/src/Pagination/Pagination.stories.tsx#L29"
+    },
+    {
+      "id": "navigation/ds-primer-pagination-hide-page-numbers-by-viewport",
+      "implementation": "43cd4b89b65298f18c60a34697fee598919254add5f03157da446afa526cfabc",
+      "visual": "786b28b5db1bc3a65ace3456dc43b323c576f1aa1089e18ba16cf0bf0974ec80",
+      "mode": "presentation",
+      "file": "packages/react/src/Pagination/Pagination.features.stories.tsx#L20"
+    },
+    {
+      "id": "navigation/ds-primer-pagination-higher-surrounding-page-count",
+      "implementation": "ba21a4eac0e2791fbb006240cb9453f37e20c7b50d2aab6cab993f0636f60470",
+      "visual": "6e10b52873bed6c8a70169f373d74cb7e1f634791f2146cdaa6c6da98eb53122",
+      "mode": "presentation",
+      "file": "packages/react/src/Pagination/Pagination.features.stories.tsx#L35"
+    },
+    {
+      "id": "navigation/ds-primer-split-page-layout-settings-page",
+      "implementation": "28dffdd71079ef3dbcd4980c79e5932da26680d1fc8bc344e582ea57c5d3a9fe",
+      "visual": "199f552785f3d04d267f5be2d81d732f3aab8bedd8878a27ab6d3053b9508aa1",
+      "mode": "presentation",
+      "file": "packages/react/src/SplitPageLayout/SplitPageLayout.features.stories.tsx#L13"
+    },
+    {
+      "id": "navigation/ds-primer-split-page-layout-sidebar-fullscreen-responsive-variant",
+      "implementation": "9d794c33f747f3a1b742adedd5b4f84ff647a5f1a20c8f4831c389e629884109",
+      "visual": "fe06eaf20a6f92f450bf3896c892f592334cc591031798deff8e4da1cafed957",
+      "mode": "presentation",
+      "file": "packages/react/src/SplitPageLayout/SplitPageLayout.features.stories.tsx#L219"
+    },
+    {
+      "id": "navigation/ds-primer-split-page-layout-with-sidebar-and-resizable-pane",
+      "implementation": "48e66166d3d6ace7825130a14606dbb36d966a7fea14e67b2e1c443cc5a13fc3",
+      "visual": "a7c392be3c5fd911b6e01234aa8dedc4138c8416b5832c47334fc32cc2b14a09",
+      "mode": "exercised",
+      "file": "packages/react/src/SplitPageLayout/SplitPageLayout.features.stories.tsx#L153"
+    },
+    {
+      "id": "navigation/ds-primer-sub-nav-selected",
+      "implementation": "cfce1233d0ad341f95b6e4afec2f32b696731f37e5df502d9b12e2e12653e2c6",
+      "visual": "5a6d4f2ef3b8e3ec7374ae4c2ed3a6748df2324e3551b62df127356fba279832",
+      "mode": "presentation",
+      "file": "packages/react/src/SubNav/SubNav.features.stories.tsx#L13"
+    },
+    {
+      "id": "navigation/ds-primer-underline-nav-default",
+      "implementation": "58e15d2cf41ef1d2dfde64dedf1d9e6a48842c8cdcb5a0d76c31ee774dcdc3e7",
+      "visual": "3803467a0f44d6ede65ab0c29d97b84096f562c36332ce6f3be26ff90a1256c0",
+      "mode": "presentation",
+      "file": "packages/react/src/UnderlineNav/UnderlineNav.features.stories.tsx#L22"
+    },
+    {
+      "id": "navigation/ds-primer-underline-nav-pull-request-page",
+      "implementation": "0599463076b236a4bfcc90cdfc8a5337a297395be6b0d8f7f9a5baad9537fba9",
+      "visual": "6d8fd774fabc9a9474e9659087807508d35918d5c48c7eeef40078b5292a6bf4",
+      "mode": "presentation",
+      "file": "packages/react/src/UnderlineNav/UnderlineNav.examples.stories.tsx#L37"
+    },
+    {
+      "id": "navigation/ds-primer-use-focus-zone-basic-focus-zone",
+      "implementation": "a9da67a195f297d4465912afc557e79968fef7bddec99752aaae0a6739f059cf",
+      "visual": "d720ee80a49c61b42a2352644708b06c86ec37a3894251e4a4f1fb03f69cc82b",
+      "mode": "observed",
+      "file": "packages/react/src/stories/useFocusZone.stories.tsx#L21"
+    },
+    {
+      "id": "navigation/ds-primer-use-focus-zone-custom-focus-movement",
+      "implementation": "d593b5e660e231b84821477aa956705005edbea071cbba3802e8ce007adfc84d",
+      "visual": "91118c917dd0adf078cb3932c59b10b61b49459f839966e3f374cb1e331c7a4b",
+      "mode": "exercised",
+      "file": "packages/react/src/stories/useFocusZone.stories.tsx#L121"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-context-menu",
+      "implementation": "3388f1b7b0e9402ef1868f1e42e8d93eaa6bf8682a3bbd43117bc253dd94f799",
+      "visual": "adcb7edf48850910d833bfabf479464678aef57822bb993eb830909d5327f40c",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.examples.stories.tsx#L380"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-custom-overlay-props",
+      "implementation": "e816d8ef73c02ab93c50b0aa82755805ebc95a0f1afe488deb88d6ef9bd2d219",
+      "visual": "e35e56b9642e51d31929a56dda973834184b145b4dc5db47d9fc581982188bc2",
+      "after": "0dfa42833e6c4cbe296e5a8cfa46759f069a855807343c63f63e5098ecbffc06",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.examples.stories.tsx#L96"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-full-screen",
+      "implementation": "affa584fd6389f949fa68cf029ab5b0db9c901d7d75e08ac2aae94566a62a3c4",
+      "visual": "e35e56b9642e51d31929a56dda973834184b145b4dc5db47d9fc581982188bc2",
+      "after": "d88a85e5a549f02be4391c233b35eee88574d845aeb2de38081518638976f612",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.examples.stories.tsx#L120"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-groups-and-descriptions",
+      "implementation": "16770c6733f65c2a38fcdfbb3298b28f5b975768ff169fe0940671d150846103",
+      "visual": "78785e025bfd47535727cc47a699b0b8129618ccb5e359da161c6d11508eb8fe",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionMenu/ActionMenu.examples.stories.tsx#L37"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-mixed-selection",
+      "implementation": "90a990f4a0bf22b42a77ce3cbd2374b7baf427835556f78c4e7c67bf73c56e96",
+      "visual": "77be35eee9e5835a3f9321bff0f8fbd0fa55d5ed153cf15506792337f018406d",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.examples.stories.tsx#L452"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-multi-select",
+      "implementation": "071acd9b7ff093d5829cc9a62712d7c26a78ad1deff69ef58703c81d03f33b7d",
+      "visual": "7b40fa0c5a94560842b76aa8e3deb704964b1e2b4faef63fc2d31eeb0546532c",
+      "after": "cf8be556b967bcde7115b81967cf367f3d00afb1fc3b03efcad339ea7f3e5320",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.features.stories.tsx#L107"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-multi-select-with-long-values",
+      "implementation": "b87b26e1f3c32e04919dbd59ea58001a2fec261378b7c885c298e4b1f0ca55a3",
+      "visual": "7b40fa0c5a94560842b76aa8e3deb704964b1e2b4faef63fc2d31eeb0546532c",
+      "after": "37597fb16fe59b15e334769524b9dcc53d332b9e0e97aad1e98773c143c0894b",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.features.stories.tsx#L141"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-prevent-focus-on-close",
+      "implementation": "fe057827cb89483dae5d980be19ec38f97aea482f1b9556c9ae15980bd8491d1",
+      "visual": "8ae13acd2129f05e800f19b9312395407902049d605a386f4c91c575305e56e0",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.examples.stories.tsx#L206"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-single-select",
+      "implementation": "a1cea6241d8ba2532813b35eb54f9778c4aed13a0e8b01b16797c795891cb6c7",
+      "visual": "ee5179ec7cb375b59ff7daea355a649272475f9c44be3ab40574745ae348963a",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.features.stories.tsx#L77"
+    },
+    {
+      "id": "popover-menu/ds-primer-action-menu-submenus",
+      "implementation": "341a170094d17cf1fbb160781bd4dfeed745c5b2b05d1ef857becd408aaa33ee",
+      "visual": "a822ed67ff94e4496567dd06c9b248afc2496c51a4d55b0ea67418f17735140b",
+      "mode": "observed",
+      "file": "packages/react/src/ActionMenu/ActionMenu.features.stories.tsx#L284"
+    },
+    {
+      "id": "popover-menu/ds-primer-anchored-overlay-focus-trap-overrides",
+      "implementation": "f7011eb63df8b334c8202373d700d9533479ba21ee2cef44d46091acc140b7fd",
+      "visual": "1daea34e0714db0d0535f16ee0d4af06faa4c77acd0700e3a49b73f1d50478fa",
+      "mode": "observed",
+      "file": "packages/react/src/AnchoredOverlay/AnchoredOverlay.features.stories.tsx#L319"
+    },
+    {
+      "id": "popover-menu/ds-primer-anchored-overlay-opening-motion-at-viewport-edge",
+      "implementation": "a1ce4b4456ffac300d0d8dec155ff8ff3ead7bd6354ebdd19bacca4712a28ebc",
+      "visual": "918ef0a3f21c7b2654091027f02f4acee1f4aeb0136930990c95f4b777f4b5ad",
+      "mode": "observed",
+      "file": "packages/react/src/AnchoredOverlay/AnchoredOverlay.features.stories.tsx#L27"
+    },
+    {
+      "id": "popover-menu/ds-primer-overlay-default",
+      "implementation": "60f2304eb7f4a03caaf58ffec40b26e76ff1130c3ac235b61b7be049cca12f20",
+      "visual": "e181429dccfd577a1713801e086babc9a6ae4e5faa3197e83a1324deb1b9a0d9",
+      "mode": "observed",
+      "file": "packages/react/src/Overlay/Overlay.stories.tsx#L221"
+    },
+    {
+      "id": "popover-menu/ds-primer-overlay-dialog-overlay",
+      "implementation": "d9f2a685c6f6000a3aed2e37ee1cb08d5a124ef292643cb6b8eb153ad233c7f2",
+      "visual": "11b2764599239b7843888a20d7f1cc52e1eec6932f36afc48610b69bc11bb496",
+      "after": "9a5ac056cac06ab31ffaec11122fa3de550db9e3e842d11efb48af021f893027",
+      "mode": "observed",
+      "file": "packages/react/src/Overlay/Overlay.features.stories.tsx#L101"
+    },
+    {
+      "id": "popover-menu/ds-primer-overlay-dropdown-overlay",
+      "implementation": "9ec2fcbfdf74d38c3da88711d28f23d7ddd8a0ef83c65abb32ff57c6547a5148",
+      "visual": "11b2764599239b7843888a20d7f1cc52e1eec6932f36afc48610b69bc11bb496",
+      "after": "718c3bf94d70b438af03d7650296f24fee3428c6ea97afcadd25799d0f707ea5",
+      "mode": "observed",
+      "file": "packages/react/src/Overlay/Overlay.features.stories.tsx#L62"
+    },
+    {
+      "id": "popover-menu/ds-primer-overlay-memex-issue-overlay",
+      "implementation": "4e44e86311deb96866439c57709fa50cd89af654a0143f1b2ba351db0bd1faaa",
+      "visual": "576a6d2a2f7d7833c907bd7b15fd2807a7798ac292fbdb0891947dd46efb28db",
+      "mode": "presentation",
+      "file": "packages/react/src/Overlay/Overlay.features.stories.tsx#L431"
+    },
+    {
+      "id": "popover-menu/ds-primer-overlay-memex-nested-overlays",
+      "implementation": "7d3027766806b693bb305cd0abb40a86cdcc90754b4a45ec850f06e2f1642bea",
+      "visual": "d6f99a0789a68f616f0c19d85653d6baac48a2aa76bf95a54ba542945654544f",
+      "mode": "exercised",
+      "file": "packages/react/src/Overlay/Overlay.features.stories.tsx#L236"
+    },
+    {
+      "id": "popover-menu/ds-primer-overlay-positioned-overlays",
+      "implementation": "81fb82f1a7c156aa4b69b6cca38f8f9cbcf9a62791f2afbb07399088b5a68cf6",
+      "visual": "d201f727bb74efb59c952df8b5a43a224f77568302409319760788ff129431fd",
+      "mode": "observed",
+      "file": "packages/react/src/Overlay/Overlay.features.stories.tsx#L534"
+    },
+    {
+      "id": "popover-menu/ds-primer-overlay-setting-max-height",
+      "implementation": "47b9cc451937ebb77d8170ad09e74fe7326d1f429098b43a3c6c2ce8f57237cb",
+      "visual": "ac30d7d7570a485b9bad949d0c9a3910777c3689d66697eed1c9fc34e6c55a68",
+      "mode": "observed",
+      "file": "packages/react/src/Overlay/Overlay.features.stories.tsx#L638"
+    },
+    {
+      "id": "popover-menu/ds-primer-popover-close-on-click-outside",
+      "implementation": "8e2df517935418af41f459a214c57c2c5dbc18eb901e9d3569ee6d1df53a9601",
+      "visual": "610b43d55dfda16e9a7d2d79305012ed259a5348200b5e815ada616cda7a7867",
+      "mode": "observed",
+      "file": "packages/react/src/Popover/Popover.features.stories.tsx#L13"
+    },
+    {
+      "id": "popover-menu/ds-primer-popover-close-on-escape",
+      "implementation": "69f7c1bd5a4fc671d280bffd61e00d08a84032c78fa8c8ef274d578de24649e0",
+      "visual": "92412eba578a3533caa89786ebfbe26c567a3cd9e36d68511278b5f533b7e5f0",
+      "mode": "observed",
+      "file": "packages/react/src/Popover/Popover.features.stories.tsx#L40"
+    },
+    {
+      "id": "popover-menu/ds-primer-popover-default",
+      "implementation": "d2b18f38a3d94810387863b5a114a8d16a77d85c6ba7b3bd681acd4783a4b26a",
+      "visual": "1340291f18f969d2f15eaf2f2845f7151e82a8d5a236c9c4da7df4192428bae4",
+      "mode": "exercised",
+      "file": "packages/react/src/Popover/Popover.stories.tsx#L12"
+    },
+    {
+      "id": "popover-menu/ds-primer-use-anchored-position-complex-ancestry",
+      "implementation": "b2d213b588146dcbe4bed07768a3f664e319b11027a4e44f0ec1594ea82998b5",
+      "visual": "eb372964334b186967b9c0279cb0679ef18757aa0d5cdfe4ce1e1b577452fe3d",
+      "mode": "exercised",
+      "file": "packages/react/src/stories/useAnchoredPosition.stories.tsx#L182"
+    },
+    {
+      "id": "select/ds-primer-autocomplete-custom-overlay-menu-anchor",
+      "implementation": "1a58ce23c4a3ab26852f030c9782fd520434d02f0a1cd32b00c4f63ceaf9d2fd",
+      "visual": "0088dd6042b311f727011867ff5fea03a9f16e53386cc0ae5ec306fb9ac6f7ae",
+      "mode": "presentation",
+      "file": "packages/react/src/Autocomplete/Autocomplete.features.stories.tsx#L491"
+    },
+    {
+      "id": "select/ds-primer-autocomplete-custom-search-filter-fn",
+      "implementation": "83bc9ad55088dcb624ddcdde91be8946b32a1b39e8e940798f7e978607e85434",
+      "visual": "fd7e3518736b384c84315fb36db919c18abccb7aefb6f2c0595a88747a04f5b8",
+      "mode": "presentation",
+      "file": "packages/react/src/Autocomplete/Autocomplete.features.stories.tsx#L316"
+    },
+    {
+      "id": "select/ds-primer-autocomplete-custom-sort-after-menu-close",
+      "implementation": "c9034cc1b325736c57dea73f8b3b5e758983ea0268efeb2203170567fda3d537",
+      "visual": "33d7c881a7234cb45519519a449092f666f88730da92f03d097c740781cb4b9d",
+      "mode": "presentation",
+      "file": "packages/react/src/Autocomplete/Autocomplete.features.stories.tsx#L346"
+    },
+    {
+      "id": "select/ds-primer-autocomplete-default",
+      "implementation": "89cfb8515aba2398c7c499091281521b3c51684743133c1bd81cdd35866932d5",
+      "visual": "9080a7ac3d8b375792d66808e97c615c59f7d3f46b8d3c5732dcd67fd8519e7b",
+      "mode": "presentation",
+      "file": "packages/react/src/Autocomplete/Autocomplete.stories.tsx#L235"
+    },
+    {
+      "id": "select/ds-primer-autocomplete-in-overlay-with-custom-scroll-container-ref",
+      "implementation": "190d1f1507e9fa1f97d36ef1716ff11bfdfc5629b38563c798a53bed8b416063",
+      "visual": "dc613fdc22c6421f5c858834d8d2b7ba09e0c7392ce89449f2b5950bb2f3d0fb",
+      "mode": "presentation",
+      "file": "packages/react/src/Autocomplete/Autocomplete.features.stories.tsx#L520"
+    },
+    {
+      "id": "select/ds-primer-autocomplete-rendering-the-menu-outside-an-overlay",
+      "implementation": "92c48aca627a567f8424b5ea9c7cfc47322bb12d711dd2d9f7026eec774e8137",
+      "visual": "527c38b62dd8e0f30dd8ea9cf3a154483c7b45097bacce189db0ebf1a419976b",
+      "mode": "presentation",
+      "file": "packages/react/src/Autocomplete/Autocomplete.features.stories.tsx#L477"
+    },
+    {
+      "id": "select/ds-primer-autocomplete-with-callback-when-overlay-open-state-changes",
+      "implementation": "a9bebdec78725a1d327fb9c00ea49a16989d9f8d010f33a1db5fd838ac222301",
+      "visual": "3419bbce9abfad7741004a483421e59a60de125eaf4cb99d1afbbba606b9eab8",
+      "mode": "presentation",
+      "file": "packages/react/src/Autocomplete/Autocomplete.features.stories.tsx#L381"
+    },
+    {
+      "id": "select/ds-primer-select-default",
+      "implementation": "74f509e8f11d1e68ead85a80365d5c1c6d3cd30430fba35aa2a8c3d363c3c692",
+      "visual": "4601cf9720c47190aef7dc5507c346db4c0541a487e09530206e7e3a965ab9da",
+      "mode": "presentation",
+      "file": "packages/react/src/Select/Select.stories.tsx#L56"
+    },
+    {
+      "id": "select/ds-primer-select-panel-async-fetch",
+      "implementation": "9c19bd8dd5173bafea7a5e4beeee9e5c4db1ce84b323042bd7bf04739f129eab",
+      "visual": "9caaa46d47776d0626bfcb42f360563d6df5b251c05680edcba5f21d66ef4a61",
+      "after": "b29adfd8d73465bc5b984ffdc8871905e54c5bd97ebf320c345dfa65b7c1c052",
+      "mode": "observed",
+      "file": "packages/react/src/SelectPanel/SelectPanel.features.stories.tsx#L623"
+    },
+    {
+      "id": "select/ds-primer-select-panel-multi-select-modal",
+      "implementation": "4667ffecf56ef3b476f493b307963876902736fb64f564e6c6c2524fef6aa799",
+      "visual": "e13bd881011689c00307caee192836e6c8d030de00924ab1c3d912ac84e67155",
+      "mode": "observed",
+      "file": "packages/react/src/SelectPanel/SelectPanel.features.stories.tsx#L877"
+    },
+    {
+      "id": "select/ds-primer-select-panel-open-from-menu",
+      "implementation": "988a4c8caf899382a7b2e671a8376eaf90f4cae038d3ea1d63a91ba370659df9",
+      "visual": "fa330040ce3bbe1084c8f534187d2e516995fa7f740813d33bb7cee06c92c094",
+      "mode": "observed",
+      "file": "packages/react/src/experimental/SelectPanel2/SelectPanel.examples.stories.tsx#L412"
+    },
+    {
+      "id": "select/ds-primer-select-panel-render-more-on-scroll",
+      "implementation": "31eb0de4909bb3a02d205e7bd66e48e6abc7dfea3345a782c845b24a2b8ce3d5",
+      "visual": "72fbf22613945a36304d87ee6c3a6582e81636a1428cb3beac7423f19b137e9c",
+      "mode": "presentation",
+      "file": "packages/react/src/SelectPanel/SelectPanel.examples.stories.tsx#L504"
+    },
+    {
+      "id": "select/ds-primer-select-panel-short-select-panel",
+      "implementation": "7010c3553b236ccc104673ecaaf1de17be796b3130dc80312d4b858d160ed4fc",
+      "visual": "77133fccadf91de2abd68cae1583dabd8134312667a2ee2a9549e8902f16a0c1",
+      "mode": "observed",
+      "file": "packages/react/src/experimental/SelectPanel2/SelectPanel.examples.stories.tsx#L637"
+    },
+    {
+      "id": "select/ds-primer-select-panel-single-select-modal",
+      "implementation": "d2514b26cf3798cb7668618a3680b30c0fc775ad69b7c192bf46c606db341490",
+      "visual": "67b8e72e71071fe2ce1d79d8c3996f1bb8c2c3300df2eeb871d1cb82ee36fa21",
+      "mode": "observed",
+      "file": "packages/react/src/SelectPanel/SelectPanel.features.stories.tsx#L921"
+    },
+    {
+      "id": "select/ds-primer-select-panel-virtualized-built-in",
+      "implementation": "21405161e8f840f1fa29f6096f37b8fe0c6dec2a443ff3ab1367da5e2198424c",
+      "visual": "0450fde934bdd4aec9f44ffc307c1084a1536a0a2340eef0cb1774c35325d3af",
+      "mode": "presentation",
+      "file": "packages/react/src/SelectPanel/SelectPanel.examples.stories.tsx#L746"
+    },
+    {
+      "id": "select/ds-primer-select-panel-virtualized-consumer-side",
+      "implementation": "b5efea38292a1e64deb4f72bbc4d8da3970ee432cf8b14a1e8a862bee76a6fbb",
+      "visual": "5c493eb442eb1b2de06bd6fe2829887216d6b1d8908535f4acfc25d915ef788c",
+      "mode": "presentation",
+      "file": "packages/react/src/SelectPanel/SelectPanel.examples.stories.tsx#L607"
+    },
+    {
+      "id": "select/ds-primer-select-panel-with-label-internally",
+      "implementation": "02a0422247c8b982d536d9030c58076ccc700d37f81b5dfa3e1b404251fb3113",
+      "visual": "08e410983252ba5836ca51c7807ca2a1430d16627dad51dc2d6af27706fbf7c8",
+      "mode": "observed",
+      "file": "packages/react/src/SelectPanel/SelectPanel.features.stories.tsx#L597"
+    },
+    {
+      "id": "select/ds-primer-select-with-caption",
+      "implementation": "0c21a688968fb52ac875bd8303cf93fb027f1c931254a3836a8ad98266a4fd3d",
+      "visual": "9b8e623c2d819eaae903e9b341a7117b9d37e2a53ab91e85d8ba7991ef5b2dc5",
+      "mode": "presentation",
+      "file": "packages/react/src/Select/Select.features.stories.tsx#L47"
+    },
+    {
+      "id": "select/ds-primer-select-with-option-groups",
+      "implementation": "7baedb22bc28d7b436cda90feb3b9f0537e33112442004d3bb8a39b107b49767",
+      "visual": "59df8af4ee73f1b79d229f43eb7f8395807bbef06e99dca40355255f77d8936a",
+      "mode": "presentation",
+      "file": "packages/react/src/Select/Select.features.stories.tsx#L11"
+    },
+    {
+      "id": "select/ds-primer-select-with-placeholder-option",
+      "implementation": "0a5952d9cf8a27406095f9cee86b3fa4b413c24b5654c4321204edbc92af4521",
+      "visual": "4e52e4bfe2b7838843724f76b84f98b53db08e58a0ee64045e45b4e570b40f57",
+      "mode": "presentation",
+      "file": "packages/react/src/Select/Select.features.stories.tsx#L182"
+    },
+    {
+      "id": "tabs/ds-primer-underline-panels-default",
+      "implementation": "82d4420cf452df7c1a516e5121ff6c1d1ab27283c645dc640838be7ba4c5326b",
+      "visual": "41673204fa22674a1d192c15e3d60240369cb658402037dfdbf43f9b3a02b110",
+      "mode": "observed",
+      "file": "packages/react/src/experimental/UnderlinePanels/UnderlinePanels.stories.tsx#L38"
+    },
+    {
+      "id": "tabs/ds-primer-underline-panels-labelled-by-external-element",
+      "implementation": "228ae49be2f642ccc4de66af0ca36d28a0bcae754b9261ff482e93ea1f6f3c9e",
+      "visual": "990dc86cea34c910daec1827d0ec3d7d24406eec75538b1440b70aae2dcd8ce4",
+      "mode": "observed",
+      "file": "packages/react/src/experimental/UnderlinePanels/UnderlinePanels.features.stories.tsx#L39"
+    },
+    {
+      "id": "tabs/ds-primer-underline-panels-selected-tab",
+      "implementation": "b7d533a0010e737b973fe54be4e6637d2d66ee5d22df74ec7b54eccbc50a26bf",
+      "visual": "820f353c9384fdaf051ecc2c5b7a8a0a99bbc996cc9311a7e067c4bf7a6c743a",
+      "mode": "observed",
+      "file": "packages/react/src/experimental/UnderlinePanels/UnderlinePanels.features.stories.tsx#L28"
+    },
+    {
+      "id": "tabs/ds-primer-underline-panels-with-counters",
+      "implementation": "98e486aa6bd420bd1aa887258e90182b36d55741be69518dafc578ae18fcbbf2",
+      "visual": "6d2ba93243422db76efabe673aec12ec2adc61ea647a862c285e61e11bf40e23",
+      "mode": "observed",
+      "file": "packages/react/src/experimental/UnderlinePanels/UnderlinePanels.features.stories.tsx#L109"
+    },
+    {
+      "id": "tabs/ds-primer-underline-panels-with-counters-in-loading-state",
+      "implementation": "84795c171c0366ce9291b85592e31430255bd6a82bcdc098e3595c5f231e7dd0",
+      "visual": "c88525e958877bae3e85d6f82480fbf0be74be1dd94e85abe4382b3e6c32089c",
+      "mode": "observed",
+      "file": "packages/react/src/experimental/UnderlinePanels/UnderlinePanels.features.stories.tsx#L120"
+    },
+    {
+      "id": "toast/ds-primer-banner-dismiss-banner",
+      "implementation": "a56032d9dcc195a9c6f3e8633e015ac3205d72dc1288ce922d8dbb56377ac43e",
+      "visual": "24f7f4dd48ec4cf70aa8869faec45d976f5e3d6791cbf000cd74ab92d2f67d4f",
+      "mode": "observed",
+      "file": "packages/react/src/Banner/Banner.examples.stories.tsx#L152"
+    },
+    {
+      "id": "toast/ds-primer-banner-in-sidebar",
+      "implementation": "0598a7df9758ac6ad300e02596dc04dbd323e7294e88b955c4f8ff701f118e03",
+      "visual": "c62f204b236010bd2214830a89dee1372cea9ce837bed9687e91c81fbb06cd90",
+      "mode": "exercised",
+      "file": "packages/react/src/Banner/Banner.examples.stories.tsx#L110"
+    },
+    {
+      "id": "toast/ds-primer-banner-with-actions",
+      "implementation": "e31a8c94fd906d1f81b1d3a71098384c6f00d056792bffc0212659c74a5b23d7",
+      "visual": "81d59c6ac4dc8225b1d35bfd0adfa764712534ef01fbb8d7b3ed91f7840c1750",
+      "mode": "exercised",
+      "file": "packages/react/src/Banner/Banner.features.stories.tsx#L233"
+    },
+    {
+      "id": "toast/ds-primer-banner-with-hidden-title-and-actions",
+      "implementation": "085c81e4813e4363c2d028bf0d13512725bbdf86494f6513672da4b4e6381913",
+      "visual": "d9bb7ddab64490a046edff3197af6af19e109591dbb1fc1832b81fd924e51f86",
+      "mode": "exercised",
+      "file": "packages/react/src/Banner/Banner.features.stories.tsx#L169"
+    },
+    {
+      "id": "toast/ds-primer-flash-default",
+      "implementation": "22df8321d6f77114a34194a20623cd96d4510a10ad98d7b6f6519974212f208b",
+      "visual": "cb0d7495a0e97974f3c465da5034017543b15c862ce07b2e894ec88d1819f6bf",
+      "mode": "presentation",
+      "file": "packages/react/src/Flash/Flash.stories.tsx#L9"
+    },
+    {
+      "id": "toast/ds-primer-inline-message-multiline",
+      "implementation": "692fae817d77c04a4e282295dc309006f79ff5ebdcbf7834db1fed6b6afc10ab",
+      "visual": "4c27537a72f967ab67e0284e9a37578a99d0fc8a1c7ec88cf697a203ff0aa64b",
+      "mode": "presentation",
+      "file": "packages/react/src/InlineMessage/InlineMessage.features.stories.tsx#L25"
+    },
+    {
+      "id": "toggle/ds-primer-checkbox-default",
+      "implementation": "444c0e2bab2661641cc3a34c0d2f1ff768246ba1531159c6330729b661512e53",
+      "visual": "75435662552dc1e7141686fbe1d0dbb1457ca7078f68af1f126371ad1a76d057",
+      "mode": "presentation",
+      "file": "packages/react/src/Checkbox/Checkbox.stories.tsx#L44"
+    },
+    {
+      "id": "toggle/ds-primer-checkbox-group-caption",
+      "implementation": "9ba792f5936f8dbbdf5d09a701a1edd0ea23d728249e995613373d75f628d835",
+      "visual": "ba8f7d7a8ba9b0a44918ff010af8ce31641130b3829d70fd46ee773733970c60",
+      "mode": "observed",
+      "file": "packages/react/src/CheckboxGroup/CheckboxGroup.features.stories.tsx#L89"
+    },
+    {
+      "id": "toggle/ds-primer-checkbox-group-default",
+      "implementation": "ce3f0caf4398bf5cccd4ac853fb1851685ed68afc07eacdc2600df6c5004571c",
+      "visual": "e2977d7b011aea10f3cce8761a7c869f13f752421fee84d1742984190cc33a27",
+      "mode": "observed",
+      "file": "packages/react/src/CheckboxGroup/CheckboxGroup.stories.tsx#L104"
+    },
+    {
+      "id": "toggle/ds-primer-checkbox-group-with-external-label",
+      "implementation": "8f6ec6fd971572dc46783d90d3978fba94ad216a0e82e13e84b588fe00e6d57d",
+      "visual": "ccfc6a474dacbdaf6eb5a5e23cd8ce72fbb53551da5af33d08f507a70388aae2",
+      "mode": "observed",
+      "file": "packages/react/src/CheckboxGroup/CheckboxGroup.features.stories.tsx#L29"
+    },
+    {
+      "id": "toggle/ds-primer-checkbox-indeterminate",
+      "implementation": "652083f8a2ce9745e35fd793be83aab6dd8183df1fc7fc3b49a60a7dafb8faf4",
+      "visual": "58fd4cace90c456ecd127707c0d9f1d211b5b1e5c4ee9eabc130a887b96d8b38",
+      "mode": "presentation",
+      "file": "packages/react/src/Checkbox/Checkbox.features.stories.tsx#L48"
+    },
+    {
+      "id": "toggle/ds-primer-checkbox-with-caption",
+      "implementation": "45d576b2e21b68fa741ef4833d069c8431f7993244083a20ff251caf76e5f559",
+      "visual": "150ad86cfac1641e2261cd08d06a795aa5d588f2f7a3edfbf30c93fd88ac5a89",
+      "mode": "presentation",
+      "file": "packages/react/src/Checkbox/Checkbox.features.stories.tsx#L36"
+    },
+    {
+      "id": "toggle/ds-primer-radio-default",
+      "implementation": "a626c5877cd00c50c56ab46a2e53186035235d3bd21b0c5e032d4b1188a6d2d4",
+      "visual": "60583661cb05369363cf7640c00f7b8f531f22cc69dae2467014ab689897b43a",
+      "mode": "presentation",
+      "file": "packages/react/src/Radio/Radio.stories.tsx#L49"
+    },
+    {
+      "id": "toggle/ds-primer-radio-group-caption",
+      "implementation": "b314185851030b7018875f3fe734546bc787c8f0ab88cfc4eb841c7ff1ad2bdd",
+      "visual": "44aa58f1c56e6190e25cf43dde6f78e3d9312236ee07921e119acf395dab950b",
+      "mode": "observed",
+      "file": "packages/react/src/RadioGroup/RadioGroup.features.stories.tsx#L89"
+    },
+    {
+      "id": "toggle/ds-primer-radio-group-default",
+      "implementation": "5bbf79f68334f690dcaf6a553dd87829ead0f587d234d2e29833f7c777832f8a",
+      "visual": "0365d29f59c0ba7b73e4c20e285ad23e7b7557e5a55cc777cd7aa08073bb05b0",
+      "mode": "observed",
+      "file": "packages/react/src/RadioGroup/RadioGroup.stories.tsx#L104"
+    },
+    {
+      "id": "toggle/ds-primer-radio-group-with-external-label",
+      "implementation": "8e9f915a09b8e72f3e8c3883d83cc9ca4ca49601073edf72d456ea10babb0c2d",
+      "visual": "bedfb6fd1d2fa068bc07ce79224aa0c0e023d231572e2e929838e2d0febddce1",
+      "mode": "observed",
+      "file": "packages/react/src/RadioGroup/RadioGroup.features.stories.tsx#L29"
+    },
+    {
+      "id": "toggle/ds-primer-radio-with-caption",
+      "implementation": "92190e6f5ada3050f546f8f1a4a9448b864c2c3927431ee71422d1c1588f4920",
+      "visual": "16458277cd660a7dfba08dad18dca753be71d563e7e2853fa3af912c087e783c",
+      "mode": "presentation",
+      "file": "packages/react/src/Radio/Radio.features.stories.tsx#L48"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-associated-with-a-label-and-caption",
+      "implementation": "09b137dc43d89127c83e1ccaf36fecf42c926b9f4c16f93d0953379b47a28af2",
+      "visual": "f2db1b38255ab5450af886d2f246e8996f07a280fe73daa813101d1e5939f7c0",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.features.stories.tsx#L216"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-complex-responsive",
+      "implementation": "26b18ce61218fb6074c757cb3d00a63e2faaba9ac24b31c1976bf9cc9108299c",
+      "visual": "e538ac07fe5cc9ad1a646344bc0f67921ef053ac555018513d4de3b472d4cb9c",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.responsive.stories.tsx#L124"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-default",
+      "implementation": "f937c9219b2f3ef9dbf0f2c100df529ba0253e5364049611c8601b790d34cd33",
+      "visual": "2e5f7b547b7a240d07e98f194972420efbe4bc6b45f1bf160348ad201a192d74",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.stories.tsx#L155"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-full-width-responsive",
+      "implementation": "2ab01610f39683cea533e3a03fb1d2d67c126e42df11fd2559568884935b2086",
+      "visual": "13b45e786696e79ea78ec7bab34949e820ce3eb3daa8e6de9bcb28182ecb2be2",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.responsive.stories.tsx#L18"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-fullwidth-all",
+      "implementation": "bce32cd70d6f491944e3a17cddf2457f8139e78fae559860397eacee1b158d70",
+      "visual": "6988b0f127a78eb1b1fa2c21380f62d21f99b5bdd863b0805416304b71fe1182",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.features.stories.tsx#L188"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-fullwidth-regular",
+      "implementation": "7be032f7d5c5fb56b984cc4db0fe6076013f022691ef09f55ceded87c81df9a0",
+      "visual": "febd8b69c6652417d215c33346df2e6bb90c254d4aa6ab5739fc8ee64e06736a",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.features.stories.tsx#L171"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-variant-dropdown-narrow-only",
+      "implementation": "134f106b8e3f7b9db93cd37773ce82b05639d9653db1a307ec92b945910aeefe",
+      "visual": "0ce0b352f7781b3bfc3e9a86e4500ea3bd9edf5f0a124539fa032f29b4d140a3",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.responsive.stories.tsx#L98"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-variant-dropdown-responsive",
+      "implementation": "b84c7a7e864acdad8642fad0cb95832b028aa571134f7378f96f148fa34e5c12",
+      "visual": "96ab8343117d414390e790d3ddd9070ac90b4c51a2998ed727b6524a0825e825",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.responsive.stories.tsx#L72"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-variant-hide-labels-responsive",
+      "implementation": "b2a7a47ee6025e4d8935cefa199b4d02ca31cd1d45641b4ddd6b94017ba87c9d",
+      "visual": "4957815b612cbebd2ca3bf6e5c7e60145b3555e088aaedd34c9d1c079d3c1442",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.responsive.stories.tsx#L45"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-variant-narrow-action-menu",
+      "implementation": "91334065cfb4fe1b26edb5728a89fd3d692d31f4144a749ef4a4717b43383754",
+      "visual": "4812d7c34f21dc6d39eecf8bc3a6405b694984d2ab6655b08ece6f7f888ec343",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.features.stories.tsx#L85"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-variant-narrow-action-menu-with-action",
+      "implementation": "b9761533ad06c022f08c68db65ac538bb429367b804fb3cbcf4e97d2ad659f16",
+      "visual": "91a71790e3c840e419e1926999f0007d34977a329ff3ae4ff03356f3988cfd4d",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.features.stories.tsx#L102"
+    },
+    {
+      "id": "toggle/ds-primer-segmented-control-variant-narrow-hide-labels",
+      "implementation": "c551a8e96642f31986128303a956e64d0f28c61d4f2598a69b93e92b892d6405",
+      "visual": "e8aff88011de110e7c69252336fe6068fc51361bcb5d590cb0e5f9ff3d2670b3",
+      "mode": "exercised",
+      "file": "packages/react/src/SegmentedControl/SegmentedControl.features.stories.tsx#L68"
+    },
+    {
+      "id": "toggle/ds-primer-toggle-switch-default",
+      "implementation": "e28227ffd612d12bf5f9c20fc1344f82d2494ab1fba4acc25e2879dff6ac1943",
+      "visual": "38efaabe79fb6ece007d57bbe0bb336385e03e530d4df984a02999a0fe38d0b3",
+      "mode": "observed",
+      "file": "packages/react/src/ToggleSwitch/ToggleSwitch.stories.tsx#L76"
+    },
+    {
+      "id": "toggle/ds-primer-toggle-switch-with-caption",
+      "implementation": "8a5a93eab31eca47f5daf5c093a107675150a814c9aada9799344d9f8ea9b16f",
+      "visual": "2a8bcd75788e4698b75b7afac409964ca6db5a4f15dda2a1410dc1d9a50b05fc",
+      "mode": "observed",
+      "file": "packages/react/src/ToggleSwitch/ToggleSwitch.features.stories.tsx#L28"
+    },
+    {
+      "id": "toolbar/ds-primer-action-bar-deep-child-tree",
+      "implementation": "0f7f477f97248e78ae9e6603d4bd59436588163ed91f413453abf776b589b8e3",
+      "visual": "8d3fa6e9bba5fa23f0fa6344281ec9af88a07154e8bb3207010b02d19250cf96",
+      "mode": "observed",
+      "file": "packages/react/src/ActionBar/ActionBar.stories.tsx#L100"
+    },
+    {
+      "id": "toolbar/ds-primer-action-bar-gap-scale",
+      "implementation": "fe9a31f0ce6a37b14459f3e2b9af5f7ff079d4c1a7f482d5eb86fe4320c05927",
+      "visual": "47f1265923de57fc188133602efe181eef9a350a48462538875f583e3757d028",
+      "mode": "observed",
+      "file": "packages/react/src/ActionBar/ActionBar.examples.stories.tsx#L88"
+    },
+    {
+      "id": "toolbar/ds-primer-action-bar-multiple-keybinding-hints",
+      "implementation": "9aeafa8ae92dd243617124855b2bfa47053132ec81a6e737bfac81c0f66a6029",
+      "visual": "a4a4c113cd802ae9fcf1269f045b60a088f6d8500306e27b2e879e26174da759",
+      "mode": "observed",
+      "file": "packages/react/src/ActionBar/ActionBar.stories.tsx#L108"
+    },
+    {
+      "id": "toolbar/ds-primer-action-bar-with-groups",
+      "implementation": "19ce31bd0cda2122f847bb9212834e340378265a4d14ae4911ec7faccfb12873",
+      "visual": "3dbe065c1afc86ec4bef6d7b8b658524aa6b9b5fccd54b647d038f87a1282c07",
+      "mode": "observed",
+      "file": "packages/react/src/ActionBar/ActionBar.examples.stories.tsx#L41"
+    },
+    {
+      "id": "toolbar/ds-primer-action-bar-with-text-buttons",
+      "implementation": "9e3e59fc082f76638afaeb7995286b8f3b571c7d02df62192eff1eed464f97b3",
+      "visual": "e24549b74af79fcc03c9ebf002277efa420a16794c0f3f597102fbc83158baae",
+      "mode": "exercised",
+      "file": "packages/react/src/ActionBar/ActionBar.examples.stories.tsx#L77"
+    },
+    {
+      "id": "toolbar/ds-primer-keybinding-hint-action-list-example",
+      "implementation": "9109aa42d2166059b03dda78cb48b63483875b59321b1bcf54f431dc35b1637a",
+      "visual": "f8ead1c75e244645021611457bb48d3cf73a6f42a9bd3127cb3840f9833ebb4b",
+      "mode": "exercised",
+      "file": "packages/react/src/KeybindingHint/KeybindingHint.examples.stories.tsx#L110"
+    },
+    {
+      "id": "toolbar/ds-primer-keybinding-hint-prose",
+      "implementation": "48d7130fc67f10d70d9a8af5b4e93801be649f8be4e5322db0eb8739c78d1b0f",
+      "visual": "e8bb4a64f2945cf0a1f6781e2e7e2892a63bc86b938e55ac6fdf47f6e510d2b1",
+      "mode": "presentation",
+      "file": "packages/react/src/KeybindingHint/KeybindingHint.examples.stories.tsx#L127"
+    },
+    {
+      "id": "toolbar/ds-primer-keybinding-hint-text-input-example",
+      "implementation": "9605b446abd64b2bd8f6fb4e6fc5d2510189f03883f4ed41507cc51982d76cbe",
+      "visual": "5286dc276b95139612953fc9043307e85edbd8cf3a92a7afd1d8758c46a1f7da",
+      "mode": "exercised",
+      "file": "packages/react/src/KeybindingHint/KeybindingHint.examples.stories.tsx#L139"
+    },
+    {
+      "id": "toolbar/ds-primer-use-roving-tab-index-basic-roving-tab-index",
+      "implementation": "6f11be1edea9db7515800fc3bcda6cb0472fcd925d88471adb67f4d0288ff786",
+      "visual": "dd9732463c9f352fbacd6f6f24e785924b44ba7588fb14ad25a5a65397b814ca",
+      "mode": "exercised",
+      "file": "packages/react/src/stories/useRovingTabIndex.stories.tsx#L69"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-anchor-has-margin",
+      "implementation": "50a6b1c6311c058be4556bb69145f7d2afad4be613a4607fb0ee9a3a7df7227e",
+      "visual": "c9967e9735c0b0226bee364121c805b4e60c5897219d39684c8081509e7a286e",
+      "mode": "observed",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L67"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-calculated-direction",
+      "implementation": "6f6c3ebfcb14154865bf20281487d0006e09a6bb081b3ec285c385e4d4646f11",
+      "visual": "abe49f35972a74f0137b2ceb5d916598b3b401297a2f102f286829af1421ea4e",
+      "mode": "observed",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L153"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-conditional-text",
+      "implementation": "c7186d37c03332f14c3bcde13b127405e2e9bb637b1cb17f94e85c7b9299c3c0",
+      "visual": "7a235de4daab17a5d5a8c00613f2478540492ac7419b9b07b967ad1e19a73860",
+      "mode": "observed",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L270"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-default",
+      "implementation": "be3a7aba9182f2e0458f43e36a5686da519704b6d6e20e55c098ca43ba0271de",
+      "visual": "a524186911b0d5e4aa4911579c142c41d00d8f1276e3191bc47708e02c4e5b3a",
+      "mode": "presentation",
+      "file": "packages/react/src/TooltipV2/Tooltip.stories.tsx#L12"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-description-type-with-external-description",
+      "implementation": "14b4ec606589b86fbf5221a2e265deb05a1549a1dad36feae2d10bce8479c4d0",
+      "visual": "9852b9223480dee7e0f26aa351e84a5c3be1de888a9195448b8b9a0d53bf8a15",
+      "mode": "presentation",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L95"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-dialog-trigger",
+      "implementation": "5b73acb7fdf0af469f8713c107efc09249e3f9b0e3e0e1a848d2157129e75f48",
+      "visual": "bac531e7ab98b9455c8dcddac7befadb4897ac00742ae11a069dcc7477edf98d",
+      "mode": "observed",
+      "file": "packages/react/src/TooltipV2/Tooltip.examples.stories.tsx#L160"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-emoji-picker",
+      "implementation": "c5703a5652f4152415397281daf611b7012c56efbab539282be0e1dd00e9ac50",
+      "visual": "fcec38b0479de8099da4a4269127bb00d0ae9de3e0d0edb36fbfa3c55cd5c580",
+      "mode": "exercised",
+      "file": "packages/react/src/TooltipV2/Tooltip.examples.stories.tsx#L195"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-icon-button-with-description",
+      "implementation": "0a531603e2c3c8161c6fa50582f3e49048d6c6599327a3b01a238ecc8befc90f",
+      "visual": "df1013fded7503a8724b4ede17ee540e052b96e41e8581ffcc596ef474551d48",
+      "after": "9ce58e848b4ca3105428a879bce59d50110423d5cbaa2a2a4a7c60c1cf34613a",
+      "mode": "observed",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L105"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-keybinding-hint",
+      "implementation": "6fe7aa01e2deda7ec0c80a5f4e43b0f55887cc2c00ffad368260d60c4bd3593d",
+      "visual": "488a18f5a9cdb569260c7c05eab5db85b4b49a00828f3e6157e2ac9394700016",
+      "mode": "presentation",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L243"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-multiline-text",
+      "implementation": "c94f736fb603e1c6460e985194a402add3cd4572138a50a141c0f3df4c899ea0",
+      "visual": "bf07d8d0ed5b99a70fd131bcaaa2765be2cfe3637820e89c968915281481b401",
+      "mode": "observed",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L142"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-parts-composition",
+      "implementation": "1651f0ea49c16180a54aa66e3f38d36e190a30bf73538f295b3e2928ad21a381",
+      "visual": "5f032ba3235616f40b49d3d9767160bc958e651bda12d3e1fbae3491bcfeb446",
+      "mode": "observed",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L34"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-with-long-delay",
+      "implementation": "a17b4acdc0b7769d4c10cb22ee066526fd4b5af09f180f9e23108f6f937ba970",
+      "visual": "d80a4fbed410ab46d1a3724cfd8035ec89bed1cc229410f539c286bdfcae983e",
+      "mode": "exercised",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L261"
+    },
+    {
+      "id": "tooltip/ds-primer-tooltip-with-medium-delay",
+      "implementation": "3ba92c91ad7fde54d0f61e0e6a8351601a39002605db2df4347cbd073a69d0cf",
+      "visual": "24627f2120b3a73bd777fde761d044e968aa2801437191570db37f3475cd65cb",
+      "mode": "exercised",
+      "file": "packages/react/src/TooltipV2/Tooltip.features.stories.tsx#L253"
+    }
+  ]
+}
