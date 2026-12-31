@@ -1,0 +1,37 @@
+{
+  "id": "gallery/ds-apple-safe-areas",
+  "category": "gallery",
+  "name": "Safe area photo viewer",
+  "zhName": "安全区与边缘沉浸",
+  "summary": "翻阅风景照片，旋转视窗，打开安全区标尺后对照背景和操作栏的边界。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "original",
+    "upstreamName": "Apple HIG · Safe area photo viewer",
+    "upstreamUrl": "https://developer.apple.com/design/human-interface-guidelines/layout",
+    "license": "Original",
+    "notes": "使用 Apple HIG 的安全区原则独立编写；尺寸为本地演示值，不代指具体机型。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "assets/forest.jpg",
+      "assets/coast.jpg",
+      "assets/lake.jpg",
+      "assets/SOURCES.md"
+    ]
+  }
+}

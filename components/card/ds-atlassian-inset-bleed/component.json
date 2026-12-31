@@ -1,0 +1,35 @@
+{
+  "id": "card/ds-atlassian-inset-bleed",
+  "category": "card",
+  "name": "Inset and bleed",
+  "zhName": "内边距与反向延展",
+  "summary": "选择间距令牌，单独控制图片是否越过内容内边距，比较与标题的对齐。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "original",
+    "upstreamName": "Atlassian Design · Inset and bleed",
+    "upstreamUrl": "https://atlassian.design/foundations/spacing/",
+    "license": "Original",
+    "notes": "依据 Atlassian 的 space.100 基准和 Bleed 使用建议，照片与卡片为独立示例。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "assets/cover.jpg",
+      "assets/SOURCES.md"
+    ]
+  }
+}

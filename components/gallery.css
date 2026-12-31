@@ -65,6 +65,14 @@ h1{font-size:clamp(28px,3vw,40px);letter-spacing:-.045em;margin:0}
 :is(.discovery-link,.study-link):not(:hover,:focus-visible){text-decoration:none}
 .study-intro{margin:2px 0 12px;color:var(--ui-fg-muted);font-size:13px}
 .study-evidence a{color:var(--ui-accent);text-underline-offset:3px}
+.systems-link{font-size:13px;color:var(--ui-accent);text-decoration:none;text-underline-offset:3px}
+.systems-link:hover,.systems-link:focus-visible{text-decoration:underline}
+.system-guide{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding:17px 18px;margin-bottom:18px;border:1px solid var(--ui-border);border-radius:12px;background:var(--ui-surface)}
+.system-guide>div:first-child{flex:1 1 364px}
+.system-guide p{font-size:13px;line-height:1.65;margin:4px 0 0;color:var(--ui-fg-muted)}
+.guide-links{display:flex;gap:9px 15px;flex-wrap:wrap;max-width:440px}
+.guide-links a{color:var(--ui-accent);font-size:13px;white-space:nowrap;text-decoration:none;text-underline-offset:3px}
+.guide-links a:hover,.guide-links a:focus-visible{text-decoration:underline}
 #scenes button[hidden],#libraries button[hidden]{display:none}
 #count{color:var(--ui-fg-muted);font-size:13px;font-variant-numeric:tabular-nums}
 #libraries{margin-bottom:16px;display:flex;gap:5px;flex-wrap:wrap}

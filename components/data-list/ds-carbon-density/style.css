@@ -1,0 +1,63 @@
+@import "../../_shared/system-foundations.css";
+.carbon-lab {
+  background: #f4f4f4;
+  border-radius: 2px;
+  --ink: #0f62fe;
+  font-family: "Helvetica Neue", sans-serif;
+}
+.density-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--group);
+  padding: 20px;
+}
+.density-group {
+  background: white;
+  border-left: 3px solid #0f62fe;
+  flex: none;
+}
+.density-group button {
+  justify-content: flex-start;
+  width: 100%;
+  gap: 9px;
+  padding: 10px 15px;
+  font-weight: 600;
+  border-radius: 0;
+}
+.density-group button:hover {
+  background: #e5e5e5;
+}
+.density-group button[aria-expanded="false"] svg {
+  transform: rotate(-90deg);
+}
+.density-items {
+  padding: 0 17px 12px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--row);
+  font-size: 13px;
+  color: #393939;
+}
+.density-items span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.carbon-lab footer.controls select {
+  border-radius: 0;
+  background: #f4f4f4;
+  border: 0;
+  border-bottom: 1px solid #8d8d8d;
+}
+@media (max-height: 355px) {
+  .density-view {
+    padding: 11px;
+  }
+  .density-group button {
+    padding: 6px 12px;
+  }
+  .density-items {
+    padding-bottom: 7px;
+    font-size: 11px;
+  }
+}

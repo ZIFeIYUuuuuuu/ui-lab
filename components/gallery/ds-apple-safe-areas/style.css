@@ -1,0 +1,112 @@
+@import "../../_shared/system-foundations.css";
+.device-stage {
+  display: grid;
+  place-items: center;
+  background: #202124;
+  container-type: size;
+  overflow: hidden;
+}
+.device {
+  position: relative;
+  color: white;
+  aspect-ratio: 1.95;
+  width: min(91cqw, 170cqh);
+  border-radius: 25px;
+  background-position: center;
+  background-size: cover;
+  box-shadow:
+    0 0 0 5px #070809,
+    0 9px 22px #0009;
+  overflow: hidden;
+  --top: 9%;
+  --sides: 10%;
+  --bottom: 11%;
+}
+.device::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#10161a70, transparent 50%, #0a12196e);
+}
+.safe-area[data-wide="false"] .device {
+  aspect-ratio: 0.56;
+  width: min(76cqw, 48cqh);
+  --top: 16%;
+  --sides: 6%;
+  --bottom: 10%;
+}
+.sensor {
+  position: absolute;
+  width: 2.7%;
+  height: 25%;
+  top: 38%;
+  left: 2%;
+  background: #080808;
+  border-radius: 50px;
+}
+.safe-area[data-wide="false"] .sensor {
+  width: 31%;
+  height: 4%;
+  top: 4%;
+  left: 34.5%;
+}
+.safe-content {
+  position: absolute;
+  inset: var(--top) var(--sides) var(--bottom);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-weight: 590;
+  font-size: clamp(10px, 3.4cqh, 14px);
+}
+.safe-content[data-guides="true"] {
+  outline: 1px dashed #feef94;
+  box-shadow: 0 0 0 400px #faca4329;
+}
+.safe-content header,
+.photo-steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 2px;
+  align-items: center;
+  margin: 3px;
+}
+.safe-content header > span {
+  padding-left: 4px;
+  text-shadow: 0 1px 3px #0008;
+}
+.safe-content button {
+  width: 27px;
+  height: 27px;
+  padding: 0;
+  background: #171b217d;
+  border: 1px solid #ffffff44;
+  border-radius: 100%;
+  backdrop-filter: blur(8px);
+}
+.safe-content output {
+  white-space: nowrap;
+  font-size: 10px;
+  text-shadow: 0 1px 3px #000c;
+}
+.home-line {
+  position: absolute;
+  bottom: 4%;
+  width: 25%;
+  height: 3px;
+  background: white;
+  left: 37.5%;
+  border-radius: 10px;
+}
+@media (max-height: 330px) {
+  .safe-area[data-wide="false"] .safe-content button {
+    width: 21px;
+    height: 21px;
+  }
+  .safe-area[data-wide="false"] .safe-content {
+    font-size: 9px;
+  }
+  .safe-area[data-wide="false"] .safe-content output {
+    font-size: 8px;
+  }
+}

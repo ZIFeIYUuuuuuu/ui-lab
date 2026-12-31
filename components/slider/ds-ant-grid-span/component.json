@@ -1,0 +1,31 @@
+{
+  "id": "slider/ds-ant-grid-span",
+  "category": "slider",
+  "name": "24-column span editor",
+  "zhName": "24 栏可拖动栅格",
+  "summary": "拖动分隔线重新分配侧栏和正文的跨栏数，切换栏间距并用键盘逐栏微调。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "original",
+    "upstreamName": "Ant Design · 24-column span editor",
+    "upstreamUrl": "https://ant.design/docs/spec/layout",
+    "license": "Original",
+    "notes": "参照 Ant Design 官方 24 栏体系与 gutter 建议。仅使用 CSS Grid，无 antd 运行依赖。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

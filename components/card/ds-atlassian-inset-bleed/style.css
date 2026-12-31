@@ -1,0 +1,58 @@
+@import "../../_shared/system-foundations.css";
+.token-card {
+  --ink: #0c66e4;
+  background: #e9f2ff;
+  color: #172b4d;
+}
+.token-card .preview {
+  display: grid;
+  place-items: center;
+  container-type: size;
+  overflow: auto;
+}
+.token-card article {
+  width: min(340px, 90%);
+  border-radius: 8px;
+  background: white;
+  overflow: hidden;
+  padding: var(--inset);
+  box-shadow: 0 1px 3px #091e4233;
+}
+.token-card header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-weight: 600;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+.token-card header span {
+  background: #e9f2ff;
+  color: #0055cc;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font:
+    11px ui-monospace,
+    monospace;
+}
+.token-card img {
+  display: block;
+  width: calc(100% - 2 * var(--bleed));
+  margin-inline: var(--bleed);
+  height: clamp(48px, calc(100cqh - 167px), 160px);
+  object-fit: cover;
+  transition:
+    width 0.2s,
+    margin 0.2s;
+}
+.token-card strong {
+  display: block;
+  font-size: 16px;
+  margin-top: 10px;
+}
+.token-card p {
+  margin: 2px 0 0;
+  color: #5e6c84;
+  font-size: 12px;
+}
