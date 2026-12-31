@@ -15,8 +15,14 @@ export function flagshipSource(item) {
   return item.id.split("/")[1].match(/^rep-live-([a-z]+)-/)?.[1] ?? "early";
 }
 
-// Lead with Rounds 4, 3 and 2, retaining registry order within the older collections.
 const premiere = new Map([
+  "slider/rep-live-rauno-graph",
+  "shared-transition/rep-live-rauno-copy",
+  "data-list/rep-live-rauno-schedule",
+  "input/rep-live-rauno-vanish",
+  "slider/rep-live-rauno-precision",
+  "tabs/rep-live-rauno-flashlight",
+  "tabs/rep-live-rauno-exclusion",
   "navigation/rep-live-skiper-run-tour",
   "scroll-reveal/rep-live-skiper-stroke",
   "gallery/rep-live-skiper-perspective-grid",

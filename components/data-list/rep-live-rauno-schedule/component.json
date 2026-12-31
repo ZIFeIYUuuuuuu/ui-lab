@@ -1,0 +1,29 @@
+{
+  "id": "data-list/rep-live-rauno-schedule",
+  "category": "data-list",
+  "name": "Adaptive Precision",
+  "zhName": "日程拖选时间段",
+  "summary": "在日程格内按住拖动，指针吸附为时间边线，蓝色预选块显示起止时间。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Adaptive Precision",
+    "upstreamUrl": "https://rauno.me/craft/adaptive-precision",
+    "license": "Recreation",
+    "notes": "实测按 15 分钟吸附，释放后蓝色预览消失；本地用回调交还选择范围，不接入日历。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

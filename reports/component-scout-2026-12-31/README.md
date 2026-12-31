@@ -23,3 +23,19 @@
 | [图片变换框](../../components/gesture-physics/npm-moveable-photo/) | Moveable · 直接在画布中进行组合变换 | 移动、角点缩放、旋转、复位、键盘平移与 Home 复位 |
 
 许可说明：四个包原附的许可证保存在对应目录。react-bezier-curve-editor 2.1.0 的发布清单声明 ISC，发布包未附独立 LICENSE；本地按版本依赖，不复制代码，未用其他版本的许可证替代。iro.js 为 MPL-2.0，直接使用未修改的包。时间拨尺的照片着色仅演示时间反馈，画笔的初始曲线是随工具参数计算的笔刷预览，不会被存入用户笔迹。
+
+## 02 · Rauno Craft
+
+`node reports/component-scout-2026-12-31/rauno.mjs`，7 项 × 4 个入口全部通过。浏览器对 [Rauno Craft](https://rauno.me/craft) 的公开原型做了 1280×900 鼠标与键盘操作，记录 DOM 几何、样式和时间采样。下表的时序均为本次浏览器观测的近似值，不是上游的库参数。自行编写的插值、窄屏排版、键盘替代及减少动态效果属于本地选择。
+
+| 参考 | 观察与差异 | 本地验证 |
+| --- | --- | --- |
+| [Exclusion Tabs](https://rauno.me/craft/exclusion-tabs) | 32px 高、白色 exclusion 层；从第一项切换到最后一项，约 430ms 越过终点约 4px，约 700ms 回稳。用弹簧近似 | 快速往返、方向键和最终对齐 |
+| [Flashlight Tabs](https://rauno.me/craft/flashlight-tabs) | 48px 外框，36px 亮区。约 128ms 时后光与选区相差约 42px，光层 blur 7px。分别拟合响应 | 快速往返及焦点交还 |
+| [Graph Slider](https://rauno.me/craft/graph-slider) | 366×217，沿路径长度取点而非只改横坐标。示意折线重绘，使用 SVG 几何 API | 点与时间对齐、触控、首尾、方向键 |
+| [Precision Slider](https://rauno.me/craft/precision-slider) | 按下后约 240ms 略过冲，约 430ms 稳定；音量轨 130×5 扩至 260×42。移远约 72px 再横移时增益下降，系数为估算 | 按住放大、离轴减速、收回、键盘调值，不操作系统音量 |
+| [Vanish Input](https://rauno.me/craft/vanish-input) | 输入英文回车后约 0–470ms 从右向左解体，约 1.2s 粒子消散，约 1.8s 占位符已恢复。采用字形采样而非截图 | 中文文字、连续回车、画布像素、清空和再次输入；未测实体输入法 |
+| [Copy & Paste](https://rauno.me/craft/copy-paste) | 319×420 的图收为约 42×58 跟手缩略图，再展开至右栏。改用本地摄影素材，不读写系统剪贴板 | 缩略比例、跟手距离、落点和取消 |
+| [Adaptive Precision](https://rauno.me/craft/adaptive-precision) | 圆点转边线，15 分钟吸附。拖 1:45–3:00 时蓝块约 75px 高，松手约 130ms 内消失。只回调范围，不写日历 | 正反方向拖选、释放、键盘选择 |
+
+去重：暂不收录同来源的环形菜单、分数刻度尺和滚轮输入，现有库已经包含相近机制。

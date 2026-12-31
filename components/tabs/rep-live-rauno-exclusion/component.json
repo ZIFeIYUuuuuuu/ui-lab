@@ -1,0 +1,29 @@
+{
+  "id": "tabs/rep-live-rauno-exclusion",
+  "category": "tabs",
+  "name": "Exclusion Tabs",
+  "zhName": "反色滑动标签",
+  "summary": "切换标签时胶囊滑过文字，覆盖处的字色实时反转。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Exclusion Tabs",
+    "upstreamUrl": "https://rauno.me/craft/exclusion-tabs",
+    "license": "Recreation",
+    "notes": "实测白色滑块以 exclusion 模式反相；用 CSS 插值宽度和位置，轻微过冲由本地拟合。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["motion"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

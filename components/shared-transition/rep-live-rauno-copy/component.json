@@ -1,0 +1,32 @@
+{
+  "id": "shared-transition/rep-live-rauno-copy",
+  "category": "shared-transition",
+  "name": "Copy & Paste",
+  "zhName": "跟手复制粘贴",
+  "summary": "点左图吸取跟随光标的缩略图，再点右侧将它放大贴入。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Copy & Paste",
+    "upstreamUrl": "https://rauno.me/craft/copy-paste",
+    "license": "Recreation",
+    "notes": "实测先收缩跟手再展开，独立实现页面内部拷贝，不读写系统剪贴板。替代照片：https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["motion"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "assets/hills.jpg"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "input/rep-live-rauno-vanish",
+  "category": "input",
+  "name": "Vanish Input",
+  "zhName": "粒子消散输入框",
+  "summary": "输入文字后按回车，字符从右向左逐步解体并复位。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Vanish Input",
+    "upstreamUrl": "https://rauno.me/craft/vanish-input",
+    "license": "Recreation",
+    "notes": "实测输入文字变透明且由画布消散，粒子采样和速度为独立推断。仅触发本地回调，不发送搜索请求。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "slider/rep-live-rauno-graph",
+  "category": "slider",
+  "name": "Graph Slider",
+  "zhName": "曲线时间游标",
+  "summary": "沿曲线移动时间游标，指针、读数和已选区域同步更新。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "ai-video"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Graph Slider",
+    "upstreamUrl": "https://rauno.me/craft/graph-slider",
+    "license": "Recreation",
+    "notes": "依据原型的路径长度映射独立构造示意折线。默认线形仅展示交互，可传入自有曲线，不是业务测量值。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}
