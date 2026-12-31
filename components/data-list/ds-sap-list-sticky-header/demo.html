@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / List Sticky Header</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="scrollContainer">
+        <ui5-title size="H3" class="heading">Scroll down to see the sticky header in action</ui5-title>
+        <ui5-list header-text="Sticky Header" sticky-header>
+            <ui5-li icon="nutrition-activity" description="Tropical plant with an edible fruit" additional-text="In-stock"
+              additional-text-state="Positive">Pineapple</ui5-li>
+            <ui5-li icon="nutrition-activity" description="Occurs between red and yellow" additional-text="Expires"
+              additional-text-state="Critical">Orange</ui5-li>
+            <ui5-li icon="nutrition-activity" description="The yellow lengthy fruit" additional-text="Re-stock"
+              additional-text-state="Information">Blueberry</ui5-li>
+            <ui5-li icon="nutrition-activity" description="The tropical stone fruit" additional-text="Re-stock"
+              additional-text-state="Negative">Mango</ui5-li>
+            <ui5-li icon="nutrition-activity" description="A sweet red or green pomaceous fruit" additional-text="In-stock"
+              additional-text-state="Positive">Apple</ui5-li>
+            <ui5-li icon="nutrition-activity" description="A long curved fruit with soft sweet flesh" additional-text="Expires"
+              additional-text-state="Critical">Banana</ui5-li>
+            <ui5-li icon="nutrition-activity" description="A small red fruit with seeds on the outside" additional-text="In-stock"
+              additional-text-state="Positive">Strawberry</ui5-li>
+            <ui5-li icon="nutrition-activity" description="A small juicy fruit growing in clusters" additional-text="Re-stock"
+              additional-text-state="Information">Grape</ui5-li>
+            <ui5-li icon="nutrition-activity" description="A tropical fruit with orange flesh and black seeds" additional-text="Re-stock"
+              additional-text-state="Negative">Papaya</ui5-li>
+            <ui5-li icon="nutrition-activity" description="A small brown fruit with bright green flesh" additional-text="In-stock"
+              additional-text-state="Positive">Kiwi</ui5-li>
+        </ui5-list>
+    </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

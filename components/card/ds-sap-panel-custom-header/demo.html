@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Panel Custom Header</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><style>
+    .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+</style>
+
+
+
+
+        <ui5-panel accessible-name="Countries">
+
+            <div slot="header" class="header">
+                <ui5-title level="H4">Countries</ui5-title>
+                <div>
+                    <ui5-button design="Emphasized">Add</ui5-button>
+                    <ui5-button design="Negative">Remove</ui5-button>
+                    <ui5-button>Edit</ui5-button>
+                </div>
+            </div>
+
+            <ui5-title level="H5">Heading!</ui5-title>
+            <ui5-label>
+                Aute ullamco officia fugiat culpa do tempor tempor aute excepteur magna.
+                Quis velit adipisicing excepteur do eu duis elit. Sunt ea pariatur nulla est laborum proident sunt labore
+                commodo Lorem laboris nisi Lorem.
+                Aute ullamco officia fugiat culpa do tempor tempor aute excepteur magna.
+                Quis velit adipisicing excepteur do eu duis elit. Sunt ea pariatur nulla est laborum proident sunt labore
+                commodo Lorem laboris nisi Lorem.
+            </ui5-label>
+        </ui5-panel></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

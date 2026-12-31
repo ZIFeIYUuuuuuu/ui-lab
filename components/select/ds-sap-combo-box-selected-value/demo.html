@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Combo Box Selected Value</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-combobox id="country-combo" placeholder="Select a country" selected-value="DE">
+		<ui5-cb-item text="Austria" value="AT"></ui5-cb-item>
+		<ui5-cb-item text="Belgium" value="BE"></ui5-cb-item>
+		<ui5-cb-item text="France" value="FR"></ui5-cb-item>
+		<ui5-cb-item text="Germany" value="DE"></ui5-cb-item>
+		<ui5-cb-item text="Italy" value="IT"></ui5-cb-item>
+		<ui5-cb-item text="Spain" value="ES"></ui5-cb-item>
+	</ui5-combobox>
+
+	<div id="output" style="margin-top: 1rem; font-family: var(--sapFontFamily); color: var(--sapTextColor);">
+		Selected value: <strong id="selected-value">DE</strong>
+	</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

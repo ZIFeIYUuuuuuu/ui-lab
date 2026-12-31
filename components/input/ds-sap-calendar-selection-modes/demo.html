@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Calendar Selection Modes</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div style="display: grid; grid-template-columns: 1fr; row-gap: 1rem;">
+        <ui5-title level="H5">Single</ui5-title>
+        <ui5-calendar selection-mode="Single"></ui5-calendar>
+        <ui5-title level="H5">Multiple</ui5-title>
+        <ui5-calendar selection-mode="Multiple"></ui5-calendar>
+        <ui5-title level="H5">Range</ui5-title>
+        <ui5-calendar selection-mode="Range"></ui5-calendar>
+    </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

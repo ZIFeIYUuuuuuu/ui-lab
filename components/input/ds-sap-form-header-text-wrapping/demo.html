@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Form Header Text Wrapping</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="container" style="max-width: 1500px; width: 300px; overflow-x: auto">
+        <ui5-form class="addressForm" header-text="A very long header title for the form and more">
+            <ui5-form-item>
+                <ui5-label slot="labelContent" show-colon>Name</ui5-label>
+                <ui5-text class="text">Red Point Stores</ui5-text>
+            </ui5-form-item>
+
+            <ui5-form-item>
+                <ui5-label slot="labelContent" show-colon>ZIP Code/City</ui5-label>
+                <ui5-text class="text">411 Maintown</ui5-text>
+            </ui5-form-item>
+
+            <ui5-form-item>
+                <ui5-label slot="labelContent" show-colon>Street</ui5-label>
+                <ui5-text class="text">Main St 1618</ui5-text>
+            </ui5-form-item>
+
+            <ui5-form-item>
+                <ui5-label slot="labelContent" show-colon>Country</ui5-label>
+                <ui5-text class="text">Germany</ui5-text>
+            </ui5-form-item>
+        </ui5-form>
+    </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

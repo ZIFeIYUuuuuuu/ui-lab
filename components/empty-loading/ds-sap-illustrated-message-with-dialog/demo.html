@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Illustrated Message With Dialog</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-button id="openDialogButton">Open Dialog</ui5-button>
+    <ui5-dialog id="hello-dialog" header-text="Error">
+        <ui5-illustrated-message name="UnableToLoad"></ui5-illustrated-message>
+        <ui5-bar design="Footer" slot="footer">
+            <ui5-button id="closeDialogButton" design="Emphasized" slot="endContent">Close</ui5-button>
+        </ui5-bar>
+    </ui5-dialog></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

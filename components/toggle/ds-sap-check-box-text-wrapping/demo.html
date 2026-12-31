@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Check Box Text Wrapping</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-checkbox
+        text="Truncating text when 'wrapping-type=None' set and some long text."
+        style="width:200px;"
+        wrapping-type="None"
+    ></ui5-checkbox>
+
+    <br>
+
+    <ui5-checkbox
+        checked
+        text="Wrapping text when the components is with its default 'wrapping-type=Normal' and some long text."
+        style="width:200px;"
+    ></ui5-checkbox></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

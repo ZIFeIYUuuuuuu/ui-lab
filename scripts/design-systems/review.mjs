@@ -15,6 +15,7 @@ const planFile = path.join(home, "selected-" + key + ".json");
 const chosenRoot = "scripts/design-systems/verified";
 const ledger = path.join(chosenRoot, key + ".json");
 const current = new Map();
+const candidates = new Set(catalog.selection.map(entry=>entry.manifest.id));
 const seenScreens = new Map();
 const exactExamples = new Set();
 const definitions = new Map();
@@ -40,7 +41,7 @@ for (const version of passes.split(",")) {
   for (const row of records(version)) {
     if (["card", "embed", "narrow"].some((mode) => !row.modes[mode]))
       throw Error("Incomplete evidence " + row.id);
-    reviewed.set(row.id, { ...row, version });
+    if(candidates.has(row.id))reviewed.set(row.id, { ...row, version });
   }
 }
 for (const row of records("opened"))

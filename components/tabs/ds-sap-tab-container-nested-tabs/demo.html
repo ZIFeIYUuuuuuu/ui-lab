@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Tab Container Nested Tabs</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-tabcontainer>
+	<ui5-tab text="Notes">
+		Notes go here ...
+	</ui5-tab>
+	<ui5-tab text="Products">
+		Products go here ...
+		<ui5-tab slot="items" text="Computers">
+			Computers go here ...
+			<ui5-tab slot="items" text="Laptops" selected>
+				Laptops go here ...
+			</ui5-tab>
+			<ui5-tab slot="items" text="Desktops">
+				<ui5-tab slot="items" text="Work Stations">
+					Work Stations go here ...
+				</ui5-tab>
+				<ui5-tab slot="items" text="Game Stations">
+					Game Stations go here ...
+				</ui5-tab>
+				Desktops go here ...
+			</ui5-tab>
+		</ui5-tab>
+		<ui5-tab text="Phones" slot="items">
+			<ui5-tab text="Smartphones" slot="items">
+				Smartphones go here ...
+			</ui5-tab>
+			<ui5-tab text="Tablets" slot="items">
+				Tablets go here ...
+			</ui5-tab>
+			Phones go here ...
+		</ui5-tab>
+	</ui5-tab>
+	<ui5-tab text="Orders">
+		Orders go here ...
+		<ui5-tab slot="items" text="Attachments">
+			Order attachments go here ...
+		</ui5-tab>
+	</ui5-tab>
+</ui5-tabcontainer></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

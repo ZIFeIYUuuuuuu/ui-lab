@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Toolbar Never Overflowing Items</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-toolbar>
+    <ui5-toolbar-button icon="employee" text="add" overflow-priority="NeverOverflow"></ui5-toolbar-button>
+    <ui5-toolbar-button icon="employee" text="decline" overflow-priority="NeverOverflow"></ui5-toolbar-button>
+    <ui5-toolbar-button icon="employee" text="Add people" overflow-priority="NeverOverflow"></ui5-toolbar-button>
+    <ui5-toolbar-button icon="employee" text="Call me later" overflow-priority="NeverOverflow"></ui5-toolbar-button>
+</ui5-toolbar></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

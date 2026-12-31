@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / List Group Headers</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-list selection-mode="Multiple">
+        <ui5-li-group header-text="Front End Developers">
+            <ui5-li icon="navigation-right-arrow" icon-end>Jennifer
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/woman_avatar_3.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+            <ui5-li icon="navigation-right-arrow" icon-end>Lora
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/woman_avatar_4.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+            <ui5-li icon="navigation-right-arrow" icon-end>Carlotta
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/woman_avatar_5.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+        </ui5-li-group>
+
+        <ui5-li-group header-text="Back End Developers">
+            <ui5-li icon="navigation-right-arrow" icon-end>Clark
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/man_avatar_1.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+            <ui5-li icon="navigation-right-arrow" icon-end>Ellen
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/woman_avatar_1.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+            <ui5-li icon="navigation-right-arrow" icon-end>Adam
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/man_avatar_2.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+        </ui5-li-group>
+
+        <ui5-li-group>
+            <div style="width: '100%'; display: flex; justify-content:space-between; align-items:center;" slot="header">
+                <span>Back End Developers</span>
+                <ui5-icon name="navigation-right-arrow"></ui5-icon>
+            </div>
+            <ui5-li icon="navigation-right-arrow" icon-end>Ellen
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/woman_avatar_1.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+            <ui5-li icon="navigation-right-arrow" icon-end>Adam
+                <ui5-avatar slot="image" shape="Square">
+                    <img src="./assets/avatars/man_avatar_2.png" alt="Woman image">
+                </ui5-avatar>
+            </ui5-li>
+        </ui5-li-group>
+    </ui5-list></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

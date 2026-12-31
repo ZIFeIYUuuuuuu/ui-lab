@@ -22,7 +22,8 @@ function prepareSap(root, accept, skip) {
   for (const local of samples) {
     const file = origin + local;
     const [, family, example] = local.split("/");
-    const detail = example.startsWith(family) ? example.slice(family.length) || "Basic" : example;
+    const detail = local === "main/Select/Selection/sample.html" ? "SelectedValue" :
+      example.startsWith(family) ? example.slice(family.length) || "Basic" : example;
     if (
       reject.test(detail) ||
       /^(?:ProductSwitch|BarcodeScannerDialog|Icon|AvatarBadge|ProgressIndicator|UserMenu|UploadCollection)$/.test(
@@ -82,11 +83,11 @@ function prepareSap(root, accept, skip) {
           return "./assets/" + name;
         },
       );
-    const markup = localize(body);
+    let markup = localize(body);
     let code = localize(source).replaceAll("Assets-fetch.js", "Assets.js");
     const use = new Set();
     if (
-      /<(ui5-(?:date-picker|datetime-picker|time-picker|step-input|numeric-input|date-range-picker|calendar|view-settings-dialog|tabcontainer|dynamic-date-range))\b/.test(
+      /<(ui5-(?:date-picker|datetime-picker|time-picker|step-input|numeric-input|date-?range-picker|calendar|view-settings-dialog|tabcontainer|dynamic-date-range))\b/.test(
         markup,
       ) &&
       !code.includes("/Assets.js")
@@ -107,7 +108,11 @@ function prepareSap(root, accept, skip) {
         );
     if (local === "main/Form/HeaderTextWrapping/sample.html" && !markup.includes('id="slider"'))
       code = code.split("const slider =")[0].trimEnd();
-    if (local === "main/Table/Selection/sample.html") use.add("@ui5/webcomponents/dist/RadioButton.js");
+    if (local === "main/Table/Selection/sample.html") {
+      use.add("@ui5/webcomponents/dist/RadioButton.js");
+      markup='<template id="table-example">'+markup+'</template>';
+      code=code.replace('const selectionFeature =', 'await Promise.all(["ui5-table", "ui5-table-selection", "ui5-table-row"].map(name => customElements.whenDefined(name)));\nconst template = document.getElementById("table-example");\ntemplate.replaceWith(template.content.cloneNode(true));\nconst selectionFeature =');
+    }
     if (use.size)
       code = Array.from(use, (module) => 'import "' + module + '";').join("\n") + "\n" + code;
     css = localize(css);

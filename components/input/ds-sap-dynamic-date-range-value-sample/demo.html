@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Dynamic Date Range Value Sample</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-dynamic-date-range id="dynamicDateRange"
+		options="TODAY, TOMORROW, YESTERDAY, DATE, DATERANGE, LASTDAYS, NEXTDAYS, LASTWEEKS, NEXTWEEKS, LASTMONTHS, NEXTMONTHS, LASTQUARTERS, NEXTQUARTERS, LASTYEARS, NEXTYEARS"></ui5-dynamic-date-range>
+
+	<div style="margin-top: 20px;">
+		<label for="selectedValue">Selected Value:</label>
+		<input id="selectedValue" type="text" readonly style="width: 300px;">
+
+		<label for="convertedDates" style="margin-left: 20px;">Converted Dates:</label>
+		<input id="convertedDates" type="text" readonly style="width: 300px;">
+	</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

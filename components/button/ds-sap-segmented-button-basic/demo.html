@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Segmented Button Basic</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-segmented-button accessible-name="Font style">
+        <ui5-segmented-button-item tooltip="Bold" icon="bold-text" selected></ui5-segmented-button-item>
+        <ui5-segmented-button-item tooltip="Underline" icon="underline-text"></ui5-segmented-button-item>
+        <ui5-segmented-button-item tooltip="Italic" icon="italic-text"></ui5-segmented-button-item>
+    </ui5-segmented-button>
+
+    <br><br>
+
+    <ui5-segmented-button accessible-name="Map style">
+        <ui5-segmented-button-item>Map</ui5-segmented-button-item>
+        <ui5-segmented-button-item selected>Satellite</ui5-segmented-button-item>
+        <ui5-segmented-button-item>Terrain</ui5-segmented-button-item>
+    </ui5-segmented-button></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

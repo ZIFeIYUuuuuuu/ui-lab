@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Side Navigation Unselectable Parent Items</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-side-navigation>
+		<ui5-side-navigation-item text="Home" icon="home"></ui5-side-navigation-item>
+		<ui5-side-navigation-item text="People" expanded icon="group" unselectable>
+			<ui5-side-navigation-sub-item text="From My Team"></ui5-side-navigation-sub-item>
+			<ui5-side-navigation-sub-item text="From Other Teams"></ui5-side-navigation-sub-item>
+		</ui5-side-navigation-item>
+		<ui5-side-navigation-item text="Locations" icon="locate-me" unselectable>
+			<ui5-side-navigation-sub-item text="Office"></ui5-side-navigation-sub-item>
+			<ui5-side-navigation-sub-item text="Home"></ui5-side-navigation-sub-item>
+		</ui5-side-navigation-item>
+		<ui5-side-navigation-item slot="fixedItems" text="History" expanded icon="history" unselectable>
+			<ui5-side-navigation-sub-item text="Today"></ui5-side-navigation-sub-item>
+			<ui5-side-navigation-sub-item text="Yesterday"></ui5-side-navigation-sub-item>
+		</ui5-side-navigation-item>
+	</ui5-side-navigation></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

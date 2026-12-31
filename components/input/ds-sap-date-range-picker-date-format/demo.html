@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Date Range Picker Date Format</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-daterange-picker
+        value="2024-02-07 - 2024-02-10"
+        value-format="yyyy-MM-dd"
+        display-format="yyyy-MM-dd"
+    >
+    </ui5-daterange-picker>
+
+    <ui5-daterange-picker
+        value="06/02/2024 - 12/02/2024"
+        value-format="dd/MM/yyyy"
+        display-format="dd/MM/yyyy"
+    >
+    </ui5-daterange-picker>
+
+    <ui5-daterange-picker
+        value="02/2024 - 07/2024"
+        value-format="MM/yyyy"
+        display-format="MM/yyyy"
+    >
+    </ui5-daterange-picker>
+
+    <ui5-daterange-picker
+        value="2024 - 2028"
+        value-format="yyyy"
+        display-format="yyyy"
+    >
+    </ui5-daterange-picker>
+
+    <ui5-daterange-picker
+        value-format="long"
+        display-format="long"
+        value="March 31, 2023 - April 9, 2023"
+    >
+    </ui5-daterange-picker></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

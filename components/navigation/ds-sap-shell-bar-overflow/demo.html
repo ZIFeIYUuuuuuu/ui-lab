@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Shell Bar Overflow</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-popover id="popover" placement="Bottom" horizontal-align="End">
+        <div id="popover-content" style="padding: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem;"></div>
+    </ui5-popover>
+
+    <div id="container">
+        <ui5-shellbar id="shellbar" show-notifications>
+            <ui5-button icon="menu2" slot="startButton"></ui5-button>
+            <ui5-shellbar-branding slot="branding">
+                Product
+                <img slot="logo" src="./assets/sap-logo-svg.svg" />
+            </ui5-shellbar-branding>
+
+
+            <ui5-text slot="content" data-hide-order="1">Customer Rainbird</ui5-text>
+            <ui5-tag slot="content" design="Set2" color-scheme="4">
+                <ui5-icon slot="icon" name="example"></ui5-icon>
+                Development - System 1
+            </ui5-tag>
+
+            <ui5-shellbar-item icon="sys-help" text="Help"></ui5-shellbar-item>
+
+            <ui5-avatar slot="profile">
+                <img src="./assets/avatars/man_avatar_3.png" />
+            </ui5-avatar>
+        </ui5-shellbar>
+    </div>
+
+    <br>
+    <ui5-label for="slider" show-colon>Resize</ui5-label>
+    <ui5-slider id="slider" min="30" max="100" value="100" label-interval="0" show-tooltip></ui5-slider></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

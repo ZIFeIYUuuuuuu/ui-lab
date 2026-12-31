@@ -1,0 +1,33 @@
+{
+  "id": "badge-avatar/ds-sap-tokenizer-multi-line",
+  "category": "badge-avatar",
+  "name": "Tokenizer Multi Line",
+  "zhName": "词条集合 · Multi Line",
+  "summary": "在独立画布中体验词条集合的Multi Line，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SAP Fiori · Tokenizer Multi Line",
+    "upstreamUrl": "https://github.com/SAP/ui5-webcomponents/blob/8d4ef22476fb651250b98a37741bf0753c40e091/packages/website/docs/_samples/main/Tokenizer/MultiLine/sample.html",
+    "license": "Apache-2.0",
+    "notes": "SAP UI5 官网 HTML 示例，逐模块引入 Web Components。保留交互脚本，去除网站编辑器标记，按需改用本地静态素材与语言包。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@ui5/webcomponents"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}
