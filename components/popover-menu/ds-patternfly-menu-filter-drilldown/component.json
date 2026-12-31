@@ -1,0 +1,37 @@
+{
+  "id": "popover-menu/ds-patternfly-menu-filter-drilldown",
+  "category": "popover-menu",
+  "name": "Menu Filter Drilldown",
+  "zhName": "菜单 · Filter Drilldown",
+  "summary": "在独立画布中体验菜单的Filter Drilldown，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "PatternFly · Menu Filter Drilldown",
+    "upstreamUrl": "https://github.com/patternfly/patternfly-react/blob/e0fedb748b45c72799a8806150657a383f43cf0a/packages/react-core/src/components/Menu/examples/MenuFilterDrilldown.tsx",
+    "license": "MIT",
+    "notes": "取自 patternfly/patternfly-react 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@patternfly/patternfly",
+      "@patternfly/react-core",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-system="material" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Material 3 / Menu Submenus</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><span style="position: relative">
+  <md-filled-button id="usage-submenu-anchor">
+    Menu with Submenus
+  </md-filled-button>
+
+  <md-menu has-overflow id="usage-submenu" anchor="usage-submenu-anchor">
+    <md-sub-menu>
+      <md-menu-item slot="item">
+      <div slot="headline">Fruits with A</div>
+
+        <md-icon slot="end">arrow_right</md-icon>
+      </md-menu-item>
+
+      <md-menu slot="menu">
+        <md-menu-item>
+          <div slot="headline">Apricot</div>
+        </md-menu-item>
+        <md-menu-item>
+          <div slot="headline">Avocado</div>
+        </md-menu-item>
+
+
+        <md-sub-menu
+            menu-corner="start-end"
+            anchor-corner="start-start">
+          <md-menu-item slot="item">
+            <div slot="headline">Apples</div>
+
+            <md-icon slot="start">
+              arrow_left
+            </md-icon>
+          </md-menu-item>
+          <md-menu slot="menu">
+            <md-menu-item>
+              <div slot="headline">Fuji</div>
+            </md-menu-item>
+            <md-menu-item>
+              <div slot="headline" style="white-space: nowrap;">Granny Smith</div>
+            </md-menu-item>
+            <md-menu-item>
+              <div slot="headline" style="white-space: nowrap;">Red Delicious</div>
+            </md-menu-item>
+          </md-menu>
+
+        </md-sub-menu>
+      </md-menu>
+    </md-sub-menu>
+
+    <md-menu-item>
+      <div slot="headline">Banana</div>
+    </md-menu-item>
+    <md-menu-item>
+      <div slot="headline">Cucumber</div>
+    </md-menu-item>
+  </md-menu>
+</span></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

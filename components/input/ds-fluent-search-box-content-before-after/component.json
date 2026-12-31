@@ -1,0 +1,43 @@
+{
+  "id": "input/ds-fluent-search-box-content-before-after",
+  "category": "input",
+  "name": "Search Box Content Before After",
+  "zhName": "搜索框 · Content Before After",
+  "summary": "检查搜索框的Content Before After，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Search Box Content Before After",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-search/stories/src/SearchBox/SearchBoxContentBeforeAfter.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-button",
+      "@fluentui/react-field",
+      "@fluentui/react-icons",
+      "@fluentui/react-provider",
+      "@fluentui/react-search",
+      "@fluentui/react-text",
+      "@fluentui/react-theme",
+      "@griffel/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

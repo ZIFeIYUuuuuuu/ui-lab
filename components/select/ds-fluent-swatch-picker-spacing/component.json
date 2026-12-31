@@ -1,0 +1,39 @@
+{
+  "id": "select/ds-fluent-swatch-picker-spacing",
+  "category": "select",
+  "name": "Swatch Picker Spacing",
+  "zhName": "色样选择 · Spacing",
+  "summary": "检查色样选择的Spacing，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Swatch Picker Spacing",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-swatch-picker/stories/src/SwatchPicker/SwatchPickerSpacing.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-provider",
+      "@fluentui/react-swatch-picker",
+      "@fluentui/react-theme",
+      "@griffel/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

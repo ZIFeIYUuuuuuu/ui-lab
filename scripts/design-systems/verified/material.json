@@ -1,0 +1,321 @@
+{
+  "system": "material",
+  "source": "material-components/material-web",
+  "revision": "86a9ab8b346eb38c333f1fa81d870ef52587fc12",
+  "candidates": 54,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-material-chip-group-assist-chip",
+      "implementation": "d919a5f8db527c68d1fa685cad3b1bd238b0debcf82fdbffc28f63ffd153f4e2",
+      "visual": "39c85c7aaa0ab656b938041acff52d2e7351ecbe143b310e74c309e893f288a0",
+      "mode": "exercised",
+      "file": "docs/components/chip.md#L216"
+    },
+    {
+      "id": "badge-avatar/ds-material-chip-group-chip-sets",
+      "implementation": "c9a168553dc115b9374d6b13faf1194b0c4fbedfc13e295b9412fd55e4cedbec",
+      "visual": "cac76c16b247890cb998faefecf67e67ebc20833238fe2e32ab7cb53ed1831e6",
+      "mode": "observed",
+      "file": "docs/components/chip.md#L107"
+    },
+    {
+      "id": "badge-avatar/ds-material-chip-group-filter-chip",
+      "implementation": "0e6702dc985eea844414b0604005e0ec3a52a005ff670960aebe7144ab506bb0",
+      "visual": "9ffc57e35b0e1468b8da831ab7ba64b0f0507e153da6b8d7b3826e290304efad",
+      "mode": "observed",
+      "file": "docs/components/chip.md#L242"
+    },
+    {
+      "id": "badge-avatar/ds-material-chip-group-removable",
+      "implementation": "4883bc3858cc7238a127c012d9b55310466fa91cfe8c4f4cb19a89d31ed6ee20",
+      "visual": "61a9c74287ee0b0c3bf1d1dad4dce0a094f0b27da0fb2ffb7f9b6aeb4851ad3a",
+      "mode": "observed",
+      "file": "docs/components/chip.md#L263"
+    },
+    {
+      "id": "badge-avatar/ds-material-chip-group-remove-only",
+      "implementation": "866e860105ef6a6f33bed789f309e2fce7602445cf18608a24705cb77793a11b",
+      "visual": "93dfd2cb01fdb1a80a432b044306ecb5215e061dc8b20a15a932427f68bac923",
+      "mode": "presentation",
+      "file": "docs/components/chip.md#L314"
+    },
+    {
+      "id": "badge-avatar/ds-material-chip-group-suggestion-chip",
+      "implementation": "9e4ad40d38511befeb18bc333dec69edc47789acfb142e7f00025b40a9e4b6ef",
+      "visual": "d5bb335fa4c26532de71e4b3e93254142ea54221e4ec739bee0a005c4a79d602",
+      "mode": "exercised",
+      "file": "docs/components/chip.md#L336"
+    },
+    {
+      "id": "badge-avatar/ds-material-chip-group-usage",
+      "implementation": "137c99504b7acb3a54ae58ce9834fde9870f44a5b902f7b8fd2dfa1d134fd3db",
+      "visual": "1185c6ca8621840604a1519816ff6c09f2399390b9c31752a437895d043194e0",
+      "mode": "exercised",
+      "file": "docs/components/chip.md#L85"
+    },
+    {
+      "id": "button/ds-material-fab-extended",
+      "implementation": "a3eeed7ec21b843dabf6840b176da7d9843cbb2bba7f1895e6de13cc9d74dd86",
+      "visual": "62dd2cfff2bd476e37044eccb661cd4e1e94b7e6275636feb2c6cd3564a6bdd5",
+      "mode": "exercised",
+      "file": "docs/components/fab.md#L180"
+    },
+    {
+      "id": "button/ds-material-fab-usage",
+      "implementation": "72380ec9ca2810ff24bca92c2d56ee5b8de635d08dc044c341f8987c8236d14f",
+      "visual": "dd8c31006e6ec19d1ab92026def8c71db00549635692f8d524bd21cd82fea0f0",
+      "mode": "exercised",
+      "file": "docs/components/fab.md#L106"
+    },
+    {
+      "id": "button/ds-material-icon-button-icon-button",
+      "implementation": "26817f9e6338a25cc750fd9c6ee08f57160eb546d08651d0156951bc94ff1247",
+      "visual": "eabcba005b38b1850da7d8671a2a8cccc479cc8f251a116eabe447c888417ba0",
+      "mode": "exercised",
+      "file": "docs/components/icon-button.md#L239"
+    },
+    {
+      "id": "button/ds-material-icon-button-toggle",
+      "implementation": "15d14291e2e0a221a264551aab37cdaa28b9f8907d093155021c926cce2834f0",
+      "visual": "abe7b4cddccb96a689c8e3534ca95e6157ddf06be9cb1873a5d13f442108d9b0",
+      "mode": "observed",
+      "file": "docs/components/icon-button.md#L134"
+    },
+    {
+      "id": "button/ds-material-icon-button-usage",
+      "implementation": "5cefc60693cece7727bb9f4d903f4889d03d8a9c91a4edf2a8f83fa5a918c212",
+      "visual": "3c962ac071e2d300cfb892826df9e7ed7fa895aa504cd629deb4dbc4c6136df3",
+      "mode": "exercised",
+      "file": "docs/components/icon-button.md#L87"
+    },
+    {
+      "id": "card/ds-material-ripple-unbounded",
+      "implementation": "a491733a5c96a03ae15144c5025eaed59e583046ca2ce8021f2950c1a3f7e234",
+      "visual": "890c733b0b99f3d6f0e15252b942dbc64e466275dee09a8b5429d5a9d9c48f9c",
+      "mode": "exercised",
+      "file": "docs/components/ripple.md#L150"
+    },
+    {
+      "id": "data-list/ds-material-list-icon-items",
+      "implementation": "b0b1fc4c4f0c2032d310784b66832f16884b7a2c0d2db8b153e63a36e9bd602b",
+      "visual": "374928b8861a78890c5929a1507858f52dc2623a1e92529477accff6465dc420",
+      "mode": "presentation",
+      "file": "docs/components/list.md#L112"
+    },
+    {
+      "id": "input/ds-material-text-field-character-counter",
+      "implementation": "ade1557dbfeee6af831f19317000f3ba0184e97d3918937d3c8ecf1aa04d3902",
+      "visual": "7c5e879ffb514839ac7e7e9f41d5fdb4526de71b57d10051d0616ae519984f37",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L312"
+    },
+    {
+      "id": "input/ds-material-text-field-constraint-validation",
+      "implementation": "4fe192ba27a928cc96b7db4142c898733e46792ab9d3fd28bd7474fd20c2bcb7",
+      "visual": "60354e52add081eb57fd006fc5dcb7c54134f185e716f03b4ffcae4f3903e25d",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L333"
+    },
+    {
+      "id": "input/ds-material-text-field-input-type",
+      "implementation": "c5792e7621b1d4ef98472122b68ea765a78a083cb6f96ce899453fb1685d0e4d",
+      "visual": "ff2db3a6d43f2d38faad82eaa74cb8e947831ffbd9537fdbbed9e075775333a9",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L114"
+    },
+    {
+      "id": "input/ds-material-text-field-labels",
+      "implementation": "f3e006488490a96933f48a21df83cb59c2c1815a396afda3567689fda305ef90",
+      "visual": "73984d659d0159d9a4039f4b39e4e78b5266e7c1c9a657bbd39dd51f4857b8ef",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L141"
+    },
+    {
+      "id": "input/ds-material-text-field-manual-validation",
+      "implementation": "328237fedfd77f2ca706acf78a2240c5706408eef4f326fadc8ce0a5ddf91cb9",
+      "visual": "26a5ba01fbd8b3584420953dc5deffd9dcf0bbdbd9d8318c33487451b29e7787",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L369"
+    },
+    {
+      "id": "input/ds-material-text-field-prefix-and-suffix",
+      "implementation": "20612fd6c3bd9023f60b223f96102c3e9779218aedbb2e2b912cc9a4f6247e4a",
+      "visual": "2836d6b6e0f38296b332f6f62ca55c534ab5232b1c2fddf9040c6e549dbe7400",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L258"
+    },
+    {
+      "id": "input/ds-material-text-field-supporting-text",
+      "implementation": "e5810fc24c404c7a11ed7eba32385135b7c07b0600f2c750766a73d272fa5ff5",
+      "visual": "234ab3674cfa5ce436c1edf4711f1cd05728041a13cb3d6e64da9f8a3677edad",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L285"
+    },
+    {
+      "id": "input/ds-material-text-field-textarea",
+      "implementation": "168b556f5325275924f59c305f3c2e89f5be78bd8f2ed15b1130def73be00ff5",
+      "visual": "341ddb867788be747c39586d026de36fca9ac7de9e65a46c411080197825656b",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L173"
+    },
+    {
+      "id": "input/ds-material-text-field-usage",
+      "implementation": "3f9cacae13b86556ecd70fa9de17609cea90e017aad46ee177d4c2b7a2f82bfe",
+      "visual": "e40726353338db80b1feebe3e8e1d72a4e90c59478a168a885184719b94e9dcb",
+      "mode": "exercised",
+      "file": "docs/components/text-field.md#L76"
+    },
+    {
+      "id": "popover-menu/ds-material-menu-document-positioned-menus",
+      "implementation": "ef1ec1b6e120a92fef5698db3e201be2a19f46df924ebc2d5df9948a43109334",
+      "visual": "3efd44bf5c05781acfcd42fce5cbfc1deb0728f23fad3b70a361318fbba3ddad",
+      "mode": "observed",
+      "file": "docs/components/menu.md#L353"
+    },
+    {
+      "id": "popover-menu/ds-material-menu-fixed-positioned-menus",
+      "implementation": "10a54656dfa18392e8f806130f8eb236cd82751be00859242251742d26a7a030",
+      "visual": "207dcf7108c4a05aef37707aaab03fbeed309555625a253268aa6c0541eab269",
+      "mode": "observed",
+      "file": "docs/components/menu.md#L295"
+    },
+    {
+      "id": "popover-menu/ds-material-menu-popover-positioned-menus",
+      "implementation": "92479ca622aae2d1632b40c62c4035c00adee45b4795d5dd209bc1a4804bd3c1",
+      "visual": "d595d479be80e7270ff94fcdec9a44ac950c3abfadf7f8ee7da984b447bc85bf",
+      "mode": "observed",
+      "file": "docs/components/menu.md#L248"
+    },
+    {
+      "id": "popover-menu/ds-material-menu-submenus",
+      "implementation": "fc9729c1edbba3e15603fca03ea462278ffa137e276e459930f73151198da191",
+      "visual": "c97d2005563d9e6c0891820c35358f3a418e1367a28ad63792217b188c3a7c4c",
+      "mode": "observed",
+      "file": "docs/components/menu.md#L151"
+    },
+    {
+      "id": "popover-menu/ds-material-menu-usage",
+      "implementation": "fb6312307c022423fc981ca80ee45153868a4c95196ff93caaef00ac44fada35",
+      "visual": "56c91e0128d0f648c5259f3522f6e27581b58d1066bee74bac90c350fea11bed",
+      "mode": "observed",
+      "file": "docs/components/menu.md#L82"
+    },
+    {
+      "id": "select/ds-material-select-required-select",
+      "implementation": "accb7fd7bf8db767490ad42021e19a2ea22adc14242316d87fafd14c3d093ecc",
+      "visual": "d6e0e1df783d8842468f32c89bc47c5f7b2775ace1c981eb149522417644dc88",
+      "mode": "presentation",
+      "file": "docs/components/select.md#L84"
+    },
+    {
+      "id": "select/ds-material-select-usage",
+      "implementation": "6adcb49973facaa90c41dbb8bfc778ebc7adb1cf209e860fb828259555d7f84a",
+      "visual": "b904171decc7646b5f858a95a85f39532b78bfad48cbf65c343e06358d5b3631",
+      "mode": "presentation",
+      "file": "docs/components/select.md#L58"
+    },
+    {
+      "id": "slider/ds-material-slider-continuous",
+      "implementation": "fc96b7ac43e5df112039b4ce900c08d00cd05153c0f1a6932866dd849f23960c",
+      "visual": "585571fa49616b11d843be51104542b9f3bfdfa0bc3d9ff21aeeee8ae53414d7",
+      "mode": "observed",
+      "file": "docs/components/slider.md#L76"
+    },
+    {
+      "id": "slider/ds-material-slider-discrete",
+      "implementation": "c4aae6cf956ef4bf73d2e6a846b0c49d97e81d63ef885248ea1e50913db31312",
+      "visual": "f808dad41fe27deadcc25405fa85dfa2cffb07c9801a4be7b1e1f55b003e0e36",
+      "mode": "observed",
+      "file": "docs/components/slider.md#L85"
+    },
+    {
+      "id": "slider/ds-material-slider-range",
+      "implementation": "6f418098165203498e77982672ebd8842165396e21989fb3aa73591ab0c9a0a5",
+      "visual": "420c500af8242213de8f9661c0ce494c9f42c1dda4ce33c751d6795a82b6d1c9",
+      "mode": "observed",
+      "file": "docs/components/slider.md#L94"
+    },
+    {
+      "id": "slider/ds-material-slider-usage",
+      "implementation": "69c8617ebceace0265b6bd8f110e44d7a1f4d79ebe99f8e357c9e48db0bc76f2",
+      "visual": "4749a7db3cf2fc03dcb68c093809d10b4620d0efa24bd703039243ac657ff5e2",
+      "mode": "observed",
+      "file": "docs/components/slider.md#L66"
+    },
+    {
+      "id": "tabs/ds-material-tabs-inline-icons",
+      "implementation": "3b75015274eb4b591046b13f7b6abc33190ca8540baa09637db09920eb345638",
+      "visual": "7947fe38256fad238a565bbeca5ffa8ee54ea3d8658b35f9fccbea340ce2fcf9",
+      "mode": "presentation",
+      "file": "docs/components/tabs.md#L188"
+    },
+    {
+      "id": "tabs/ds-material-tabs-selection",
+      "implementation": "7fac89e0f0123ac1e2c4b83287ac14c44d84a2d5e735bcc0cba0afe9bb2984a0",
+      "visual": "2de97d2849f8060a0a7d922d4dc7eb2c6c75a5e598a8a2b313d69f5865156f4c",
+      "mode": "presentation",
+      "file": "docs/components/tabs.md#L92"
+    },
+    {
+      "id": "tabs/ds-material-tabs-tab-panels",
+      "implementation": "a6944743395c4fed2c3d765b5b3f2c8402fb3b5dcb3e41fe8a0e6a47b3667a36",
+      "visual": "6445f67514399a5c0a5083b08eff11c204e6265678da210553611b2fa72a0fd1",
+      "mode": "presentation",
+      "file": "docs/components/tabs.md#L260"
+    },
+    {
+      "id": "tabs/ds-material-tabs-usage",
+      "implementation": "57c9baa26e1810710d8712e6058880edf3a920695c47ac4efd7bbc9c7e67abb9",
+      "visual": "510fff245426fb526497b5461c30f0b8cc26c576bf5b013a2d32649c3e294dab",
+      "mode": "presentation",
+      "file": "docs/components/tabs.md#L74"
+    },
+    {
+      "id": "toggle/ds-material-checkbox-label",
+      "implementation": "e0ad2a978fe69da71dc917265ca2c30a8583c42df056118fc596d5115196a8b6",
+      "visual": "617f3c9c670a7a15e22432efba9fa3afb4de3a3922c744a661f57fdf027865a3",
+      "mode": "observed",
+      "file": "docs/components/checkbox.md#L94"
+    },
+    {
+      "id": "toggle/ds-material-checkbox-usage",
+      "implementation": "7ccc83e09c86ab0b4a78353d935ccb89227a44f85c43f7ec56744bb4bb31da84",
+      "visual": "1dddf8c454a608d6cf56a4c38071ccf03c1591cad00f60c419223533058b79d7",
+      "mode": "observed",
+      "file": "docs/components/checkbox.md#L77"
+    },
+    {
+      "id": "toggle/ds-material-radio-label",
+      "implementation": "c71e3e79868717deacfe0ff820a158be4f63388f0f90a8dcd8fc74492869d99c",
+      "visual": "3254e12eec1ea58dac5d3f09db0b6ce33c09a0ee2528cd4b558f674d9981314b",
+      "mode": "presentation",
+      "file": "docs/components/radio.md#L89"
+    },
+    {
+      "id": "toggle/ds-material-radio-usage",
+      "implementation": "3ed0fba4407674cea241534f174c1f6d2e10fc688c9d7489c455c741f7d08156",
+      "visual": "c739ecd284331c943453be5d8dc0ae9769e67923990f4effaf3026fc6ffd52fa",
+      "mode": "presentation",
+      "file": "docs/components/radio.md#L72"
+    },
+    {
+      "id": "toggle/ds-material-switch-label",
+      "implementation": "f80a4ca6ac259b4050ea7e9199e50ffafa3f8bd772df1619e75812471bf62bb1",
+      "visual": "b4b42d71f84f9c5b433cdd976e2ce3ef654c98225e6373086bd506de3fd7ec80",
+      "mode": "observed",
+      "file": "docs/components/switch.md#L101"
+    },
+    {
+      "id": "toggle/ds-material-switch-usage",
+      "implementation": "09170bcb92063fdbd06f1ce978b39db04ac99a9044564a347ceff70f5863a8bd",
+      "visual": "e355e89b9e0d1458c259182f4f2de31ee43c078a95a4dc10f9f6502568bc3519",
+      "mode": "observed",
+      "file": "docs/components/switch.md#L69"
+    }
+  ]
+}

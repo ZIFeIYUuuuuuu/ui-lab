@@ -1,0 +1,38 @@
+{
+  "id": "input/ds-patternfly-file-upload-custom-preview",
+  "category": "input",
+  "name": "File Upload Custom Preview",
+  "zhName": "文件上传 · Custom Preview",
+  "summary": "检查文件上传的Custom Preview，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "PatternFly · File Upload Custom Preview",
+    "upstreamUrl": "https://github.com/patternfly/patternfly-react/blob/e0fedb748b45c72799a8806150657a383f43cf0a/packages/react-core/src/components/FileUpload/examples/FileUploadCustomPreview.tsx",
+    "license": "MIT",
+    "notes": "取自 patternfly/patternfly-react 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@patternfly/patternfly",
+      "@patternfly/react-core",
+      "@patternfly/react-icons",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

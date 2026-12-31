@@ -1,0 +1,54 @@
+import React from "react";
+import { Fragment, useState } from "react";
+import { Button } from "@patternfly/react-core/dist/esm/components/Button/Button.js";
+import { Modal, ModalVariant } from "@patternfly/react-core/dist/esm/components/Modal/Modal.js";
+import { Wizard } from "@patternfly/react-core/dist/esm/components/Wizard/Wizard.js";
+import { WizardHeader } from "@patternfly/react-core/dist/esm/components/Wizard/WizardHeader.js";
+import { WizardStep } from "@patternfly/react-core/dist/esm/components/Wizard/WizardStep.js";
+export const ModalWithWizard = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const handleModalToggle = (_event) => {
+    setIsModalOpen((prevIsModalOpen) => !prevIsModalOpen);
+  };
+  const handleWizardToggle = () => {
+    setIsModalOpen((prevIsModalOpen) => !prevIsModalOpen);
+  };
+  const numberedSteps = [1, 2, 3, 4].map((stepNumber) => <WizardStep name={`Step ${stepNumber}`} key={`Step ${stepNumber}`} id={`with-wizard-step-${stepNumber}`}>
+      {`Step ${stepNumber}`}
+    </WizardStep>);
+  return <Fragment>
+      <Button variant="primary" onClick={handleModalToggle}>
+        Show wizard modal
+      </Button>
+      <Modal
+    variant={ModalVariant.large}
+    isOpen={isModalOpen}
+    aria-labelledby="modal-wizard-label"
+    aria-describedby="modal-wizard-description"
+  >
+        <Wizard
+    height={400}
+    header={<WizardHeader
+      title="Wizard modal"
+      titleId="modal-wizard-label"
+      description="This is a wizard inside of a modal."
+      descriptionId="modal-wizard-description"
+      onClose={handleWizardToggle}
+      closeButtonAriaLabel="Close wizard"
+    />}
+    onClose={handleWizardToggle}
+  >
+          {numberedSteps}
+          <WizardStep
+    name="Review"
+    id="with-wizard-review-step"
+    footer={{ nextButtonText: "Finish", onNext: handleWizardToggle }}
+  >
+            Review step
+          </WizardStep>
+        </Wizard>
+      </Modal>
+    </Fragment>;
+};
+
+export default ModalWithWizard;

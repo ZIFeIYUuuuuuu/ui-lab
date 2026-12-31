@@ -1,0 +1,38 @@
+{
+  "id": "popover-menu/ds-patternfly-overflow-menu-breakpoint-on-container",
+  "category": "popover-menu",
+  "name": "Overflow Menu Breakpoint On Container",
+  "zhName": "更多菜单 · Breakpoint On Container",
+  "summary": "在独立画布中体验更多菜单的Breakpoint On Container，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "PatternFly · Overflow Menu Breakpoint On Container",
+    "upstreamUrl": "https://github.com/patternfly/patternfly-react/blob/e0fedb748b45c72799a8806150657a383f43cf0a/packages/react-core/src/components/OverflowMenu/examples/OverflowMenuBreakpointOnContainer.tsx",
+    "license": "MIT",
+    "notes": "取自 patternfly/patternfly-react 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@patternfly/patternfly",
+      "@patternfly/react-core",
+      "@patternfly/react-icons",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

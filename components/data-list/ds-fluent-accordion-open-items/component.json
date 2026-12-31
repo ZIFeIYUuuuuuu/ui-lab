@@ -1,0 +1,38 @@
+{
+  "id": "data-list/ds-fluent-accordion-open-items",
+  "category": "data-list",
+  "name": "Accordion Open Items",
+  "zhName": "折叠面板 · Open Items",
+  "summary": "查看折叠面板的Open Items，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Accordion Open Items",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-accordion/stories/src/Accordion/AccordionOpenItems.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-accordion",
+      "@fluentui/react-provider",
+      "@fluentui/react-theme",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

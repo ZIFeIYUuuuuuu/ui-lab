@@ -1,0 +1,95 @@
+import React from "react";
+import { useState } from "react";
+import { Nav } from "@patternfly/react-core/dist/esm/components/Nav/Nav.js";
+import { NavItem } from "@patternfly/react-core/dist/esm/components/Nav/NavItem.js";
+import { NavList } from "@patternfly/react-core/dist/esm/components/Nav/NavList.js";
+import { NavExpandable } from "@patternfly/react-core/dist/esm/components/Nav/NavExpandable.js";
+import RhUiCubesIcon from "@patternfly/react-icons/dist/esm/icons/rh-ui-cubes-icon";
+import RhUiFolderIcon from "@patternfly/react-icons/dist/esm/icons/rh-ui-folder-icon";
+import RhUiCodeIcon from "@patternfly/react-icons/dist/esm/icons/rh-ui-code-icon";
+import RhUiCloudIcon from "@patternfly/react-icons/dist/esm/icons/rh-ui-cloud-icon";
+export const NavDocked = () => {
+  const [activeItem, setActiveItem] = useState(0);
+  const [isGroupExpanded, setIsGroupExpanded] = useState(false);
+  const onSelect = (_event, result) => {
+    setActiveItem(result.itemId);
+  };
+  const onToggle = (_event, result) => {
+    setIsGroupExpanded(result.isExpanded);
+  };
+  return <Nav variant="docked" onSelect={onSelect} onToggle={onToggle} aria-label="Default global" ouiaId="DefaultNav">
+      <NavList>
+        <NavItem
+    icon={<RhUiCubesIcon />}
+    preventDefault
+    id="nav-default-link1"
+    to="#nav-default-link1"
+    itemId={0}
+    isActive={activeItem === 0}
+  >
+          Default Link 1
+        </NavItem>
+        <NavItem
+    icon={<RhUiCloudIcon />}
+    preventDefault
+    id="nav-default-link2"
+    to="#nav-default-link2"
+    itemId={1}
+    isActive={activeItem === 1}
+  >
+          Default Link 2
+        </NavItem>
+        <NavItem
+    icon={<RhUiCodeIcon />}
+    preventDefault
+    id="nav-default-link3"
+    to="#nav-default-link3"
+    itemId={2}
+    isActive={activeItem === 2}
+  >
+          Default Link 3
+        </NavItem>
+        <NavExpandable
+    title="Expandable Group 1"
+    groupId="nav-expandable-group-1"
+    icon={<RhUiFolderIcon />}
+    isExpanded={isGroupExpanded}
+    hasExpandableIcon
+    buttonProps={{ "aria-label": "Expandable Group 1" }}
+  >
+          <NavItem
+    preventDefault
+    id="expandable-1"
+    to="#expandable-1"
+    groupId="nav-expandable-group-1"
+    itemId={3}
+    isActive={activeItem === 3}
+  >
+            Subnav 1 Link 1
+          </NavItem>
+          <NavItem
+    preventDefault
+    id="expandable-2"
+    to="#expandable-2"
+    groupId="nav-expandable-group-1"
+    itemId={4}
+    isActive={activeItem === 4}
+  >
+            Subnav 1 Link 2
+          </NavItem>
+          <NavItem
+    preventDefault
+    id="expandable-3"
+    to="#expandable-3"
+    groupId="nav-expandable-group-1"
+    itemId={5}
+    isActive={activeItem === 5}
+  >
+            Subnav 1 Link 3
+          </NavItem>
+        </NavExpandable>
+      </NavList>
+    </Nav>;
+};
+
+export default NavDocked;

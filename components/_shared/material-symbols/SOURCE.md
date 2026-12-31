@@ -1,0 +1,1 @@
+[Material Symbols Outlined, Google Fonts](https://fonts.gstatic.com/s/materialsymbolsoutlined/v391/kJF1BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzByHX9rA6RzaxHMPdY43zj-jCxv3fzvRNU22ZXGJpEpjC_1v-p_4MrImHCIJIZrDCvHOejbd5zrDAt.woff2) · [Apache-2.0](https://github.com/google/material-design-icons/blob/master/LICENSE)

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-system="material" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Material 3 / Menu Usage</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><span style="position: relative">
+  <md-filled-button id="usage-anchor">Set with idref</md-filled-button>
+  <md-menu id="usage-menu" anchor="usage-anchor">
+    <md-menu-item>
+      <div slot="headline">Apple</div>
+    </md-menu-item>
+    <md-menu-item>
+      <div slot="headline">Banana</div>
+    </md-menu-item>
+    <md-menu-item>
+      <div slot="headline">Cucumber</div>
+    </md-menu-item>
+  </md-menu>
+</span>
+
+
+
+<span style="position: relative">
+  <md-filled-button id="usage-anchor-2">Set with element ref</md-filled-button>
+  <md-menu id="usage-menu-2">
+    <md-menu-item>
+      <div slot="headline">Apple</div>
+    </md-menu-item>
+    <md-menu-item>
+      <div slot="headline">Banana</div>
+    </md-menu-item>
+    <md-menu-item>
+      <div slot="headline">Cucumber</div>
+    </md-menu-item>
+  </md-menu>
+</span></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

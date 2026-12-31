@@ -1,0 +1,89 @@
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+html {
+  color: #242424;
+  background: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+#system-stage {
+  display: flex;
+  align-items: safe center;
+  justify-content: safe center;
+  width: 100%;
+  height: 100dvh;
+  overflow: auto;
+  padding: clamp(14px, 3.6vmin, 32px);
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+#specimen {
+  min-width: 0;
+  max-width: 100%;
+  width: min(100%, var(--sample-width, 540px));
+  box-sizing: border-box;
+  flex: none;
+  scrollbar-width: thin;
+}
+[data-format="control"] #specimen {
+  --sample-width: 342px;
+}
+[data-format="canvas"] #specimen {
+  --sample-width: 1060px;
+}
+[data-format="fit"] #specimen {
+  width: fit-content;
+}
+[data-format="page"] #system-stage {
+  padding: 0;
+  align-items: stretch;
+}
+[data-format="page"] #specimen {
+  width: 100%;
+  height: 100%;
+}
+#specimen img {
+  max-width: 100%;
+}
+[data-system="fluent"] #specimen > .fui-FluentProvider:has(> button:only-child) {
+  text-align: center;
+}
+[data-system="sap"] #specimen {
+  display: flex;
+  flex-direction: column;
+  align-items: safe center;
+  gap: 12px;
+}
+[data-system="sap"] #specimen > *,
+[data-system="sap"] #specimen ui5-input,
+[data-system="sap"] #specimen ui5-combobox {
+  max-width: 100%;
+}
+[data-system="sap"] #specimen > ui5-list,
+[data-system="sap"] #specimen > ui5-table,
+[data-system="sap"] #specimen > ui5-toolbar,
+[data-system="sap"] #specimen > ui5-tabcontainer {
+  width: 100%;
+}
+[data-system="patternfly"] #specimen > button:only-child {
+  display: flex;
+  margin-inline: auto;
+}
+html[data-ui-theme="dark"] #system-stage {
+  color-scheme: light;
+}
+@media (prefers-reduced-motion: reduce) {
+  #specimen *,
+  #specimen *::before,
+  #specimen *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
