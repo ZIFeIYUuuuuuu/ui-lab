@@ -87,3 +87,11 @@
 `node reports/component-scout-2026-12-31/liquid-glass.mjs`，九项 36 个场景通过。验证标签鼠标和键盘切换、日期快捷选择与分钟步进、城市搜索与选取、勾选和排序状态、手风琴开合、短拖回弹与越阈值改变海浪照片色彩、表单必填和格式错误、收藏撤销、轮播分页与拖动。
 
 窄屏修正包括：为标签栏释放最小宽度、为城市列表传递本层可用高度、限制菜单内部卷动区、让日期滚筒按舞台比例缩放。快速打开再立即关闭时观察到原版 `glass-hold` 可能在空透明层上继续运行 60 秒；预览层将退出保留上限缩至 1.1 秒，并断言快速关闭后菜单实际卸载。
+
+## 07 · Codrops / 摄影与滚动转场
+
+`node reports/component-scout-2026-12-31/codrops.mjs`，3 项 12 个场景通过，逐张解码了 61 个 CSS 图像资源。原仓三组均为 MIT，来源与图片致谢在各组件的 ASSETS.md。只保留作品区域，移除站外导航、广告、分析脚本和 Adobe 字体请求；依据仓库依赖使用 GSAP，旧 CommonJS 图片预加载改为 ESM，独立页面滚动改为容器内滚动。保留源 CSS 与过渡编排，增加舞台样式及键盘入口。
+
+- [TooltipTransition](https://github.com/codrops/TooltipTransition)：悬停小图、点击移动到主画廊、选图、进入全屏、左右键切图、退出并回到原文。缩略图切换是本地补充。
+- [ImageToContent](https://github.com/codrops/ImageToContent)：滚轮翻阅、打开第二张封面，确认图节点实际换位、标题匹配、返回保留滚动位置并再次打开。升级 Lenis 初始化和帧时间参数。
+- [3DStackMotion](https://github.com/codrops/3DStackMotion)：三组原版卡堆分别用自己的透视与错位编排。为避免原长页面移植后两段全黑，重排了触发区间，在 420 和 800px 宽度下各采 15 个滚动位置检查。验证滚轮和三个定位按钮，减少动态效果时改为静态叠放。

@@ -14,6 +14,7 @@ const libraries = flagship ? flagshipLibraries : new Map([
   ["dinggao-ui", "Dinggao UI"], ["npm", "npm 真包"],
   ["uicapsule", "UICapsule"],
   ["liquid-glass-ui", "Liquid Glass UI"],
+  ["codrops", "Codrops"],
 ]);
 // The studio catalog exposes upstream names but omits runtime.dependencies.
 const packageSources = new Set([

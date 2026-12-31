@@ -1,0 +1,49 @@
+{
+  "id": "scroll-reveal/cd-stack-motion",
+  "category": "scroll-reveal",
+  "name": "3D Stack Motion",
+  "zhName": "三维纵深卡堆",
+  "summary": "滚轮或方向键控制卡片穿越视野，用三个定位点切换不同的旋转编排。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Codrops · 3D Stack Motion",
+    "upstreamUrl": "https://github.com/codrops/3DStackMotion/blob/75cbda91ed26d31aeeb5a5b9887848e5a7005c7f/js/effect-1/stackMotionEffect.js",
+    "license": "MIT",
+    "notes": "直接复用三种 ScrollTrigger 编排和上游城市图，改为组件内滚动，增加分段跳转。减少动效时改为静态叠放。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "gsap",
+      "imagesloaded"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "js/index.js",
+    "demo": "demo.html",
+    "styles": "stage.css",
+    "files": [
+      "LICENSE",
+      "ASSETS.md",
+      "js/effect-1/stackMotionEffect.js",
+      "js/effect-2/stackMotionEffect.js",
+      "js/effect-3/stackMotionEffect.js",
+      "js/utils.js",
+      "img/1.jpg",
+      "img/10.jpg",
+      "img/2.jpg",
+      "img/3.jpg",
+      "img/4.jpg",
+      "img/5.jpg",
+      "img/6.jpg",
+      "img/7.jpg",
+      "img/8.jpg",
+      "img/9.jpg"
+    ]
+  }
+}

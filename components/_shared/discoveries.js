@@ -1,4 +1,7 @@
 export const discoveries = [
+  "gallery/cd-portal",
+  "shared-transition/cd-image-to-content",
+  "scroll-reveal/cd-stack-motion",
   "navigation/lg-tab-bar",
   "select/lg-date-reel",
   "select/lg-city-select",

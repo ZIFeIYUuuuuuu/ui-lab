@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tooltip Transition</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./stage.css">
+  </head>
+  <body class="loading">
+    <div id="root">
+      <main><div class="content">
+				<div class="content__title-wrap">
+					<div class="content__pretitle">
+						<button class="back unbutton oh"><span class="oh__inner">&#9664; Back</span></button>
+						<span class="meta oh"><span class="oh__inner">23XA B320</span></span>
+					</div>
+					<h2 class="content__title">Robotics</h2>
+				</div>
+				<div class="content__text">
+					<p>Robotics explores how machines sense their surroundings and move. Explore six <strong><a class="hover-line" role="button" tabindex="0" data-tooltip>visual studies</a></strong> of materials, motion and light.</p>
+				</div>
+				<div class="gallery">
+
+					<h3 class="gallery__title oh"><span class="oh__inner">Material studies</span></h3>
+				</div>
+				<div class="nav">
+					<div class="nav__img"><div class="nav__img-inner" style="background-image:url(./img/1.webp)"></div></div>
+					<div class="nav__img"><div class="nav__img-inner" style="background-image:url(./img/2.webp)"></div></div>
+					<div class="nav__img"><div class="nav__img-inner" style="background-image:url(./img/3.webp)"></div></div>
+					<div class="nav__img"><div class="nav__img-inner" style="background-image:url(./img/4.webp)"></div></div>
+					<div class="nav__img"><div class="nav__img-inner" style="background-image:url(./img/5.webp)"></div></div>
+					<div class="nav__img"><div class="nav__img-inner" style="background-image:url(./img/6.webp)"></div></div>
+				</div>
+				<aside class="tooltip">
+					<div class="tooltip__img-wrap">
+						<div class="tooltip__img"><div class="tooltip__img-inner" style="background-image:url(./img/1.webp)"></div></div>
+						<div class="tooltip__img"><div class="tooltip__img-inner" style="background-image:url(./img/2.webp)"></div></div>
+						<div class="tooltip__img"><div class="tooltip__img-inner" style="background-image:url(./img/3.webp)"></div></div>
+						<div class="tooltip__img"><div class="tooltip__img-inner" style="background-image:url(./img/4.webp)"></div></div>
+						<div class="tooltip__img"><div class="tooltip__img-inner" style="background-image:url(./img/5.webp)"></div></div>
+						<div class="tooltip__img"><div class="tooltip__img-inner" style="background-image:url(./img/6.webp)"></div></div>
+					</div>
+					<p class="tooltip__text">Open the gallery to see each study up close.</p>
+				</aside>
+			</div>
+
+			<div class="line line--h" style="top: -1px;"></div>
+			<div class="line line--h" style="top: 100vh;"></div>
+
+			<div class="line line--v" style="left: -1px;"></div>
+			<div class="line line--v" style="left: 100vw;"></div>
+      </main>
+    </div>
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>

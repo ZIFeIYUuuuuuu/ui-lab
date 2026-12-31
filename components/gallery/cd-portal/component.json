@@ -1,0 +1,45 @@
+{
+  "id": "gallery/cd-portal",
+  "category": "gallery",
+  "name": "Tooltip Transition",
+  "zhName": "行内预览展开画廊",
+  "summary": "指向文中链接轮播小图，点按将同一张图展开，支持全屏、缩略图切换和返回。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Codrops · Tooltip Transition",
+    "upstreamUrl": "https://github.com/codrops/TooltipTransition/blob/689dfac88af4c81f4ba11d62cacc25d268c5d789/src/js/index.js",
+    "license": "MIT",
+    "notes": "保留上游 GSAP Flip 与对齐线时序；重新组织短视口版面，补入缩略图切换与键盘。移除站外广告、跟踪与字体请求。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "gsap",
+      "imagesloaded"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "js/index.js",
+    "demo": "demo.html",
+    "styles": "stage.css",
+    "files": [
+      "LICENSE",
+      "ASSETS.md",
+      "css/base.css",
+      "js/linesController.js",
+      "js/tooltip.js",
+      "js/utils.js",
+      "img/1.webp",
+      "img/2.webp",
+      "img/3.webp",
+      "img/4.webp",
+      "img/5.webp",
+      "img/6.webp"
+    ]
+  }
+}
