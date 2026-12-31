@@ -1,0 +1,35 @@
+# 热门开源库与官网付费示例
+
+[打开独立筛选页](http://127.0.0.1:5896/components/index.html?collection=pro) · [本轮全部收录](http://127.0.0.1:5896/components/index.html?collection=scout)
+
+按 GitHub 项目、产品官网、可公开操作的付费演示三步核对。星标取自 GitHub 公开仓库接口的 `stargazers_count`，采集于 2026-12-31 UTC。数值会变化，只用于判断受关注程度。主库、另一个产品库、商业模板分别归属，避免给较小的产品套用大库的星标。每个入选项都要同时满足以下条件。
+
+- 官网能指认收费部分，且能在普通浏览器里触发、观察、反向操作关键状态。
+- 和本地库按主要交互比对。换品牌、颜色、文案或同类内容不足以单列，互补的子交互合在一起。
+- 开源引擎按实际使用的包记录，收费部分只观察公开 UI，独立编写。来源和未覆盖范围放在每项详情内。
+- 只把实际通过四个浏览器场景的项目列在筛选页。运行 `node reports/component-scout-2026-12-31/pro-collection.mjs`，可复查 1280、390、320 三档下的精确集合、来源筛选、搜索、刷新、详情证据和返回。组件验收见[分批记录](./README.md)。
+
+## 入选依据
+
+| 公开仓库 | Stars 快照 | 官网依据 | 本库原来缺少的交互 |
+| --- | ---: | --- | --- |
+| [xyflow/xyflow](https://github.com/xyflow/xyflow) | 39,563 | [React Flow Pro 示例列表](https://reactflow.dev/examples/pro-examples) | 拖入与移出分组、可编辑连线控制点、避开移动节点、可新增子节点的折叠树。已有光束图只表现路径动画。 |
+| [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar) | 20,865 | [Premium 说明](https://fullcalendar.io/docs/premium)和[资源时间轴](https://fullcalendar.io/demos#timeline) | 房间和时间同时变化、叠放冲突条、拉伸预订、折叠资源。已有日程拖选不涉及资源调度。 |
+
+## 候选与去重记录
+
+| 项目 | Stars 快照 | 观察和去重判断 |
+| --- | ---: | --- |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | 138,403 | [Plus 演示文稿说明](https://plus.excalidraw.com/use-cases/presentations)只说明产品能力，尚未验证公开可操作的付费演示。 |
+| [shadcn/ui](https://github.com/shadcn-ui/ui) | 132,148 | [示例](https://ui.shadcn.com/examples)可公开查看。第三方同名付费区块不自动视为官方产品。 |
+| [Ant Design](https://github.com/ant-design/ant-design) | 100,860 | [Ant Design Pro](https://github.com/ant-design/ant-design-pro)是可获取的开源项目，名字中的 Pro 不能证明收费。 |
+| [Material UI](https://github.com/mui/material-ui) / [MUI X](https://github.com/mui/mui-x) | 99,622 / 5,898 | [主从详情行](https://mui.com/x/react-data-grid/master-detail/)属于 MUI X，须对照[独立授权](https://mui.com/x/introduction/licensing/)，仅使用后者星标。 |
+| [daisyUI](https://github.com/saadeghi/daisyui) | 43,315 | [Nexus 模板](https://daisyui.com/store/244268/)包含公开预览。向导、表格筛选与现有组件重叠，继续看文件管理操作。 |
+| [Swiper](https://github.com/nolimits4web/swiper) | 41,954 | 已有 Swiper 卡堆。[Premium 指南](https://swiperjs.com/premium-guide)有其他交互，当前 Shutters 与 Shaders 的预览未能获取可操作画面。 |
+| [Chakra UI](https://github.com/chakra-ui/chakra-ui) | 40,841 | [Pro 区块目录](https://pro.chakra-ui.com/explore)有公开展示，需要逐项区分付费、免费和只有截图的例子。 |
+| [Tiptap](https://github.com/ueberdosis/tiptap) | 39,432 | 整页协作模板停在连接状态。[段落菜单](https://tiptap.dev/docs/ui-components/components/drag-context-menu)和[斜杠菜单](https://tiptap.dev/docs/ui-components/components/slash-dropdown-menu)有独立的可用预览。 |
+| [TanStack Table](https://github.com/TanStack/table) | 28,928 | 现有库已有同引擎排序和虚拟表格，未重复收录。 |
+| [Headless UI](https://github.com/tailwindlabs/headlessui) | 28,879 | [Tailwind Plus](https://tailwindcss.com/plus/ui-blocks)有账号限制，普通弹层和切换器已覆盖。 |
+| [AG Grid](https://github.com/ag-grid/ag-grid) | 15,730 | [区域联动图表](https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/)明确标注 Enterprise，计划检查真实数据范围与图表的双向关系。 |
+
+X 帖子另行核对。已检查的作者页面包含原帖链接，暂时无法从公开页面确认互动量，不据此标注热门。

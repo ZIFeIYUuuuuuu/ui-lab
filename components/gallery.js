@@ -2,11 +2,17 @@ import { flagshipLibraries, flagshipSource, isLive, orderFlagship } from "./flag
 import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
 import { discoveries } from "./_shared/discoveries.js";
+import { proSources, proStudy } from "./_shared/pro-studies.js";
 
 const $ = selector => document.querySelector(selector);
 const sources = {"open-source":"开源复用", replicated:"旗舰复刻"};
 const flagship = document.body.dataset.gallery === "flagship";
-const libraries = flagship ? flagshipLibraries : new Map([
+const premium = !flagship && new URLSearchParams(location.search).get("collection") === "pro";
+const proLibraries = new Map([
+  ["", "全部热门库"],
+  ...proSources.map(({ library }) => [library, flagshipLibraries.get(library)]),
+]);
+const libraries = flagship ? flagshipLibraries : premium ? proLibraries : new Map([
   ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"], ["replicated", "旗舰复刻"],
   ["fancy-components", "Fancy Components"], ["kokonut-ui", "Kokonut UI"], ["motion-primitives", "Motion Primitives"],
   ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"], ["origin-ui", "Origin UI"],
@@ -33,7 +39,7 @@ function originOf({source}) {
   return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");
 }
 function libraryOf(item) {
-  if (flagship) return flagshipSource(item);
+  if (flagship || premium) return flagshipSource(item);
   if (item.source?.type === "replicated") return "replicated";
   if (item.source.upstreamName.startsWith("Origin UI")) return "origin-ui";
   const name = originOf(item);
@@ -114,6 +120,21 @@ function preview(item) {
     source.append(" · ", link);
   }
   $("#refs").replaceChildren(element("p",item.summary), source);
+  const study = proStudy(item);
+  if (study) {
+    const evidence = element("p", "", "study-evidence");
+    const repo = element("a", study.repo + " ↗");
+    repo.href = "https://github.com/" + study.repo;
+    const offer = element("a", study.offering + " ↗");
+    offer.href = study.evidence;
+    for (const anchor of [repo, offer]) {
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+    }
+    evidence.append(repo, " · " + study.stars.toLocaleString("en-US") + " ★（" + study.captured + " UTC 快照） · ", offer);
+    $("#refs").append(evidence);
+    if (item.source.notes) $("#refs").append(element("p", item.source.notes));
+  }
   for (const [label, entries] of [["知识规则",(item.knowledgeRefs?.rules || [])],["动效词条",(item.knowledgeRefs?.motionTerms || [])],["源码文件",sourceFiles]]) {
     $("#refs").append(element("p", label + " · " + (entries.join("、") || "暂无")));
   }
@@ -146,17 +167,30 @@ async function init() {
   const discovering = !flagship && params.get("collection") === "scout";
   const byId = new Map(items.map(item => [item.id, item]));
   const recent = discoveries.map(id => byId.get(id)).filter(item => item?.featured);
-  const allItems = discovering ? recent : items;
+  const studies = recent.filter(proStudy);
+  const allItems = premium ? studies : discovering ? recent : items;
   if (!flagship && recent.length) {
-    const link = element("a", discovering ? "返回全部组件" : "本轮新收录 · " + recent.length, "discovery-link");
-    const url = new URL("./index.html", location.href);
-    if (!discovering) url.searchParams.set("collection", "scout");
-    if (params.has("returnTo")) url.searchParams.set("returnTo", params.get("returnTo"));
-    link.href = url.href;
-    $(".title-row").append(link);
-    if (discovering) {
-      $("h1").textContent = "本轮新收录";
-      document.title = "本轮新收录 · UI Lab";
+    function collectionLink(label, collection, className) {
+      const link = element("a", label, className);
+      const url = new URL("./index.html", location.href);
+      if (collection) url.searchParams.set("collection", collection);
+      if (params.has("returnTo")) url.searchParams.set("returnTo", params.get("returnTo"));
+      link.href = url.href;
+      $(".title-row").append(link);
+    }
+    if (discovering || premium) {
+      const title = premium ? "热门库付费交互" : "本轮新收录";
+      $("h1").textContent = title;
+      document.title = title + " · UI Lab";
+      collectionLink("返回全部组件", "", "discovery-link");
+    } else {
+      collectionLink("本轮新收录 · " + recent.length, "scout", "discovery-link");
+    }
+    if (premium) {
+      collectionLink("本轮新收录 · " + recent.length, "scout", "study-link");
+      $(".title-row").after(element("p", "依据官网公开演示独立复刻。打开组件详情可查看 GitHub 星标快照、付费说明和实现范围。", "study-intro"));
+    } else if (studies.length) {
+      collectionLink("热门库付费交互 · " + studies.length, "pro", "study-link");
     }
   }
   const featured = allItems.filter(item => flagship ? item.source?.type === "replicated" : item.featured && Object.hasOwn(sources, item.source?.type));
@@ -183,7 +217,7 @@ async function init() {
     return {id, button, count};
   });
   const requested = params.get("tier");
-  let tier = !flagship && !discovering && requested === "signature" ? "signature" : "featured";
+  let tier = !flagship && !discovering && !premium && requested === "signature" ? "signature" : "featured";
   const scenes = ["全部", ...sceneLabels];
   let scene = sceneLabel(params.get("scene")) ?? "全部";
   function syncFilters() {
@@ -338,6 +372,8 @@ async function init() {
       if (!query) return true;
       const cats = shelves(item).map(id => names.get(id));
       const words = [item.id,item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
+      const study = proStudy(item);
+      if (study) words.push(study.repo, study.offering);
       return words.join(" ").toLowerCase().includes(query);
     };
     const inLibrary = item => flagship
