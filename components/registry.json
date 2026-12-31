@@ -15454,6 +15454,411 @@
       "id": "toolbar/ds-ariaapg-menubar-navigation",
       "manifest": "components/toolbar/ds-ariaapg-menubar-navigation/component.json",
       "featured": true
+    },
+    {
+      "id": "data-list/ds-baseui-accordion-hero",
+      "manifest": "components/data-list/ds-baseui-accordion-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-list/ds-baseui-accordion-hidden-until-found",
+      "manifest": "components/data-list/ds-baseui-accordion-hidden-until-found/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-list/ds-baseui-collapsible-hero",
+      "manifest": "components/data-list/ds-baseui-collapsible-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-list/ds-baseui-scroll-area-both",
+      "manifest": "components/data-list/ds-baseui-scroll-area-both/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-list/ds-baseui-scroll-area-hero",
+      "manifest": "components/data-list/ds-baseui-scroll-area-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "dialog/ds-baseui-alert-dialog-hero",
+      "manifest": "components/dialog/ds-baseui-alert-dialog-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "dialog/ds-baseui-alert-dialog-open-from-menu",
+      "manifest": "components/dialog/ds-baseui-alert-dialog-open-from-menu/component.json",
+      "featured": true
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-focus-management",
+      "manifest": "components/dialog/ds-baseui-dialog-focus-management/component.json",
+      "featured": true
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-hero",
+      "manifest": "components/dialog/ds-baseui-dialog-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-inside-scroll",
+      "manifest": "components/dialog/ds-baseui-dialog-inside-scroll/component.json",
+      "featured": true
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-nested",
+      "manifest": "components/dialog/ds-baseui-dialog-nested/component.json",
+      "featured": true
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-open-from-menu",
+      "manifest": "components/dialog/ds-baseui-dialog-open-from-menu/component.json",
+      "featured": true
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-hero",
+      "manifest": "components/drawer/ds-baseui-drawer-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-nested",
+      "manifest": "components/drawer/ds-baseui-drawer-nested/component.json",
+      "featured": true
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-non-modal",
+      "manifest": "components/drawer/ds-baseui-drawer-non-modal/component.json",
+      "featured": true
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-snap-points",
+      "manifest": "components/drawer/ds-baseui-drawer-snap-points/component.json",
+      "featured": true
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-swipe-area",
+      "manifest": "components/drawer/ds-baseui-drawer-swipe-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-virtual-keyboard-aware",
+      "manifest": "components/drawer/ds-baseui-drawer-virtual-keyboard-aware/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-field-hero",
+      "manifest": "components/input/ds-baseui-field-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-fieldset-hero",
+      "manifest": "components/input/ds-baseui-fieldset-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-form-zod",
+      "manifest": "components/input/ds-baseui-form-zod/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-number-field-hero",
+      "manifest": "components/input/ds-baseui-number-field-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-otp-field-alphanumeric",
+      "manifest": "components/input/ds-baseui-otp-field-alphanumeric/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-otp-field-hero",
+      "manifest": "components/input/ds-baseui-otp-field-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-otp-field-password",
+      "manifest": "components/input/ds-baseui-otp-field-password/component.json",
+      "featured": true
+    },
+    {
+      "id": "input/ds-baseui-password-field-hero",
+      "manifest": "components/input/ds-baseui-password-field-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "navigation/ds-baseui-navigation-menu-hero",
+      "manifest": "components/navigation/ds-baseui-navigation-menu-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "navigation/ds-baseui-navigation-menu-nested",
+      "manifest": "components/navigation/ds-baseui-navigation-menu-nested/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-context-menu-hero",
+      "manifest": "components/popover-menu/ds-baseui-context-menu-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-checkbox-items",
+      "manifest": "components/popover-menu/ds-baseui-menu-checkbox-items/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-detached-triggers-full",
+      "manifest": "components/popover-menu/ds-baseui-menu-detached-triggers-full/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-filter",
+      "manifest": "components/popover-menu/ds-baseui-menu-filter/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-group-labels",
+      "manifest": "components/popover-menu/ds-baseui-menu-group-labels/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-hero",
+      "manifest": "components/popover-menu/ds-baseui-menu-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-open-on-hover",
+      "manifest": "components/popover-menu/ds-baseui-menu-open-on-hover/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-radio-items",
+      "manifest": "components/popover-menu/ds-baseui-menu-radio-items/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-submenu",
+      "manifest": "components/popover-menu/ds-baseui-menu-submenu/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-popover-detached-triggers-full",
+      "manifest": "components/popover-menu/ds-baseui-popover-detached-triggers-full/component.json",
+      "featured": true
+    },
+    {
+      "id": "popover-menu/ds-baseui-popover-hero",
+      "manifest": "components/popover-menu/ds-baseui-popover-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-auto-highlight",
+      "manifest": "components/select/ds-baseui-autocomplete-auto-highlight/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-fuzzy-matching",
+      "manifest": "components/select/ds-baseui-autocomplete-fuzzy-matching/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-grouped",
+      "manifest": "components/select/ds-baseui-autocomplete-grouped/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-hero",
+      "manifest": "components/select/ds-baseui-autocomplete-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-limit",
+      "manifest": "components/select/ds-baseui-autocomplete-limit/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-virtualized",
+      "manifest": "components/select/ds-baseui-autocomplete-virtualized/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-combobox-create-items",
+      "manifest": "components/select/ds-baseui-combobox-create-items/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-combobox-grouped",
+      "manifest": "components/select/ds-baseui-combobox-grouped/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-combobox-hero",
+      "manifest": "components/select/ds-baseui-combobox-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-combobox-multiple",
+      "manifest": "components/select/ds-baseui-combobox-multiple/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-combobox-virtualized",
+      "manifest": "components/select/ds-baseui-combobox-virtualized/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-listbox-grouped",
+      "manifest": "components/select/ds-baseui-listbox-grouped/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-listbox-hero",
+      "manifest": "components/select/ds-baseui-listbox-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-listbox-multi-selection",
+      "manifest": "components/select/ds-baseui-listbox-multi-selection/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-listbox-opt-in-selection",
+      "manifest": "components/select/ds-baseui-listbox-opt-in-selection/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-select-filter",
+      "manifest": "components/select/ds-baseui-select-filter/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-select-grouped",
+      "manifest": "components/select/ds-baseui-select-grouped/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-select-hero",
+      "manifest": "components/select/ds-baseui-select-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-select-multiple",
+      "manifest": "components/select/ds-baseui-select-multiple/component.json",
+      "featured": true
+    },
+    {
+      "id": "select/ds-baseui-select-object-values",
+      "manifest": "components/select/ds-baseui-select-object-values/component.json",
+      "featured": true
+    },
+    {
+      "id": "slider/ds-baseui-slider-marks",
+      "manifest": "components/slider/ds-baseui-slider-marks/component.json",
+      "featured": true
+    },
+    {
+      "id": "slider/ds-baseui-slider-range-slider",
+      "manifest": "components/slider/ds-baseui-slider-range-slider/component.json",
+      "featured": true
+    },
+    {
+      "id": "slider/ds-baseui-slider-steps",
+      "manifest": "components/slider/ds-baseui-slider-steps/component.json",
+      "featured": true
+    },
+    {
+      "id": "slider/ds-baseui-slider-vertical",
+      "manifest": "components/slider/ds-baseui-slider-vertical/component.json",
+      "featured": true
+    },
+    {
+      "id": "tabs/ds-baseui-tabs-animated-panels",
+      "manifest": "components/tabs/ds-baseui-tabs-animated-panels/component.json",
+      "featured": true
+    },
+    {
+      "id": "toast/ds-baseui-toast-anchored",
+      "manifest": "components/toast/ds-baseui-toast-anchored/component.json",
+      "featured": true
+    },
+    {
+      "id": "toast/ds-baseui-toast-deduplicate",
+      "manifest": "components/toast/ds-baseui-toast-deduplicate/component.json",
+      "featured": true
+    },
+    {
+      "id": "toast/ds-baseui-toast-hero",
+      "manifest": "components/toast/ds-baseui-toast-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "toast/ds-baseui-toast-undo",
+      "manifest": "components/toast/ds-baseui-toast-undo/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-group-hero",
+      "manifest": "components/toggle/ds-baseui-checkbox-group-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-group-nested",
+      "manifest": "components/toggle/ds-baseui-checkbox-group-nested/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-group-parent",
+      "manifest": "components/toggle/ds-baseui-checkbox-group-parent/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-hero",
+      "manifest": "components/toggle/ds-baseui-checkbox-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-radio-group-hero",
+      "manifest": "components/toggle/ds-baseui-radio-group-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-switch-hero",
+      "manifest": "components/toggle/ds-baseui-switch-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-toggle-group-hero",
+      "manifest": "components/toggle/ds-baseui-toggle-group-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-toggle-group-multiple",
+      "manifest": "components/toggle/ds-baseui-toggle-group-multiple/component.json",
+      "featured": true
+    },
+    {
+      "id": "toggle/ds-baseui-toggle-hero",
+      "manifest": "components/toggle/ds-baseui-toggle-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "toolbar/ds-baseui-menubar-hero",
+      "manifest": "components/toolbar/ds-baseui-menubar-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "tooltip/ds-baseui-preview-card-hero",
+      "manifest": "components/tooltip/ds-baseui-preview-card-hero/component.json",
+      "featured": true
+    },
+    {
+      "id": "tooltip/ds-baseui-tooltip-detached-triggers-full",
+      "manifest": "components/tooltip/ds-baseui-tooltip-detached-triggers-full/component.json",
+      "featured": true
+    },
+    {
+      "id": "tooltip/ds-baseui-tooltip-hero",
+      "manifest": "components/tooltip/ds-baseui-tooltip-hero/component.json",
+      "featured": true
     }
   ]
 }

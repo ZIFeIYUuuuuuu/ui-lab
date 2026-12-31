@@ -7,8 +7,14 @@ import { compatibility } from "./compatibility.mjs";
 const [home, key, range] = process.argv.slice(2);
 if (!home || !designSystems.has(key)) throw Error("Provide a source workspace and design system.");
 const read = (file) => fs.readFileSync(file, "utf8");
-const write = (file, data) =>
-  fs.writeFileSync(file, typeof data === "string" ? data : JSON.stringify(data, null, 2) + "\n");
+const write = (file, data) => {
+  const body = typeof data === "string" ? data : JSON.stringify(data, null, 2) + "\n";
+  if (!fs.existsSync(file) || read(file) !== body) fs.writeFileSync(file, body);
+};
+function copy(source, destination) {
+  if (!fs.existsSync(destination) || !fs.readFileSync(source).equals(fs.readFileSync(destination)))
+    fs.copyFileSync(source, destination);
+}
 const { spec, accepted } = JSON.parse(read(path.join(home, "pools", key + ".json")));
 const system = designSystems.get(key);
 const sourceRoot = path.join(home, "sources", spec.key, "src");
@@ -35,12 +41,23 @@ function reactEntry(code, key) {
   let before =
     'import React from "react";\nimport { createRoot } from "react-dom/client";\nimport Example from "./index.jsx";';
   let example = "<Example />";
+  if (key === "baseui" && /\bhref[:=]/.test(code)) {
+    before +=
+      '\n// Keep original href values for React identity, including links rendered in portals.\ndocument.addEventListener("click",event=>{ if(event.target.closest("a[href]"))event.preventDefault(); }, true);';
+  }
   if (key === "fluent") {
     before +=
       '\nimport { FluentProvider } from "@fluentui/react-provider";\nimport { webLightTheme } from "@fluentui/react-theme";';
     example = "<FluentProvider theme={webLightTheme}><Example /></FluentProvider>";
   }
   if (key === "patternfly") before = 'import "@patternfly/patternfly/patternfly-base.css";\n' + before;
+  if (key === "grommet") {
+    before += '\nimport { Grommet } from "grommet";';
+    example = "<Grommet><Example /></Grommet>";
+  }
+  if (key === "orbit") {
+    before += '\nimport "@kiwicom/orbit-components/lib/tailwind.css";';
+  }
   if (key === "primer") {
     before +=
       '\nimport { BaseStyles } from "@primer/react";\nimport "@primer/primitives/dist/css/functional/themes/light.css";\nimport "@primer/primitives/dist/css/base/size/size.css";\nimport "@primer/primitives/dist/css/functional/size/size.css";\nimport "@primer/primitives/dist/css/functional/typography/typography.css";\n';
@@ -203,12 +220,12 @@ for (const item of accepted) {
         .trimEnd() + "\n",
     );
   }
-  fs.copyFileSync(path.join(sourceRoot, spec.licenseFile || "LICENSE"), path.join(folder, "LICENSE"));
+  copy(path.join(sourceRoot, spec.licenseFile || "LICENSE"), path.join(folder, "LICENSE"));
   for (const [relative, source] of Object.entries(item.assets || {})) {
     if (relative.includes("..") || path.isAbsolute(relative)) throw Error(relative);
     const dest = path.join(folder, relative);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
-    fs.copyFileSync(source, dest);
+    copy(source, dest);
   }
   selection.push({ manifest, file, format, family, detail });
 }
