@@ -1,4 +1,6 @@
 export const discoveries = [
+  "generative-canvas/rep-live-heroui-routes",
+  "select/rep-live-heroui-emoji",
   "data-list/rep-live-aggrid-charts",
   "toolbar/rep-live-chakra-theme",
   "gallery/rep-live-swiper-effects",

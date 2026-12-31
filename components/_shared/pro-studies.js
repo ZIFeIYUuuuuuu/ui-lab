@@ -1,5 +1,14 @@
 export const proSources = [
   {
+    library: "heroui",
+    repo: "heroui-inc/heroui",
+    stars: 31509,
+    captured: "2026-12-31",
+    evidence: "https://heroui.com/pricing",
+    offering: "HeroUI Pro 组件授权",
+    ids: ["generative-canvas/rep-live-heroui-routes", "select/rep-live-heroui-emoji"],
+  },
+  {
     library: "aggrid",
     repo: "ag-grid/ag-grid",
     stars: 15730,

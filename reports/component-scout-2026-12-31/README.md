@@ -192,3 +192,12 @@
 `repositories.json` 记录 GitHub 公开仓库 API 的 UTC 日期、字段映射和 16 个项目。Stars 取 stargazers_count，Forks 取 forks_count，Watchers 取 subscribers_count。48 个值已与采集文件逐一比对。不是实时排行。
 
 执行 `node reports/component-scout-2026-12-31/aggrid.mjs`，四场景通过。根据实际 SVG 柱形边界核验高度与各系列数据成比例，在更换选区后复核选中单元格、合计、系列与高度，另测图窗移动、拉伸、最大化、返回、切换折线、键盘扩选、Shift+F10、Esc 和触屏点按。
+
+## 18 · HeroUI Pro / 航线地球与表情选择
+
+[HeroUI Pro 官网](https://heroui.pro/docs/react/components)公开展示交互，[订购页](https://heroui.com/pricing)说明授权。选择两项本库未覆盖的动作，未复刻重复的全息卡、任务看板或文件树。执行 `node reports/component-scout-2026-12-31/heroui.mjs`，2 项 8 个场景。
+
+- [航线图](https://heroui.pro/docs/react/demos/map-flight-paths?theme=light)。在官网 1178×418px 地图中记录拖动、DXB 悬停信息和缩放往返。放大前后 DXB 横坐标约 774、909px，缩回后复位。左上角面板 260×196px。独立实现采用 D3 Geo 3.1.2 的正射投影，使用本地 Natural Earth 和 OurAirports 公开数据。8 个机场、6 条示意连线，按球面大圆距离显示公里数，不使用原例座位和客座率，也不跟踪航班。点击航线定位中点是本地补充。
+- `node reports/component-scout-2026-12-31/route-framing.mjs` 在九个视口逐条打开六条路线，54 个组合通过。逐侧检查 SVG 端点至机场中心的误差低于 1px，并核实端点实际命中正确的机场。修正了小视口下起点被面板遮住、相邻机场相互覆盖的问题。
+- [表情选择器](https://heroui.pro/docs/react/demos/emoji-picker-inline?theme=light)。官网为 280×350px，6 列，每格 36px、横向中心距 42px。观察到 `rocket` 返回三个宇航员和火箭，点击类别跳至动物，肤色菜单含六项。独立实现包含 1,906 个基础表情，323 个基础项有五档单肤色变体。增加中英文检索、最近选择显示和当前页面的常用排序。用 Unicode 16.0 与 CLDR 实际数据生成的索引可通过 `emoji-data.mjs` 重建，不含多人混合肤色。字形取决于操作系统。
+- 验收还比对机场大圆距离、反向缩放、键盘旋转复位、中文与英文结果、挥手的肤色变化、常用排序、零结果、首末行和 Esc。另行检查七个来源的 11 项付费交互筛选。

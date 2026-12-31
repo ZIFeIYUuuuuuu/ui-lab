@@ -19,11 +19,15 @@
 | [nolimits4web/swiper](https://github.com/nolimits4web/swiper) | 41,954 | [官方付费效果列表](https://swiperjs.com/premium-guide)和[公开 Playground](https://studio.swiperjs.com/play/material-slider) | 单项对照 Material 变宽、Shutters 切片和 Expo 透视。原库的 Swiper 立体卡堆为另一种手势反馈。 |
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) | 40,841 | [区块 01](https://pro.chakra-ui.com/explore/application/application-all/property-panel-01)、[区块 02](https://pro.chakra-ui.com/explore/application/application-all/property-panel-02) 的 Get the code 均指向[收费页](https://pro.chakra-ui.com/pricing) | 联动主题、标题排版和实时预览。既有拾色器只处理单个色值。 |
 | [ag-grid/ag-grid](https://github.com/ag-grid/ag-grid) | 15,730 | [区域图表](https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/)明确标为 Enterprise，[官方在线演示](https://www.ag-grid.com/example/)可直接操作 | 在真实选区上创建可移动、可缩放的浮动图表，区别于已有虚拟过滤表。开源社区版与 Enterprise 功能分别授权。 |
+| [heroui-inc/heroui](https://github.com/heroui-inc/heroui) | 31,509 | [HeroUI Pro 授权](https://heroui.com/pricing)与[付费组件目录](https://heroui.pro/docs/react/components) | 可旋转的航线地球和可浏览、检索、调肤色的表情选择器。已有点阵地图和少量回应按钮不具备这些功能。文件树、看板、全息卡与基线重叠，未重复收录。 |
 
 ## 候选与去重记录
 
 | 项目 | Stars 快照 | 观察和去重判断 |
 | --- | ---: | --- |
+| [Bootstrap](https://github.com/twbs/bootstrap) | 175,701 | [旧主题商店](https://themes.getbootstrap.com/)已关闭，不把历史商品当作当前可操作的示例。 |
+| [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) | 99,404 | [Radiant 介绍页](https://tailwindcss.com/blog/2024-09-12-radiant-a-beautiful-new-marketing-site-template)有可用预览，评价轮播与已有交互重合。Compass 的链接跳转到登录页。 |
+| [Motion](https://github.com/motiondivision/motion) | 37,993 | [按住确认](https://motion.dev/examples/react-hold-to-confirm)公开部分说明 Motion+ 订购与账户要求，未获取可操作版本。 |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | 138,403 | [Plus 演示文稿说明](https://plus.excalidraw.com/use-cases/presentations)只说明产品能力，尚未验证公开可操作的付费演示。 |
 | [shadcn/ui](https://github.com/shadcn-ui/ui) | 132,148 | [示例](https://ui.shadcn.com/examples)可公开查看。第三方同名付费区块不自动视为官方产品。 |
 | [Ant Design](https://github.com/ant-design/ant-design) | 100,860 | [Ant Design Pro](https://github.com/ant-design/ant-design-pro)是可获取的开源项目，名字中的 Pro 不能证明收费。 |

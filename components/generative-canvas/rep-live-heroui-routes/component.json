@@ -1,0 +1,40 @@
+{
+  "id": "generative-canvas/rep-live-heroui-routes",
+  "category": "generative-canvas",
+  "name": "Flight Paths",
+  "zhName": "可旋转航线地球",
+  "summary": "拖动地球、聚焦航线、缩放查看机场，根据经纬度计算球面距离。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "HeroUI Pro · Flight Paths",
+    "upstreamUrl": "https://heroui.pro/docs/react/demos/map-flight-paths?theme=light",
+    "license": "Recreation",
+    "notes": "HeroUI Pro 航线地图公开交互复刻。使用 D3 地理投影、Natural Earth 陆地和 OurAirports 机场坐标，离线绘制大圆线。以地理距离替代示例运力读数，没有实时航班或在线瓦片。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "d3-geo"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "routes.js",
+      "assets/airports.json",
+      "assets/context.json",
+      "assets/land.json",
+      "assets/SOURCES.md",
+      "D3-GEO-LICENSE"
+    ]
+  }
+}

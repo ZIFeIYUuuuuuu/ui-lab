@@ -1,5 +1,6 @@
 export const flagshipLibraries = new Map([
   ["", "真实浏览器复刻"],
+  ["heroui", "HeroUI Pro"],
   ["aggrid", "AG Grid Enterprise"],
   ["chakra", "Chakra UI Pro"],
   ["swiper", "Swiper Studio"],
@@ -23,6 +24,8 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "generative-canvas/rep-live-heroui-routes",
+  "select/rep-live-heroui-emoji",
   "data-list/rep-live-aggrid-charts",
   "toolbar/rep-live-chakra-theme",
   "gallery/rep-live-swiper-effects",
