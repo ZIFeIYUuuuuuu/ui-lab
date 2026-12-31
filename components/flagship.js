@@ -1,5 +1,6 @@
 export const flagshipLibraries = new Map([
   ["", "真实浏览器复刻"],
+  ["chakra", "Chakra UI Pro"],
   ["swiper", "Swiper Studio"],
   ["tiptap", "Tiptap UI"],
   ["fullcalendar", "FullCalendar Premium"],
@@ -21,6 +22,7 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "toolbar/rep-live-chakra-theme",
   "gallery/rep-live-swiper-effects",
   "input/rep-live-tiptap-blocks",
   "data-list/rep-live-fullcalendar-resources",

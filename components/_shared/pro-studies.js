@@ -1,5 +1,14 @@
 export const proSources = [
   {
+    library: "chakra",
+    repo: "chakra-ui/chakra-ui",
+    stars: 40841,
+    captured: "2026-12-31",
+    evidence: "https://pro.chakra-ui.com/pricing",
+    offering: "Chakra UI Pro 区块授权",
+    ids: ["toolbar/rep-live-chakra-theme"],
+  },
+  {
     library: "swiper",
     repo: "nolimits4web/swiper",
     stars: 41954,

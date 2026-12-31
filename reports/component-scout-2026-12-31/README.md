@@ -174,3 +174,11 @@
 - [Expo](https://studio.swiperjs.com/play/expo-slider) 中央画面 788×662px，侧面画幅为灰度且有透视倾角。拖动后近邻恢复色彩，主标题在约半程前淡出。倾角、投影距离和释放曲线按轨迹估计，未读取实现。
 
 本地添加同图换效果、循环、前后按钮、点击选图、方向键和减弱动画模式。5 张实拍 JPEG 及来源清单位于组件 assets 目录，使用独立文字与控制栏。执行 `node reports/component-scout-2026-12-31/swiper.mjs` 4/4 通过，检查实际宽度、切片差异、灰度、透明度、图片解码、切换保持、连续翻页、逆向拖动与触屏点按。
+
+## 16 · Chakra UI Pro / 刊物主题与排版
+
+[属性面板 01](https://pro.chakra-ui.com/explore/application/application-all/property-panel-01)和[属性面板 02](https://pro.chakra-ui.com/explore/application/application-all/property-panel-02)中 Get the code 均通往[订购页](https://pro.chakra-ui.com/pricing)。在 900×890 预览中，主题选择框 324×36px、菜单选项 316×28px、单色控件 156×36px。独立实现各项联动，没有引入 Chakra UI 或取用付费源文件。
+
+- 逐项切换 Pale、Soft、Bold、Vivid，检查实际字体、文字颜色、链接和按钮色。Vivid 下把页面底色由 #F8F9FA 拖至 #326EA9，内容区底色跟随；将宽度从 600 增至 601 后收合再展开。切回 Pale 时保留页面底色和宽度，内容区底色恢复到预设值。
+- 标题面板中按方向键，字号从 32 变 33，行高从 1.5 变 2，字距从 0 变 −0.05。合并为一个工具，补充本地刊物样张和重置、展开正文。颜色控件使用项目既有 react-colorful，另附 MIT 文件。字体为 Inter、Montserrat、Poppins 的本地 Latin 子集，三份 OFL 按原文保留，照片及字体的来源在 assets 内。
+- `node reports/component-scout-2026-12-31/chakra.mjs` 4/4 通过。测试真实字体加载、预设联动、拖动色板、键盘、手填颜色、折叠、样张边界与渲染值、复位及阅读操作。未调用系统屏幕取色。

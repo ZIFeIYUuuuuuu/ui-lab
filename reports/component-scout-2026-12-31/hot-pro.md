@@ -17,6 +17,7 @@
 | [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar) | 20,865 | [Premium 说明](https://fullcalendar.io/docs/premium)和[资源时间轴](https://fullcalendar.io/demos#timeline) | 房间和时间同时变化、叠放冲突条、拉伸预订、折叠资源。已有日程拖选不涉及资源调度。 |
 | [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) | 39,432 | [段落工具](https://tiptap.dev/docs/ui-components/components/drag-context-menu)和[斜杠菜单](https://tiptap.dev/docs/ui-components/components/slash-dropdown-menu)均标有 Paid | 两种入口合并进同一份文档，可拖放、改变块类型、撤销并输入命令。未采用卡在连接界面的协作模板。 |
 | [nolimits4web/swiper](https://github.com/nolimits4web/swiper) | 41,954 | [官方付费效果列表](https://swiperjs.com/premium-guide)和[公开 Playground](https://studio.swiperjs.com/play/material-slider) | 单项对照 Material 变宽、Shutters 切片和 Expo 透视。原库的 Swiper 立体卡堆为另一种手势反馈。 |
+| [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) | 40,841 | [区块 01](https://pro.chakra-ui.com/explore/application/application-all/property-panel-01)、[区块 02](https://pro.chakra-ui.com/explore/application/application-all/property-panel-02) 的 Get the code 均指向[收费页](https://pro.chakra-ui.com/pricing) | 联动主题、标题排版和实时预览。既有拾色器只处理单个色值。 |
 
 ## 候选与去重记录
 
@@ -27,7 +28,6 @@
 | [Ant Design](https://github.com/ant-design/ant-design) | 100,860 | [Ant Design Pro](https://github.com/ant-design/ant-design-pro)是可获取的开源项目，名字中的 Pro 不能证明收费。 |
 | [Material UI](https://github.com/mui/material-ui) / [MUI X](https://github.com/mui/mui-x) | 99,622 / 5,898 | [主从详情行](https://mui.com/x/react-data-grid/master-detail/)属于 MUI X，须对照[独立授权](https://mui.com/x/introduction/licensing/)，仅使用后者星标。 |
 | [daisyUI](https://github.com/saadeghi/daisyui) | 43,315 | [Nexus 模板](https://daisyui.com/store/244268/)包含公开预览。向导、表格筛选与现有组件重叠。文件页点击 Grid、输入文件名和 Show file 后，列表未见实质变化；上传弹窗可打开，单独的选择文件行为已覆盖。 |
-| [Chakra UI](https://github.com/chakra-ui/chakra-ui) | 40,841 | [Pro 区块目录](https://pro.chakra-ui.com/explore)有公开展示，需要逐项区分付费、免费和只有截图的例子。 |
 | [TanStack Table](https://github.com/TanStack/table) | 28,928 | 现有库已有同引擎排序和虚拟表格，未重复收录。 |
 | [Headless UI](https://github.com/tailwindlabs/headlessui) | 28,879 | [Tailwind Plus](https://tailwindcss.com/plus/ui-blocks)有账号限制，普通弹层和切换器已覆盖。 |
 | [AG Grid](https://github.com/ag-grid/ag-grid) | 15,730 | [区域联动图表](https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/)明确标注 Enterprise，计划检查真实数据范围与图表的双向关系。 |

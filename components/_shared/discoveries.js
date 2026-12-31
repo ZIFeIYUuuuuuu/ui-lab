@@ -1,4 +1,5 @@
 export const discoveries = [
+  "toolbar/rep-live-chakra-theme",
   "gallery/rep-live-swiper-effects",
   "input/rep-live-tiptap-blocks",
   "data-list/rep-live-fullcalendar-resources",

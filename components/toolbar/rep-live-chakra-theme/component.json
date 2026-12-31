@@ -1,0 +1,46 @@
+{
+  "id": "toolbar/rep-live-chakra-theme",
+  "category": "toolbar",
+  "name": "Theme & Heading Property Panels",
+  "zhName": "刊物主题属性面板",
+  "summary": "切换四套配色与字体，展开取色器或微调标题排版，右侧刊物实时呈现设置。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Chakra UI Pro · Theme & Heading Property Panels",
+    "upstreamUrl": "https://pro.chakra-ui.com/explore/application/application-all/property-panel-01",
+    "license": "Recreation",
+    "notes": "Chakra UI Pro 的 Property Panel 01 与 02 公开演示行为复刻。独立实现主题联动、折叠、输入与排版；使用 MIT 版 react-colorful 和本地字体，预览样张为本地补充，不含付费源码或整套 UI 框架。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "react-colorful"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "fields.jsx",
+      "REACT-COLORFUL-LICENSE",
+      "assets/SOURCES.md",
+      "assets/inter.woff2",
+      "assets/inter-OFL.txt",
+      "assets/montserrat.woff2",
+      "assets/montserrat-OFL.txt",
+      "assets/poppins-400.woff2",
+      "assets/poppins-OFL.txt",
+      "assets/poppins-600.woff2",
+      "assets/poppins-700.woff2",
+      "assets/cover.jpg"
+    ]
+  }
+}
