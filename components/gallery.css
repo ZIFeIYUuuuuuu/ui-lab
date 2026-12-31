@@ -61,6 +61,8 @@ details{max-height:25dvh;overflow:auto;overflow-wrap:anywhere;border-top:1px sol
 
 h1{font-size:clamp(28px,3vw,40px);letter-spacing:-.045em;margin:0}
 .title-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.discovery-link{font-size:13px;color:var(--ui-accent);text-underline-offset:3px}
+.discovery-link:not(:hover,:focus-visible){text-decoration:none}
 #scenes button[hidden],#libraries button[hidden]{display:none}
 #count{color:var(--ui-fg-muted);font-size:13px;font-variant-numeric:tabular-nums}
 #libraries{margin-bottom:16px;display:flex;gap:5px;flex-wrap:wrap}

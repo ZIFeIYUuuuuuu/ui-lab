@@ -1,6 +1,7 @@
 import { flagshipLibraries, flagshipSource, isLive, orderFlagship } from "./flagship.js";
 import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
+import { discoveries } from "./_shared/discoveries.js";
 
 const $ = selector => document.querySelector(selector);
 const sources = {"open-source":"开源复用", replicated:"旗舰复刻"};
@@ -137,7 +138,23 @@ async function init() {
   const params = new URLSearchParams(location.search);
   const search = $("#query");
   search.value = params.get("q") || "";
-  const { groups, categories, items: allItems } = await loadCatalog();
+  const { groups, categories, items } = await loadCatalog();
+  const discovering = !flagship && params.get("collection") === "scout";
+  const byId = new Map(items.map(item => [item.id, item]));
+  const recent = discoveries.map(id => byId.get(id)).filter(item => item?.featured);
+  const allItems = discovering ? recent : items;
+  if (!flagship && recent.length) {
+    const link = element("a", discovering ? "返回全部组件" : "本轮新收录 · " + recent.length, "discovery-link");
+    const url = new URL("./index.html", location.href);
+    if (!discovering) url.searchParams.set("collection", "scout");
+    if (params.has("returnTo")) url.searchParams.set("returnTo", params.get("returnTo"));
+    link.href = url.href;
+    $(".title-row").append(link);
+    if (discovering) {
+      $("h1").textContent = "本轮新收录";
+      document.title = "本轮新收录 · UI Lab";
+    }
+  }
   const featured = allItems.filter(item => flagship ? item.source?.type === "replicated" : item.featured && Object.hasOwn(sources, item.source?.type));
   const pools = { signature: featured.filter(item => isSignature(item.id)), featured };
   const names = new Map(categories.map(cat => [cat.id,cat]));
@@ -162,7 +179,7 @@ async function init() {
     return {id, button, count};
   });
   const requested = params.get("tier");
-  let tier = !flagship && requested === "signature" ? "signature" : "featured";
+  let tier = !flagship && !discovering && requested === "signature" ? "signature" : "featured";
   const scenes = ["全部", ...sceneLabels];
   let scene = sceneLabel(params.get("scene")) ?? "全部";
   function syncFilters() {

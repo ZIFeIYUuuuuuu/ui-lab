@@ -1,5 +1,7 @@
 # UI Lab · 组件搜寻与复刻
 
+[本轮新收录](http://127.0.0.1:5896/components/index.html?collection=scout) · [仅看新复刻](http://127.0.0.1:5896/components/index.html?collection=scout&lib=replicated)。在展厅点击“本轮新收录”也可进入，只筛这次工作，不改变原有精选和旗舰集合。`node reports/component-scout-2026-12-31/collection.mjs` 在 1280px 和 390px 下核验完整成员、筛选、刷新和返回。
+
 基线为 `4a71b2f3`（491 项）。本分支仅收录能在普通浏览器实际操作的组件。用公开 npm 包的作品标注包名、锁定版本并注明自写层；网页研究在浏览器里操作原型后独立实现，不把站点打包代码当开源代码。每项的来源链接、差异和文件清单见各自的 `component.json`。
 
 ## 复查
