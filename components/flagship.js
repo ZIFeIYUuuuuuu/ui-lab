@@ -4,6 +4,7 @@ export const flagshipLibraries = new Map([
   ["acet", "Aceternity UI"],
   ["hover", "Hover.dev"],
   ["rauno", "Rauno Craft"],
+  ["jakub", "Jakub Krehel"],
   ["emil", "Emil Kowalski"],
   ["motion", "Motion Examples"],
   ["all", "全部复刻（含早期）"],
@@ -16,6 +17,11 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "shared-transition/rep-live-jakub-teams",
+  "generative-canvas/rep-live-jakub-dither",
+  "data-list/rep-live-jakub-inbox",
+  "slider/rep-live-jakub-radius",
+  "input/rep-live-jakub-wrap",
   "shared-transition/rep-live-emil-trash",
   "signature-micro/rep-live-emil-morph",
   "signature-micro/rep-live-emil-coin",

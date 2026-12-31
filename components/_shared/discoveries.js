@@ -1,4 +1,9 @@
 export const discoveries = [
+  "shared-transition/rep-live-jakub-teams",
+  "generative-canvas/rep-live-jakub-dither",
+  "data-list/rep-live-jakub-inbox",
+  "slider/rep-live-jakub-radius",
+  "input/rep-live-jakub-wrap",
   "gallery/ul-bookshelf",
   "card/ul-task-card",
   "card/ul-confidential-folder",

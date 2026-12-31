@@ -1,0 +1,31 @@
+{
+  "id": "input/rep-live-jakub-wrap",
+  "category": "input",
+  "name": "Headline Wrapping",
+  "zhName": "标题平衡换行对照",
+  "summary": "调整同一段文字的行宽和辅助线，对比普通换行与平衡换行。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Jakub Krehel · Headline Wrapping",
+    "upstreamUrl": "https://jakub.kr/writing/details-that-make-interfaces-feel-better#:~:text=Text%20wrapping",
+    "license": "Recreation",
+    "notes": "根据实测对照列、140–300px 行宽和辅助线独立实现，采用浏览器原生 text-wrap，增加标题编辑。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

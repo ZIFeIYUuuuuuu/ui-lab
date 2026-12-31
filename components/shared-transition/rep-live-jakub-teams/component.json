@@ -1,0 +1,32 @@
+{
+  "id": "shared-transition/rep-live-jakub-teams",
+  "category": "shared-transition",
+  "name": "Shared Layout Teams",
+  "zhName": "共享节点变形图",
+  "summary": "切换职责，三个节点沿原位移至新布局，虚线持续跟随两端。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Jakub Krehel · Shared Layout Teams",
+    "upstreamUrl": "https://jakub.kr/work/shared-layout-animations",
+    "license": "Recreation",
+    "notes": "观察五种布局后测量节点中心和相对距离；本地用 Motion 匹配节点与连接线，图标由 Lucide 替换。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

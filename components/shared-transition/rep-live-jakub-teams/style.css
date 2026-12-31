@@ -1,0 +1,72 @@
+.team-paths {
+  width: min(644px, 94vw, 158dvh);
+  display: grid;
+  gap: 20px;
+}
+.team-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4%;
+}
+.team-controls button {
+  border: none;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #757575;
+  font-size: 14px;
+  font-weight: 500;
+  background: none;
+  transition:
+    color 0.15s,
+    background-color 0.15s;
+}
+.team-controls button:hover {
+  color: #161616;
+}
+.team-controls button[aria-pressed="true"] {
+  color: #171717;
+  background: #e9e9e9;
+}
+.team-scene {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #e7e8ea;
+  border-radius: 16px;
+  box-shadow: 0 2px 5px #00000006;
+}
+.team-scene g {
+  filter: drop-shadow(0 2px 3px #00000008);
+}
+@media (max-width: 665px) {
+  .team-controls {
+    padding: 0;
+  }
+  .team-controls button {
+    font-size: 11px;
+    gap: 4px;
+    padding: 0 7px;
+  }
+  .team-controls svg {
+    width: 14px;
+  }
+}
+@media (max-width: 470px) {
+  .team-controls button {
+    flex-direction: column;
+    border-radius: 12px;
+    height: 50px;
+    justify-content: center;
+    padding: 0 5px;
+  }
+  .team-controls svg {
+    width: 18px;
+  }
+  .team-paths {
+    gap: 12px;
+  }
+}
