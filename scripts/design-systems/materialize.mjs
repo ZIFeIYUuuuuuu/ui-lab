@@ -42,9 +42,11 @@ function reactEntry(code, key) {
   }
   if (key === "patternfly") before = 'import "@patternfly/patternfly/patternfly-base.css";\n' + before;
   if (key === "primer") {
-    before += '\nimport { BaseStyles } from "@primer/react";\nimport "@primer/primitives/dist/css/functional/themes/light.css";\nimport "@primer/primitives/dist/css/base/size/size.css";\nimport "@primer/primitives/dist/css/functional/size/size.css";\nimport "@primer/primitives/dist/css/functional/typography/typography.css";\n';
-    before += 'document.documentElement.dataset.lightTheme="light";\ndocument.documentElement.dataset.colorMode="light";\n';
-    example = '<BaseStyles><Example /></BaseStyles>';
+    before +=
+      '\nimport { BaseStyles } from "@primer/react";\nimport "@primer/primitives/dist/css/functional/themes/light.css";\nimport "@primer/primitives/dist/css/base/size/size.css";\nimport "@primer/primitives/dist/css/functional/size/size.css";\nimport "@primer/primitives/dist/css/functional/typography/typography.css";\n';
+    before +=
+      'document.documentElement.dataset.lightTheme="light";\ndocument.documentElement.dataset.colorMode="light";\n';
+    example = "<BaseStyles><Example /></BaseStyles>";
   }
   return (
     before +
@@ -91,6 +93,15 @@ for (const item of accepted) {
   const wrapper = react ? reactEntry(code, key) : 'import "../../_shared/system-stage.js";\n';
   const adapted = compatibility(id, code);
   const files = { [entry]: react ? adapted.code : wrapper + adapted.code };
+  for (const [file, content] of Object.entries(item.extra || {})) {
+    if (
+      !/^[a-z0-9-]+\.(?:json|md|js|css|txt|jsx|tsx|html)$/.test(file) ||
+      file === entry ||
+      ["demo.html", "component.json", "mount.jsx", "style.css"].includes(file)
+    )
+      throw Error("Invalid companion file " + file);
+    files[file] = content;
+  }
   if (react) files["mount.jsx"] = wrapper;
   if (css) files["style.css"] = css;
   if (key === "fluent" && code.includes("AlphaSlider"))
@@ -168,7 +179,12 @@ for (const item of accepted) {
       entry,
       demo: "demo.html",
       ...(files["style.css"] ? { styles: "style.css" } : {}),
-      files: [...(react ? ["mount.jsx"] : []), "LICENSE", ...Object.keys(item.assets || {})],
+      files: [
+        ...(react ? ["mount.jsx"] : []),
+        "LICENSE",
+        ...Object.keys(item.extra || {}),
+        ...Object.keys(item.assets || {}),
+      ],
     },
   };
   const folder = path.join(demoRoot, id);
@@ -179,7 +195,13 @@ for (const item of accepted) {
   }
   fs.mkdirSync(folder, { recursive: true });
   for (const [filename, body] of Object.entries(files)) {
-    write(path.join(folder, filename),body.replace(/\r\n/g,"\n").replace(/[ \t]+$/gm,"").trimEnd()+"\n");
+    write(
+      path.join(folder, filename),
+      body
+        .replace(/\r\n/g, "\n")
+        .replace(/[ \t]+$/gm, "")
+        .trimEnd() + "\n",
+    );
   }
   fs.copyFileSync(path.join(sourceRoot, spec.licenseFile || "LICENSE"), path.join(folder, "LICENSE"));
   for (const [relative, source] of Object.entries(item.assets || {})) {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "UI Lab 组件库标准货架总表：5 大板块、27 个标准品类，统一承接开源轻量复用、知识库交互实现与高审美材质复刻。",
+  "description": "UI Lab 组件库按 5 大板块、28 个标准品类组织开源组件、交互案例、数据可视化与材质复刻。",
   "groups": [
     {
       "id": "controls",
@@ -195,6 +195,15 @@
       "defaultStrategy": "open-source-first",
       "description": "排序筛选、拖拽排序（Sortable）、左滑操作与虚拟滚动。",
       "relatedComponentTypes": ["table", "data-display", "dashboard"]
+    },
+    {
+      "id": "data-visualization",
+      "group": "content-blocks",
+      "label": "Charts / Data Visualization",
+      "zhLabel": "图表与数据可视化",
+      "defaultStrategy": "open-source-first",
+      "description": "用图表对照趋势、分布与关系，体验多视图联动、区间选择、缩放与数据标注。",
+      "relatedComponentTypes": ["data-display", "dashboard"]
     },
     {
       "id": "empty-loading",

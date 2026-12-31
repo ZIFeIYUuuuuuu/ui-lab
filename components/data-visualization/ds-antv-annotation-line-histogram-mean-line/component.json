@@ -1,0 +1,36 @@
+{
+  "id": "data-visualization/ds-antv-annotation-line-histogram-mean-line",
+  "category": "data-visualization",
+  "name": "Histogram, Annotation Mean Value with LineX",
+  "zhName": "平均值线标注的直方图",
+  "summary": "G2 平均值线标注的直方图示例，使用 rect、lineX 标记，配置 filter、binX、groupColor 转换。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "AntV G2 · Histogram, Annotation Mean Value with LineX",
+    "upstreamUrl": "https://github.com/antvis/G2/blob/c3a34b7f2727f0f87dcfa2963dcc2f458dfaa627/site/examples/annotation/line/demo/histogram-mean-line.ts",
+    "license": "MIT",
+    "notes": "取自 AntV G2 官方示例和同目录的双语说明。独立画布按容器调整尺寸，保留示例的标记、编码、变换、图例与交互设置。 数据与上游示例一致，来源地址和对应文件的 SHA-256 记录在 data-sources.json。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@antv/g2"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "data-sources.json",
+      "assets/d2d4c5fdd08acc5acbf731.json"
+    ]
+  }
+}

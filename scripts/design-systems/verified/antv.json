@@ -1,0 +1,1406 @@
+{
+  "system": "antv",
+  "source": "antvis/G2",
+  "revision": "c3a34b7f2727f0f87dcfa2963dcc2f458dfaa627",
+  "candidates": 263,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "data-visualization/ds-antv-analysis-bin-bin-size",
+      "implementation": "3c59c45bfad8e1523b22ff9ec78136bcc28381345e64e1a0e29e68ca9f12d3cf",
+      "visual": "f7cde82e34881c297d7b34f245e825cc82e8822e397d89844b02a3ca2d4756d3",
+      "mode": "exercised",
+      "file": "site/examples/analysis/bin/demo/bin-size.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-bin-binx",
+      "implementation": "280fdd39e08dba1e12fd59e996f8f28b6912579488d3bbeb34ae8b95827494f7",
+      "visual": "5981241727eafa7d8f9b6b47babca46106bd03c5ed41e50400dd70a64f47da94",
+      "mode": "observed",
+      "file": "site/examples/analysis/bin/demo/binx.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-aggregated",
+      "implementation": "199b7130e144f041ead90d9f32b82fb745c82c2832ecd77924afb4b2c5871ad5",
+      "visual": "2520df6a6f61f96a85ccf3f55bc170b26d94da318def87d078f74ca76b5c14a3",
+      "mode": "observed",
+      "file": "site/examples/analysis/group/demo/bar-aggregated.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-aggregated-normalized-stacked",
+      "implementation": "fffb1c3da9552f0ff51cdc896ce970ee56f500775e9f654ec476ebbd66736953",
+      "visual": "f2a711762ec4e053930808d4cab9ab441243a49d5351861e77b97d22b3bb5b66",
+      "mode": "observed",
+      "file": "site/examples/analysis/group/demo/bar-aggregated-normalized-stacked.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-aggregated-stacked",
+      "implementation": "1634c79f366db5ad4af08961e1c28181ff168eda78c3f6a90173df36a3328591",
+      "visual": "2c4afa51b35857c37a2a693e659f2367c803339b9da630519994009100329ca4",
+      "mode": "observed",
+      "file": "site/examples/analysis/group/demo/bar-aggregated-stacked.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-layered",
+      "implementation": "bceb630415222bb876ffbce8cd46fdc64aa33b90fb69eba8025c2d36535ef4cd",
+      "visual": "c2532882de90f52f0b0958b8f7f28b872d9bc1a6bc6a0b1389fa5a812f39a25b",
+      "mode": "observed",
+      "file": "site/examples/analysis/group/demo/bar-layered.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-multi-measure",
+      "implementation": "de71450ef5d9193b56e5da8f1083e4f2db0e6bb071f5b8f24b08032c32f21761",
+      "visual": "43e8317ad58fef9597841a4b880113423082047e020d6de1bc7628a2eeb01fe6",
+      "mode": "observed",
+      "file": "site/examples/analysis/group/demo/bar-multi-measure.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-stacked-diverging",
+      "implementation": "bf43eba8b134e39e534cbd1222d7267289bda85b8a38efdf4014faf992d3ab4a",
+      "visual": "64c38a061d3f3e4039e451800ea1ee949c2ccafa8974ecd257d94d5a5b4776d0",
+      "mode": "observed",
+      "file": "site/examples/analysis/group/demo/bar-stacked-diverging.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-stacked-normalized-1d",
+      "implementation": "e4a79c5fa59d34930c4bbd59afa1e368cf6782da31616639441a4d8c70c2ed32",
+      "visual": "178c02db7942d0ad430aeacd52dbf339b477a012d61d4e27d3bc1c86b79520ea",
+      "mode": "observed",
+      "file": "site/examples/analysis/group/demo/bar-stacked-normalized-1d.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-exponential-regression",
+      "implementation": "1d19f058fd4137b4f454423c6f569479f8c67ec038d408822c2ca4573361d6d0",
+      "visual": "9374a197c37e07356819cdcc984190fdf5dd55da5b1d57132b761d0ab550e98a",
+      "mode": "exercised",
+      "file": "site/examples/analysis/regression/demo/exponential-regression.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-linear-regression",
+      "implementation": "7e07b5900bec3d7c88b4f5c06aa96226b1fd17095b73685bb457f5969384cf02",
+      "visual": "35abbb9a3247168b1d10c5b7691ab008bca0ab73eab808b1bbf147dd8d1f024a",
+      "mode": "exercised",
+      "file": "site/examples/analysis/regression/demo/linear-regression.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-logarithmic-regression",
+      "implementation": "f0cfcdd5e93c63e952caf62f3ec80a4c2db863646bf6d3e854b12c57232d4ec4",
+      "visual": "3dc7b1af52145225226aff2688ba821acd532674bb86f69105aecf4bd41ee9ba",
+      "mode": "exercised",
+      "file": "site/examples/analysis/regression/demo/logarithmic-regression.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-polynomial-regression",
+      "implementation": "4472ce6713402c28334c0e2f4d1a938c94a61d51c62bff7f4b1f0089f20afe34",
+      "visual": "5da7c70a5a5f7514da46ee96b2b272e74edb1cb84cd546b252eaa626983d5522",
+      "mode": "exercised",
+      "file": "site/examples/analysis/regression/demo/polynomial-regression.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-quadratic-regression",
+      "implementation": "f0707a50a3cb68ba76b64b525909f2e3c4f6e67b0831a68b2c9a14c52e8d74d7",
+      "visual": "801f9bef7dd5e3261997f7463726da41eb01b3cf287edc3987c2999372180015",
+      "mode": "exercised",
+      "file": "site/examples/analysis/regression/demo/quadratic-regression.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-connector-interval-connector",
+      "implementation": "13edf815e6e9e9fc3927f75f635fda707d7a293f6f49c66f20eb317325836c48",
+      "visual": "dbc77fdd393d8ebad9fd71bd043d42f3401ae37041c1b279cf8160c8393bad12",
+      "mode": "exercised",
+      "file": "site/examples/annotation/connector/demo/interval-connector.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-connector-revenue-flow-waterfall",
+      "implementation": "71849a51cbbe5c2511df79e9b52fbafc0e1856a17aea35d90f382da7853a9b51",
+      "visual": "cd6c43281ca0843d5751d1b52791d646ff94adbe53cb010c17266336cb2311f5",
+      "mode": "observed",
+      "file": "site/examples/annotation/connector/demo/revenue-flow-waterfall.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-anomaly-area-line",
+      "implementation": "6b7f7178f1df45cf3295c47497a260319f176659a7dd6612265b64be1f6c14b5",
+      "visual": "9d4ae1dc4ae56dc47522a45dfd1b75501b04a5b7ae8281666383da2953f8f4c3",
+      "mode": "observed",
+      "file": "site/examples/annotation/line/demo/anomaly-area-line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-histogram-mean-line",
+      "implementation": "28f93013ff3488332d02d944145b738986dd6754283fd19c06cfa538a860410f",
+      "visual": "68b77b2974e9f5bca479d9aadc11356f0774d227096bd92618dc3e09ef902258",
+      "mode": "observed",
+      "file": "site/examples/annotation/line/demo/histogram-mean-line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-interval-mean-line",
+      "implementation": "997fc8e89f89c9f244ae67f783f49be34d4b7518e30dd1fa3602a98a4802057e",
+      "visual": "97bfb85d5eb7d12054434f898f0ec9b9517e3c47555daa571e87b94769d43881",
+      "mode": "observed",
+      "file": "site/examples/annotation/line/demo/interval-mean-line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-interval-threshold",
+      "implementation": "4ea2c6dc0100cc332a638c95e87e414c92ba6cf40615ad9e6e23b34a8148d58b",
+      "visual": "85b2f90f416c9650c5fdde00fafcdd36e90cdc76adce5561a8e97b53065359a1",
+      "mode": "observed",
+      "file": "site/examples/annotation/line/demo/interval-threshold.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-point-line",
+      "implementation": "1c407a88c91efa5947caaea8c5debc1a5b818bc3e190288d7229e3c6ca7a562c",
+      "visual": "d89ae86aed6d33e4d6eacf88b74022d25d8cc1140f59f3fe1a0374ed15df9c0a",
+      "mode": "exercised",
+      "file": "site/examples/annotation/line/demo/point-line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-point-point",
+      "implementation": "25931959ecfd9ef6287d623b3d77f76e0ae4a709a3a29606965c31e8cf1f3e0c",
+      "visual": "e655ef4a2ef87ea8378d07791788c074eae7c3ce0aa9e9c49f7799dd02e54112",
+      "mode": "exercised",
+      "file": "site/examples/annotation/line/demo/point-point.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-quadrant-scatter",
+      "implementation": "f6a73bbef613268491b443834ff9765a220ac0963775e8b8214e1b85092eacae",
+      "visual": "c60a38874a2caee00f6ceda869b9ed87982e923f4618fe8b7aea6e20debdd0b9",
+      "mode": "exercised",
+      "file": "site/examples/annotation/line/demo/quadrant-scatter.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-range-bar-range",
+      "implementation": "50bc0a0fd23b773515f76aa935c43d1515ceb25e847d342e887077be5d97797a",
+      "visual": "72cdce0504ce5224dbeed9709c5880add3f5a242950a705ecc55cbe26b9a315c",
+      "mode": "observed",
+      "file": "site/examples/annotation/range/demo/bar-range.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-range-line-range",
+      "implementation": "3af2273ef0822aa0724b262c000376db3802f3e1fda76e5a2f47425a26df803e",
+      "visual": "b6891b3b7a8c9db67d378d83fb09b0a2f3421091a7c920ac14e83c979bb87bc9",
+      "mode": "observed",
+      "file": "site/examples/annotation/range/demo/line-range.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-range-point-range",
+      "implementation": "29fb2ecd75bb7361a111eb1b4e5dba200518be538cd8d626b0445883d20c18d9",
+      "visual": "4450fe162ab6c3edac0c8548b2ccf7a8f4c9c3acf9f26496bf29859b4afdefa8",
+      "mode": "exercised",
+      "file": "site/examples/annotation/range/demo/point-range.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-shape-interval-point",
+      "implementation": "b6f34462deaed5c7fe8a29cbfd331596611e601ce70738be5a5498c4c8e68dd9",
+      "visual": "eb393a114fd62905ce1ca64a9ab76935ba7675c4cc6f3e33d5055ae2f024e456",
+      "mode": "observed",
+      "file": "site/examples/annotation/shape/demo/interval-point.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-shape-line-badge",
+      "implementation": "cb88fe8bc0884a0a3d5b63dd0692c9394244ea2471ffb723ba42482e62db9f1b",
+      "visual": "2d3c98baa968bb21888a20a607d5a87cdc194a83df6dc1ee2696613ff8985451",
+      "mode": "observed",
+      "file": "site/examples/annotation/shape/demo/line-badge.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-text-line-text",
+      "implementation": "7ce888d05ea43ad9a3301993be293cdcf392262e31c253602a3031007a2a7ea5",
+      "visual": "07d744f69442d8cf71ae929e6570dff809bcc704a5d0594382052fcf20a99fcb",
+      "mode": "observed",
+      "file": "site/examples/annotation/text/demo/line-text.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-text-peak-value-text",
+      "implementation": "c885a17aeca0ad730bb2e4954a807e7383b5d5c23b4f464374a7ccaa4046db02",
+      "visual": "3f8b532141d5d08276bdc395583390e4d20ff11cb022c2c5336ced6bfccab0b4",
+      "mode": "observed",
+      "file": "site/examples/annotation/text/demo/peak-value-text.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-axis-axis-multi",
+      "implementation": "7e43617594c21102de9bae3de8df088f237dbd70178b2f6309e17e3693798c68",
+      "visual": "5856f081e2562650d086628b25d936038ae3123b347cf61b2ee2b7cfe3f1b317",
+      "mode": "observed",
+      "file": "site/examples/component/axis/demo/axis-multi.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-axis-axis-polar",
+      "implementation": "e8b5def88b7808cf61e0b65853444cf99deae68d47b9366fbdf9947deca5f09b",
+      "visual": "a97a005a2bbb4b5938623e10af1322fac035572b7eba0a28f11c61216a44d5e8",
+      "mode": "exercised",
+      "file": "site/examples/component/axis/demo/axis-polar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-axis-render",
+      "implementation": "53be48eb536aa726a95f1912483766a82f65e4513aa55f97c8d363dc2e86f776",
+      "visual": "9525eed0badc6154f48c2d47ac730875719af668918d972f814a83afda09e34d",
+      "mode": "observed",
+      "file": "site/examples/component/axis/demo/render.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-label-overflow-hide",
+      "implementation": "648e04e2d20414e1d5c8ea3d91c587693844f86b28e4e42e0e8779b26ca6afb4",
+      "visual": "7e7236029ebbe4229fe086dcbe0661c8f606afb428f4f874d340d82d261ea8b0",
+      "mode": "observed",
+      "file": "site/examples/component/label/demo/overflowHide.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-label-overlap-hide",
+      "implementation": "66e3f8eee4289aa30276562346078aeeb106d3336924aceb7cd8335cd64f6069",
+      "visual": "7a07f662fe374a7009e4c86b1bbc9bfa8e9f60945908fa9cbf3d2d6c985dc80e",
+      "mode": "observed",
+      "file": "site/examples/component/label/demo/overlapHide.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-legend-continuous",
+      "implementation": "19ea0f86cfeaa4c72b85c8107eb5c3b01f7024c178ff30e31a0ad7f7a43ca1ec",
+      "visual": "57ae90a1889555aad929b68544ae89aba8dc8954512ec79b9a420fb3a96e005c",
+      "mode": "observed",
+      "file": "site/examples/component/legend/demo/continuous.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-slider-slider-wheel",
+      "implementation": "122dcc0e374c98646b62fcd9676b9c603f4574cc4e8a85b9ef563f4ff7de5e41",
+      "visual": "eb3438826118f2324f817c44f0b782a89cdb4fcc9ec30c9d1c3fbee0116d3b0a",
+      "mode": "observed",
+      "file": "site/examples/component/slider/demo/slider-wheel.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip",
+      "implementation": "d6b2f816ee540a3a42ed7760866c4d07c900ba5030b5c6fd52b7fcfe75a0226e",
+      "visual": "f660c84db1b7c5855d4f9d9276a740689ace7b9ff45080129a88c08b5c027fcb",
+      "mode": "observed",
+      "file": "site/examples/component/tooltip/demo/tooltip.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-click-line",
+      "implementation": "980d981c2df33c143524198a315fb4bfc32baa5bdeea868e697b0262bc2ae02c",
+      "visual": "7d55f2d2c393a1bae07dd8a9941248cc95135f2a97e915a7ab20927d4ed10574",
+      "mode": "exercised",
+      "file": "site/examples/component/tooltip/demo/tooltip-click-line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-crosshairs",
+      "implementation": "31574b8ebfddb6a837ecb3aaeda84520c935ad47c6fb1c8f45eedc8427eb9e5f",
+      "visual": "cc4e46cc2382c3426d5b07bf9c77a7cb95db0d485f8ae7c28ee64dca34a9d421",
+      "mode": "observed",
+      "file": "site/examples/component/tooltip/demo/tooltip-crosshairs.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-custom",
+      "implementation": "656224c51e034401ebdfcaac3eb6f7932fd08ab4259abaa209b89f6292141c74",
+      "visual": "181ddb5bfdf7817f0c3ae91767be5703c0a9cc0da70f0710db36ff710becd044",
+      "mode": "exercised",
+      "file": "site/examples/component/tooltip/demo/tooltip-custom.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-render",
+      "implementation": "e709bac132a1e3820b38c3dac95d7a0494f3e67d0592c467a851911c7602faed",
+      "visual": "943b716359482f8545c88c7ed64b2afa327b7df872807e0aa0881e5217317926",
+      "mode": "observed",
+      "file": "site/examples/component/tooltip/demo/tooltip-render.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-two",
+      "implementation": "daea6609e45bfd9a1371f9626eb2fcd4882404ac05db2ec67685cd07cec4c0a0",
+      "visual": "68fb347e34e21c3e8e6baa4b75c5be612a5bd35f9b5d8a13f6b180416e6b38b1",
+      "mode": "observed",
+      "file": "site/examples/component/tooltip/demo/tooltip-two.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip2d",
+      "implementation": "08fb33a3eb1af261d0b443d63a281a77f51c1905a1acd1cc3de14954739fd527",
+      "visual": "859934d433df9efc021e5807c6ed68c5f5ea9b09337649670821be2ea61ff368",
+      "mode": "observed",
+      "file": "site/examples/component/tooltip/demo/tooltip2d.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-facet-rect",
+      "implementation": "7af6ba6cfab30ba918eb4aa548c262dc46792b608fee5c118bf618497e84c461",
+      "visual": "ae50b2acbe038248755fbd1ef2cb753c69adb0c58b14c93b3c01b3ccaa20ddec",
+      "mode": "observed",
+      "file": "site/examples/composition/facet/demo/rect.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-facet-rect-row",
+      "implementation": "72bbe25f990424277cc5ea1001f5e582ebabe66bf7dd949bdb0af74967727e69",
+      "visual": "b6adddbab8167ed4b52f0235d5a78c54b490f9552d195b35cd6fc7eda79ac2e9",
+      "mode": "observed",
+      "file": "site/examples/composition/facet/demo/rect-row.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-repeat-matrix",
+      "implementation": "2ec7597438a1cfc2e285119748e74ac087f028b32b3e5b7237cac540c9bfcea1",
+      "visual": "e293042906e8a7eacdc8aab4572bed558d80f88ad31dbdb93d191c3900f63dd0",
+      "mode": "observed",
+      "file": "site/examples/composition/repeat/demo/matrix.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-repeat-matrix-col",
+      "implementation": "39365abda5c718273ac5cd3f517d306bdc13074c1257953e56ec9b6ea799a149",
+      "visual": "3bf2ed4846486690ef7714be6f1e1799a3ffb713dc6c63061d642536611f6c23",
+      "mode": "observed",
+      "file": "site/examples/composition/repeat/demo/matrix-col.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-space-space-flex",
+      "implementation": "67072d2614e38116108a4789dae4a62357e5abd9832fa2820cde14244f004e7f",
+      "visual": "8165926991fea9d9197535f546341abd2cb60aff52a2e4c81d151987b28f35ec",
+      "mode": "observed",
+      "file": "site/examples/composition/space/demo/space-flex.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-space-space-layer",
+      "implementation": "bdc043a4efd2ed23cb81fc2a94e85af3b8b8ce1772e880b707acc098d556ba1b",
+      "visual": "4efe0d0f09c2d40d51d949da3869a69e8a948e8b417a333fdf5ade77108dd034",
+      "mode": "observed",
+      "file": "site/examples/composition/space/demo/space-layer.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-band",
+      "implementation": "85154614cfa2ac229822166a8c8478b1d118a7a2a5e107bdd04ddb88a8c258d5",
+      "visual": "99ecf1cec1360025cf3dcc3bc4714698a737ff56b3a50216e5fa7bc76f36ab3f",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/area-band.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-basic",
+      "implementation": "e566768dc6a46388b8b1a406dba386a60b38a15114354aa9d866bfbfc0d4c185",
+      "visual": "bf2c574584ee92383c76aa15dd802ff94bf792de022edb5e9c4b8c3a785b5294",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/area-basic.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-difference",
+      "implementation": "0c2e6afc7cef02b13cce195414aefc0e0f8e751aa2034e38ea9d2f26344f170a",
+      "visual": "b14e82ac3952763df4382748e495c605c6c36d410ce182f73762c287acffd312",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/area-difference.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-percentage",
+      "implementation": "abbb1a5d8a23f120921fa44b527ceb99f86e22866c686690d1a64cc928676e20",
+      "visual": "84742867a7ebb80ad7b56646ddf509f39a3d47c9f650f3c3abf27075a9dfb77b",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/area-percentage.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-range",
+      "implementation": "f9861566bf54f64c55483dc94e34b37a9e7d8de59269d317f82fd3e48e4618f4",
+      "visual": "c5d33e4e3be8d53c5cdd3751995023b9b11ad8c7963f3a92ce05844b39bcc1fc",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/area-range.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-stacked-basic",
+      "implementation": "0479c97c4c1c0c45f4e47277e2cc1441513ff8bee79d7a47129ab36bfd87043f",
+      "visual": "6a96a634fb1a3f7405c506a68d0e2094234a98cb5462f5a4591797608de2a9f7",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/area-stacked-basic.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-with-negative",
+      "implementation": "43c6fcd3862ddea0f7a9ae91a94ae559f66b3a350e1fce0cb342ce095241dde8",
+      "visual": "6b228b69b02acdd1e103fc69131eff6f49b0f7a7144c623f3096856819959472",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/area-with-negative.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-cascade-area",
+      "implementation": "73471de39880f8243b1fc43a67ab609d188c162fc83389b9e977c03f8dcb13ce",
+      "visual": "00818a029687e0352d7c58f495cc8fe637d511aa23cd24894af416282a5670c6",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/cascade-area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-label",
+      "implementation": "95a91671e5098e9bc4eb6e0d20b4a783f4ccc7df3fa2306247d1d4cc3ee29e4e",
+      "visual": "94b830ecf8670f77132b739976e41b7b34060aa29579ac37cba061280960bfd7",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/label.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-orderly-area",
+      "implementation": "f7658c8580aed6c423d970ec1f927a207486563176a1ebea5a16c5bd75391dc0",
+      "visual": "73472eaf4d0407b54b02e53db7aba028522eef485c7063fac620b5b629bc6051",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/orderly-area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-range-spline-area",
+      "implementation": "2f3ebb018aefe2d71fcbfdeb73311b2f5f5eec119c62e23467fdb333ec267fc5",
+      "visual": "bcb6b15ab1d38aed6c09a55dcd855f2398ff8576005285ea1b4ebcf74093100a",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/range-spline-area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-rank-trend-area",
+      "implementation": "f237736b5f35f6b25e63cc7d02f66a6e641aa156464ebfedd90b361d1290c1fd",
+      "visual": "9f6a859fe6f73486df72c50379478925c87f0ec03b95459b4786ff6956361ade",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/rank-trend-area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-step-area",
+      "implementation": "77a6def10826bcda4f337e322d592666fe4f922cd3613b2922d24e92d7da9a7e",
+      "visual": "3dd8b8a9f98c6c0b81fc0590bf0339c2b26c0dc84ca4d4fae6020089a0565c41",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/step-area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-streamgraph",
+      "implementation": "9530c163dec435d30620a3230a0a3beb5688357acfce3c795bf6070b292dbb94",
+      "visual": "494209a616f1f51a4315d8f96afd5d179a9e5d644539dfa7e8bf8efd89dc78a3",
+      "mode": "observed",
+      "file": "site/examples/general/area/demo/streamgraph.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-beeswarm-base",
+      "implementation": "7bf6edee1ec5dccdd74564f8636dffb7d5a29c80989ab432d57f5b93903a3b04",
+      "visual": "3a2f634353693eb9932fd410c5fd20b495a85235aa0e94bb6964cc7c47cd1462",
+      "mode": "observed",
+      "file": "site/examples/general/beeswarm/demo/base.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-boxplot",
+      "implementation": "c1a6501033b70ae4142df0e285e284fc355d5e32e643fa81673ee95e19070016",
+      "visual": "211cd791f6310e88d2b1364148eb1257304859018f20446cefaa1029b00a2a35",
+      "mode": "exercised",
+      "file": "site/examples/general/box/demo/boxplot.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-boxplot-1d",
+      "implementation": "dd3721cef7d765f15c223a2ca5c695aacf916343235e992aef56afe390dbc429",
+      "visual": "583a284913eb5537f2b312fb2c15736d5f9f61cd01f9ec423574bd759da84125",
+      "mode": "observed",
+      "file": "site/examples/general/box/demo/boxplot-1d.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-grouped-box",
+      "implementation": "4838e464cb391c46caca1865e5b263692959513542ac7111970c76e5fcdc4505",
+      "visual": "64f92ba37a7292127c3aec5c91bc4175b5813f3d41ea8fd204d90c5012a057e5",
+      "mode": "exercised",
+      "file": "site/examples/general/box/demo/grouped-box.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-grouped-boxplot-outlier",
+      "implementation": "087ac5fa435639635833095fdb75d845da62f0f3197478171b4f9ed2651c79e0",
+      "visual": "45e46128b67c1b1a0ccb076c0fcb188b2309309c70d521b5eeca2ab9698ef62a",
+      "mode": "observed",
+      "file": "site/examples/general/box/demo/grouped-boxplot-outlier.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-polar-box",
+      "implementation": "202826b9eea8b1ab308e5927deb8581e15248b467593fab51a62d91dd540ae89",
+      "visual": "dc9ab0b00b58bd3ed6784b71deb2e609d86ab5f4d27a96cf31f15228387ff30d",
+      "mode": "exercised",
+      "file": "site/examples/general/box/demo/polar-box.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-bullet-bullet",
+      "implementation": "a8d403a02644f8447d69cf3014bcad2ff6ba35e433d3c2751a02cf330e6d7820",
+      "visual": "403aa8620d5facd91fa1148a71a225d7472db3e40478f0af0cf709222bb8b3a1",
+      "mode": "exercised",
+      "file": "site/examples/general/bullet/demo/bullet.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-bullet-bullets",
+      "implementation": "7fcef298d94051fe813217c48fcfa025997169935d36025885be2cbde165d2f2",
+      "visual": "58cfd4c6befc018acc52239638dd4374a482bedcf1656cc39baac433c038876f",
+      "mode": "observed",
+      "file": "site/examples/general/bullet/demo/bullets.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-candlestick-basis",
+      "implementation": "e6936f9281d085d4dede50c92b69680ca0cc8cf8367a8c3f4ae02cd5f6dabed0",
+      "visual": "b17e7466ec2f3b563f60e62ae3ffc27575c56c00b1e148565d83a60bc1866f81",
+      "mode": "exercised",
+      "file": "site/examples/general/candlestick/demo/basis.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-candlestick-k-and-area",
+      "implementation": "0c8b8da1914d0a33d44f30501176d4471344f59a5a6238fd1b7f37d3bba627e6",
+      "visual": "ddea97d2803ea89ba159d2c15f1b2dccfe7a303cd20553e05ec0c1abff2bd2a8",
+      "mode": "observed",
+      "file": "site/examples/general/candlestick/demo/k-and-area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-candlestick-line-candle-stick",
+      "implementation": "93c21b8fd74ec9667b64f3b3651cb587398ad22f749b56307d8bb5433472f254",
+      "visual": "9929acf7afd29fb8b2e7d221138f412d3c385fc8824d9046aade72fc0364e087",
+      "mode": "observed",
+      "file": "site/examples/general/candlestick/demo/line-candle-stick.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-aggregated",
+      "implementation": "eb97c9fcf3dab54ef495b6e6138faf8434f129e95dd3419b3ca1f472ab93e1cb",
+      "visual": "039b5d23e5331b08e12c059a7accec8cb0b7d75e5f64fbd768d3bf066ddfabc3",
+      "mode": "observed",
+      "file": "site/examples/general/cell/demo/cell-aggregated.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-basic",
+      "implementation": "0a34503457c00d1aa2f7db60b9fcdb6561992c3036d8e2ec20c3159674675d0f",
+      "visual": "90075081f7d99327b07db1f195addbaeff6adcab3249e0cd6b28214ccabab91b",
+      "mode": "observed",
+      "file": "site/examples/general/cell/demo/cell-basic.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-heatmap",
+      "implementation": "5de3254f858f26d39887ca36eeaf4326406b6490834e1217e037742a6e3304d3",
+      "visual": "1151c25b598546c4104f92d185ce4bcbe2e8e0d25a288e3b0f45736a9f365da4",
+      "mode": "observed",
+      "file": "site/examples/general/cell/demo/cell-heatmap.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-quantile",
+      "implementation": "7467e73127430a2ea370d66b3fb6b65566df7e23dd02285c3cce1a23a880646c",
+      "visual": "20cc55118413e2fda041bcfc0a80e9585eba223a72000ef74a39452cf62714f1",
+      "mode": "observed",
+      "file": "site/examples/general/cell/demo/cell-quantile.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-quantize",
+      "implementation": "112ce96bba6731bd5204efc8bf6a32f926a36e100550cbd9f49a78036b85706f",
+      "visual": "34e949796aace0063a140a8ce304a0c6179ef0869af48da8fb779b8091977560",
+      "mode": "observed",
+      "file": "site/examples/general/cell/demo/cell-quantize.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-threshold",
+      "implementation": "0cb40660f4daf953d4ee782c7fb571798fd0599e15980ea928ee2586456c6083",
+      "visual": "bd7a464ebe9653f76e2a1c0d2968eb4b09afdb001db5397a2d723a148fe3ef91",
+      "mode": "observed",
+      "file": "site/examples/general/cell/demo/cell-threshold.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-dual-aggregated-line-area",
+      "implementation": "39ef23f5e86db403186f5650be19e0e454b972c9d26a8f88c252f2e562805916",
+      "visual": "ef57cb18cebcc893fa0867e24a633d4986798498aa3a04d98d5b6354707fb75c",
+      "mode": "observed",
+      "file": "site/examples/general/dual/demo/dual-aggregated-line-area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-dual-axis-bar",
+      "implementation": "4d7b69cdbab3bd47251b9f2dc5d70207edcfd4596f3bff07be6e5dab7ecfff17",
+      "visual": "a5877c5d2f303b72ef97c641ab67712b376ae0b373e1d5ae59f4f7fbe875fb55",
+      "mode": "observed",
+      "file": "site/examples/general/dual/demo/dual-axis-bar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-dual-axis-line-bar",
+      "implementation": "ff5fc60df7bf2fe0923ebdbfcf1ad429d20d5cfb77d7697c7fdf4ed3c265606e",
+      "visual": "cef4cb8ad99393c36145b716784ac66d8cd576d175fbd4e78d6bee0560ce91b6",
+      "mode": "observed",
+      "file": "site/examples/general/dual/demo/dual-axis-line-bar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-line-bar",
+      "implementation": "6730db5fbf64c09b1eb017c77f32494e7059db2fadc6909d49762708daa06dae",
+      "visual": "eda7cf366554e4fdcc06f510ef79225694fbd27add7db6356b3892df377a2036",
+      "mode": "observed",
+      "file": "site/examples/general/dual/demo/line-bar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-multi-line",
+      "implementation": "1f97a131be667a81aa57bd10f59508b662b6f5c6a115f5d051eb1176c2dc58c7",
+      "visual": "8326dd6206ca62500527fcdcbd00b5102b454f20d0df682b5f59acaeebcfef78",
+      "mode": "observed",
+      "file": "site/examples/general/dual/demo/multi-line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-multi-line-sync",
+      "implementation": "76970c18355309dd09ee433d495613081367fb86459fbed21f7768ac9090fefd",
+      "visual": "3c5fb7a322a669b1c21528e887c10baf7f682e80ab08d56c7a60727e356b3a71",
+      "mode": "observed",
+      "file": "site/examples/general/dual/demo/multi-line-sync.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-pareto",
+      "implementation": "0c7490ea32893213dad8b3edce8a563fdf7fe585dd8d986b056b17866d3a1463",
+      "visual": "7f6cd658dc3235c3ecf209741d96d768d0f8f5c64d4af61016dcd67226563953",
+      "mode": "observed",
+      "file": "site/examples/general/dual/demo/pareto.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-ema-ema-basic",
+      "implementation": "db400ab06b6c476f74debab4db8adbf57f387576c62b7e8576ac4c430a1d6b61",
+      "visual": "6796520910166b940e5196ce7790f0359bcd9d481b45cab1868214e105268a9f",
+      "mode": "observed",
+      "file": "site/examples/general/ema/demo/ema-basic.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-funnel-funnel",
+      "implementation": "5be6d01d1c8352664403f4fe122aa8ecc61e484c1ba0eb48ee0260a80d5873a7",
+      "visual": "ae77f45396f61a3c34f3690e32146ff6cb65754c6fcccd035cacdfa9108b01d9",
+      "mode": "observed",
+      "file": "site/examples/general/funnel/demo/funnel.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-funnel-mirror-funnel",
+      "implementation": "e5ac1e6d58ee1df0413d59d7f338856a9e846f5122276c7bf37a09d81a38c2c2",
+      "visual": "47fa131fc9fb78876a5b9746c946dc4e81207499b3848f6a14696de3685bb77a",
+      "mode": "observed",
+      "file": "site/examples/general/funnel/demo/mirror-funnel.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-funnel-pyramid",
+      "implementation": "da18519e2534f4de79ff17d40517de1d8996fff6f8925c1ad20c193210ca1996",
+      "visual": "d762ef9414fc1788d425a336eb8e6b7fc593f58362255fb5269c04a29c81c3bd",
+      "mode": "observed",
+      "file": "site/examples/general/funnel/demo/pyramid.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-gauge-gauge-default",
+      "implementation": "77d296c352d60a74b583fc23cfd7ab0a42b0112eed68572a14a38c212d5b0a8a",
+      "visual": "70d0c42267b4d0039e5a79d799c8bc59fe2627b32fe73f2a8c0b6d9eceda35a5",
+      "mode": "exercised",
+      "file": "site/examples/general/gauge/demo/gauge-default.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar",
+      "implementation": "c441dab0ae47d9df6683c70b825c1fba2d7283f9868f685c6a936cdc732434c5",
+      "visual": "f34d076e960451b57a16a8150dbdfe4dc9bf8de2c319bbf16636509873d62d63",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-axis-breaks",
+      "implementation": "fae7836d423ff676d182385070a76f4e958e4b07293bd13b5319ca3fc130416b",
+      "visual": "e4e4470128344e48aa9212c3948a86af64889febecf3359752ce2ca4cf876124",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-axis-breaks.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic",
+      "implementation": "727b2b63b4034d5273f5621cc517f92e62b1fd283b7f46c2d7ceb5555cedf1df",
+      "visual": "a35709bbc2efe8f8ca981812e92143cf544ea0dff54089277129410db4573d6c",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-basic.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-grouped",
+      "implementation": "9e8d388443e2ed235cb912908aeaca785c7eaa4ed5a78f3cf465cc0aa8b6ac27",
+      "visual": "8891cc6fdbe8b8859253ce154b7bdab71430b3333c4de2e4fc5df9c14bbbef06",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-basic-grouped.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-grouped-focus",
+      "implementation": "f701f35816b6260893b24eee501608de7e4c10468a14c7126f6df938a2607e7f",
+      "visual": "e99b699dcb46ec0034b104f66a3cf0ed30fb4be8c4053e4545202ac4ca23690f",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-basic-grouped-focus.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-stacked",
+      "implementation": "18494881f117e51edc7fa829bacda7e73968e5d9aeee73a58c66c9a82c82caab",
+      "visual": "82f7786687a7f879c711286243526cfbc8425d487bc2c72fbd6e7cc908ba2f7a",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-basic-stacked.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-transposed",
+      "implementation": "0b0fb6532896a0e4fc04c97b4db6e313163a30b0d5e35d6c534f60ec6673ab16",
+      "visual": "7f4d2f86ac621282bae84c1075e54bf6846c5c4e9584cd2d2db0943779088a12",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-basic-transposed.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-diverging",
+      "implementation": "4e80dc0eb4efd9defc59c4a58a775ffdba8713e5dd489c50857cd99d4a9f79bc",
+      "visual": "9d42370ad67147f34657762761b3e3b9fec211797716660ee9cd5c9296b58c3f",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-diverging.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-dual-axes",
+      "implementation": "d79bc457717058fe224208d1c71ff390ead91a4ab3c25c7424978e6a6c8f5802",
+      "visual": "adf9d29a05aaba32a8951e526fbf8196ff9814ac89ee9c20735c78e80faef51a",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-dual-axes.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-flex",
+      "implementation": "5b332b1dc421d55fb22f4aea26f588b5c593d9a24ba1553a2c98d9c6b33cbdab",
+      "visual": "9b8737498a1592bd167b54629d7c1449794c795abace4cd6c2fb54063cf28e24",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-flex.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-marimekko",
+      "implementation": "d4738b596d3df4ca239c2807029dd0d9f4ca0af87bdb9393cc34257965cc3c6f",
+      "visual": "7b01e150ff1c49728b7852014bc986a82fa3c7e8014fec2b09ca0abb026a60c7",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-marimekko.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-normalized-stacked",
+      "implementation": "609fb07954e425b6178e1c42220cb0572716154701585e2154257aa58690005b",
+      "visual": "460cdcf6adb5cee2550f40d06cd8efac4885ea334678559e28b319b94a433471",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-normalized-stacked.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-range",
+      "implementation": "7c142650ca81d0a3da233f7bd79311a274248aff7bf4ad8d451ff807fefd4797",
+      "visual": "07653de6a87bbdb685b546621feab3e757a7ab312bef5f3dc6d6774b3d68d079",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-range.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-range-micro",
+      "implementation": "4cdb31233aeefac94bbd5b8d83c9cf9d3aa02271d30c617cd2488f456160f697",
+      "visual": "a1e39f572b98b7dce0735f4271ba1bde2abc7e669d294e08d11be3b7cd4dfa0e",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-range-micro.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-stacked-horizontal",
+      "implementation": "360a95fa24fe13803c8be3fb398c88550206532523e20b5b35c9b56287df7f34",
+      "visual": "2a53d923606b343faa79fbb08f2c7cd054bb1b9665fac1583714226984405ae4",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-stacked-horizontal.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-var-width",
+      "implementation": "be000938ebddb1fe337cc5b1173cd30c1478ea601fe92a878f23443f39cda76a",
+      "visual": "7b364b3aae1b91f5b06c2abc35cc095d697c13ef2dbc937e9e770a721b63c339",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/bar-var-width.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-column-log",
+      "implementation": "2ff37bee703cd8e3c945111f6f6e2827ebd7231c738e9f7d108c7ccda0a589bc",
+      "visual": "6be233358e8cb1225c0dcaa66aa79e0ff9f7b59c172a6421d20c79f33de9e02f",
+      "mode": "observed",
+      "file": "site/examples/general/interval/demo/column-log.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-base",
+      "implementation": "feba6d1f04a0f7f679e62ecf842b672be63991b61ccd6d434ec65e6ab79e8668",
+      "visual": "c8fa9f7e830648a73e8b7354e90bd1084e08fe8fbc6fd52aa39f719829e3c883",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/base.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-curved",
+      "implementation": "e217095b6b2cf677cb5ed0035b003dc58aa2758f87b1181dc7e5f367aac664d4",
+      "visual": "9599e515735186005e843d4f412958dd3cb545e50d314419b66d2b2cfff3821f",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/curved.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-aggregated-label",
+      "implementation": "4869a705b9b7503edc5f5b37071a915a4b86f4d7b24643480a4c89dc3b3a642f",
+      "visual": "faee97fe74b01955c094b8a51aa902aefc0678abf619116f531c39511a260353",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-aggregated-label.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-gradient-encoding",
+      "implementation": "73bedbbd38f7c71ffc2f7e156c2ca992bc3e9c105ce25742d4038c0fcec7497e",
+      "visual": "428169b4a075e62d6f0b6855496a7b20753dcc8af96fd5f08fbbed486bb9e6cf",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-gradient-encoding.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-normalized",
+      "implementation": "1939842bcb3d124be12838607c02201c3475766546ad317eaa8558b4a6dce823",
+      "visual": "638de5630460142909c1c42fb7e80b7f59fc3efddf731be4e959893ae747cdc2",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-normalized.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-sample",
+      "implementation": "352d783fe0248404e92f6634555f38f0ba4d7911d96d372e0078447026d5bb26",
+      "visual": "b553b66fe76fca2db6f3080a4eaff4258d20a711d770f4a028a02babaaa00f8f",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-sample.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-series",
+      "implementation": "13f9fee7befda5c40dc636609f2621cb52eedb2becce9ec7caaa23eb0aa59867",
+      "visual": "47d2da70cf97fff0d0951c08d30c6790b4a3f155c5ed9f952e9b7424b7984d60",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-series.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-slope",
+      "implementation": "73306fbfcab608037cdcb8abc3568c81e40871dbd98398e98ac0ee627ada255c",
+      "visual": "a111a05b332b2d96446e7540b6e2a32205a30de6892af6c835f09c21af621c48",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-slope.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-var-size",
+      "implementation": "f6a47bb2c44366522c3caad86c0d0ac21db513c7eb0d1fd6c296035280b52b2f",
+      "visual": "17f641620815f5a9819e1f3fb71d5a7319eea373b0212e16e0fbc9ec0018c589",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-var-size.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-var-size-missing",
+      "implementation": "792432de15ed9adb01188f02d0eacccd3aedfe03afc3906e65f865db16ffd8ca",
+      "visual": "bf54e0dbc90e02de693b25f6436279e6e76dde27d17604b2700b4349176e0796",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-var-size-missing.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-zero-values",
+      "implementation": "df972e3b2cdc3dc714ce716c19ce45a1d381a4f095581536ab7922de1dc176af",
+      "visual": "ff983a18c9cc61c47f99ae19188a821934fa56f4db5824a6560e80f00cc2b08c",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/line-zero-values.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-step",
+      "implementation": "f59a04ce4982e33d07b9f8d6187e143812eaee2f5c53d334903dae315b0a5be6",
+      "visual": "3939022ae5be00982cf136e15480c2ff61a58daff06b5f027ea69b967e130d16",
+      "mode": "observed",
+      "file": "site/examples/general/line/demo/step.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-link-link-annotation",
+      "implementation": "15376f6ef6b264eb3535d066c2420e8e55907ab5b979d3d18d5f8d831ed2c3f6",
+      "visual": "62698d9b52cd322efdeade0e428c3cb4c79c378cf4bf9506ae0dd7f3bb3af646",
+      "mode": "exercised",
+      "file": "site/examples/general/link/demo/link-annotation.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-liquid-liquid-default",
+      "implementation": "a9939aec6705c57321afcaf206b0311a4cc7558a7dd9b6a1af0c36bb57878834",
+      "visual": "44fca284fd3a04c5a1ca65b57f8963764123d902b02e95948954bb7ec830767d",
+      "mode": "observed",
+      "file": "site/examples/general/Liquid/demo/liquid-default.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-area",
+      "implementation": "b20c1cb56424361fb12ff689a4fb3b97ceeb7e4eeb25e728fe292796b363780d",
+      "visual": "aeb93ddeaa44e113929b647d3bdcda8ee1bbea943415432892af3d8d0c86bf9e",
+      "mode": "observed",
+      "file": "site/examples/general/mini/demo/area.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-column",
+      "implementation": "71c3c35983c683e888a9328c93a02f61e9354b588ec32de483fff161051d2070",
+      "visual": "2f01bb9002f21de3ea8cd288bee88c8e7f300103da1ff7af0ebe57643ef340c2",
+      "mode": "observed",
+      "file": "site/examples/general/mini/demo/column.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-line",
+      "implementation": "71f952db113e2b064730574aacd469752653077de9f9303dd1e25273320dcc74",
+      "visual": "87d1e8cc796c08686deb57e3110826671feeb552844419f33b711b09c7506e97",
+      "mode": "observed",
+      "file": "site/examples/general/mini/demo/line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-pie",
+      "implementation": "e74de24671c5c834f0092d31d7d894c131d612264d1c1fc33ed7142b514ce859",
+      "visual": "b5bdcb9dcd9f8611b507600a8c9edc837415bacb0cacfb87599920125be5a7c7",
+      "mode": "observed",
+      "file": "site/examples/general/mini/demo/pie.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-progress",
+      "implementation": "8c55197a05fb41a4fc78e2ee4a8186123c160694c20702162f41fe58faf43012",
+      "visual": "44ab96bcd8be5146950b90e3ad35875147c75c9732673b3fec4a5935ed2172a2",
+      "mode": "exercised",
+      "file": "site/examples/general/mini/demo/progress.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-ring",
+      "implementation": "40ec0bcbfaa8d68aa368c0f4346653854e65bbd23d8eab09f2ad0f7278ae4cb6",
+      "visual": "7102a76bb039a8c9b9cf0123a62ef2a4c5a7f760f92166bfb418ed5d241c5436",
+      "mode": "exercised",
+      "file": "site/examples/general/mini/demo/ring.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-parallel-line-parallel-horizontal",
+      "implementation": "898562386b473d3d96c36488a055346740072250c38311f828bd746d49dff884",
+      "visual": "5c4463fef14cdee3e941ba7659e96a812416278fbf83943f1067fb4ecc28bf25",
+      "mode": "observed",
+      "file": "site/examples/general/parallel/demo/line-parallel-horizontal.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-parallel-line-parallel-vertical",
+      "implementation": "74c461fa40916d2f378da383919b237eb5f8382b53601ce73994f42a09b33eee",
+      "visual": "8ff355550e1dd778f8db154f19880208b9b4221b8ddbb33184ec01ef90fcd1ee",
+      "mode": "observed",
+      "file": "site/examples/general/parallel/demo/line-parallel-vertical.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-donut-base",
+      "implementation": "6c17318b10dd71da3e43157dd7dfb8fc64932d1803cc576aeb972b01f038e1ed",
+      "visual": "131fd5a24c4440da4f5fd4aad6b5b9ba9afdab369557fecb36bede3394b27094",
+      "mode": "observed",
+      "file": "site/examples/general/pie/demo/donut-base.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-pie-base",
+      "implementation": "3d34699759cd751d06cafb6225f4fb2c9494cd0c173c4d99594285cc93953095",
+      "visual": "14bac4c7c0746fcb19e0ab51b206f3be6626b5da691807782ec7187531338c73",
+      "mode": "observed",
+      "file": "site/examples/general/pie/demo/pie-base.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-pie-donut-text",
+      "implementation": "421341c0b0acb1cb523aa3b5cee893345e08193fa93555117f3b05f02bc6ffe4",
+      "visual": "91e57ea4935c53bd9e95e8f92fbba31ef1249f00f6eb347353eca02c8c54a5b9",
+      "mode": "observed",
+      "file": "site/examples/general/pie/demo/pie-donut-text.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-pie-hover-scale",
+      "implementation": "dc9011e652828b73561244213658db6d832e2c3b3df2a3202df4ce29fd9c205e",
+      "visual": "3a7b3af350bf1d53e17a28be9f5593aa5687aa2b2c8fad97ec73aad61bb4d58e",
+      "mode": "observed",
+      "file": "site/examples/general/pie/demo/pie-hover-scale.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-point-jitter-radial",
+      "implementation": "7ba361037d4e2841f71dbb480ff2f9660feea111f4ed6b4e1499292920510342",
+      "visual": "32563bde2095839eeb212622f2df200fc1754cb38ddcc82786b0deda904ae6f4",
+      "mode": "observed",
+      "file": "site/examples/general/pie/demo/point-jitter-radial.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-spider-label",
+      "implementation": "be45f08045e6bd903147874daf0c7260d5e6facc7f51184ff4ebf6d46c7e3e99",
+      "visual": "fbddd08464da66db9dac6547f9e5648a481e9af9b9c34fd37366de287a17b7fd",
+      "mode": "observed",
+      "file": "site/examples/general/pie/demo/spider-label.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-spider-label-overlap",
+      "implementation": "d155212dab8e59686c092be2e559f4cffe2f506f1805190cd63b9e263a03d3cd",
+      "visual": "62edacfa798c5ac374d66466fb80061b31f709fd958c081df56e7f69bfe6195e",
+      "mode": "observed",
+      "file": "site/examples/general/pie/demo/spider-label-overlap.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-aggregated",
+      "implementation": "256cf42826e9776caa51c1e9b2c0c10c64338270b74dc154fdd83fc4275bd2ae",
+      "visual": "7a943132ab6587b287c926f23b0e0f092b47efa1b99631c4c7b4e23e86c4b91b",
+      "mode": "exercised",
+      "file": "site/examples/general/point/demo/point-aggregated.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-bubble",
+      "implementation": "f9d493493277aec55cf0094c1cba76b8554dbd7881ee41e8531ed5b0f772d2c2",
+      "visual": "b265ecc5242444922f7095809ed7d1122c6ff4cb2fc5f832215eacae16b39634",
+      "mode": "exercised",
+      "file": "site/examples/general/point/demo/point-bubble.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-dot",
+      "implementation": "d8edb61b4aecb339086d2507e19a6532624f2c911d638cd61500eb8d17c85e38",
+      "visual": "94a9af822fe772b1dcdd36bebded6ce010df9d7b239cc9ebdd66e3929bf45f37",
+      "mode": "observed",
+      "file": "site/examples/general/point/demo/point-dot.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-jitter",
+      "implementation": "deda0a958783ad16c0c18edda636610db1f45259625882a366322535560b79f1",
+      "visual": "12207002cdd927777e1c3b38be4ac839900905924b35cf8dea2674822cd5bf93",
+      "mode": "exercised",
+      "file": "site/examples/general/point/demo/point-jitter.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-log",
+      "implementation": "8aadf4c3ebd9db8928d6a79e6dfdd4c418f622016dab17b144fec610f8546d42",
+      "visual": "8c36a7b8f7dfa6d1051c9c84fe099374b819a18d57387dc40235eb2dbd7b2641",
+      "mode": "exercised",
+      "file": "site/examples/general/point/demo/point-log.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-one-dimension",
+      "implementation": "8f9bbbba0c2f6951efb8239d2857457ff1f0e7fb1de920b972d12d3c3de92ac5",
+      "visual": "170122fc1fe4d2d02e78c1f7e828c37327dea76c9570cc9ddac2fadc8cf66b38",
+      "mode": "exercised",
+      "file": "site/examples/general/point/demo/point-one-dimension.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-stacked",
+      "implementation": "045262b2cd60898ca9da192f60d280299573b1538ff26a2a3df97e3f9233ee31",
+      "visual": "064955faebd70cfe30a40c639aa966677a97a10fde74bbf60aa64081859a8caa",
+      "mode": "exercised",
+      "file": "site/examples/general/point/demo/point-stacked.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-strip",
+      "implementation": "c548b32df1a0bb7a82c73e82839fdc0f67b503959b83e0977f8492c8d9e78930",
+      "visual": "fa64cde7e50fba033642360c6f7af1240695746af91acb4779c1b927a578c4fe",
+      "mode": "exercised",
+      "file": "site/examples/general/point/demo/point-strip.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-area-radial",
+      "implementation": "0d11d699fdfe136120a9f0b121c24c394c7db27a46dab06d1b208386dd00ede5",
+      "visual": "5304478099b3d6af96b7f89f93d0a9949722363a4e697063389364e70cc2f377",
+      "mode": "observed",
+      "file": "site/examples/general/radar/demo/area-radial.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-complex-radial",
+      "implementation": "bc34872a635187a6b95f4025b66dcc1dedf17b2152eada73ff884ac7ababe6b0",
+      "visual": "52f5ced3fa463644e4fc44ddd361e468ea24b1227115a28ce7a57943d35cd984",
+      "mode": "observed",
+      "file": "site/examples/general/radar/demo/complex-radial.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-grid-radial",
+      "implementation": "15d02cb1dc24fa85f0373e5374082afeb79a230525bf09857ce0b3db80ec2360",
+      "visual": "ec66303959a6736ca6d94b4944308aa26b913d6709ea39dfce9c73fa3231268e",
+      "mode": "observed",
+      "file": "site/examples/general/radar/demo/grid-radial.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-multi-radar",
+      "implementation": "688edb7ce396ef0e103be49feb1d0cd8b33f528ba95cfa5cae0de32bea492152",
+      "visual": "581f91ae81cb4647e64b7c3a17a1658d9112daf2a8624aa408219127afe92e34",
+      "mode": "exercised",
+      "file": "site/examples/general/radar/demo/multi-radar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-parallel-radar",
+      "implementation": "ec56116e315d26a00b22df83c730718d1bbb2bb04b53a116442b149a9ebd6ae3",
+      "visual": "6b91ee0aef18b2120806b660fa67601955d00f9bc36198c53387e01ce5b499a4",
+      "mode": "observed",
+      "file": "site/examples/general/radar/demo/parallel-radar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-square-radar",
+      "implementation": "ca8a2884934ea2d2a44f1f5f6d6967570e0379fd10fb432a22d9a8c630060232",
+      "visual": "00992fedd2d88c304018b404a46a9f2b05556045e6807db988cf475e5aaae72a",
+      "mode": "observed",
+      "file": "site/examples/general/radar/demo/square-radar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radial-bar-radial",
+      "implementation": "7250daaebc7a33c3538b85cc39e63047f71c5020722d58b172a3896f951c4af5",
+      "visual": "47f146010f3f79cdc6c7e6c1eb28e47332abb0fe64cde7810c11721fecf85181",
+      "mode": "observed",
+      "file": "site/examples/general/radial/demo/bar-radial.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radial-radial-line",
+      "implementation": "e6765a15a63655b5f069cbe5c41572e360d8b7e466a2bbfd071cea58bf419122",
+      "visual": "5005128197209025f1162e4e0d5dcf778af826ab487f1fbadf88fc4824231f20",
+      "mode": "observed",
+      "file": "site/examples/general/radial/demo/radial-line.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radial-radial-stacked",
+      "implementation": "ac6ee9afbd98e6a2bf8e0434c9a29f80f590cb7a035b40a80f528dd215bb0fdd",
+      "visual": "0e1adbbc2b90ba285ca6a0f03086c043bdc8609f394748ce74c80893a8655be6",
+      "mode": "observed",
+      "file": "site/examples/general/radial/demo/radial-stacked.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-donut-rose",
+      "implementation": "a6cdd81272ead10de23aa9b2971a937d618ce9535a3059d588c7165a297f4a6d",
+      "visual": "a7960e145984c69fcc6f86ec0f49041e3ec926d60509743bf9fbc4a02bb0e29c",
+      "mode": "observed",
+      "file": "site/examples/general/rose/demo/donut-rose.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-nightingale-rose",
+      "implementation": "46010ef6dca75ca7aa7b89f27a377a9467e12609d216f17d272a5d9d7c679451",
+      "visual": "2ad7d31c595a4b5a1a4e3027b0834acfb359082e44d11dd61ed21ea923057bce",
+      "mode": "observed",
+      "file": "site/examples/general/rose/demo/nightingale-rose.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-polar-stack",
+      "implementation": "1db6868a356694ab29c89b86be3c8f4c069b83df05dc6471d69e802e6e1175c3",
+      "visual": "df50bcdf117f309d5818c375f8262dce03ccc5d54a7452d75e98066737457784",
+      "mode": "exercised",
+      "file": "site/examples/general/rose/demo/polar-stack.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-stacked-rose",
+      "implementation": "ba32a3a88e513e12cb2328a0b7f8f9eebbc0420e2d44f59216ef79a3d0b275f4",
+      "visual": "c391dfc5756479e60de249c248caf1ff15a56985d7ba79b1a25e2aef0499fea8",
+      "mode": "observed",
+      "file": "site/examples/general/rose/demo/stacked-rose.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-wind-rose",
+      "implementation": "29eddca201beeab7f611da005911f186836eeba60785631fe68d804a344c9113",
+      "visual": "b0005900ad901e77f650be8c74dc08a70b28ecaf3cdcf11ca2409d490b88dfcc",
+      "mode": "observed",
+      "file": "site/examples/general/rose/demo/wind-rose.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-poetry",
+      "implementation": "65e5bf03f3a4be2eb255877c30e4bc301076e8199aca67a1ba534cb88fbe13ed",
+      "visual": "fd7a58ecd18f1c536f60b9eaa135d5b442aa40c79090c50e8d4ce09d8cf63490",
+      "mode": "observed",
+      "file": "site/examples/general/text/demo/poetry.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-stem-leaf",
+      "implementation": "4ef279daca849d04661639a8c027abe04abc76cb29562215bbd2e46fce024f62",
+      "visual": "01a45b85427a82660542f77dc528c681f161456c0439f3aa77ed64144b21c60f",
+      "mode": "exercised",
+      "file": "site/examples/general/text/demo/stem-leaf.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-train",
+      "implementation": "d22fd0d62b4a12bd839f49a858eb6a7d0eb262c3c6e1086778a404344ce13588",
+      "visual": "1eea97496a13ca2fb6c54f574e55782f15edbbdfa37b25991dd93d5a11bd1da0",
+      "mode": "exercised",
+      "file": "site/examples/general/text/demo/train.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-word-cloud",
+      "implementation": "c79f1628897ea6a7d0a18d2152486240a59e491eb90c3e89697ef30cc2223fa7",
+      "visual": "7eacc9835ea8123130ae618b9a0f2634a7d870d412ab099947e841aeb8926678",
+      "mode": "observed",
+      "file": "site/examples/general/text/demo/wordCloud.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-word-cloud-english",
+      "implementation": "1bfbaa80a4c7583f33f986e7c3650b1a8116a221dce4853a6b3901cf377e82a0",
+      "visual": "ec298b04a47ed2217e5349d8d084dcdb48df06414f579b1497ed1e06fba5814f",
+      "mode": "observed",
+      "file": "site/examples/general/text/demo/wordCloud-english.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-vector-wind",
+      "implementation": "4d8e54669b585c84293045009cff243d67aaf339f71e3b2334c506b06e238143",
+      "visual": "ba8a96723ab448cd50195abd1a02fda6b0f60814cf857ebada7c9de4f44e185f",
+      "mode": "observed",
+      "file": "site/examples/general/vector/demo/wind.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-venn-venn",
+      "implementation": "cec7637eeca9a29cd1339b0f2441fb7191e498433b8012b58d10788562773212",
+      "visual": "704d76a3ca7b2b633250860280e8daf3e699020c084ad00564b8b8989756110f",
+      "mode": "exercised",
+      "file": "site/examples/general/venn/demo/venn.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-violin-density",
+      "implementation": "c52274b60c674ae9e2d5cc91b7c1697b5f0d647aaa45e35b90687253db595d41",
+      "visual": "f20463f03a4e5d149958aa1ecd7eda390e73e2385bb5ff9e1967b369458dbb30",
+      "mode": "exercised",
+      "file": "site/examples/general/violin/demo/density.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-general-violin-violin",
+      "implementation": "ba2157d88d5cbd2a37db27f1d2aa2fe94c20536197c38096e3c0cf1bc495ffc7",
+      "visual": "6b97d0caa1323388a24eef60a5e882d125abc46e3e6612251690918e01607ff6",
+      "mode": "exercised",
+      "file": "site/examples/general/violin/demo/violin.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-geo-world-map",
+      "implementation": "29908f09542835efef77c46f762c7e87dced9aed50d3bc432bf0d3e318641477",
+      "visual": "403bb05147dc3868323b0360fcb56cf88e85a3e2518ada4cab1bd08eac69dd72",
+      "mode": "observed",
+      "file": "site/examples/geo/geo/demo/world-map.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-circle-packing",
+      "implementation": "229629b38c640f83bcd05fbf02f99aef51238a974e7b35d7261ccd2fb0cd963f",
+      "visual": "583b9e6bcebfa66f8a8faed6df7c21dc243050082c78c662947b4fb933bc3fc3",
+      "mode": "observed",
+      "file": "site/examples/graph/hierarchy/demo/circle-packing.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-tree",
+      "implementation": "04fe62fd70b3f9e20f8dc14ada87e7940541ad6f14ff6486c14912c350ffa79e",
+      "visual": "3b8d158ee612e843ffd7575e6069f9a590120eafb31007aa18b478aaf545255e",
+      "mode": "observed",
+      "file": "site/examples/graph/hierarchy/demo/tree.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-treemap",
+      "implementation": "e25fcde0559c0506d93d90033bc446b41357b98f0a5b1d6d7b251a17050a8cba",
+      "visual": "8e5a93dcd76e22b105db820d5639fb0b526634f800eb3704db3406a95524b5a3",
+      "mode": "observed",
+      "file": "site/examples/graph/hierarchy/demo/treemap.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-treemap-drill-down",
+      "implementation": "c8f3280b6dd3ea5b3d724d69c465cff4ff46341c037e25a1e2602d0f480b789c",
+      "visual": "df8ebabf90137d9a4931eee2b4f90a5127bbecb97d2fbd55d04f24c2d93ad719",
+      "mode": "observed",
+      "file": "site/examples/graph/hierarchy/demo/treemap-drill-down.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-chord",
+      "implementation": "e84f69b31660e7b034b4a6183bdea538c44f3a80b7c54c6f74cb252a41512483",
+      "visual": "ebeb87d95512c04d3a1aca60421b67e13a1f4f6026d8437b16bd95584262b79c",
+      "mode": "observed",
+      "file": "site/examples/graph/network/demo/chord.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-force-graph",
+      "implementation": "2be455c48869bb618898791779e4857f9fba047453c52a1e992b7878382135ea",
+      "visual": "ba6ef96c6ac3d4c8a34da8e9ece124e7018764f371b559a9ad69ba8259d77750",
+      "mode": "exercised",
+      "file": "site/examples/graph/network/demo/forceGraph.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-force-graph-disjoint",
+      "implementation": "86930bde38ae5ba05b2287dccad347819f2b382e7561f31cc66f45d53b084a0e",
+      "visual": "478829a3b5383d308e95644b6d4216dfa8178ee741a62d3405b863119e3c6f3e",
+      "mode": "observed",
+      "file": "site/examples/graph/network/demo/forceGraph-disjoint.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-sankey",
+      "implementation": "4a83f38c9a5115cee5c67db0b5f1a56260817a9c213d00176ea5beded5170ffe",
+      "visual": "7d4cb9690dde790a89ce5e541b6fbf8c049aa309940e207b96a5ae5107352ff3",
+      "mode": "observed",
+      "file": "site/examples/graph/network/demo/sankey.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-area-element-point-move",
+      "implementation": "997b0d2f5cf5c84b4609114afa1f8cb3c41fbd8a38b7497556fd19863a8724da",
+      "visual": "a51e5b575c63c8791a9e2c2a95b5b9b867607a283777b19b58318efa0853ede1",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/area-element-point-move.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-area-normalize-y-element-point-move",
+      "implementation": "5ea4a4634985381bdb4aba499a41748dad177a752447b7d70c573fc6decf9d44",
+      "visual": "b12ac9f1e3c9b85ec5c9722a801d47af1b4b169fb90389d8fa235e42aed2d353",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/area-normalizeY-element-point-move.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-bar-element-point-move",
+      "implementation": "d3a53d1ea515d988fa5836ec157da2f78792ed2af59b6d42dcefe57a3def2f25",
+      "visual": "0158fd786f29169798fa019012d97f44f70872751f188107144f914e58b219f1",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/bar-element-point-move.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-bar-normalize-y-element-point-move",
+      "implementation": "896f719ea7d53e3a93ad20bbc64547e3d6792f282f6461dbfdb8b411f8e67d2f",
+      "visual": "042271c0527c809d23a0163d04c79398514465421e0730dbc01e9fb1474ef0da",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/bar-normalizeY-element-point-move.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-column-element-point-move",
+      "implementation": "ba543f0520b7185de7ea4f95699c0cf43b55373f6be3afb26344ab9b742324d9",
+      "visual": "14f0c827a91ad35ad9d030798da3a6da491bd3e4ce38e4bef4d0ddc21b6dbbbf",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/column-element-point-move.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-column-normalize-y-element-point-move",
+      "implementation": "8518819378973792a787d6cda10f93a0f7530d34d006e8695541598cb2cedbbe",
+      "visual": "c60ebac97e6be22c99f810b0642dc96dfbd7bc3c24c269409f99ecdd15c76f5e",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/column-normalizeY-element-point-move.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-line-element-point-move-polar",
+      "implementation": "f8c0e6d021dbc1c934814b4fd2e87c8821843d2de41bd52cfa832c4060935f0e",
+      "visual": "d1488c9b4cc823234e249c8c12125945f80af0a1559879fbaca243520ae75e61",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/line-element-point-move-polar.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-pie-element-point-move",
+      "implementation": "6067964081866921ec2f0a389a1a41fffdd0b3bd3392df589935218ac679fdac",
+      "visual": "a589597dcc4e638b71be23e1d892faa7ac7506e930309b9a1ed109ee35319d46",
+      "mode": "observed",
+      "file": "site/examples/interaction/data/demo/pie-element-point-move.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-donut-hover-scale",
+      "implementation": "879db2d0fb01ee8c7184be7c60a662c2d9d24d0b68a1a9f400e3578e7e35f0e3",
+      "visual": "1a1775af7f139976e93ad286b01c5412d656f693f1c4012eafe8f68fa16530fd",
+      "mode": "observed",
+      "file": "site/examples/interaction/element/demo/donut-hover-scale.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-group-hover-scale",
+      "implementation": "944ecfc7aa9390b592beef217071e58031c4ffb5d8f603af57b4bf00ef166f30",
+      "visual": "c481ffc44cca90069edc4629e71fac626861ed235021df697f351ef3a6af3ba4",
+      "mode": "observed",
+      "file": "site/examples/interaction/element/demo/group-hover-scale.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-highlight",
+      "implementation": "082ac2ba6f379044b43d59445aed057b1fd826898cbd3e257fe4cde33d3134b7",
+      "visual": "e2100bf202aa8fad41b6c02fc4c1e13712e9d692b1d1d242cbccc2dd6469514d",
+      "mode": "observed",
+      "file": "site/examples/interaction/element/demo/highlight.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-slider",
+      "implementation": "8b0e8e147c20d1addb013c4adf4ab1a635a0cbf609e6c1f70e6a9142e99c3ac1",
+      "visual": "fa6ada5fbca25ca77c0c4e4c705074567af9b8c4bd708d81e9acb303574aeef3",
+      "mode": "observed",
+      "file": "site/examples/interaction/element/demo/slider.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-event-auto-tooltip",
+      "implementation": "bd324268a2acfbc9630d99ae393082c9cc7bd68f7152e4afb3758d732b9e7e98",
+      "visual": "d007e6c9d845bd39d717961408fb6391908605d41a2c2d80907ff71fb7e943de",
+      "mode": "observed",
+      "file": "site/examples/interaction/event/demo/auto-tooltip.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-other-chart-index",
+      "implementation": "45cc438ada2c456906a5ef442614a2f0a8b03e12188b73bc2d9dc6e9dd97869f",
+      "visual": "80f3db386a35ab58c846b08d29f93a038285a01f61381ad54a3cfd419dd58d5e",
+      "mode": "exercised",
+      "file": "site/examples/interaction/other/demo/chart-index.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-storytelling-gantt",
+      "implementation": "4777ba406b93c2f1a443cb3f88224e4465611eba7a1c880a4dca51385a252548",
+      "visual": "0ce9d2df911f447bc5b851333a5b601ce778a957fd5d292b3ece8cd7a2af57c9",
+      "mode": "observed",
+      "file": "site/examples/storytelling/storytelling/demo/gantt.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-storytelling-interval-keyframe",
+      "implementation": "525c56e1740742a34a4a3c614ea64f4147e0d9dc7b10c0254980bae5b40032cc",
+      "visual": "e9140cb9cee9246918156394a3d821bcf67919c15eb8cd77f7d00236aabdc370",
+      "mode": "observed",
+      "file": "site/examples/storytelling/storytelling/demo/interval-keyframe.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-2d",
+      "implementation": "db168b42720aca388e5465846276aabadab9902c19ae6c7800ed7f07498bbd47",
+      "visual": "76d78ac7625a83ef02f5a6c1e9b8e996f46c5082762603c7fd96cefa59e3c4e1",
+      "mode": "observed",
+      "file": "site/examples/unit/unit/demo/2d.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-nested",
+      "implementation": "4660faa523490fef4e24c65c6f434ae2608fbb9c91b2d596bee20067cd198ecc",
+      "visual": "ee12e1ca3d15daf05a87be4e87cc1be3c48e877d51bb27071e5948d07791fd78",
+      "mode": "observed",
+      "file": "site/examples/unit/unit/demo/nested.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-share-data",
+      "implementation": "540b5bc9bd1f4fd65bc23d49c69ff0282509cfaa191a3da92da8df223dc0afd7",
+      "visual": "4424751eb8807bdf009f7dd9a924d6465ba4ff0e16ac0d34ce8dcd5037b4cbd9",
+      "mode": "observed",
+      "file": "site/examples/unit/unit/demo/share-data.ts"
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-share-size",
+      "implementation": "6644a54092d8d8470a066b2a5e4fa2185996ce3dcf1347bd8ea989e67a3ca15d",
+      "visual": "1049d0722b0d45bfc8e6b7a7363b5daa96b342a7ca7e00bdbc518973555c7f03",
+      "mode": "observed",
+      "file": "site/examples/unit/unit/demo/share-size.ts"
+    }
+  ]
+}

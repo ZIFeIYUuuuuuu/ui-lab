@@ -1,0 +1,34 @@
+{
+  "id": "data-visualization/ds-antv-general-mini-column",
+  "category": "data-visualization",
+  "name": "Mini column",
+  "zhName": "迷你柱形图",
+  "summary": "G2 迷你柱形图示例，使用 interval、lineY 标记，启用 tooltip 交互。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "AntV G2 · Mini column",
+    "upstreamUrl": "https://github.com/antvis/G2/blob/c3a34b7f2727f0f87dcfa2963dcc2f458dfaa627/site/examples/general/mini/demo/column.ts",
+    "license": "MIT",
+    "notes": "取自 AntV G2 官方示例和同目录的双语说明。独立画布按容器调整尺寸，保留示例的标记、编码、变换、图例与交互设置。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@antv/g2"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

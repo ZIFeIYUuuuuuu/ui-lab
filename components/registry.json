@@ -13454,6 +13454,1001 @@
       "id": "tooltip/ds-reactaria-tooltip-interactions",
       "manifest": "components/tooltip/ds-reactaria-tooltip-interactions/component.json",
       "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-bin-bin-size",
+      "manifest": "components/data-visualization/ds-antv-analysis-bin-bin-size/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-bin-binx",
+      "manifest": "components/data-visualization/ds-antv-analysis-bin-binx/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-aggregated",
+      "manifest": "components/data-visualization/ds-antv-analysis-group-bar-aggregated/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-aggregated-normalized-stacked",
+      "manifest": "components/data-visualization/ds-antv-analysis-group-bar-aggregated-normalized-stacked/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-aggregated-stacked",
+      "manifest": "components/data-visualization/ds-antv-analysis-group-bar-aggregated-stacked/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-layered",
+      "manifest": "components/data-visualization/ds-antv-analysis-group-bar-layered/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-multi-measure",
+      "manifest": "components/data-visualization/ds-antv-analysis-group-bar-multi-measure/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-stacked-diverging",
+      "manifest": "components/data-visualization/ds-antv-analysis-group-bar-stacked-diverging/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-group-bar-stacked-normalized-1d",
+      "manifest": "components/data-visualization/ds-antv-analysis-group-bar-stacked-normalized-1d/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-exponential-regression",
+      "manifest": "components/data-visualization/ds-antv-analysis-regression-exponential-regression/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-linear-regression",
+      "manifest": "components/data-visualization/ds-antv-analysis-regression-linear-regression/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-logarithmic-regression",
+      "manifest": "components/data-visualization/ds-antv-analysis-regression-logarithmic-regression/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-polynomial-regression",
+      "manifest": "components/data-visualization/ds-antv-analysis-regression-polynomial-regression/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-analysis-regression-quadratic-regression",
+      "manifest": "components/data-visualization/ds-antv-analysis-regression-quadratic-regression/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-connector-interval-connector",
+      "manifest": "components/data-visualization/ds-antv-annotation-connector-interval-connector/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-connector-revenue-flow-waterfall",
+      "manifest": "components/data-visualization/ds-antv-annotation-connector-revenue-flow-waterfall/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-anomaly-area-line",
+      "manifest": "components/data-visualization/ds-antv-annotation-line-anomaly-area-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-histogram-mean-line",
+      "manifest": "components/data-visualization/ds-antv-annotation-line-histogram-mean-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-interval-mean-line",
+      "manifest": "components/data-visualization/ds-antv-annotation-line-interval-mean-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-interval-threshold",
+      "manifest": "components/data-visualization/ds-antv-annotation-line-interval-threshold/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-point-line",
+      "manifest": "components/data-visualization/ds-antv-annotation-line-point-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-point-point",
+      "manifest": "components/data-visualization/ds-antv-annotation-line-point-point/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-line-quadrant-scatter",
+      "manifest": "components/data-visualization/ds-antv-annotation-line-quadrant-scatter/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-range-bar-range",
+      "manifest": "components/data-visualization/ds-antv-annotation-range-bar-range/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-range-line-range",
+      "manifest": "components/data-visualization/ds-antv-annotation-range-line-range/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-range-point-range",
+      "manifest": "components/data-visualization/ds-antv-annotation-range-point-range/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-shape-interval-point",
+      "manifest": "components/data-visualization/ds-antv-annotation-shape-interval-point/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-shape-line-badge",
+      "manifest": "components/data-visualization/ds-antv-annotation-shape-line-badge/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-text-line-text",
+      "manifest": "components/data-visualization/ds-antv-annotation-text-line-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-annotation-text-peak-value-text",
+      "manifest": "components/data-visualization/ds-antv-annotation-text-peak-value-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-axis-axis-multi",
+      "manifest": "components/data-visualization/ds-antv-component-axis-axis-multi/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-axis-axis-polar",
+      "manifest": "components/data-visualization/ds-antv-component-axis-axis-polar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-axis-render",
+      "manifest": "components/data-visualization/ds-antv-component-axis-render/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-label-overflow-hide",
+      "manifest": "components/data-visualization/ds-antv-component-label-overflow-hide/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-label-overlap-hide",
+      "manifest": "components/data-visualization/ds-antv-component-label-overlap-hide/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-legend-continuous",
+      "manifest": "components/data-visualization/ds-antv-component-legend-continuous/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-slider-slider-wheel",
+      "manifest": "components/data-visualization/ds-antv-component-slider-slider-wheel/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip",
+      "manifest": "components/data-visualization/ds-antv-component-tooltip-tooltip/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-click-line",
+      "manifest": "components/data-visualization/ds-antv-component-tooltip-tooltip-click-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-crosshairs",
+      "manifest": "components/data-visualization/ds-antv-component-tooltip-tooltip-crosshairs/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-custom",
+      "manifest": "components/data-visualization/ds-antv-component-tooltip-tooltip-custom/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-render",
+      "manifest": "components/data-visualization/ds-antv-component-tooltip-tooltip-render/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip-two",
+      "manifest": "components/data-visualization/ds-antv-component-tooltip-tooltip-two/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-component-tooltip-tooltip2d",
+      "manifest": "components/data-visualization/ds-antv-component-tooltip-tooltip2d/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-facet-rect",
+      "manifest": "components/data-visualization/ds-antv-composition-facet-rect/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-facet-rect-row",
+      "manifest": "components/data-visualization/ds-antv-composition-facet-rect-row/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-repeat-matrix",
+      "manifest": "components/data-visualization/ds-antv-composition-repeat-matrix/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-repeat-matrix-col",
+      "manifest": "components/data-visualization/ds-antv-composition-repeat-matrix-col/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-space-space-flex",
+      "manifest": "components/data-visualization/ds-antv-composition-space-space-flex/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-composition-space-space-layer",
+      "manifest": "components/data-visualization/ds-antv-composition-space-space-layer/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-band",
+      "manifest": "components/data-visualization/ds-antv-general-area-area-band/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-basic",
+      "manifest": "components/data-visualization/ds-antv-general-area-area-basic/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-difference",
+      "manifest": "components/data-visualization/ds-antv-general-area-area-difference/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-percentage",
+      "manifest": "components/data-visualization/ds-antv-general-area-area-percentage/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-range",
+      "manifest": "components/data-visualization/ds-antv-general-area-area-range/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-stacked-basic",
+      "manifest": "components/data-visualization/ds-antv-general-area-area-stacked-basic/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-area-with-negative",
+      "manifest": "components/data-visualization/ds-antv-general-area-area-with-negative/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-cascade-area",
+      "manifest": "components/data-visualization/ds-antv-general-area-cascade-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-label",
+      "manifest": "components/data-visualization/ds-antv-general-area-label/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-orderly-area",
+      "manifest": "components/data-visualization/ds-antv-general-area-orderly-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-range-spline-area",
+      "manifest": "components/data-visualization/ds-antv-general-area-range-spline-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-rank-trend-area",
+      "manifest": "components/data-visualization/ds-antv-general-area-rank-trend-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-step-area",
+      "manifest": "components/data-visualization/ds-antv-general-area-step-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-area-streamgraph",
+      "manifest": "components/data-visualization/ds-antv-general-area-streamgraph/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-beeswarm-base",
+      "manifest": "components/data-visualization/ds-antv-general-beeswarm-base/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-boxplot",
+      "manifest": "components/data-visualization/ds-antv-general-box-boxplot/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-boxplot-1d",
+      "manifest": "components/data-visualization/ds-antv-general-box-boxplot-1d/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-grouped-box",
+      "manifest": "components/data-visualization/ds-antv-general-box-grouped-box/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-grouped-boxplot-outlier",
+      "manifest": "components/data-visualization/ds-antv-general-box-grouped-boxplot-outlier/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-box-polar-box",
+      "manifest": "components/data-visualization/ds-antv-general-box-polar-box/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-bullet-bullet",
+      "manifest": "components/data-visualization/ds-antv-general-bullet-bullet/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-bullet-bullets",
+      "manifest": "components/data-visualization/ds-antv-general-bullet-bullets/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-candlestick-basis",
+      "manifest": "components/data-visualization/ds-antv-general-candlestick-basis/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-candlestick-k-and-area",
+      "manifest": "components/data-visualization/ds-antv-general-candlestick-k-and-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-candlestick-line-candle-stick",
+      "manifest": "components/data-visualization/ds-antv-general-candlestick-line-candle-stick/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-aggregated",
+      "manifest": "components/data-visualization/ds-antv-general-cell-cell-aggregated/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-basic",
+      "manifest": "components/data-visualization/ds-antv-general-cell-cell-basic/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-heatmap",
+      "manifest": "components/data-visualization/ds-antv-general-cell-cell-heatmap/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-quantile",
+      "manifest": "components/data-visualization/ds-antv-general-cell-cell-quantile/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-quantize",
+      "manifest": "components/data-visualization/ds-antv-general-cell-cell-quantize/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-cell-cell-threshold",
+      "manifest": "components/data-visualization/ds-antv-general-cell-cell-threshold/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-dual-aggregated-line-area",
+      "manifest": "components/data-visualization/ds-antv-general-dual-dual-aggregated-line-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-dual-axis-bar",
+      "manifest": "components/data-visualization/ds-antv-general-dual-dual-axis-bar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-dual-axis-line-bar",
+      "manifest": "components/data-visualization/ds-antv-general-dual-dual-axis-line-bar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-line-bar",
+      "manifest": "components/data-visualization/ds-antv-general-dual-line-bar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-multi-line",
+      "manifest": "components/data-visualization/ds-antv-general-dual-multi-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-multi-line-sync",
+      "manifest": "components/data-visualization/ds-antv-general-dual-multi-line-sync/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-dual-pareto",
+      "manifest": "components/data-visualization/ds-antv-general-dual-pareto/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-ema-ema-basic",
+      "manifest": "components/data-visualization/ds-antv-general-ema-ema-basic/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-funnel-funnel",
+      "manifest": "components/data-visualization/ds-antv-general-funnel-funnel/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-funnel-mirror-funnel",
+      "manifest": "components/data-visualization/ds-antv-general-funnel-mirror-funnel/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-funnel-pyramid",
+      "manifest": "components/data-visualization/ds-antv-general-funnel-pyramid/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-gauge-gauge-default",
+      "manifest": "components/data-visualization/ds-antv-general-gauge-gauge-default/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-axis-breaks",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-axis-breaks/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-basic/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-grouped",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-basic-grouped/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-grouped-focus",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-basic-grouped-focus/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-stacked",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-basic-stacked/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-basic-transposed",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-basic-transposed/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-diverging",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-diverging/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-dual-axes",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-dual-axes/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-flex",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-flex/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-marimekko",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-marimekko/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-normalized-stacked",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-normalized-stacked/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-range",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-range/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-range-micro",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-range-micro/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-stacked-horizontal",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-stacked-horizontal/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-bar-var-width",
+      "manifest": "components/data-visualization/ds-antv-general-interval-bar-var-width/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-interval-column-log",
+      "manifest": "components/data-visualization/ds-antv-general-interval-column-log/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-base",
+      "manifest": "components/data-visualization/ds-antv-general-line-base/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-curved",
+      "manifest": "components/data-visualization/ds-antv-general-line-curved/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-aggregated-label",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-aggregated-label/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-gradient-encoding",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-gradient-encoding/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-normalized",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-normalized/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-sample",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-sample/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-series",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-series/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-slope",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-slope/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-var-size",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-var-size/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-var-size-missing",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-var-size-missing/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-line-zero-values",
+      "manifest": "components/data-visualization/ds-antv-general-line-line-zero-values/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-line-step",
+      "manifest": "components/data-visualization/ds-antv-general-line-step/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-link-link-annotation",
+      "manifest": "components/data-visualization/ds-antv-general-link-link-annotation/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-liquid-liquid-default",
+      "manifest": "components/data-visualization/ds-antv-general-liquid-liquid-default/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-area",
+      "manifest": "components/data-visualization/ds-antv-general-mini-area/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-column",
+      "manifest": "components/data-visualization/ds-antv-general-mini-column/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-line",
+      "manifest": "components/data-visualization/ds-antv-general-mini-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-pie",
+      "manifest": "components/data-visualization/ds-antv-general-mini-pie/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-progress",
+      "manifest": "components/data-visualization/ds-antv-general-mini-progress/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-mini-ring",
+      "manifest": "components/data-visualization/ds-antv-general-mini-ring/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-parallel-line-parallel-horizontal",
+      "manifest": "components/data-visualization/ds-antv-general-parallel-line-parallel-horizontal/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-parallel-line-parallel-vertical",
+      "manifest": "components/data-visualization/ds-antv-general-parallel-line-parallel-vertical/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-donut-base",
+      "manifest": "components/data-visualization/ds-antv-general-pie-donut-base/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-pie-base",
+      "manifest": "components/data-visualization/ds-antv-general-pie-pie-base/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-pie-donut-text",
+      "manifest": "components/data-visualization/ds-antv-general-pie-pie-donut-text/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-pie-hover-scale",
+      "manifest": "components/data-visualization/ds-antv-general-pie-pie-hover-scale/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-point-jitter-radial",
+      "manifest": "components/data-visualization/ds-antv-general-pie-point-jitter-radial/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-spider-label",
+      "manifest": "components/data-visualization/ds-antv-general-pie-spider-label/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-pie-spider-label-overlap",
+      "manifest": "components/data-visualization/ds-antv-general-pie-spider-label-overlap/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-aggregated",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-aggregated/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-bubble",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-bubble/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-dot",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-dot/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-jitter",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-jitter/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-log",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-log/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-one-dimension",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-one-dimension/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-stacked",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-stacked/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-point-point-strip",
+      "manifest": "components/data-visualization/ds-antv-general-point-point-strip/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-area-radial",
+      "manifest": "components/data-visualization/ds-antv-general-radar-area-radial/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-complex-radial",
+      "manifest": "components/data-visualization/ds-antv-general-radar-complex-radial/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-grid-radial",
+      "manifest": "components/data-visualization/ds-antv-general-radar-grid-radial/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-multi-radar",
+      "manifest": "components/data-visualization/ds-antv-general-radar-multi-radar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-parallel-radar",
+      "manifest": "components/data-visualization/ds-antv-general-radar-parallel-radar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radar-square-radar",
+      "manifest": "components/data-visualization/ds-antv-general-radar-square-radar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radial-bar-radial",
+      "manifest": "components/data-visualization/ds-antv-general-radial-bar-radial/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radial-radial-line",
+      "manifest": "components/data-visualization/ds-antv-general-radial-radial-line/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-radial-radial-stacked",
+      "manifest": "components/data-visualization/ds-antv-general-radial-radial-stacked/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-donut-rose",
+      "manifest": "components/data-visualization/ds-antv-general-rose-donut-rose/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-nightingale-rose",
+      "manifest": "components/data-visualization/ds-antv-general-rose-nightingale-rose/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-polar-stack",
+      "manifest": "components/data-visualization/ds-antv-general-rose-polar-stack/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-stacked-rose",
+      "manifest": "components/data-visualization/ds-antv-general-rose-stacked-rose/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-rose-wind-rose",
+      "manifest": "components/data-visualization/ds-antv-general-rose-wind-rose/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-poetry",
+      "manifest": "components/data-visualization/ds-antv-general-text-poetry/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-stem-leaf",
+      "manifest": "components/data-visualization/ds-antv-general-text-stem-leaf/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-train",
+      "manifest": "components/data-visualization/ds-antv-general-text-train/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-word-cloud",
+      "manifest": "components/data-visualization/ds-antv-general-text-word-cloud/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-text-word-cloud-english",
+      "manifest": "components/data-visualization/ds-antv-general-text-word-cloud-english/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-vector-wind",
+      "manifest": "components/data-visualization/ds-antv-general-vector-wind/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-venn-venn",
+      "manifest": "components/data-visualization/ds-antv-general-venn-venn/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-violin-density",
+      "manifest": "components/data-visualization/ds-antv-general-violin-density/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-general-violin-violin",
+      "manifest": "components/data-visualization/ds-antv-general-violin-violin/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-geo-world-map",
+      "manifest": "components/data-visualization/ds-antv-geo-world-map/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-circle-packing",
+      "manifest": "components/data-visualization/ds-antv-graph-hierarchy-circle-packing/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-tree",
+      "manifest": "components/data-visualization/ds-antv-graph-hierarchy-tree/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-treemap",
+      "manifest": "components/data-visualization/ds-antv-graph-hierarchy-treemap/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-hierarchy-treemap-drill-down",
+      "manifest": "components/data-visualization/ds-antv-graph-hierarchy-treemap-drill-down/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-chord",
+      "manifest": "components/data-visualization/ds-antv-graph-network-chord/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-force-graph",
+      "manifest": "components/data-visualization/ds-antv-graph-network-force-graph/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-force-graph-disjoint",
+      "manifest": "components/data-visualization/ds-antv-graph-network-force-graph-disjoint/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-graph-network-sankey",
+      "manifest": "components/data-visualization/ds-antv-graph-network-sankey/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-area-element-point-move",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-area-element-point-move/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-area-normalize-y-element-point-move",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-area-normalize-y-element-point-move/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-bar-element-point-move",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-bar-element-point-move/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-bar-normalize-y-element-point-move",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-bar-normalize-y-element-point-move/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-column-element-point-move",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-column-element-point-move/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-column-normalize-y-element-point-move",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-column-normalize-y-element-point-move/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-line-element-point-move-polar",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-line-element-point-move-polar/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-data-pie-element-point-move",
+      "manifest": "components/data-visualization/ds-antv-interaction-data-pie-element-point-move/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-donut-hover-scale",
+      "manifest": "components/data-visualization/ds-antv-interaction-element-donut-hover-scale/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-group-hover-scale",
+      "manifest": "components/data-visualization/ds-antv-interaction-element-group-hover-scale/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-highlight",
+      "manifest": "components/data-visualization/ds-antv-interaction-element-highlight/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-element-slider",
+      "manifest": "components/data-visualization/ds-antv-interaction-element-slider/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-event-auto-tooltip",
+      "manifest": "components/data-visualization/ds-antv-interaction-event-auto-tooltip/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-interaction-other-chart-index",
+      "manifest": "components/data-visualization/ds-antv-interaction-other-chart-index/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-storytelling-gantt",
+      "manifest": "components/data-visualization/ds-antv-storytelling-gantt/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-storytelling-interval-keyframe",
+      "manifest": "components/data-visualization/ds-antv-storytelling-interval-keyframe/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-2d",
+      "manifest": "components/data-visualization/ds-antv-unit-2d/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-nested",
+      "manifest": "components/data-visualization/ds-antv-unit-nested/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-share-data",
+      "manifest": "components/data-visualization/ds-antv-unit-share-data/component.json",
+      "featured": true
+    },
+    {
+      "id": "data-visualization/ds-antv-unit-share-size",
+      "manifest": "components/data-visualization/ds-antv-unit-share-size/component.json",
+      "featured": true
     }
   ]
 }

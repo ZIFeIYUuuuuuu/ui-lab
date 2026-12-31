@@ -1,0 +1,36 @@
+{
+  "id": "data-visualization/ds-antv-composition-facet-rect-row",
+  "category": "data-visualization",
+  "name": "Row Facet Rect",
+  "zhName": "行列分面矩阵",
+  "summary": "G2 行列分面矩阵示例，使用 point 标记，通过 facetRect 组合图表。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "AntV G2 · Row Facet Rect",
+    "upstreamUrl": "https://github.com/antvis/G2/blob/c3a34b7f2727f0f87dcfa2963dcc2f458dfaa627/site/examples/composition/facet/demo/rect-row.ts",
+    "license": "MIT",
+    "notes": "取自 AntV G2 官方示例和同目录的双语说明。独立画布按容器调整尺寸，保留示例的标记、编码、变换、图例与交互设置。 数据与上游示例一致，来源地址和对应文件的 SHA-256 记录在 data-sources.json。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@antv/g2"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "data-sources.json",
+      "assets/235a848e43fa02a0fa0925.json"
+    ]
+  }
+}

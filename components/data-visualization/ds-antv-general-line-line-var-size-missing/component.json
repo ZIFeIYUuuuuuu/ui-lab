@@ -1,0 +1,36 @@
+{
+  "id": "data-visualization/ds-antv-general-line-line-var-size-missing",
+  "category": "data-visualization",
+  "name": "Missing Var Size Line Chart",
+  "zhName": "缺失变宽折线图",
+  "summary": "G2 缺失变宽折线图示例，使用 line 标记，配置 slice、map 转换。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "AntV G2 · Missing Var Size Line Chart",
+    "upstreamUrl": "https://github.com/antvis/G2/blob/c3a34b7f2727f0f87dcfa2963dcc2f458dfaa627/site/examples/general/line/demo/line-var-size-missing.ts",
+    "license": "MIT",
+    "notes": "取自 AntV G2 官方示例和同目录的双语说明。独立画布按容器调整尺寸，保留示例的标记、编码、变换、图例与交互设置。 数据与上游示例一致，来源地址和对应文件的 SHA-256 记录在 data-sources.json。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@antv/g2"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "data-sources.json",
+      "assets/e1cf726053f3a165cf8e6a.csv"
+    ]
+  }
+}

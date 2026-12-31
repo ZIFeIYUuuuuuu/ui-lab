@@ -1,0 +1,63 @@
+import "../../_shared/system-stage.js";
+import { Chart } from "@antv/g2";
+const chart = new Chart({
+  container: "container",
+  autoFit: true
+});
+const data = [
+  {
+    title: "\u6EE1\u610F\u5EA6",
+    ranges: 100,
+    measures: 80,
+    target: 85
+  }
+];
+chart.options({
+  type: "view",
+  coordinate: { transform: [{ type: "transpose" }] },
+  data,
+  children: [
+    {
+      type: "interval",
+      encode: { x: "title", y: "ranges", color: "#f0efff" },
+      style: { maxWidth: 30 },
+      axis: {
+        y: {
+          grid: true,
+          gridLineWidth: 2
+        },
+        x: {
+          title: false
+        }
+      }
+    },
+    {
+      type: "interval",
+      encode: { x: "title", y: "measures", color: "#5B8FF9" },
+      style: { maxWidth: 20 },
+      labels: [
+        {
+          text: "measures",
+          position: "right",
+          textAlign: "left",
+          dx: 5
+        }
+      ]
+    },
+    {
+      type: "point",
+      encode: {
+        x: "title",
+        y: "target",
+        shape: "line",
+        color: "#3D76DD",
+        size: 8
+      },
+      tooltip: {
+        title: false,
+        items: [{ channel: "y" }]
+      }
+    }
+  ]
+});
+chart.render();

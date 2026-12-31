@@ -123,6 +123,21 @@ async function inspect(page) {
     const shapes = visible.filter((node) =>
       node.matches("svg,canvas,img,progress,meter,video,hr,[role=progressbar]"),
     );
+    if(document.documentElement.dataset.system==="antv"){
+      const canvas=shapes.find(node=>node instanceof HTMLCanvasElement);
+      if(!canvas)issues.push("chart canvas missing");
+      else{
+        const frame=canvas.getContext("2d")?.getImageData(0,0,canvas.width,canvas.height);
+        let ink=0;
+        if(frame)for(let i=0;i<frame.data.length;i+=4){
+          const [r,g,b,a]=[frame.data[i],frame.data[i+1],frame.data[i+2],frame.data[i+3]];
+          if(a>20 && Math.min(r,g,b)<225)ink++;
+        }
+        if(!frame || ink<Math.max(150,frame.width*frame.height*0.001))issues.push("chart canvas lacks visible marks");
+      }
+    }
+    if(document.documentElement.dataset.system==="carboncharts" &&
+      !target.querySelector("svg .chart-wrapper,svg path[d],svg rect[height],svg circle[r]"))issues.push("chart geometry missing");
     const semantic = visible
       .filter(
         (node) =>
@@ -179,6 +194,20 @@ async function inspect(page) {
 }
 
 async function interact(page, id) {
+  if(id.includes("/ds-antv-")||id.includes("/ds-carboncharts-")){
+    const frame=await page.locator("#container canvas, #container svg").first().boundingBox({timeout:900});
+    if(!frame)return {method:"inconclusive",reason:"Missing chart area"};
+    for(const [x,y]of [[.5,.5],[.35,.71],[.65,.39],[.15,.75],[.82,.66]]){
+      await page.mouse.move(frame.x+frame.width*x,frame.y+frame.height*y);
+      await page.waitForTimeout(70);
+      const hint=await page.locator(".g2-tooltip,.cds--cc--tooltip,.chart-tooltip,[role=tooltip]").evaluateAll(nodes=>nodes.filter(node=>{
+        const css=getComputedStyle(node);
+        return css.display!=="none"&&css.visibility!=="hidden"&&css.opacity!=="0"&&node.getBoundingClientRect().width>0;
+      }).map(node=>node.textContent.trim()).filter(Boolean).join(" "));
+      if(hint)return {method:"pointer hover",control:"chart",changed:true,state:hash(hint)};
+    }
+    return {method:"pointer hover",control:"chart",changed:false};
+  }
   const candidates = page.locator(
     "button:visible:not([disabled]),input:visible:not([disabled]),[role=button]:visible,[role=tab]:visible,[role=switch]:visible,[role=slider]:visible,[role=checkbox]:visible,select:visible,textarea:visible,[role=treeitem]:visible",
   );
