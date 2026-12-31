@@ -1,5 +1,14 @@
 export const proSources = [
   {
+    library: "aggrid",
+    repo: "ag-grid/ag-grid",
+    stars: 15730,
+    captured: "2026-12-31",
+    evidence: "https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/",
+    offering: "AG Grid Enterprise 区域图表",
+    ids: ["data-list/rep-live-aggrid-charts"],
+  },
+  {
     library: "chakra",
     repo: "chakra-ui/chakra-ui",
     stars: 40841,

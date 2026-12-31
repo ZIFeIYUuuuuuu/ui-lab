@@ -182,3 +182,13 @@
 - 逐项切换 Pale、Soft、Bold、Vivid，检查实际字体、文字颜色、链接和按钮色。Vivid 下把页面底色由 #F8F9FA 拖至 #326EA9，内容区底色跟随；将宽度从 600 增至 601 后收合再展开。切回 Pale 时保留页面底色和宽度，内容区底色恢复到预设值。
 - 标题面板中按方向键，字号从 32 变 33，行高从 1.5 变 2，字距从 0 变 −0.05。合并为一个工具，补充本地刊物样张和重置、展开正文。颜色控件使用项目既有 react-colorful，另附 MIT 文件。字体为 Inter、Montserrat、Poppins 的本地 Latin 子集，三份 OFL 按原文保留，照片及字体的来源在 assets 内。
 - `node reports/component-scout-2026-12-31/chakra.mjs` 4/4 通过。测试真实字体加载、预设联动、拖动色板、键盘、手填颜色、折叠、样张边界与渲染值、复位及阅读操作。未调用系统屏幕取色。
+
+## 17 · AG Grid Enterprise / 选区图表
+
+[区域图表说明](https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/)明确标注 Enterprise。在[官方示例](https://www.ag-grid.com/example/)中用鼠标框选区域，通过右键菜单 Chart Range → Column → Grouped 生成图表。在 1536×960 浏览器里，实测图窗 850×470px；拖动标题栏后窗口移动，拖动右下角后变成约 754×386px，Esc 关闭图窗。选区底色为透明度 0.1 的蓝色，分类列另用绿色。
+
+本地只框选数值指标，分类使用对应仓库；使用项目已有的 Recharts 3.11.3 和 react-rnd 10.5.3，附两份 MIT 文件，无 AG Grid 运行依赖。收录时默认打开 4 行 × 2 列的分组柱形图，关闭后可拖选、右键或从工具栏重新打开。支持分组、堆叠、折线、图例控制、最大化与还原。窄屏把多层悬停菜单换成分步选择，未复刻完整数据透视及图表格式工具。
+
+`repositories.json` 记录 GitHub 公开仓库 API 的 UTC 日期、字段映射和 16 个项目。Stars 取 stargazers_count，Forks 取 forks_count，Watchers 取 subscribers_count。48 个值已与采集文件逐一比对。不是实时排行。
+
+执行 `node reports/component-scout-2026-12-31/aggrid.mjs`，四场景通过。根据实际 SVG 柱形边界核验高度与各系列数据成比例，在更换选区后复核选中单元格、合计、系列与高度，另测图窗移动、拉伸、最大化、返回、切换折线、键盘扩选、Shift+F10、Esc 和触屏点按。

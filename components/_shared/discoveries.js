@@ -1,4 +1,5 @@
 export const discoveries = [
+  "data-list/rep-live-aggrid-charts",
   "toolbar/rep-live-chakra-theme",
   "gallery/rep-live-swiper-effects",
   "input/rep-live-tiptap-blocks",

@@ -1,5 +1,6 @@
 export const flagshipLibraries = new Map([
   ["", "真实浏览器复刻"],
+  ["aggrid", "AG Grid Enterprise"],
   ["chakra", "Chakra UI Pro"],
   ["swiper", "Swiper Studio"],
   ["tiptap", "Tiptap UI"],
@@ -22,6 +23,7 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "data-list/rep-live-aggrid-charts",
   "toolbar/rep-live-chakra-theme",
   "gallery/rep-live-swiper-effects",
   "input/rep-live-tiptap-blocks",
