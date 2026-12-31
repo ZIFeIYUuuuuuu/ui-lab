@@ -1,0 +1,203 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: #0b0b0c !important;
+}
+html[data-preview] #root {
+  transform: none !important;
+}
+.studio-deck {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: #0b0b0c;
+  color: white;
+  user-select: none;
+  font:
+    13px/1.2 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+.studio-deck * {
+  box-sizing: border-box;
+}
+.studio-stage {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  cursor: grab;
+  touch-action: pan-y;
+  outline-offset: -3px;
+}
+.studio-stage[data-dragging="true"] {
+  cursor: grabbing;
+  outline: none;
+}
+.studio-stage article,
+.studio-stage img,
+.studio-stage b,
+.shutter-cut {
+  display: block;
+  position: absolute;
+}
+.studio-stage article {
+  overflow: hidden;
+  isolation: isolate;
+  backface-visibility: hidden;
+}
+.studio-stage img {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  max-width: none;
+}
+.studio-stage b {
+  left: clamp(12px, 2.65vw, 32px);
+  bottom: clamp(12px, 2.65vw, 32px);
+  font-weight: 690;
+  font-size: clamp(20px, 4vw, 48px);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  text-shadow: 0 2px 15px #0002;
+  pointer-events: none;
+}
+.material-panel,
+.expo-panel {
+  border-radius: clamp(13px, 2.65vw, 32px);
+}
+.shutter-panel {
+  inset: 0;
+}
+.shutter-cut {
+  height: 100%;
+  top: 0;
+  overflow: hidden;
+}
+.shutter-panel b {
+  font-size: clamp(17px, 2vw, 24px);
+  bottom: clamp(16px, 4vw, 48px);
+  left: clamp(16px, 4vw, 48px);
+}
+.expo-panel {
+  height: 73%;
+  top: 13.5%;
+}
+.expo-panel b {
+  top: 50%;
+  left: 50%;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+}
+.studio-deck footer,
+.studio-effects,
+.studio-navigation,
+.studio-deck button {
+  display: flex;
+  align-items: center;
+}
+.studio-deck footer {
+  justify-content: space-between;
+  gap: 6px;
+  padding: 10px clamp(9px, 1.45vw, 20px) 13px;
+}
+.studio-deck button {
+  height: 32px;
+  justify-content: center;
+  min-width: 32px;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  white-space: nowrap;
+  cursor: pointer;
+  border-radius: 999px;
+  transition:
+    background 0.16s ease,
+    color 0.16s ease;
+}
+.studio-deck button:hover {
+  background: #ffffff1c;
+}
+.studio-deck button:focus-visible {
+  outline: 2px solid #86bcff;
+  outline-offset: 1px;
+}
+.studio-effects {
+  padding: 3px;
+  border-radius: 30px;
+  background: #242426;
+  color: #c1c1c5;
+}
+.studio-effects button {
+  transition: none;
+  padding: 0 clamp(10px, 1.4vw, 17px);
+  height: 30px;
+}
+.studio-effects button[aria-pressed="true"] {
+  background: #fcfcfc;
+  color: #161618;
+  font-weight: 550;
+}
+.studio-navigation {
+  gap: 7px;
+}
+.studio-navigation button {
+  border: 1px solid #414146;
+}
+.studio-navigation output {
+  color: #98989e;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  margin-right: 7px;
+  white-space: nowrap;
+}
+.studio-navigation output span {
+  color: #fff;
+}
+@media (max-width: 546px) {
+  .studio-deck footer {
+    padding: 7px 10px 10px;
+  }
+  .studio-deck {
+    font-size: 12px;
+  }
+  .studio-effects button {
+    height: 28px;
+  }
+  .studio-navigation button {
+    height: 30px;
+    min-width: 30px;
+  }
+  .studio-navigation output {
+    font-size: 11px;
+    margin-right: 2px;
+  }
+}
+@media (max-width: 366px) {
+  .studio-navigation output {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+  }
+  .studio-effects button {
+    padding: 0 8px;
+  }
+  .studio-deck footer {
+    padding-inline: 7px;
+  }
+}
+@media (max-width: 490px) and (min-height: 470px) {
+  .studio-deck {
+    grid-template-rows: min(calc(100dvh - 55px), 128vw) auto;
+    align-content: center;
+  }
+}

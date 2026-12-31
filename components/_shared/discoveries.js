@@ -1,4 +1,5 @@
 export const discoveries = [
+  "gallery/rep-live-swiper-effects",
   "input/rep-live-tiptap-blocks",
   "data-list/rep-live-fullcalendar-resources",
   "gesture-physics/rep-live-xyflow-group",

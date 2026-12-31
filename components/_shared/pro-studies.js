@@ -1,5 +1,14 @@
 export const proSources = [
   {
+    library: "swiper",
+    repo: "nolimits4web/swiper",
+    stars: 41954,
+    captured: "2026-12-31",
+    evidence: "https://swiperjs.com/premium-guide",
+    offering: "Swiper 付费效果指南",
+    ids: ["gallery/rep-live-swiper-effects"],
+  },
+  {
     library: "tiptap",
     repo: "ueberdosis/tiptap",
     stars: 39432,
