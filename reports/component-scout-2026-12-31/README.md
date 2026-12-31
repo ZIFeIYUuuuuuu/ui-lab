@@ -106,3 +106,13 @@
 - 水彩咖啡标签：选择产地并用方向键换档，检查印地文排印。火星着陆点海报：下一站按钮驱动选中地点变化，只是概念海报，不接入购票。
 
 阶段性检查：60 项收录、240 个独立交互场景；桌面和移动展厅成员、筛选与返回另行验收。构建成功，有大分块提示，构建产物不代替组件预览检查。
+
+## 09 · Analog UI / 仪表与旋钮
+
+[TechSquidTV/Analog-UI](https://github.com/TechSquidTV/Analog-UI/tree/fa43e94200342ad3d9108479a5f545bd6433f6ad/packages/analog-ui/src)，MIT。按实际引用引入 32 份共享资源（含源文件、纹理、许可），本地编写六个联动示例。单独提取时应保留 `components/_shared/analog-ui`。运行 `node reports/component-scout-2026-12-31/check-analog.mjs /path/to/Analog-UI` 检查共享文件；仅限制 Tailwind 扫描范围并修正 WheelSelect 的键盘/滚轮步进。
+
+`node reports/component-scout-2026-12-31/analog.mjs`：6 项 24 个场景通过。指针表随真实旋钮改变；七档焦距选择器验证首末档与中间档；计时器实际等待、暂停、复位、重新计时直至 0；推子先分开再联动；三路摇臂开关组合 RGB；世界时钟以浏览器时区规则换算日期。读数和指示灯仅反映用户设置，不操作设备音量或灯具。
+
+快速在城市滚轮上执行下、上时，原版可能跳到首尔而不是回到东京。原因是按弹簧途中的显示索引而不是已提交目标步进。现已用目标索引，并回归连续同向、反向和 Home 操作。
+
+知识库验证环境：原基线忽略 `reports/evidence`、`reports/phase-2-evidence`、`reports/remaining-evidence` 的媒体。新工作树首次执行 `pnpm validate` 缺少推荐示例截图；确认原项目的校验脚本、知识单元和清单无差异后，仅复制并逐字节核对原工作树现有的 319 份 PNG/WebM，未将忽略文件加入提交。复查通过（156 个单元、469 个实例）。其他全新检出仍需本地配套证据。

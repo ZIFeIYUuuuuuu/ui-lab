@@ -1,0 +1,38 @@
+{
+  "id": "toggle/au-light-bank",
+  "category": "toggle",
+  "name": "Rocker Light Bank",
+  "zhName": "三色摇臂开关组",
+  "summary": "切换红绿蓝三路，查看合成色和十六进制色值。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Analog UI · Rocker Light Bank",
+    "upstreamUrl": "https://github.com/TechSquidTV/Analog-UI/blob/fa43e94200342ad3d9108479a5f545bd6433f6ad/packages/analog-ui/src/registry/components/analog/RockerSwitchGroup.tsx",
+    "license": "MIT",
+    "notes": "原版控件、材质纹理与光照钩子在 components/_shared/analog-ui；本地编写联动应用示例，数值只控制页面内状态。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "clsx",
+      "lucide-react",
+      "motion",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

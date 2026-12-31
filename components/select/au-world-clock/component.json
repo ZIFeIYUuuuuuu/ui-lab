@@ -1,0 +1,38 @@
+{
+  "id": "select/au-world-clock",
+  "category": "select",
+  "name": "World Clock Wheel",
+  "zhName": "世界时钟滚轮",
+  "summary": "拨动城市滚筒，查看各时区当前的当地时间和日期。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Analog UI · World Clock Wheel",
+    "upstreamUrl": "https://github.com/TechSquidTV/Analog-UI/blob/fa43e94200342ad3d9108479a5f545bd6433f6ad/packages/analog-ui/src/registry/components/analog/WheelSelect.tsx",
+    "license": "MIT",
+    "notes": "共享控件位于 components/_shared/analog-ui。本地修正 WheelSelect 的键盘与滚轮累加：以已提交目标而不是弹簧途中的显示索引为准；时钟用浏览器本地 Intl 时区数据。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "clsx",
+      "lucide-react",
+      "motion",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

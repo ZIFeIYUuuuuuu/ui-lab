@@ -1,4 +1,10 @@
 export const discoveries = [
+  "slider/au-needle",
+  "select/au-rotary",
+  "input/au-countdown",
+  "slider/au-faders",
+  "toggle/au-light-bank",
+  "select/au-world-clock",
   "signature-micro/uc-cat-lettering",
   "toolbar/uc-lighting-console",
   "generative-canvas/uc-wireframe-ziggurats",

@@ -1,0 +1,6 @@
+@import "../../_shared/analog-ui/stage.css";
+@source "./";
+
+.analog-stage .instrument > [role="group"] > div { justify-content: space-between; width: 164px; }
+.analog-stage .instrument { gap: 12px; }
+.analog-stage .instrument .well { zoom: .89; }
