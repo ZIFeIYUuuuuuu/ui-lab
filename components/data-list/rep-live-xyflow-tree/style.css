@@ -1,0 +1,54 @@
+.tree-branch {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  height: 100%;
+  gap: 3px;
+}
+.tree-branch button {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0;
+}
+.tree-switch {
+  width: 100%;
+  color: #222;
+  background: white;
+  border: 1px solid #dfe3e8;
+  border-radius: 7px;
+  font-weight: 550;
+  height: 35px;
+}
+.tree-switch:disabled {
+  color: #737984;
+}
+.tree-add {
+  border: 0;
+  color: #6b717b;
+  background: none;
+  height: 20px;
+}
+.tree-switch:not(:disabled):hover,
+.tree-add:hover {
+  color: var(--pink);
+  border-color: var(--pink);
+}
+.growing-tree .react-flow__handle {
+  background: white;
+  border: 1px solid #a5abb3;
+  width: 7px;
+  height: 7px;
+}
+.growing-tree .react-flow__minimap {
+  border: 1px solid #e3e6eb;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+@media (max-width: 540px) {
+  .growing-tree .react-flow__minimap {
+    display: none;
+  }
+}

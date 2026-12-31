@@ -5,6 +5,7 @@ export const flagshipLibraries = new Map([
   ["hover", "Hover.dev"],
   ["rauno", "Rauno Craft"],
   ["jakub", "Jakub Krehel"],
+  ["xyflow", "React Flow Pro"],
   ["emil", "Emil Kowalski"],
   ["motion", "Motion Examples"],
   ["all", "全部复刻（含早期）"],
@@ -17,6 +18,10 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "gesture-physics/rep-live-xyflow-group",
+  "toolbar/rep-live-xyflow-control",
+  "generative-canvas/rep-live-xyflow-routes",
+  "data-list/rep-live-xyflow-tree",
   "shared-transition/rep-live-jakub-teams",
   "generative-canvas/rep-live-jakub-dither",
   "data-list/rep-live-jakub-inbox",

@@ -1,0 +1,32 @@
+.route-port {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  border: 1px solid #dfe3ec;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 2px 5px #12192a05;
+}
+.routed-diagram .react-flow__node.selected .route-port {
+  border-color: var(--pink);
+  box-shadow: 0 2px 9px #ff007227;
+}
+.routed-diagram .react-flow__handle {
+  background: white;
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid #90959e;
+}
+.routed-diagram .react-flow__handle.source {
+  border-color: var(--pink);
+}
+.routed-diagram .react-flow__edge-path {
+  stroke-width: 1.8;
+  stroke-dasharray: 7 5;
+  stroke: #949ba8;
+}
+.routed-diagram .react-flow__edge.selected .react-flow__edge-path {
+  stroke: var(--pink);
+}

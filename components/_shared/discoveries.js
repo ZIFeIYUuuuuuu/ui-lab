@@ -1,4 +1,8 @@
 export const discoveries = [
+  "gesture-physics/rep-live-xyflow-group",
+  "toolbar/rep-live-xyflow-control",
+  "generative-canvas/rep-live-xyflow-routes",
+  "data-list/rep-live-xyflow-tree",
   "shared-transition/rep-live-jakub-teams",
   "generative-canvas/rep-live-jakub-dither",
   "data-list/rep-live-jakub-inbox",

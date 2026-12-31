@@ -1,0 +1,26 @@
+.group-board .react-flow__node-group {
+  border: 1px solid #ff90bf;
+  background: #ff007215;
+  border-radius: 8px;
+}
+.group-board[data-over="true"] .react-flow__node-group {
+  border-color: var(--pink);
+  background: #ff007226;
+  box-shadow: 0 0 0 1px var(--pink);
+}
+.group-piece {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: white;
+  border: 1px solid #dfe2e8;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.group-board .react-flow__node-piece.selected .group-piece {
+  border-color: var(--pink);
+}

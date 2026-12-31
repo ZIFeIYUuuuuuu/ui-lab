@@ -133,3 +133,14 @@
 - [手势](https://jakub.kr/work/motion-gestures)：320×76px 行，侧滑 92–96px 释放停在 116px，32px 短拖恢复；40px 动作按钮间隔 12px。本地支持键盘展开、标记、移除和恢复，未连接邮箱。
 - [抖色](https://jakub.kr/work/shader-playground)：观察形状列表、抖色矩阵选项与 6 个连续参数；实测 Warp 切换 Ripple、1px 到 4.3px 的颗粒变化。本地使用 Paper Shaders 0.0.84，附 Apache-2.0 和 NOTICE；锁定动画速度为零再比较画布截图，切换形状和增大像素均改变实际输出。未覆盖系统剪贴板。
 - [界面细节](https://jakub.kr/writing/details-that-make-interfaces-feel-better)：实测圆角三个值从 20/12/8 调外圈至 30/22/8，改内圈到 37/29/8，改间距到 41/29/12。Home、End 实测边界 4/2/2 和 64/40/24。标题排版对照通过实际文本行框判断两列不同，并测试自定义文字及参考线。
+
+## 12 · React Flow Pro / 可编辑节点图
+
+[xyflow/xyflow](https://github.com/xyflow/xyflow) 的开源核心与 [Pro 示例授权](https://reactflow.dev/examples/pro-examples) 分开记录。四个来源页都明确显示 Pro；检查时 Helper Lines、Node Collisions 不具备相同证据，未算作付费示例。逐一操作公开页面、记录几何与反馈后独立实现。分组、绕障和折叠树使用本项目已安装的 @xyflow/react 13.0.3，分别附 MIT 文件。四项共用 `components/_shared/diagram.css`。
+
+- [动态分组](https://reactflow.dev/examples/grouping/dynamic-grouping) 的 1066×600 示例中，拖入 540px 方框后，再横拖父层 113px，两个子项同移 113px。复刻测了加入、父层跟随、移出、复位，以及 Enter 后 Shift 加方向键进出。复位最初会有一帧隐藏节点，已显式传入节点宽高并验证可见性。
+- [连线编辑](https://reactflow.dev/examples/edges/editable-edge) 选中贝塞尔线后出现一个空心中点，拖出约 33×32px 后产生一个实点和两个空心中点。独立 SVG 版支持四种插值、拖端点、键盘微调和删除，未做空格手绘新线。
+- [自动绕障](https://reactflow.dev/examples/edges/edge-routing) 实测将第 4 个节点移动约 133px、上移 128px，连线重新选择路径。使用本地正交寻路和圆弧转角，在节点临近时允许沿相邻边滑动。逐 2 个 SVG 长度单位采样检查七条连线在移动前后未穿卡片，复位后路径还原。
+- [折叠树](https://reactflow.dev/examples/layout/expand-collapse) 展开与新增后可见数从 6 增至 7、8。测了折叠、重开并保留新增节点、视口适配、复位。
+
+运行 `node reports/component-scout-2026-12-31/xyflow.mjs`，4 项共 16 个场景通过。
