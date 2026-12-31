@@ -1,0 +1,35 @@
+{
+  "id": "button/ul-analog-stick",
+  "category": "button",
+  "name": "Analog Stick",
+  "zhName": "方向摇杆",
+  "summary": "将鼠标移向不同方位，摇杆跟随倾斜并点亮对应方向。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Analog Stick",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/analog-stick.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。为原版鼠标悬停补充按键与触屏方向。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "analog-stick.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

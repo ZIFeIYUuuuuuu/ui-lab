@@ -1,0 +1,41 @@
+{
+  "id": "gallery/ul-overlapping-slider",
+  "category": "gallery",
+  "name": "Overlapping Slider",
+  "zhName": "重叠人像轮播",
+  "summary": "横拖层叠人像卡或点击前后按钮，浏览位于最前方的人像。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Overlapping Slider",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/overlapping-slider.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。上游 Unsplash 图片按原 ID 下载到本地，见 ASSETS.md。拖拽起点排除内嵌按钮并补偿缩放。关注是页内状态，不连接社交账号。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "overlapping-slider.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "ASSETS.md",
+      "assets/photo-1534528741775-53994a69daeb.jpg",
+      "assets/photo-1529626455594-4ff0802cfb7e.jpg",
+      "assets/photo-1494790108377-be9c29b29330.jpg",
+      "assets/photo-1438761681033-6461ffad8d80.jpg",
+      "assets/photo-1580489944761-15a19d654956.jpg",
+      "assets/photo-1544005313-94ddf0286df2.jpg"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+#root > .not-prose { zoom: min(1, tan(atan2(96dvh,620px)), tan(atan2(94vw,380px))); }

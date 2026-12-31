@@ -1,0 +1,35 @@
+{
+  "id": "card/ul-confidential-folder",
+  "category": "card",
+  "name": "Confidential Folder",
+  "zhName": "翻折文件夹",
+  "summary": "打开文件夹，卡纸抽出并翻到正面，再次点击收回。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Confidential Folder",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/confidential-folder.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。更换信件示例文案和署名，保留原版翻折动作。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "confidential-folder.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

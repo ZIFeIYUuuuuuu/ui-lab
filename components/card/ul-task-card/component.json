@@ -1,0 +1,37 @@
+{
+  "id": "card/ul-task-card",
+  "category": "card",
+  "name": "Task Card",
+  "zhName": "可展开任务卡",
+  "summary": "展开卡片，在同一张卡上勾选子任务、调整优先级和状态。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Task Card",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/task-card.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。保留任务勾选和状态联动。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "lucide-react",
+      "clsx",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "task-card.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

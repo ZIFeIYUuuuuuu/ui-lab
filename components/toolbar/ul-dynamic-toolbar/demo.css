@@ -1,0 +1,5 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+#root button[aria-pressed="true"] { background: white; box-shadow: 0 1px 3px #0002; }
+#root button[aria-pressed="true"] svg { color: #425de9; }

@@ -1,0 +1,34 @@
+{
+  "id": "navigation/ul-capsule-dock",
+  "category": "navigation",
+  "name": "Floating Capsule Dock",
+  "zhName": "快捷键胶囊工具坞",
+  "summary": "悬停查看快捷键，点击工具切换激活项并触发图标反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Floating Capsule Dock",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/floating-capsule-dock.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。仅反映当前工具，不连接消息或分享服务。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "floating-capsule-dock.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}
