@@ -1,5 +1,6 @@
 export const flagshipLibraries = new Map([
   ["", "真实浏览器复刻"],
+  ["fullcalendar", "FullCalendar Premium"],
   ["skiper", "Skiper UI"],
   ["acet", "Aceternity UI"],
   ["hover", "Hover.dev"],
@@ -18,6 +19,7 @@ export function flagshipSource(item) {
 }
 
 const premiere = new Map([
+  "data-list/rep-live-fullcalendar-resources",
   "gesture-physics/rep-live-xyflow-group",
   "toolbar/rep-live-xyflow-control",
   "generative-canvas/rep-live-xyflow-routes",

@@ -1,4 +1,5 @@
 export const discoveries = [
+  "data-list/rep-live-fullcalendar-resources",
   "gesture-physics/rep-live-xyflow-group",
   "toolbar/rep-live-xyflow-control",
   "generative-canvas/rep-live-xyflow-routes",

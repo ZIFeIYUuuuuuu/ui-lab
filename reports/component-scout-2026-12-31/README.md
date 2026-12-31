@@ -144,3 +144,13 @@
 - [折叠树](https://reactflow.dev/examples/layout/expand-collapse) 展开与新增后可见数从 6 增至 7、8。测了折叠、重开并保留新增节点、视口适配、复位。
 
 运行 `node reports/component-scout-2026-12-31/xyflow.mjs`，4 项共 16 个场景通过。
+
+## 13 · FullCalendar Premium / 横向资源调度
+
+[官网 Demos 的 Resource timeline](https://fullcalendar.io/demos#timeline) 标着 Premium，[官方插件说明](https://fullcalendar.io/docs/premium)单独列明付费功能。已有日程组件只在时间轴拖选、换时区或翻日程本。本项以资源和时间两个维度同时调度为核心。独立实现，无 FullCalendar 运行依赖。
+
+在 1420×920 浏览器中，横拖 109px、下移一行，预订从 (788, 391) 吸附到 (894, 428)，横向 106px 相当于两小时。拖右缘约 51px，条宽从 158px 变为 211px。观察到 26px 高、4px 圆角、#6750a4 紫色、37px 普通行，拖动期间有原位参考和落点预览。折叠 460 Bryant 时隐藏楼内房间，展开后回到修改过的位置。
+
+本地保留按半小时吸附、跨房间拖拽、改时长、重叠分层、楼栋折叠、切换日期和日周两档。窄屏保留房间名，时段区域独立滚动。新增与编辑弹窗、键盘微调是本地补充，演示事件仅存在当前页面，无后台同步。没有月视图、嵌套分区或多日连续事件。
+
+`node reports/component-scout-2026-12-31/resources.mjs` 4/4 通过，覆盖拖动期间的原位与预览、释放位置、分层、指针拉伸、键盘改期、改名、收起再展开、换日返回、视图切换、新增后立即重开、触控点按、删除与 Esc 放弃编辑。修复了旧对话框的异步关闭事件偶尔误关新对话框的问题。
