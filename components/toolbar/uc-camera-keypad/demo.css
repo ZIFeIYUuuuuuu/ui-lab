@@ -1,0 +1,14 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+html, body, #root { width: 100vw; height: 100dvh; margin: 0; }
+body { background: #f8f8f8; }
+button:not(:disabled) { cursor: pointer; }
+
+@media (max-width:639px) and (min-aspect-ratio:6/5) {
+  [data-slot="camera-keypad"] {
+    flex-direction: row;
+    zoom: min(tan(atan2(100vw, 736px)), tan(atan2(100dvh, 480px)));
+  }
+  [data-slot="camera-keypad-viewfinder"] { width: 364px; }
+}

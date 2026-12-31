@@ -22,6 +22,16 @@ export async function drag(page, locator, dx, dy) {
 
 async function inspect(frame) {
   await frame.locator("#root > *").first().waitFor({ state: "visible" });
+  if (await frame.locator('[data-slot="popup-book"]').count()) {
+    await frame.locator('[data-slot="popup-book"] div[style*="opacity: 1"] canvas').waitFor();
+    await frame
+      .locator("canvas")
+      .first()
+      .evaluate(async (element) => {
+        const animations = element.parentElement.parentElement.getAnimations();
+        await Promise.allSettled(animations.map((animation) => animation.finished));
+      });
+  }
   await frame.locator("body").evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((image) => image.decode()));
@@ -53,7 +63,13 @@ async function visit(page, item, mode, action) {
   if (mode === "gallery") {
     const gallery = item.source.type === "replicated" ? "flagship.html" : "index.html";
     const library =
-      gallery === "flagship.html" ? slug.split("-")[2] : slug.startsWith("npm-") ? "npm" : "";
+      gallery === "flagship.html"
+        ? slug.split("-")[2]
+        : slug.startsWith("npm-")
+          ? "npm"
+          : slug.startsWith("uc-")
+            ? "uicapsule"
+            : "";
     await page.goto(
       new URL("/components/" + gallery + "?lib=" + library + "&q=" + encodeURIComponent(item.id), base)
         .href,

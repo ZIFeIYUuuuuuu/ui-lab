@@ -1,0 +1,11 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+html, body, #root { width: 100vw; height: 100dvh; margin: 0; }
+body { background: #f8f8f8; }
+button:not(:disabled) { cursor: pointer; }
+
+#root > main { display: grid; place-items: center; }
+[data-slot="ring-planner"] {
+  zoom: min(1, tan(atan2(100dvh, 720px)));
+}

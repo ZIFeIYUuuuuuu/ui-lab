@@ -1,0 +1,16 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+html, body, #root { width: 100vw; height: 100dvh; margin: 0; }
+body { background: #151515; }
+button:not(:disabled) { cursor: pointer; }
+
+[data-slot="cross-stitch-floral"] {
+  --code-size: clamp(4px, min(2vw, .96dvh), 12px) !important;
+}
+@media (min-aspect-ratio: 6/5) {
+  [data-slot="cross-stitch-floral"] {
+    aspect-ratio: 100 / 72;
+    --code-size: clamp(4px, min(.95vw, 1.25dvh), 13px) !important;
+  }
+}

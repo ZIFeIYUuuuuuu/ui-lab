@@ -11,6 +11,7 @@ const libraries = flagship ? flagshipLibraries : new Map([
   ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"], ["origin-ui", "Origin UI"],
   ["ai-elements", "AI Elements"], ["prompt-kit", "Prompt Kit"], ["eldora-ui", "Eldora UI"],
   ["dinggao-ui", "Dinggao UI"], ["npm", "npm 真包"],
+  ["uicapsule", "UICapsule"],
 ]);
 // The studio catalog exposes upstream names but omits runtime.dependencies.
 const packageSources = new Set([

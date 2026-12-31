@@ -1,0 +1,58 @@
+{
+  "id": "data-list/uc-ring-planner",
+  "category": "data-list",
+  "name": "Ring Planner",
+  "zhName": "活页日程本",
+  "summary": "翻动活页、切换日期，在纸面上编辑、勾选和移动事项。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Ring Planner",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/ring-planner/ring-planner.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 拉丁字形已本地化，附 OFL。上游示范日历，改动保留在页面状态中，不同步个人日历。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "ring-planner.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/lora-OFL.txt",
+      "assets/raleway-OFL.txt",
+      "fonts.css",
+      "binder-leaf.tsx",
+      "calendar.ts",
+      "inline-editor.tsx",
+      "leaf-engine.ts",
+      "planner-context.ts",
+      "planner-pages.tsx",
+      "planner-state.ts",
+      "preview.tsx",
+      "priorities.tsx",
+      "ring-binder.tsx",
+      "sample-book.ts",
+      "schedule.tsx",
+      "use-leaf-turns.ts",
+      "use-tour.ts",
+      "assets/lora-italic.woff2",
+      "assets/lora.woff2",
+      "assets/raleway.woff2"
+    ]
+  }
+}

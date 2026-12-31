@@ -1,0 +1,41 @@
+{
+  "id": "gallery/uc-popup-book",
+  "category": "gallery",
+  "name": "Pop-up Book",
+  "zhName": "立体城市翻页书",
+  "summary": "拖动书页或点击翻页，当前纸景折下，新城市从书页立起。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Pop-up Book",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/popup-book/popup-book.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "cn",
+      "motion",
+      "three",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "popup-book.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "popup-cities.tsx",
+      "popup-scene.tsx",
+      "preview.tsx"
+    ]
+  }
+}

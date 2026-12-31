@@ -1,0 +1,37 @@
+{
+  "id": "slider/uc-seek-filmstrip",
+  "category": "slider",
+  "name": "Seek Filmstrip",
+  "zhName": "胶片预览进度条",
+  "summary": "按住进度条拉起连续预览帧，松开后回到所选时刻。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Seek Filmstrip",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/seek-filmstrip/seek-filmstrip.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。上游预览用实时绘制的昼夜场景，不读取外部视频。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "seek-filmstrip.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "toolbar/uc-camera-keypad",
+  "category": "toolbar",
+  "name": "Camera Keypad",
+  "zhName": "云台控制键盘",
+  "summary": "按住方向、变焦和对焦按键操控取景框，再将视角复位。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Camera Keypad",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/camera-keypad/camera-keypad.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 拉丁字形已本地化，附 OFL。控制组件内的取景图，不访问真实摄像头。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "camera-keypad.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/inter-OFL.txt",
+      "fonts.css",
+      "coast-scene.tsx",
+      "key.tsx",
+      "keypad-context.ts",
+      "keypad-panel.tsx",
+      "pose.ts",
+      "preview.tsx",
+      "scene.tsx",
+      "use-auto-tour.ts",
+      "use-camera-head.ts",
+      "viewfinder.tsx",
+      "assets/inter.woff2"
+    ]
+  }
+}

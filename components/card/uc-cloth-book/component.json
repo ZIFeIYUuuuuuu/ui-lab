@@ -1,0 +1,48 @@
+{
+  "id": "card/uc-cloth-book",
+  "category": "card",
+  "name": "Cloth Book",
+  "zhName": "布面书封烫金",
+  "summary": "按住书封压出金箔，移动指针观察织物纹理与反光。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Cloth Book",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/cloth-book/cloth-book.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 拉丁字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "cloth-book.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/inter-OFL.txt",
+      "assets/cormorantgaramond-OFL.txt",
+      "fonts.css",
+      "cover-art.ts",
+      "cover-renderer.ts",
+      "cover-shader.ts",
+      "foil-press.ts",
+      "frame-pacer.ts",
+      "preview.tsx",
+      "use-foil-press.ts",
+      "assets/inter.woff2",
+      "assets/cormorantgaramond.woff2"
+    ]
+  }
+}
