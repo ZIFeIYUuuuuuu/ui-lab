@@ -1,0 +1,38 @@
+{
+  "id": "dialog/ds-baseui-dialog-focus-management",
+  "category": "dialog",
+  "name": "Dialog · Focus Management",
+  "zhName": "对话框 · 焦点管理",
+  "summary": "在 对话框中体验焦点管理，对照 Base UI 的焦点、布局和交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Base UI · Dialog · Focus Management",
+    "upstreamUrl": "https://github.com/mui/base-ui/blob/569e6730926723969c102063642e7c0aae68f7a2/docs/src/app/(docs)/react/components/dialog/demos/focus-management/css-modules/index.tsx",
+    "license": "MIT",
+    "notes": "来自 Base UI 文档的 CSS Modules 版本，保留组件组合、交互事件和样式。只移除 TypeScript 类型，外部导航在预览中停用。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "mount.jsx",
+      "LICENSE",
+      "assets/index.module.css"
+    ]
+  }
+}

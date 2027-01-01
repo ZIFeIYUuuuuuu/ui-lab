@@ -1,0 +1,7 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+html,body { background: #0f1216; }
+#root > div { min-height: 0; padding-block: 60px; zoom: min(1,tan(atan2(94dvh,510px)),tan(atan2(94vw,386px))); }
+#root { width:100%; }

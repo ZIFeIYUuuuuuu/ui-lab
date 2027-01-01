@@ -1,0 +1,35 @@
+{
+  "id": "input/ds-spectrum-color-wheel-anatomy",
+  "category": "input",
+  "name": "Color Wheel · Anatomy",
+  "zhName": "色相轮 · 结构与用法",
+  "summary": "查看色相轮的结构与用法，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Color Wheel · Anatomy",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/color-wheel/README.md#L36",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/color-wheel",
+      "@spectrum-web-components/theme"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

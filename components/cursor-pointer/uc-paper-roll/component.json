@@ -1,0 +1,36 @@
+{
+  "id": "cursor-pointer/uc-paper-roll",
+  "category": "cursor-pointer",
+  "name": "Paper Roll",
+  "zhName": "跟手卷纸打印",
+  "summary": "拖动立体纸卷改变铺展方向，观察卷筒滚动与纸面连续印刷。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Paper Roll",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/paper-roll/paper-roll.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "cn",
+      "three",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "paper-roll.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

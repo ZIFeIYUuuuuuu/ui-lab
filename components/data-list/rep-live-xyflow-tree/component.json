@@ -1,0 +1,35 @@
+{
+  "id": "data-list/rep-live-xyflow-tree",
+  "category": "data-list",
+  "name": "Expand and Collapse",
+  "zhName": "可生长折叠树",
+  "summary": "展开或折叠子树，点击加号插入子节点，其余节点自动让位。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "React Flow Pro · Expand and Collapse",
+    "upstreamUrl": "https://reactflow.dev/examples/layout/expand-collapse",
+    "license": "Recreation",
+    "notes": "React Flow Pro 公开示例行为研究。基于 MIT 版 @xyflow/react，自写叶宽递归布局与视口适配；不依赖付费代码或布局包。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "@xyflow/react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "XYFLOW-LICENSE"
+    ]
+  }
+}

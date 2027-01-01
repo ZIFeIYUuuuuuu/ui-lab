@@ -1,0 +1,38 @@
+{
+  "id": "dialog/ds-spectrum-alert-dialog-context",
+  "category": "dialog",
+  "name": "Alert Dialog · Context",
+  "zhName": "警示弹窗 · Context",
+  "summary": "查看警示弹窗的Context，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Alert Dialog · Context",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/alert-dialog/README.md#L306",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/alert-dialog",
+      "@spectrum-web-components/button",
+      "@spectrum-web-components/overlay",
+      "@spectrum-web-components/popover",
+      "@spectrum-web-components/theme"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

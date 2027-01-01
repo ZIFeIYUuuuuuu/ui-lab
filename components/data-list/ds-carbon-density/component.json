@@ -1,0 +1,31 @@
+{
+  "id": "data-list/ds-carbon-density",
+  "category": "data-list",
+  "name": "Productive spacing scale",
+  "zhName": "层级间距与信息密度",
+  "summary": "调节行距和组距两个独立层级，用实测像素读数对比 Carbon 间距档位。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "original",
+    "upstreamName": "Carbon · Productive spacing scale",
+    "upstreamUrl": "https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview",
+    "license": "Original",
+    "notes": "依据 Carbon 当前 13 级 spacing tokens，控件是本地交互练习。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

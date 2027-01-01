@@ -1,0 +1,138 @@
+.swipe-inbox {
+  background: #fff;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  width: min(320px, calc(100vw - 42px));
+  display: grid;
+  gap: 6px;
+  box-shadow: 0 3px 6px #00000004;
+}
+.swipe-entry {
+  overflow: hidden;
+  border-radius: 16px;
+}
+.swipe-track {
+  position: relative;
+}
+.swipe-mail {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 76px;
+  padding: 0 16px;
+  color: #191919;
+  border-radius: 15px;
+  user-select: none;
+  cursor: grab;
+  touch-action: pan-y;
+  transition: background-color 0.18s;
+}
+.swipe-mail:active {
+  cursor: grabbing;
+}
+.swipe-mail:hover,
+.swipe-entry:not([data-position="0"]) .swipe-mail {
+  background: #f6f6f6;
+}
+.swipe-mail:focus-visible {
+  outline-offset: -3px;
+}
+.mail-monogram {
+  display: grid;
+  place-items: center;
+  color: white;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 600;
+}
+.mail-body {
+  min-width: 0;
+  flex: 1;
+  display: grid;
+  gap: 2px;
+}
+.mail-body > span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.mail-body strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mail-body time {
+  white-space: nowrap;
+}
+.mail-body strong {
+  font-weight: 600;
+}
+.mail-body b {
+  font-weight: 500;
+}
+.mail-body time,
+.mail-body small {
+  color: #797979;
+  font-size: 13px;
+}
+.mail-body time {
+  margin-left: auto;
+  font-size: 12px;
+}
+.mail-body time::after {
+  content: " ›";
+}
+.mail-body small {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mail-body i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #3881ff;
+}
+.mail-actions {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.mail-actions[data-side="left"] {
+  right: calc(100% + 12px);
+}
+.mail-actions[data-side="right"] {
+  left: calc(100% + 12px);
+}
+.mail-actions button {
+  border: 0;
+  color: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+.mail-actions button:active {
+  scale: 0.94;
+}
+.mail-restore {
+  border: none;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #f5f5f6;
+  color: #242424;
+  border-radius: 14px;
+  min-height: 44px;
+}

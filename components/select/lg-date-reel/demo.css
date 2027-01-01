@@ -1,0 +1,15 @@
+@import "tailwindcss" source(none);
+@source "./";
+@source "../../_shared/liquid-glass/";
+@custom-variant dark (&:where(.dark, .dark *));
+
+html, body { background: #fafafa; }
+#root { display: grid; place-items: center; width: 100vw; height: 100dvh; overflow: clip; }
+#root > :first-child { max-height: 100dvh; }
+button:not(:disabled) { cursor: pointer; }
+
+#root > :first-child {
+  width: 480px;
+  max-height: none;
+  zoom: min(1, tan(atan2(96dvh, 416px)), tan(atan2(94vw, 480px)));
+}

@@ -1,0 +1,128 @@
+.easing {
+  display: flex;
+  width: min(380px, calc(100vw - 20px));
+  box-sizing: border-box;
+  padding: 13px 20px 13px 12px;
+  gap: 22px;
+  align-items: center;
+  color: #eeeef1;
+  background: #232528;
+  border: 1px solid #ffffff15;
+  border-radius: 21px;
+  box-shadow: 0 8px 24px #0003;
+  --bce-colors-curve-line: #f4f4f6;
+  --bce-colors-handle-line: #a3a5ae;
+  --bce-colors-background: #2d3035;
+  --bce-colors-outerarea: transparent;
+  --bce-colors-row: #31343a;
+  --bce-colors-axisline: #6f737e;
+  --bce-colors-handle-start: #bd9aff;
+  --bce-colors-handle-end: #94ecbf;
+  --bce-sizes-curve-handle: 15px;
+}
+.easing-panel button {
+  display: grid;
+  place-items: center;
+  border: none;
+  color: inherit;
+  background: transparent;
+}
+.easing .BezierCurveEditor_handle {
+  touch-action: none;
+}
+.easing .BezierCurveEditor_handle:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+.easing .BezierCurveEditor_start {
+  background: var(--bce-colors-handle-start);
+}
+.easing .BezierCurveEditor_end {
+  background: var(--bce-colors-handle-end);
+}
+.easing .BezierCurveEditor_fixed {
+  background: #fff;
+}
+.easing-panel {
+  flex: 1;
+  display: grid;
+  gap: 5px;
+}
+.easing-panel header,
+.easing-panel label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.easing-panel header {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.easing-panel label {
+  font-size: 12px;
+  color: var(--bce-colors-handle-start);
+}
+.easing-panel label:nth-of-type(n + 3) {
+  color: var(--bce-colors-handle-end);
+}
+.easing-panel input {
+  width: 62px;
+  color: #f4f4f6;
+  font:
+    12px ui-monospace,
+    monospace;
+  background: #34363b;
+  border: 0;
+  padding: 6px;
+  border-radius: 6px;
+}
+.easing-play {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.easing-play button {
+  border-radius: 50%;
+  background: #f5f6f7;
+  color: #222;
+  width: 27px;
+  height: 27px;
+}
+.easing-play div {
+  flex: 1;
+  background: linear-gradient(#676970, #676970) center / 100% 2px no-repeat;
+}
+.easing-play span {
+  display: block;
+  width: 12px;
+  height: 12px;
+  background: #b4a4ff;
+  border-radius: 50%;
+}
+@media (max-width: 375px) {
+  .easing {
+    padding: 9px;
+    gap: 9px;
+  }
+  .easing-panel input {
+    width: 48px;
+  }
+  .easing-panel label {
+    font-size: 10px;
+  }
+}
+@media (max-width: 340px) {
+  .easing {
+    flex-direction: column;
+  }
+  .easing-panel {
+    width: 90%;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 14px;
+  }
+  .easing-panel header,
+  .easing-play {
+    grid-column: 1/-1;
+  }
+}

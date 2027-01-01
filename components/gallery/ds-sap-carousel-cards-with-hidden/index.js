@@ -1,0 +1,14 @@
+import "../../_shared/system-stage.js";
+import "@ui5/webcomponents-icons/dist/horizontal-bullet-chart.js";
+import "@ui5/webcomponents-icons/dist/opportunity.js";
+import "@ui5/webcomponents-icons/dist/line-charts.js";
+import "@ui5/webcomponents-icons/dist/hide.js";
+import "@ui5/webcomponents-icons/dist/cancel.js";
+import "@ui5/webcomponents-icons/dist/delete.js";
+import "@ui5/webcomponents-icons/dist/customer.js";
+import "@ui5/webcomponents-icons/dist/workflow-tasks.js";
+import "@ui5/webcomponents/dist/Carousel.js";
+import "@ui5/webcomponents/dist/Card.js";
+import "@ui5/webcomponents/dist/CardHeader.js";
+import "@ui5/webcomponents/dist/List.js";
+import "@ui5/webcomponents/dist/ListItemStandard.js";

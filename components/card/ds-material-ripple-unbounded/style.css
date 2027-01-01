@@ -1,0 +1,21 @@
+.container {
+    border-radius: 50%;
+    height: 32px;
+    width: 32px;
+
+    /* Needed for unbounded ripple */
+    display: flex;
+    place-content: center;
+    place-items: center;
+    position: relative;
+  }
+
+  md-ripple.unbounded {
+    /* Needed for unbounded ripple */
+    border-radius: 50%;
+    inset: unset;
+    height: 64px;
+    width: 64px;
+  }
+#specimen { display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:center; }
+#specimen > * { max-width:100%; }

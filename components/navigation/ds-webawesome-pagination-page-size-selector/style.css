@@ -1,0 +1,13 @@
+#specimen{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.pagination-page-size {
+    display: flex;
+    align-items: end;
+    gap: var(--wa-space-l);
+    flex-wrap: wrap;
+  }
+
+  .pagination-page-size wa-select {
+    inline-size: 8rem;
+  }

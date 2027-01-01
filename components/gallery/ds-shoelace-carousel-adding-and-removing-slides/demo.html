@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-system="shoelace" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Shoelace / Carousel · Adding and Removing Slides</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sl-carousel class="dynamic-carousel" pagination navigation>
+  <sl-carousel-item style="background: var(--sl-color-red-200)">Slide 1</sl-carousel-item>
+  <sl-carousel-item style="background: var(--sl-color-orange-200)">Slide 2</sl-carousel-item>
+  <sl-carousel-item style="background: var(--sl-color-yellow-200)">Slide 3</sl-carousel-item>
+</sl-carousel>
+
+<div class="carousel-options">
+  <sl-button id="dynamic-add">Add slide</sl-button>
+  <sl-button id="dynamic-remove">Remove slide</sl-button>
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

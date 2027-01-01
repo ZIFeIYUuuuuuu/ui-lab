@@ -1,0 +1,36 @@
+{
+  "id": "data-list/ds-carbon-data-table-ai-label-column-ai-label-sort",
+  "category": "data-list",
+  "name": "Data Table ai label Column AI Label Sort",
+  "zhName": "Data Table · Ai Label Column AI Label Sort",
+  "summary": "查看Data Table的Ai Label Column AI Label Sort如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Carbon · Data Table ai label Column AI Label Sort",
+    "upstreamUrl": "https://github.com/carbon-design-system/carbon/blob/8d12690183204c70a3dbcad291e1871f3fe7bb37/packages/web-components/src/components/data-table/stories/data-table-ai-label.stories.ts#L537",
+    "license": "Apache-2.0",
+    "notes": "来自 IBM Carbon 官方 Web Components 示例。保留 Lit 模板、事件和默认参数，按需注册发布包中的组件，去除 Storybook 外层控制面板。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@carbon/icons",
+      "@carbon/web-components",
+      "lit"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+import "../../_shared/system-stage.js";
+import { Chart } from "@antv/g2";
+const data = [
+  { year: "1951 \u5E74", sales: 38 },
+  { year: "1952 \u5E74", sales: 52 },
+  { year: "1956 \u5E74", sales: 61 },
+  { year: "1957 \u5E74", sales: 145 },
+  { year: "1958 \u5E74", sales: 48 },
+  { year: "1959 \u5E74", sales: 38 },
+  { year: "1960 \u5E74", sales: 38 },
+  { year: "1962 \u5E74", sales: 38 }
+];
+const chart = new Chart({
+  container: "container",
+  autoFit: true
+});
+chart.options({
+  type: "interval",
+  coordinate: { transform: [{ type: "transpose" }] },
+  data,
+  encode: { x: "year", y: "sales" }
+});
+chart.render();

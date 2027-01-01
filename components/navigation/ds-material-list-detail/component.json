@@ -1,0 +1,31 @@
+{
+  "id": "navigation/ds-material-list-detail",
+  "category": "navigation",
+  "name": "Adaptive list and detail",
+  "zhName": "单栏与双栏详情",
+  "summary": "切换窗口尺度验证详情在窄屏单独打开、宽屏并排显示，调整宽度时保留选择。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "original",
+    "upstreamName": "Material 3 · Adaptive list and detail",
+    "upstreamUrl": "https://m3.material.io/foundations/layout/canonical-examples/overview",
+    "license": "Original",
+    "notes": "参照 Material 3 的自适应列表详情布局，提供独立尺寸预览和返回路径。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

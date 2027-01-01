@@ -1,0 +1,38 @@
+{
+  "id": "gesture-physics/uc-pip-window",
+  "category": "gesture-physics",
+  "name": "PiP Window",
+  "zhName": "画中画甩动吸附",
+  "summary": "拖动小窗，快速甩向边沿收起，再点边缘把手恢复。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · PiP Window",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/pip-window/pip-window.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，使用 MotionConfig 将缩放舞台的指针坐标转换到组件空间。画中画为页内窗口交互，不建立真实通话。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "pip-window.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

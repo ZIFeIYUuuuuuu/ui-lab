@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Accordion · HTML in the Label</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><wa-accordion>
+  <wa-accordion-item>
+    <div slot="label" class="wa-split">
+      <span>Tasks</span>
+      <wa-badge appearance="filled" variant="success" style="font-size: var(--wa-font-size-xs);">3 ready</wa-badge>
+    </div>
+    All three tasks are ready to be reviewed.
+  </wa-accordion-item>
+  <wa-accordion-item>
+    <div slot="label" class="wa-split">
+      <span>Issues</span>
+      <wa-badge appearance="filled" variant="danger" style="font-size: var(--wa-font-size-xs);">2 open</wa-badge>
+    </div>
+    There are two open issues that need your attention.
+  </wa-accordion-item>
+</wa-accordion></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "id": "input/ds-spectrum-text-field-autocomplete",
+  "category": "input",
+  "name": "Text Field · Autocomplete",
+  "zhName": "文本字段 · Autocomplete",
+  "summary": "检查文本字段的Autocomplete，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Text Field · Autocomplete",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/textfield/README.md#L262",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/field-label",
+      "@spectrum-web-components/textfield",
+      "@spectrum-web-components/theme"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

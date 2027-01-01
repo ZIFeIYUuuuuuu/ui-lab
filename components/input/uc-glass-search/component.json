@@ -1,0 +1,44 @@
+{
+  "id": "input/uc-glass-search",
+  "category": "input",
+  "name": "Glass Search",
+  "zhName": "玻璃搜索框",
+  "summary": "聚焦搜索框，过滤本地集合，观察结果从玻璃容器下缘展开。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Glass Search",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/glass-search/glass-search.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。本地筛选，无在线搜索或模型调用。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-search.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "dusk-scene.tsx",
+      "glass-body.tsx",
+      "glass-geometry.ts",
+      "lens-map.ts",
+      "preview.tsx",
+      "search-items.tsx",
+      "use-liquid.ts"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+.daylight {
+  width: min(364px, calc(100vw - 26px));
+  border-radius: 24px;
+  background: #fff;
+  box-shadow:
+    0 16px 34px #2b364418,
+    0 2px 5px #2b36440d;
+  --scrubtime-bg: #fff;
+  --scrubtime-bg-hover: #ebeff4;
+  --scrubtime-value-bg: transparent;
+  --scrubtime-text: #222730;
+  --scrubtime-text-muted: #666e7a;
+  --scrubtime-slider-thumb: white;
+  --scrubtime-slider-thumb-border: #fff;
+  --scrubtime-slider-bg: linear-gradient(
+    90deg,
+    #283756,
+    #ef9f85 23%,
+    #a0d5f6 43%,
+    #8cbfee 60%,
+    #ffac74 76%,
+    #404068 95%
+  );
+  --scrubtime-font-mono: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.daylight-view {
+  height: 114px;
+  overflow: hidden;
+  border-radius: 24px 24px 0 0;
+  position: relative;
+}
+.daylight-view img,
+.daylight-sky {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+.daylight-sky {
+  background: linear-gradient(#0c173de6, #13214870);
+}
+.daylight-view span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  position: absolute;
+  bottom: 14px;
+  left: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: 550;
+  text-shadow: 0 1px 6px #0009;
+}
+.daylight .scrubtime-container {
+  border: none;
+  border-radius: 0 0 24px 24px;
+  padding: 9px 24px 19px;
+  gap: 15px;
+}
+.daylight .scrubtime-display {
+  font-variant-numeric: tabular-nums;
+  gap: 0;
+}
+.daylight .scrubtime-value,
+.daylight .scrubtime-separator {
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: -1.6px;
+}
+.daylight .scrubtime-value {
+  box-sizing: border-box;
+  width: 65px;
+  padding: 4px;
+}
+.daylight .scrubtime-magnifier {
+  background: #1c222bed;
+  color: white;
+}
+.daylight .scrubtime-slider-labels {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.daylight .scrubtime-slider::-webkit-slider-thumb {
+  box-shadow:
+    0 1px 5px #27334266,
+    0 0 0 1px #22324b1f;
+}

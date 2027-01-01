@@ -1,0 +1,41 @@
+{
+  "id": "navigation/lg-tab-bar",
+  "category": "navigation",
+  "name": "Glass Tab Bar",
+  "zhName": "玻璃透镜标签栏",
+  "summary": "点按或横向拖动悬浮标签栏，观察选区抬起、折射与边缘回弹。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Liquid Glass UI · Glass Tab Bar",
+    "upstreamUrl": "https://github.com/bilalgursen/liquid-glass/blob/64e81488d06060c6e5d3a4625a25d8fcf31afc0b/src/components/liquid-glass/glass-tab-bar.tsx",
+    "license": "MIT",
+    "notes": "上游组件只调整相对导入，共用 components/_shared/liquid-glass 中的原版引擎。预览来自 src/docs/demos/glass-tab-bar-basic.tsx。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@ui-sdk/core",
+      "@ui-sdk/react",
+      "tailwindcss",
+      "@hugeicons/react",
+      "@hugeicons/core-free-icons"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-tab-bar.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

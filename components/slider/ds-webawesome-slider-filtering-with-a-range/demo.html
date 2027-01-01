@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Slider · Filtering with a Range</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="price-filter-demo">
+  <ul class="price-filter-list">
+    <li data-price="15">Sticker pack — $15</li>
+    <li data-price="30">T-shirt — $30</li>
+    <li data-price="55">Hoodie — $55</li>
+    <li data-price="80">Backpack — $80</li>
+    <li data-price="120">Jacket — $120</li>
+  </ul>
+
+  <wa-divider></wa-divider>
+
+  <wa-slider
+    id="price-filter"
+    label="Price range"
+    range
+    min="0"
+    max="150"
+    min-value="0"
+    max-value="150"
+    with-tooltip
+  ></wa-slider>
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

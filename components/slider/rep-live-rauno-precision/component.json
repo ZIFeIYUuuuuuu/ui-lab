@@ -1,0 +1,31 @@
+{
+  "id": "slider/rep-live-rauno-precision",
+  "category": "slider",
+  "name": "Precision Slider",
+  "zhName": "展开式音量滑杆",
+  "summary": "按住细音量条放大调节区域，向上移远可降低横拖灵敏度。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Precision Slider",
+    "upstreamUrl": "https://rauno.me/craft/precision-slider",
+    "license": "Recreation",
+    "notes": "测得拖动时约 130px 细条扩大为 260px，离轴减速因子为估算。输出 0–100 的值，不修改系统音量。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

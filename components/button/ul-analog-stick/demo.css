@@ -1,0 +1,12 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+.row { touch-action: none; user-select: none; max-height:100dvh; }
+.row:focus-visible { outline-offset:-4px; }
+.row[data-direction=up] .button-wrapper { transform:translateY(-5px) rotateX(8deg); }
+.row[data-direction=right] .button-wrapper { transform:translateX(5px) rotateY(8deg); }
+.row[data-direction=down] .button-wrapper { transform:translateY(5px) rotateX(-8deg); }
+.row[data-direction=left] .button-wrapper { transform:translateX(-5px) rotateY(-8deg); }
+.row[data-direction=up] .icon-top, .row[data-direction=right] .icon-right,
+.row[data-direction=down] .icon-bottom, .row[data-direction=left] .icon-left { fill:#eaa75d; filter:drop-shadow(0 0 2px #f1b475); }

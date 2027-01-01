@@ -1,0 +1,33 @@
+{
+  "id": "data-list/ds-ariaapg-table",
+  "category": "data-list",
+  "name": "Table",
+  "zhName": "由 ARIA 角色构成的数据表",
+  "summary": "在由 ARIA 角色构成的数据表中对照控件名称与状态，查看 W3C 为该模式提供的结构和可访问性语义。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "ARIA APG · Table",
+    "upstreamUrl": "https://github.com/w3c/aria-practices/blob/cd214bd34a458293874367971d546c7c08c0e5d7/content/patterns/table/examples/table.html#L47",
+    "license": "W3C Software and Document License",
+    "notes": "摘自 W3C WAI-ARIA Authoring Practices Guide。移除说明站点的导航、源码高亮与外部跳转，保留示例结构、键盘行为和本地样式。示例供对照学习，使用前请结合实际辅助技术复核。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "notice.txt"
+    ]
+  }
+}

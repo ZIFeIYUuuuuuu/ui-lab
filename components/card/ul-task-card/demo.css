@@ -1,0 +1,5 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+#root { width: min(94vw, 448px); }

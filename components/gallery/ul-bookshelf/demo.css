@@ -1,0 +1,12 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+#root:has(.bookshelf-rise) { width:min(100vw,860px); }
+#root > div:has(.bookshelf-rise) { padding-block: 12px; }
+.bookshelf-rise { height: min(630px, calc(100dvh - 36px)); }
+@media (max-height: 370px) {
+  .bookshelf-rise .pt-7 { padding-top:10px; padding-bottom:8px; }
+  .bookshelf-rise .mt-5 { margin-top:8px; }
+  .bookshelf-rise .gap-4 { gap: 6px; }
+}

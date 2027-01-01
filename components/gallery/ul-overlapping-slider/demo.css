@@ -1,0 +1,6 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+#root > div { width:min(930px, max(100vw, 454px)); height: 582px; zoom:min(1,tan(atan2(98dvh,582px)),tan(atan2(100vw,454px))); }
+@media (min-aspect-ratio: 1/1) { #root > div { width:790px; zoom:min(1,tan(atan2(100vw,790px)),tan(atan2(96dvh,582px))); } }

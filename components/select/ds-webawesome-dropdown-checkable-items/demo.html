@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Dropdown · Checkable Items</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="dropdown-checkboxes">
+  <wa-dropdown>
+    <wa-button appearance="filled" slot="trigger" with-caret>View</wa-button>
+
+    <wa-dropdown-item type="checkbox" value="canvas" checked>Show canvas</wa-dropdown-item>
+    <wa-dropdown-item type="checkbox" value="grid" checked>Show grid</wa-dropdown-item>
+    <wa-dropdown-item type="checkbox" value="source">Show source</wa-dropdown-item>
+
+    <wa-divider></wa-divider>
+
+    <wa-dropdown-item value="preferences">Preferences…</wa-dropdown-item>
+  </wa-dropdown>
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

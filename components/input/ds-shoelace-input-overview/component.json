@@ -1,0 +1,34 @@
+{
+  "id": "input/ds-shoelace-input-overview",
+  "category": "input",
+  "name": "Input · Overview",
+  "zhName": "文本框 · 概览",
+  "summary": "检查文本框的概览，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Shoelace · Input · Overview",
+    "upstreamUrl": "https://github.com/shoelace-style/shoelace/blob/25bd8ec776609670a932f21390be59a495df497d/docs/pages/components/input.md#L8",
+    "license": "MIT",
+    "notes": "Shoelace 官方文档的公开示例。所需图标、主题及轮播照片在本地加载。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@shoelace-style/shoelace"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

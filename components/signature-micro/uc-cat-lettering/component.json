@@ -1,0 +1,44 @@
+{
+  "id": "signature-micro/uc-cat-lettering",
+  "category": "signature-micro",
+  "name": "Cat Lettering",
+  "zhName": "剪纸猫咪字标",
+  "summary": "指针移动时黑猫跟随注视，按字母触发拍打和抓痕。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Cat Lettering",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/cat-lettering/cat-lettering.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "cat-lettering.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "cat-rig.ts",
+      "cut-letter.tsx",
+      "cut-paper.ts",
+      "cut-word.ts",
+      "glyphs.ts",
+      "preview.tsx",
+      "prowling-cat.tsx",
+      "use-prowling-cat.ts"
+    ]
+  }
+}

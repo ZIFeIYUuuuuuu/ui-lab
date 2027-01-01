@@ -1,0 +1,1672 @@
+{
+  "system": "sap",
+  "source": "SAP/ui5-webcomponents",
+  "revision": "8d4ef22476fb651250b98a37741bf0753c40e091",
+  "candidates": 291,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-sap-avatar-group-basic",
+      "implementation": "599ecfb8938cdc09d6e4e7968f219b8c218bedbc973c06c3136c28a4d708f1eb",
+      "visual": "f95acc176fd8e3b946c60bd2965334e5c1795438b903d78dc6b10bafcdf38a89",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/AvatarGroup/Basic/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-avatar-group-group-with-popover",
+      "implementation": "3ccca6a7afa6211865ca42cb581a4b0948fe2752c400d5b17d50e1e46bef3771",
+      "visual": "6cea340e1dbf4e35a5729a0022ac8e395f0f3357e469a1d1edc6a22f877c36e9",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/AvatarGroup/GroupWithPopover/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-avatar-interactive",
+      "implementation": "a57d331ba275310a103c1812fde988c89545b74019627d04b0ead297306965bf",
+      "visual": "c05a0e21a4a559f4a859e8b3126044b2a20e8633a97619ff232d8e5833cc09a0",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Avatar/Interactive/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-tag-basic",
+      "implementation": "eff194a3f4533ff0a817007026a783b5919aa121c679cdedbc656e153bd3d472",
+      "visual": "ee6579766127838e595c3447e92f219ff69d99492574f002888c1030ce15e518",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Tag/Basic/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-tag-interactive",
+      "implementation": "e2ed53e5396737e7d9e544781b8f912d5c350b799fd10ffe4c3802256c29630c",
+      "visual": "ed5c7579520ebfd37dc1bf19efe13ac87464ac3abbeb8628a3de440787f18af4",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Tag/Interactive/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-token-basic",
+      "implementation": "b5aa779e4d82b2b0769e07b83738288f28ea95519d1a39c82e492baf452ce4b3",
+      "visual": "28310f00f496ba8848aabbc60c184cfcee389698cd68fa7d5464335a5740dee8",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Token/Basic/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-token-in-multi-input",
+      "implementation": "3998ef596314105397da582f1061beec1a7917f3c0993d642beca6c1dbd522a1",
+      "visual": "649f6b7a45f5f7b3c57ad55df47c2eba55b778fc0c8807492878240111733446",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Token/TokenInMultiInput/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-tokenizer-basic",
+      "implementation": "a5d161edd8240c637eaf583fd13323dd7f5321932bc6a67fa34b361f8a8982ac",
+      "visual": "de9b54430d602b56ec8e02929fd50b683d5b2b5dd48de4039f02cd4443b15ff2",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Tokenizer/Basic/sample.html"
+    },
+    {
+      "id": "badge-avatar/ds-sap-tokenizer-multi-line",
+      "implementation": "4bb3313cd89adab71660159565e6a23f5049bf99f84f3983916bd6a593843807",
+      "visual": "74918dcd029124f17e2260e70f36242d32eb2772014b4156a5e16a93b87e6a25",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Tokenizer/MultiLine/sample.html"
+    },
+    {
+      "id": "button/ds-sap-button-menu-button",
+      "implementation": "93cf6ae102e3dcc4090f3821082dca1cab7028d1d6959a5c820173e7b2a9aefb",
+      "visual": "33c8c9c5e678f60c5ff031e4e18deb6de412b9bc6fdde7cb417f5f26079ebc40",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Button/MenuButton/sample.html"
+    },
+    {
+      "id": "button/ds-sap-segmented-button-basic",
+      "implementation": "4ff6e1076199ba2a1b1b1629b6db6127758d4ce5f0cbbc9fff75bc0561e44168",
+      "visual": "338a62a0e0b12b63d00c522ba7c831e8a93d62372231a0753e58f3f436b7feb3",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/SegmentedButton/Basic/sample.html"
+    },
+    {
+      "id": "button/ds-sap-segmented-button-items-fit-content",
+      "implementation": "8334c88f86518015b3c52d2f902c8084838b37393a803e1e63949a864b60211b",
+      "visual": "53eb8f87bcbcd372a06675d3078a02e1b31a214c8ce672578a90671aea4bf5ba",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/SegmentedButton/ItemsFitContent/sample.html"
+    },
+    {
+      "id": "button/ds-sap-split-button-basic",
+      "implementation": "c78a346427b8e7904d5b4d89072e347fc0e91a79a8c1c5457aa75c739892e987",
+      "visual": "8cca9d2c0f6e1da1832f1ccee9124b12cda98c104db0aa9c79aabbc44d7c953b",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/SplitButton/Basic/sample.html"
+    },
+    {
+      "id": "button/ds-sap-split-button-opening-menu",
+      "implementation": "f85e1dcad51cfbe8b7dd8b83247b7637ed3daad807ff360518e15b813e76374f",
+      "visual": "7725b085ecfbbf80bc3a7f495d2672d9c0374c243715f18484404eafecfc2ee5",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/SplitButton/OpeningMenu/sample.html"
+    },
+    {
+      "id": "button/ds-sap-toggle-button-basic",
+      "implementation": "6760c7c712b752d3677940f943a4c89dbfc0c7e78ea814434f4966a6bd4ef984",
+      "visual": "24707a8399766fea1415ff86802f9ed25a36441b4d251273b73464cd3115b17d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/ToggleButton/Basic/sample.html"
+    },
+    {
+      "id": "card/ds-sap-card-basic",
+      "implementation": "91d6dcaca128aec17f893029795380908e3b20247f7e4379df3ed358ca11d721",
+      "visual": "421a79834f4f3100e4649f66964c778760ddead0bd7e0f3b9efb06eda7afcb8b",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Card/Basic/sample.html"
+    },
+    {
+      "id": "card/ds-sap-card-more-cards",
+      "implementation": "9f0a377408038f2f0fd13fcf30a5af6e21cb66300fb0d4039fce728e91359a11",
+      "visual": "4a47fbe0cf51d259686d64bd72c8932acb4b7fb402fc112390c98be10c8b0e1d",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Card/MoreCards/sample.html"
+    },
+    {
+      "id": "card/ds-sap-card-with-list",
+      "implementation": "04ea313b7f778c2785585020180a3e95c004e0ffcaf513c73d85c4df1405d2a7",
+      "visual": "11d4659430500dec1315292113fa0ba52de00c8c0471b7535ad682cf78d30e2a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Card/WithList/sample.html"
+    },
+    {
+      "id": "card/ds-sap-card-with-timeline",
+      "implementation": "a1012a44cdcd512daeb5dc27ba2e5beb11b7f52f931c8cfb24eba8b2a86464db",
+      "visual": "aa3db13f4c6b0db37eff9a1664831b5fad785ab15b511777c919d8d5fa9f9dc7",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Card/WithTimeline/sample.html"
+    },
+    {
+      "id": "card/ds-sap-expandable-text-basic",
+      "implementation": "cf025154ff70d85728858675f92a523b597cef68e1fdc41e145bf34bce2cfcda",
+      "visual": "47c015ab55ffb7090d02a625c1397588f95930d368535c3b5302a4cdc4591d96",
+      "after": "cad2190f99b87336f1b0060fddfded28a11c3c832f6cec541bef24f3d0335f64",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/ExpandableText/Basic/sample.html"
+    },
+    {
+      "id": "card/ds-sap-expandable-text-overflow-mode-popover",
+      "implementation": "5634abbcd9181358e745831729995a6106ce6de76784db57f4c14819645639d6",
+      "visual": "47c015ab55ffb7090d02a625c1397588f95930d368535c3b5302a4cdc4591d96",
+      "after": "95fb880d3fa20da050c491957778e9be7e4b1eff6c06db3b5c9e948c7c4e20b1",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/ExpandableText/OverflowModePopover/sample.html"
+    },
+    {
+      "id": "card/ds-sap-panel-custom-header",
+      "implementation": "068062b6cb1f1e0be166d46e8625b9584b8ce4d82f507bf414f17ad1e1482b08",
+      "visual": "056ab619fbb2584e0c5d53030c58df7491e0dab9f7a0a7f2f3d6dedfaa0d7f0d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Panel/CustomHeader/sample.html"
+    },
+    {
+      "id": "card/ds-sap-panel-fixed",
+      "implementation": "3ea0f98ddade96f8947a8393eec2b20e74be5c848288cb67a4907b3171306b78",
+      "visual": "85949ee1bd52cde469cc17002cab4e4dd915a44a651029f8c115a521dfe3b6b1",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Panel/Fixed/sample.html"
+    },
+    {
+      "id": "card/ds-sap-panel-sticky-header",
+      "implementation": "600e1d86d6f145b0ccf2903c0b495bc11d57b8c02475a5b6994ccde9589d4005",
+      "visual": "7d54e4fd259a69262ea03869be1c9be2978a7904b85c3e3c6478dc025218e066",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Panel/StickyHeader/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-accessible-role",
+      "implementation": "807e31bb1664992478cab1e081c52b11b4c878030b3db84f5248811f1fbef08d",
+      "visual": "9ce10d7f817084eac2467b2636e764b4f5f2dae1454c0c56a677c6529fd264f6",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/List/AccessibleRole/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-basic",
+      "implementation": "6710043800e84cb9abea1f9fdefe4ea5e04d090fb4708a323a26fd72f93bc4ce",
+      "visual": "2fa521d6f0dcba01c172b8acc5f5154dbd8a44c0bea8f56cc320dda6f0989810",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/List/Basic/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-drag-and-drop",
+      "implementation": "66967ea675be5a12fc89058b3d3cc8edb98f9fa13070006ebb2bedc19c1b2aef",
+      "visual": "0c00c99b18d30ada509c4d13f08a368cc64e169fe0f9fbb69a834017ee76541c",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/List/DragAndDrop/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-group-headers",
+      "implementation": "0653360b3cf28c4b54ac913a612f158f10a131a8d1bee2d48c6628f1b995f885",
+      "visual": "1a6aabdb3def545a3ef186d642cc4a0383a979c0226dee2089df68e75717cb46",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/List/GroupHeaders/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-keyboard-handling",
+      "implementation": "95d36323e70fde3ee8afe9074db9bed3839157af44299625404fe28544fb0b23",
+      "visual": "8aa7cafc7d5818218b5be14b04e6cb0606f666ee3034ffb738b8e5f16285c615",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/List/KeyboardHandling/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-modes",
+      "implementation": "f7da7c94e4df744e173a5a605de881bdb752b4acbd89832f1714494c6d7a063b",
+      "visual": "f8ecd40752bbb29f4d209b4a9d540a7172c6d0f5c6de1fccd78d335d83f1d93c",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/List/Modes/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-no-data",
+      "implementation": "42c4f1275fdd4641fdacd24c40c2db5c8ca598447cb0e7c87fc87955898a8298",
+      "visual": "071277e5ab3287e2f73417933fe0bbca879a310bbf71c67fbb3185021018d6b0",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/List/NoData/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-sticky-header",
+      "implementation": "c94d541d2edf4cccba0b893cd074a05d204abe0b092e5e42ee14afd9c4dc1947",
+      "visual": "6f26757d62cb5027904d162b1e574645248a5f014e61f2f764b0b00c5c6fc2f0",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/List/StickyHeader/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-list-wrapping-behavior",
+      "implementation": "d637e28c6d3b5faa11bebd10055868df4280666cea6f677b2651ad4a79b4401b",
+      "visual": "e6e819b4adde040748d49219307994964b6446efe281e1f559fa8afb948c57dc",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/List/WrappingBehavior/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-basic",
+      "implementation": "fad174ec227fd233115b679ce7d73fce947658827dc510d903481b42631d3c44",
+      "visual": "054a75efd770689a38ca3fb7a679aa38f650fbc9c5838bd1f5d0fc439ebf24e1",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/Basic/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-column-widths",
+      "implementation": "068d14252a6226e611b37dab0f3aff0b3821db1e7e4fc26971810ddf32c04067",
+      "visual": "172ecb2237f3b2bef1b1aae5ce1b45a13d08278c43f50ca9e440943adaa668ca",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Table/ColumnWidths/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-drag-and-drop",
+      "implementation": "e936bbcef697f39666f041045b28e1548684249285b5d090a22b604299853a49",
+      "visual": "93a611877df9dde6693d24d700f2b4bebc7c4c138de4459ec1a8475c55281ef9",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/DragAndDrop/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-grouping",
+      "implementation": "869de07e2502dc04bd552e3c3994d45413a9a134c2ff5ac33c4045f3da46b78b",
+      "visual": "c31db83c1ed627d5f72d4231d9d351f6ee117a5dfdbf3a3b05eceed3ffcbedd7",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/Grouping/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-growing",
+      "implementation": "35056f9e14bdba203c9ca106006572e8c6290dc3a123b03852c4654082b6196d",
+      "visual": "0f69edda373bd34930d5146490e856176e4cf789fe5fd67a84ca093ff17abe7d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Table/Growing/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-header-cell-action-ai",
+      "implementation": "5376fbe41c9ab6831b27711dabbcba8dedbb89f240b4d75b5ea1ca7fa259f5a1",
+      "visual": "8dd15f914bebb5db7b427cee1645566ae1f89a35ce6416f62d53f43b92480132",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Table/HeaderCellActionAI/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-header-click",
+      "implementation": "9e30012acd2bb489e128a11412e6af6bca44a4806dbcfd7a0954b424776c8993",
+      "visual": "0d537bdff40322f43257ad432bf84dd4f089a6128822658c3d7e78bbf6d72e59",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Table/HeaderClick/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-merged-cells",
+      "implementation": "c01342763298c8959a3e7f8f41e7eb06c18ef33539944db46c0bf7d37e972042",
+      "visual": "6740d860cfc0d2c14c5e1ff496a39244e133d2106185d299916e89d9d7adce52",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Table/MergedCells/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-no-data-slot",
+      "implementation": "682617f994e9ec15c0243b0576f063ec289e64d5c7a41d81e15d336b23779170",
+      "visual": "2ad3018905c788e211b48bf380d8b98af72552ae65d27e99c5f95dbfab3a605f",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/NoDataSlot/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-popin",
+      "implementation": "b342b61b1de414c4faa44a3e8bb29b058451f7180803106122946aadcaa96f6b",
+      "visual": "db9489c19f9a25a3791f5e711285620432c43294cff8260384139c918625e419",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/Popin/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-scroll-mode",
+      "implementation": "3cc241ad9e16ca65866fc9f1595032f41c31105439f910aa22ca39c58dc0505f",
+      "visual": "7d81e40bd7ee0e03caf85270849f00683d8bfa456c340f1f6c4bc7d969c7f115",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/ScrollMode/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-scroll-to-load",
+      "implementation": "7eb908734488bfa3794b33ba8bc109aaed9a3659c417c9351d553f4212aa00fc",
+      "visual": "bcc98e61af1425c6408fa8997c67c14a0dc75caed0d97eea14cbaa3922fc4bdb",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/ScrollToLoad/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-selection-multi",
+      "implementation": "13109b0b7726e969e71ebbdb3fad5819df688965ade015e5c7376c89ca8c2dc3",
+      "visual": "32b62cc30bfb9742d63479f230678b94ba4e3a6057ed1d32b9e10cc506304b0d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Table/SelectionMulti/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-sticky-header",
+      "implementation": "2e4b9c683e3430e1b2b93c9bef7607bc39f525e5663c98248f5c2e24b0fc46c0",
+      "visual": "06e8244bc462703c3d69331f40bed758064f9cf3abe95757ca31ea92b2c0e328",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/StickyHeader/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-table-sticky-header-container",
+      "implementation": "4d6794374cfc0beb058fb70e14845ee2c882f7fa6bdf8f58aa076357b29b4c47",
+      "visual": "f056b354a2a0313c0d75a18586204b321c881bdea58c579f898c69e6c0f78f15",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Table/StickyHeaderContainer/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-basic",
+      "implementation": "0077736066390be4ff19e98fc0b94da652289633cdb516871ed797480424e0e8",
+      "visual": "316492ecb5483c39a70fa1bc741862e4c8a3bd3963386343cba2c0fb6009e1b2",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/Timeline/Basic/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-horizontal",
+      "implementation": "acf8c4f68bd533fae927fe994e354cc1627ed4ad5004b9641f43d599865cf663",
+      "visual": "919f3785c042eb9d81427fcc96b2e7b18646976a3ac2a64f556253dd6ba58b69",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/Timeline/Horizontal/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-in-card",
+      "implementation": "d4d00a4fd3486ab21d61eeb9a9435f26a2009b7fd681201c9ef67a6e66597d0c",
+      "visual": "c3a03a98eb1fc2d41c812615fb36a8f012b687a847a29b4cbdcc36d7c659dc69",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/Timeline/InCard/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-sticky-in-page",
+      "implementation": "4894f4a3e69e146f337269c9bcd049b4da7b590c4f7eeb644b63dc4dd5fe1863",
+      "visual": "672cb2ad03664342985514d55659067e18c733aac03ab86912c6e0a09a8ce9b8",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/Timeline/StickyInPage/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-with-filter",
+      "implementation": "3d58d58cb6fbd89c9cf07a7b4701d3c94c1bb9024c796ea59aef2801cc51ac7d",
+      "visual": "8ae5851989f27fa98d1c71a06eea5860b3e36c427964ae790169219c1ab43f0e",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Timeline/WithFilter/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-with-groups",
+      "implementation": "4cd8e2545320656916d5a29f73a0b51fcc8c361620f61b101de3af9171aa02ba",
+      "visual": "a2c10779c17665678f8dd1f672ec19f720fe170102bc132f192579e70098ec8d",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Timeline/WithGroups/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-with-header",
+      "implementation": "51fd299415fc164c799bf780b977c6867d9091c4fe83d58b0574067c23b152e3",
+      "visual": "23973296d2b290448c51417c0e5068e450aac8eca3ac0bb1a1697697ac9f7b5d",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Timeline/WithHeader/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-timeline-with-state",
+      "implementation": "ba883a7aae79e1b879c41ce3463b2792671093ddc82f15d8ad200041869544e2",
+      "visual": "3ed63caedae2b05524dd8c283e9b10c5d2dcdfb3b7bff20c993d390f1b496691",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Timeline/WithState/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-tree-basic",
+      "implementation": "0024ef360205d7230609625493e09162fc110afc5a0b78c5b23ddea78b09c146",
+      "visual": "c00cc03cd4206786a6ce5a007a47f2a5f3c9d8d53487192f1002175d75b522f6",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Tree/Basic/sample.html"
+    },
+    {
+      "id": "data-list/ds-sap-tree-custom-tree-items",
+      "implementation": "ea8dba7c6704be0a840f526bcece55dc50c58e61cd45a684eccec46369a9af18",
+      "visual": "579d4c863ab66b466f1d54151e41512e46b3dd15513ae0f5f39f28028c72f53a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Tree/CustomTreeItems/sample.html"
+    },
+    {
+      "id": "dialog/ds-sap-dialog-bar-in-dialog",
+      "implementation": "92103a41053a5a36cf05ed74c29dac1e5eb9d54a9cb87040911623d2da7a9554",
+      "visual": "f4634fe4e0dacf94dd5112d911961b93571ef2f5510fbe38e8d6168a6f57c93d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Dialog/BarInDialog/sample.html"
+    },
+    {
+      "id": "dialog/ds-sap-dialog-basic",
+      "implementation": "b82b0e8967edb5dbc54854a59bfa7243ad4aafaf67b94cdb96ee41820158977f",
+      "visual": "6b21aa2fa2221a96069331c5741139ff785179429bdc191e04208883d51ce417",
+      "after": "49ce1f147a19a085a1a395c34c55c8db39846f72fb3b1cf8f90e6bc4376f8fc0",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Dialog/Basic/sample.html"
+    },
+    {
+      "id": "dialog/ds-sap-dialog-draggable-and-resizable",
+      "implementation": "bcbc90b8a02ee86c88067da63883039b1ade80a4070157c17ebe11e4211770ba",
+      "visual": "6b21aa2fa2221a96069331c5741139ff785179429bdc191e04208883d51ce417",
+      "after": "ad0ab45d49c8bf19caa91af837fc62e425fbddc829788069f8dcf91abf4788b7",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Dialog/DraggableAndResizable/sample.html"
+    },
+    {
+      "id": "dialog/ds-sap-dialog-fullscreen",
+      "implementation": "b0d943f662e0d3262b4e7004f2703284f0b5f1a51ce5220bee583df937d3d5e4",
+      "visual": "a38d40e7b74fc39feb0d5e9bff4950d95208401e0696d1abd3a69c4e58fb55ef",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Dialog/Fullscreen/sample.html"
+    },
+    {
+      "id": "dialog/ds-sap-dialog-with-state",
+      "implementation": "93d33250983451c58ea4a8dd8d50b5cfb93b94269033925bcf84ff466118d3c6",
+      "visual": "6b21aa2fa2221a96069331c5741139ff785179429bdc191e04208883d51ce417",
+      "after": "7be9bca6dc38d86d4a057f0a1f6e819f86cb73d63e59637dc25e224fbd0c2479",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Dialog/WithState/sample.html"
+    },
+    {
+      "id": "dialog/ds-sap-view-settings-dialog-basic",
+      "implementation": "f13c3dbcdb08a6887dfcecbc0d5b18c8c028bfb78f84c412a0d96fe1864a2152",
+      "visual": "e4f3fa0cfd228c070563afce386756904d71b8256f44b1e961ffde1b96e97206",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ViewSettingsDialog/Basic/sample.html"
+    },
+    {
+      "id": "dialog/ds-sap-view-settings-dialog-custom-tabs",
+      "implementation": "9c00f4e78f4d7dfacbb0ae5e972df0964cee34cc2830ef31382fda52a357c21e",
+      "visual": "a8b70c32e60c7c244c346872674db0312f4b0fe4e223a16e49810dcc71d13599",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ViewSettingsDialog/CustomTabs/sample.html"
+    },
+    {
+      "id": "drawer/ds-sap-dynamic-side-content-basic",
+      "implementation": "bb0d84762728fb5721395c001ea8d53eafde08071fc6be2941a6a6f57bdbb985",
+      "visual": "b3030fc75a4ba9ef9b7c842e86068e20c74e12e6f3fab2a3d47131fcbff85248",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/DynamicSideContent/Basic/sample.html"
+    },
+    {
+      "id": "drawer/ds-sap-dynamic-side-content-side-content-position",
+      "implementation": "0a11c2266c58fd3329aee6465fe4e43562f0ce31d79ed179c1eade1e1cbd18f5",
+      "visual": "9f51914467cdf53648c93891c04adce752ceacd5544f05a7098fd5aab61ce017",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/DynamicSideContent/SideContentPosition/sample.html"
+    },
+    {
+      "id": "empty-loading/ds-sap-illustrated-message-basic",
+      "implementation": "462bb9721b856bb99d634339731bdba1a7244f2b03132d4453d42a245d36ad36",
+      "visual": "1484a4f449a2638a33e47532594bcd9dba524a37640e2c2636ed534a2c5d3ede",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/IllustratedMessage/Basic/sample.html"
+    },
+    {
+      "id": "empty-loading/ds-sap-illustrated-message-custom-title",
+      "implementation": "45b904f60f5e837a894652f85ce76ec998a8f1fcbb478288f89602de68d245a8",
+      "visual": "160348af3ade0f880e8bbca5b5152deba67854321ff442a6e1a3086ea16e3317",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/IllustratedMessage/CustomTitle/sample.html"
+    },
+    {
+      "id": "empty-loading/ds-sap-illustrated-message-with-dialog",
+      "implementation": "cfc43729295b0f97abac7002080774d745be786ac85216ab96bf0b500271efc9",
+      "visual": "6b21aa2fa2221a96069331c5741139ff785179429bdc191e04208883d51ce417",
+      "after": "c7a53102695b1f99701a277107bc0d45e6a2e9db2dc924e925b2dca06d8723a0",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/IllustratedMessage/WithDialog/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-carousel-accessible-name",
+      "implementation": "3fd0d1c2251eb37af763c45bdbfa6c2f8ae982d33525af101daeaaf1435538e0",
+      "visual": "17df3983ff6c02246fe320054abdcc08e60919c3a3a4bc59abaf35d3d02b4c66",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Carousel/AccessibleName/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-carousel-basic",
+      "implementation": "06f2ded037067431f17f340aabc67776a2e8563beb06159b0d8db87a33d6bf8c",
+      "visual": "7975e1c583b5d51b090e593d61a253268ef5ae366399ddc17ec2393c1c48339e",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Carousel/Basic/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-carousel-cards-with-hidden",
+      "implementation": "52dc24f0c8e0576b1b803672de6f1713035ab10126569a064f5d4c8a82ac8f02",
+      "visual": "036c4e44856498882e3de592bfdc4b8cde5f69ecdcd16eb27074aae57e740bdc",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Carousel/CardsWithHidden/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-carousel-cyclic",
+      "implementation": "e2aeb52290b7d0a8647a5cc7a1b949721b4ff420010e5c4db3564aa0594f0001",
+      "visual": "c170485e60e2ee0c71236617daed5b8dbe62e72e6ce8578ecc369d00bc2388cb",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Carousel/Cyclic/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-carousel-multiple-items-per-page",
+      "implementation": "42ccd60a6b7f757b5258efd2caea88e168080314db303033cd4b5e4c145642f2",
+      "visual": "23070df6c83a67cc7604d8705bbe8a25a7207c2a9a24f259dc7964835dab773a",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Carousel/MultipleItemsPerPage/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-carousel-page-indicator-type",
+      "implementation": "dd459e7a93907ce59f0e465377e3ec901d35363db8abb6b60efdae776858957b",
+      "visual": "451211e653568ad851bdbd5e4233cf3f27227ceec604fbea5d759db4385467f6",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Carousel/PageIndicatorType/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-media-gallery-basic",
+      "implementation": "ff52eeb5c3a356091f1b5d00449b2808d5c340414d411cbe11bfad3b769b8c7f",
+      "visual": "8f71eeaa10a8379fae0763976ea3c1e482622a74d6867220dae715894032606a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/MediaGallery/Basic/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-media-gallery-horizontal",
+      "implementation": "5f8959b21bd023c0ebe32c32124861b5d88f07de1ab23c58fd1b55c0113f5ef9",
+      "visual": "4cf29a8d2b15a36add5c0a60a4d0a517f41689d2579d40e90da610ab1959f3a4",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/MediaGallery/Horizontal/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-media-gallery-thumbnail-custom",
+      "implementation": "1ac7405d2a377ad1be24bfa43d15b07b608955247f4c3ec9e77501a128f2f641",
+      "visual": "4237a82b83c458e2bc519640444674e773264cca1a7a114997fba30ed59ede85",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/MediaGallery/ThumbnailCustom/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-media-gallery-vertical",
+      "implementation": "e50450f5bd9e02dd4546368b4bfbc2fa50a56d5b03a688ab03dccdfd5f746068",
+      "visual": "4d027b7ceec43451dacfd838411f74c68430939abd03e16da834310d5c1abfc8",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/MediaGallery/Vertical/sample.html"
+    },
+    {
+      "id": "gallery/ds-sap-media-gallery-with-selected-item",
+      "implementation": "80eb7adb79218899359cff8a10985cbf073c567fbc8cadba5a6994b055aa86f7",
+      "visual": "2517dba51e63bb5c061b7e1709cf566bf86cdd540ac88638b0fcf52e8f719cc9",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/MediaGallery/WithSelectedItem/sample.html"
+    },
+    {
+      "id": "hero/ds-sap-hero-banner-background-image",
+      "implementation": "88b4c9d9e5cc21eb61ded9ffff74dde0043aa9dcc225f286739613b793eb16f6",
+      "visual": "52b384cf91f0d0a057b4fb7fab40b1681113a446a36c3887aba41f0176b3ca64",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/HeroBanner/BackgroundImage/sample.html"
+    },
+    {
+      "id": "hero/ds-sap-hero-banner-basic",
+      "implementation": "38472dc34d29e58c0db9fcd64c924871733b663e9735f896534acb1a8b97d0fb",
+      "visual": "43ac21609faea128d9a9d4f15304d084ca8f8f2e961f9c083c0dab0d3a2d55c3",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/HeroBanner/Basic/sample.html"
+    },
+    {
+      "id": "hero/ds-sap-hero-banner-columns-ratio",
+      "implementation": "4793a4b5e448b6aee5f078b820b2bf8e29202eed3654987d5dc444aad6aee8af",
+      "visual": "560a73efeeaad06a46803c6a4f3ac613345bf9079431d3c2f7d9fc09efa5ce52",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/HeroBanner/ColumnsRatio/sample.html"
+    },
+    {
+      "id": "hero/ds-sap-hero-banner-use-cases",
+      "implementation": "c0c269efab3f9504e0ab627dba67eee7b649ea6a20ce07b1960867e0bd3d7a3e",
+      "visual": "5586857ce7a14197f0b4395f897511582e145d5871264aa61c9eba49fc6ec36a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/HeroBanner/UseCases/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-basic",
+      "implementation": "bf54ff3be3a9186cd62a3524abce9c927c65fd3f27875d768ba987f4d5a54cd4",
+      "visual": "b6d917b5c996fe8b1172e2dfa096127844d78076136990829bcd3e1b60158d66",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Calendar/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-bounds",
+      "implementation": "b04cf85c2c7e7e813d7c66efc298f44f485a7d300e7193db1a677a887d08624b",
+      "visual": "a1e2e14bbd65c427bab8d5132d7ef9f26945ae4ddf81aef2ed3b9b1e88bf4809",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Calendar/Bounds/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-legend-basic",
+      "implementation": "3d09a33a9106193dce8088b305c8dcd13472fe79d3d4d2f6d115c3dba18c0a03",
+      "visual": "afd6a33c125352f15865b6ad472a6773504406b1498aebc8a0c1025c842fed5e",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/CalendarLegend/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-legend-item-types",
+      "implementation": "f7af6b63f9de345977492ee439b29a553bd78e8368ce71d1c2f20eee5499fd89",
+      "visual": "6d7da161217bdc6745772d4e4ce31078ae2ac6d96f268fc7f65713ab05266e09",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/CalendarLegend/ItemTypes/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-selection-modes",
+      "implementation": "a00db77e403518638c502fe70dc4ddba6e697ed10acf72a1425ec08601ad9e10",
+      "visual": "9e7855f6bc5186fb17d2b1f8309780b847850fc4d887127fcdadec00aa1d910e",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Calendar/SelectionModes/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-types",
+      "implementation": "7934ac9850409f32d905b5fd04846d178005c0a21daf4b8ffa9a0c0f62f0f1e4",
+      "visual": "9168d3140cd92011c889d628024560525ba361e25f331bfd3c4ad82c18680db7",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Calendar/CalendarTypes/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-week-numbering",
+      "implementation": "5bf500d8baf26efe60c9ec0994060eb98c96c832ef5d38120dbc27eff1112c39",
+      "visual": "7808e162257dd3d5ad6b1457466ad630d459da2f27f9ebe4e6777d978cf7f8b2",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Calendar/CalendarWeekNumbering/sample.html"
+    },
+    {
+      "id": "input/ds-sap-calendar-with-legend",
+      "implementation": "223fdbc99e1edb8f1b0d75c4bd7a8bffe9a874be4ac2288e7dcd4894ec1aee00",
+      "visual": "a8a4af38eae4bb7576e8cdf88dab7e56389ef616f0cf1c410beb722c97ba102e",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Calendar/CalendarWithLegend/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-picker-basic",
+      "implementation": "d4fd1e649b2f54fb69e5cf07b2ec27429edeb16dcd1c831d53090862f89f843e",
+      "visual": "6058fb888229d9d751c8553fe131af90a6dda54d45e7120c0336a44dd4046bc6",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DatePicker/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-picker-calendar-types",
+      "implementation": "432f0ece28945ad40509b6e5c24fd0ddb7cffdc8748ce74a60e024d4d5d6f985",
+      "visual": "8b85f64e884c906d71c1917d035188366a7ceb03c6577e4f6932d61b145e259a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DatePicker/CalendarTypes/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-picker-calendar-week-numbering",
+      "implementation": "90ef1d43bc6a2652fcbfb0a97129971a9c5a81c7595e0e97f908e9be5098ad7a",
+      "visual": "886f7c618c72414769e57d81836b46a61cce7e0379ffb9345ca2869a016d970f",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DatePicker/CalendarWeekNumbering/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-picker-clear-icon",
+      "implementation": "3c15d6b1dd43e9c6b85e11cb8a18b8ada33b50c4820319ce2fc135c7b3cb46eb",
+      "visual": "0af9d6d4595f54ea33b057db304efccb44b55614fbc385cc3934006876122c45",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DatePicker/ClearIcon/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-picker-custom-formatting",
+      "implementation": "518b96c858f6ae6508655c90960c5b2f7ddc20c535edc3a2662e8c20620c97f4",
+      "visual": "5b590996a73a65e1c1317630ee5971cf606a8e401654ddf1cfb9f0fab173c43f",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DatePicker/CustomFormatting/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-picker-in-different-timezone",
+      "implementation": "f3dca92b157746f9cf1c9868f4d6b14a466b5d96b8a043cce7bae9579ce2c069",
+      "visual": "9813ac75dea493a680136290f20960c69631391e2c216f33218cbb555ceea8de",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DatePicker/DatePickerInDifferentTimezone/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-picker-min-max",
+      "implementation": "5a81fc688f0a80e808a78cacb48a05fc1f54cac609667d7e783b6c707c6504e1",
+      "visual": "14b26b2e8143d54200d8842794126240c55fd1ae3da8c162ed38aa43c3f237e7",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DatePicker/MinMax/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-range-picker-basic",
+      "implementation": "3a836c97e93f256a2ec13649d5c19e6e7618305857b21fd391b118df8e946090",
+      "visual": "bdb171f84607439b9e6fc1fe54600bcdc31a6718dd5895f940a30c4fa2f334e4",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateRangePicker/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-range-picker-custom-formatting",
+      "implementation": "bf773e97813b1a0dc13e7e293445f37c3b34172f2a768014e7284f62c7550121",
+      "visual": "1209c5bb136788a4fffec1a3a4f97f7c17812b1bdb07e9bc799eb4e420c71035",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateRangePicker/CustomFormatting/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-range-picker-date-format",
+      "implementation": "ef615db09419bdec5e18edc39d922aeed1d11e56bb0357caa07b3612fab2cc1d",
+      "visual": "ae5f3496776f00b39b197efdd50bd4c4ef572dcec0ab1e5696cfeef395fb7afb",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateRangePicker/DateFormat/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-range-picker-min-max",
+      "implementation": "86f678be67d8a7b097ac68d6ec5d82bcaafccd9eaf32b8f106e2f3568407ef89",
+      "visual": "782312d4d3c6aa9b14397b1a463052c43fbaf8d2fffcd0a0eaa9d3041963a0d3",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateRangePicker/MinMax/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-time-picker-basic",
+      "implementation": "b4db573c7dca163e256d658fd66c12aa92aae9ab219c87641baa6d1f7b2476c1",
+      "visual": "65831881d32f5d56bc4ee29303ad62897e234f63be25f8d5e05ddec1d58797f7",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateTimePicker/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-time-picker-custom-formatting",
+      "implementation": "4f8d15bcbe37ba8d3e66b2d146a62705003a63c3ab156e11d03ab62fce24898b",
+      "visual": "352226b24b376b7b70237b8a17f5a46fcef9b0515cb9fcb6c1b7cfe580c8ffb2",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateTimePicker/CustomFormatting/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-time-picker-format-pattern",
+      "implementation": "07d8c2994f0c5e558d59d006b00f84d134e5b48d16648e423b8a815f5dd63b95",
+      "visual": "256931e57629a524e7ee28bf85b14a5e8f095a07f82934864dfc53d2f2251119",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateTimePicker/FormatPattern/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-time-picker-in-different-timezone",
+      "implementation": "85303aaaf78f45549a8be7a5e726ae09a93bc128907ec38fc0bb6a6b45f04d3e",
+      "visual": "83589ee4bff19b03ceef88eacb893771e1b86d8f52fd87785a10559164cfcedb",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateTimePicker/DateTimePickerInDifferentTimezone/sample.html"
+    },
+    {
+      "id": "input/ds-sap-date-time-picker-min-max",
+      "implementation": "2979ff057a259e9ea46a97239ce0f1c55e448ae2dc3c91ec3b8dd56d8181ec7e",
+      "visual": "f396e4d5b57c914f1e84f6f308aecf778f587f9caa4f86e057b34b87bd66f59d",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DateTimePicker/MinMax/sample.html"
+    },
+    {
+      "id": "input/ds-sap-dynamic-date-range-basic",
+      "implementation": "11cb1ed2d8d2ffaa45a815b7bcee84580b38be5c56ed17539bf5fc65b16929ce",
+      "visual": "2440b5eeea04489ce357cfe28ebeb9a7d4c130cdab1a76bda4f29478e30ef04b",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DynamicDateRange/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-dynamic-date-range-value-sample",
+      "implementation": "12dbb8c3af93713fe835d008fbbab4cd33bb4314bb5cea001cef7a072c8f2f9b",
+      "visual": "88efcdc7b19041013bc3bf40288f17c89cf41ae6be16d5f1e6ecb771fe9f0209",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/DynamicDateRange/DynamicDateRangeValueSample/sample.html"
+    },
+    {
+      "id": "input/ds-sap-file-uploader-basic",
+      "implementation": "48605c5507216d29c5c796c32d6fa1476e0c8de7906fffa0202f99f891b260e1",
+      "visual": "142dd0fa0b34a668a8ccbfa9e40e7c0bef5b0a4af0b50d2e3e6fc5352971b547",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/FileUploader/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-file-uploader-file-size-limit",
+      "implementation": "bd45a459b24a0ac34b4dfcec7f87c23c0f459e6e7b8c9b1732e36e0ee827e9f7",
+      "visual": "6f3ea0ffe1abf9036553bf425990a8e2382488bd2c5134a2cb2a86d62f0ad9b0",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/FileUploader/FileSizeLimit/sample.html"
+    },
+    {
+      "id": "input/ds-sap-file-uploader-files-filter",
+      "implementation": "8642fdf26e67ec9cf1cf57f0ebf1140278ee626b91a2bf7a6bd8f4b27ff8f291",
+      "visual": "9a9986557fc40dd870433d2f749e3dc4987dd88e25b8e254175e5bab893b60e5",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/FileUploader/FilesFilter/sample.html"
+    },
+    {
+      "id": "input/ds-sap-file-uploader-multiple-files",
+      "implementation": "fe6efa1f85ac41ec89cb7eedd25f262838eceba06491f025e2e03a871f6b4258",
+      "visual": "c730ed3bd22520ac7884d889bdbbd7af2be5efee7c4de9c7980896d9f2af9994",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/FileUploader/MultipleFiles/sample.html"
+    },
+    {
+      "id": "input/ds-sap-file-uploader-without-input",
+      "implementation": "f9e978645ef0e23f71c1a13328f355586034afa6ebe98ab0069c3477f186d550",
+      "visual": "38300437f5b01de0fbb4ef0793ad546c76c5927385ac486e271164fa7ab53867",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/FileUploader/WithoutInput/sample.html"
+    },
+    {
+      "id": "input/ds-sap-form-custom-header",
+      "implementation": "9eb3347bdb48d5c8528ba677d87132bd0699d4bf508044b03c893d87104000dc",
+      "visual": "979acaaf3fe725a3f394183f5e52f05bcbc7c0faf6e7c931b4c27af6fb58b843",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Form/CustomHeader/sample.html"
+    },
+    {
+      "id": "input/ds-sap-form-header-text-wrapping",
+      "implementation": "4c472ee6dc5585ee4e980a77022a3ac114aa1e741ee3e126b1ba83ced5233968",
+      "visual": "943539d30215fccd839a46dc0a558f61c4ba947f4eeb2ba2f1502a6b048b2c9d",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Form/HeaderTextWrapping/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-basic",
+      "implementation": "fa5366ca842a64f98a64067faeac704bafc6815d03ec9f0f36415c21577b4526",
+      "visual": "01425e84b5858f328b519236a9dd72df481b6f9685723a93b290216e3e60972c",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-built-in-filtering",
+      "implementation": "476ed520db9a494846d2201037ec3f3f99e14b4ddd70ccd4a56c3f5b02269a7c",
+      "visual": "0cc3769596637de0ae5315a8967e81e6603e85e8eab98d3837b9e55c027a9952",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/BuiltInFiltering/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-clear-icon",
+      "implementation": "d40a995d101eb048d277fdf2c4e7716c64ca8d46579282d7fe4acaecef90b239",
+      "visual": "12b329caa450b92adfbc41d0c2925e377377ca03e6d96239c5d510d25a0095ae",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/ClearIcon/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-custom-suggestions",
+      "implementation": "c83d663f99a41fd4d56cc59218cd7624ccf6c9604470c5e857a1445919aa8ba9",
+      "visual": "9581687051acc9412750fa7f3c9f7c98f67d937ad4ccc9ffd5f38daf8aaaba9a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/CustomSuggestions/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-dynamic-suggestions",
+      "implementation": "374f342cf0caddcf054af4daa0d4db4809a50dd7b7fc218fa42e32f15b742917",
+      "visual": "7d1aa7b9ae6a86422f957b74e6cfb7a520ce53a735eeaf21ace94fe72be35648",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/DynamicSuggestions/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-interactive-icons",
+      "implementation": "29587af3325deb8fcd4eb6c6302eed402f315ce236056aca334b4c210cbd9228",
+      "visual": "8ee1268a82657ceaeffb82bd62f0c157de96bcbc0bddec3133f441e35d4a0fac",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/InteractiveIcons/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-label",
+      "implementation": "2ef5875f51c1561258be6416c6d20dce780a3797a48c05fb25a420f3ed495ca3",
+      "visual": "140c3d67d21f481094a41ea2e834bc22686df45af29e05794b65f0590fba2f84",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Input/Label/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-suggestions",
+      "implementation": "c3c5ba0f2c529a225e17977b8a6897a142d5811d4a2b1749fbc647c48aaf3b6d",
+      "visual": "e442b53597be31e83ddaccc9afecbc91af6f7acb46e9cb17e9f7d650421171d9",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/Suggestions/sample.html"
+    },
+    {
+      "id": "input/ds-sap-input-suggestions-wrapping",
+      "implementation": "a8d0f2506823080ebaeb3004ffa1bba5ce9d64e2d8ce3fedc5802f5a2f89dfd8",
+      "visual": "dbe6dc069cc1bd13e5d869504957eb3341efc3e966c560bb1c440b5545512610",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Input/SuggestionsWrapping/sample.html"
+    },
+    {
+      "id": "input/ds-sap-multi-input-basic",
+      "implementation": "248d208a8ad319eab27cf529181384d513f81e4b30eeef183071cb6f6c2025b4",
+      "visual": "3c9851ba97b28a4aeeb205bf68655586e52bbb6b73fe61be9711728286dd77f9",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/MultiInput/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-multi-input-suggestions-wrapping",
+      "implementation": "c1e8e45b15f788a0ad18498fb8e2ecdfb2dba508e9fd59afb55fa26b75ae0c77",
+      "visual": "3f3b05cd7a65d2df72e580bfa08040783b3f0ab9ad81e5150408502bce7a15b4",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MultiInput/SuggestionsWrapping/sample.html"
+    },
+    {
+      "id": "input/ds-sap-numeric-input-basic",
+      "implementation": "1a69e71f8cda9715e8415af0d4c23dce5e9e4d641fb72fcede41d33d43a98091",
+      "visual": "e5450e72011a842be1c7d83cf2dcb121f2d0ac1ecda48fe80cc1f956e541f4e3",
+      "after": "7769f2552dc5e1258da39a76a3aab162c1863be88af058578241f704f41c693f",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/NumericInput/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-numeric-input-min-max",
+      "implementation": "12e6d6b8f67b97b97248780262718bb2f88e87dd6eaf29a2c4465dca8442d94d",
+      "visual": "e5450e72011a842be1c7d83cf2dcb121f2d0ac1ecda48fe80cc1f956e541f4e3",
+      "after": "8281ffaeeb9cb4352f194f5058cc3ab6724f98e6d29a2bf26f11589382376afd",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/NumericInput/MinMax/sample.html"
+    },
+    {
+      "id": "input/ds-sap-numeric-input-value-precision",
+      "implementation": "389f7a2dececd227de68782d585936b09f8d841f62221e2bdd8eb4e2abca17be",
+      "visual": "e6575ec5a3b1974307c720f038d5e40d001ff6e50415953388e19a27d9e2b5df",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/NumericInput/ValuePrecision/sample.html"
+    },
+    {
+      "id": "input/ds-sap-search-actions",
+      "implementation": "fa55c394d19fb80b09c8fcb9ef979504177219d9c0cee044afb656c582a0a8ab",
+      "visual": "16435fe719f820b2d6d9f6647a34fff1620880e7b6f2fad4c5451d57f910f26d",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Search/Actions/sample.html"
+    },
+    {
+      "id": "input/ds-sap-search-advanced",
+      "implementation": "d3e0e32c7bb091b6df1205055d833ac246ce4af4fbd58b33577be909c4a4b1ea",
+      "visual": "08133e966dfae37bd2329b5a6823847922073c5275063d44018e44d70c6a16c1",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Search/Advanced/sample.html"
+    },
+    {
+      "id": "input/ds-sap-search-advanced-filter",
+      "implementation": "961b3ce079d77433cbcf80e7576c32c4f930d21163f91e9b3f29512d914b3965",
+      "visual": "4f60080f69b4da3d5cb570993dbdef1611d32f4840fb812a76965f2d5619f04f",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/Search/AdvancedFilter/sample.html"
+    },
+    {
+      "id": "input/ds-sap-search-basic",
+      "implementation": "660598df5e5efab9d3398d338c2ec464f9a3c70306e185d1a2172cd8b0eb3ff0",
+      "visual": "a3cc86f35dc3ed577609fcc70b0f069eb1f6b87ebac3a3a54337f94886652ffc",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Search/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-search-byline",
+      "implementation": "d7bb7f34b732b0a6d8a87b1f8ea4215dc076eef799aee133fb39220a4d46315d",
+      "visual": "9128ade1692edb22efe8f510f263e4e95bc8dfd0704805340b168cddd451de54",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Search/Byline/sample.html"
+    },
+    {
+      "id": "input/ds-sap-step-input-basic",
+      "implementation": "c76348fd68e0934b15fb34b021b9dcd557d71535d3bd31ca5781a3e0267f1863",
+      "visual": "57b845391184d0ba33c7df72ad85009a14562fee66eb6cc03054b35943f6a6fc",
+      "after": "94e35adba496575aa7b0cc984ad465f35dc3e4cd7d3a71cfe92055070135120b",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/StepInput/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-step-input-min-max",
+      "implementation": "061f38869e23cc8fd36ee0a2275e4e95ae9b3d079a6b9e8522ca27555ab90bfa",
+      "visual": "57b845391184d0ba33c7df72ad85009a14562fee66eb6cc03054b35943f6a6fc",
+      "after": "f2acfa5ecc5ca3bc45619af23c77fc37d10dc979d6a4c22b773686a80995e85f",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/StepInput/MinMax/sample.html"
+    },
+    {
+      "id": "input/ds-sap-step-input-value-precision",
+      "implementation": "f94a618d8843e86ef6d8758f32ae859c2fc7adf4444c03f9ba075f6c340f1e92",
+      "visual": "07ca0b7c20bb55956ca707248d32e949a9855193b719102f97f7eba5f7c334e2",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/StepInput/ValuePrecision/sample.html"
+    },
+    {
+      "id": "input/ds-sap-text-area-basic",
+      "implementation": "541ac1cbcd9e333d53fc61a7fb8fbde2fe66a85826ecc0880bcd439aa9ce0a20",
+      "visual": "043dcb8603c31d0beb98ffa8a34faf8f1c8d4673934db0923990d7cf08cb4873",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/TextArea/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-text-area-exceeded-text",
+      "implementation": "2d32777facb88ea8d3d6d167d73581de4999fa8d934d11c9e4495205da70dc6b",
+      "visual": "c1003695fbfb7b8cd42f2b49b775196142bbd5309a9087b73fa9b79a1709d95f",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/TextArea/ExceededText/sample.html"
+    },
+    {
+      "id": "input/ds-sap-text-area-growing",
+      "implementation": "50519bdecf4c76319d42407e1ec0910d46b5afe4adf2795c95a6be6dafa1e001",
+      "visual": "234340fd12a3a76e9b87d4fff4876e7248f1cfc615aff1a057d2d59c2ff40df1",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/TextArea/Growing/sample.html"
+    },
+    {
+      "id": "input/ds-sap-text-area-max-length",
+      "implementation": "fd4e1f7b332d1f29f0a67f1fd67c4ee83e1e2efd17d63ead6a42d2b66065fa7e",
+      "visual": "12c4f328cf01d6dd4cadb5cc59d65d5d1eaeaff9e967346bdc513106c9ddb7b5",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/TextArea/MaxLength/sample.html"
+    },
+    {
+      "id": "input/ds-sap-time-picker-basic",
+      "implementation": "174dded85a09cf9a8b8c74638ed5ec64c6f11d370b914f1a37b52ecd895cef15",
+      "visual": "a4ee8be977c82cc401b07d0d055497d11d2b2cd9bd62ee0b85078504c8441cd1",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/TimePicker/Basic/sample.html"
+    },
+    {
+      "id": "input/ds-sap-time-picker-custom-formatting",
+      "implementation": "45c40425a75a09608947cb78af32d81ef1437b4ac66ca4245dbb503102a51643",
+      "visual": "9aa6b116294244d247e4a00a843d1c66046063ccb25f4280e04fd11103c20c8c",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/TimePicker/CustomFormatting/sample.html"
+    },
+    {
+      "id": "input/ds-sap-time-picker-in-different-timezone",
+      "implementation": "358b4f480bef10e019d9ad98ce8611ae929f06d1f9d06bfca79cda108100d062",
+      "visual": "d72f19b05695c780ff9b76f7a297ec6e0398a9fcc67affcafc63e452c48e798b",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/TimePicker/TimePickerInDifferentTimezone/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-breadcrumbs-click-event",
+      "implementation": "352994c5be1bd754f761153f5253afba7ca9ac5540f89c169e9f270991cbd23e",
+      "visual": "4333e7fcbf62def6b10a79f6b8284e18a7f42c2d22ea2904bb4d582d95429b34",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Breadcrumbs/ClickEvent/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-dynamic-page-basic",
+      "implementation": "548ca83c6e12bb855f5697112f698d38edf821a1634394948231cfda491ecf5a",
+      "visual": "5a5bff7f893b7e488aa5ab4d6ffe06967517456dc3141a25e7ebccda589dd5a3",
+      "mode": "rendered",
+      "file": "packages/website/docs/_samples/fiori/DynamicPage/Basic/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-flexible-column-layout-layouts-configuration",
+      "implementation": "ddec31db9871effda8c62eba47bc486d68cec064f06ea5ad1820e6238ee1dbef",
+      "visual": "b9cce902e159764602ca21b7d1619f05ab08da60b7020962bec5e8621ad81c4a",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/fiori/FlexibleColumnLayout/LayoutsConfiguration/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-page-basic",
+      "implementation": "c87a16eabcafa3b564446379be5731972c6096e6fa40bd5f67eb3da0b546d25f",
+      "visual": "79fe3b3d448c8573f71537b24fb7faf5206645b45c7d0fc666bceb6890fb4f65",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Page/Basic/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-page-fixed-footer",
+      "implementation": "196d716ecc08e51300236a9fd8aa2cfa858a6aba20a0be15215525d5bac52010",
+      "visual": "196fe5bbe1206126f663dcc2e2dcc5dc6765effc95dbf02be6adcc11d454f7b0",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/Page/FixedFooter/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-shell-bar-advanced",
+      "implementation": "ba0a7335d904d3ed8bb586e39053837ae9c10c2107fc5e495f0680de9fba2f98",
+      "visual": "f6fbf9013287116ed396c34b44ee624fd58fd3d47b683a4a09704e27ae10fd6a",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ShellBar/Advanced/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-shell-bar-basic",
+      "implementation": "117ba2964b8713c1576aa24b0b31ca4c9110735323fe602c37b2523d81a685fd",
+      "visual": "7016b6f42ee56ad67c2ddc528090f201fd2061e81b31387fda5c7dd7c2e1b9a2",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ShellBar/Basic/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-shell-bar-embedded-back-navigation",
+      "implementation": "de80ffbcdc9d7a5e48ed09544b97c114afdeac9e1f1b8807fda256f1647f1e45",
+      "visual": "06e4625f15b1e3f3828b30e3763a287ef125ce8ec5b79575d9234333060e2ae9",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ShellBar/EmbeddedBackNavigation/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-shell-bar-multiple-non-productive-instances",
+      "implementation": "e5b4592c7a18d97e4d914d757c8de79d75a7589129c34dd766c9a476239b0d34",
+      "visual": "5b4f8cf1d8c5e4d9249088b40760d316236235e1fbb85e7d2362fa8acb005fd4",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ShellBar/MultipleNonProductiveInstances/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-shell-bar-multiple-productive-instances",
+      "implementation": "07cd287b9c583d750977636e4eca2e7751d9402df6d8632118af1348a504a668",
+      "visual": "4c5316046fb735730b44875dc9d5fae6313672383e06b55561a3e769e03b9b7b",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ShellBar/MultipleProductiveInstances/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-shell-bar-overflow",
+      "implementation": "8100aa93aa95d581c548fc7d4e10a9145936469c0548019c06e4304a50476de2",
+      "visual": "9d652b4b0f309f717056a76c9fc7d0c3a7cb2df5c941b604994be181d3440921",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ShellBar/Overflow/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-shell-bar-trial-example",
+      "implementation": "978882f830dd454dee0eea426ef802101ee7890dc26318fc71dac70da57e8ae3",
+      "visual": "48ded7a288a15ab7002f373a5f2f26376c5f91f1e579d7fa909520db0b2da1a0",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/ShellBar/TrialExample/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-side-navigation-quick-action",
+      "implementation": "005963b524d19788c0a2878ac7011b4460576305063e834e8912e23971571d01",
+      "visual": "27e76d9322fb574b140977307e278a80fc48b3149dc619b9a2bdd5487f00a1a5",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/SideNavigation/QuickAction/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-side-navigation-tags",
+      "implementation": "e769e28ae13ec2fd5da6341e6e61633ffb73bb940fd9e245d1955035c5f33a41",
+      "visual": "183e9ef66a49732ddadb226bdc1ba361df5fe41cdd320984edfe496a5b9c2509",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/fiori/SideNavigation/Tags/sample.html"
+    },
+    {
+      "id": "navigation/ds-sap-side-navigation-unselectable-parent-items",
+      "implementation": "8a0cdf3aaa43fe2757d900a9ba165af398858d30a7c0350d6a1213be34535560",
+      "visual": "a07b89cfbd4c7d6bd47c2e2ca850e88cd6b10b499c21fb12f386866211737bdc",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/SideNavigation/UnselectableParentItems/sample.html"
+    },
+    {
+      "id": "popover-menu/ds-sap-menu-aditional-text",
+      "implementation": "200a2e0a950fa4eb3776f3765ba205eacb7959f91ea782ba3ab2ae7f7d8cd71a",
+      "visual": "9fdd9b42626ef1de7e3a5c7018480d8a332d4da9336354e3ec8546448c02dbfb",
+      "after": "8d8b9da830b7256f2b01ed57d5c21fc67017e8b883c7aeab801cad3d7e54dca0",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Menu/AditionalText/sample.html"
+    },
+    {
+      "id": "popover-menu/ds-sap-menu-basic",
+      "implementation": "75815eff77ed013fe59e88c83c46f90f516ff76166618ccc969823971a8c9f60",
+      "visual": "9fdd9b42626ef1de7e3a5c7018480d8a332d4da9336354e3ec8546448c02dbfb",
+      "after": "97fd0f5c33c3eb084f7f8185303d996034f7c87e689d30e0cb032b6aed41cae1",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Menu/Basic/sample.html"
+    },
+    {
+      "id": "popover-menu/ds-sap-menu-item-groups",
+      "implementation": "93badb4efc18a146e3e32a5d119a83f979e185f174d4078a0997c8de114e8750",
+      "visual": "92ecb0787c787d47d080f354fa1ce18e47500d3b41322e6668b0fff839c8a111",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Menu/ItemGroups/sample.html"
+    },
+    {
+      "id": "popover-menu/ds-sap-menu-sub-menu",
+      "implementation": "064246aeaf49d1aae2d382f93b23fd0445edfc233d96850e960f7156bcce0d81",
+      "visual": "9fdd9b42626ef1de7e3a5c7018480d8a332d4da9336354e3ec8546448c02dbfb",
+      "after": "e9d480d11bc634ac2a84994793034489b0a49b1a930f1ddb83b89c354071bfd6",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Menu/SubMenu/sample.html"
+    },
+    {
+      "id": "popover-menu/ds-sap-popover-basic",
+      "implementation": "31acf9d56d2ad31be66f395a9835a21c11a0cb8f7d885e621d8a8d583ffec35c",
+      "visual": "d67c595802c6fc23af4265fbb0954de82d654781b2b90275a5756f32e89cdf65",
+      "after": "c3c1ef6b07f2773616a99441eb70d2fd2e85c52bae0fac814ddedc93b1db9cca",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Popover/Basic/sample.html"
+    },
+    {
+      "id": "popover-menu/ds-sap-popover-resizable",
+      "implementation": "df09a1cc5fb689ae498051e0ce368b36648b2deaf25a39f4e3b425ae1428f02b",
+      "visual": "d67c595802c6fc23af4265fbb0954de82d654781b2b90275a5756f32e89cdf65",
+      "after": "df1b01b9810160f206c5b9cabb3374430b0da83c157ac051bd3395d7dff42ed1",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Popover/Resizable/sample.html"
+    },
+    {
+      "id": "popover-menu/ds-sap-responsive-popover-basic",
+      "implementation": "27774fee47d46b441b1e6048ebc69a7e7fd19041b73cc89961fc5bb46d3fdfbd",
+      "visual": "97923c215c60bbd609f1d0a7ed5b53a83beee94a58af2478215c3088ace88907",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/ResponsivePopover/Basic/sample.html"
+    },
+    {
+      "id": "select/ds-sap-color-picker-basic",
+      "implementation": "87f3feea0c2e9e70b3dce5309bdad2ac60e7e318c9f70f38fc657f1e406fb19a",
+      "visual": "3231d1fb7445caf64bd6ae45d78403ef617aa923ece76a898da374b43e55dfa4",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/ColorPicker/Basic/sample.html"
+    },
+    {
+      "id": "select/ds-sap-color-picker-simplified",
+      "implementation": "c97e51685893114e90e8a6b8ac58feb3d70ddbaa378d2514696f984cb44fd57a",
+      "visual": "484a38c3211da31ebae185c3800f581020f43b534d154ed25a31b0b108bf1d56",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/ColorPicker/Simplified/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-basic",
+      "implementation": "9984f93087e814646dd9d5e40d87aca971f42ed61171d761628ac5dbb5542ea8",
+      "visual": "d747b32d20beb207a8dd901c7a64a192409988975e05b3406590bf4e16ef5471",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/Basic/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-clear-icon",
+      "implementation": "d7c37518f843713d87a7803c0401d3d705166c95a745b8698098f74b2b9ce709",
+      "visual": "073aa817eb00d4b8a656a99ba8cdfc055a9acf5103c1933a655d9c565e4f9748",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/ClearIcon/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-custom-items",
+      "implementation": "648c3060946ca5bc416202e6c78a75bdc18f97606041823046da6f0d67a650d7",
+      "visual": "05a7d6a65156caae597a5f083d6b5b7f39a188addb057d253cd4a62de1505ae5",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/CustomItems/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-filters",
+      "implementation": "4b0e96f16178944152e41c3a20ab15cc16944601c842a7ecc51d60e1b9b310e2",
+      "visual": "446bbf6d1a027ee5baa230bca08b4fb3dd117e09bfbd322efa14c559efc9d2e4",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/Filters/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-grouping",
+      "implementation": "a55e9f9c7b615ccc5a9adf1fbc170ac730a16118128872471ada33c11185707c",
+      "visual": "41e89993f527c76e9ed3f75a39867c3821cae52e8cba450d246a07903c306f89",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/Grouping/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-same-text-different-values",
+      "implementation": "a81e0737335368fd55d54563c1c78f0a6e06cc315d85e7d36cd1827cfa84d04f",
+      "visual": "9c4a20dbf6991a9701dcc90c111224c120a33d6cd124c96a61409f5682323a9a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/SameTextDifferentValues/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-selected-value",
+      "implementation": "838ae115da8f8489395f67a1a1f0e24f7ef1189681541bca3eb6697a7f806d0e",
+      "visual": "63b31a64c248b0973819b9a51b855d228e027d138d5de9623ea570b14defefc2",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/SelectedValue/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-suggestions-wrapping",
+      "implementation": "9c0bbccaf4e79a57b03f0f81a2160b494a6196591de772cd1fdb6f7e07c3268b",
+      "visual": "1578801e09cd863afd7f7b41b7a0b2e8e686fa0cf219953d6dc554d060aaab45",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/SuggestionsWrapping/sample.html"
+    },
+    {
+      "id": "select/ds-sap-combo-box-two-columns-layout",
+      "implementation": "76132150207cacb5295c072c58396f368b5cee189ac810187bed93e552b53fad",
+      "visual": "0fe8abc0a3b0db5f8edf473cbbecbe820590f792ae6ff5783d609deb4998efdf",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/ComboBox/TwoColumnsLayout/sample.html"
+    },
+    {
+      "id": "select/ds-sap-multi-combo-box-basic",
+      "implementation": "48864a67e984f71a2f0b4394d6e9b7a43b276219e3ee29c32ec603f3da74c7f2",
+      "visual": "804379d8795409e9b5c6ef10d04a0dc66a14a65b92d18a396e791e3b240a90de",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MultiComboBox/Basic/sample.html"
+    },
+    {
+      "id": "select/ds-sap-multi-combo-box-clear-icon",
+      "implementation": "a3af29ea017d23eafa1a2f4bb83455fc7498a98b18b5cd1722b4cd79454b6169",
+      "visual": "59bdb82b10b08fbbe2cb945ce6bae1393523976913917018f74285098825505e",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MultiComboBox/ClearIcon/sample.html"
+    },
+    {
+      "id": "select/ds-sap-multi-combo-box-custom-items",
+      "implementation": "267e7892db81255678d1fc6bc513bcfd14b1fb5497fd74691dea159ada51ebd8",
+      "visual": "d6b4ad91ae624c4ac2341406a0de06edfd4e87877d70466cc9daa7ed21b86504",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MultiComboBox/CustomItems/sample.html"
+    },
+    {
+      "id": "select/ds-sap-multi-combo-box-custom-value",
+      "implementation": "0ae940d2ff9362de0a8790820407e50a5ff917fc01f3229be1e4e22b94633f1c",
+      "visual": "91a81fc389b90492f1c1380ef92cf9fada45782785318ca52eeaf4797c2c1269",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MultiComboBox/MultiComboBoxCustomValue/sample.html"
+    },
+    {
+      "id": "select/ds-sap-multi-combo-box-grouping",
+      "implementation": "7270c63b313677a7297f2cb599fb938450dad78e560ce5cf85e71b9d0492bb03",
+      "visual": "304404c1322f45b33e0399ef6f8edc0ab5d8d1be3a9195a0caf0bbb54d750a30",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MultiComboBox/MultiComboBoxGrouping/sample.html"
+    },
+    {
+      "id": "select/ds-sap-multi-combo-box-selected-values",
+      "implementation": "efb1dc344b361ebe4041a38a67d0a1074e125ce0d804fe2d770ea8c615375f9d",
+      "visual": "f4c2028d2c800caa1603e01776908068089fc20ec1ff0259d8881e8b7834299a",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/MultiComboBox/SelectedValues/sample.html"
+    },
+    {
+      "id": "select/ds-sap-multi-combo-box-selected-values-dynamic",
+      "implementation": "1e09bf73f60588165c6d3b99d0c23f2f0ef34a47387c5a38fd925452d9b85d7d",
+      "visual": "7ed34b4555e5f140102a712c7388f6f40904bd98e204fb714b5ceee55d0d0865",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MultiComboBox/SelectedValuesDynamic/sample.html"
+    },
+    {
+      "id": "select/ds-sap-select-additional-text",
+      "implementation": "7fbf6ddf8f45748fcffc4db73b2bff72f6a4014484b01aec906695a741bb947f",
+      "visual": "cd0962ad7a620d5395a9acb75fbd38c873a00db2c2501381952bc36dee687be9",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Select/AdditionalText/sample.html"
+    },
+    {
+      "id": "select/ds-sap-select-basic",
+      "implementation": "c2f6e0957e5f41d100115eb2c3d5008e731b07363b1d12a65c4e492f6fb51859",
+      "visual": "f5a0d9e2288898d74e55a4cb48c1201966f70a381a393d38c60ede12391ccbd9",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Select/Basic/sample.html"
+    },
+    {
+      "id": "select/ds-sap-select-custom-options",
+      "implementation": "65c89955db29ee280e1d3c823c01536c0ae22c270496991aed089df1b195c4d9",
+      "visual": "e0c25084f5265a5f8d6186db08774ea8e0239f3db3dc27059c4754f1070a8cc1",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Select/CustomOptions/sample.html"
+    },
+    {
+      "id": "select/ds-sap-select-option-groups",
+      "implementation": "99c1209bf11b498dd8a6674c91a7c6a7a6dd20e4e5bfa82aa98339886125eca5",
+      "visual": "45635006a540e0e54cb9b893c83cc960f16dd2f5965c2d0e3a7dd81c3c9aa736",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Select/OptionGroups/sample.html"
+    },
+    {
+      "id": "select/ds-sap-select-selected-value",
+      "implementation": "6e8122dd7aedfba58327d705d5fe20909bfe696a62dc1c908f7f1b1413687624",
+      "visual": "e4fc6594f081ffd12cbb46cf29a9734864bf41e96a5847c95b7386125c7b2cdd",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/Select/Selection/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-range-slider-basic",
+      "implementation": "9502a5d6eaf36a07477e94d835e6a78308508c5aa9fda69bb43a036884e40d5c",
+      "visual": "20d9ba31947b1d0f20f6ba297fc549ba5bf1b740ff746bcdbbfb502c1582a2a0",
+      "after": "07196591724ef9495916912339c8cb226d8c497931cc33488e494f878e579314",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/RangeSlider/Basic/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-range-slider-custom-tickmarks",
+      "implementation": "ffe31c28b9d9905430d8ec245f04038198a5504a2fee7638feb40a054f86b5f4",
+      "visual": "1c7fb9bc2c5062d52c703c1d4038a2f9b7b457cb38641e0e7b6b12712eee5fda",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/RangeSlider/CustomTickmarks/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-range-slider-show-tickmarks",
+      "implementation": "5dcf3e982162d64d1cfadc3c9bcc6b32e1cba553d81ced8ee1485bc55029f25c",
+      "visual": "ac43f0abf38cf60a9b5c04358bddd0bd52659bc42998528b978de8f73a710362",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/RangeSlider/ShowTickmarks/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-range-slider-show-tooltip",
+      "implementation": "10de8c6616d5457d106a611b4dd58c3069582eacea57b72d9ce7682deefd7ffd",
+      "visual": "20d9ba31947b1d0f20f6ba297fc549ba5bf1b740ff746bcdbbfb502c1582a2a0",
+      "after": "9b9651aad5710e31a641ec7c9345f45568efcc6f8ea38e193e7dcfedea9517dd",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/RangeSlider/ShowTooltip/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-slider-basic",
+      "implementation": "01fbfd44d9dd25bedb27801a9cfe91ebf5b33b4a8679d8b90d0f1b63af26d211",
+      "visual": "4b159b2c7d35639bd82add05bcef499071b324169c3ac93b88af30487a65cfda",
+      "after": "81bc29e954928a5d27ae607fe9c96c79247fb0b50205dee7ca09e2efbdf69685",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Slider/Basic/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-slider-custom-tickmarks",
+      "implementation": "4da7a2e3efc26ac0218c8ee441665959860610ebf320380c84a87e80b4c6ff6b",
+      "visual": "78fee0590d0f87607040fd2c4a14649e419fb34ef80af5292e4dd525723ae465",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Slider/CustomTickmarks/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-slider-show-tickmarks",
+      "implementation": "88a028937053d352ad8931356710ef36f943e8b215755d5182d6ffe417130ed7",
+      "visual": "526ff03b8baa8e8ce41b39af04b7a1d907dc9ec2a12b6105bfd42652be3b54a1",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Slider/ShowTickmarks/sample.html"
+    },
+    {
+      "id": "slider/ds-sap-slider-show-tooltip",
+      "implementation": "510c4c66c21d9954dac626bb9cea9c6529f185b514382f71e086877ee33c2a6c",
+      "visual": "4b159b2c7d35639bd82add05bcef499071b324169c3ac93b88af30487a65cfda",
+      "after": "5b55206db35d6937f89d129d738370c4dc5314c2ba18e3faeae16d74602be207",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Slider/ShowTooltip/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-basic",
+      "implementation": "63b91301872c4a9638f8c038c9570e7c5b7f036577fe4552828e7c60fe010b25",
+      "visual": "8c1cb07a1df062055aaa74f674a5a534b318b8fb8521fc72663e0393616ec3ce",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/Basic/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-nested-tabs",
+      "implementation": "69b2dce3cf0682a9492dcc47f8923940a09ecd23e792cc1b06290aaadb235928",
+      "visual": "a91994c51931d779cb492fb3c0acc33991c8043eb2383b2607af3213ee5372cb",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/NestedTabs/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-overflow-mode",
+      "implementation": "2fbdb1f8bd943af7871fb3004a45f7d38abb0f620426aca5eba32477198099df",
+      "visual": "97438393cde1733ed2854a57dc0715b6628a254630e96b59401b4b13f017564d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/OverflowMode/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-overflow-mode-start-and-end",
+      "implementation": "7546d13ad164c2ee347e821b779a519b795105bd7e5bb5ba524b0bd681bebb6f",
+      "visual": "d95cd936c4b663d4359e0069a4c0c08eec5622ca162ab977846dfb67b611958d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/OverflowModeStartAndEnd/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-reorder-tabs",
+      "implementation": "5c394ad723e97184992109973db9bb697acdfa1da72baaf75ee0edc286479ff2",
+      "visual": "660b5ffd269a7f799b52fb502dbcd71cc9a65e6cb97e07e0f5e05aba4a2c8f07",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/ReorderTabs/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-reorder-tabs-fixed-tabs",
+      "implementation": "0c5f6b22b00ef5c0b837f66246659fcee5eb9eb68ba97dfdb8330ca03f695e6d",
+      "visual": "970565c5336da05256f00cdf7470a34a5040153941f4019cce6dc93c56411239",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/ReorderTabsFixedTabs/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-reorder-tabs-max-nesting-level",
+      "implementation": "149310fcfb1813802a28f016dc755baf982bbb77e3f242c55df94bb6602eb837",
+      "visual": "196b790ab771db9e5bb864882fec07c86982f01cb8db89de6a2e23c8e635306f",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/ReorderTabsMaxNestingLevel/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-tab-layout",
+      "implementation": "ab0631d85a6af71748e3992d7ae6d13834d96b41a05cb26a33b37db01dc407e4",
+      "visual": "2f96e243e1a3bd73a982a9bbdf558e449ca908a9e828aaf3034ab4591dc83565",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/TabLayout/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-tab-layout-inline",
+      "implementation": "82c1eb4718dff9296bf2ed1bedbc36918b88b4913ca50fc7c8452b0d7768c427",
+      "visual": "c654b4bd7899170f156d7e188da638c851fdd04588fe2fdac4dd6f6fef96a167",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/TabLayoutInline/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-text-only-tabs",
+      "implementation": "eb736659385c9f2208df098f49a0d94b429a9684f09f985d94b1e855a0b6ded7",
+      "visual": "99c2a0346842ffe807be4bf1ecec5d3140be66373f40e60c574adfd35fdeec41",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/TextOnlyTabs/sample.html"
+    },
+    {
+      "id": "tabs/ds-sap-tab-container-transparent-design",
+      "implementation": "474bb52cb8f7735b5c97404621ab4483b78e6ea842e9d7406775b05acbf1f1cf",
+      "visual": "a5af376dd356ea9a24935b9e59f0731ccf4db20f8a03ae755d4eb8c4df1573d2",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/TabContainer/TransparentDesign/sample.html"
+    },
+    {
+      "id": "toast/ds-sap-message-strip-basic",
+      "implementation": "a17f88bde673fb2734c08a341d49b2f349e431209271d557d907afe749b1757b",
+      "visual": "8953d863e43467b00324cadd0fafed3c4587af8d9fa747fea541e081835f6b5a",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MessageStrip/Basic/sample.html"
+    },
+    {
+      "id": "toast/ds-sap-message-strip-custom",
+      "implementation": "85a35b8df57b0148b690655829e3df36fde286124543f55518a47faea3f03245",
+      "visual": "4e4e684533e6d76b296361fea4e4951ea0f7fd2ee04f354689370fdaf7aefc90",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/MessageStrip/Custom/sample.html"
+    },
+    {
+      "id": "toast/ds-sap-notification-list-basic",
+      "implementation": "f9cf77d287ebda6624ab674f9e8ab45dfeb41b50a0e4e95b2bf7c959a6947169",
+      "visual": "57195ae577e76ee623ea735e5c94144d3a4bfaae69700f752d72e93fbb95dcbf",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/NotificationList/Basic/sample.html"
+    },
+    {
+      "id": "toast/ds-sap-notification-list-group-items",
+      "implementation": "1355d5e579c6d37ba4a2641b74a2c9cea6294835a078a62fd25ca1f6506c519d",
+      "visual": "99b4689ebb2325b003036f72da4473e9060f7ce32eb65152bc2ca491fdbc026d",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/fiori/NotificationList/GroupItems/sample.html"
+    },
+    {
+      "id": "toast/ds-sap-toast-basic",
+      "implementation": "e174f8fbbad1564a4dffbe9cb5ee6984ec171ad38b5a05f652bf0b692b985e48",
+      "visual": "d21d3774010320c5cd3f0edff48a9db12b78d1ca5ec425644e53a9f7382ad088",
+      "after": "4af48cd5daaee3da07208b482dc11759d22d697cdc863eae7a2f165072fb6cea",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Toast/Basic/sample.html"
+    },
+    {
+      "id": "toast/ds-sap-toast-duration",
+      "implementation": "2f67dee8fe8b84b92b815b97b6ce4e4e38f13ce12b5ed312fc569ca6d52cd069",
+      "visual": "d21d3774010320c5cd3f0edff48a9db12b78d1ca5ec425644e53a9f7382ad088",
+      "after": "1577fdd5cd622704b0a16c6502e5de6052838a4a17127f2e044db752f9a1c1a3",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Toast/Duration/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-check-box-basic",
+      "implementation": "e11716ca1bcb39f3cfe3ebee7d500606acb1066e50de3697308e216b64948ba4",
+      "visual": "df70d2195488a55189b7a692ffe1b20907f9966c14c92f1ca69f6be6a05295c7",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/CheckBox/Basic/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-check-box-group",
+      "implementation": "8bb69209ae8c24bc0966947eb164f33c1c1cfc53ce161ba3bf501a65f2cb11d7",
+      "visual": "9a9bb8e44fcb00d86e1e574ae9613592f1360cf362f45ddf3c7121c0e5a74268",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/CheckBox/Group/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-check-box-indeterminate",
+      "implementation": "72744b07097e70fe80e9c61d0c87b91953448599809bdd7f6675126b16d42cf8",
+      "visual": "dbbebed3e5f81ac1e16b92907596b81e6e5363457acc466749d84f771a6a80bf",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/CheckBox/Indeterminate/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-check-box-text-wrapping",
+      "implementation": "7192ec7ab269a1d25c9168273f7773f82c503a4a5862d92a0d3030a77b2697b6",
+      "visual": "0e1b1ad9fbe08b74275deb3389130c0ddf984ec5996f38cc0a3ec120493150fd",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/CheckBox/TextWrapping/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-radio-button-basic",
+      "implementation": "c98123a997b5541d93ce103975192eb051760c1e15030b3b54dacb242b4b8888",
+      "visual": "e5a9cb981c657258293653ff482a8f37c35f84b6dfe72251d20b6a2c61e6369a",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/RadioButton/Basic/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-radio-button-text-wrapping",
+      "implementation": "d04148400426d5f7900f7f7ad2e1d194b1b1cc39d52bc6d7391b1a7da86f3c06",
+      "visual": "1d2a896d746255b4884b8a9b488d01eebc96d17b04f8ed58ccd7a0dacf20495a",
+      "mode": "presentation",
+      "file": "packages/website/docs/_samples/main/RadioButton/TextWrapping/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-rating-indicator-basic",
+      "implementation": "8ae3e1127b1e0ee25589b21e180112d83965d441792b1696c07d9df93b1749a3",
+      "visual": "2e0667dedadb3054fc87641159fe95bf76448b8711cc33166217bee541713010",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/RatingIndicator/Basic/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-switch-basic",
+      "implementation": "a0c54448db1553a062b79576acbb40cdde6003e47de30153fde0865dbb554146",
+      "visual": "d3a7eb04c72404106f8d3859bb1e56384e885f76344041dd623e39d13f0a2d16",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Switch/Basic/sample.html"
+    },
+    {
+      "id": "toggle/ds-sap-switch-read-only",
+      "implementation": "f2d07b77737877d83b4d4379e7fcf418ba2d459656308dfb1ee866f77b3b409d",
+      "visual": "58b07bf1d4b06d17b1455a11afc024cd8190997191119069bb0ada477b46c4a6",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Switch/ReadOnly/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-bar-accessible-role",
+      "implementation": "9469894dce0bc8d2aae6ef3cd385620132a1bc989270a278ef0423df231d57dd",
+      "visual": "a198004cef50eacbe2608f1ca3e43e76465390c2e97dd3ac8d8278a9b5d87b63",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Bar/AccessibleRole/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-bar-basic",
+      "implementation": "948ca87e790d47ecff2aaf930908bce3c0375731665d8c47a31e24071d58d4e4",
+      "visual": "2db7f456abc296348dd4792bd2563dc6002b65de561679e345ce1e925615b014",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Bar/Basic/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-toolbar-always-overflowing-items",
+      "implementation": "146951181bfeb543286dd78d52eaccc5ba2c7516f09cdd2293c2e17e56d7d8eb",
+      "visual": "b6c1143a442a74a72b5acf0dc58a0598477f284c1320144cf128ff710e721980",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Toolbar/AlwaysOverflowingItems/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-toolbar-basic",
+      "implementation": "ba1823733c40746ee44394fcdd07020450264b32355c48c2ef287ed97575bbfb",
+      "visual": "5499612a473ba0ae7d9e8c60c54b629220397b646eb3b4a69c4ae76f45ac5797",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Toolbar/Basic/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-toolbar-grouped-overflow",
+      "implementation": "121448ab3566544951f352eaa57b6b8bf5943caa178d77bb08acd56ad2f7f8b0",
+      "visual": "2f4aa8a9ee2496ef340a797e0bdf11174bce3e007895cd18853ab0163aada9b3",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Toolbar/GroupedOverflow/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-toolbar-item",
+      "implementation": "67d407a71e51f4471d481c088498fd455173b7fea4b7bec0b3218e2cd4c37e0c",
+      "visual": "8337095274250206cfd1811571cf154f3472762fbda67dc9b68bd6a3f1f50340",
+      "mode": "observed",
+      "file": "packages/website/docs/_samples/main/Toolbar/ToolbarItem/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-toolbar-never-overflowing-items",
+      "implementation": "ac3b8027f800b1ca5daa88ad7f4459a911d6e4b648dc528f74531209fda36b18",
+      "visual": "d03cdb899f826697894c6c715f03c7ed6e2218496b1d0f0a0f3bf1bdadc5cce3",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Toolbar/NeverOverflowingItems/sample.html"
+    },
+    {
+      "id": "toolbar/ds-sap-toolbar-spacer-and-separator",
+      "implementation": "70062cd48a3783dcd8ca4169dde82e4b3bd9d56d927937b491cb7214d479c50f",
+      "visual": "aeb5a07d2ae1b69754b98f7abce64ba3a64c33bb769d5db9bf3cd2b53af74fe8",
+      "mode": "exercised",
+      "file": "packages/website/docs/_samples/main/Toolbar/SpacerAndSeparator/sample.html"
+    }
+  ]
+}

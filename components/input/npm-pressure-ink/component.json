@@ -1,0 +1,35 @@
+{
+  "id": "input/npm-pressure-ink",
+  "category": "input",
+  "name": "Pressure Ink",
+  "zhName": "压感画笔",
+  "summary": "用手写笔或鼠标画线，切换墨色和笔宽并撤销或重做。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "perfect-freehand · Pressure Ink",
+    "upstreamUrl": "https://github.com/steveruizok/perfect-freehand/blob/f56f097e0e211fffa1601b93883e4d9f9dccf122/packages/perfect-freehand/src/getStroke.ts",
+    "license": "MIT",
+    "notes": "1.2.3，上游生成压感轮廓；鼠标和触屏按速度估压，手写笔直接使用 PointerEvent.pressure。本地实现笔迹历史与工具栏。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "perfect-freehand",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-system="ariaapg" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ARIA APG / Editable Combobox with Grid Popup</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="ex1">
+          <label for="ex1-input" id="ex1-label" class="combobox-label"> Fruits and vegetables </label>
+          <div class="combobox-wrapper">
+            <div id="ex1-combobox">
+              <input type="text" role="combobox" aria-haspopup="grid" aria-expanded="false" aria-autocomplete="list" aria-controls="ex1-grid" id="ex1-input">
+            </div>
+            <div aria-labelledby="ex1-label" role="grid" id="ex1-grid" class="grid hidden"></div>
+          </div>
+        </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "id": "card/uc-dither-book",
+  "category": "card",
+  "name": "Dither Book",
+  "zhName": "半调网点书",
+  "summary": "转动纸书、掀起封面，指针经过时网点图案局部起伏。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Dither Book",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/dither-book/dither-book.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 所需字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "dither-book.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/inter-OFL.txt",
+      "fonts.css",
+      "book-faces.tsx",
+      "book-pose.ts",
+      "halftone-canvas.tsx",
+      "halftone.ts",
+      "preview.tsx",
+      "use-book-light.ts",
+      "use-book-motion.ts",
+      "assets/inter.woff2"
+    ]
+  }
+}

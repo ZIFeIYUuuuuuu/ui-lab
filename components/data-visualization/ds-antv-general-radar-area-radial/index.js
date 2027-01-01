@@ -1,0 +1,57 @@
+import "../../_shared/system-stage.js";
+import { Chart } from "@antv/g2";
+const chart = new Chart({
+  container: "container",
+  autoFit: true
+});
+chart.options({
+  type: "view",
+  data: {
+    type: "fetch",
+    value: new URL("./assets/6351e7a569895f727c5bb1.json", import.meta.url).href,
+    transform: [
+      {
+        type: "map",
+        callback: (d) => ({
+          ...d,
+          date: new Date(d.date)
+        })
+      }
+    ]
+  },
+  coordinate: { type: "polar", innerRadius: 0.4 },
+  axis: {
+    y: {
+      zIndex: 1,
+      direction: "center",
+      title: null,
+      labelFormatter: (d, i, array) => i === array.length - 1 ? `${d}\xB0F` : `${d}`,
+      labelStroke: "#fff",
+      labelLineWidth: 5
+    },
+    x: {
+      grid: true,
+      position: "inner"
+    }
+  },
+  scale: { x: { utc: true } },
+  children: [
+    {
+      type: "area",
+      encode: { x: "date", y: ["minmin", "maxmax"] },
+      style: { fill: "lightsteelblue", fillOpacity: 0.2 }
+    },
+    {
+      type: "area",
+      encode: { x: "date", y: ["min", "max"] },
+      style: { fill: "steelblue", fillOpacity: 0.2 }
+    },
+    {
+      type: "line",
+      encode: { x: "date", y: "avg" },
+      style: { stroke: "steelblue", lineWidth: 1.5 },
+      tooltip: { items: [{ channel: "y", valueFormatter: ".1f" }] }
+    }
+  ]
+});
+chart.render();

@@ -1,0 +1,517 @@
+{
+  "system": "nhs",
+  "source": "nhsuk/nhsuk-service-manual",
+  "revision": "22b3a973003fe2c313c76dd7c3a467e320223401",
+  "candidates": 125,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "button/ds-nhs-buttons-button-group",
+      "implementation": "3c29699fa7a0fc2c6cd2ba7cf695ad26631e64955229a8798ac8453ef13d6d4e",
+      "visual": "4c6fa4ccd3278c973cce0d949d871963332f6dc110ba739fdf22a6be1eee9989",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/buttons/button-group/index.njk"
+    },
+    {
+      "id": "button/ds-nhs-buttons-prevent-double-click",
+      "implementation": "b21fbdf4e8a2ab447554c1fa5ad8c598609cf739f3d7482f10d27f566b91a4e8",
+      "visual": "1f6865119b266ee61aabdc2536cdf129240dd3e1b3b5e46ee2e1ca7a6bac8623",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/buttons/prevent-double-click/index.njk"
+    },
+    {
+      "id": "card/ds-nhs-card-card-actions",
+      "implementation": "2b39f639db7bae5771e91f4240280a4e9c55306d63c478050906ed2f15435ab0",
+      "visual": "348763458a368584d4373f8a982f6d6b65749c267b93803cacbb3acdda61d7ad",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/card/card-actions/index.njk"
+    },
+    {
+      "id": "card/ds-nhs-card-primary-card-clickable",
+      "implementation": "93ac20288f8f90929008703e4e61a1325e46167ed21d87296bfcf988b5c69573",
+      "visual": "da3dd9259194831e78193d40b8a9ddb23ee3674fd39c9dabd62a87fd03e1a53c",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/card/primary-card-clickable/index.njk"
+    },
+    {
+      "id": "card/ds-nhs-pattern-confirmation-page-default",
+      "implementation": "6d69ed11968ee039732ba5479a7fc572bc2215d14b8e00b3b2c34aa0cb3a62c3",
+      "visual": "72ede8823d62cca6b20ad4f282b03b63ce34a5648230a1d2db44820e0c729c20",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/confirmation-page/default/index.njk"
+    },
+    {
+      "id": "card/ds-nhs-pattern-interruption-page-default",
+      "implementation": "5c6eb1e72e08ab7bc16fa9e3e81c7d0dbe8058861fab709986adcde1e92d1221",
+      "visual": "da86bb7cd8f3eeaaa279a1c93554be3ab54032e825343ac2037124e049d20fbf",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/interruption-page/default/index.njk"
+    },
+    {
+      "id": "card/ds-nhs-pattern-interruption-page-possible-mistake",
+      "implementation": "89db6e6ed65983a681c4845f22100bf5dfefdb5f11ea08feaaef1b52f9b72158",
+      "visual": "61d18e9c56be3769cbae9ea9fff8f332e8c75439dd5258441f0b144f157b6803",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/interruption-page/possible-mistake/index.njk"
+    },
+    {
+      "id": "card/ds-nhs-pattern-start-page-example",
+      "implementation": "7622f6c5a65389c6e8dff3815e398b261fc6636565e95a80a02f37e76c4513f7",
+      "visual": "32e949541ce01e11b81567023587590e8d96e1c6d9d07371388913f9292dc41d",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/start-page/example/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-details-default",
+      "implementation": "c395f9fd078d2fb737a792bab21ad2caabc8f98757010ab27ec6cfd1d461af8d",
+      "visual": "f934bf9b3f92159c3ec14aede8eaf0225057a3b0ec7c34626b5ea4edf9d9bfe3",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/details/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-do-and-dont-lists-default",
+      "implementation": "6bb0799e95d277cb148de82121a959fd7f4666f19d29a1179e6b7b61cafb5586",
+      "visual": "fcbe856f6e0edede690148545140fcfe890cfe02ac7821a57f7bbb27c27c25cc",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/do-and-dont-lists/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-expander-default",
+      "implementation": "c00914d8a15d47c75284e6fa1b2cac3da59ff9ad4413038ea9f124c6ac4b3f16",
+      "visual": "86ab68f8d3091e86d20523d7f136ab05df484571182b2b4c4ad5024f41bacb10",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/expander/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-expander-group",
+      "implementation": "07b42d1daa889f73fc03a296101d330b364e8f94bee7de3b0956e5feba6da7bb",
+      "visual": "f437a863e779a16cf5b45f523b854aaa85501d4e3a1c61aea52901872a578a02",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/expander/group/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-pattern-check-answers-example",
+      "implementation": "9cd075dc9f94baf09bdda9766516c1a50d1ed14f1c4ca5acad5b6e4008dea10f",
+      "visual": "3948ddac501b3fcc27216ea2cda3d206645f8835138a4d11d31c616575288afa",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/check-answers/example/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-pattern-complete-multiple-tasks-example",
+      "implementation": "9fd4b9cf0508f334c20080253d0e98255b6fafb68c06fc60c07011259fc4b712",
+      "visual": "ba383ce974d46c8e99e81612891a258e134cbd7ba9803b351c385304c6734e94",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/complete-multiple-tasks/example/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-pattern-complete-multiple-tasks-have-you-completed-this-section",
+      "implementation": "202c043389a40c3a670fb81c7273c804570fdbef3efaf53e9724feb29e315b3e",
+      "visual": "7d2cd71a20c31dffb8098a995e49b31b2154482adc051505b8bb955ededa6c25",
+      "mode": "observed",
+      "file": "app/views/design-system/patterns/complete-multiple-tasks/have-you-completed-this-section/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-pattern-complete-multiple-tasks-task-list-statuses",
+      "implementation": "7b40fdf3ce7e45986695d3ba4b000ea5a5167ea71a530b97b99a5495b421ae5e",
+      "visual": "14644902a8d20b77ac87b2578a5d4acce5dc4eeba3ad192b2806fe7fa8eadf2b",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/complete-multiple-tasks/task-list-statuses/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-summary-list-default",
+      "implementation": "66c00c2a2bae51ce9a16ccf6a5236ba7bde8bd06db2d520cb3f49b36f5d6a8e4",
+      "visual": "ec2a9bf64135121b88d99a7bb9b50ed5c1524de2bced8949589b97855e8fc286",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/summary-list/default/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-summary-list-summary-card",
+      "implementation": "1baa5acff8d6ef5259735574620cb621a5dd63ebc12555619e0fbbb5bd400ae4",
+      "visual": "4126bbd928721a6bfd31679ce5cbd6379ff204db5466cb37d1721a321119a058",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/summary-list/summary-card/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-summary-list-summary-card-with-actions",
+      "implementation": "d26e16faa6455e9e8b1f99bac6209408b8f7d635d98b62b8855816bf7f6e3a4a",
+      "visual": "0fe596b38325f8ac3642f96144b6a4c7378386578b851d57642a0895f01c7fbf",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/summary-list/summary-card-with-actions/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-table-basic",
+      "implementation": "6180e101de1dd44a7359ad4f3ed0d13e3e694845794ea151116d337a523c3403",
+      "visual": "9aaa3277ede0fc67cfd3b12e1bbd246e1654e91e8343095fa87918bffb0314c8",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/table/basic/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-table-missing-data",
+      "implementation": "b870763ad4e727dc312b54f72922aec729747bd74db2e69fc85485ab18e9aa41",
+      "visual": "ceb1e0a1f97a4b1452880998d00446d5e1617f71147cc7303ee1da37751674a6",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/table/missing-data/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-table-responsive",
+      "implementation": "7ab832f4be72aae8af1628bc89907c18a783c453e90be07e3fddbecd83d51e1e",
+      "visual": "5ffb627c1f71c1c9d0423a6f80628b58f2e92b454c8ab99e104629641b874d31",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/table/responsive/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-table-scrolling",
+      "implementation": "7c51cfb63d0ce7d126d30b87073e98559dd5aa05004720aa5ef43a2718022be3",
+      "visual": "77d27d55e0d09485ac0118a2311ab39c5b4c91ab074175f9d8d961b087469c3e",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/table/scrolling/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-table-sortable",
+      "implementation": "bc07f822c7d44a30d15ec72266c6448dbc6db3a7c4717c636d45c2f340138b2b",
+      "visual": "a993049f00d8292b58d3177c0b0c02f55bb9ae2b197f253cedd33115a31fa880",
+      "mode": "observed",
+      "file": "app/views/design-system/components/table/sortable/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-table-sortable-custom",
+      "implementation": "c1d71877ceb87ac9302d9b1ca4b8b0e87115d5b8bd36d39903d67effbac59ce1",
+      "visual": "db0eb1af6491938c735c7ff4ae1a83d0b715d292f2c3fffc0161584cf2c6e9fa",
+      "mode": "observed",
+      "file": "app/views/design-system/components/table/sortable-custom/index.njk"
+    },
+    {
+      "id": "data-list/ds-nhs-task-list-default",
+      "implementation": "6b3cbdc7fe8cbf864f904b2912b9e5ccbb0a10a515dbd4eecb87c99be14439dd",
+      "visual": "68b158fce139632e6d679eeb35b51e278d0980edb92faca08621a6abc68c083f",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/task-list/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-character-count-default",
+      "implementation": "82eeaca260e2eda353cdd82bf93f8f73d323c6b4aea355ce17c4f3870bf06acd",
+      "visual": "1ae485f2cf5ad930077545fb5d9d1ed20eb9e07cbc68da6cd866500228995868",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/character-count/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-character-count-threshold",
+      "implementation": "3ba2fa2c0fe4195af51c21a2a801737a2a0bf57e1e335a76539dc0d4f85c6ef0",
+      "visual": "e931604261feb9de5e911a1ae8480851d383a56873ced73524fd79f626bb9a6b",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/character-count/threshold/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-character-count-word-count",
+      "implementation": "e05a03ee6c4a33251175014dc5b6dfbcba207c0e8de1d5aa8134e891fde31501",
+      "visual": "71150347992a8c4081ceea89d8c1e37fb4dc3d77c31c132c86bbc8c54561509b",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/character-count/word-count/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-date-input-default",
+      "implementation": "8d466a957a4b4588e5a4c8b5550207189e435e24a07369d513a87fe3050b3eb9",
+      "visual": "c7ce3eeebe35dc3acf4d8dcc3b2869deb4eb7a148ef6583f5e72a007f11dc13b",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/date-input/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-error-message-error-summary-placement",
+      "implementation": "51ad1414ddc0359039c47d2987fcc5eb47ece93b0197c79ac54ab73ae7f3d7a9",
+      "visual": "892c6a2c59389640e0823f2167adb20c1a2fc7e792bd4469a4d826e99364aa28",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/error-message/error-summary-placement/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-error-message-error-summary-placement-multiple",
+      "implementation": "c21bd9a7f87d26e9031b216632ad2ed06c836651b15ecb3c8e560b8a33d4012c",
+      "visual": "aeb521d11687745deb65d3c51937e6fdfc26086018afb20372ff2aff78b790be",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/error-message/error-summary-placement-multiple/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-fieldset-default",
+      "implementation": "1246a8b6ca385e3bc10a90f977b67a875dc9bfb59fe7aca1d7fb6a2c2b82bc35",
+      "visual": "3e910911f55c021fddd26a49e601a07747f047b203779fef41482e33c401f7fc",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/fieldset/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-file-upload-default",
+      "implementation": "ce08bb56f85605c56ea146b792f35c2157dd118f05645388bc05db484193decb",
+      "visual": "db0cf0a56c70b240bcb893879cab076c9acb3c065eb5ea901b98fa3f0d506064",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/file-upload/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-hint-text-radio-item-with-hints",
+      "implementation": "ff76fc356353db86419a967d9c5396e5d33916121c0d33314ac410cb91f1b760",
+      "visual": "b203c7495660e0f65e270ca79b117f69ac2805edd3b7d76080d0133ef8c55837",
+      "mode": "observed",
+      "file": "app/views/design-system/components/hint-text/radio-item-with-hints/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-password-input-default",
+      "implementation": "054a984002fb186e56e4591a1215f5b16c17eaf7478f059a18052e8457308cad",
+      "visual": "fd4f7cce5498faeb6510666ee8482f27728c5326d45357c0637292fccbb35db4",
+      "mode": "observed",
+      "file": "app/views/design-system/components/password-input/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-pattern-ask-for-nhs-numbers-default",
+      "implementation": "65fda5b7aab0babc2333f42c52f45b2ee602f911406b3ae9f04e7554b85f518d",
+      "visual": "a0414ee2d423d7f5419b3bc60271870e2180fbd7eb491b229b22a2066f2ec1c5",
+      "mode": "exercised",
+      "file": "app/views/design-system/patterns/ask-for-nhs-numbers/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-pattern-ask-for-nhs-numbers-filter",
+      "implementation": "4ea6cc3c38b94ac37dec1a7271241bd845091d70c5d655fa9b26471efcf99335",
+      "visual": "5e995ff6c62313156d12a5cd187dda4b4e8bab24970febeb7ad84f95868c7bb0",
+      "mode": "observed",
+      "file": "app/views/design-system/patterns/ask-for-nhs-numbers/filter/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-pattern-question-pages-complex-question",
+      "implementation": "17bc47dd0d1e45b26ea37313667e0dcc818ec1c95da215028c1e426ff88b5931",
+      "visual": "697be12ce2ff651c43601bdeaf1c9da73eec2dc28956fb60ebc695c363d3b3a5",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/question-pages/complex-question/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-pattern-question-pages-default",
+      "implementation": "0d7789ca6a2cab61789338511735a90a69b169b2215ac4d0a1d6c77efb9faf0c",
+      "visual": "2ccc79e492544e61c5d11e908655550ee67b5859e736eba42bb5bb08632471de",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/question-pages/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-pattern-question-pages-multiple-questions",
+      "implementation": "be2b45d5134ad5818c873c587af55d85f9a7aca7e1a5da70d991d81b2cecc205",
+      "visual": "d2dbf1b039fb82ef8928d6282c49756e7031c23feabdb07e3cfd147fe8460f83",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/question-pages/multiple-questions/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-search-input-default",
+      "implementation": "873ba3afbb9f84561f95be7f9dd06fac6e488d0207025c8ac6c6f5a462d5c45c",
+      "visual": "a75799fc7b6a0e87a3a70212f27c4e27503f13644698257da4c60d384e0db6bf",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/search-input/default/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-search-input-nhs-number",
+      "implementation": "6ec489ce50fa2c216c8833339b1c0f0c2769c311ef3d893ea10f995c59d52642",
+      "visual": "513f0c693426c851f720d22ffeecdd7e624f4f92827c5768f7ba9f976af39dbc",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/search-input/nhs-number/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-text-input-number",
+      "implementation": "8fc415ad3ed521e3923b7a2b0b7293378ea1f8eebc0ba8814eeaf0c1f12e007a",
+      "visual": "5b835616fa1c4f55cbfe4a554efc876e3f7a5f62016fc1c3dd7240ad082986ca",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/text-input/number/index.njk"
+    },
+    {
+      "id": "input/ds-nhs-text-input-prefix-and-suffix",
+      "implementation": "9d07f9a75a7ec2af1c83b5e2ef00e8f2876ee67db755a3774db39bb10c80ec4b",
+      "visual": "4e52b6db4cf09a5e6cd69d4d1f9df7ac35095a18c651b47d5d7926e3e06a1d44",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/text-input/prefix-and-suffix/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-back-link-button",
+      "implementation": "0cac3d469360b4ec80fead61cd78c856b34a7e172c804d9512e34c53a415b71f",
+      "visual": "194c57f245f21514301b5c104e1bda47d2e9c6ad1d901665d4361a9b9cbbf505",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/back-link/button/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-breadcrumbs-default",
+      "implementation": "2ac27d1e24d02421f7a9be7ee8ee50f088ab65298548917e2a976a797cc16b70",
+      "visual": "27437c64bc5c499fdae147b33328d8c4529f1467a93a5103616f456daae87996",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/breadcrumbs/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-contents-list-default",
+      "implementation": "c6afb7b465aa9e6396f8ebaf63004fb2e7ae2f5c1b792ec529745fbeb7d8ffc3",
+      "visual": "055cea615844bd2af9b24d873ae9dc4a1a7587db6f3a4d5d01944d99a70c6220",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/contents-list/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pagination-content-pages",
+      "implementation": "63ce180d39976a1c1e428a34abd81151d365777aecb9453ed0a63ef8cf976d24",
+      "visual": "fee06e03892ac5a96b7ee78913c94173d14331244f87e7fb495a25a162a7153c",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/pagination/content-pages/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pagination-numbered",
+      "implementation": "12d5ccd108f31e52c86b3ed88d4bc955bec66400750ae4677de6f8ffd629324c",
+      "visual": "b35d3ec0d1d0ded0197e1df0a2166bb80feb6a3dc2e6e39049cf1b5ed5837cdd",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/pagination/numbered/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pattern-a-to-z-page-card",
+      "implementation": "fce3a0e65723efe247675fb19d9a20f60a3854c575ec7b8d291c06fa29a41e47",
+      "visual": "7a23617f018d163a3e248c71a003786849e061c175be5ab239a34b6e4428728b",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/a-to-z-page/card/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pattern-a-to-z-page-default",
+      "implementation": "34e8024a0677eccb6947c2f05ca6a4f170e4f4d05b0c91b487fb7cd1b825600d",
+      "visual": "6dfd05865c6b799c4b7b838b8090f98a6f3db6bf3c7308194c580d3b22adb7df",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/a-to-z-page/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pattern-a-to-z-page-navigation",
+      "implementation": "2dca63dbd02b7bdc87a0892ee8f34a7a682c264741872a64fcf3f65e2f4a5481",
+      "visual": "9bcbe954fbf50b6b57f065ee2bd40a316873e0ab14556f6bbb4c0feda1b82638",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/a-to-z-page/navigation/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pattern-hub-page-example",
+      "implementation": "c06e68900b6dd8cc8b5ed453207d0675a69bde611c47e8e0f235847acc252250",
+      "visual": "27238c51b57ed9a7a32ae5c5d4e04341d0e66a69f49a520f2694da7879bc8cf5",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/hub-page/example/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pattern-hub-page-top-task",
+      "implementation": "af9eb7a7dd90130cda82c6f6c751678f15842d86fa46947171b6b85a712c0a81",
+      "visual": "1030aa1a2918d3a486f1c77700783ba43e2a858e5b3495cbd2268aadd2c41768",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/hub-page/top-task/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pattern-mini-hub-default",
+      "implementation": "f2f89b2f2f5b9d860f4d48c14233c6d5783f30ba9675e81390a8ac32695a0240",
+      "visual": "7587cac3a79a3d15853d84eec5c0eae322f709f233b0a0224fd84ea9ba4452b2",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/mini-hub/default/index.njk"
+    },
+    {
+      "id": "navigation/ds-nhs-pattern-mini-hub-example",
+      "implementation": "43be89e58a7d4387e3fef261859f6fd462fb0c049f52f938d01beed6e163ce6f",
+      "visual": "52fceb3921972ed6bf48e388945d82618516044a8ec9e768de8400cf12a03155",
+      "mode": "presentation",
+      "file": "app/views/design-system/patterns/mini-hub/example/index.njk"
+    },
+    {
+      "id": "select/ds-nhs-select-default",
+      "implementation": "87f1d3560b618488b8dd689cb67b1b651f0056a1fa169f5de1e5ef7d848b0e9e",
+      "visual": "7b66d808c4b124dc504943fa5ec32866b1bbe0920b559c6564e4a6a14da2971d",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/select/default/index.njk"
+    },
+    {
+      "id": "tabs/ds-nhs-tabs-default",
+      "implementation": "56fd95406650ae7dfb4e863cd2a70cff36cbf22fb33864f5287d00b4fc6188be",
+      "visual": "c6c638ecda138ebc5acf20c38d383d261c6304eb7b41b6ee11864e7dbecce1eb",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/tabs/default/index.njk"
+    },
+    {
+      "id": "toast/ds-nhs-error-summary-default",
+      "implementation": "b440230f029296c03486aa022cbf6035375c5dd5d06e53c70f5d1104b77e18b4",
+      "visual": "897756d6100cd85bd86a68453c2a190c1661da3dc3cbfafe153409e759f88e8b",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/error-summary/default/index.njk"
+    },
+    {
+      "id": "toast/ds-nhs-error-summary-link-input",
+      "implementation": "57c376e10d86d23bc3dcef339315f5a0236fb78290da2f92c8d1cd9f8e91e260",
+      "visual": "c19ca4f2a0687d9a465698c7ae033ca38a9929178e8a626e70dff2eb04d9e6da",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/error-summary/link-input/index.njk"
+    },
+    {
+      "id": "toast/ds-nhs-error-summary-link-multiple-input",
+      "implementation": "9cd1eec5a949a2ffa591550f2c6bf982c90e36919f216ba473f3fa171367f844",
+      "visual": "6ba68a87c315aa849481667c6918ea3f04ed0a28f847bbd1d89daae39da4b9f1",
+      "mode": "exercised",
+      "file": "app/views/design-system/components/error-summary/link-multiple-input/index.njk"
+    },
+    {
+      "id": "toast/ds-nhs-error-summary-link-options",
+      "implementation": "6aa3e78ec5997f584a60046a9212de3c344228455c9cb1fd1dda9692613a6c88",
+      "visual": "4c0360fb77f3a53bd3f36bc8be9f21062297c39ad6a09f12f17a9a75a0fb4335",
+      "mode": "observed",
+      "file": "app/views/design-system/components/error-summary/link-options/index.njk"
+    },
+    {
+      "id": "toast/ds-nhs-notification-banners-default",
+      "implementation": "14a0a42bed4aeff77bb53978e5eb0506f86669d773f31cea3549cdb2ada32859",
+      "visual": "8ea2f0fd37f03d60a19c27705fc30423131d01a4812b994c94ebea55dd73de2b",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/notification-banners/default/index.njk"
+    },
+    {
+      "id": "toast/ds-nhs-warning-callout-default",
+      "implementation": "effb2e50972602cd571666fc9ad96bdba5531badd2114600d530e2a8c9ad2401",
+      "visual": "948b273dd743527a9f4d0781dd539f6b953b772caf4b0101a365755b25da909e",
+      "mode": "presentation",
+      "file": "app/views/design-system/components/warning-callout/default/index.njk"
+    },
+    {
+      "id": "toggle/ds-nhs-checkboxes-all-option",
+      "implementation": "0b2df8589b7bbdf62a89ec1ecdfcf267237f06de48f60d242bfc76c5e6ab5458",
+      "visual": "9808e883365b54e3d9467abf88063841c2f4601f99c4d0eee47835c019adf1f5",
+      "mode": "observed",
+      "file": "app/views/design-system/components/checkboxes/all-option/index.njk"
+    },
+    {
+      "id": "toggle/ds-nhs-checkboxes-default",
+      "implementation": "8d16f537380589bead6f9577f99d680db25eb9faf5ec2d89e04e8e17892d7077",
+      "visual": "6c4c1c60c194dda3b833f1442540f5be5d0daf7ff2850b463ed778d0a44e8835",
+      "mode": "observed",
+      "file": "app/views/design-system/components/checkboxes/default/index.njk"
+    },
+    {
+      "id": "toggle/ds-nhs-checkboxes-inline",
+      "implementation": "13d47ca86f9a82d5b16b0e4b207c3016877d0dd5e4203cf81ba23283e1b3e411",
+      "visual": "31a2fbce745f2e306788c8f06019aba9f25de2b3f2a73f170c488bd2186cf5f1",
+      "mode": "observed",
+      "file": "app/views/design-system/components/checkboxes/inline/index.njk"
+    },
+    {
+      "id": "toggle/ds-nhs-checkboxes-items-with-hints",
+      "implementation": "c366359dd667a17b91a69b5795a228880ae9b0efc74c9b19fdd5bf7c880aea9c",
+      "visual": "832c2128bdfb23b1d36a1d030867b401d0c17d39b9ca6398e6d3b62c77509696",
+      "mode": "observed",
+      "file": "app/views/design-system/components/checkboxes/items-with-hints/index.njk"
+    },
+    {
+      "id": "toggle/ds-nhs-checkboxes-none-option",
+      "implementation": "39a0b5a111f19e9173541c06976335ec9d531e7332c9f27202328887834f2ab4",
+      "visual": "fe78df7bf6689fefa206c5684fe5a66925065884d5ff999d2babce7cdf367d6a",
+      "mode": "observed",
+      "file": "app/views/design-system/components/checkboxes/none-option/index.njk"
+    },
+    {
+      "id": "toggle/ds-nhs-radios-default",
+      "implementation": "052ca40f256229e5d3ebfe92148e7ac69fa600fc5e78563b4f1c8b202eaa3735",
+      "visual": "57fe6ee9865724dcd35a77bf47f62984f0baf940ffeb40df3803dc29165f3ac1",
+      "mode": "observed",
+      "file": "app/views/design-system/components/radios/default/index.njk"
+    },
+    {
+      "id": "toggle/ds-nhs-radios-inline",
+      "implementation": "acdde7905dd9c067048279313ece5018e42d266926ea3f371d34ce144158fa4c",
+      "visual": "e0dabace6d497aad414f48c296d6e48b9ca065ac3008eeb43260e0ef5780daf8",
+      "mode": "observed",
+      "file": "app/views/design-system/components/radios/inline/index.njk"
+    }
+  ]
+}

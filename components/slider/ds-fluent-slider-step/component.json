@@ -1,0 +1,40 @@
+{
+  "id": "slider/ds-fluent-slider-step",
+  "category": "slider",
+  "name": "Slider Step",
+  "zhName": "滑杆 · 步长设置",
+  "summary": "检查滑杆的步长设置，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Slider Step",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-slider/stories/src/Slider/SliderStep.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-label",
+      "@fluentui/react-provider",
+      "@fluentui/react-slider",
+      "@fluentui/react-theme",
+      "@fluentui/react-utilities",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

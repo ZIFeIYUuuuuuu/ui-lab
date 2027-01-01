@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-system="govuk" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GOV.UK / Bank Details · International</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="govuk-form-group">
+  <label class="govuk-label" for="bic-code">
+    BIC or SWIFT code
+  </label>
+
+  <div id="bic-code-hint" class="govuk-hint">
+    Must be between 8 and 11 characters long – you can ask your bank or check your bank statement
+  </div>
+
+  <input class="govuk-input govuk-input--width-10 govuk-input--extra-letter-spacing" id="bic-code" name="bicCode" type="text" spellcheck="false" aria-describedby="bic-code-hint">
+
+</div>
+
+<div class="govuk-form-group">
+  <label class="govuk-label" for="iban">
+    IBAN
+  </label>
+
+  <div id="iban-hint" class="govuk-hint">
+    You can ask your bank or check your bank statement
+  </div>
+
+  <input class="govuk-input govuk-input--extra-letter-spacing" id="iban" name="iban" type="text" spellcheck="false" aria-describedby="iban-hint">
+
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

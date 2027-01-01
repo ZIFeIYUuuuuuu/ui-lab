@@ -1,0 +1,48 @@
+{
+  "id": "popover-menu/uc-radial-dial-menu",
+  "category": "popover-menu",
+  "name": "Radial Dial Menu",
+  "zhName": "拨轮工具菜单",
+  "summary": "拖动旋钮沿环形工具栏切换选择，松手后回到中心。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Radial Dial Menu",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/radial-dial-menu/radial-dial-menu.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "radial-dial-menu.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "dial-geometry.ts",
+      "dial-knob.tsx",
+      "dial-layout.ts",
+      "dial-rim.tsx",
+      "dial-sections.ts",
+      "dial-trace.tsx",
+      "preview.tsx",
+      "section-panel.tsx",
+      "use-dial-menu.ts",
+      "use-dial-tour.ts",
+      "use-dial.ts"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Picker · Force Popover on Mobile Devices</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-field-label for="picker-tray">
+  Do you want to see a tray menu?
+</sp-field-label>
+<sp-picker id="picker-tray" label="Select an option">
+  <sp-menu-item value="option-1">Yes</sp-menu-item>
+  <sp-menu-item value="option-2">No</sp-menu-item>
+</sp-picker>
+<br />
+<sp-field-label for="picker-popover">
+  Do you want to see a popover menu?
+</sp-field-label>
+<sp-picker id="picker-popover" label="Select an option" force-popover>
+  <sp-menu-item value="option-1">Yes</sp-menu-item>
+  <sp-menu-item value="option-2">No</sp-menu-item>
+</sp-picker></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

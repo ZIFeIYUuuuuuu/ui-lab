@@ -1,0 +1,38 @@
+{
+  "id": "gesture-physics/uc-jiggle-mode",
+  "category": "gesture-physics",
+  "name": "Jiggle Mode",
+  "zhName": "长按图标整理",
+  "summary": "长按图标进入晃动编辑模式，拖动换位或移除，再点完成退出。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Jiggle Mode",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/jiggle-mode/jiggle-mode.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。只编辑页面内的图标，不操作设备应用。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "jiggle-mode.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

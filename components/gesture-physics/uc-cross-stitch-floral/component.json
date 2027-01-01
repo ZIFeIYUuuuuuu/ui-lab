@@ -1,0 +1,43 @@
+{
+  "id": "gesture-physics/uc-cross-stitch-floral",
+  "category": "gesture-physics",
+  "name": "Cross-Stitch Floral",
+  "zhName": "十字绣画布",
+  "summary": "在花纹上移动针尖、拆线和补绣，观察线迹与计数变化。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Cross-Stitch Floral",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/cross-stitch-floral/cross-stitch-floral.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 拉丁字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "cross-stitch-floral.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/jetbrainsmono-OFL.txt",
+      "fonts.css",
+      "pattern.ts",
+      "preview.tsx",
+      "stitch-engine.ts",
+      "thread-art.ts",
+      "assets/jetbrainsmono.woff2"
+    ]
+  }
+}

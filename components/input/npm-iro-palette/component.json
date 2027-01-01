@@ -1,0 +1,34 @@
+{
+  "id": "input/npm-iro-palette",
+  "category": "input",
+  "name": "Gradient Wheel",
+  "zhName": "多点配色色轮",
+  "summary": "拖动三个色标调整渐变，点击色值可切换当前编辑色。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "@jaames/iro · Gradient Wheel",
+    "upstreamUrl": "https://github.com/jaames/iro.js/blob/1825363da88e1971befb6c6b827951594f388798/src/ColorPicker.tsx",
+    "license": "MPL-2.0",
+    "notes": "5.5.2，原包负责多点拾色、亮度滑杆和事件；本地增加渐变预览与键盘调色。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@jaames/iro"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

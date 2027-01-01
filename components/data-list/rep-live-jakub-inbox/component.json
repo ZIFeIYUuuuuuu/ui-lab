@@ -1,0 +1,32 @@
+{
+  "id": "data-list/rep-live-jakub-inbox",
+  "category": "data-list",
+  "name": "Swipe Inbox",
+  "zhName": "双向侧滑收件箱",
+  "summary": "左右侧滑显示两组操作，短拖回弹，点击其他行自动收拢。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Jakub Krehel · Swipe Inbox",
+    "upstreamUrl": "https://jakub.kr/work/motion-gestures",
+    "license": "Recreation",
+    "notes": "实测横移约 116px 后停靠，行高 76px。消息使用本地编辑示例，删除、标记和撤销只改变当前组件状态。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "motion"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

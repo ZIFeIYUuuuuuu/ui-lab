@@ -1,0 +1,83 @@
+@import "../../_shared/system-foundations.css";
+.axis-demo {
+  --ink: #0f6cbd;
+  font-family: "Segoe UI", sans-serif;
+}
+.axis-work {
+  display: grid;
+  place-items: center;
+}
+.axis-work[data-show="true"] {
+  background-image:
+    linear-gradient(#166fc20c 1px, transparent 1px),
+    linear-gradient(90deg, #166fc20c 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+.axis-example {
+  width: min(300px, 84%);
+  display: grid;
+  gap: 13px;
+}
+.axis-example small {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: #616161;
+}
+.axis-example b,
+.axis-example output {
+  color: #0d60a9;
+  font-size: 12px;
+}
+.axis-controls {
+  border-radius: 9px;
+  background: white;
+  box-shadow:
+    0 2px 8px #0001,
+    0 0 0 1px #dedede;
+  padding: 4px;
+}
+.axis-controls button {
+  justify-content: start;
+  width: 100%;
+  gap: 0;
+  padding: 0 12px;
+  border-radius: 5px;
+  height: 42px;
+}
+.axis-controls button:hover {
+  background: #f4f4f4;
+}
+.axis-controls button[aria-pressed="true"] {
+  background: #eaf4ff;
+  color: #0d60a9;
+  font-weight: 600;
+}
+.axis-controls button > svg {
+  margin-left: auto;
+}
+.axis-controls i {
+  display: grid;
+  place-items: center;
+  padding: var(--padding);
+  margin-left: calc(10px - var(--padding));
+  margin-right: var(--join);
+}
+.axis-work[data-show="true"] i {
+  background: #e9c6ff7d;
+  outline: 1px dashed #a768ba;
+}
+.axis-work[data-show="true"] i + span {
+  border-left: 1px dashed #4991cf;
+}
+.axis-example output {
+  font-family: ui-monospace, monospace;
+}
+@media (max-height: 340px) {
+  .axis-controls button {
+    height: 40px;
+  }
+  .axis-example {
+    gap: 9px;
+  }
+}

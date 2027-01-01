@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-system="govuk" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GOV.UK / Error Summary · Linking Checkboxes Radios</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="govuk-error-summary" data-module="govuk-error-summary">
+  <div role="alert">
+    <h2 class="govuk-error-summary__title">
+      There is a problem
+    </h2>
+    <div class="govuk-error-summary__body">
+
+        <ul class="govuk-list govuk-error-summary__list">
+
+          <li>
+
+            <a href="#nationality">Select if you are British, Irish or a citizen of a different country</a>
+
+          </li>
+
+        </ul>
+
+    </div>
+  </div>
+</div>
+
+<div class="govuk-form-group govuk-form-group--error">
+
+  <fieldset class="govuk-fieldset" aria-describedby="nationality-hint nationality-error">
+
+  <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+
+    <h1 class="govuk-fieldset__heading">
+      What is your nationality?
+    </h1>
+
+  </legend>
+
+  <div id="nationality-hint" class="govuk-hint">
+    If you have dual nationality, select all options that are relevant to you
+  </div>
+
+  <p id="nationality-error" class="govuk-error-message">
+
+    <span class="govuk-visually-hidden">Error:</span> Select if you are British, Irish or a citizen of a different country
+
+  </p>
+
+  <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+
+    <div class="govuk-checkboxes__item">
+      <input class="govuk-checkboxes__input" id="nationality" name="nationality" type="checkbox" value="british" aria-describedby="nationality-item-hint">
+      <label class="govuk-label govuk-checkboxes__label" for="nationality">
+        British
+      </label>
+
+      <div id="nationality-item-hint" class="govuk-hint govuk-checkboxes__hint">
+        including English, Scottish, Welsh and Northern Irish
+      </div>
+
+    </div>
+
+    <div class="govuk-checkboxes__item">
+      <input class="govuk-checkboxes__input" id="nationality-2" name="nationality" type="checkbox" value="irish">
+      <label class="govuk-label govuk-checkboxes__label" for="nationality-2">
+        Irish
+      </label>
+
+    </div>
+
+    <div class="govuk-checkboxes__item">
+      <input class="govuk-checkboxes__input" id="nationality-3" name="nationality" type="checkbox" value="other">
+      <label class="govuk-label govuk-checkboxes__label" for="nationality-3">
+        Citizen of another country
+      </label>
+
+    </div>
+
+  </div>
+
+</fieldset>
+
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

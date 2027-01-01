@@ -1,0 +1,46 @@
+{
+  "id": "slider/uc-spectrum-dial",
+  "category": "slider",
+  "name": "Spectrum Dial",
+  "zhName": "光谱时间转盘",
+  "summary": "沿圆环拨动时间，让整张卡片的光线和颜色跟着改变。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Spectrum Dial",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/spectrum-dial/spectrum-dial.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 拉丁字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "spectrum-dial.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/inter-OFL.txt",
+      "fonts.css",
+      "clock.ts",
+      "dial-ring.tsx",
+      "light-canvas.tsx",
+      "preview.tsx",
+      "sky.ts",
+      "use-dial.ts",
+      "assets/inter.woff2"
+    ]
+  }
+}

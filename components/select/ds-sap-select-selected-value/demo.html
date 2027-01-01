@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Select Selected Value</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div>
+	<ui5-label for="countrySelect" show-colon>Country</ui5-label>
+	<ui5-select id="countrySelect" value="DE">
+		<ui5-option value="US">United States</ui5-option>
+		<ui5-option value="DE">Germany</ui5-option>
+		<ui5-option value="FR">France</ui5-option>
+		<ui5-option value="UK">United Kingdom</ui5-option>
+	</ui5-select>
+</div>
+
+<div>
+	<ui5-label>Selected value: <ui5-text id="output">DE</ui5-text></ui5-label>
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

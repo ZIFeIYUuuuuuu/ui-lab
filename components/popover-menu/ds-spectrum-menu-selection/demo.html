@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Menu · Selection</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><p>
+  The value of the `&lt;sp-menu&gt;` element is:
+  <span id="single-value"></span>
+</p>
+<sp-menu
+  label="Choose a shape"
+  selects="single"
+  onchange="this.previousElementSibling.querySelector('#single-value').textContent=this.value"
+>
+  <sp-menu-item value="item-1">Square</sp-menu-item>
+  <sp-menu-item value="item-2" selected>Triangle</sp-menu-item>
+  <sp-menu-item value="item-3">Parallelogram</sp-menu-item>
+  <sp-menu-item value="item-4">Star</sp-menu-item>
+  <sp-menu-item value="item-5">Hexagon</sp-menu-item>
+  <sp-menu-item value="item-6" disabled>Circle</sp-menu-item>
+</sp-menu></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

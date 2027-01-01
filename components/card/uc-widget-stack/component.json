@@ -1,0 +1,37 @@
+{
+  "id": "card/uc-widget-stack",
+  "category": "card",
+  "name": "Widget Stack",
+  "zhName": "立体小组件堆栈",
+  "summary": "竖向拖动翻转小组件，或点侧边圆点切换页。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Widget Stack",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/widget-stack/widget-stack.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。上游自带的卡片内容为展示文案。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "widget-stack.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

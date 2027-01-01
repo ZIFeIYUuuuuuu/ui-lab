@@ -1,0 +1,187 @@
+.trash-study {
+  display: grid;
+  grid-template-rows: 216px 52px;
+  place-items: center;
+  gap: clamp(12px, 10dvh, 60px);
+  width: min(310px, calc(100vw - 14px));
+  color: #21201c;
+  isolation: isolate;
+}
+.trash-study button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+}
+.toss-stage {
+  width: 216px;
+  height: 216px;
+  position: relative;
+}
+.toss-photo {
+  position: absolute;
+  inset: 58px;
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+}
+.toss-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: inherit;
+}
+.toss-photo span {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 16px;
+  height: 16px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  transition: 0.15s;
+  border: 1px solid #ffffffaf;
+  box-shadow: 0 1px 3px #0001;
+  color: transparent;
+}
+.toss-photo[aria-pressed="true"] span {
+  background: #151515;
+  color: white;
+  border-color: #fff8;
+  transform: scale(1.1);
+}
+.toss-photo:disabled {
+  pointer-events: none;
+}
+.toss-photo:disabled span {
+  opacity: 0;
+}
+.toss-bin,
+.toss-rim {
+  width: 90px;
+  height: 104px;
+  position: absolute;
+  left: 63px;
+  top: 62px;
+  pointer-events: none;
+}
+.toss-bin::before,
+.toss-bin::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  border-radius: 50%;
+}
+.toss-bin::before {
+  height: 17px;
+  top: 0;
+  background: linear-gradient(90deg, #b7c3d1, #f3f6fa 54%, #bfcbd9);
+  box-shadow: inset 0 1px 2px #b5bfce;
+}
+.toss-bin::after {
+  bottom: 1px;
+  height: 10px;
+  background: #939eae66;
+  filter: blur(6px);
+}
+.toss-rim {
+  z-index: 12;
+  filter: drop-shadow(0 3px 2px #9ca9bb22);
+}
+.toss-rim::before {
+  content: "";
+  position: absolute;
+  inset: 8px 0 0;
+  background:
+    linear-gradient(90deg, #c6d1df70, transparent 30%, transparent 70%, #b5c3d14d),
+    linear-gradient(#f7f9fc, #e5e9ef 93%, #d0d8e3);
+  clip-path: polygon(
+    0 0,
+    12% 5%,
+    30% 8%,
+    50% 9%,
+    70% 8%,
+    88% 5%,
+    100% 0,
+    90% 91%,
+    87% 95%,
+    72% 99%,
+    50% 100%,
+    28% 99%,
+    13% 95%,
+    10% 91%
+  );
+}
+.toss-actions {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 52px;
+}
+.toss-tools,
+.toss-confirm,
+.toss-reset {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.toss-tools {
+  background: white;
+  border-radius: 12px;
+  box-shadow:
+    0 1px 3px #19181716,
+    0 0 0 1px #0001;
+  padding: 4px;
+}
+.toss-tools button {
+  height: 42px;
+  width: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: #706f68;
+  border-radius: 8px;
+  font-size: 10px;
+  background: #f9f9f8;
+}
+.toss-tools button:hover {
+  color: #222;
+  background: #ededeb;
+}
+.toss-tools svg {
+  width: 16px;
+  height: 16px;
+}
+.toss-confirm button:first-child {
+  position: absolute;
+  left: -38px;
+  width: 32px;
+  display: grid;
+  place-items: center;
+  height: 32px;
+}
+.toss-confirm button:last-child {
+  width: 200px;
+  height: 32px;
+  border-radius: 24px;
+  color: white;
+  background: #ff4141;
+  font-weight: 600;
+}
+.toss-actions .toss-reset {
+  font-size: 13px;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 16px;
+  background: #e8e8ea;
+}
+@media (max-height: 330px) {
+  .trash-study {
+    gap: 18px;
+    zoom: 0.9;
+  }
+}

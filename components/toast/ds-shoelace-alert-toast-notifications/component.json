@@ -1,0 +1,40 @@
+{
+  "id": "toast/ds-shoelace-alert-toast-notifications",
+  "category": "toast",
+  "name": "Alert · Toast Notifications",
+  "zhName": "警告提示 · Toast Notifications",
+  "summary": "在独立画布中体验警告提示的Toast Notifications，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Shoelace · Alert · Toast Notifications",
+    "upstreamUrl": "https://github.com/shoelace-style/shoelace/blob/25bd8ec776609670a932f21390be59a495df497d/docs/pages/components/alert.md#L319",
+    "license": "MIT",
+    "notes": "Shoelace 官方文档的公开示例。所需图标、主题及轮播照片在本地加载。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@shoelace-style/shoelace"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "assets/icons/info-circle.svg",
+      "assets/icons/LICENSE",
+      "assets/icons/check2-circle.svg",
+      "assets/icons/gear.svg",
+      "assets/icons/exclamation-triangle.svg",
+      "assets/icons/exclamation-octagon.svg"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "dialog/ds-carbon-dialog-non-modal",
+  "category": "dialog",
+  "name": "Dialog Non Modal",
+  "zhName": "对话框 · Non Modal",
+  "summary": "在独立画布中体验对话框的Non Modal，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Carbon · Dialog Non Modal",
+    "upstreamUrl": "https://github.com/carbon-design-system/carbon/blob/8d12690183204c70a3dbcad291e1871f3fe7bb37/packages/web-components/src/components/dialog/dialog.stories.ts#L187",
+    "license": "Apache-2.0",
+    "notes": "来自 IBM Carbon 官方 Web Components 示例。保留 Lit 模板、事件和默认参数，按需注册发布包中的组件，去除 Storybook 外层控制面板。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@carbon/web-components",
+      "lit"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

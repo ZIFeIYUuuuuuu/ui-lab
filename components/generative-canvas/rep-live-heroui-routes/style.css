@@ -1,0 +1,333 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+}
+html[data-preview] #root {
+  transform: none !important;
+}
+.flight-map {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #ebebeb;
+  font:
+    14px/1.35 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: #17191c;
+  user-select: none;
+  isolation: isolate;
+}
+.flight-map * {
+  box-sizing: border-box;
+}
+.flight-map button {
+  font: inherit;
+  background: none;
+  color: inherit;
+  border: 0;
+  padding: 0;
+}
+.flight-map :focus-visible {
+  outline: 2px solid #317bee;
+  outline-offset: 1px;
+}
+.earth {
+  position: absolute;
+  inset: 0;
+  cursor: grab;
+  touch-action: none;
+}
+.earth:focus-visible {
+  outline-offset: -3px;
+}
+.earth:active {
+  cursor: grabbing;
+  outline: none;
+}
+.earth svg {
+  display: block;
+  pointer-events: none;
+}
+.earth text {
+  text-anchor: middle;
+  dominant-baseline: middle;
+  paint-order: stroke;
+  stroke: #f8f8f6;
+  stroke-linejoin: round;
+}
+.continents {
+  fill: #f3f2f0;
+  stroke: #e4e5e5;
+  stroke-width: 0.5px;
+}
+.political-lines {
+  fill: none;
+  stroke: #c6c8cb;
+  stroke-width: 0.7px;
+}
+.region-label {
+  fill: #515357;
+  font-size: 10px;
+  stroke-width: 3px;
+  font-weight: 550;
+}
+.route-line {
+  fill: none;
+  stroke-linecap: round;
+}
+.port-name {
+  fill: #1d2026;
+  font-size: 10px;
+  stroke-width: 3px;
+  font-weight: 640;
+}
+.flight-map .port {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  margin: -8px;
+  border-radius: 50%;
+  background: #4285f4;
+  border: 2px solid white;
+  box-shadow: 0 1px 4px #27487638;
+  cursor: pointer;
+}
+.flight-map .port[data-terminal="true"] {
+  z-index: 1;
+}
+.flight-map .port:hover,
+.flight-map .port:focus-visible {
+  box-shadow: 0 0 0 5px #357ce738;
+  background: #1f69e2;
+  z-index: 2;
+}
+.port-info {
+  position: absolute;
+  z-index: 5;
+  transform: translateX(-50%);
+  background: #19191ce8;
+  color: white;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 7px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.port-info b {
+  margin-right: 3px;
+}
+.flight-summary {
+  position: absolute;
+  z-index: 3;
+  left: 12px;
+  top: 12px;
+  width: 260px;
+  padding: 16px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow:
+    0 7px 25px #00000013,
+    0 1px 6px #0000000d;
+  max-height: calc(100% - 24px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.flight-summary p {
+  margin: 0 0 12px;
+  color: #77787a;
+}
+.flight-summary .flight-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 16px;
+  width: 100%;
+  height: 24px;
+  border-radius: 5px;
+}
+.flight-title svg {
+  color: #808389;
+}
+.flight-title[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.flight-facts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+.flight-facts b {
+  font-size: 17px;
+  font-weight: 650;
+  display: block;
+}
+.flight-summary .flight-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  font-size: 12px;
+  height: 22px;
+  white-space: nowrap;
+  border-radius: 4px;
+}
+.flight-row i {
+  width: 16px;
+  height: 2px;
+  border-radius: 2px;
+  flex: none;
+}
+.flight-row span {
+  margin-left: auto;
+  color: #73767a;
+  font-variant-numeric: tabular-nums;
+}
+.flight-summary .flight-row[aria-pressed="true"],
+.flight-summary .flight-row:hover {
+  background: #edf2fa;
+  box-shadow: 0 0 0 3px #edf2fa;
+}
+.flight-controls {
+  position: absolute;
+  right: 12px;
+  bottom: 38px;
+  display: grid;
+  gap: 1px;
+}
+.flight-controls button {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  background: #ffffffc9;
+  border-radius: 9px;
+}
+.flight-controls button:hover {
+  background: white;
+}
+.flight-controls button:disabled {
+  opacity: 0.45;
+}
+.flight-controls button:first-child {
+  border-radius: 10px 10px 0 0;
+}
+.flight-controls button:nth-child(2) {
+  border-radius: 0 0 10px 10px;
+}
+.flight-controls button:last-child {
+  margin-top: 5px;
+  color: #bd474c;
+}
+.flight-credit {
+  position: absolute;
+  bottom: 9px;
+  right: 10px;
+  font-size: 10px;
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: #ffffffc4;
+  color: #474a51;
+  pointer-events: none;
+}
+@media (max-width: 978px) {
+  .flight-summary {
+    width: 210px;
+    padding: 12px;
+    border-radius: 18px;
+    font-size: 12px;
+  }
+  .flight-summary .flight-title {
+    font-size: 14px;
+  }
+  .flight-facts {
+    font-size: 11px;
+  }
+  .flight-facts b {
+    font-size: 15px;
+  }
+  .flight-summary .flight-row {
+    font-size: 11px;
+  }
+}
+@media (max-width: 660px) {
+  .flight-summary {
+    width: 155px;
+    top: 8px;
+    left: 8px;
+    padding: 10px;
+    border-radius: 14px;
+    font-size: 10px;
+    max-height: calc(100% - 16px);
+  }
+  .flight-summary .flight-title {
+    font-size: 13px;
+    height: 19px;
+  }
+  .flight-summary p {
+    margin-bottom: 9px;
+  }
+  .flight-summary .flight-row {
+    font-size: 10px;
+    gap: 4px;
+    height: 20px;
+  }
+  .flight-row i {
+    width: 9px;
+  }
+  .flight-facts {
+    font-size: 9px;
+    margin-bottom: 5px;
+  }
+  .flight-facts b {
+    font-size: 13px;
+  }
+  .flight-controls {
+    right: 7px;
+    bottom: 29px;
+  }
+  .flight-controls button {
+    width: 27px;
+    height: 27px;
+  }
+  .flight-credit {
+    font-size: 9px;
+    right: 7px;
+    bottom: 6px;
+  }
+  .flight-map .port {
+    width: 13px;
+    height: 13px;
+    margin: -6.5px;
+  }
+  .region-label,
+  .port-name {
+    font-size: 9px;
+  }
+}
+@media (max-width: 429px) and (orientation: portrait) {
+  .flight-summary {
+    width: calc(100% - 58px);
+    max-height: 46dvh;
+  }
+  .flight-summary p {
+    margin: 0 0 6px;
+  }
+  .flight-summary .flight-row {
+    font-size: 11px;
+    height: 19px;
+  }
+  .flight-controls {
+    bottom: auto;
+    top: 12px;
+  }
+}

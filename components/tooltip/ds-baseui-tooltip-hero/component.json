@@ -1,0 +1,38 @@
+{
+  "id": "tooltip/ds-baseui-tooltip-hero",
+  "category": "tooltip",
+  "name": "Tooltip · Hero",
+  "zhName": "工具提示 · 基本交互",
+  "summary": "在 工具提示中体验基本交互，对照 Base UI 的焦点、布局和交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Base UI · Tooltip · Hero",
+    "upstreamUrl": "https://github.com/mui/base-ui/blob/569e6730926723969c102063642e7c0aae68f7a2/docs/src/app/(docs)/react/components/tooltip/demos/hero/css-modules/index.tsx",
+    "license": "MIT",
+    "notes": "来自 Base UI 文档的 CSS Modules 版本，保留组件组合、交互事件和样式。只移除 TypeScript 类型，外部导航在预览中停用。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "mount.jsx",
+      "LICENSE",
+      "assets/index.module.css"
+    ]
+  }
+}

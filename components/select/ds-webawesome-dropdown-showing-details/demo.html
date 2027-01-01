@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Dropdown · Showing Details</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><wa-dropdown>
+  <wa-button appearance="filled" slot="trigger" with-caret>Message</wa-button>
+
+  <wa-dropdown-item value="reply">
+    Reply
+    <span slot="details">⌘R</span>
+  </wa-dropdown-item>
+
+  <wa-dropdown-item value="forward">
+    Forward
+    <span slot="details">⌘F</span>
+  </wa-dropdown-item>
+
+  <wa-dropdown-item value="move">
+    Move
+    <span slot="details">⌘M</span>
+  </wa-dropdown-item>
+
+  <wa-divider></wa-divider>
+
+  <wa-dropdown-item value="archive">
+    Archive
+    <span slot="details">⌘A</span>
+  </wa-dropdown-item>
+
+  <wa-dropdown-item value="delete" variant="danger">
+    Delete
+    <span slot="details">Del</span>
+  </wa-dropdown-item>
+</wa-dropdown></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+import React from "react";
+import { useState } from "react";
+import { DescriptionList } from "@patternfly/react-core/dist/esm/components/DescriptionList/DescriptionList.js";
+import { DescriptionListGroup } from "@patternfly/react-core/dist/esm/components/DescriptionList/DescriptionListGroup.js";
+import { DescriptionListTerm } from "@patternfly/react-core/dist/esm/components/DescriptionList/DescriptionListTerm.js";
+import { DescriptionListDescription } from "@patternfly/react-core/dist/esm/components/DescriptionList/DescriptionListDescription.js";
+import { Wizard } from "@patternfly/react-core/dist/esm/components/Wizard/Wizard.js";
+import { WizardStep } from "@patternfly/react-core/dist/esm/components/Wizard/WizardStep.js";
+const CurrentStepDescriptionList = ({ currentStep }) => <DescriptionList isHorizontal isCompact aria-label={`${currentStep?.name} prop data`}>
+    <DescriptionListGroup>
+      <DescriptionListTerm>Index</DescriptionListTerm>
+      <DescriptionListDescription>{currentStep?.index}</DescriptionListDescription>
+    </DescriptionListGroup>
+
+    <DescriptionListGroup>
+      <DescriptionListTerm>ID</DescriptionListTerm>
+      <DescriptionListDescription>{currentStep?.id}</DescriptionListDescription>
+    </DescriptionListGroup>
+
+    <DescriptionListGroup>
+      <DescriptionListTerm>Name</DescriptionListTerm>
+      <DescriptionListDescription>{currentStep?.name}</DescriptionListDescription>
+    </DescriptionListGroup>
+
+    <DescriptionListGroup>
+      <DescriptionListTerm>Visited</DescriptionListTerm>
+      <DescriptionListDescription>{currentStep?.isVisited ? "true" : "false"}</DescriptionListDescription>
+    </DescriptionListGroup>
+  </DescriptionList>;
+export const GetCurrentStepWizard = () => {
+  const [currentStep, setCurrentStep] = useState();
+  const onStepChange = (_event, currentStep2) => setCurrentStep(currentStep2);
+  return <Wizard height={400} title="Get current step wizard" onStepChange={onStepChange}>
+      <WizardStep name="Step 1" id="get-current-step-1">
+        {currentStep ? <CurrentStepDescriptionList currentStep={currentStep} /> : "Step 1 content"}
+      </WizardStep>
+      <WizardStep
+    name="Step 2"
+    id="get-current-step-2"
+    isDisabled
+    steps={[
+      <WizardStep name="Substep 1" id="get-current-substep-1" key="get-current-substep-1">
+            <CurrentStepDescriptionList currentStep={currentStep} />
+          </WizardStep>,
+      <WizardStep name="Substep 2" id="get-current-substep-2" key="get-current-substep-2">
+            <CurrentStepDescriptionList currentStep={currentStep} />
+          </WizardStep>
+    ]}
+  />
+      <WizardStep
+    name="Step 3"
+    id="get-current-step-3"
+    steps={[
+      <WizardStep name="Substep 3" id="get-current-substep-3" key="get-current-substep-3">
+            <CurrentStepDescriptionList currentStep={currentStep} />
+          </WizardStep>,
+      <WizardStep name="Substep 4" id="get-current-substep-4" key="get-current-substep-4">
+            <CurrentStepDescriptionList currentStep={currentStep} />
+          </WizardStep>
+    ]}
+  />
+      <WizardStep
+    name="Step 4"
+    id="get-current-step-4"
+    steps={[
+      <WizardStep name="Substep 5" id="get-current-substep-5" key="get-current-substep-5" isHidden>
+            <CurrentStepDescriptionList currentStep={currentStep} />
+          </WizardStep>,
+      <WizardStep name="Substep 6" id="get-current-substep-6" key="get-current-substep-6">
+            <CurrentStepDescriptionList currentStep={currentStep} />
+          </WizardStep>
+    ]}
+  />
+      <WizardStep name="Review" id="get-current-review-step" footer={{ nextButtonText: "Finish" }}>
+        <CurrentStepDescriptionList currentStep={currentStep} />
+      </WizardStep>
+    </Wizard>;
+};
+
+export default GetCurrentStepWizard;

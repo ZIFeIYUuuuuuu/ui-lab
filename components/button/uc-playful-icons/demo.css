@@ -1,0 +1,13 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+html, body, #root { width: 100vw; height: 100dvh; margin: 0; }
+body { background: #f8f8f8; }
+button:not(:disabled) { cursor: pointer; }
+
+[data-slot="playful-icons"] ul { gap: min(6vw, 6dvh) !important; }
+[data-slot="playful-icon"] { width: min(15vw, 20dvh, 148px) !important; height: min(15vw, 20dvh, 148px) !important; }
+[data-slot="playful-icons-caption"] { margin-top: 3dvh; font-size: 11px; }
+@media (min-aspect-ratio: 1/1) {
+  [data-slot="playful-icons"] ul { grid-template-columns: repeat(4, 1fr); }
+}

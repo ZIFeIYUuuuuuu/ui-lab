@@ -1,0 +1,37 @@
+{
+  "id": "button/ds-primer-button-group-loading-buttons",
+  "category": "button",
+  "name": "Button Group Loading Buttons",
+  "zhName": "按钮组 · Loading Buttons",
+  "summary": "在独立画布中体验按钮组的Loading Buttons，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Primer · Button Group Loading Buttons",
+    "upstreamUrl": "https://github.com/primer/react/blob/6f0fa7894d8b91285cdf14bb4265a0aa752f4d82/packages/react/src/ButtonGroup/ButtonGroup.features.stories.tsx#L23",
+    "license": "MIT",
+    "notes": "来自 GitHub Primer React 的官方组件文档。提取独立渲染函数，去除 Storybook 控制面板和 TypeScript 类型；使用发布包中的具名组件、配套样式和亮色设计令牌。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@primer/primitives",
+      "@primer/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

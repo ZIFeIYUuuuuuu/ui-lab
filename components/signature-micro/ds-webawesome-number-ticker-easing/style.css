@@ -1,0 +1,10 @@
+#specimen{font:14px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; color:#242529; max-width:100%; box-sizing:border-box;display:block;}
+#specimen>*{max-width:100%;}
+#specimen pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.number-ticker-easing-grid {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    align-items: baseline;
+    justify-items: start;
+    gap: var(--wa-space-xs) var(--wa-space-l);
+  }

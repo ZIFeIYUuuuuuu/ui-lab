@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Stepper · Pairing with Content</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="stepper-content-demo wa-stack">
+  <wa-stepper id="stepper-content" active="cart">
+    <wa-step name="cart">Cart</wa-step>
+    <wa-step name="shipping">Shipping</wa-step>
+    <wa-step name="payment">Payment</wa-step>
+  </wa-stepper>
+
+  <p data-step="cart">Review the items in your cart.</p>
+  <p data-step="shipping" hidden>Enter the address to ship to.</p>
+  <p data-step="payment" hidden>Add a card to pay with.</p>
+
+  <wa-divider></wa-divider>
+
+  <div class="wa-cluster">
+    <wa-button appearance="filled" data-stepper="previous stepper-content">Back</wa-button>
+    <wa-button appearance="filled" data-stepper="next stepper-content">Continue</wa-button>
+  </div>
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

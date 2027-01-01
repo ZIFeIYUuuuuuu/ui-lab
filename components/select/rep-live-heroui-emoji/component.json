@@ -1,0 +1,36 @@
+{
+  "id": "select/rep-live-heroui-emoji",
+  "category": "select",
+  "name": "Emoji Picker",
+  "zhName": "双语表情选择器",
+  "summary": "中英文搜索、分类切换、肤色选择与键盘导航，常用表情按当前页面的选择记录排序。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "ai-chat"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "HeroUI Pro · Emoji Picker",
+    "upstreamUrl": "https://heroui.pro/docs/react/demos/emoji-picker-inline?theme=light",
+    "license": "Recreation",
+    "notes": "HeroUI Pro 内嵌表情选择器公开交互复刻。基于 Unicode Emoji 16.0 与 CLDR 中英文注释，独立实现网格、检索与单肤色变体。增加中文搜索、选择结果和本地常用计数，不读写系统剪贴板。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "assets/emoji.json",
+      "assets/SOURCES.md",
+      "UNICODE-LICENSE"
+    ]
+  }
+}

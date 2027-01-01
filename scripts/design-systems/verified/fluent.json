@@ -1,0 +1,2443 @@
+{
+  "system": "fluent",
+  "source": "microsoft/fluentui",
+  "revision": "95441fe3a9da5aab6a6bdf21a4418885a20d8818",
+  "candidates": 435,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "badge-avatar/ds-fluent-avatar-group-default",
+      "implementation": "b9ddebadd02364e8c0e1abc16539e7588e37be90062a303965ec659b69560766",
+      "visual": "8629c19767886358cde84c1c8b3ff6978c896611263d4ce1f8d6886f61ddd721",
+      "after": "88c2b4b9999a80c7e0d34dc61bcf77f6646ce4b8e3e7258fc8d80c288db9fdfd",
+      "mode": "observed",
+      "file": "packages/react-components/react-avatar/stories/src/AvatarGroup/AvatarGroupDefault.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-avatar-group-indicator",
+      "implementation": "441506afd87a144e24f6555d43b42af4b550784ec380fe62adfb8e93d056396b",
+      "visual": "8fd7760b7950d2e7f877fae6ccee335628d997cd2bddf0252175a8d721336186",
+      "mode": "observed",
+      "file": "packages/react-components/react-avatar/stories/src/AvatarGroup/AvatarGroupIndicator.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-avatar-group-layout",
+      "implementation": "4484598023cc5b26fed3af171b1946b61f5fa2933f5ca59335c329a345ff0d1f",
+      "visual": "1b904992dfc670e2a1999cd5619e67ace539f2cd46655850a739451e9f418a9f",
+      "mode": "observed",
+      "file": "packages/react-components/react-avatar/stories/src/AvatarGroup/AvatarGroupLayout.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-avatar-initials",
+      "implementation": "87af4149a58c766b72da92a42a84a7040cf5b56cd9a0d74674f414bf91584efd",
+      "visual": "90a72271200e047cba657ecf1d66bbaba9670c6e1f5659c38f66528673d66a94",
+      "mode": "presentation",
+      "file": "packages/react-components/react-avatar/stories/src/Avatar/AvatarInitials.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-interaction-tag-default",
+      "implementation": "34ed181b8472b4c934e59775e5f19069b1f1e0a1bf3ad9cf6439c61ccc1654b9",
+      "visual": "2faecd6c0d4a2abf3f758a5606716a94cfa0f6aac42efc98e321ef7dcbb6ba6c",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tags/stories/src/InteractionTag/InteractionTagDefault.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-interaction-tag-dismiss",
+      "implementation": "5edad5792f39ce5846a49941e03653f05384da1761c5d801dc6883e212a99532",
+      "visual": "2ffad88ff1893da1dc65a50073bffc7fb0b73fc3f027a205563108d3248cd9d7",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tags/stories/src/InteractionTag/InteractionTagDismiss.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-interaction-tag-secondary-text",
+      "implementation": "a54add2be6b64917b61a6f0b04836c89b49fa7417b701c15fc0f126cfe52e3ca",
+      "visual": "0068369ecbe1a46fb3c89ae15c6a56b1caa883edcb90fa77b3299a5bf17b0c41",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tags/stories/src/InteractionTag/InteractionTagSecondaryText.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-interaction-tag-selected",
+      "implementation": "f12b137d39e415f64b0acf261ea6e57e0aac06d6ea65b671ccfe48ee746182fb",
+      "visual": "fa08b633f35f4c4f4d59c2cef8b80a51e94d8dd6de26d86b2e241b51598d9639",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tags/stories/src/InteractionTag/InteractionTagSelected.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-persona-text-position",
+      "implementation": "680f15b8955ecfd7642a9f764dd8d541f8bd9b23c41f8986875746134539586a",
+      "visual": "9b6c11584dc495268448cf7ca7ebcdc1645ca3bb4ba78d0ae07de67c5b923f45",
+      "mode": "presentation",
+      "file": "packages/react-components/react-persona/stories/src/Persona/PersonaTextPosition.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-rating-display-default",
+      "implementation": "96dd379839810d652d9c376cabb54e4e4354c7b290eec6e621164d831911e76b",
+      "visual": "baf4aa4d424d735fdefd2506fed3c55a9475859f926c09654da1a4cd5b5a9562",
+      "mode": "presentation",
+      "file": "packages/react-components/react-rating/stories/src/RatingDisplay/RatingDisplayDefault.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-tag-dismiss",
+      "implementation": "c2f75cfc0abef7a02657c6804aa61afc2a6fe6166d6afc7b4a739c2d793bb3de",
+      "visual": "37d4cb1c688718f202656aa3bb68796c0d67e34fdc203624f28ebca3fd42e372",
+      "mode": "observed",
+      "file": "packages/react-components/react-tags/stories/src/Tag/TagDismiss.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-tag-group-default",
+      "implementation": "b94db91972d9786d747a2891c4b2f7a41c7ae0781300f44e7607b1d63e2ba7a3",
+      "visual": "fd654af0b20682b918f56eb14de95b3929f6f3ff3e1f63520b9b7e9386199066",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tags/stories/src/TagGroup/TagGroupDefault.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-tag-group-dismiss",
+      "implementation": "6eafb949fa71082090fc51ec047b548c2933913d06ed1a382e27d2d5cc1383c7",
+      "visual": "8aabb79316cd1b38c5f74acc046b2156317118f262d3a1154eb4c86cf86f2185",
+      "mode": "observed",
+      "file": "packages/react-components/react-tags/stories/src/TagGroup/TagGroupDismiss.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-tag-group-overflow",
+      "implementation": "4c16b00c086b4e102c4c2069c9d898bdf95600cb5fa6af01a490f15c125e3a32",
+      "visual": "1f6522461f4a2a5dd4381695a989cffef9cc3e7f7bdb36939baa211b517f895b",
+      "mode": "observed",
+      "file": "packages/react-components/react-tags/stories/src/TagGroup/TagGroupOverflow.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-tag-group-select",
+      "implementation": "00637b4e626f70edac36ee3ce4e3fdd4695ff5a31c2a20cbe9909b6f5658fa6d",
+      "visual": "3d8f60b520e8e28482814680d296a2910671efb20d147f81e51a3181123df9f3",
+      "mode": "observed",
+      "file": "packages/react-components/react-tags/stories/src/TagGroup/TagGroupSelect.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-tag-media",
+      "implementation": "f0b0b7d7ab3659dd12c0189971656f6a23cc926c45ee5e7189a1121516d8c3f9",
+      "visual": "e807f6ee1959cf7349b41ae0e0d0cb0f0494fe63d9ebd08be648e13e9d2039f7",
+      "mode": "presentation",
+      "file": "packages/react-components/react-tags/stories/src/Tag/TagMedia.stories.tsx"
+    },
+    {
+      "id": "badge-avatar/ds-fluent-tag-selected",
+      "implementation": "68d08b9f198a8ba32e3cbbd43941ae466914166b8434a533fac9b4fa299f61bb",
+      "visual": "f7edb0b4a29e0e6bc9140ec8954b457f4a3d03efff0ad354466478a07adf80cf",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tags/stories/src/Tag/TagSelected.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-compound-button-default",
+      "implementation": "51b2b52884a7016634908ee21655336ec7b1b35ecf37847bf41ca22da20ab615",
+      "visual": "d13262f5ea046ee41c05bd4b20b7f8e3726326bb95a5a4db9c391d95eff8e35a",
+      "mode": "exercised",
+      "file": "packages/react-components/react-button/stories/src/CompoundButton/CompoundButtonDefault.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-compound-button-with-long-text",
+      "implementation": "991f006777213949d9a2b5bed8c2e6c40b707fd5ff56be13311a41f1e89fc3c3",
+      "visual": "811dc0ee2f43f75fe5c110721d1ec7c3d0b5ac0e1b846fc6b8a83142b05eb1e1",
+      "mode": "exercised",
+      "file": "packages/react-components/react-button/stories/src/CompoundButton/CompoundButtonWithLongText.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-link-as-button",
+      "implementation": "ce1454a4de01b5d7aa4e11d8837b216e95ca132ef2d30b94323385c42913c950",
+      "visual": "18de9596045015791c6aff4df0dd198e66aaa5886a4ae87e66475c0457e6477c",
+      "mode": "exercised",
+      "file": "packages/react-components/react-link/stories/src/Link/LinkAsButton.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-menu-button-default",
+      "implementation": "b8808c7ebca7f96a845b46e4dcd549ee822f3bc67312ce40dbe2049b5cfd8b7e",
+      "visual": "b690ea7e3886854e0a46dd2ead14451018d40bb6872f8000a154c6b5343d937c",
+      "mode": "observed",
+      "file": "packages/react-components/react-button/stories/src/MenuButton/MenuButtonDefault.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-menu-button-with-long-text",
+      "implementation": "c738354946409f02e732bd34c9835b6a46d97da3b6b0eb79988d961c14c2a670",
+      "visual": "46e57ddfaab9ddad1f3912269da94509355afded6ae8a991f047c611c5aed342",
+      "mode": "observed",
+      "file": "packages/react-components/react-button/stories/src/MenuButton/MenuButtonWithLongText.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-split-button-with-long-text",
+      "implementation": "dc1e9e3639bf9ad0265f0ee1c88209b90aa6dfca54049661ccb90ea9d50bbd3f",
+      "visual": "88f0eb78c23f0ef25c786e28278f49e783340eec1c095d3fba278cb97a253c9c",
+      "mode": "observed",
+      "file": "packages/react-components/react-button/stories/src/SplitButton/SplitButtonWithLongText.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-toggle-button-appearance-accessible",
+      "implementation": "e2acf2cce37d0610bd8f68de5706a257f52af891a3f8ad74b9d575067f3e43b2",
+      "visual": "16180420c8ad3ceeb78e2e85aee4bc85cf133b371b6c4df9a5e23cb0f9d2be2c",
+      "mode": "observed",
+      "file": "packages/react-components/react-button/stories/src/ToggleButton/ToggleButtonAppearanceAccessible.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-toggle-button-checked",
+      "implementation": "20ed88cd67b531ad8eaffc466afc76aea8233154c4e7923aa3371a6f6f0be6be",
+      "visual": "78635e924582e97c2077632cbd9e330a50f80470f72c1e52f02ff574aa6f0bad",
+      "mode": "exercised",
+      "file": "packages/react-components/react-button/stories/src/ToggleButton/ToggleButtonChecked.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-toggle-button-default",
+      "implementation": "a4aca4b8428bac04f034fc1cccb0119a284edc4ab53aee11dd1dc539a5d92a12",
+      "visual": "901a64bedc6fd8751dc33d95e2879ca14cac632d353e62e033cd4c3f11c4ea3a",
+      "after": "af3c1d543d663928c71da1c5bc3659d6e60c477ee857461f62f8b6bee534050f",
+      "mode": "observed",
+      "file": "packages/react-components/react-button/stories/src/ToggleButton/ToggleButtonDefault.stories.tsx"
+    },
+    {
+      "id": "button/ds-fluent-toggle-button-with-long-text",
+      "implementation": "07f69a7012ecbb56700b68e28a109d39915e1df5c55f3f08dcf7f454de121dba",
+      "visual": "7d9dd7eab5ea7cbff8021f74f02296125d0a123066c6300fce32eeee8ff80e8d",
+      "after": "339efde1ca54593825421b069ac81f6e4768bc2310d104270255616216ac4d3e",
+      "mode": "observed",
+      "file": "packages/react-components/react-button/stories/src/ToggleButton/ToggleButtonWithLongText.stories.tsx"
+    },
+    {
+      "id": "card/ds-fluent-card-footer-default",
+      "implementation": "170970d064a14b27f67a845cb6f4f6a0b2732a0c1cc2ecb4e4f5c65b71f328c5",
+      "visual": "36b6e94630a5e2c1a58c112eae6a7ca5c210a3da9dd9bf0f741cc492cb246bdf",
+      "mode": "exercised",
+      "file": "packages/react-components/react-card/stories/src/CardFooter/CardFooterDefault.stories.tsx"
+    },
+    {
+      "id": "card/ds-fluent-text-truncate",
+      "implementation": "cb0d44a99fcf9ce5c6396aab786b3ada84f9633e8dec242844189a806cc71bea",
+      "visual": "d00dd549c6c2850904a7857105e7c538a50df53a00e0439b9f80bdbc8c50f9b4",
+      "mode": "presentation",
+      "file": "packages/react-components/react-text/stories/src/Text/TextTruncate.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-accordion-controlled",
+      "implementation": "e83c21223e4da1df8a9862b9b130d67f32dcb42a5d5ecd89c5ef26a235293aef",
+      "visual": "f929bb6f938f844946c7c317964c7390a63b394b9399dc4a169fc8fdf3749080",
+      "after": "ee69b2bc66afaad42a2bc3f2c7cdb6fe8167c5321b642b6ab07d3310f2c7f72a",
+      "mode": "observed",
+      "file": "packages/react-components/react-accordion/stories/src/Accordion/AccordionControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-accordion-default",
+      "implementation": "8025aa823a6bb36bee312fcbeb5fd498e50a21bcad1f210128f9edae6c695b89",
+      "visual": "64ccde46848296e4da5910418c0dbffa072042ad65623f0314cc55bb597d53fc",
+      "after": "21576cdeb0abf98ad1ddc99c53af2d0ebba467abf8582bacf3a5a1b1379948c3",
+      "mode": "observed",
+      "file": "packages/react-components/react-accordion/stories/src/Accordion/AccordionDefault.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-accordion-expand-icon",
+      "implementation": "07979893286425a7c69823956966792c7cb86ae8592d44cc9b21fcc3077aba36",
+      "visual": "026ba2dd9bd48ba0f064036f1298b48b9350831e53e558ab7f2dc18e715b59ba",
+      "mode": "observed",
+      "file": "packages/react-components/react-accordion/stories/src/Accordion/AccordionExpandIcon.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-accordion-expand-icon-position",
+      "implementation": "9c637bb60a309af9b62e280cbf160bb5c6672e7d7444084555d79e2ec558598a",
+      "visual": "681c3a8d436ba6e32114ee324231ae34176ff3bc06e88ca17b5125f5fc315be5",
+      "mode": "observed",
+      "file": "packages/react-components/react-accordion/stories/src/Accordion/AccordionExpandIconPosition.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-accordion-headers",
+      "implementation": "62ed64d54086b4826606e5384e08d12e7362e296f3e8a20b381eb5ffd2405e2a",
+      "visual": "765f6416afe3d32cabfd40b55a15390b383a669ad52a0862ea7065c689abbc0e",
+      "mode": "observed",
+      "file": "packages/react-components/react-accordion/stories/src/Accordion/AccordionHeaders.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-accordion-open-items",
+      "implementation": "a46b421ced8f8d02a55537f1bf2cf50e4469fddb2f76db0767b8fdc3d0f78c84",
+      "visual": "f929bb6f938f844946c7c317964c7390a63b394b9399dc4a169fc8fdf3749080",
+      "after": "51360c5100deb4cb916219ce0546d36918943420ba97cdbfa0798f84520c8a2e",
+      "mode": "observed",
+      "file": "packages/react-components/react-accordion/stories/src/Accordion/AccordionOpenItems.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-custom-row-id",
+      "implementation": "5fbcab43bf4820d00d8254f264205b041cb68f9c308c6ceb02d2fe361f734157",
+      "visual": "4a142df4f0e7799d99c30d9e88c9e42f0ec5d78d439ff8188fe20e246448a125",
+      "mode": "exercised",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/CustomRowId.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-default",
+      "implementation": "9fd023acabbfd1086b96bf16a39fb49bbdcbf4f1cabc21e2973df854794e5086",
+      "visual": "da0d01f39078cd3550d60cbd4721876c01ed996f62ff3bde79b2c8c7547d2f20",
+      "after": "ce7e4a0cae2a6e8ff45c42925b621fcb2228a248273e2bbb91a062a26ba2e902",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/Default.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-focusable-elements-in-cells",
+      "implementation": "f5f2d2ad8739e0a4d9f4f5914c75a011a340525ae295aa3c05eb7fa0bf0e4688",
+      "visual": "833dc85399c681535febd324fa7a06d4d0a980f2b42249ec5e107cf2bb6cae3a",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/FocusableElementsInCells.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-multiple-select",
+      "implementation": "ea2d5fa22df3234773a4d99f4ea89629db966666bc18aa5cf264625a344b1fd8",
+      "visual": "879ecb7e8b10d07b46d6214b6bb09dccd1b4bbc5da27d7203cdfb968b10ff5bd",
+      "after": "ce7e4a0cae2a6e8ff45c42925b621fcb2228a248273e2bbb91a062a26ba2e902",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/MultipleSelect.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-resizable-columns",
+      "implementation": "3d6456d966b396140469873cb629e944942d4ccde0985f95779def830fa77cbd",
+      "visual": "ea184b7818a3dbc44e945e563431bb0cb5e99221c7437877e832f40a88dbbc02",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/ResizableColumns.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-resizable-columns-disable-auto-fit",
+      "implementation": "e64a13b7106d66ce5408e44909891978c9b9c35c5f6080c34569c4986d1a33dd",
+      "visual": "b701e868832f5577c3c3a4e22401200d1a39d82c66a14d3c0612c3f957fe9118",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/ResizableColumnsDisableAutoFit.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-single-select",
+      "implementation": "7580d0f470802bac761262665d53b4dbfba20d51d4e1b010867498ae9dabe47d",
+      "visual": "9673e9c4826fbec9d383e5babe8558890bc2dd47152ce7fee4d4fa60d91af684",
+      "after": "66fe3e2a53378e5c27c20421fa195768e37fcdf39b57eaec776d09db3890e7c7",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/SingleSelect.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-sort",
+      "implementation": "00905fe5dc9d47bad98060929f0344e125518102cf9e5a9560257c26aa42b958",
+      "visual": "998d732013be3faf07515c5ad3bba9457a43d754707184dcc5916209380119a0",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/Sort.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-sort-controlled",
+      "implementation": "393beac0f22b77c21fe5fe2b6c6d8891c6f99d4d85019af62cb34520eab4b04d",
+      "visual": "5e471e4b5ee3b6f6f7458687e7cd1026191d2527ae13c51a3a587a5f54109e05",
+      "after": "585cbedf350191afcfcb6552918e82e6bd5dec59a8569faf651a5818ba3067cc",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/SortControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-data-grid-subtle-selection",
+      "implementation": "a275705ad94d372e3591d501eb3c091bea6992ae0f5aa738c759436daff8fe25",
+      "visual": "51fa53708d7b4062e7e7383da58a7b7d8d9ac63235ae2f05fbead0b40d9ae9eb",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/DataGrid/SubtleSelection.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-list-default",
+      "implementation": "4c5bb12ffa4d8b97668070a1f154406385485cbab8d3298ba84ff6a6bc6df252",
+      "visual": "81dc22b5ca196664c5eca4eb90a379d4d1ab8f4d41f01924c01cc800bba0392c",
+      "mode": "presentation",
+      "file": "packages/react-components/react-list/stories/src/List/ListDefault.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-cell-actions",
+      "implementation": "8be52ab4ee39a7e8b6be307918c9c05db717fb5b43907720e9f02c6ba58d4b9b",
+      "visual": "df4074de1bc2ea2d917e3d1237cf925405126c8c5cfd5bb2e766f19ff98b2c10",
+      "mode": "exercised",
+      "file": "packages/react-components/react-table/stories/src/Table/CellActions.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-data-grid",
+      "implementation": "5ecdfe665fcbb6a7e8c5c784b55fc9ded9a633c671c9fc2bbbfc9d29293bf2eb",
+      "visual": "ba9f5388538f479cf6e58fda43625025141893d21c090351cdfedc57073446af",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/DataGrid.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-default",
+      "implementation": "77ca04e4e4d62ef81eeac7299a54ec31f8dc9286cb8c6e710398d169065b907f",
+      "visual": "36a4c11c32b352742e4402059d34a772cb152937fcfaff1028b626155eea3b4a",
+      "mode": "presentation",
+      "file": "packages/react-components/react-table/stories/src/Table/Default.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-memoization",
+      "implementation": "1a7531a13b23a1249f76d11d04b38ffb2d1febc837aa14f8f72f8c34ae9edcc6",
+      "visual": "b0cf8b1744a0c0acfad0f5d702c7bedab0bca17f70cd00811f1bc34b0908e23a",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/Memoization.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-multiple-select",
+      "implementation": "c274a4685b43e6f4ab4dee05eea5cf034d490b9af0c63e1a9f613472160690f8",
+      "visual": "f9258e74a19a442b733dcca84ee26a43719b7c361e44a6e11dfa73cc4bb24be6",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/MultipleSelect.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-multiple-select-controlled",
+      "implementation": "66f6572d8427aa78e36f3a1d9e863415f972f82a00c67ee675ac234cc59840e5",
+      "visual": "68d5b69e08b6e8df05824f1de49ce18055aa345f5450d6b9fb886ac6069a46ae",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/MultipleSelectControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-primary-cell",
+      "implementation": "3d69bc1867ac39fdde2dca33cf66c53c7e57c98b467f8b02f9f38d031027c737",
+      "visual": "1d29279bbf080961ed1b82701a53b7f58f6456c07b659d9e5d635bd88e799bfc",
+      "mode": "exercised",
+      "file": "packages/react-components/react-table/stories/src/Table/PrimaryCell.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-resizable-columns-controlled",
+      "implementation": "16634ae7967534577f9f2edfc544ed2c9c6e09dee34a4230eaff59807941d246",
+      "visual": "f66a49e1607fcf913247f317b045c8b3654ecc2b1446c2e745475bbc38a8129b",
+      "mode": "exercised",
+      "file": "packages/react-components/react-table/stories/src/Table/ResizableColumnsControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-resizable-columns-disable-auto-fit",
+      "implementation": "e290142e0fb0f4a85fee8db2ddd286d8d93fb860fe1ce06515018e6d45f399ef",
+      "visual": "5e74cda642297cf4ff04999e90d54761f7e61473e78ba1778d16c4d95986b5da",
+      "mode": "presentation",
+      "file": "packages/react-components/react-table/stories/src/Table/ResizableColumnsDisableAutoFit.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-resizable-columns-uncontrolled",
+      "implementation": "df0aa58a627a30e7313b561e639109a46cba72afbcfb67dbdf464177d9d8172a",
+      "visual": "e11627e3983bbd28d56d6c626b8db5df816d8209db9b6b0699bf3b4104d5a836",
+      "mode": "exercised",
+      "file": "packages/react-components/react-table/stories/src/Table/ResizableColumnsUncontrolled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-selection-with-cell-actions",
+      "implementation": "79c8d52772a1f7fd90bd9fbd230b586c2cc079d4e693b4e17d43148e914fcaa9",
+      "visual": "5da5af05b557a6f3073f3c65e3b5f9b00c493847a0743b3be071eaead37228d9",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/SelectionWithCellActions.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-single-select",
+      "implementation": "f810fc1679889d5e22444cec00b3bf63be8420ceebebcba38b232881269aa782",
+      "visual": "cb09a0424cb2821158da7f1ec16c0ce3c2537fe1d4483cb11b7a01d81341da19",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/SingleSelect.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-single-select-controlled",
+      "implementation": "5a9e09be653206599e25f26681ac2035325ff1978306b7f63fed5f0ffb4af09d",
+      "visual": "9dbad2fde2519e70d33d874477256f8be56e27cf9b8f67f5dd03222c158ee748",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/SingleSelectControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-table-subtle-selection",
+      "implementation": "7d9c0f5e8114d0aaf79785ebcf64d114a2b367aeb4a107a2958fc48a88109ca8",
+      "visual": "69211f3a5427751060f3cc0d0613c1df903d2e017e888b2b4f23e4c7215d6171",
+      "mode": "observed",
+      "file": "packages/react-components/react-table/stories/src/Table/SubtleSelection.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-actions",
+      "implementation": "3fd043dc78fbae3ab0c03fe3db4ab78d594698d4e781f31d135925eb03d4377f",
+      "visual": "227a83340087af39ab76b4e24dad9e879212e511a669d09bd509a9f5f61b7304",
+      "after": "37e4faae0c6869f6e4f48012486bbac913a615fda7bb5f3581ecafb398836b02",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeActions.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-actions-controlled",
+      "implementation": "99d4de7b3620dcdaf4aaf5197f2da5dc58619dcd414001d878339c468e9dc75f",
+      "visual": "a1fa2a613a2976e5767b8c2b5118f18267679e6395c2f6d7c9bf34b9ec21ab9e",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeActionsControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-aside",
+      "implementation": "9a9d88476edefdfc09dd8aba6a9106f8c23b7a80e7c09de0c7f9ff71e03e86f5",
+      "visual": "97c341c513554b26af94fdf2a70b170c6773ab7da66b98322306693f9b4d4b50",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeAside.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-default",
+      "implementation": "604665dcd3646777e63c2a1ccbfec1deb25ea6cb450ad5a31907d000f9b1f3e5",
+      "visual": "1ae45f1b1857ac6659a9c87b033c006708b9970419a3892473fc575404963b5a",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeDefault.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-default-open",
+      "implementation": "c18d907ac1edd7f95c2e014f93aea7641712a737c6e8d0fd8d7d57d873e1a29a",
+      "visual": "3f4bd49a3dd8df988e40775402bc4006728231d59d0ddf5cf087708f5b9b9c1d",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeDefaultOpen.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-expand-icon",
+      "implementation": "855972ac1ff463bbe11cfdc5c1eb1ad62dc100b5a46da2a9ba9e708296f5b270",
+      "visual": "e17578069e070246588d92161e48cd9a3f2c4939a761c201eff33a324d8e9a40",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeExpandIcon.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-flat-tree",
+      "implementation": "e37095cb8e3dcbe17a3c7afebc07d97fe701c505ca4e1a02449fc3f0d2f273d3",
+      "visual": "ec5ae107cc8592338f24598dac20d96f5bcce931214a0009d6f43aeb853f5c39",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/FlatTree.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-icon-before-and-after",
+      "implementation": "64f612f16803c3406b88b4308ce7682dcbdcccd6cd8b696d6edf52f69559582b",
+      "visual": "4984f3d755533074f8e23e15ad26b6ab1c3d78b78715e0e5b82d5e46e0464125",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeIconBeforeAndAfter.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-inline-styling-tree-item-level",
+      "implementation": "573acd6d5feac61e5c1eb8dd8146d9711834b6434a1405200f285355ca7b7d19",
+      "visual": "11754e2e27cd46b44d05dc9a9aee9dedc0fccee41135ffa4ab99e96ec85d0d3b",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeInlineStylingTreeItemLevel.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-layouts",
+      "implementation": "c831bd36104e94434e4b64adc7e84d6b7c163c7d6f15e3da2624d61488bd1769",
+      "visual": "5d7f6a15afaa48a28cad7328bc01865d74bee44e2d5e0ac175ab62916ce7ba63",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeLayouts.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-manipulation",
+      "implementation": "86edfc99134eb8f6fde2a4f2a3d82635fbe5222fe73e3842f8d6ec64377a1c4c",
+      "visual": "e394f0f32370a4d91dc7ea9123f6ae26ebc63545d9058d05472d90020c8293af",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeManipulation.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-open-item-controlled",
+      "implementation": "26aa5fe84402091644e294cad116b99b5ae81c6c8e44675570d024c17b7fc1d4",
+      "visual": "f7c9ecc40c0ea48f64aff9a3124f8f706acd2cc14103361ece687a18d24028d7",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tree/stories/src/Tree/OpenItemControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-open-items-controlled",
+      "implementation": "749c0b4e4978fd44dff497b90b781a44f510418cee20d1727947c97847a15a60",
+      "visual": "7f736fe17e61b47856f5202e51dbd616aa01e9fc57f3af8d74eb4763a36c4ad7",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/OpenItemsControlled.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-selection",
+      "implementation": "2bfe3263fa409d62d4ea825b47d435839da9514ac7bf18167a729e910fa7ad0f",
+      "visual": "18ff50f2d3847c9a8afb1dbd4229578c1b7fdcc3970f7a2ed89199e8f6eae6c0",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/TreeSelection.stories.tsx"
+    },
+    {
+      "id": "data-list/ds-fluent-tree-use-headless-flat-tree",
+      "implementation": "158ed62f21cde1db433812c48530f829e41d7156204cca972f91332c80019a64",
+      "visual": "11b336068308be3dac7fa9fd4ef679f5406183201427e02b54869ebb9ecb723e",
+      "mode": "observed",
+      "file": "packages/react-components/react-tree/stories/src/Tree/UseHeadlessFlatTree.stories.tsx"
+    },
+    {
+      "id": "dialog/ds-fluent-dialog-change-focus",
+      "implementation": "ee6424f0d628817b673fb913ec4f431c37303614faf456adb63fead687b04a3b",
+      "visual": "fba318ceede914a244362063f946acb66be0c5ce5c35806ad226e6fb4e66e170",
+      "after": "6b9eee700dc4603bc5ecb3207bde772b703f71ab186d97caf21f4dad7cf5c807",
+      "mode": "observed",
+      "file": "packages/react-components/react-dialog/stories/src/Dialog/DialogChangeFocus.stories.tsx"
+    },
+    {
+      "id": "dialog/ds-fluent-dialog-confirmation",
+      "implementation": "0be40c68bbb73d21a273a5d31250a5fcfb0fb06bfc0d16eb085b800789d176ef",
+      "visual": "6ad9b86f4170116a2d6a0fba08b5340d73162b49fe2d3ba6848fe324870366a2",
+      "mode": "presentation",
+      "file": "packages/react-components/react-dialog/stories/src/Dialog/DialogConfirmation.stories.tsx"
+    },
+    {
+      "id": "dialog/ds-fluent-dialog-default",
+      "implementation": "2b82eaa14b8f01d7bc7588be73581f8338c9224bbfa3f8f2bb03abe061dc323b",
+      "visual": "fba318ceede914a244362063f946acb66be0c5ce5c35806ad226e6fb4e66e170",
+      "after": "428df2e4db7848319d5f28fa1d0db399d7e92e08794c37a258ae0d27bf1d4791",
+      "mode": "observed",
+      "file": "packages/react-components/react-dialog/stories/src/Dialog/DialogDefault.stories.tsx"
+    },
+    {
+      "id": "dialog/ds-fluent-dialog-scrolling-long-content",
+      "implementation": "092b95cc51b75fa88535f3f449ea2cd2a0040e49da8b83ac97a2d4d2223422fd",
+      "visual": "fba318ceede914a244362063f946acb66be0c5ce5c35806ad226e6fb4e66e170",
+      "after": "19bffea9e3f805b599ce716081027c38b8f07ab8b8913a3bb9c6eca72311271d",
+      "mode": "observed",
+      "file": "packages/react-components/react-dialog/stories/src/Dialog/DialogScrollingLongContent.stories.tsx"
+    },
+    {
+      "id": "dialog/ds-fluent-portal-default",
+      "implementation": "d35b6a4e4174e6a13035bef8095a6c77dc4b7b7dd21106b749a374badd4b243a",
+      "visual": "b5a0f0fa99c942f3b18cdcc38360ce32030c1b144ad90c8ed7df9b2b24a9c943",
+      "mode": "observed",
+      "file": "packages/react-components/react-portal/stories/src/Portal/PortalDefault.stories.tsx"
+    },
+    {
+      "id": "dialog/ds-fluent-to-mount-node-props-default",
+      "implementation": "e4ce97d083b94746a2c4faa6c431f2d1ca9c103d459719bd7774e0ee9f0f45aa",
+      "visual": "811d85e45b9c4255b1dffd9c2ccbe4a6047ad2eef75ab5a258b321f791b957b9",
+      "mode": "observed",
+      "file": "packages/react-components/react-portal/stories/src/toMountNodeProps/Default.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-always-open",
+      "implementation": "43a888106ce57bce6e57d59e7dc5d1ef1f6ece295bede5faafeeb57cfdb0096f",
+      "visual": "ce4d198450076a61634ed883ea3c25730e279627ec811cdce6f2d065070d6542",
+      "mode": "presentation",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerAlwaysOpen.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-default",
+      "implementation": "61ffd8734362ed60c9729cbc03eb21d87d8c8bda9e898ee69eab4113084f1e40",
+      "visual": "f250aa00edd3ac5e4226a2cb4ca30600c5aa8a868fb1e83b160dc70b8d9cf3f7",
+      "mode": "exercised",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerDefault.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-inline-drawer",
+      "implementation": "10e4503ecde8a7bc2d727eea1472a4a0b10e3a6032da663147b2892dbcccc049",
+      "visual": "d1ef04369103915935201403c1e21974896be79dd09025f0703b7159a147dd54",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/InlineDrawer.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-motion-custom",
+      "implementation": "06a14f6ac99f40569e36d785aa70088cef372568c1e633655d2cdc62705afd85",
+      "visual": "199fd7e0bbd20e3bf58e666b4fc8c0ba379f3ce4d984b66b240bd376d857b8bb",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerMotionCustom.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-overlay-drawer",
+      "implementation": "3b8bcaf914b29374b2c21c00cba4d6404e528f95e1aa94fc35920664076ed409",
+      "visual": "733c61bfa7c22cd87c58549bcb870890d3f67e9ab26ec0f204ee83b1cc31d832",
+      "after": "edbc79a30b9f4356ad689cbba425c6f546f76f46cd09b96b3033d0565cfd91e6",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/OverlayDrawer.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-overlay-drawer-no-modal",
+      "implementation": "6928f16585da0f1a62ee50498920822bc88d64a4a1adbacec391dac437ca2197",
+      "visual": "eb95ccabe39c29d064231fa1c4256565dc8ea7caab6b67abcaca1d8f517e23da",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/OverlayDrawerNoModal.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-overlay-inside-container",
+      "implementation": "8339461a4dc904102a0790d3e34391e1fa690e5651d661ea6b9f483f5bc1bbb3",
+      "visual": "795ce4062ae2e4de1f03edc3a2bfab3ac5d9170b1a3ec11f59a9835b5e4b5cfd",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/OverlayInsideContainer.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-position",
+      "implementation": "3b136d9ea1f95fbfae342cd6c9b545016c76d9c7b7698b9a9572948efb6a9ba5",
+      "visual": "be5aae1a2128b1a260e464473d6f44c8268e7b99ddcaeb8db3dbffcd156e13c3",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerPosition.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-prevent-close",
+      "implementation": "44de69aa039a7c69d98a02e4e0a60d08bb3175729faba00ff86e0a2ce3fc5fd5",
+      "visual": "733c61bfa7c22cd87c58549bcb870890d3f67e9ab26ec0f204ee83b1cc31d832",
+      "after": "1341a07f6d08769d91d6a9c9de00bf2875d68346d1d944a3f1f8f31e3002f0ef",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerPreventClose.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-resizable",
+      "implementation": "898e7ee1ce92ad77da57667ae92c3bda3939f84ef5254557127b083cbfe7fab5",
+      "visual": "81aa54b571902147f921affc5f01fe76cbad1443636ce22cf24aa451765df3f1",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerResizable.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-responsive",
+      "implementation": "126d092bd817adef59144738da404687a3e3a7f8ff6610666060d3cb58143a50",
+      "visual": "c71cad88c0f547aa168ce34af0ce01646ad3c40f5a83a51085224d65658caed7",
+      "mode": "exercised",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerResponsive.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-separator",
+      "implementation": "5b6082548ad227357a505f415f856b6e4d3f90cdabf4aaf64022e248b72a32af",
+      "visual": "d3e771ca2d7862c8f33b3272dd12ab0fcd284e23b94fc5424d0d5a161ded3b98",
+      "mode": "exercised",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerSeparator.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-with-navigation",
+      "implementation": "fdb8a5c0d15159d4906c5404aec66f43ff9dd1e39a813d63f3a56221e0fe0b91",
+      "visual": "733c61bfa7c22cd87c58549bcb870890d3f67e9ab26ec0f204ee83b1cc31d832",
+      "after": "38171065ee228942aa81382afd35bed0dbb685f65197ed4ee3de8a3edcf79a9a",
+      "mode": "observed",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerWithNavigation.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-with-scroll",
+      "implementation": "7424e9bb98fb199a81ba4f61f1d6dadd1ec3fba96ed944d5c42a76b5bfa2edd9",
+      "visual": "ebf028086a7fee42e825a782c1d0a40d99e99de65ccd7a1c4bdb9896c8df07ba",
+      "mode": "presentation",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerWithScroll.stories.tsx"
+    },
+    {
+      "id": "drawer/ds-fluent-drawer-with-title",
+      "implementation": "9acff25709c3133cd61f76076b184313521f36a14a93bd0368f4a43a5f40ef49",
+      "visual": "1b8fc4059e61a736f0f26a3b0d307a3575894833be4ff2ec9acf1922ba8598cc",
+      "mode": "exercised",
+      "file": "packages/react-components/react-drawer/stories/src/Drawer/DrawerWithTitle.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-progress-bar-default",
+      "implementation": "c9612302dc584af95f9279ce7bc3b7403f05b5341995fb5157b838f036a0deee",
+      "visual": "00efd5578652b54397f98dccb6ed0ec48ce0b3556eeade7004f09dc6980e6c07",
+      "mode": "presentation",
+      "file": "packages/react-components/react-progress/stories/src/ProgressBar/ProgressBarDefault.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-progress-bar-indeterminate",
+      "implementation": "0b7cc767c3a79493235b693273cd806bd64ddfb7936ff91b1ac03a5d4e9429b0",
+      "visual": "3f05e586b1b4e93c8b812fec49af1fb2b7296e3d1f3b8b83823e5c2f4a0e65be",
+      "mode": "presentation",
+      "file": "packages/react-components/react-progress/stories/src/ProgressBar/ProgressBarIndeterminate.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-progress-bar-motion-custom",
+      "implementation": "2179fddc94d1f600ea9df15db8574679471c76f736138386dbe0da046bd4d25b",
+      "visual": "b166072c85e812bc4b59d2a453819a14ac4a0525d0d98dcb31ddbe86774fe302",
+      "mode": "presentation",
+      "file": "packages/react-components/react-progress/stories/src/ProgressBar/ProgressBarMotionCustom.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-skeleton-animation",
+      "implementation": "8c1a1ab2deffaa1c57e83b77ba95afe8dbfccea23a88e1a8a09adf29a89061ef",
+      "visual": "9be5b1d7eb3b7f4c9543c9452547870c677f7661da68858772aa38093ed1508b",
+      "mode": "presentation",
+      "file": "packages/react-components/react-skeleton/stories/src/Skeleton/SkeletonAnimation.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-skeleton-default",
+      "implementation": "4a2e6c47af39cab55f98be4aa26db52b129811e82302b3d6b8e77bd6da07a9b3",
+      "visual": "9c998395f3f99e93d6b70c900ff1e0e71d2b072220a6c1b3ed43d521e31cfb5c",
+      "mode": "presentation",
+      "file": "packages/react-components/react-skeleton/stories/src/Skeleton/SkeletonDefault.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-skeleton-row",
+      "implementation": "7ca9c5fdb3718b33c824ab48bd423a428c878aafc787325923b7e923c79f4464",
+      "visual": "7259c68a8a9396bfbfb0cf8977d922c6c63c82b852e791059c6507dc3382ad90",
+      "mode": "presentation",
+      "file": "packages/react-components/react-skeleton/stories/src/Skeleton/SkeletonRow.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-spinner-default",
+      "implementation": "0314baf04c5b04fc62d0150e077e9e5434fd0bc14d4f5eb7fcc43b7acce4e67b",
+      "visual": "3daec9677797866672165a278cdfd801c278325e801a60af6c1a0994e1559980",
+      "mode": "presentation",
+      "file": "packages/react-components/react-spinner/stories/src/Spinner/SpinnerDefault.stories.tsx"
+    },
+    {
+      "id": "empty-loading/ds-fluent-spinner-label",
+      "implementation": "76a7b69c48523d9308fff76f3c0bc98c5a261e1d7e666a33715ea18fab770677",
+      "visual": "3c84f4f165b9fb74eba6f2724a1b74384cf1bee043c2165fe595f4d808bcb4f9",
+      "mode": "presentation",
+      "file": "packages/react-components/react-spinner/stories/src/Spinner/SpinnerLabel.stories.tsx"
+    },
+    {
+      "id": "gallery/ds-fluent-carousel-controlled",
+      "implementation": "689fc4160adfbf63b682355eeaed9c08eab74abd8bf6b2cf94c8bf25810adbf7",
+      "visual": "faf8cd60f7c616b322a7f199c00bf1536c2566f0f8073a86605ba5143d7f091e",
+      "mode": "observed",
+      "file": "packages/react-components/react-carousel/stories/src/Carousel/CarouselControlled.stories.tsx"
+    },
+    {
+      "id": "gallery/ds-fluent-carousel-eventing",
+      "implementation": "a4c6324f92e7b9b84f6764b102d13f4adfdcf41d76c400c5e35f5ff7863efc0c",
+      "visual": "d8866d09bc2e7f6acde604326bfebb8133fe3c489434f2c1396e2707be2d1b60",
+      "mode": "observed",
+      "file": "packages/react-components/react-carousel/stories/src/Carousel/CarouselEventing.stories.tsx"
+    },
+    {
+      "id": "gallery/ds-fluent-carousel-responsive",
+      "implementation": "2b0c91d72e922dc90dea8ba6d05ccb9b4234591fe5301d36052b4795eeb6e638",
+      "visual": "d86d9de9fa4970c81bf230705372ac391412267a76bd59f9c256d381122bf410",
+      "mode": "observed",
+      "file": "packages/react-components/react-carousel/stories/src/Carousel/CarouselResponsive.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-contiguous-work",
+      "implementation": "3c439a8d6a1877f0f2e47ec0322f5b7f2a8e600ba83cfeb99e14e54dfe7001c3",
+      "visual": "678d62a50da72a72dfb62eda205b6864aaa27d238fbc5ac73402c27fb53d3413",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarContiguousWork.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-controlled-navigation",
+      "implementation": "30fe13f4a84cb9b877e7e9a2a05e05310052e553baf8bdc69d2a8fd936695cea",
+      "visual": "aa83f3a27433326ee1dc2932cddbad658f95aeccd29b00c17e037a349e11171d",
+      "mode": "exercised",
+      "file": "packages/react-components/react-calendar-preview/stories/src/Calendar/CalendarControlledNavigation.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-controlled-selection",
+      "implementation": "cf7d7eef683be804a171b6577c4a16736ce38289abf28fc500d61aa4a5ceb2c0",
+      "visual": "2b66a0542c6927ae586c76aca143edcaa8b74b286ba6c838fc6f89be1de67202",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-preview/stories/src/Calendar/CalendarControlledSelection.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-custom-cells",
+      "implementation": "71816922fb6e2cac3e4f968b94a213e167077dac983bdfa9c84b403020bdd0c6",
+      "visual": "561d7813e9b9fb8ef81e54a2a5a8b0a9b1fb6011ba34be76f928e314f043bfe8",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-preview/stories/src/Calendar/CalendarCustomCells.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-custom-day-cell-ref",
+      "implementation": "a4d291d4d6dc14a923498e4e81111991fc339735a16ba6c5cb339c730dd07461",
+      "visual": "65287d1acac68afc74470ba75f54901aa8d42779461db347159798cb1d1dab6b",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarCustomDayCellRef.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-date-boundaries",
+      "implementation": "72987629ab8e3375b44011760e790ef6454c424512764b5f3cddc25c9cb2fa49",
+      "visual": "b29695b3f7f1ec0a99984097638de5b17a1458a6e8331115df36ec5676458b79",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarDateBoundaries.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-default",
+      "implementation": "1915eb24da9246d82fcc76557fc67f556ff07081e3d1ad7aff594666d65f4b01",
+      "visual": "0f3e61bde0247d6736ab7251560099ed2aa7acf34af6a14005a60983b65afed6",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-focus-and-dismissal",
+      "implementation": "99fc74f857a82da42cc4b18881af7b9d3fd03a7cfa34924d863b30a5f7997609",
+      "visual": "9bf2424b48d15990ad3ce336c2235a13abb2109acb85b929329a245ff4bbe2ec",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-preview/stories/src/Calendar/CalendarFocusAndDismissal.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-localized-formatting",
+      "implementation": "dfdebea5b18063fa4b2032df6b131a291a3935586afc5042cce58702d4851270",
+      "visual": "c8e891708b85080d58ed2ffad6e5c429861b7357126a3e20861cb7992127854c",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-preview/stories/src/Calendar/CalendarLocalizedFormatting.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-marked-days",
+      "implementation": "597a3e4f6148e1bef373266332dc8e3253dff7d6b3169bd861d83ebb27eedc22",
+      "visual": "62ba47d705d41d9a931cd24eac4af0aba5b197250b9b9719aa0739d5930a40e5",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarMarkedDays.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-month-only",
+      "implementation": "3454df5b9e02657e1033dc24ea63187eed6aad65d060adc1874262e50f0d5819",
+      "visual": "5c77265b912962cec82ed95dd55f20952d4e2b87f0365f7d9e12a0010fc2ab0b",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarMonthOnly.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-month-selection",
+      "implementation": "5059c386dd91baff8b9f6d44628a591cfb64c29368fb5120fbdff491f5100471",
+      "visual": "dd825840cc84270ceee1daf54395863d1f39b57df18a21f3aaeb7cfd45316df2",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarMonthSelection.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-multi-day-view",
+      "implementation": "8e923aa628c732ce85d074f5f2e36e1d3dd150c06ce2143bc18fd7498d7cd88c",
+      "visual": "4a8a897f7663e8f1b35d904a66e15a21e4cbbe9ec61cf369e4d1844c9bdd0d30",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarMultiDayView.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-non-contiguous-work-week-days",
+      "implementation": "bd74637d0520def08e7748e842abf4ef57f6fed517ed2789294e9742e160a005",
+      "visual": "985e94e8a7ecacdf95ac87186d585ce9748073503d22f3bbfd88bc5c0df8e372",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarNonContiguousWorkWeekDays.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-overlaid-month-picker",
+      "implementation": "6da4f4020faff9fa56549f02e972f2c441df528ad8f93ae24fd23a8e00e95195",
+      "visual": "1c33b43a5c2a974bf68534cff1fb3d41913d8764b5707df3f013c2d1e0ab1169",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarOverlaidMonthPicker.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-six-weeks",
+      "implementation": "5de7c46e36b283a4eba1cbad4ee6469472792ebc9c8cb28d8634bfdbd36d2062",
+      "visual": "c375d83360b3e0b9725c5b2d98475a7e4dfb62b893febc695aee9a7eaf0af599",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarSixWeeks.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-standalone-pickers",
+      "implementation": "8a06609f827a2f09691a6af5e98673bcd5dc45c897d644d271c67ed880034d5e",
+      "visual": "c7a5fa31afd5ec3076b93a8371422d01d42dd67ebc1558c105f52392dfabefbe",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-preview/stories/src/Calendar/CalendarStandalonePickers.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-week-numbers",
+      "implementation": "317c11acafef2b8577b173b6d685367a1019c3f197533cbbe0b0bd3a94bcbbaa",
+      "visual": "d4373152ac0053ec78d9cd47fef76edba56d577e89179d0453535ff3fb22b915",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarWeekNumbers.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-calendar-week-selection",
+      "implementation": "c2b5e45c353055fcade39c3c3240543086e9de27ac8ee791e320a099332a0251",
+      "visual": "f6f1c8b63ee601df153abb9c7bf90a51f6d09def5f4212aaae549150aac15b63",
+      "mode": "observed",
+      "file": "packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarWeekSelection.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-controlled",
+      "implementation": "85d38858bd5763af0687e31cede38070b3ee535132019355c592cb7dd94aca3a",
+      "visual": "cf6c50023b0a736d43d10dc6fe64665886f09c50eece908ba63aa7b2452ee0ec",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerControlled.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-custom-date-formatting",
+      "implementation": "13a300dc98ed9f143aaec56809388ad544936e5279de6c39e2c5321d73ef7511",
+      "visual": "ba9abb6fee966833579430b9229b609ff26d4baf77f0611c6ff246de449c8518",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerCustomDateFormatting.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-date-boundaries",
+      "implementation": "9dc3e6bc0d7ba2d0db512cdb279d5366613742be3f41061e5339d8d4219cb37b",
+      "visual": "7fc8f4e7dd61b661d56d756541e515eab20d8862e25b2d42c78e383e15e44e14",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerDateBoundaries.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-date-range",
+      "implementation": "eb1034dc178012ee743ebc064b80147aed0ed12882af7228a794503f97a90e2f",
+      "visual": "15ca6bfe36868ce3d80f0f1d83230244c2d162055f73439675281fc731d03bf6",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerDateRange.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-default",
+      "implementation": "539b28dc944ca49ef336ddc0771d841bd19985a0574f0dcf8199b5ce788dae29",
+      "visual": "a14df1c3871df7096e83bac48fddd6f846807f776998f8a9e8ad5e4ce35f7045",
+      "after": "ff31f408dd8dd9de86f3b79337c7fb87d09ce2fdef81f0a3cc99e006d04c2650",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-error-handling",
+      "implementation": "dda8418b74b3802b1a563e74d4a94773b9d5f5664c011fdf8c7e311078bc026c",
+      "visual": "2c86607ab432c3dba86902096984d6015dead1dc4d3b7e6f23f24bc3dc386e96",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerErrorHandling.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-first-day-of-the-week",
+      "implementation": "1f70f24497db038639eb4ee62b588377918f9f73ac24261d1f36902faf2ebe7f",
+      "visual": "310f2393029ee3fb9aa34c642fff88ad75aeb342a9cda1fff20a139a197d2678",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerFirstDayOfTheWeek.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-localized",
+      "implementation": "b3679d58f53fa59f08c6a5ebb813c40532cce65e91284c13c8da2ca370f6fb0d",
+      "visual": "31140ed486cc8f24ca1c154f19ffc2e7ae25090384d67a067238a3db2edeb2cf",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerLocalized.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-required",
+      "implementation": "f4966e6a027fd77d7be46babb36e404464588378e120a44d8f70865a50ded37c",
+      "visual": "8f0db08331cfb4dd05d220f06e557978d27dcddcc43f45df5249306818de2970",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerRequired.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-date-picker-week-numbers",
+      "implementation": "8943271fbb8530d4d36bd9dcf1e5cca1e16ddfbd5d7983fe72e0df13fbf1987a",
+      "visual": "766e2a752e5574a6f4efbbaffda24dc0cb58496c9aca0d7e407b0d2661ffb9cd",
+      "mode": "observed",
+      "file": "packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerWeekNumbers.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-field-component-examples",
+      "implementation": "2d6f55223042dceaef8f17f9305cd7021cc1b1c7b4783c5ff62ed82add175709",
+      "visual": "1c40f0fe0624166579ff4ae212688793c5155d735d7f289447a1f425541af1dc",
+      "mode": "observed",
+      "file": "packages/react-components/react-field/stories/src/Field/FieldComponentExamples.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-field-default",
+      "implementation": "1df4d1bd148489c23046265b118e74724609f45a66a64fbda549d1c6f6ff99c5",
+      "visual": "716cc3a3d135394eb7f5b7a62f2d71c5ae2ebfecdb26bc2202b971e8766722d7",
+      "mode": "exercised",
+      "file": "packages/react-components/react-field/stories/src/Field/FieldDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-field-hint",
+      "implementation": "a64b3b2e839c3eea66c37899cae71b9783da824827e3784b6eb6d5c71a854ac2",
+      "visual": "3a05c988badcd06fbeb84d92aa6a7a1448afdf1a3945841adf1b96753b50368a",
+      "mode": "exercised",
+      "file": "packages/react-components/react-field/stories/src/Field/FieldHint.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-field-info",
+      "implementation": "9139728caa8545fb579dc784b04d7e2cb2a0ed283c56386969f83e4ffa556cf8",
+      "visual": "ac1e17ca56ff9d9747cc049903f67ea75c99f2165a7bae9c34848f24ac6bfc85",
+      "mode": "observed",
+      "file": "packages/react-components/react-field/stories/src/Field/FieldInfo.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-field-render-function",
+      "implementation": "a45d655c30b733ad34b4fa2e1e0f93240d2057d54119ea06c1e6f2474cb24915",
+      "visual": "3f1660f8a3abb9b7273f51a6507bb01613f59c083829af9e30a34b0b0c79dda5",
+      "mode": "exercised",
+      "file": "packages/react-components/react-field/stories/src/Field/FieldRenderFunction.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-field-required",
+      "implementation": "6c71a5ac64854a0d68fea5231766948ab81ac7526d81c42dcf81412d5f04a833",
+      "visual": "79e672b6062ea72f1cf496f302a20d1865e2bd3eafcd9bc988d9869543e9296d",
+      "mode": "exercised",
+      "file": "packages/react-components/react-field/stories/src/Field/FieldRequired.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-field-validation-message",
+      "implementation": "212babed2f16d054a7131fc779ab041ef1a1e1bbfaa4235cbfbb14b6fe04c1a4",
+      "visual": "ed43497c7a8c0284cd3a392dbbf84077b6b8dd3a1a4ecbfa7c5e54a945488033",
+      "mode": "exercised",
+      "file": "packages/react-components/react-field/stories/src/Field/FieldValidationMessage.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-input-content-before-after",
+      "implementation": "737b53293218812e4b320ff587774ee417d21553d1e6e2079e45c096b2f7a9bf",
+      "visual": "a2a8f6ea9af4e9c6209e12c4e090137d58e6dea78de869868f10416f5014b6dd",
+      "mode": "exercised",
+      "file": "packages/react-components/react-input/stories/src/Input/InputContentBeforeAfter.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-input-controlled",
+      "implementation": "ed795699949f34ab52477861f4b7a887d7f7b7cf04aec552c46393cd389ca507",
+      "visual": "24e608c4efee76126be744ebb47ae7707683663547b58cee89c5262e80f3e44a",
+      "mode": "exercised",
+      "file": "packages/react-components/react-input/stories/src/Input/InputControlled.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-input-default",
+      "implementation": "3e192c027ca13de954557d969b35b142b2187b08ec2fe7f4d5be8f7c6c29a49c",
+      "visual": "55a09529d4cf8388d3e677c7de7594fcdbadecfbaf96aa754271c10ccf513819",
+      "mode": "exercised",
+      "file": "packages/react-components/react-input/stories/src/Input/InputDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-input-placeholder",
+      "implementation": "f1ae5ad8b85d191e2f42a428ed86e2c23763e273966140c768d21a5eadbc1cbc",
+      "visual": "c54444cef2a5195764fd5ed6883d6c5e8425e45009376d9a4abd51bc10e44c1a",
+      "mode": "exercised",
+      "file": "packages/react-components/react-input/stories/src/Input/InputPlaceholder.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-input-type",
+      "implementation": "c8ea53b2f87a63651659c4acc6a013e61f66d54a8308e1a2592e115f9402265e",
+      "visual": "3aea7543f3e63a2715364facd79c48ba906642d5f714be0bcdcf70814c2b9521",
+      "mode": "presentation",
+      "file": "packages/react-components/react-input/stories/src/Input/InputType.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-search-box-content-before-after",
+      "implementation": "0662e54f874a1c54b8d566bd01c79afe724955ca170fdcb5d73265b5ca16098b",
+      "visual": "0436c5dc14cfa7efd3374945391e79bd581524f5de995e5d7411dd71c0615ce3",
+      "mode": "exercised",
+      "file": "packages/react-components/react-search/stories/src/SearchBox/SearchBoxContentBeforeAfter.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-search-box-controlled",
+      "implementation": "b450c3f062a059b4f6e890a9e2407ecab5c272d9fdeb215ddcb354b9d741baa6",
+      "visual": "56f80204d27876e85e96572187fff1718d34ba103ee0bac906115a9d17f4c260",
+      "mode": "exercised",
+      "file": "packages/react-components/react-search/stories/src/SearchBox/SearchBoxControlled.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-search-box-default",
+      "implementation": "5b508cc3a86254c4793d4fa33715c1b8d3b79788990def62bf4833a1470464c2",
+      "visual": "07e250c96d65b887f3da628d20cc10c8d2e11c0dae08662340ed621b7ce8c04e",
+      "mode": "exercised",
+      "file": "packages/react-components/react-search/stories/src/SearchBox/SearchBoxDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-search-box-placeholder",
+      "implementation": "497dfa0d0bdb70878805d57d7575d49b74d660e49692330e57f92c480b4974b0",
+      "visual": "7528f37f64472a50527f46fcc7c452f7fd92137e6f8a6deb90678a9d35bd4f50",
+      "mode": "exercised",
+      "file": "packages/react-components/react-search/stories/src/SearchBox/SearchBoxPlaceholder.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-spin-button-bounds",
+      "implementation": "c2bad94dd0c8ca9609684694ae2d61d9eabb70395aaa5c03e4ee066001366423",
+      "visual": "b82f5299c870ce1674130d7d343ecc5d52a5c610c5351795f615f7c28cf634b4",
+      "mode": "exercised",
+      "file": "packages/react-components/react-spinbutton/stories/src/SpinButton/SpinButtonBounds.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-spin-button-default",
+      "implementation": "2c63144ca6574cd210804744b2b158407902bd654cddc25a37e2472efa9b0693",
+      "visual": "0ce29238bb68f242e55c191c23a54901581e35008fb1472a84c5ceabff665fff",
+      "mode": "exercised",
+      "file": "packages/react-components/react-spinbutton/stories/src/SpinButton/SpinButtonDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-spin-button-display-value",
+      "implementation": "a333f29f38345223b62509db359115bea05c77c5da903809bdc5ce952c442985",
+      "visual": "d608e295fe077f1c247a50b9c8efe621d071552772956bf432d66271faba9977",
+      "mode": "exercised",
+      "file": "packages/react-components/react-spinbutton/stories/src/SpinButton/SpinButtonDisplayValue.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-spin-button-step",
+      "implementation": "98c932be7abcdd72e098fb1c41abae706035a7349db01a80ce5661249d4c3532",
+      "visual": "e606980577a32b318c9a8e97766662b49355c2a7ce827f1af0159c400bb3b985",
+      "mode": "exercised",
+      "file": "packages/react-components/react-spinbutton/stories/src/SpinButton/SpinButtonStep.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-spin-button-uncontrolled",
+      "implementation": "18f64418830d5479687d760d0b8c786c9eb07e5898ffa3c09d42fc86561ba985",
+      "visual": "8cc0ec9f6a5f6690ad898184ff1265d76428fe8fb8af0c722bbe83a4ea05ce32",
+      "mode": "exercised",
+      "file": "packages/react-components/react-spinbutton/stories/src/SpinButton/SpinButtonUncontrolled.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-textarea-controlled",
+      "implementation": "da7116807c669a0125cfb293fb1bee7961648094fbe5ec6fd3be9e3fd2e625d5",
+      "visual": "1a2abf13416b5ef9b558ee18f87e597c23f53753eb4170df2bd5c09be07e760b",
+      "mode": "exercised",
+      "file": "packages/react-components/react-textarea/stories/src/Textarea/TextareaControlled.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-textarea-default",
+      "implementation": "5257c605a4d1102c164e41d4c0657c8e8c5c6a80e9daefcc1886e808c228d73a",
+      "visual": "9587b4fb98e90a881c08e445af908fd2ca17ca171a88627a4fb0786f526cb1f4",
+      "mode": "exercised",
+      "file": "packages/react-components/react-textarea/stories/src/Textarea/TextareaDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-textarea-placeholder",
+      "implementation": "796fc94a810d5a384bdd747f5864be1755577c62e61aea5c0dd702d1414108b0",
+      "visual": "0c3061b07fd941ec97927de689f0f91a99bdef6449bc89f39ed2b4c383542c65",
+      "mode": "exercised",
+      "file": "packages/react-components/react-textarea/stories/src/Textarea/TextareaPlaceholder.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-time-picker-default",
+      "implementation": "7884b3828663fdadf04e5dc892662939bccec721e7303da0ff71bdbe4c76a507",
+      "visual": "54985db624d46c6d66436815b1678abbf70c1ecd068ea5f99064592a18491e89",
+      "after": "816e63bb956fea2fcddf37227fe673dbc4e784cbecfeafd4647fd5f9f68f6729",
+      "mode": "observed",
+      "file": "packages/react-components/react-timepicker-compat/stories/src/TimePicker/TimePickerDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-time-picker-with-date-picker",
+      "implementation": "9073724237c51a632aae7ef95ab11cee966ec2bc19d00087de2238528f3e3fc9",
+      "visual": "99b7c4e18eb8a066b516499a3fb4b60b19a6e8834b7a7ba591883639a0fcd9b4",
+      "mode": "observed",
+      "file": "packages/react-components/react-timepicker-compat/stories/src/TimePicker/TimePickerWithDatePicker.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-use-typing-announce-content-editable",
+      "implementation": "ed9b816ee65f1082ad6710ec5cdb43b6da4ac9802d8a7a958ae02a5453d17be1",
+      "visual": "e2a1eee36c3bfeca956046140ac973426364c50a2e2cc4dfdef2b248da7d408d",
+      "mode": "presentation",
+      "file": "packages/react-components/react-aria/stories/src/UseTypingAnnounce/UseTypingAnnounceContentEditable.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-use-typing-announce-default",
+      "implementation": "be3a236c1b17544da091882b0959993b04b11bb5f66537f4e1dfe0f476ed8916",
+      "visual": "a18e31b0af6b4ddebfbf66c5f717c83d213b536ca864cba05050a99a2f93d511",
+      "mode": "exercised",
+      "file": "packages/react-components/react-aria/stories/src/UseTypingAnnounce/UseTypingAnnounceDefault.stories.tsx"
+    },
+    {
+      "id": "input/ds-fluent-use-typing-announce-filtering",
+      "implementation": "bc615a87e143e740103e22fd7dd5f7e57b393b7c6aba3c0e78b919a3f867b345",
+      "visual": "6485cf4987fcac8b7fa7a5c3b724dfc565ff097418c9975de7025bc3d6a27aa1",
+      "mode": "exercised",
+      "file": "packages/react-components/react-aria/stories/src/UseTypingAnnounce/UseTypingAnnounceFiltering.stories.tsx"
+    },
+    {
+      "id": "navigation/ds-fluent-nav-controlled",
+      "implementation": "fc17e6e51593a172aa3fc4bf3e2f161c058d6b22ec647f2b0f0d1a8273dabc1a",
+      "visual": "c316611e4e4bbd487baff26e9bd238a6e163151c538250f7822b4d1c941fd0f0",
+      "mode": "observed",
+      "file": "packages/react-components/react-nav/stories/src/Nav/Controlled.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-aligning-with-selectable-items",
+      "implementation": "def3384f1c00af2bb29b7973fdf0126e5183cfdba76d28aadd41ef12a81aa496",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "929c3637157f7dfcf3f85d20ed8d96091270726e3e5d21966abe206ad1267423",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuAligningWithSelectableItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-anchor-to-target",
+      "implementation": "3d707f6bf86be62a6ab6b20af2e5aecccadff4f4c15ddb040ace9b1dc657b0fd",
+      "visual": "23393d20ef4d742369efbd99ff2ba83bfde6f1caafc890f10a3f9101ed9d0079",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuAnchorToTarget.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-checkbox-items",
+      "implementation": "e896b1da42d6f3e69550a518c1650d89edb471c03c719eb377fb441a449c612d",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "641461e3cf6a3978a791d9e4f4834fb4fe0ca24b47ea588e432e9a5c9b859fc1",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuCheckboxItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-context-menu-custom-target",
+      "implementation": "d9eb703f89b740e6c52da1a31e2a0ed48d840da246dd139e5fdc6056dc3a272b",
+      "visual": "39bb6e5478d588f68ba48af40cd353e47730c1592230b0e9e944c12c361cffb9",
+      "mode": "exercised",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuContextMenuCustomTarget.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-controlled-checkbox-items",
+      "implementation": "992aadfdc8e808b8b4b4d4b0e3089c2afdd8d533181b1d3092a51d5cf7be693c",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "3011f42ff3b25e84c58765a7f233133600c6e7b0f9a6524e8d69e2dd73a2f158",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuControlledCheckboxItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-controlled-radio-items",
+      "implementation": "61a97543b191371f5016d03e2a7b49d52493630eb45db238c2c265da16e65edc",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "c136e9d0053e79eef4ecf8f934a3c560b611e7ce4807fb2ec9eb91bf60824846",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuControlledRadioItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-controlling-open-and-close",
+      "implementation": "c964dc45de3530dbb139926fa2adc6c8e1a0d690a7d67c9eafea1693b4007113",
+      "visual": "239d5e0ebbdd66d4894fc1d779fa58620eb96a658d78da46b456be4496d5aa69",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuControllingOpenAndClose.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-custom-trigger",
+      "implementation": "9cb79f232d15dface428836acea16b697f281bf8757318ed8916ed8d9d093946",
+      "visual": "9970a7114517da29b155c7d7acc0026f0b18d0bbc0f0e677911203a6305d8e8e",
+      "after": "14ced11946c42adbc82a761e67fcb044b52b0de379aa64ef9e1abd6d160e153e",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuCustomTrigger.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-default",
+      "implementation": "afa5323aaa55f38b04ab7f1502c818ccc55ee02a8f346760442ef7aa0e15ffcd",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "c587273e42d9125c5780849a510d7d80b1b6f39e3a9e37a5d3d0745ea450121d",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuDefault.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-grouping-items",
+      "implementation": "ce0541b4130d59cfeca08c5580bc32e5e31da9d517a41d3de8efb8413a2fe381",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "22a306c5a18b43b16f7ea03e90e634518badf922bccd806a70ad81e4aa1f51ad",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuGroupingItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-list-checkbox-items",
+      "implementation": "4867506f7bc5aa26c5caf3e1f19dfb9615361cbe9bf08145e5a0dcb0ae294839",
+      "visual": "f3f3ecefa24a73651f3c8b28c7799cef9bed0b90ce5ab922095a8725420c1964",
+      "mode": "presentation",
+      "file": "packages/react-components/react-menu/stories/src/MenuList/MenuListCheckboxItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-list-controlled-checkbox-items",
+      "implementation": "0efb3f486f3985ea2208f2b8220b6cae5823966e10e4dd77ab246d4372157aee",
+      "visual": "34a8b30e932fabea158b8b1cb5cfc864802bf7b40812a0106ad5f9b44f63b4b5",
+      "mode": "presentation",
+      "file": "packages/react-components/react-menu/stories/src/MenuList/MenuListControlledCheckboxItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-list-controlled-radio-items",
+      "implementation": "46996c3f25b96f440d93a1120e16291f96680a670ad966f77fd956e2c469559f",
+      "visual": "195505cc8b62f21f085c22e95c3ec82096a2d7be874d7ec22e4331d6bab866c9",
+      "mode": "presentation",
+      "file": "packages/react-components/react-menu/stories/src/MenuList/MenuListControlledRadioItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-list-default",
+      "implementation": "b51f45387c1b3a238b4b6e274bf06a5834a76678e6fe309c1f68a205a5c869b1",
+      "visual": "9a4049f128561137cab4c1e45167dbcfb3fa525896961dad3c7ae19f5bb8bc19",
+      "mode": "presentation",
+      "file": "packages/react-components/react-menu/stories/src/MenuList/MenuListDefault.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-list-nested-submenus",
+      "implementation": "8094da61b6f8e4d54a674665416a158a1e09d9495e33f5802971d1298560609e",
+      "visual": "09990aa3e945234ab7f75f03da8ee4e97e4de438e3bf4d4d97c6ed846b86309e",
+      "mode": "presentation",
+      "file": "packages/react-components/react-menu/stories/src/MenuList/MenuListNestedSubmenus.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-list-radio-items",
+      "implementation": "3b7e4435b0cb0a6ad47bb8092754ea8ef696ed19c06bc165f315dac0ef084b45",
+      "visual": "b6628b46082312f42d745b3072a098629bf21e0c8ccccd75418b9576d0af4585",
+      "mode": "presentation",
+      "file": "packages/react-components/react-menu/stories/src/MenuList/MenuListRadioItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-memoized-menu-items",
+      "implementation": "73e1043d6727d13a01c93b9c9169b4ec4ce48f2c815e67d9417c4dd908490524",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "b695c1152ae72bf43092d96283f39cbaf96e06bbe12803700e17515fd473d3ac",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuMemoizedMenuItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-multiline-items",
+      "implementation": "370b65dafd4721091dd6cdb18ddb1f7b1b4721f565cbeaca73d1e7b52e6d429e",
+      "visual": "adbe0b1f9aec1ba61b247a9c9f284784b9812e03ff76740a75f2e8b3803908f2",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuMultilineItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-nested-submenus",
+      "implementation": "9d47f6eb2363ec598ea32cbbfe9c62f916dd6d8a0d52974fa8dbf5cf8570ccb4",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "654c2aabb064fb30eaed054edc51bd666cadd0f4bf570905053d434c850739c7",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuNestedSubmenus.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-render-function-trigger",
+      "implementation": "61b63ed52c60f5249bea070e2b0839c0c54598c48d76c58ed7067ada3d6cbe42",
+      "visual": "e065414d58add9736870b056ce863787afb46d6a3934f0239373baf0a9aa7135",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuRenderFunctionTrigger.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-secondary-content-for-menu-items",
+      "implementation": "c4099005d2d77af783bf011389ed485816323f05eb6c5363595da004508754cc",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "8f2b1034ad174d307477f78410fc11c9753908382038700f31bb85e6c6ca54de",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuSecondaryContentForMenuItems.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-selection-group",
+      "implementation": "c748d27ad5c5d3d6c40f9aeffc4f4640244a4dddf439925b165fb01cfd87db36",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "54dc69baf871e3b922b624a1e3f1eeb461a7b64198d6a077b219a50a3d1f9b9d",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuSelectionGroup.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-split-menu-item",
+      "implementation": "cefdcd7f7b5ce4638cf07b24475b0a0d6c751d3015c6377b205164d82b11c407",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "335a7eb47c0fa9d6962a907d3deb43c8f368b36d4a8a7b803bfcac1fe81faadc",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuSplitMenuItem.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-switch-item",
+      "implementation": "487f607587538d4f0b92c0cde7e250b0c1cd5a33c4d57b884484d1539f2b82e6",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "04f222a34523744e6d8b5abb6dff7fc8b60acd47dba1b0c179f7b1865256e433",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuSwitchItem.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-menu-visual-divider-only",
+      "implementation": "2eceff58f113842758e03f0172f5dac331b907c4c19ef847b06eb6f8eb9b9138",
+      "visual": "9508899fedaa467541f796916dc6f4ecea1c0aabee43ac50c72fd21d86579458",
+      "after": "fe48d6c9147241b6d4b4390c7ea905475a0a6ac01226ef636bda48ddf5b310df",
+      "mode": "observed",
+      "file": "packages/react-components/react-menu/stories/src/Menu/MenuVisualDividerOnly.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-anchor-to-custom-target",
+      "implementation": "d872fbc9aa86e6fc167a3b9d67130a3d503811b486a25714850c151c74f9e1e0",
+      "visual": "2d52c2e6ab19269d15be86c69592ba5934a74af26404b64e1e97fef3f9dd6b36",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverAnchorToCustomTarget.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-controlling-open-and-close",
+      "implementation": "e6490fb8c4e7a2e26daab936e2d4497c3f84b1bdbd1a683fefbf5291f6b1afb8",
+      "visual": "8697f06b7d29792c2009d808b5d0afa731ca8e08b81395548878f6fbcc3467cd",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverControllingOpenAndClose.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-custom-trigger",
+      "implementation": "bd249f9bf29aa3bc23c73b7958a68c98ec89893bff4f3f2f77d6578d096d594c",
+      "visual": "9970a7114517da29b155c7d7acc0026f0b18d0bbc0f0e677911203a6305d8e8e",
+      "after": "f81121db314f55fe1344b6a3fa721bf7182784a48288557f17a070e6b633f9a7",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverCustomTrigger.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-default",
+      "implementation": "e854463b8b2f9e0807b1de804ac0c01b2e5d2c76a4eb020cf779506e4fcad57b",
+      "visual": "485b1f63c2b89d3fae534fe4ac9efd900e581f236b7c46d67f848c9026fb7550",
+      "after": "c28619da04fed40260d0089bac53b12d77b1b51338abd63b3f4fe364927e28e0",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverDefault.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-nested-popovers",
+      "implementation": "6bac62e4d6f17f80027b227b9af401406a36503fcbeefc8ba2d921988c218c4d",
+      "visual": "604a4907fe82ee64a60b41e0239e7509c80450378c4e9ec572bf06bee2498eca",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverNestedPopovers.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-non-interactive-content",
+      "implementation": "85c91ea0ebeab446da6ceb4d821715577e668f38b89706ebe69a5568207978a7",
+      "visual": "485b1f63c2b89d3fae534fe4ac9efd900e581f236b7c46d67f848c9026fb7550",
+      "after": "549617b3990b6722ecf6e1cc1f13d7b4c7d311655baecd7d68a21491616d87ed",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverNonInteractiveContent.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-trapping-focus",
+      "implementation": "04d60393591db1db2c17c44301d7f323de0461417169eef72267970a35e1ce56",
+      "visual": "485b1f63c2b89d3fae534fe4ac9efd900e581f236b7c46d67f848c9026fb7550",
+      "after": "f7c471d5df0f993308685e069dc0c50374910b73c9a1bcbf01b8b9630f62b290",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverTrappingFocus.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-with-arrow",
+      "implementation": "497a3bf0a42f7ec3d45b462d31623c3d78cdc9133d1c02a6bd08dd9c881bc6e7",
+      "visual": "485b1f63c2b89d3fae534fe4ac9efd900e581f236b7c46d67f848c9026fb7550",
+      "after": "693f69ed4640f565dc697accfdf8d8b0f1501443b86c0c036078de9748d19534",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverWithArrow.stories.tsx"
+    },
+    {
+      "id": "popover-menu/ds-fluent-popover-without-trigger",
+      "implementation": "690e2a434e6ff3e62eab887d75888439dfc04cb92f8ef9183b8a119db0c22f08",
+      "visual": "2b8120a033a1d2aab089a8017c4e141901f9684a4376d04475eb905e12c626db",
+      "mode": "observed",
+      "file": "packages/react-components/react-popover/stories/src/Popover/PopoverWithoutTrigger.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-color-picker-alpha-slider-default",
+      "implementation": "1a38f43cefcb0184c9d84b148a799a823fb7e8c949ba85ca115ca8e671caf495",
+      "visual": "9681045686146a7a794834eff8ddc2c721ce6d0f018a8cb8aea6afd2b44d40f5",
+      "mode": "exercised",
+      "file": "packages/react-components/react-color-picker/stories/src/ColorPicker/AlphaSliderDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-color-picker-color-and-swatch-picker",
+      "implementation": "03df466e62222e064d8957e1d552ea8b3cc0de547a37b9a44a92acf4d3186930",
+      "visual": "93bf01c6a0e35e512b43254e0dc3ec4fd1a00f85894ea6cdee6a16621aa36dbe",
+      "mode": "exercised",
+      "file": "packages/react-components/react-color-picker/stories/src/ColorPicker/ColorAndSwatchPicker.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-color-picker-color-slider-channels",
+      "implementation": "603a790cc7aa1dab24cd8db0b291f4ca82bd30f5c1f7a305dd7b1beeb165d870",
+      "visual": "a87f265ae3aeaa2f6fcab43dab94c3695fe547a39a5bda46c27115b3107b97a3",
+      "mode": "observed",
+      "file": "packages/react-components/react-color-picker/stories/src/ColorPicker/ColorSliderChannels.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-color-picker-color-slider-default",
+      "implementation": "d7495f292a1ba198913413c15d6eec361004eaf6c168884a3343537de3b3d6e2",
+      "visual": "82c4a6069dc523db2d323408d09a8388f2b671824a860b4e38b61bf75d293ade",
+      "mode": "observed",
+      "file": "packages/react-components/react-color-picker/stories/src/ColorPicker/ColorSliderDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-color-picker-default",
+      "implementation": "d2075eb91552c7cb7634d8c1e8d3b53109a0dfd95aee03cb3687002709e09bf3",
+      "visual": "f03aa9e6822cd85624c3af80678046b1910e208795d25006fc0d112d1cc6f174",
+      "mode": "exercised",
+      "file": "packages/react-components/react-color-picker/stories/src/ColorPicker/ColorPickerDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-color-picker-popup",
+      "implementation": "636c7c18352ddb0b90f6b77c326c21ee14d1619c05505cedfa1c0bf7424cb2fb",
+      "visual": "ad1a40b521bc643f1493dbb5fb149d00488bf8e43fa8b5a3d3cad4c7be37ba73",
+      "mode": "observed",
+      "file": "packages/react-components/react-color-picker/stories/src/ColorPicker/ColorPickerPopup.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-active-option-change",
+      "implementation": "3a41a3c4a4b34eebac8525b90c385eea793c02e77d93b38e421467ecb797d693",
+      "visual": "b24c49cc5804f7332e3fc3ed35cfa3db75255470b8e00bcef003be4f1d3f09cb",
+      "after": "e70ca9f7d669e4fe707e8aedabc5df4327757072bd96e441038a0be0e848535f",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxActiveOptionChange.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-clearable",
+      "implementation": "c7cf2ba75c75993bc36d575343981c85b8a97a6c8e231ac868aa93e131c01ba6",
+      "visual": "93862103b4917bcf4403d2fa0838cb4feba0f24383908d5028560d39393fe365",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxClearable.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-complex-options",
+      "implementation": "4d3a253cafba678a8d0cae3d7b6e061fd9484343a03faa11774d6c6b115bc107",
+      "visual": "6e8cd31115ab411d0366388f90bbb6bb5e36f8efb97d7cf189a550d35bd8c5c7",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxComplexOptions.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-controlled",
+      "implementation": "a49b16fd951a3773af7628bd740ea76a5b5750a7315e3bc30bdb90cc879d0fa3",
+      "visual": "fdb44fddc13c2deedaa6534056c221ffad39437649d06b90030008168dc72131",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxControlled.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-controlling-open-and-close",
+      "implementation": "67248f5bf46ba228c9927c7faca57abb783f06483c153bd92efaba624dbccbdd",
+      "visual": "e878bdc78b747f05d8e16c2b7e469ea28d25ce8172599c425d7ae7fd81956c59",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxControllingOpenAndClose.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-custom-options",
+      "implementation": "a50f62663abd3967b7bf42d90cab23dbdaa9d6f2a0749cbad0c1c80289d35554",
+      "visual": "b24c49cc5804f7332e3fc3ed35cfa3db75255470b8e00bcef003be4f1d3f09cb",
+      "after": "40fa0fa9857e9a3a56eee57f80e7c0e8167ca3e6e0043637871a767d4a3d5ea6",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxCustomOptions.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-default",
+      "implementation": "8f1a55b6366da00c82bc9bf155009eeae18d304f3d45222a1b535f88bb658db1",
+      "visual": "b24c49cc5804f7332e3fc3ed35cfa3db75255470b8e00bcef003be4f1d3f09cb",
+      "after": "43c9df4fcb17eaa6087d5768db9c1228002f1ab7516e61487c4edcfa25dec230",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-filtering",
+      "implementation": "1a75a44f57992d6e66c6e66c0b1d0cb481c921d5ca06b237cc680091b3eac51e",
+      "visual": "b24c49cc5804f7332e3fc3ed35cfa3db75255470b8e00bcef003be4f1d3f09cb",
+      "after": "4715f0a4178b865a2a4c3b1542d62e390cb63c7fd5e7b37ad17992a0c1e8c900",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxFiltering.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-freeform",
+      "implementation": "d23e9a35993a2e719bf91b4fdcf3faa1a011636e7ba58fa20a3970edfcd128b8",
+      "visual": "0baa54b508a60a85243fafc919706c119f4ad6a96f8919fa8359f516ae0326fa",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxFreeform.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-combobox-multiselect",
+      "implementation": "8f01bcb4ce8b18fb8ad962dcdcd79ec8ccf1b7bf06087ad47164fd5bd2700214",
+      "visual": "0562d7c8b52edf86faf056d363ec2529d6c9d1b5e248ccb19c818405ab2daa9e",
+      "after": "cd9328526c3396a97372859d95a1a34aae4a1d40e3dba9f4a0f27b169202e130",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Combobox/ComboboxMultiselect.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-active-option-change",
+      "implementation": "4b95c5e51bc114a40c93e283ce9aca0391c08bf9fe19dca69e2baab6e592c051",
+      "visual": "07599854cc2273a87ea3b3ad1942543ae00d9ad0d85122d1ce82110fcf266507",
+      "after": "c68a4cf68504a96ce6008dc685811e7b9b9e6c52133a4b614bf33c32b97c43a2",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownActiveOptionChange.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-clearable",
+      "implementation": "0fbe3e735068f3211f9e04812a8a6d26bc5f0aaf8bad75d8752fd8c898239ed7",
+      "visual": "4f7290ca7fc74bd6d021bfc850c83e70a00e919466fdd00b823d11440bbe5d6a",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownClearable.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-complex-options",
+      "implementation": "4aceaf16f84812b5341d79ef7e16cf5c6d429921d465ff59343c7abbebfadece",
+      "visual": "07599854cc2273a87ea3b3ad1942543ae00d9ad0d85122d1ce82110fcf266507",
+      "after": "251dd5a9d9cc1589af1254508cdab1f9db566f24fbc730feef2428c31255bb82",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownComplexOptions.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-controlled",
+      "implementation": "3472546f1d4f2c6e2c03c1157bfb53b21eb038f274b0fde57be57ee9a3de64e8",
+      "visual": "b309a9bf0439ca2b3f1410ec6fa3653421d00202f2afca38e2a39a86f432dbc5",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownControlled.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-controlling-open-and-close",
+      "implementation": "30946566bb78c8b4ce2e07e9f3a692ae11b69974d68d06b29acc35db1f10ca2e",
+      "visual": "01b1643ed439cfc73665c526f3d19a7e583bdf746f4d478259e5755412cb33ef",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownControllingOpenAndClose.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-custom-options",
+      "implementation": "9206bbf8af25b6cbff7dab80ec19907247f83f285d83740456fe84721d94a3d9",
+      "visual": "f73c3e44eeee6d31b8ad2e734d8b76af6313da0f8028a76a2e1f5eb0228ec705",
+      "after": "fe188d585822e257fb6fdaa07169f30bbae26fb7a024aac02364fb6be6d1b99a",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownCustomOptions.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-default",
+      "implementation": "cd561ad732b143e8ddba25aeb739922c96bb9327675fb28f8114b3a8c06d88ab",
+      "visual": "f73c3e44eeee6d31b8ad2e734d8b76af6313da0f8028a76a2e1f5eb0228ec705",
+      "after": "95bb82942ab5b3cce76006fd1388e490ea563f5027b55efac17a4ae793367223",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-field",
+      "implementation": "57935f2c7190b3f65399045bbf014f8d15c6af63c5cf26ae6a58ab349570d1b1",
+      "visual": "3ac5de6196d7e808c2076d6a7af0b6d6c9cee2c06063a7b995196dad48ff5a26",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownField.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-grouped",
+      "implementation": "f8578ee8ca8985b66a0ebdea107e902ad9232820f3da86faece930c8e252c29b",
+      "visual": "f73c3e44eeee6d31b8ad2e734d8b76af6313da0f8028a76a2e1f5eb0228ec705",
+      "after": "2a9d4fd9c78fed1fd677b2dc49fb50972729b49a909500c8623729c774072e70",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownGrouped.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-multiselect",
+      "implementation": "62a35ff6452a2e658aa8e4496f4104cf885647a765b1cc05342d8df28bdc5cb7",
+      "visual": "f73c3e44eeee6d31b8ad2e734d8b76af6313da0f8028a76a2e1f5eb0228ec705",
+      "after": "0d63fd2ed47ababaa2272349ec9117d5ca73fb3adeb1a034a71f4163e9f360d1",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownMultiselect.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-dropdown-truncation",
+      "implementation": "4600e3bd45371a5546f504006fde0d565349bbb727186c49dfc531d612362825",
+      "visual": "411faf701d2173236f398e92e03791e40891b9e80d3e3a9e88a5f69ac29664b3",
+      "mode": "observed",
+      "file": "packages/react-components/react-combobox/stories/src/Dropdown/DropdownTruncation.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-select-controlled",
+      "implementation": "ee81840f1959415077a1315c24a0de9bec0c3b0e2e445fa916c3098699549a24",
+      "visual": "0ee3b33874947bf69ab3f9a33fd31cd81d6b9951d52c7a7421d74fee3a8389cd",
+      "mode": "exercised",
+      "file": "packages/react-components/react-select/stories/src/Select/SelectControlled.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-select-default",
+      "implementation": "c552fc111b75f39b3482c25ebdfe27915a2a5b057c496b24e432d641d6dd38b6",
+      "visual": "8552fe018ea3849fc7e5b29646d11282fd78ccc087c29ec889c0becb6dd30e76",
+      "mode": "exercised",
+      "file": "packages/react-components/react-select/stories/src/Select/SelectDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-select-initial-value",
+      "implementation": "c8c47fdd00cb1cceb5a3018afaafccf5c7c23f94bdea1b2d4a414c51353d09bc",
+      "visual": "177f51739d3e0d12dc17859c895954dae971168c218adace0a9f0bba53c0e812",
+      "mode": "exercised",
+      "file": "packages/react-components/react-select/stories/src/Select/SelectInitialValue.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-swatch-picker-default",
+      "implementation": "ab2140977884b824974582cec3ae0835533e4a0ba8bf3d984484960aab1a04a5",
+      "visual": "793adb1b301a64183220c7796e99c2fdb5cfcb23ca8f787b7d27cee9f7597bad",
+      "mode": "observed",
+      "file": "packages/react-components/react-swatch-picker/stories/src/SwatchPicker/SwatchPickerDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-swatch-picker-empty-swatch",
+      "implementation": "8e40d71b5b1c61745556b5ea950820a84516a903ea9af57e99d8e1e18095a24f",
+      "visual": "00c8bc3956949b2691242da4b0ef503f66abd46a3e767dbabe16b38995fe38d2",
+      "mode": "observed",
+      "file": "packages/react-components/react-swatch-picker/stories/src/SwatchPicker/EmptySwatch.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-swatch-picker-focus-mode",
+      "implementation": "714c1ac96dd3be96cfd956f9d6cac14f2944564a9e442ab94436920e143daea6",
+      "visual": "8673c0741c03f50eb89bf69ef509a889557a160aca70ff9502df5e3ed4de9055",
+      "mode": "observed",
+      "file": "packages/react-components/react-swatch-picker/stories/src/SwatchPicker/SwatchPickerFocusMode.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-swatch-picker-layout",
+      "implementation": "9e044896fcbeefd5e3d905311574eedfd6657d7dae6cd53a9d4fcbe6efb6c06a",
+      "visual": "66d44f5c0e4e376601455c312773a6abd5dcfa8ca087b74caa6f4eddfc382704",
+      "mode": "observed",
+      "file": "packages/react-components/react-swatch-picker/stories/src/SwatchPicker/SwatchPickerLayout.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-swatch-picker-popup",
+      "implementation": "296af16d6c32ce8290eb452dbde0b3d4a3fe9194b39d8c2d16416a035e5e9167",
+      "visual": "fc7caddf09845cb24b8665c252c005d9f55c903c848f00d76988c6e79298455e",
+      "mode": "observed",
+      "file": "packages/react-components/react-swatch-picker/stories/src/SwatchPicker/SwatchPickerPopup.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-swatch-picker-spacing",
+      "implementation": "aadf889c04ba92449a950f48875fdb3e534cc07724488c6aac011acccf66274c",
+      "visual": "5d8833d2acd21963e932b095a12822c7debebe0280bb76f286f7f3ae57023d80",
+      "mode": "observed",
+      "file": "packages/react-components/react-swatch-picker/stories/src/SwatchPicker/SwatchPickerSpacing.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-swatch-picker-with-tooltip",
+      "implementation": "77a095a5beb74a3f80bb98350cf8bdc15b0a8f23ae87f1d64cf4508c2f361b19",
+      "visual": "5b77777e6aeaac3eadbc6b4d1d6c2e2ef752c22ce9af15dc310072889832d839",
+      "mode": "observed",
+      "file": "packages/react-components/react-swatch-picker/stories/src/SwatchPicker/SwatchPickerWithTooltip.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-button",
+      "implementation": "49d8cc1275dea5c0fce02013505a90aeb52a54c0198b2110c8677ed24810543c",
+      "visual": "e2a7ababdb94e0ae2453d026fa4cb7708084ad80ee1b7a62c3f32ba75b6526fe",
+      "after": "87f96986bb97fd7745f20e052cb5e7c772d3e7cfd3e6be3ef2e86b2ef00ffcbd",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerButton.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-default",
+      "implementation": "583d53c6b66c0a48d5906e6921cefb364e990869501c6ca027fc2f1ca104412a",
+      "visual": "e2a7ababdb94e0ae2453d026fa4cb7708084ad80ee1b7a62c3f32ba75b6526fe",
+      "after": "6aa9d3e06a600adcfa80e75141c47d34800c73049b910720d416d8e692b7c079",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerDefault.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-dialog-repositioning",
+      "implementation": "7cf0e1232450407de43f3fdc0fc6534a3ccbba480ba2621138e6e5a6dbfe6263",
+      "visual": "fba318ceede914a244362063f946acb66be0c5ce5c35806ad226e6fb4e66e170",
+      "after": "6cf72ca428ce7e000826c5be9942766144a69db4958988525b7dfee001dbec00",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerDialogRepositioning.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-expand-icon",
+      "implementation": "77c948f086c6c6b690394294d647d8033797b06109409c7cc087728dc9fa01eb",
+      "visual": "cdba431d1a92f5f94e73769d26ed69446a7c714cd410babe070fa03a1a1fc363",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerExpandIcon.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-grouped",
+      "implementation": "b8c43282f51bde92c1a8b07f9e533e03df5bba107d6e0e1061d7ade8e0c72ba7",
+      "visual": "e2a7ababdb94e0ae2453d026fa4cb7708084ad80ee1b7a62c3f32ba75b6526fe",
+      "after": "a28bc140cf660d5cab589fb97ef80b9e349308193e6d2050f7f6da0e372ea857",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerGrouped.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-no-popover",
+      "implementation": "f24e8f64deba326024d55f54f7f1577a8f1437abcecde59bd42343c77d885ff4",
+      "visual": "2d94a6d2e9ae97c6e6670bd210fa850fd80a1bfc9e67196f24be562001bf5b5f",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerNoPopover.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-secondary-action",
+      "implementation": "5a777572ebb32a48d5e8587a1beb824912d381d9433a3af729d3a7b1b993997e",
+      "visual": "e7896bb440f9c57bcdcbbef6baa1da684e94d38e396cac9cb5b26f87980a27c7",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerSecondaryAction.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-single-line",
+      "implementation": "cdfa0001cb0cf203e79506403da614fed14230e37409775d7407e4b87fabd9dc",
+      "visual": "c9c131df299bd9bd536fa5b212b00260fbd3d74e8a899cdc144c26b4749dddd3",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerSingleLine.stories.tsx"
+    },
+    {
+      "id": "select/ds-fluent-tag-picker-truncated-text",
+      "implementation": "922b795c957bb8675dfc6360c2f68585a837fab7d45f7740dcfe4bcdcbfe3eb8",
+      "visual": "9545e986e40d716e9ec446495011b6d8bc9dff0dc319707aea83bb7afaf62e56",
+      "mode": "observed",
+      "file": "packages/react-components/react-tag-picker/stories/src/TagPicker/TagPickerTruncatedText.stories.tsx"
+    },
+    {
+      "id": "shared-transition/ds-fluent-blur-default",
+      "implementation": "849811fce08c231e5e98088933b3b91844810425834dcb81c59dc91974071e62",
+      "visual": "1d5ce747ce93246f1271765a1fcac6c6581b290ecbf6ac696cc27b9f5187a4d3",
+      "after": "019bd7d8dde0f90a0d18829f3b8438970668c5ff3b6ffce43cf0f9b1dae015af",
+      "mode": "observed",
+      "file": "packages/react-components/react-motion-components-preview/stories/src/Blur/BlurDefault.stories.tsx"
+    },
+    {
+      "id": "shared-transition/ds-fluent-create-presence-component-default",
+      "implementation": "f59728aa21576e4fb75767aa2c58b2af6d0bd623b62adfc156b247ea7de4d639",
+      "visual": "d429664dab3c7740bca1d80ae007f7aa00e5ba554ab19939d57a96e91288de90",
+      "mode": "observed",
+      "file": "packages/react-components/react-motion/stories/src/CreatePresenceComponent/CreatePresenceComponentDefault.stories.tsx"
+    },
+    {
+      "id": "shared-transition/ds-fluent-motion-direct-params",
+      "implementation": "87f0c078f082263e1ce637a4fb37e020724435aff9b3dbcc6ae61ebd3fa205b3",
+      "visual": "6f66e1b83e957d150465696db75e6601d256ea87b729c2202d8032a6190d0c37",
+      "mode": "observed",
+      "file": "packages/react-components/react-motion/stories/src/Motion/DirectParams.stories.tsx"
+    },
+    {
+      "id": "shared-transition/ds-fluent-rotate-card-flip",
+      "implementation": "a4caa92ee81ccaa4ad88d9ffafb0a10de91e6484c45ac46b2a6b3b1878a9ccd7",
+      "visual": "c07392e970a851b231136b8e12522a8df2553f87fa8c19e482644c8d056d891d",
+      "mode": "observed",
+      "file": "packages/react-components/react-motion-components-preview/stories/src/Rotate/RotateCardFlip.stories.tsx"
+    },
+    {
+      "id": "shared-transition/ds-fluent-rotate-default",
+      "implementation": "09f8ebf29f9cacfa957105cc4d94317ab32eec0f7418c969dbef0f06530500da",
+      "visual": "d678117c9b3f0b14da8d5aef6fa69b27d2b8dbe114ad663a2af05ced98bc98de",
+      "mode": "observed",
+      "file": "packages/react-components/react-motion-components-preview/stories/src/Rotate/RotateDefault.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-range-slider-controlled",
+      "implementation": "6b1d78556e9ef5ee0423ed8c2da2bed1496933077dfc15a73cbb23973e43ac62",
+      "visual": "426c3d9015a0935518fbb398bacc3fc0efe2dd7781ff80599cb3a485b6c94636",
+      "mode": "observed",
+      "file": "packages/react-components/react-range-slider-preview/stories/src/RangeSlider/RangeSliderControlled.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-range-slider-default",
+      "implementation": "f0b23a5ec477541100750cb96d13a68ef81364ecf2ec50fdfd93f402d7e4e81f",
+      "visual": "4cff37cd03e6a2fbfea762f785af6e80758564a9ce0c54bcd9c36b9d85a7e224",
+      "mode": "observed",
+      "file": "packages/react-components/react-range-slider-preview/stories/src/RangeSlider/RangeSliderDefault.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-range-slider-min-max",
+      "implementation": "978396e2d1bd350c7ae3c209baaf897b59b0b7b71b318b9a8c0f823c5128fe0a",
+      "visual": "0460d364755de547339abae72936e65a3932b337968f275a3693a5e415f1c948",
+      "mode": "observed",
+      "file": "packages/react-components/react-range-slider-preview/stories/src/RangeSlider/RangeSliderMinMax.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-range-slider-step",
+      "implementation": "92432549c84eea30355034561b6dc60f1ca95932223b8cd323a650c153db8c2f",
+      "visual": "c30e86b9ffb4d0d6126cc7bbc35c03e809707e27975ccdcb5261096e6e48c29f",
+      "mode": "observed",
+      "file": "packages/react-components/react-range-slider-preview/stories/src/RangeSlider/RangeSliderStep.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-slider-controlled",
+      "implementation": "50d2e9c7fb01804d8c4d04cc90877f97752889bedd586bfe3291c5508530b94d",
+      "visual": "5a4c47b013ff984567315335ab1c77d2d833ac11169421893830203ab08a42a7",
+      "mode": "observed",
+      "file": "packages/react-components/react-slider/stories/src/Slider/SliderControlled.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-slider-default",
+      "implementation": "ce6c5f17ae76d00e16d862c24a82dd19ad633303f63237609f0080d0f750a514",
+      "visual": "02331290b9f872d56cc4a56d6cdf073590eebf041f2308d1babee0107f6866e7",
+      "mode": "observed",
+      "file": "packages/react-components/react-slider/stories/src/Slider/SliderDefault.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-slider-min-max",
+      "implementation": "119a7b903754a23aa111b6e1f0f4feaf616c2a28c97d210e3bd0d4ebbc25399e",
+      "visual": "fddfc072df69627464ac820c5ebe339e3b4183d42755fea6571b05ba2c98e3a1",
+      "mode": "observed",
+      "file": "packages/react-components/react-slider/stories/src/Slider/SliderMinMax.stories.tsx"
+    },
+    {
+      "id": "slider/ds-fluent-slider-step",
+      "implementation": "0a22fe74a1312dbbff4149cc18944b331e20da3702bd1e18283fa0c61fc64d37",
+      "visual": "d01dcc7c9ef4472f2864ea526ce64f45fc71e6abc574d49121848c7009661b1f",
+      "mode": "observed",
+      "file": "packages/react-components/react-slider/stories/src/Slider/SliderStep.stories.tsx"
+    },
+    {
+      "id": "tabs/ds-fluent-tabs-tab-list-default",
+      "implementation": "199b081ce31e95d7a74a43b3005590f473cd3e99a2b79ad7d853bd1728f202e9",
+      "visual": "ddd644714f36b6537a18bf8b2b370d0d666b2d27d1cebd100e0fc1a41b179db7",
+      "mode": "observed",
+      "file": "packages/react-components/react-tabs/stories/src/Tabs/TabListDefault.stories.tsx"
+    },
+    {
+      "id": "tabs/ds-fluent-tabs-tab-list-horizontal",
+      "implementation": "1a5c9c0058fbed36f036b170fdfd9c496f2f1d5e4c4020b1dfd83e7281b87e0a",
+      "visual": "5daf5e3d03673c48fe5d4b8e86d919d8340a90dc38d6e2780e597165009cd63e",
+      "after": "3f625ba102d957f1c3a74d3c39920c735b720774e51c421abfe592ec1782f620",
+      "mode": "observed",
+      "file": "packages/react-components/react-tabs/stories/src/Tabs/TabListHorizontal.stories.tsx"
+    },
+    {
+      "id": "tabs/ds-fluent-tabs-tab-list-vertical",
+      "implementation": "32ace4f4cf80970c92c2c74160fe7cd9900c04e99bae12e088089cd1ab949e0f",
+      "visual": "c8f1dd30f6659c371b01a4dc9ef7ef86e69994de3a81b7339c6387174a574854",
+      "mode": "observed",
+      "file": "packages/react-components/react-tabs/stories/src/Tabs/TabListVertical.stories.tsx"
+    },
+    {
+      "id": "tabs/ds-fluent-tabs-tab-list-with-overflow",
+      "implementation": "781e265d92b770ad9193b8222f8a9ce40cfe12d28cf598bc2d22212ea1a85bab",
+      "visual": "f6d471cafd4318d3dcb98ba260913d984509412c7acbd668f2c0e524eefd2450",
+      "mode": "observed",
+      "file": "packages/react-components/react-tabs/stories/src/Tabs/TabListWithOverflow.stories.tsx"
+    },
+    {
+      "id": "tabs/ds-fluent-tabs-tab-list-with-panels",
+      "implementation": "6359dd805664846cd50cbfd0d2c8f8b60b66a7afc8a270491d5d7661c9987326",
+      "visual": "2c5b71001d192b81fc533190b7e8d89b5b088553eb33d22a35de70a4c3d5b66e",
+      "mode": "observed",
+      "file": "packages/react-components/react-tabs/stories/src/Tabs/TabListWithPanels.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-aria-live-announcer-default",
+      "implementation": "b52890928b5aeb5aa82078640a0d383894f2814d07d17278f3230e4bd07cf54f",
+      "visual": "6dcc749ddc6933b8dff87b2f100cf9d31a50fc39f27602e7b2271a0c66f6cdf4",
+      "mode": "exercised",
+      "file": "packages/react-components/react-aria/stories/src/AriaLiveAnnouncer/AriaLiveAnnouncerDefault.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-message-bar-actions",
+      "implementation": "b6cd7bfd4cee4aaad62c835b189bb48b92b3c531d7b6e64402dd48f4fd134a7d",
+      "visual": "639d88bd20972af64f5ee06de06461a9e9d117d428df69f8380124818c9b2dc3",
+      "mode": "exercised",
+      "file": "packages/react-components/react-message-bar/stories/src/MessageBar/Actions.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-message-bar-animation",
+      "implementation": "6ffc304e87a6f15df32e8b4b6ab74f4afa4ea95266faf09f06aae0e4624a1ebe",
+      "visual": "696ee1c659a528fc52312318e974e158c35042c9d4e439b6f652498880246512",
+      "mode": "exercised",
+      "file": "packages/react-components/react-message-bar/stories/src/MessageBar/Animation.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-message-bar-default",
+      "implementation": "7f1fdddff3f27cd117e6bed1649d894b39928c1e5c3fa0d9dfbe2a12ef06740d",
+      "visual": "de72ffbd037e6300145b4608ac4720f9d4e475a372d726cd9c2f6a67071dffa2",
+      "mode": "exercised",
+      "file": "packages/react-components/react-message-bar/stories/src/MessageBar/Default.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-message-bar-dismiss",
+      "implementation": "96d714b74ca189f5142f46c8f016ffb33f53462d81256a706316c513a84f63e7",
+      "visual": "07fd2c39aee8443a54bb39c324c757951996c567d4de7f7ed76520cf86d5e917",
+      "mode": "observed",
+      "file": "packages/react-components/react-message-bar/stories/src/MessageBar/Dismiss.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-message-bar-intent",
+      "implementation": "54d17b115e3e32a31d0211bf5eab36680ab12727a44dcf236fb09406dd3953f4",
+      "visual": "6da7e0f8a33820ce69166b98c2d7169aa32d2dd70efd98fbdac7d7e0a8e51d8c",
+      "mode": "exercised",
+      "file": "packages/react-components/react-message-bar/stories/src/MessageBar/Intent.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-message-bar-multiline-text-width",
+      "implementation": "db66ed96cd90e53c0d6b0ead0c101eb85b42023123b7d1a2b27b855769942579",
+      "visual": "f8289f2f3b55c0cf2b255f8dbc2f8857899cf75c7a98e428f6ece8902e11c5ce",
+      "mode": "exercised",
+      "file": "packages/react-components/react-message-bar/stories/src/MessageBar/MultilineTextWidth.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-custom-timeout",
+      "implementation": "98d63400f8b879dcd8fa606e434572c2f8ed80fbf961c4d3c4c8e4539b28ad50",
+      "visual": "5e63ef3a82eb7126d61f69339ff8aa8e5cf50c837b368f63ad1999c0105250be",
+      "mode": "exercised",
+      "file": "packages/react-components/react-toast/stories/src/Toast/CustomTimeout.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-default",
+      "implementation": "8816e021f83309335006cf03734cc64f20370bcc1a8bfeee05b634acaeed6abf",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "ef95cc780aabc4917f085f7ffa01c84828a58f377f92ad056d7a412df22e1939",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/Default.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-default-toast-options",
+      "implementation": "662289bd4292d39adef468c391ad7674233ca0e6534430df2f2c3d658a995664",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "55b0e1cec099fbdec71b25cd822e8d681ce4f670a9ec8e7cda9dca0018568019",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/DefaultToastOptions.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-dismiss-all",
+      "implementation": "c6af41f72eb0a45f22075bf259be6c503e6f4fce8118ba2b966ecb6f9bfaf770",
+      "visual": "417f0c360d89f1eb39078027d9fe1930aba11ac39db2ae3c8f3aa9287e88e415",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/DismissAll.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-dismiss-toast",
+      "implementation": "0d64c84131da2096ba98ab3369432c4fc21c5f418e615bde04e3526d6bf55ae3",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "d64ef261076bc2a98580eebdfcfcd8ca57955bb5e29e8caff43a1647748194bf",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/DismissToast.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-dismiss-toast-with-action",
+      "implementation": "7f1e56dd8c51a8103b36b82796d7cf293bf1d500d2f4f4a18f31902bf39d5f54",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "609c1890a9cfed1bd4a71a347b881b371197ae4a97974734ee4b6ebc0f0ddc66",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/DismissToastWithAction.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-er-limit",
+      "implementation": "77293566e1858a81e3885bea1f3c9538fb56350317b99d4e9a030cc162b15b48",
+      "visual": "0d2e610d346691a22864ee40ab8dc578b0752693b45399b923555144cff11396",
+      "mode": "exercised",
+      "file": "packages/react-components/react-toast/stories/src/Toast/ToasterLimit.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-focus-keyboard-shortcut",
+      "implementation": "ab349394beeb5ab1fa92dc3875e31ca5aaa58ca07c4f5e044c9a687e72ea732e",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "13874305d6647d3283d20b28ddcea925081a6e981e904c1a90da4a217475baa6",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/FocusKeyboardShortcut.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-intent",
+      "implementation": "bd84692028eac981c53bf441e5c7dddcfcd8a8cc1453e19b1f666ab426c0c747",
+      "visual": "dcf48b2325fb470e5d450731e6e5e69a5c98708f04f005de2447fb28e33ce49e",
+      "mode": "exercised",
+      "file": "packages/react-components/react-toast/stories/src/Toast/Intent.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-lifecycle",
+      "implementation": "1378a90db8b55bed2197df8eeb06ac36f8a50f77bfea176a2b7fe302e31fdf22",
+      "visual": "ffbc1133e3f2cde43e60df0422eebaa614498460deb15a103f0f8d9275744ebf",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/ToastLifecycle.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-multiple-toasters",
+      "implementation": "2119b3052d0f07dc0667957a6fbee89e011dda0a531bdecf222dd29054c4df0a",
+      "visual": "25eed5b65b84e0effbe51a2ecb301ad32ca875c476e91b6047ec3dcbd64032e5",
+      "mode": "exercised",
+      "file": "packages/react-components/react-toast/stories/src/Toast/MultipleToasters.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-offset",
+      "implementation": "fbf43636165e649a9277a12b4fed2e7ec50195e27b51dac3bd6039704982df86",
+      "visual": "2573f603ac7f6e178d98d487ae9f36eee61e1b9d6f425e9d205ed9df62c6e571",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/Offset.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-pause-and-play",
+      "implementation": "8a61fdd2c5e2ac4ed5d680e4e7127e39588685b9cfbbab2cc52ddcbdbeddbe4a",
+      "visual": "8d27632ca3ab8bc45e42f83d0f854ebb016fadb052cb4b39acd595f89d448a8c",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/PauseAndPlay.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-pause-on-hover",
+      "implementation": "aed527690c410f352a0796587660e313ede85c4f68e067349d6ca490cee2f01b",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "7cb1d605fc3e4c456d386e545c1fe351f7eed24d89b46e3176c632de24e44be0",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/PauseOnHover.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-pause-on-window-blur",
+      "implementation": "ddf4711d7399a3fdb16806f2150adebaa04829438a3592f3a1933f00cbf9623b",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "dac2ea85bd9294a8b61672dff3b800ffc4eea95210eebaadae1c8204ba5a81d0",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/PauseOnWindowBlur.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-positions",
+      "implementation": "2df8c7ee50a363a5f29cbf8b95ab94f2e9ac22e4479c120fc8c2b65b77ab0d20",
+      "visual": "c3e78947dd23f4d6de7e991a2ec9462fb85bb9ba7b9771ffb7b0d05c4d8cadb3",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/ToastPositions.stories.tsx"
+    },
+    {
+      "id": "toast/ds-fluent-toast-update-toast",
+      "implementation": "fab2b6dd9841a79ae79739a8980bec08c80052a886ad27e28091cb606e196a5e",
+      "visual": "1c4827056feb9b46aba2840fdf7f7e3476586cb38a451ce3e0ba200a2031d434",
+      "after": "458e5e60313081a9cf72c26101248cd6c75a16eb3185354f3e2f4c2351d6a7db",
+      "mode": "observed",
+      "file": "packages/react-components/react-toast/stories/src/Toast/UpdateToast.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-checkbox-checked",
+      "implementation": "1add79300cc048ae7a3d8d0a661e6f847225e25f1b6b0a7a413c99e58d6017f9",
+      "visual": "3b09ca1580e654727840978cfbc713e76001e5bed07549cc971883642e089598",
+      "mode": "observed",
+      "file": "packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxChecked.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-checkbox-label-before",
+      "implementation": "93f6f6b350008da71a9c4a1ebbc20e24b03c9a84d3815db2af257ff45f96710d",
+      "visual": "df4bba3bc7887628f5e0567f61a2f484e022c505d243409138c8057b9d7ce4b3",
+      "mode": "observed",
+      "file": "packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxLabelBefore.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-checkbox-label-wrapping",
+      "implementation": "06b1b188edb3cf1a47ba21b5b32970e235ac6be5acef826209abfa4bc5b2e125",
+      "visual": "0f84cd7fc968c2205c8a7fcb1d572bc139205c3b0bed47e177876d8b1860cf0e",
+      "mode": "observed",
+      "file": "packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxLabelWrapping.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-checkbox-mixed",
+      "implementation": "7ae6a0ae0608503b63801473eafc86939b661c8a3b052a4aa06865dd806ac2c6",
+      "visual": "ad3dc06baea6071608494504ddd93bc818776af8d8f88adcf2454843140f35fa",
+      "mode": "observed",
+      "file": "packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxMixed.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-checkbox-required",
+      "implementation": "7b9543c0569148106c2dae1d6776356bff9b42e1f64a12b501ce6932443d86e2",
+      "visual": "8373fcbf21454b6f1c52e97607143e3f21812e4d63b6d1608e02236112b41505",
+      "mode": "observed",
+      "file": "packages/react-components/react-checkbox/stories/src/Checkbox/CheckboxRequired.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-radio-group-controlled-value",
+      "implementation": "05723255b45727b895e885329b9b293b644fee5957a31efef220817212c6ea79",
+      "visual": "3f135fe20e16f96456ce35ca5ae476997b04ebfc930c6807349b5f47751b0292",
+      "mode": "observed",
+      "file": "packages/react-components/react-radio/stories/src/RadioGroup/RadioGroupControlledValue.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-radio-group-default",
+      "implementation": "b3c197694729e81b802883b1ff5d62666e2c9b50f2e87f66081463e21a47a4e6",
+      "visual": "6aeda871240c101f775a34a53098c141ac023440fb95a5c353d3e5ba52e2dd86",
+      "mode": "observed",
+      "file": "packages/react-components/react-radio/stories/src/RadioGroup/RadioGroupDefault.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-radio-group-default-value",
+      "implementation": "9e08f17e909cd48def822cd49c2c1dc78c30f1d1640367b2f493cbb99585cf2f",
+      "visual": "168d701f2f71489396618f7f86fca1ea30311e8dc10a8de74d37101512b29a33",
+      "mode": "observed",
+      "file": "packages/react-components/react-radio/stories/src/RadioGroup/RadioGroupDefaultValue.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-radio-group-horizontal-stacked",
+      "implementation": "e00e716aeb5976131aa4216f466694d2dea0f1b7d910eb8c07ed9e1140a9ec58",
+      "visual": "f57de4faa5d4f2cf68176a73425884543a8b8e9ca6da10c65827278c508c941c",
+      "mode": "observed",
+      "file": "packages/react-components/react-radio/stories/src/RadioGroup/RadioGroupHorizontalStacked.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-radio-group-label-subtext",
+      "implementation": "3369c76d0846fac7a86947826bf6436b0e1f7aebf2d5e66bf6fa0ba02652985a",
+      "visual": "20ba10d4890b35221a34ce82ed59d5a3ea1f94bd6109bf823e3416693a058844",
+      "mode": "observed",
+      "file": "packages/react-components/react-radio/stories/src/RadioGroup/RadioGroupLabelSubtext.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-radio-group-required",
+      "implementation": "2d9c3f1a7434965d1adb43ee22b7c9b0e54ae8b85ab0c9932861356b3cc81ea3",
+      "visual": "d44c324906596a6cdd79ff5812ccc7b331d6d0ade4fcb306948d0e5765237813",
+      "mode": "observed",
+      "file": "packages/react-components/react-radio/stories/src/RadioGroup/RadioGroupRequired.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-rating-controlled-value",
+      "implementation": "5a5008a3fdf165e1a602ffa7cc522297a9392ff64447a162676a87cdcf558ec2",
+      "visual": "3ab5195e360a33fbc72239c2ed96f1d49f60634cfc1e9a05b67e9dac620b62fb",
+      "mode": "observed",
+      "file": "packages/react-components/react-rating/stories/src/Rating/RatingControlledValue.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-rating-default",
+      "implementation": "79f8e55f59701be2c4ca996570dbfece3ee70e01975111034d518e29952ee375",
+      "visual": "e4f63089ec5b90a34b76f6cf453e3dbcec0e511c27e12b5e1ecb9dba406854c5",
+      "mode": "observed",
+      "file": "packages/react-components/react-rating/stories/src/Rating/RatingDefault.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-rating-max",
+      "implementation": "93c4bc1df9dbaacadfe64de998cfbb414e6c9b720b644b1c32a2bcf389787553",
+      "visual": "c1290cdc4ec935ddf3f1557236831a88c6614343efbfc402a3d2448e55678a85",
+      "mode": "observed",
+      "file": "packages/react-components/react-rating/stories/src/Rating/RatingMax.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-rating-step",
+      "implementation": "1b7da5d0d20e43ef5f26f9b3ecc545136de4642b7b0c96a2b7840be66a6aa9bd",
+      "visual": "056a1ca68c7bfe76710385da837850044d93aeed3ab535c8c5fc3bb078eeaeaf",
+      "mode": "observed",
+      "file": "packages/react-components/react-rating/stories/src/Rating/RatingStep.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-switch-checked",
+      "implementation": "69b103604d152fdb6cf5c86d3b1da953bfc73fc4638ac1085dfec76fa21edd13",
+      "visual": "215db5610ef747498c98b71d9b1dc596d57e9e6695a7e0fe9f5b34cec21961f9",
+      "mode": "observed",
+      "file": "packages/react-components/react-switch/stories/src/Switch/SwitchChecked.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-switch-default",
+      "implementation": "8ed970fbf63eca83318464347904c268664f5e97a04cdd04f6c06996452cd734",
+      "visual": "3f724656250c7ffb629381ce4a9cb78ec3d50476aed5329e814028a89be81674",
+      "mode": "observed",
+      "file": "packages/react-components/react-switch/stories/src/Switch/SwitchDefault.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-switch-label",
+      "implementation": "c380c7cfa94fa3484c2b6ea05a7353967e0817551de0a4f816a5146b7ce72af7",
+      "visual": "98fe2cdf2e95ce3f315bbff3b9b8f818a806abe80950f68754fdd3f43434129d",
+      "mode": "observed",
+      "file": "packages/react-components/react-switch/stories/src/Switch/SwitchLabel.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-switch-label-wrapping",
+      "implementation": "1fd7436bb9debf6fa470996dd6c65b66ddc6550f200043297bd8bd92531d34ab",
+      "visual": "a4aef3a7362274c9789ffb917618e280fe023d922d2821619c934c3a60398a48",
+      "mode": "observed",
+      "file": "packages/react-components/react-switch/stories/src/Switch/SwitchLabelWrapping.stories.tsx"
+    },
+    {
+      "id": "toggle/ds-fluent-switch-required",
+      "implementation": "28c8bc1a98959dc972d314dfbdaa8ca57ddc8ac8ffb58064bcc6e7bd6ea129c4",
+      "visual": "03cec7e3565f6488d96219a0994cba7e0dbf37731c347abbfe22c404e316984a",
+      "mode": "observed",
+      "file": "packages/react-components/react-switch/stories/src/Switch/SwitchRequired.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-by-priority",
+      "implementation": "77b45606101934f70aa65cbe93f193bcf11633a84a8f39c25b7a8d7a699e26ab",
+      "visual": "b983171de40fa57dd0ced9d2fc164fbffb0e7e592d4c6860ae4a4e30d614f5bf",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/OverflowByPriority.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-default",
+      "implementation": "3f291d3d6a686e21ad8b85c164a09640053457e3141250153639622b691bbe54",
+      "visual": "b753c605b0e0c124f7e3eef77ee6cca392d14f57521c295d3b93ecf97e58dab4",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/Default.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-dividers",
+      "implementation": "c96f8391833bc6d5a81409f43b61593c9e47da2011d40396e6a5355f2ee1d209",
+      "visual": "7812e81cec9ebdd1eae69b7274c044b012dbc7091c33759b92f45f794d3d0379",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/Dividers.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-larger-dividers",
+      "implementation": "f8fb90052fbc1962cc6d7777098045539f5005a586154e66fdcacd1bf046685c",
+      "visual": "25564a4bc1549e80a64fb17cc21f4e6267d8cb8e8ab2e9125b593f0460493473",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/LargerDividers.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-listen-to-changes",
+      "implementation": "d1d31642408ce61b54a29130fee64fdd46e8fdd05da97192e2bf8fc91a6a4966",
+      "visual": "a4cccb6578bb357aa71542dfa83d7cebfdb207627b4fe39a965e8640a2950a8d",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/ListenToChanges.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-margin-and-gap-support",
+      "implementation": "088398f06ac9cdad2ce553274391a7dd3b359ca070af9466d34fff9fe65505e0",
+      "visual": "73229854a49caf1d3a6ea31ae6c0a72533fd1ff3b56c4b75e8a44ed4ee5358ea",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/MarginAndGapSupport.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-minimum-visible",
+      "implementation": "3b17427cfb769a696b41e121f99804e624c75ea403e70160e5b7c0010a6c0805",
+      "visual": "d5c62efe73a0778b860c1979cddc2ca334e53bfb002aed0c2699f710ced8b58b",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/MinimumVisible.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-pinned",
+      "implementation": "2f26d97ca5498b5e8603aa3b1feb6c003ae84574fa246ade5322c8693c96fd0e",
+      "visual": "cc1be30f5d5a1b81511b2b3516c5e254b6cf309ac485caad184925666f337545",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/Pinned.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-priority-with-dividers",
+      "implementation": "6eafc1ee6a9710263c62e6c8dc6a4668684a2fc19f461f4958bd40dd51f8796a",
+      "visual": "461d95a8d63849c6f209dabb675bcbcdb3991bf85b6fe9d700f9f1294fe2e7f5",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/PriorityWithDividers.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-reorder-observer",
+      "implementation": "11e3ce94eb9ee65b783cacdd52b32e6473ed05b2a1fb1743843620f1dc791b3a",
+      "visual": "cf690e89e1e554f0630ce0f5950ad7587500393f3bb94679ed05963f9d5160e2",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/ReorderObserver.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-reverse-dom-order",
+      "implementation": "d5bea198351fb1fc7bdd958c3dece7a7aa1cb1ac7a0af9301807ab98e854e7e3",
+      "visual": "d166fb678cf12500b24fd212454c3e3513107ba554b4f243cbb7486d772cdda6",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/ReverseDomOrder.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-overflow-wrapped",
+      "implementation": "a5cd9b8cf84b613632729af102d69b025197ce6ae7969a10e244133b3e42c6f2",
+      "visual": "a30a8baae68cd8fec0e2faab7267cb00aba18ac0c841d88b8288f9fe7347930a",
+      "mode": "observed",
+      "file": "packages/react-components/react-overflow/stories/src/Overflow/Wrapped.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-controlled-toggle-button",
+      "implementation": "a843b3fc3f34bc96f9cd91fcc95345f9382bb2f53852ec99a7edce81a52c4178",
+      "visual": "6006c7eb49a24720e8d01047210635551805cbdbe6aff200c573b5b9eff93222",
+      "mode": "observed",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarControlledToggleButton.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-default",
+      "implementation": "b022058b83c03a9a87c3e5d36186f3077db1aaaeec2ee8ce6d9f40ff3002c857",
+      "visual": "5e9e17406627055aad16adb394a64dc036950740949d0228e3a9c8f956cf40bd",
+      "mode": "observed",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarDefault.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-far-group",
+      "implementation": "3d8b9f41d2569bf4315e3e67d55ee276799c4f3d809647795be7407c80c3e00a",
+      "visual": "84b87821687d55793720cdf3e11d4e720cad0023d7d586ce27a70a1b5901e28b",
+      "mode": "exercised",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarFarGroup.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-overflow",
+      "implementation": "63b765b9e99a27f4eedf4f992b682f7eb70fa5516434be6297e4ded943200a53",
+      "visual": "84775498fd8ce4620beb7046564aac40ba7e465015376f69dc863731ad1c291f",
+      "mode": "exercised",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarOverflow.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-radio",
+      "implementation": "144ed3ff440f5af1c62669757ed1400434f86b42ab3a14737455ecdb88d81828",
+      "visual": "bd1e8dda5d6fea1923f6d1b80bf2800ca2e99f4e48556b445ad79b50588906db",
+      "after": "82b62366c17392a4dad93332e6c597f521c06a8134d810b458a2b3cccc0682ea",
+      "mode": "observed",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarRadio.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-vertical-button",
+      "implementation": "a7385cb02fb12c218b9b23fb35a1f69453eadfaa94b002f3851de55955695f12",
+      "visual": "cde86ef15967d0b8ef1ecdb51a2fbd9ce12dc63ee572c5a56cfd65b6e7c7fdab",
+      "mode": "exercised",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarVerticalButton.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-with-popover",
+      "implementation": "0bac93bceda827904d4f6fe1455f62d4a88e9dfd62e37199bee7c02912f7605c",
+      "visual": "e11541238dc2fe1876bd0f37309a746b7f2ce7ecf6ff9a2352d54928bbca7ccc",
+      "mode": "observed",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarWithPopover.stories.tsx"
+    },
+    {
+      "id": "toolbar/ds-fluent-toolbar-with-tooltip",
+      "implementation": "e3d6c4f7c95bb87e8ef7801bb6bf648d78bef38017835c9e18c771a86729662e",
+      "visual": "54d4809d5cede8ac2966875ac6147279294f8c07e8f9cd3b345508556cc8836f",
+      "mode": "observed",
+      "file": "packages/react-components/react-toolbar/stories/src/Toolbar/ToolbarWithTooltip.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-info-label-in-field",
+      "implementation": "0efc7c5405dfc6225097f4380bf504e8823b187646ef8dd8b38da8c8e3aa9ba4",
+      "visual": "db0e7d9cfbb1e8063c6347dd23a8f4b22606185213d169ce8b88c5e2b914a983",
+      "mode": "observed",
+      "file": "packages/react-components/react-infolabel/stories/src/InfoLabel/InfoLabelInField.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-info-label-required",
+      "implementation": "302f1bd03ad3a6eeb84d46a9314ef8bfdc7a45efffc2a64264370b233d8b9ccd",
+      "visual": "68ef4ebded98e7e7ca1f6f505f481f444ff68acfd36002f96259c22ba2280e32",
+      "mode": "observed",
+      "file": "packages/react-components/react-infolabel/stories/src/InfoLabel/InfoLabelRequired.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-controlled",
+      "implementation": "770447bf960fdacf0d3edfc60d962e86346db98a81aa15f9ef96afc3945afd4a",
+      "visual": "c6694d924253d192604e25f1f93b1de48ed3cc856003558f90d6cf585cc6950d",
+      "mode": "observed",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipControlled.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-default",
+      "implementation": "782169e4c46a1634f1003313e165c324dfda71896d282b6080f7a145ca7405dc",
+      "visual": "c7c1912f2d0e85e303bc7fd62a5dab128b6a80c701e69c3fff8e51367c61f0b3",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipDefault.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-overflow-hidden",
+      "implementation": "f7cc4b1d1a5ab668e65cdb2cbb07c38ab41e31cbbd1558c4e4c4b7b0ba8507a3",
+      "visual": "d4403360c2c2fff6c6d9fc0f8c44e951f16435b656a04c15021bc403cd5e5406",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipOverflowHidden.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-positioning",
+      "implementation": "6ede8b8bdfebfa75c498e05b1cf399baf6dc6a74bd03aa89cbb60f168ee02a83",
+      "visual": "1e2588feb8be287caf69aa3afc3af9f379c04fcd7e8c0c1c70e2033ada26cd69",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipPositioning.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-relationship-description",
+      "implementation": "d6d05ce313feeea183c29a232767200a71540e62fc989316a17e493c358d81f8",
+      "visual": "cb64d5799cb010658fe7c792998354615284c8157fd1cfba3546475b9e955796",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipRelationshipDescription.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-relationship-label",
+      "implementation": "98cfb0126721c9774e0c557748d75c2b0d9b5e58072f9ebf7da624c280c41515",
+      "visual": "79794618e8a3cad9f2ed4cd8f89a910444e58ff1d3c86f1a4df69cd25c447d9b",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipRelationshipLabel.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-target",
+      "implementation": "1b264b0238f3b12904a7bc6c9b793c7daa65a609813abb12d1ac8d14a9380bf9",
+      "visual": "f08ed36d8e104b69afd9186c50a1b7b3120fd09efaebaaa3d65b77a47c722fcf",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipTarget.stories.tsx"
+    },
+    {
+      "id": "tooltip/ds-fluent-tooltip-with-arrow",
+      "implementation": "da32307a00fc40231d80c87581deff2e84e733f3c6614fcb7e3adb2b04e3f02e",
+      "visual": "32f3b181251000ee8c7f3ccf439f0153fbaf91f1f4d9283170697a16170450b0",
+      "mode": "exercised",
+      "file": "packages/react-components/react-tooltip/stories/src/Tooltip/TooltipWithArrow.stories.tsx"
+    }
+  ]
+}

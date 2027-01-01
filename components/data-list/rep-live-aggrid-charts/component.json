@@ -1,0 +1,39 @@
+{
+  "id": "data-list/rep-live-aggrid-charts",
+  "category": "data-list",
+  "name": "Range Charts",
+  "zhName": "框选数据生成图表",
+  "summary": "拖选 GitHub 项目和指标，用右键菜单生成图表。移动或缩放图窗、切换折线与柱形。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "AG Grid Enterprise · Range Charts",
+    "upstreamUrl": "https://www.ag-grid.com/javascript-data-grid/integrated-charts-range-chart/",
+    "license": "Recreation",
+    "notes": "AG Grid Enterprise 公开演示行为复刻，使用独立网格与 MIT 版 Recharts、react-rnd。真实数据来自 GitHub 仓库接口的 2026-12-31 UTC 快照，未安装 Enterprise 包。仅覆盖数字矩形选区和柱形、折线，不含透视表。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "recharts",
+      "react-rnd"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "chart.jsx",
+      "repositories.json",
+      "RECHARTS-LICENSE",
+      "REACT-RND-LICENSE"
+    ]
+  }
+}

@@ -1,16 +1,32 @@
 import { flagshipLibraries, flagshipSource, isLive, orderFlagship } from "./flagship.js";
 import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
+import { discoveries } from "./_shared/discoveries.js";
+import { proSources, proStudy } from "./_shared/pro-studies.js";
+import { designSystems, systemOf } from "./_shared/design-systems.js";
 
 const $ = selector => document.querySelector(selector);
 const sources = {"open-source":"开源复用", replicated:"旗舰复刻"};
 const flagship = document.body.dataset.gallery === "flagship";
-const libraries = flagship ? flagshipLibraries : new Map([
+const premium = !flagship && new URLSearchParams(location.search).get("collection") === "pro";
+const systems = !flagship && new URLSearchParams(location.search).get("collection") === "systems";
+const systemLibraries = new Map([["", "全部设计系统"], ...Array.from(designSystems, ([key, source])=>[key, source.name])]);
+const proLibraries = new Map([
+  ["", "全部热门库"],
+  ...proSources.map(({ library }) => [library, flagshipLibraries.get(library)]),
+]);
+const libraries = flagship ? flagshipLibraries : premium ? proLibraries : systems ? systemLibraries : new Map([
   ["", "全部来源库"], ["react-bits", "React Bits"], ["animata", "Animata"], ["replicated", "旗舰复刻"],
   ["fancy-components", "Fancy Components"], ["kokonut-ui", "Kokonut UI"], ["motion-primitives", "Motion Primitives"],
   ["smoothui", "SmoothUI"], ["magic-ui", "Magic UI"], ["cult-ui", "Cult UI"], ["origin-ui", "Origin UI"],
   ["ai-elements", "AI Elements"], ["prompt-kit", "Prompt Kit"], ["eldora-ui", "Eldora UI"],
   ["dinggao-ui", "Dinggao UI"], ["npm", "npm 真包"],
+  ["uicapsule", "UICapsule"],
+  ["liquid-glass-ui", "Liquid Glass UI"],
+  ["codrops", "Codrops"],
+  ["analog-ui", "Analog UI"],
+  ["uselayouts", "useLayouts"],
+  ["systems", "官方设计系统"],
 ]);
 // The studio catalog exposes upstream names but omits runtime.dependencies.
 const packageSources = new Set([
@@ -21,12 +37,15 @@ const packageSources = new Set([
   "embla-carousel-react", "swiper", "react-confetti-explosion", "hamburger-react",
   "yet-another-react-lightbox", "react-easy-crop", "react-spinners", "boring-avatars",
   "react-curved-text", "spin-wheel", "react-photo-view",
+  "@jaames/iro", "scrubtime", "react-bezier-curve-editor", "perfect-freehand", "react-moveable",
 ]);
 function originOf({source}) {
   return source.upstreamName.split(" · ")[0].replace(/^Vercel AI Elements$/, "AI Elements");
 }
 function libraryOf(item) {
-  if (flagship) return flagshipSource(item);
+  if (flagship || premium) return flagshipSource(item);
+  const system = systemOf(item);
+  if (system) return systems ? system.key : "systems";
   if (item.source?.type === "replicated") return "replicated";
   if (item.source.upstreamName.startsWith("Origin UI")) return "origin-ui";
   const name = originOf(item);
@@ -150,6 +169,31 @@ function preview(item) {
     source.append(" · ", link);
   }
   $("#refs").replaceChildren(element("p",item.summary), source);
+  const system = systemOf(item);
+  if (system) {
+    const ref = element("p", system.guidance + " ", "study-evidence");
+    const link = element("a", system.name + " 官方指南 ↗");
+    link.href = system.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    ref.append(link);
+    $("#refs").append(ref,element("p",item.source.notes || system.topic));
+  }
+  const study = proStudy(item);
+  if (study) {
+    const evidence = element("p", "", "study-evidence");
+    const repo = element("a", study.repo + " ↗");
+    repo.href = "https://github.com/" + study.repo;
+    const offer = element("a", study.offering + " ↗");
+    offer.href = study.evidence;
+    for (const anchor of [repo, offer]) {
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+    }
+    evidence.append(repo, " · " + study.stars.toLocaleString("en-US") + " ★（" + study.captured + " UTC 快照） · ", offer);
+    $("#refs").append(evidence);
+    if (item.source.notes) $("#refs").append(element("p", item.source.notes));
+  }
   for (const [label, entries] of [["知识规则",(item.knowledgeRefs?.rules || [])],["动效词条",(item.knowledgeRefs?.motionTerms || [])],["源码文件",sourceFiles]]) {
     $("#refs").append(element("p", label + " · " + (entries.join("、") || "暂无")));
   }
@@ -178,8 +222,41 @@ async function init() {
   const params = new URLSearchParams(location.search);
   const search = $("#query");
   search.value = params.get("q") || "";
-  const { groups, categories, items: allItems } = await loadCatalog();
-  const featured = allItems.filter(item => flagship ? item.source?.type === "replicated" : item.featured && Object.hasOwn(sources, item.source?.type));
+  const { groups, categories, items } = await loadCatalog();
+  const discovering = !flagship && params.get("collection") === "scout";
+  const byId = new Map(items.map(item => [item.id, item]));
+  const recent = discoveries.map(id => byId.get(id)).filter(item => item?.featured);
+  const studies = recent.filter(proStudy);
+  const patterns = items.filter(item => item.featured && systemOf(item));
+  const allItems = systems ? patterns : premium ? studies : discovering ? recent : items;
+  if (!flagship && recent.length) {
+    function collectionLink(label, collection, className) {
+      const link = element("a", label, className);
+      const url = new URL("./index.html", location.href);
+      if (collection) url.searchParams.set("collection", collection);
+      if (params.has("returnTo")) url.searchParams.set("returnTo", params.get("returnTo"));
+      link.href = url.href;
+      $(".title-row").append(link);
+    }
+    if (discovering || premium || systems) {
+      const title = systems ? "官方设计系统" : premium ? "热门库付费交互" : "本轮新收录";
+      $("h1").textContent = title;
+      document.title = title + " · UI Lab";
+      collectionLink("返回全部组件", "", "discovery-link");
+    } else {
+      collectionLink("本轮新收录 · " + recent.length, "scout", "discovery-link");
+    }
+    if (systems) {
+      collectionLink("此前新收录 · " + recent.length, "scout", "study-link");
+    } else if (premium) {
+      collectionLink("本轮新收录 · " + recent.length, "scout", "study-link");
+      $(".title-row").after(element("p", "依据官网公开演示独立复刻。打开组件详情可查看 GitHub 星标快照、付费说明和实现范围。", "study-intro"));
+    } else if (studies.length) {
+      collectionLink("热门库付费交互 · " + studies.length, "pro", "study-link");
+    }
+    if (!systems && patterns.length) collectionLink("官方设计系统 · " + patterns.length, "systems", "systems-link");
+  }
+  const featured = allItems.filter(item => flagship ? item.source?.type === "replicated" : item.featured && (systemOf(item) || Object.hasOwn(sources, item.source?.type)));
   const pools = { signature: featured.filter(item => isSignature(item.id)), featured };
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
@@ -203,7 +280,29 @@ async function init() {
     return {id, button, count};
   });
   const requested = params.get("tier");
-  let tier = !flagship && requested === "signature" ? "signature" : "featured";
+  let tier = !flagship && !discovering && !premium && !systems && requested === "signature" ? "signature" : "featured";
+  const guide = element("section", "", "system-guide");
+  if (systems) {
+    guide.setAttribute("aria-label", "设计规范");
+    $("#libraries").after(guide);
+  }
+  function renderGuide() {
+    if (!systems) return;
+    const current = designSystems.get(lib);
+    const text = element("div", "");
+    text.append(element("strong", current ? current.topic : "从设计规范到实际组件"),
+      element("p", current ? current.guidance : "按设计系统查看公开示例，放大组件可操作并查阅来源。下方六个入口对应布局与间距指南。"));
+    const links = element("div", "", "guide-links");
+    for (const source of current ? [current] : Array.from(designSystems.values()).slice(0,6)) {
+      const anchor = element("a", source.name+" ↗");
+      anchor.href = source.url;
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+      anchor.title = source.topic;
+      links.append(anchor);
+    }
+    guide.replaceChildren(text, links);
+  }
   const scenes = ["全部", ...sceneLabels];
   let scene = sceneLabel(params.get("scene")) ?? "全部";
   function syncFilters() {
@@ -353,11 +452,16 @@ async function init() {
   function render() {
     clearTimeout(searchTimer);
     syncFilters();
+    renderGuide();
     const query = search.value.trim().toLowerCase();
     const matchesSearch = item => {
       if (!query) return true;
       const cats = shelves(item).map(id => names.get(id));
       const words = [item.id,item.name,item.zhName,item.summary,(item.tier || "production"),...Object.values(item.source),sources[item.source.type],...cats.flatMap(c => [c.id,c.label,c.zhLabel]),...(item.knowledgeRefs?.rules || []),...(item.knowledgeRefs?.motionTerms || [])];
+      const study = proStudy(item);
+      if (study) words.push(study.repo, study.offering);
+      const system = systemOf(item);
+      if (system) words.push(system.owner, system.topic,system.name);
       return words.join(" ").toLowerCase().includes(query);
     };
     const inLibrary = item => flagship

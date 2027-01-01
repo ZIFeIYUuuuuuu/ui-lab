@@ -1,0 +1,37 @@
+{
+  "id": "toggle/ds-spectrum-switch-include-a-label",
+  "category": "toggle",
+  "name": "Switch · Include a label",
+  "zhName": "开关 · Include A Label",
+  "summary": "在独立画布中体验开关的Include A Label，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Switch · Include a label",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/switch/README.md#L142",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/field-group",
+      "@spectrum-web-components/field-label",
+      "@spectrum-web-components/switch",
+      "@spectrum-web-components/theme"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

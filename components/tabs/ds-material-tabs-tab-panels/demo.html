@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-system="material" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Material 3 / Tabs Tab Panels</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><md-tabs aria-label="Content to view">
+  <md-primary-tab id="photos-tab" aria-controls="photos-panel">
+    Photos
+  </md-primary-tab>
+  <md-primary-tab id="videos-tab" aria-controls="videos-panel">
+    Videos
+  </md-primary-tab>
+  <md-primary-tab id="music-tab" aria-controls="music-panel">
+    Music
+  </md-primary-tab>
+</md-tabs>
+
+<div id="photos-panel" role="tabpanel" aria-labelledby="photos-tab">
+  ...
+</div>
+<div id="videos-panel" role="tabpanel" aria-labelledby="videos-tab" hidden>
+  ...
+</div>
+<div id="music-panel" role="tabpanel" aria-labelledby="music-tab" hidden>
+  ...
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

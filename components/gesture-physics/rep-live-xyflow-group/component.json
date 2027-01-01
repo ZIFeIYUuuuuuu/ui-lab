@@ -1,0 +1,35 @@
+{
+  "id": "gesture-physics/rep-live-xyflow-group",
+  "category": "gesture-physics",
+  "name": "Dynamic Grouping",
+  "zhName": "拖入成组画布",
+  "summary": "把白色节点拖入粉色区域，移动分组时它会跟随，拖到组外即可解除。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "React Flow Pro · Dynamic Grouping",
+    "upstreamUrl": "https://reactflow.dev/examples/grouping/dynamic-grouping",
+    "license": "Recreation",
+    "notes": "React Flow Pro 公开示例行为研究。使用 MIT 版 @xyflow/react 驱动节点；自行处理包含判断、坐标换算及分组反馈。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react",
+      "@xyflow/react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "XYFLOW-LICENSE"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "select/ds-sap-combo-box-basic",
+  "category": "select",
+  "name": "Combo Box Basic",
+  "zhName": "组合框 · 基础用法",
+  "summary": "检查组合框的基础用法，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SAP Fiori · Combo Box Basic",
+    "upstreamUrl": "https://github.com/SAP/ui5-webcomponents/blob/8d4ef22476fb651250b98a37741bf0753c40e091/packages/website/docs/_samples/main/ComboBox/Basic/sample.html",
+    "license": "Apache-2.0",
+    "notes": "SAP UI5 官网 HTML 示例，逐模块引入 Web Components。保留交互脚本，去除网站编辑器标记，按需改用本地静态素材与语言包。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@ui5/webcomponents"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

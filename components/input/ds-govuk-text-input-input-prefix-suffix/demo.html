@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-system="govuk" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GOV.UK / Text Input · Input Prefix Suffix</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="govuk-form-group">
+  <h1 class="govuk-label-wrapper">
+    <label class="govuk-label govuk-label--l" for="cost-per-item">
+      What is the cost per item, in pounds?
+    </label>
+  </h1>
+
+  <div class="govuk-input__wrapper">
+
+    <div class="govuk-input__prefix" aria-hidden="true">£</div>
+
+    <input class="govuk-input govuk-input--width-5" id="cost-per-item" name="costPerItem" type="text" spellcheck="false">
+
+    <div class="govuk-input__suffix" aria-hidden="true">per item</div>
+
+  </div>
+
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

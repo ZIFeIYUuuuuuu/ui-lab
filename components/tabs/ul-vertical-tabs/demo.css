@@ -1,0 +1,14 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+#root > section { padding-block: 0; width: min(100%,960px); }
+@media(min-aspect-ratio: 1/1) {
+  #root > section { flex:none; width:900px; zoom:min(1, tan(atan2(96vw,900px)), tan(atan2(94dvh,630px))); }
+  #root > section > div { padding-inline:35px; }
+}
+@media(max-aspect-ratio: 1/1) {
+  #root > section { width:400px; zoom:min(1,tan(atan2(96vw,400px)),tan(atan2(98dvh,890px))); }
+  #root > section > div > div { gap:12px; }
+  #root .mb-12 { margin-bottom: 10px; }
+}

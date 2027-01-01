@@ -1,0 +1,39 @@
+import React from "react";
+import { useState } from "react";
+import { NotificationBadge, NotificationBadgeVariant } from "@patternfly/react-core/dist/esm/components/NotificationBadge/NotificationBadge.js";
+export const NotificationBadgeBasic = () => {
+  const [readExpanded, setReadExpanded] = useState(false);
+  const [unreadExpanded, setUnreadExpanded] = useState(false);
+  const [attentionExpanded, setAttentionExpanded] = useState(false);
+  const onReadClick = () => {
+    setReadExpanded(!readExpanded);
+  };
+  const onUnreadClick = () => {
+    setUnreadExpanded(!unreadExpanded);
+  };
+  const onAttentionClick = () => {
+    setAttentionExpanded(!attentionExpanded);
+  };
+  return <>
+      <NotificationBadge
+    variant={NotificationBadgeVariant.read}
+    onClick={onReadClick}
+    aria-label="Basic notification badge with read variant"
+    isExpanded={readExpanded}
+  />
+      <NotificationBadge
+    variant={NotificationBadgeVariant.unread}
+    onClick={onUnreadClick}
+    aria-label="Basic notification badge with unread variant"
+    isExpanded={unreadExpanded}
+  />
+      <NotificationBadge
+    variant={NotificationBadgeVariant.attention}
+    onClick={onAttentionClick}
+    aria-label="Basic notification badge with attention variant"
+    isExpanded={attentionExpanded}
+  />
+    </>;
+};
+
+export default NotificationBadgeBasic;

@@ -1,0 +1,34 @@
+{
+  "id": "card/ds-shoelace-qr-code-error-correction",
+  "category": "card",
+  "name": "Qr Code · Error Correction",
+  "zhName": "二维码生成器 · Error Correction",
+  "summary": "查看二维码生成器的Error Correction，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Shoelace · Qr Code · Error Correction",
+    "upstreamUrl": "https://github.com/shoelace-style/shoelace/blob/25bd8ec776609670a932f21390be59a495df497d/docs/pages/components/qr-code.md#L121",
+    "license": "MIT",
+    "notes": "Shoelace 官方文档的公开示例。所需图标、主题及轮播照片在本地加载。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@shoelace-style/shoelace"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

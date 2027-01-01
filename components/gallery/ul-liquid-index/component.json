@@ -1,0 +1,42 @@
+{
+  "id": "gallery/ul-liquid-index",
+  "category": "gallery",
+  "name": "Liquid Index",
+  "zhName": "流体图像索引",
+  "summary": "在条目间移动，切换图像并观察液体纹理与色场过渡。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Liquid Index",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/liquid-index.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。上游 Unsplash 图片按原 ID 下载到本地，见 ASSETS.md。默认展示第一项，焦点或点击也能切换。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "lucide-react",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "liquid-index.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "liquid-index-canvas.tsx",
+      "ASSETS.md",
+      "assets/photo-1541701494587-cb58502866ab.jpg",
+      "assets/photo-1574169208507-84376144848b.jpg",
+      "assets/photo-1618005182384-a83a8bd57fbe.jpg",
+      "assets/photo-1557672172-298e090bd0f1.jpg",
+      "assets/photo-1550684848-fac1c5b4e853.jpg"
+    ]
+  }
+}

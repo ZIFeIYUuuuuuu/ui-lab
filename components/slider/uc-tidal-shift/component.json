@@ -1,0 +1,42 @@
+{
+  "id": "slider/uc-tidal-shift",
+  "category": "slider",
+  "name": "Tidal Shift",
+  "zhName": "像素潮汐时间轴",
+  "summary": "拖动时间观察潮位和月相变化，或跳到下一次高潮和低潮。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Tidal Shift",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/tidal-shift/tidal-shift.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。交互示意，不是实际潮汐预报。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "tidal-shift.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "day-curve.tsx",
+      "pixel-sea.tsx",
+      "preview.tsx",
+      "ripples.ts",
+      "tide.ts",
+      "use-tide-clock.ts"
+    ]
+  }
+}

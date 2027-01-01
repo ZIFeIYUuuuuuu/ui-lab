@@ -1,0 +1,29 @@
+{
+  "id": "signature-micro/rep-live-emil-coin",
+  "category": "signature-micro",
+  "name": "Coin Flip",
+  "zhName": "双面翻转硬币",
+  "summary": "观察硬币正反面和厚度，点击暂停或继续，减少动态效果下改为逐面切换。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Emil Kowalski · Coin Flip",
+    "upstreamUrl": "https://animations.dev/gallery#:~:text=Coin%20Flip",
+    "license": "Recreation",
+    "notes": "实测直径 56px、正反面分别偏移 3px、两秒匀速旋转一周；厚度由本地 CSS 分层重建，增加播放控制。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["motion"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

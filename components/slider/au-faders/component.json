@@ -1,0 +1,38 @@
+{
+  "id": "slider/au-faders",
+  "category": "slider",
+  "name": "Linked Faders",
+  "zhName": "双通道联动推子",
+  "summary": "分别调整左右推子查看电平，按联动键后用一条推子同时调整两侧。",
+  "scene": "ai-video",
+  "scenes": [
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Analog UI · Linked Faders",
+    "upstreamUrl": "https://github.com/TechSquidTV/Analog-UI/blob/fa43e94200342ad3d9108479a5f545bd6433f6ad/packages/analog-ui/src/registry/components/analog/Slider.tsx",
+    "license": "MIT",
+    "notes": "原版控件、材质纹理与光照钩子在 components/_shared/analog-ui；本地编写联动应用示例，数值只控制页面内状态。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "clsx",
+      "lucide-react",
+      "motion",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

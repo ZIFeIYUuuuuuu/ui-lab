@@ -1,0 +1,371 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+}
+html[data-preview] #root {
+  transform: none !important;
+}
+.range-study {
+  --rule: #e0e2e5;
+  --focus: #1d79f2;
+  --cell: 42px;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  color: #23272b;
+  font:
+    14px/1.3 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background: #fff;
+  isolation: isolate;
+  font-variant-numeric: tabular-nums;
+}
+.range-study * {
+  box-sizing: border-box;
+}
+.range-study button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 29px;
+  min-width: 28px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  padding: 0 5px;
+  white-space: nowrap;
+}
+.range-study button:not(:disabled):hover {
+  background: #e9edf2;
+}
+.range-study :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+.range-study button svg {
+  width: 16px;
+  height: 16px;
+}
+.range-top,
+.range-stats,
+.metric-plot header,
+.metrics-legend,
+.range-stats output {
+  display: flex;
+  align-items: center;
+}
+.range-top {
+  background: #fafafa;
+  border-bottom: 1px solid var(--rule);
+  padding: 7px 12px;
+  gap: 9px;
+}
+.range-top time {
+  color: #686f76;
+  font-size: 12px;
+}
+.range-top .plot-command {
+  border: 1px solid #d9dce1;
+  background: white;
+  font-size: 13px;
+  padding: 0 10px;
+  margin-left: auto;
+}
+.range-top .plot-command svg:first-child {
+  color: var(--focus);
+}
+.range-grid {
+  overflow: auto;
+  overscroll-behavior: contain;
+  min-width: 0;
+  scroll-padding-top: var(--cell);
+  scrollbar-width: thin;
+  scrollbar-color: #d5dae0 transparent;
+  user-select: none;
+}
+.metric-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) repeat(3, minmax(0, 1fr));
+  height: var(--cell);
+  border-bottom: 1px solid var(--rule);
+}
+.metric-row:nth-child(2n + 3) {
+  background: #fcfcfd;
+}
+.metric-row:hover {
+  background: #f3f6f9;
+}
+.metric-row > * {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  padding: 0 clamp(8px, 1.8vw, 20px);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.metric-row > *:not(:first-child) {
+  justify-content: flex-end;
+  border-left: 1px solid var(--rule);
+}
+.metric-row [role="gridcell"] {
+  position: relative;
+  cursor: cell;
+  touch-action: none;
+}
+.metric-row [role="gridcell"][aria-selected="true"] {
+  background: rgba(0, 88, 255, 0.1);
+}
+.metric-row [role="gridcell"]::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border: 0 solid var(--focus);
+}
+.metric-row [data-edges~="left"]::before {
+  border-left-width: 1px;
+}
+.metric-row [data-edges~="right"]::before {
+  border-right-width: 1px;
+}
+.metric-row [data-edges~="top"]::before {
+  border-top-width: 1px;
+}
+.metric-row [data-edges~="bottom"]::before {
+  border-bottom-width: 1px;
+}
+.metric-row [data-edges~="bottom"][data-edges~="right"]::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 5px;
+  height: 5px;
+  background: var(--focus);
+}
+.metric-row small {
+  display: inline-flex;
+  width: 31px;
+  font-size: 11px;
+  color: #848990;
+}
+.metric-row.metric-names {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f8f9fa;
+  font-weight: 600;
+  font-size: 13px;
+}
+.range-stats {
+  justify-content: space-between;
+  border-top: 1px solid var(--rule);
+  padding: 10px 15px;
+  gap: 5px;
+  color: #555d65;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.range-stats output {
+  gap: 6px;
+}
+.range-stats output span {
+  margin: 0 6px;
+}
+.range-stats strong {
+  color: #24282b;
+}
+.metric-window {
+  z-index: 4;
+  background: white;
+  border: 1px solid #cfd4da;
+  border-radius: 5px;
+  box-shadow:
+    0 7px 26px #131d2e25,
+    0 1px 4px #131d2e17;
+}
+.metric-plot {
+  display: grid;
+  grid-template-rows: 39px minmax(0, 1fr) 35px;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  outline: none !important;
+}
+.metric-plot header {
+  padding: 0 7px 0 0;
+  border-bottom: 1px solid var(--rule);
+  background: #f9fafb;
+  gap: 1px;
+}
+.metrics-grab {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 14px;
+  font-weight: 550;
+  cursor: move;
+  user-select: none;
+  touch-action: none;
+  white-space: nowrap;
+}
+.metric-plot header button {
+  min-width: 26px;
+}
+.metric-area {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: white;
+}
+.metric-area .recharts-surface {
+  outline: none;
+}
+.metrics-legend {
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
+}
+.metrics-legend button {
+  font-size: 12px;
+}
+.metrics-legend i {
+  width: 12px;
+  height: 12px;
+}
+.metrics-legend button[aria-pressed="false"] {
+  opacity: 0.48;
+  text-decoration: line-through;
+}
+.metric-sizer {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  width: 15px;
+  height: 15px;
+  cursor: nwse-resize;
+  background: repeating-linear-gradient(135deg, transparent 0 2px, #b9bec3 2px 3px);
+  clip-path: polygon(100% 8%, 100% 100%, 8% 100%);
+  touch-action: none;
+}
+.grid-menu {
+  position: fixed;
+  width: 182px;
+  z-index: 9;
+  background: white;
+  font-size: 13px;
+  border-radius: 5px;
+  border: 1px solid var(--rule);
+  padding: 4px;
+  box-shadow: 0 6px 16px #1a253421;
+}
+.grid-menu button {
+  width: 100%;
+  height: 31px;
+  padding: 0 8px;
+  justify-content: flex-start;
+  gap: 8px;
+  border-radius: 2px;
+}
+.grid-menu button span {
+  flex: 1;
+  text-align: left;
+}
+.grid-menu button:not(:disabled):hover {
+  background: #e8f0fd;
+}
+.grid-menu .grid-heading {
+  height: 28px;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 550;
+  font-size: 12px;
+  color: #53616d;
+}
+@media (max-width: 555px) {
+  .range-study {
+    --cell: 33px;
+    font-size: 12px;
+  }
+  .range-top {
+    gap: 6px;
+    padding: 5px 7px;
+  }
+  .range-top time {
+    font-size: 10px;
+  }
+  .range-top .plot-command {
+    font-size: 11px;
+    padding-inline: 6px;
+  }
+  .metric-row.metric-names {
+    font-size: 11px;
+  }
+  .metric-row > * {
+    padding-inline: 7px;
+  }
+  .metric-row small {
+    width: 20px;
+    font-size: 10px;
+  }
+  .metric-plot {
+    grid-template-rows: 32px minmax(0, 1fr) 26px;
+  }
+  .metrics-grab {
+    padding-left: 10px;
+  }
+  .metric-plot header button {
+    min-width: 21px;
+    height: 24px;
+    padding: 3px;
+  }
+  .metric-plot header button svg {
+    width: 14px;
+  }
+  .metrics-legend {
+    gap: 2px;
+  }
+  .metrics-legend button {
+    height: 22px;
+    gap: 4px;
+    font-size: 10px;
+  }
+  .metrics-legend i {
+    width: 9px;
+    height: 9px;
+  }
+  .range-stats {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+  .range-stats output {
+    gap: 4px;
+  }
+  .range-stats output span {
+    margin: 0 4px;
+  }
+}
+@media (max-width: 367px) {
+  .metric-row > * {
+    padding-inline: 5px;
+  }
+  .metric-row small {
+    display: none;
+  }
+  .metric-row.metric-names {
+    font-size: 10px;
+  }
+  .range-stats {
+    font-size: 10px;
+  }
+}

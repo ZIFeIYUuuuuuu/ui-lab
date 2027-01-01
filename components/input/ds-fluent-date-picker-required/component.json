@@ -1,0 +1,40 @@
+{
+  "id": "input/ds-fluent-date-picker-required",
+  "category": "input",
+  "name": "Date Picker Required",
+  "zhName": "日期选择 · 必填校验",
+  "summary": "检查日期选择的必填校验，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Date Picker Required",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-datepicker-compat/stories/src/DatePicker/DatePickerRequired.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-datepicker-compat",
+      "@fluentui/react-field",
+      "@fluentui/react-provider",
+      "@fluentui/react-theme",
+      "@griffel/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

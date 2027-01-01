@@ -1,0 +1,36 @@
+{
+  "id": "badge-avatar/ds-carbon-tag-operational",
+  "category": "badge-avatar",
+  "name": "Tag Operational",
+  "zhName": "标签 · Operational",
+  "summary": "在独立画布中体验标签的Operational，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Carbon · Tag Operational",
+    "upstreamUrl": "https://github.com/carbon-design-system/carbon/blob/8d12690183204c70a3dbcad291e1871f3fe7bb37/packages/web-components/src/components/tag/tag.stories.ts#L292",
+    "license": "Apache-2.0",
+    "notes": "来自 IBM Carbon 官方 Web Components 示例。保留 Lit 模板、事件和默认参数，按需注册发布包中的组件，去除 Storybook 外层控制面板。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@carbon/icons",
+      "@carbon/web-components",
+      "lit"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

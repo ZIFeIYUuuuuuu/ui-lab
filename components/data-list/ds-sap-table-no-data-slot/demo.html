@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="canvas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Table No Data Slot</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-table id="table" overflow-mode="Popin">
+		<ui5-illustrated-message slot="noData" name="NoData" design="Medium"></ui5-illustrated-message>
+
+		<ui5-table-header-row slot="headerRow">
+			<ui5-table-header-cell id="productCol" width="300px"><span>Product</span></ui5-table-header-cell>
+			<ui5-table-header-cell id="supplierCol" width="200px">Supplier</ui5-table-header-cell>
+			<ui5-table-header-cell id="dimensionsCol" width="300px">Dimensions</ui5-table-header-cell>
+			<ui5-table-header-cell id="weightCol" width="100px">Weight</ui5-table-header-cell>
+			<ui5-table-header-cell id="priceCol" width="220px">Price</ui5-table-header-cell>
+		</ui5-table-header-row>
+
+	</ui5-table></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

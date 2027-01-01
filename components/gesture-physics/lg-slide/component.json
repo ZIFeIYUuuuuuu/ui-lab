@@ -1,0 +1,41 @@
+{
+  "id": "gesture-physics/lg-slide",
+  "category": "gesture-physics",
+  "name": "Glass Slide to Confirm",
+  "zhName": "滑动揭色确认条",
+  "summary": "拖动玻璃滑块越过阈值，让黑白海景恢复色彩，再向前滑动切换。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image"
+  ],
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Liquid Glass UI · Glass Slide to Confirm",
+    "upstreamUrl": "https://github.com/bilalgursen/liquid-glass/blob/64e81488d06060c6e5d3a4625a25d8fcf31afc0b/src/components/liquid-glass/glass-slide-to-confirm.tsx",
+    "license": "MIT",
+    "notes": "上游组件只调整相对导入，共用 components/_shared/liquid-glass 中的原版引擎。本地交互示例，不接外部服务。照片见 ASSETS.md。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@ui-sdk/core",
+      "@ui-sdk/react",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-slide-to-confirm.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx",
+      "ASSETS.md",
+      "assets/0.jpg"
+    ]
+  }
+}

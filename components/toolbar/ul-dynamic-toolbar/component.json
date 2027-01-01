@@ -1,0 +1,37 @@
+{
+  "id": "toolbar/ul-dynamic-toolbar",
+  "category": "toolbar",
+  "name": "Dynamic Toolbar",
+  "zhName": "分段展开工具条",
+  "summary": "点击箭头切换工具分组，外壳宽度跟随内容变化。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Dynamic Toolbar",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/dynamic-toolbar.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。补充工具选择状态、回调、无障碍名称和隐藏组焦点隔离，不执行外部归档或删除。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "dynamic-toolbar.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "use-measure.tsx"
+    ]
+  }
+}

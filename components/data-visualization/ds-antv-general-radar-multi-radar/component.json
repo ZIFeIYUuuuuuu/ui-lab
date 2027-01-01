@@ -1,0 +1,34 @@
+{
+  "id": "data-visualization/ds-antv-general-radar-multi-radar",
+  "category": "data-visualization",
+  "name": "Multi-dimensional Radar",
+  "zhName": "多个维度的雷达图",
+  "summary": "G2 多个维度的雷达图示例，使用 line 标记，采用 radar 坐标系，启用 tooltip 交互。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "AntV G2 · Multi-dimensional Radar",
+    "upstreamUrl": "https://github.com/antvis/G2/blob/c3a34b7f2727f0f87dcfa2963dcc2f458dfaa627/site/examples/general/radar/demo/multi-radar.ts",
+    "license": "MIT",
+    "notes": "取自 AntV G2 官方示例和同目录的双语说明。独立画布按容器调整尺寸，保留示例的标记、编码、变换、图例与交互设置。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@antv/g2"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

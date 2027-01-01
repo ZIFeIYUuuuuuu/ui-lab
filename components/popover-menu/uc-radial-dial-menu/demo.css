@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+html, body, #root { width: 100vw; height: 100dvh; margin: 0; }
+body { background: #f8f8f8; }
+button:not(:disabled) { cursor: pointer; }
+
+main { padding: 0; }
+[data-slot="radial-dial-menu"] {
+  flex: none;
+  width: 916px;
+  zoom: min(1, tan(atan2(94vw, 916px)), tan(atan2(90dvh, 540px)));
+}
+@media (max-aspect-ratio: 4/5) {
+  [data-slot="radial-dial-menu"] {
+    width: 400px;
+    zoom: min(1, tan(atan2(94vw, 400px)), tan(atan2(94dvh, 750px)));
+  }
+}

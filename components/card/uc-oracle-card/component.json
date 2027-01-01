@@ -1,0 +1,47 @@
+{
+  "id": "card/uc-oracle-card",
+  "category": "card",
+  "name": "Oracle Card",
+  "zhName": "版画翻牌",
+  "summary": "翻开羊皮纸卡片，观察细线图案从中央生长，并切换下一张。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Oracle Card",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/oracle-card/oracle-card.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 所需字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "oracle-card.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/cinzel-OFL.txt",
+      "assets/cormorantgaramond-OFL.txt",
+      "fonts.css",
+      "card-face.tsx",
+      "emblems.ts",
+      "preview.tsx",
+      "use-deck.ts",
+      "use-gaze.ts",
+      "assets/cinzel.woff2",
+      "assets/cormorantgaramond-italic.woff2",
+      "assets/cormorantgaramond.woff2"
+    ]
+  }
+}

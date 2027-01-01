@@ -1,0 +1,40 @@
+{
+  "id": "tooltip/ds-fluent-tooltip-relationship-label",
+  "category": "tooltip",
+  "name": "Tooltip Relationship Label",
+  "zhName": "工具提示 · Relationship Label",
+  "summary": "在独立画布中体验工具提示的Relationship Label，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Tooltip Relationship Label",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-tooltip/stories/src/Tooltip/TooltipRelationshipLabel.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-button",
+      "@fluentui/react-icons",
+      "@fluentui/react-provider",
+      "@fluentui/react-theme",
+      "@fluentui/react-tooltip",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

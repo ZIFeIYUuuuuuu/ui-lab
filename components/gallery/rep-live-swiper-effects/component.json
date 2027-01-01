@@ -1,0 +1,40 @@
+{
+  "id": "gallery/rep-live-swiper-effects",
+  "category": "gallery",
+  "name": "Material, Shutters & Expo",
+  "zhName": "摄影轮播效果对照",
+  "summary": "用同一组摄影切换变宽卡片、五片百叶和透视展台，拖动查看过渡过程。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing",
+    "editorial"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Swiper Studio · Material, Shutters & Expo",
+    "upstreamUrl": "https://studio.swiperjs.com/play/material-slider",
+    "license": "Recreation",
+    "notes": "基于 Swiper Studio 三个公开 Playground 的拖动几何与视觉反馈独立实现，使用本地摄影。对照栏、循环翻页和键盘操作为本地补充，未使用付费模块、模板代码或站点素材。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "effects.jsx",
+      "assets/SOURCES.md",
+      "assets/solar.jpg",
+      "assets/rose.jpg",
+      "assets/signal.jpg",
+      "assets/umber.jpg",
+      "assets/copper.jpg"
+    ]
+  }
+}

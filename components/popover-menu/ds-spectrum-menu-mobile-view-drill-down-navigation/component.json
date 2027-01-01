@@ -1,0 +1,37 @@
+{
+  "id": "popover-menu/ds-spectrum-menu-mobile-view-drill-down-navigation",
+  "category": "popover-menu",
+  "name": "Menu · Mobile view (drill-down navigation)",
+  "zhName": "菜单 · Mobile View Drill Down Navigation",
+  "summary": "在独立画布中体验菜单的Mobile View Drill Down Navigation，对照控件的布局与交互反馈。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Adobe Spectrum · Menu · Mobile view (drill-down navigation)",
+    "upstreamUrl": "https://github.com/adobe/spectrum-web-components/blob/60b3c22158f815825bfcf17b039b6bae8fc22b47/1st-gen/packages/menu/README.md#L331",
+    "license": "Apache-2.0",
+    "notes": "Adobe Spectrum Web Components 文档的独立示例，补入 Spectrum 主题与必要的单组件注册。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@spectrum-web-components/button",
+      "@spectrum-web-components/menu",
+      "@spectrum-web-components/theme",
+      "@spectrum-web-components/tray"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

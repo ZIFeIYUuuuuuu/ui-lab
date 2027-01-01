@@ -1,0 +1,15 @@
+@import "tailwindcss" source(none);
+@import "../../_shared/layout-stage.css";
+@source "./";
+
+#root { width: min(90vw,900px); }
+@media (max-width:809px) and (min-aspect-ratio:1/1) {
+  #root > div { flex-direction:row; align-items:center; gap:24px; }
+  #root > div > div:first-child { width:min(34vw,178px); }
+  #root button > span { font-size: clamp(18px,6dvh,26px); line-height:1.05; }
+  #root button p { font-size: 13px; }
+}
+@media (min-width:810px) {
+  #root > div > div:last-child { padding-block:18px; }
+  #root > div { zoom: min(1,tan(atan2(91dvh,580px))); }
+}

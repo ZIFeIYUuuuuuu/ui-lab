@@ -1,0 +1,49 @@
+{
+  "id": "slider/uc-eye-tuner",
+  "category": "slider",
+  "name": "Eye Tuner",
+  "zhName": "眼睛调谐器",
+  "summary": "沿弧面拖动调谐指针，眼睛跟随指针并在接近频道时睁大。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Eye Tuner",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/eye-tuner/eye-tuner.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 所需字形已本地化，附 OFL。视觉调谐交互，不连接电台。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "eye-tuner.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/cutivemono-OFL.txt",
+      "assets/zenmarugothic-OFL.txt",
+      "fonts.css",
+      "preview.tsx",
+      "tuner-arch.tsx",
+      "tuner-dial.ts",
+      "tuner-eye.tsx",
+      "tuner-static.tsx",
+      "tuner-type.tsx",
+      "use-tuner.ts",
+      "assets/cutivemono.woff2",
+      "assets/zenmarugothic-500.woff2",
+      "assets/zenmarugothic-700.woff2"
+    ]
+  }
+}

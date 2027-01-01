@@ -1,0 +1,41 @@
+{
+  "id": "card/ds-fluent-card-footer-default",
+  "category": "card",
+  "name": "Card Footer Default",
+  "zhName": "卡片页脚 · 标准交互",
+  "summary": "查看卡片页脚的标准交互，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Card Footer Default",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-card/stories/src/CardFooter/CardFooterDefault.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-button",
+      "@fluentui/react-card",
+      "@fluentui/react-icons",
+      "@fluentui/react-provider",
+      "@fluentui/react-theme",
+      "@griffel/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

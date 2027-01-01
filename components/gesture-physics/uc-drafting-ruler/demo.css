@@ -1,0 +1,12 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+html, body, #root { width: 100vw; height: 100dvh; margin: 0; }
+body { background: #f8f8f8; }
+button:not(:disabled) { cursor: pointer; }
+
+[data-slot="drafting-ruler"] { min-height: 0; }
+@media (max-width: 540px) {
+  [data-slot="drafting-ruler-readout"] > div { font-size: 10px; padding: 4px; translate: 50% 0; }
+  [data-slot="drafting-ruler-readout"] > div > span:last-child { right: 50%; }
+}

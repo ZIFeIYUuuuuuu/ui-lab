@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Overlay · Nested overlays</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><div style="padding: 20px;">
+  <sp-button id="outerTrigger" variant="primary" aria-haspopup="dialog">
+    Open Outer Modal
+  </sp-button>
+  <sp-overlay id="outerOverlay" type="auto" trigger="outerTrigger@click">
+    <sp-popover>
+      <sp-dialog>
+        <h2 slot="heading" id="outer-dialog-heading">Outer Dialog</h2>
+        <p>This is the outer modal content. Press ESC to close it.</p>
+        <sp-button id="innerTrigger" variant="primary" aria-haspopup="dialog">
+          Open Inner Modal
+        </sp-button>
+        <sp-overlay id="innerOverlay" type="auto" trigger="innerTrigger@click">
+          <sp-popover>
+            <sp-dialog>
+              <h2 slot="heading" id="inner-dialog-heading">Inner Dialog</h2>
+              <p>
+                This is the inner modal content. Press ESC to close this first,
+                then the outer modal.
+              </p>
+            </sp-dialog>
+          </sp-popover>
+        </sp-overlay>
+      </sp-dialog>
+    </sp-popover>
+  </sp-overlay>
+</div></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

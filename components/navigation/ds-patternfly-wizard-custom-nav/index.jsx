@@ -1,0 +1,31 @@
+import React from "react";
+import { Wizard } from "@patternfly/react-core/dist/esm/components/Wizard/Wizard.js";
+import { WizardStep } from "@patternfly/react-core/dist/esm/components/Wizard/WizardStep.js";
+import { WizardNav } from "@patternfly/react-core/dist/esm/components/Wizard/WizardNav.js";
+import { WizardNavItem } from "@patternfly/react-core/dist/esm/components/Wizard/WizardNavItem.js";
+export const WizardWithCustomNav = () => {
+  const nav = (isExpanded, steps, activeStep, goToStepByIndex) => <WizardNav isExpanded={isExpanded}>
+      {steps.map((step) => <WizardNavItem
+    key={step.id}
+    id={step.id}
+    content={step.name}
+    isCurrent={activeStep.id === step.id}
+    isDisabled={step.isDisabled}
+    stepIndex={step.index}
+    onClick={() => goToStepByIndex(step.index)}
+  />)}
+    </WizardNav>;
+  return <Wizard height={400} nav={nav}>
+      <WizardStep name="Step 1" id="custom-nav-first-step">
+        Did you say...custom nav?
+      </WizardStep>
+      <WizardStep name="Step 2" id="custom-nav-second-step">
+        Oh, you didn't?
+      </WizardStep>
+      <WizardStep name="Review" id="custom-nav-review-step" footer={{ nextButtonText: "Wrap it up" }}>
+        Well, this is awkward.
+      </WizardStep>
+    </Wizard>;
+};
+
+export default WizardWithCustomNav;

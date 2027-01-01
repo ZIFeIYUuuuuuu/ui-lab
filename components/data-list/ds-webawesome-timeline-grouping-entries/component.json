@@ -1,0 +1,34 @@
+{
+  "id": "data-list/ds-webawesome-timeline-grouping-entries",
+  "category": "data-list",
+  "name": "Timeline · Grouping Entries",
+  "zhName": "时间线 · Grouping Entries",
+  "summary": "查看时间线的Grouping Entries如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Web Awesome · Timeline · Grouping Entries",
+    "upstreamUrl": "https://github.com/shoelace-style/webawesome/blob/605f941bf8d705fa160bd688c0ce86575c88fec9/packages/webawesome/docs/docs/components/timeline.md#L513",
+    "license": "MIT",
+    "notes": "Web Awesome 开源组件文档的独立示例。与 Shoelace 同名同用途条目已合并筛选。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@awesome.me/webawesome"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

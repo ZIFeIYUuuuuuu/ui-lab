@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Card More Cards</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-card>
+            <ui5-card-header slot="header" title-text="Donna Maria Moore" subtitle-text="Senior Sales Executive">
+                <img src="./assets/avatars/man_avatar_1.png" slot="avatar">
+            </ui5-card-header>
+            <div class="content content-padding">
+                <ui5-title level="H5" style="padding-block-end: 1rem;">Contact details</ui5-title>
+                <div class="content-group">
+                    <ui5-label show-colon>Company Name</ui5-label>
+                    <ui5-text>Company A</ui5-text>
+                </div>
+                <div class="content-group">
+                    <ui5-label show-colon>Address</ui5-label>
+                    <ui5-text>481 West Street, Anytown 45066, USA</ui5-text>
+                </div>
+                <div class="content-group">
+                    <ui5-label show-colon>Website</ui5-label>
+                    <ui5-link target="_blank">www.company_a.example.com</ui5-link>
+                </div>
+            </div>
+        </ui5-card></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

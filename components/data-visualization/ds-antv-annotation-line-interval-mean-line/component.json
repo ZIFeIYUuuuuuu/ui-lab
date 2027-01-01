@@ -1,0 +1,36 @@
+{
+  "id": "data-visualization/ds-antv-annotation-line-interval-mean-line",
+  "category": "data-visualization",
+  "name": "Interval, Annotation Mean Value with LineY",
+  "zhName": "平均值线标注的柱状图",
+  "summary": "G2 平均值线标注的柱状图示例，使用 interval、lineY 标记，配置 groupX 转换。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "AntV G2 · Interval, Annotation Mean Value with LineY",
+    "upstreamUrl": "https://github.com/antvis/G2/blob/c3a34b7f2727f0f87dcfa2963dcc2f458dfaa627/site/examples/annotation/line/demo/interval-mean-line.ts",
+    "license": "MIT",
+    "notes": "取自 AntV G2 官方示例和同目录的双语说明。独立画布按容器调整尺寸，保留示例的标记、编码、变换、图例与交互设置。 数据与上游示例一致，来源地址和对应文件的 SHA-256 记录在 data-sources.json。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@antv/g2"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "data-sources.json",
+      "assets/b2610a9f5304a6435428f6.json"
+    ]
+  }
+}

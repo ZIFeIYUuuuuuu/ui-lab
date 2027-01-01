@@ -1,0 +1,29 @@
+{
+  "id": "tabs/rep-live-rauno-flashlight",
+  "category": "tabs",
+  "name": "Flashlight Tabs",
+  "zhName": "聚光标签栏",
+  "summary": "切换标签时，玻璃选区先滑动，下方的光晕滞后汇入。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Rauno Freiberg · Flashlight Tabs",
+    "upstreamUrl": "https://rauno.me/craft/flashlight-tabs",
+    "license": "Recreation",
+    "notes": "实测 48px 外框、36px 选区、7px 模糊和双层运动；光形与位移动画独立重建。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": ["motion"],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

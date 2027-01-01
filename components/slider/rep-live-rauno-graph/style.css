@@ -1,0 +1,36 @@
+.graph-slider {
+  position: relative;
+  width: min(366px, calc(100vw - 62px));
+  aspect-ratio: 366 / 217;
+  cursor: none;
+  touch-action: none;
+  user-select: none;
+  font-variant-numeric: tabular-nums;
+}
+.graph-slider svg {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+.graph-slider output {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  line-height: 24px;
+  padding: 0 8px;
+  background: #e8e8e8;
+  border-radius: 99px;
+  font-size: 13px;
+  color: #171717;
+  white-space: nowrap;
+}
+.graph-slider circle {
+  filter: drop-shadow(0 0 4px #0002);
+}
+.graph-slider:focus-visible {
+  outline-offset: 12px;
+  border-radius: 4px;
+}
+.graph-slider:active circle {
+  r: 8.5px;
+}

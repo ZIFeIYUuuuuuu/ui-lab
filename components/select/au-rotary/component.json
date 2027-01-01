@@ -1,0 +1,38 @@
+{
+  "id": "select/au-rotary",
+  "category": "select",
+  "name": "Rotary Selector",
+  "zhName": "分档旋转选择器",
+  "summary": "转动开关，在七档焦距之间切换，读数同步刷新。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Analog UI · Rotary Selector",
+    "upstreamUrl": "https://github.com/TechSquidTV/Analog-UI/blob/fa43e94200342ad3d9108479a5f545bd6433f6ad/packages/analog-ui/src/registry/components/analog/RotarySwitch.tsx",
+    "license": "MIT",
+    "notes": "原版控件、材质纹理与光照钩子在 components/_shared/analog-ui；本地编写联动应用示例，数值只控制页面内状态。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "clsx",
+      "lucide-react",
+      "motion",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.tsx",
+    "demo": "demo.html",
+    "styles": "demo.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

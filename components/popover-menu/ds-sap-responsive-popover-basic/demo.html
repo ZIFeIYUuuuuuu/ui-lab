@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Responsive Popover Basic</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><style>
+        body {
+            height: 300px;
+        }
+
+        .popover-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .popover-footer {
+            display: flex;
+            justify-content: flex-end;
+            width: 100%;
+            align-items: center;
+            padding: 0.5rem 0;
+        }
+    </style>
+
+
+
+
+    <ui5-button id="btn">Open ResponsivePopover</ui5-button>
+
+    <ui5-responsive-popover opener="btn" header-text="Newsletter subscription">
+
+        <div class="popover-content">
+            <ui5-label for="emailInput" required show-colon>Email</ui5-label>
+            <ui5-input id="emailInput" style="min-width: 150px;" placeholder="Enter Email"></ui5-input>
+            <ui5-label>Note: If you open the page in mobile, a dialog would be displayed.</ui5-label>
+        </div>
+
+        <div slot="footer" class="popover-footer">
+            <ui5-button id="closePopoverButton" design="Emphasized">Subscribe</ui5-button>
+        </div>
+
+    </ui5-responsive-popover></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

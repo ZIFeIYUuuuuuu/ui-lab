@@ -1,0 +1,593 @@
+{
+  "system": "baseui",
+  "source": "mui/base-ui",
+  "revision": "569e6730926723969c102063642e7c0aae68f7a2",
+  "candidates": 101,
+  "checks": [
+    "420×300 card",
+    "800×520 embed",
+    "320×568 narrow / reduced motion"
+  ],
+  "items": [
+    {
+      "id": "data-list/ds-baseui-accordion-hero",
+      "implementation": "f2c51517b9084104ddc40033beaabf2a1eea13e2d96d8280efec613c06bd7775",
+      "visual": "f7658478771fb3c1d82915b988b1095d69bd298a179aa394cb8b9fb223502e1d",
+      "after": "01cba605181f89b5f2dc876407747d340b3cedafcb987707aaeef9a438005579",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/accordion/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "data-list/ds-baseui-accordion-hidden-until-found",
+      "implementation": "85fab760199008be7a0b38aff276602ab22de497b9e36afa10899d4de72594ff",
+      "visual": "282fa2d8fe6b955e52005d522675f447d840d007e36f4f0e9dbe169b97d03c60",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/accordion/demos/hidden-until-found/css-modules/index.tsx"
+    },
+    {
+      "id": "data-list/ds-baseui-collapsible-hero",
+      "implementation": "57b08db1136b7215b4f167d37163e1654ec1f828904418fe2737c7a3647f3ad4",
+      "visual": "03f4e43240fe2b6ad29cf2aadbede605bebc2cbb6c424c26148734e198510085",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/collapsible/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "data-list/ds-baseui-scroll-area-both",
+      "implementation": "ea578bf3f48a187c61593a5e44104ae5605d665ed7cdae990d8be6c1637c474c",
+      "visual": "74a86dab3b029379e6ccf428b37fc43322754cf092f4ce3bb31d4b30004b61c2",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/scroll-area/demos/both/css-modules/index.tsx"
+    },
+    {
+      "id": "data-list/ds-baseui-scroll-area-hero",
+      "implementation": "06eef4114e989db0ccd40c76491c65d7ec090a64f5e8be45adbb8357c50b30aa",
+      "visual": "51462128b32f047e1394c2a9a3cf54f54a0ead0901a91ec6dda6baffacdad53c",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/scroll-area/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "dialog/ds-baseui-alert-dialog-hero",
+      "implementation": "6fc1e1175396f38b649c3ffd6c16a6d00fb9dbdaaa76924a86d9e67a59271b27",
+      "visual": "44ae9c245314ece957a6684144ba8f0ca0b23a880fdefed4e4bada2ee475b0e0",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/alert-dialog/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "dialog/ds-baseui-alert-dialog-open-from-menu",
+      "implementation": "494595a234f52a0418c9bb3c07a11058d19dcbbf926a65c37134672058db7b89",
+      "visual": "eb163f5fa4fabf2ff2197691eb8606246b201c55876f01268bd7df047aba3ac2",
+      "after": "767fecb238919efc99ebf4fa5b23fdc74a0d3af07fb103352eaad5c19225391d",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/alert-dialog/demos/open-from-menu/css-modules/index.tsx"
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-focus-management",
+      "implementation": "5efdcbbc0c8b684449fca9f7bc58bcd14852d82df0b625fcf58829ed2937ab62",
+      "visual": "1ab5c2870b6365326e7a9ad36670850438c54e9ef0d63a250dddef8618ac352d",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/dialog/demos/focus-management/css-modules/index.tsx"
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-hero",
+      "implementation": "28cade14925d05f9ef999c1aba29fb83c1532e7bf5391147eb53ff4bfdb5e5b6",
+      "visual": "42f0b9666341487ad7462e91564a7069698068ce147968aa22031439ca4a8ab3",
+      "after": "4f51a0e36bd93c08fabf8b770540760a4de691a1f300f3344cd499b79ce4c799",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/dialog/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-inside-scroll",
+      "implementation": "99160419841f5df5e554537ebd76e0a47732aef26482c220c9ccc4c38d69131a",
+      "visual": "b3750eb452065633261749ae3e431a19151bd3585d8f1d712b4d30d322f348eb",
+      "after": "e7aa2a5e7e12e6cb83c586a13407232c7668cfe05e6f95e8a2427d3d5a764f82",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/dialog/demos/inside-scroll/css-modules/index.tsx"
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-nested",
+      "implementation": "2cc715196c099772af199114a70e45362df43aa551a43a62fe4eb4a2d039acf2",
+      "visual": "42f0b9666341487ad7462e91564a7069698068ce147968aa22031439ca4a8ab3",
+      "after": "0b4faa563e505bfb8115d3a71b7a052bfe611b78725bf799bd6e25bf8c1becf6",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/dialog/demos/nested/css-modules/index.tsx"
+    },
+    {
+      "id": "dialog/ds-baseui-dialog-open-from-menu",
+      "implementation": "2fa7cdd8bfca8c9c0aaa66dfeef2cd4be047175ea2935a74c1713c82f2eaf589",
+      "visual": "eb163f5fa4fabf2ff2197691eb8606246b201c55876f01268bd7df047aba3ac2",
+      "after": "d71a9e3efc1cefd4049dc217a1913cae740f137a4d4f1525304d0755c8235d31",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/dialog/demos/open-from-menu/css-modules/index.tsx"
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-hero",
+      "implementation": "f0f7738fff0b8b3e0f9ba1743225d254fdf19b729e72a4346c5ffb53ad00ae44",
+      "visual": "448c6e0cb143d9957a2bc4abe392b72f6d3bc9d398b9ac339b8d8b2909b08bc4",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/drawer/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-nested",
+      "implementation": "c9b81973dffab29b22cd9a638506955fb4a9315d27b54f73f0a7df9436942348",
+      "visual": "b560fd515ef5bf764945edd33f20195e87daae4b34f4a1968e437f399dd1932a",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/drawer/demos/nested/css-modules/index.tsx"
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-non-modal",
+      "implementation": "1c4a1e59371d12b0a85befc9da2fe11626f5d8b518f12f84632fec3106143faf",
+      "visual": "4b036bc0b3761d01b46ecc623778f638c7d49388cc5269ec8bca2cf38c83a168",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/drawer/demos/non-modal/css-modules/index.tsx"
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-snap-points",
+      "implementation": "2663108d67b69a851c46922728402cfb2145a5abf3626cc57b4cdbfcc71ff614",
+      "visual": "e5e3c76673e102a262bc3e9441c6a722ce285856bf448de87e4efe4068d1cd4e",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/drawer/demos/snap-points/css-modules/index.tsx"
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-swipe-area",
+      "implementation": "1ce51c5de3b131d1fd56a08a558ce3ab3e393d4577bef7f40701c95d2bb3a5b0",
+      "visual": "601386239f7e523633413eea5b271e65bad172ce986b0c44e27ad18432382494",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/drawer/demos/swipe-area/css-modules/index.tsx"
+    },
+    {
+      "id": "drawer/ds-baseui-drawer-virtual-keyboard-aware",
+      "implementation": "cdeba8da1288b442d06e1ae2f43d7c1598e3a74faab8d4d194107893ddee540a",
+      "visual": "6aaa92d38b36f3b10ec1d9d190a7a34e63a81f502417ba741f571659ff0e082e",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/drawer/demos/virtual-keyboard-aware/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-field-hero",
+      "implementation": "d225aa7bc7cb7de4a1e26e258b540045c961f19c3983e77d7719d91d6c174dfc",
+      "visual": "92e2f810ccb8c57aa4f908c0fd93c243ac1c73131cb752a3eabbc2b3a09bf1d2",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/field/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-fieldset-hero",
+      "implementation": "a4f6e2111e906b7c0714bef7ef83ee69cea545dbf711e0cf77eebd39b1909f68",
+      "visual": "92a9790ebe62e9c0ff0b8d23585d155a563f35e35279951c0dce4cbfacd2522b",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/fieldset/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-form-zod",
+      "implementation": "ff6d8febc4bedaae095858462d19b2433c595cdf7a5c3e43cdbfce43c2d3cff9",
+      "visual": "da3ad85b33e5a85a03c8b9401844d8c5ff217c855ecb33c0c36444d4ed588a4c",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/form/demos/zod/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-number-field-hero",
+      "implementation": "4a4d7337c816ddc077b06008d1755077d556897dba3fc5fed9dabc87e486e2ad",
+      "visual": "7eeae4703b6d4c58b548672e5a3461e0bba61d9b24ec86d774e0feb1e9a9e1c7",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/number-field/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-otp-field-alphanumeric",
+      "implementation": "317989fbb1d91209f95fb28bd4ca91cd744dddd3a2e6edb382e66991d5672ef9",
+      "visual": "d0791dc1c6141cee0b53fd1737fe22c764f1607e4ab9bb2c39e4e57ef04e3e20",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/otp-field/demos/alphanumeric/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-otp-field-hero",
+      "implementation": "9d3ccdcf117eeabe463b899d3b0abd948d1bb33f96e9801ce7224333992b0c80",
+      "visual": "89697d386be3d62b7084afeacf679e946b0620c8208f5a4247f3e9399406757a",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/otp-field/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-otp-field-password",
+      "implementation": "0891a17f50da1a7f9dca052f7d7be8d9ab4785404cdc38015fecfab2b05c64d5",
+      "visual": "867ec623b4558a304acb0a49f4a73dda0ead172603ced96e7226a47dd8f43221",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/otp-field/demos/password/css-modules/index.tsx"
+    },
+    {
+      "id": "input/ds-baseui-password-field-hero",
+      "implementation": "470c472b4f3d019ee2acf88fb68f6e9b6a6230d49fd1212394e7305255e76cc6",
+      "visual": "4effb5fd4f282a4a502eac731422d42255181c5d16658fc43c67980ee88522bd",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/password-field/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "navigation/ds-baseui-navigation-menu-hero",
+      "implementation": "7b81244bf82d27f8459c2e3209ee12a22837fcbbf81b24e1ac57854eaf15e2fa",
+      "visual": "635bd954adce7cbfa76c0202427c3dbac8a9099a01d447e5a0b76d3633aedf0a",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/navigation-menu/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "navigation/ds-baseui-navigation-menu-nested",
+      "implementation": "6a5b7afbccf138caaa5bc796c01de5e5808921af84ab668f33ac3920a672e05f",
+      "visual": "4e7848fd5ffdd06b575fb46091ca7c167476400a01845a17fb00efc3c4bf7664",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/navigation-menu/demos/nested/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-context-menu-hero",
+      "implementation": "d9839df5333e94fd956635e4014f372f793c434354b238c2e80400b199065af0",
+      "visual": "1d836d8690d5646c76543f1ef1e08b08ff4f082d3c5c16b42a816ead5dea60c0",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/context-menu/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-checkbox-items",
+      "implementation": "993f151f2fc4dd901f1d55cb74aaa36af5eaf461b8ab6c471796b3ebdbcd09dd",
+      "visual": "98f07557c008e6ab34324326b1d200edb0b064befd307dd4f133bdcde4e456fd",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/checkbox-items/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-detached-triggers-full",
+      "implementation": "4d6c6911129c69ae07fb48f1ec39612814c2d4fd21ede00f2654142fa1a0fe40",
+      "visual": "5574cfde4e33805da4d224ece6692f02dc8cca6820bde627fd90d08a0bd9040d",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/detached-triggers-full/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-filter",
+      "implementation": "ef655e18eced02031d46f8c33e94ee4da77e5268c02eac2157e3ef6f83ce9f31",
+      "visual": "a2c428c600c609bf016f952d44c9bb93e63b78838e2f9d825b00a0df7f56f5a4",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/filter/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-group-labels",
+      "implementation": "56f02ecd711d8c8e36b03804396754ee80ea343e18282f091b55a5ecdbc35bce",
+      "visual": "b5fe842bf3c7c7859be2820fe247908b5df90b6b3a4fb4ece93f04aeb7dc3b1d",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/group-labels/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-hero",
+      "implementation": "f605bd051c7935bd0a69c68ed1b640c6b8b7f474a42917b0ff7a512b1e846ee6",
+      "visual": "ad246f0ece5487078aca69136a468bb3920cba59bf4ed8f2124d94e16f0eedac",
+      "after": "818a0cbdf6f8006996e9584afb2f6b57e31a108bc93c938324db9390c06f295c",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-open-on-hover",
+      "implementation": "e20b231bc2884d3a09606a83877f4df944845b89987f9aad3f2cee768111114c",
+      "visual": "bb7860976ae3f857cbd15de9c4b9ccc5120744007590bdabf9e1d1ba20949865",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/open-on-hover/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-radio-items",
+      "implementation": "acea3075688f84aa5a7f4783c9c951e6c6c7a414920af471b4933a10fe4c6395",
+      "visual": "fa4cee9a40a589fffc8c99d2f8392db48867ccb92ab6c2c3d49456f5e4b74dea",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/radio-items/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-menu-submenu",
+      "implementation": "e1a3521a3624217c26a293e41c5509be0b9315d0dd0ac022a2f990948a2736d3",
+      "visual": "ad246f0ece5487078aca69136a468bb3920cba59bf4ed8f2124d94e16f0eedac",
+      "after": "9366d93e5e9124c54731b351d29342a41075614b2616eef9bd0abd3a59f28be2",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menu/demos/submenu/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-popover-detached-triggers-full",
+      "implementation": "913347cf26a365be29371c5d1890427b299fefaa7634246f33d9fef1f8a5ec7f",
+      "visual": "9b90e0110dfabfe15b0b29fb0c1ffa603a732490bed173d983aa77d7ed46eeb3",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/popover/demos/detached-triggers-full/css-modules/index.tsx"
+    },
+    {
+      "id": "popover-menu/ds-baseui-popover-hero",
+      "implementation": "f8f171b4eb0759b6dbd7b25aef358c75d41c695df84907af06f9d4e3ba131881",
+      "visual": "a154e2539d6b7896f9860fde376ca7d89bb8513c2ac52a1057df656e78be1454",
+      "after": "d6aca3244481b1c087a7552be8da0f3755c8910bff16657eb876046b7ec7f500",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/popover/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-auto-highlight",
+      "implementation": "b6abe6179b65e19013f6b7ebbbf3d75ffaf2cf4eebc278ce7442834017daa649",
+      "visual": "7eb5865e78ecbe0388e08ed14310ed4a86ea63ef29616f7aa10a4ed01d853e9e",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/autocomplete/demos/auto-highlight/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-fuzzy-matching",
+      "implementation": "07bc3bb13c1c538bef46a8e49a04ea4b93d9227ab6b9fd1e4b583e43ab20d7fd",
+      "visual": "04a8d356d6add27c2a496dd578899770b4ac672bf767b8761713335c55a89aa8",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/autocomplete/demos/fuzzy-matching/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-grouped",
+      "implementation": "e3c12ca672eb2f475432ff35194bb3400afe875a17e305a0941dc80562d3ae56",
+      "visual": "f127d88133cfa763826e5140be5c8a267378f566b2c9ce92bc2330bc1c045188",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/autocomplete/demos/grouped/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-hero",
+      "implementation": "2e5b03887ad311ca4536d78fd82e15f0d20438eeb3c9616fb059e8cc89453ec4",
+      "visual": "804df0c03b559b11543cc189a015d34fbf95d12b206b36e58fa66daa6a62fd39",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/autocomplete/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-limit",
+      "implementation": "310ce37b277e3989feb32719226276e018bee249ff964587c371f4050c7f6b47",
+      "visual": "d9d0b39ed23dbc3c91adc765d0793ad06a1f42704a8fb93a3dedb2059a46509d",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/autocomplete/demos/limit/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-autocomplete-virtualized",
+      "implementation": "e4a717968b1c3b2c7954f5935df9f07a71cf4ff7f7e0ba93de8a97e703c407be",
+      "visual": "f80a4b4cb194e1186feb46ff6a8fcda13df7fac1c43ef8ff5c978690f34e1418",
+      "after": "a89b8cc41dda995428f6c9f32c56ccb039bc258787c46b2ae3936c00075c4626",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/autocomplete/demos/virtualized/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-combobox-create-items",
+      "implementation": "3d1d6b857dab34a0878c4bd893e88a12a5e9de6fd9e44bb2f418323efdd1aa1e",
+      "visual": "f1c730ddc42135c7d176ea1330bb486e330dd00b8cde51f1d2a7122827c6e504",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/combobox/demos/create-items/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-combobox-grouped",
+      "implementation": "bfd977acda402d38773a3ebd86e1103fafc67add6ff36231bd3d8fb1ead682cd",
+      "visual": "b736271e24dfb5746f26aa89e960ea27397e6a6d9c98710ec4faa420586f129b",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/combobox/demos/grouped/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-combobox-hero",
+      "implementation": "9ae443ffe3e0905f01ff56c2df5b74152468f4556091316437f406df68e8ff57",
+      "visual": "f4343707b55154eb9735dfb083b41d7f81db7ba724735ab92f4efc28afe0e930",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/combobox/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-combobox-multiple",
+      "implementation": "fd47fe90f559281a74cc7a8d1d19b32d24d6a0b90c5f9b49b0e49bb1e7895355",
+      "visual": "2ee22cc967ca14da65e0a9f6e46d0b39699a8974331b5220cfdc8b1198116fed",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/combobox/demos/multiple/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-combobox-virtualized",
+      "implementation": "397bf2d3c9bd4b414b0dc712b006221a421460838ec2de97706bfab01e3ed441",
+      "visual": "f80a4b4cb194e1186feb46ff6a8fcda13df7fac1c43ef8ff5c978690f34e1418",
+      "after": "9dc410077f3980d03803b31fee4d9e44f51885e83b20f0429ce1363f48e202cd",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/combobox/demos/virtualized/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-listbox-grouped",
+      "implementation": "a44c2c290103722ecbe05494a67ef314dbfb1e8c93cd95e90a45b1e6703e739c",
+      "visual": "76df288867c3aa13a74c26a3d4b310356cd371147dc723d01c1bdae5a9cebc30",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/listbox/demos/grouped/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-listbox-hero",
+      "implementation": "60ecea6c51aa4291e12e8345ad31b5d5df37eb3ceddced4264d6229e9e0a6f18",
+      "visual": "1752d39247084030d21d636f882320181c1f03301d6b288e39dcc467355e682a",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/listbox/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-listbox-multi-selection",
+      "implementation": "476e11945bd0e7bd34b2336c6e5ddcdf8845b3af8636b948c68bca9638407958",
+      "visual": "322e42618e68008a3152f40aabba2ce66407276553e072ce7f6547e7afdd52e3",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/listbox/demos/multi-selection/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-listbox-opt-in-selection",
+      "implementation": "fdf73ac6c5aee63435c1ccdded5c2830158470ed42f2bcada6e09b4f4f226dde",
+      "visual": "154e9e411e80282a4156dfc4dea84e6b566fa85000811824a9ee20f20c16bd2c",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/listbox/demos/opt-in-selection/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-select-filter",
+      "implementation": "f02e7d148ea4a8df331f3f0f33a8dda78934daca636e816d2a63b104c2f5d2c9",
+      "visual": "094718ee4835abd228883640109b71965e6828ada8d9ccb0e0a93c5a9ef29e29",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/select/demos/filter/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-select-grouped",
+      "implementation": "d549eb707b241b8ac6f1f83b44ccc72eb93c3c11d4026275418f19c0f0800424",
+      "visual": "1d3ecbac3f86dd0578f2eb69dd9bdcc62641254ff716ccddf52ebfd53dee4c17",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/select/demos/grouped/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-select-hero",
+      "implementation": "160253642f4ab93e20a98710b2c643977e468ceb9a56daf5b1d67334a7072b16",
+      "visual": "c349636efe862f2e54febf9415cec9dc87ece65a85312bd8f0a816e480380c35",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/select/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-select-multiple",
+      "implementation": "d319d29adf324c39ef05f3e97527e6fb3c76938d34067ee55007f4c001dc738f",
+      "visual": "f708dc282983ff4fbf2357e410fcdfd49eab186916c7302e9c298c9324679296",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/select/demos/multiple/css-modules/index.tsx"
+    },
+    {
+      "id": "select/ds-baseui-select-object-values",
+      "implementation": "d169c2718241695bb92b101c1626c0d07458dd17a164bc73b3d5a28f25567618",
+      "visual": "5443b40849cca123384fe9109292955ca3077b3a952832340acf3399a4a45b6f",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/select/demos/object-values/css-modules/index.tsx"
+    },
+    {
+      "id": "slider/ds-baseui-slider-marks",
+      "implementation": "bce15327c760e52c462fcbe458d4c8623e9e215e3549df5ee181177a5b6c0e15",
+      "visual": "03cac1e2dd0d7ff9e4f9da3f1495ac2fecdf8692a5ab794401fc63c42151fd31",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/slider/demos/marks/css-modules/index.tsx"
+    },
+    {
+      "id": "slider/ds-baseui-slider-range-slider",
+      "implementation": "61b2e530ed4eac58955740ce65c21e78ce7e26178fdcae9a50058552bd7a4e12",
+      "visual": "84feef9d4a6349106e4499c287aba6932ec028ca7430a4779479fdec8c240737",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/slider/demos/range-slider/css-modules/index.tsx"
+    },
+    {
+      "id": "slider/ds-baseui-slider-steps",
+      "implementation": "2ce63e8ef06fc8664fdb49911dc487c7aaa90071c9216e9407d752653a55ca67",
+      "visual": "c3327c7b80c1630dcb4922dc1b5af9492a365b8339993c212b9bc9d9c8ddb049",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/slider/demos/steps/css-modules/index.tsx"
+    },
+    {
+      "id": "slider/ds-baseui-slider-vertical",
+      "implementation": "2cf9891fc665dea93b4157db3194bccb2a27a1bff6ee60db99068d1cfe48cf42",
+      "visual": "c7110229ec7a1c220cd15b02b00b7739ab633a628fb892f941e7141bf917ac93",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/slider/demos/vertical/css-modules/index.tsx"
+    },
+    {
+      "id": "tabs/ds-baseui-tabs-animated-panels",
+      "implementation": "ec97eac942fa553b0c2451687b1f8f8418635f3b53f67b34879abbfa3ebdb051",
+      "visual": "57f32090d896dc3e4713f6054ad1fdd778490d1f808f335992ace135c4672a63",
+      "after": "af7e308298443855148f11d34250749436ae530b6edcaca5cd4fc26dfa33eb7c",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/tabs/demos/animated-panels/css-modules/index.tsx"
+    },
+    {
+      "id": "toast/ds-baseui-toast-anchored",
+      "implementation": "af279dc6f1acfc6eba76cea894e92e9ccb2c3aaad67ab2c2fe06c6122638a3d2",
+      "visual": "9c94f442812396abd075b45a25282b8827e9501df53b9ef88c9f7e01a4721bb1",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/toast/demos/anchored/css-modules/index.tsx"
+    },
+    {
+      "id": "toast/ds-baseui-toast-deduplicate",
+      "implementation": "dc8f5422e2e3ed231c5b99254994921bd49b56160e42a9c5eb65f2f44665cbb0",
+      "visual": "89c5af2df3ca760facc5597df4acd0692dd8282bf616ab446b16b3dbd13ed8f6",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/toast/demos/deduplicate/css-modules/index.tsx"
+    },
+    {
+      "id": "toast/ds-baseui-toast-hero",
+      "implementation": "bdbb67f665be43c06e2ea7a7b35a4e2c59d0421ab75fc5e1dabd3c1702f97ceb",
+      "visual": "fed3f175d8ee5ba65648f561a1828576ea18598ec8eea7de6e869e11bc30307a",
+      "after": "5b275eb7a8ab3ea8d685b2576d6f039e895c9ea95baba57d425bc8a50f1f24f8",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/toast/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "toast/ds-baseui-toast-undo",
+      "implementation": "7264330331befef40a29a44d969c10f49bae1cfaaba56ebedc40f89ee162500f",
+      "visual": "0fd694363fa3dc52199595c51ac53af8cdca76a3676648c5409e770606e743ec",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/toast/demos/undo/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-group-hero",
+      "implementation": "7f6c33bcf9754663d91113eb67f11cb920244d96e306c9360ae87a0c490dbb1b",
+      "visual": "dc875cc3ac20ece631b0efc829859b40c128ca4153aaf83806128eb1f52b0377",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/checkbox-group/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-group-nested",
+      "implementation": "5b9b77a77bfa0783ed8bc9b97cac0bf5e2c63a913b484d62cdfc89bb1f0dfaa0",
+      "visual": "2686da7e62779b474c7ff09d43117fccf825fc7424556a1703da381f76a7e473",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/checkbox-group/demos/nested/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-group-parent",
+      "implementation": "bb7d72e55f98f146e86458a21c20cf3a1650e4b562ceda6d48310257dd45ce1f",
+      "visual": "1ccb10c03f39a3d161ccde95920860579d013f535538533a4526b4673af63302",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/checkbox-group/demos/parent/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-checkbox-hero",
+      "implementation": "9a22c73a198b558595875f696a58ae0f3bd9358cbe2fe453c94798f281efb241",
+      "visual": "1ef45ae70824251128f4fc3220ed23805ccff2a9974d795c9dc41f7b9ef7ff6a",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/checkbox/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-radio-group-hero",
+      "implementation": "3ba2ee46326c97cdc14d01fc011e32d263124fa0ddc7879396f8e62e57e79298",
+      "visual": "ef8afd7a23e629ffa2622c9d69e69ec257926055419b111990a2da33d4b930e7",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/radio-group/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-switch-hero",
+      "implementation": "00febfbc040fd4ec39a5b9a1b66eaf8a8535ad0f242412b0279117b58231aa61",
+      "visual": "124fb502bda7d7819fe430a465f3aa1b881a7e8c8c911a54cb31fd3d81a8e99e",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/switch/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-toggle-group-hero",
+      "implementation": "127e9afc490116ead5d0c43800c5496645e22f99269909926d5eff461c997a03",
+      "visual": "dc6f7b28b76a2edf48036356632e7b6dce7b25322a04a715681b312b229cd966",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/toggle-group/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-toggle-group-multiple",
+      "implementation": "45306b3ea0a027e3db5cf5d561974a4df9b7d9fc543217aa6219c3e16271ea3c",
+      "visual": "b9e8aff7ec7234bacef3f2abd034a9fb4b1a172cc1d302a221b2dbb4ba8665d4",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/toggle-group/demos/multiple/css-modules/index.tsx"
+    },
+    {
+      "id": "toggle/ds-baseui-toggle-hero",
+      "implementation": "a957565bb050e7aa093675d131d363b9494e957b0176949cda6a64ffaf6ebb03",
+      "visual": "814c7fdaf1b771d2d1f6b96dda59b82ccd034787a0207131c185232decd71c45",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/toggle/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "toolbar/ds-baseui-menubar-hero",
+      "implementation": "8d84e76a3631da8acb55e9ef6bcf5a0ddb26e98c11d9b6ecbe334ffe65f54268",
+      "visual": "7143ab7833c1b6a76ace333deef448571ff837dab9f6c569a58f8a84c875dd5d",
+      "mode": "observed",
+      "file": "docs/src/app/(docs)/react/components/menubar/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "tooltip/ds-baseui-preview-card-hero",
+      "implementation": "c0d6c3ca3c4029da26b11bf0cd3b83c24257acac839d7fd7ec10f76d0a0e147c",
+      "visual": "84d653077a76ecb5a325b5f296aaa72beed7e60515d65eefe0f10afae961ad9b",
+      "mode": "presentation",
+      "file": "docs/src/app/(docs)/react/components/preview-card/demos/hero/css-modules/index.tsx"
+    },
+    {
+      "id": "tooltip/ds-baseui-tooltip-detached-triggers-full",
+      "implementation": "3e9f207eb5bb0845f37d7b309fe75660606e110757b419b793d64a2ee4273b4d",
+      "visual": "e67dd4135cc596f9ec01ce792e7d1e4912536470a36fd1c74828f99445d01cc9",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/tooltip/demos/detached-triggers-full/css-modules/index.tsx"
+    },
+    {
+      "id": "tooltip/ds-baseui-tooltip-hero",
+      "implementation": "8d60b041506fc8be2cc58f31b45a8b26514bd98a43d477e4ae269da8d01fdbac",
+      "visual": "4f92550d9c376c4168fa721cb158f8dc28f3713d64e63d2f087062fad827e44b",
+      "mode": "exercised",
+      "file": "docs/src/app/(docs)/react/components/tooltip/demos/hero/css-modules/index.tsx"
+    }
+  ]
+}

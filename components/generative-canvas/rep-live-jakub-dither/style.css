@@ -1,0 +1,187 @@
+.dither-editor {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(898px, 96vw);
+  height: min(412px, 94dvh);
+  overflow: hidden;
+  border: 1px solid #e4e4e4;
+  border-radius: 15px;
+  color: #141414;
+  background: #fafafa;
+  box-shadow: 0 2px 4px #00000008;
+}
+.dither-scene {
+  position: relative;
+  overflow: hidden;
+}
+.dither-scene > * {
+  position: absolute !important;
+  inset: 0;
+}
+.dither-controls {
+  border-left: 1px solid #eaeaea;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  background: #fafafa;
+  padding: 16px 0 0;
+  font-size: 14px;
+}
+.dither-controls label {
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 8px;
+}
+.dither-controls label:nth-child(even) {
+  border-left: 1px solid #eee;
+}
+.dither-controls label span {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.dither-controls output {
+  font:
+    13px ui-monospace,
+    monospace;
+  color: #696969;
+  white-space: nowrap;
+}
+.dither-controls select,
+.dither-controls button {
+  background: white;
+  min-width: 0;
+  padding: 6px 10px;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px #0001;
+  color: inherit;
+}
+.dither-controls input {
+  appearance: none;
+  width: 100%;
+  height: 21px;
+  margin: 0;
+  background: linear-gradient(90deg, #1e1e1e var(--fill), #ececec var(--fill)) center / 100% 6px
+    no-repeat;
+  cursor: ew-resize;
+}
+.dither-controls input::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  border: 1px solid #ebebeb;
+  box-shadow: 0 1px 4px #0002;
+}
+.dither-controls input::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  border: 1px solid #ebebeb;
+}
+.dither-controls footer {
+  display: flex;
+  grid-column: 1/-1;
+  border-top: 1px solid #eaeaea;
+  gap: 8px;
+  padding: 16px;
+  align-items: center;
+}
+.dither-controls footer button {
+  flex: 1;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.dither-controls footer button:hover {
+  background: #f2f2f2;
+}
+.dither-controls svg {
+  width: 16px;
+  height: 16px;
+}
+.dither-controls textarea {
+  position: absolute;
+  inset: 8px 8px 64px;
+  resize: none;
+  border-radius: 8px;
+  padding: 8px;
+  font:
+    12px ui-monospace,
+    monospace;
+}
+@media (max-width: 890px) {
+  .dither-editor {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+  .dither-controls label {
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .dither-controls output {
+    font-size: 11px;
+  }
+}
+@media (max-width: 640px) {
+  .dither-controls {
+    padding-top: 10px;
+  }
+  .dither-controls label {
+    gap: 3px;
+    padding: 0 7px;
+    font-size: 11px;
+  }
+  .dither-controls output {
+    font-size: 10px;
+  }
+  .dither-controls label span {
+    flex-wrap: wrap;
+    row-gap: 2px;
+  }
+  .dither-controls select {
+    padding: 5px 3px;
+  }
+  .dither-controls footer {
+    padding: 7px;
+  }
+  .dither-controls footer button {
+    height: 32px;
+    font-size: 11px;
+  }
+  .dither-controls svg {
+    height: 12px;
+    width: 12px;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  .dither-editor {
+    grid-template-columns: 1fr;
+    grid-template-rows: 2fr 3fr;
+    height: min(94dvh, 695px);
+  }
+  .dither-controls {
+    border-left: 0;
+    border-top: 1px solid #eaeaea;
+  }
+}
+@media (max-height: 350px) and (min-aspect-ratio: 1/1) {
+  .dither-editor {
+    grid-template-columns: 35% 65%;
+  }
+  .dither-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dither-controls label {
+    padding-inline: 6px;
+  }
+  .dither-controls footer button {
+    padding-inline: 3px;
+  }
+}

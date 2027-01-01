@@ -1,0 +1,42 @@
+{
+  "id": "input/ds-fluent-calendar-multi-day-view",
+  "category": "input",
+  "name": "Calendar Multi Day View",
+  "zhName": "日历 · Multi Day View",
+  "summary": "检查日历的Multi Day View，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Calendar Multi Day View",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-calendar-compat/stories/src/Calendar/CalendarMultiDayView.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。以当前日期初始化受控日历，避免首次选择时切换状态模式。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-calendar-compat",
+      "@fluentui/react-combobox",
+      "@fluentui/react-field",
+      "@fluentui/react-provider",
+      "@fluentui/react-theme",
+      "@griffel/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

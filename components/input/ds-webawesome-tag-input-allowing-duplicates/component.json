@@ -1,0 +1,34 @@
+{
+  "id": "input/ds-webawesome-tag-input-allowing-duplicates",
+  "category": "input",
+  "name": "Tag Input · Allowing Duplicates",
+  "zhName": "标签输入 · Allowing Duplicates",
+  "summary": "检查标签输入的Allowing Duplicates，观察输入内容、焦点与控件提示。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Web Awesome · Tag Input · Allowing Duplicates",
+    "upstreamUrl": "https://github.com/shoelace-style/webawesome/blob/605f941bf8d705fa160bd688c0ce86575c88fec9/packages/webawesome/docs/docs/components/tag-input.md#L126",
+    "license": "MIT",
+    "notes": "Web Awesome 开源组件文档的独立示例。与 Shoelace 同名同用途条目已合并筛选。原始交互和样式来自对应行号，剥离站点编辑器标记。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@awesome.me/webawesome"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

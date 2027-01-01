@@ -1,0 +1,31 @@
+{
+  "id": "toolbar/ds-fluent-optical-spacing",
+  "category": "toolbar",
+  "name": "Optical toolbar alignment",
+  "zhName": "图标光学间距",
+  "summary": "改变图标容器的内留白，观察按钮如何保持同一条四像素对齐线。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "indie-landing"
+  ],
+  "source": {
+    "type": "original",
+    "upstreamName": "Fluent 2 · Optical toolbar alignment",
+    "upstreamUrl": "https://fluent2.microsoft.design/layout",
+    "license": "Original",
+    "notes": "依据 Fluent 2 Layout 的 4px 基准和图标例外值独立实现。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

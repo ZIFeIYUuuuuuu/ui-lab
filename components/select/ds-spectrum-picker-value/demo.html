@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Picker · Value</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-field-label for="picker-value">Selection type:</sp-field-label>
+<sp-picker
+  label="Select a Country with a very long label, too long in fact"
+  value="item-2"
+  id="picker-value"
+>
+  <sp-menu-item value="item-1">Deselect</sp-menu-item>
+  <sp-menu-item value="item-2">Select inverse</sp-menu-item>
+  <sp-menu-item value="item-3">Feather...</sp-menu-item>
+  <sp-menu-item value="item-4">Select and mask...</sp-menu-item>
+  <sp-menu-divider></sp-menu-divider>
+  <sp-menu-item value="item-5">Save selection</sp-menu-item>
+  <sp-menu-item disabled value="item-6">Make work path</sp-menu-item>
+</sp-picker></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

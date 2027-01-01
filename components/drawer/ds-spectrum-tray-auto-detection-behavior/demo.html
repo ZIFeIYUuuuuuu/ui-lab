@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Tray · Auto-detection behavior</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><overlay-trigger type="modal">
+  <sp-button slot="trigger" variant="secondary">Toggle tray content</sp-button>
+  <sp-tray slot="click-content">
+    <div style="display: flex; flex-direction: column; margin: 16px;">
+      <p style="margin-block-start: 0;">
+        Custom content that doesn't have dismiss functionality, so the tray
+        detects it needs the visually-hidden dismiss buttons.
+      </p>
+      <label>
+        What's your favorite Super Mario character?
+        <select name="favorite-characters" style="margin-block-start: 8px;">
+          <option value="">Choose your favorite Super Mario character.</option>
+          <option value="mario">Mario</option>
+          <option value="luigi">Luigi</option>
+          <option value="toad">Toad</option>
+          <option value="bowser">Bowser</option>
+        </select>
+      </label>
+    </div>
+  </sp-tray>
+</overlay-trigger></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

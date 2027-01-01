@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-system="sap" data-format="fit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SAP Fiori / Dialog Bar In Dialog</title>
+<script data-ui5-config type="application/json">{"defaultFontLoading":false}</script>
+  <link rel="stylesheet" href="../../_shared/ui5-fonts/font.css">
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><ui5-button id="dialogOpener">Open Dialog</ui5-button>
+
+    <ui5-dialog id="dialog">
+        <ui5-bar slot="header" design="Header">
+            <ui5-title level="H5" slot="startContent">Bar used in Header and Footer</ui5-title>
+            <ui5-button class="dialogCloser" design="Transparent" slot="endContent"
+                icon="decline"></ui5-button>
+        </ui5-bar>
+        <div>Custom styles are applied to remove the default Dialog's paddings when ui5-bar is placed in the header or footer of a dialog.</div>
+        <ui5-bar slot="footer" design="Footer">
+            <ui5-button class="dialogCloser" design="Emphasized" slot="endContent"
+                style="min-width: 4rem;">OK</ui5-button>
+        </ui5-bar>
+    </ui5-dialog>
+
+     <ui5-button id="dialogStateOpener">Open Dialog with State</ui5-button>
+
+    <ui5-dialog id="dialogState" state="Critical">
+        <ui5-bar id="bar" slot="header" design="Header">
+            <ui5-title level="H5" slot="startContent">Bar used in Header and Footer</ui5-title>
+        </ui5-bar>
+        <div>Custom styles are applied to adjust the paddings when a ui5-bar is placed in the header or footer of a dialog with state.</div>
+        <ui5-bar slot="footer" design="Footer">
+            <ui5-button design="Emphasized" id="closeDialogStateButton" slot="endContent"
+                style="min-width: 4rem;">OK</ui5-button>
+        </ui5-bar>
+    </ui5-dialog></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

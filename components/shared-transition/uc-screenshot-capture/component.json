@@ -1,0 +1,38 @@
+{
+  "id": "shared-transition/uc-screenshot-capture",
+  "category": "shared-transition",
+  "name": "Screenshot Capture",
+  "zhName": "截屏缩略转场",
+  "summary": "点击截屏，当前画面闪白后缩到角落，缩略图可甩出关闭。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Screenshot Capture",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/screenshot-capture/screenshot-capture.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。仅动画演示组件内场景，不读取屏幕。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "screenshot-capture.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

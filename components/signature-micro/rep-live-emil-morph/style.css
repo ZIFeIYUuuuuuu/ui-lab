@@ -1,0 +1,54 @@
+.morph-type {
+  width: min(700px, calc(100vw - 20px));
+  background: white;
+  color: #21201c;
+  border-radius: 14px;
+  border: 1px solid #e8e8e5;
+  overflow: hidden;
+}
+.type-stage {
+  border: none;
+  background: none;
+  width: 100%;
+  height: clamp(108px, 50dvh, 224px);
+  padding: 0;
+  color: inherit;
+  display: grid;
+  place-items: center;
+}
+.type-stage:focus-visible {
+  outline-offset: -4px;
+}
+.type-word {
+  position: relative;
+  display: inline-flex;
+  white-space: pre;
+  line-height: 32px;
+  font-weight: 600;
+}
+.type-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #eeeee9;
+}
+.type-fields label {
+  min-width: 0;
+  font-weight: 500;
+  padding: clamp(16px, 5vw, 40px);
+  display: grid;
+  gap: 8px;
+}
+.type-fields label + label {
+  border-left: 1px solid #eeeee9;
+}
+.type-fields input {
+  font-size: 16px;
+  font-weight: 400;
+  width: 100%;
+  height: 32px;
+  box-sizing: border-box;
+  padding: 0 8px;
+  border: 1px solid #e8e8e6;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px #0001;
+}

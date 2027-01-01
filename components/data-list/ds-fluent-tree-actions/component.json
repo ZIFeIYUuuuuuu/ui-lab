@@ -1,0 +1,42 @@
+{
+  "id": "data-list/ds-fluent-tree-actions",
+  "category": "data-list",
+  "name": "Tree Actions",
+  "zhName": "树形列表 · 上下文操作",
+  "summary": "查看树形列表的上下文操作如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Fluent 2 · Tree Actions",
+    "upstreamUrl": "https://github.com/microsoft/fluentui/blob/95441fe3a9da5aab6a6bdf21a4418885a20d8818/packages/react-components/react-tree/stories/src/Tree/TreeActions.stories.tsx",
+    "license": "MIT",
+    "notes": "取自 microsoft/fluentui 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@fluentui/react-button",
+      "@fluentui/react-icons",
+      "@fluentui/react-menu",
+      "@fluentui/react-provider",
+      "@fluentui/react-tabster",
+      "@fluentui/react-theme",
+      "@fluentui/react-tree",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

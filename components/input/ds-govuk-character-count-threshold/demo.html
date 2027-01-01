@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-system="govuk" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>GOV.UK / Character Count · Threshold</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div class="govuk-form-group govuk-character-count" data-module="govuk-character-count" data-maxlength="1000" data-threshold="85">
+  <h1 class="govuk-label-wrapper">
+    <label class="govuk-label govuk-label--l" for="threshold">
+      Can you provide more detail?
+    </label>
+  </h1>
+
+  <textarea class="govuk-textarea govuk-js-character-count" id="threshold" name="threshold" rows="5" aria-describedby="threshold-info">This example of a textarea has a character limit of 1000 characters. The character count is hidden, but will appear when more than 850 characters are entered in this textarea. Type some more text into this textarea to see the character count appear. This paragraph will now repeat 2 more times.
+
+This example of a textarea has a character limit of 1000 characters. The character count is hidden, but will appear when more than 850 characters are entered in this textarea. Type some more text into this textarea to see the character count appear. This paragraph will now repeat 1 more time.
+
+This example of a textarea has a character limit of 1000 characters. The character count is hidden, but will appear when more than 850 characters are entered in this textarea. Type some more text into this textarea to see the character count appear.</textarea>
+
+  <div id="threshold-info" class="govuk-hint govuk-character-count__message">
+    You can enter up to 1000 characters
+  </div>
+
+</div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

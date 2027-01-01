@@ -1,0 +1,42 @@
+{
+  "id": "tabs/ul-vertical-tabs",
+  "category": "tabs",
+  "name": "Vertical Tabs",
+  "zhName": "竖列图文标签",
+  "summary": "选择项目切换对应图片和说明，或用前后按钮切换。",
+  "scene": "indie-landing",
+  "scenes": [
+    "indie-landing"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Vertical Tabs",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/vertical-tabs.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。上游 Unsplash 图片按原 ID 下载到本地，见 ASSETS.md。竖屏保留原排版，横屏在容器内显示两栏。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "clsx",
+      "tailwind-merge",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "vertical-tabs.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "ASSETS.md",
+      "assets/photo-1581291518633-83b4ebd1d83e.jpg",
+      "assets/photo-1550745165-9bc0b252726f.jpg",
+      "assets/photo-1555066931-4365d14bab8c.jpg"
+    ]
+  }
+}

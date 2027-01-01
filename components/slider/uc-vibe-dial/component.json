@@ -1,0 +1,36 @@
+{
+  "id": "slider/uc-vibe-dial",
+  "category": "slider",
+  "name": "Vibe Dial",
+  "zhName": "发光温度旋钮",
+  "summary": "拖动旋钮调值，灯环从冷蓝逐渐过渡为暖橙。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Vibe Dial",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/vibe-dial/vibe-dial.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。仅交互参数控件，不调用生成模型。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "vibe-dial.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

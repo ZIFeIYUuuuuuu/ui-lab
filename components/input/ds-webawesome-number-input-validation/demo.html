@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-system="webawesome" data-format="control">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Web Awesome / Number Input · Validation</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><form class="number-input-validation">
+  <wa-number-input
+    name="quantity"
+    label="Quantity"
+    hint="Enter a value between 1 and 10"
+    min="1"
+    max="10"
+    required
+    style="max-width: 260px;"
+  ></wa-number-input>
+  <br />
+  <wa-number-input
+    name="price"
+    label="Price"
+    hint="Must be a multiple of 0.25"
+    min="0"
+    step="0.25"
+    required
+    style="max-width: 260px;"
+  ></wa-number-input>
+  <br />
+  <wa-button appearance="filled" type="submit" variant="neutral">Submit</wa-button>
+  <wa-button appearance="filled" type="reset" variant="neutral">Reset</wa-button>
+</form></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

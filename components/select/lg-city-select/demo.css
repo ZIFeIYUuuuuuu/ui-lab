@@ -1,0 +1,16 @@
+@import "tailwindcss" source(none);
+@source "./";
+@source "../../_shared/liquid-glass/";
+@custom-variant dark (&:where(.dark, .dark *));
+
+html, body { background: #fafafa; }
+#root { display: grid; place-items: center; width: 100vw; height: 100dvh; overflow: clip; }
+#root > :first-child { max-height: 100dvh; }
+button:not(:disabled) { cursor: pointer; }
+
+html[data-preview] #root { transform: none !important; }
+#root > :first-child { padding-top: clamp(12px, 5dvh, 40px); }
+[data-slot="select-content"] { --city-room: var(--available-height, calc(100dvh - 110px)); }
+[data-slot="select-list"] { max-height: min(18rem, calc(var(--city-room) - 62px)); overflow-y: auto !important; }
+
+[data-glass-popup][data-ending-style] > [data-glass-hold] { animation-duration: 1.1s !important; }

@@ -1,0 +1,43 @@
+{
+  "id": "button/uc-glass-capsule-button",
+  "category": "button",
+  "name": "Glass Capsule Button",
+  "zhName": "吹制玻璃按钮",
+  "summary": "按压透明胶囊，观察形变和光波沿背景扩散。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Glass Capsule Button",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/glass-capsule-button/glass-capsule-button.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 所需字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-capsule-button.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/inter-OFL.txt",
+      "fonts.css",
+      "capsule-engine.ts",
+      "capsule-renderer.ts",
+      "preview.tsx",
+      "assets/inter.woff2"
+    ]
+  }
+}

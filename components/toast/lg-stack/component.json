@@ -1,0 +1,42 @@
+{
+  "id": "toast/lg-stack",
+  "category": "toast",
+  "name": "Glass Toaster",
+  "zhName": "玻璃堆叠通知",
+  "summary": "切换照片的收藏状态，点通知上的撤销恢复上一次选择。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "secondaryCategories": [
+    "liquid-glass"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Liquid Glass UI · Glass Toaster",
+    "upstreamUrl": "https://github.com/bilalgursen/liquid-glass/blob/64e81488d06060c6e5d3a4625a25d8fcf31afc0b/src/components/liquid-glass/glass-toast.tsx",
+    "license": "MIT",
+    "notes": "上游组件只调整相对导入，共用 components/_shared/liquid-glass 中的原版引擎。本地交互示例，不接外部服务。照片见 ASSETS.md。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@ui-sdk/core",
+      "@ui-sdk/react",
+      "tailwindcss",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "glass-toast.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx",
+      "ASSETS.md",
+      "assets/0.jpg"
+    ]
+  }
+}

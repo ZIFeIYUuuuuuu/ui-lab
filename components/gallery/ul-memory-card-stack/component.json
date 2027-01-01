@@ -1,0 +1,40 @@
+{
+  "id": "gallery/ul-memory-card-stack",
+  "category": "gallery",
+  "name": "Memory Card Stack",
+  "zhName": "相片回忆卡堆",
+  "summary": "展开回忆卡堆，浏览照片和日期，再回到叠放状态。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Memory Card Stack",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/memory-card-stack.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。上游 Unsplash 图片按原 ID 下载到本地，见 ASSETS.md。缩放预览以容纳底部导航。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "memory-card-stack.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "ASSETS.md",
+      "assets/photo-1746898260024-497ff3b0be71.jpg",
+      "assets/photo-1771736385651-c071580a9d78.jpg",
+      "assets/photo-1526139334526-f591a54b477c.jpg",
+      "assets/photo-1551673052-7eb36841265e.jpg",
+      "assets/photo-1558082552-e8e71b4a215e.jpg"
+    ]
+  }
+}

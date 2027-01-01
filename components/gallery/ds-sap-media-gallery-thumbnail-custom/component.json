@@ -1,0 +1,36 @@
+{
+  "id": "gallery/ds-sap-media-gallery-thumbnail-custom",
+  "category": "gallery",
+  "name": "Media Gallery Thumbnail Custom",
+  "zhName": "媒体画廊 · Thumbnail Custom",
+  "summary": "查看媒体画廊的Thumbnail Custom如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SAP Fiori · Media Gallery Thumbnail Custom",
+    "upstreamUrl": "https://github.com/SAP/ui5-webcomponents/blob/8d4ef22476fb651250b98a37741bf0753c40e091/packages/website/docs/_samples/fiori/MediaGallery/ThumbnailCustom/sample.html",
+    "license": "Apache-2.0",
+    "notes": "SAP UI5 官网 HTML 示例，逐模块引入 Web Components。保留交互脚本，去除网站编辑器标记，按需改用本地静态素材与语言包。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@ui5/webcomponents-fiori"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "styles": "style.css",
+    "files": [
+      "LICENSE",
+      "assets/HT-1000.jpg",
+      "assets/HT-1000-small.jpg"
+    ]
+  }
+}

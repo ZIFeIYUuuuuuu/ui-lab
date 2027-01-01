@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-system="ariaapg" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ARIA APG / Switch Example Using HTML Checkbox Input</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><div id="ex1">
+          <fieldset>
+            <legend>Accessibility Preferences</legend>
+            <label>
+              <span class="label">Reduced motion</span>
+              <input id="id-switch-1" type="checkbox" role="switch">
+              <span class="state">
+                <span class="container">
+                  <span class="position"> </span>
+                </span>
+                <span class="on" aria-hidden="true">On</span>
+                <span class="off" aria-hidden="true">Off</span>
+              </span>
+            </label>
+
+            <label>
+              <span class="label">Show captions</span>
+              <input id="id-switch-2" type="checkbox" role="switch">
+              <span class="state">
+                <span class="container">
+                  <span class="position"> </span>
+                </span>
+                <span class="on" aria-hidden="true">On</span>
+                <span class="off" aria-hidden="true">Off</span>
+              </span>
+            </label>
+          </fieldset>
+        </div></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

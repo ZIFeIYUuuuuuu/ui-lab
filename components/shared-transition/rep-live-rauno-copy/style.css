@@ -1,0 +1,47 @@
+.picture-copy {
+  width: min(672px, calc(100vw - 30px), calc(160dvh - 40px));
+  aspect-ratio: 1.6;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  user-select: none;
+}
+.picture-copy button {
+  padding: 0;
+  width: 47.5%;
+  border: none;
+  background: transparent;
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+}
+.picture-copy button + button {
+  border: 2px solid #e2e2e2;
+  cursor: default;
+}
+.picture-copy button + button[aria-disabled="false"] {
+  cursor: copy;
+}
+.picture-copy img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  pointer-events: none;
+}
+.picture-copy .copy-proxy {
+  inset: auto;
+  z-index: 2;
+}
+.picture-copy[data-phase="carrying"] .copy-proxy {
+  box-shadow:
+    0 0 0 2px white,
+    0 3px 9px #0002;
+}
+.picture-copy span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

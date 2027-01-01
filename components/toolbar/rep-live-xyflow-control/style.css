@@ -1,0 +1,80 @@
+.edge-editor {
+  background-image: radial-gradient(#d1d4da 1px, transparent 1px);
+  background-size: 18px 18px;
+  display: grid;
+  place-items: center;
+}
+.edge-editor > svg {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.edge-legend {
+  position: absolute;
+  top: 12px;
+  left: 9px;
+  display: grid;
+  justify-items: start;
+  gap: 2px;
+}
+.edge-legend button {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 600 clamp(9px, 2.1vw, 12px)/1.5 system-ui;
+  padding: 1px 4px;
+  border-radius: 5px;
+}
+.edge-legend button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 1px 3px #0002;
+}
+.edge-stroke {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+.edge-editor g[data-active="true"] .edge-stroke {
+  stroke-width: 2.2;
+}
+.edge-target {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 16;
+  cursor: pointer;
+}
+.edge-end,
+.edge-grip,
+.edge-insert {
+  cursor: grab;
+  touch-action: none;
+}
+.edge-end rect {
+  fill: white;
+  stroke: #d9dde4;
+}
+.edge-end circle,
+.edge-insert {
+  fill: white;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+.edge-grip circle {
+  fill: currentColor;
+  stroke: white;
+  stroke-width: 1.8;
+}
+.edge-insert:hover,
+.edge-insert:focus {
+  fill: currentColor;
+}
+.edge-editor svg [tabindex]:focus-visible {
+  outline: 1.5px solid currentColor;
+}
+@media (max-width: 440px) and (max-height: 340px) {
+  .edge-legend {
+    top: 6px;
+    left: 2px;
+  }
+}

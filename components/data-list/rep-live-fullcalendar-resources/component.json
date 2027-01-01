@@ -1,0 +1,34 @@
+{
+  "id": "data-list/rep-live-fullcalendar-resources",
+  "category": "data-list",
+  "name": "Resource Timeline",
+  "zhName": "跨房间资源排期",
+  "summary": "拖动预订条跨房间改期，拉动右缘调整时长，冲突的预订自动分层。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "FullCalendar Premium · Resource Timeline",
+    "upstreamUrl": "https://fullcalendar.io/demos#timeline",
+    "license": "Recreation",
+    "notes": "FullCalendar Premium 公开资源时间轴的独立实现。根据公开演示测得的半小时吸附、跨行拖动、拉伸与折叠反馈编写；仅含日、周两档及本地编辑，未使用 Premium 插件，不连接外部日历。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "schedule.js"
+    ]
+  }
+}

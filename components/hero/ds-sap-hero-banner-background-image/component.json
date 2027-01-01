@@ -1,0 +1,34 @@
+{
+  "id": "hero/ds-sap-hero-banner-background-image",
+  "category": "hero",
+  "name": "Hero Banner Background Image",
+  "zhName": "首屏横幅 · Background Image",
+  "summary": "查看首屏横幅的Background Image，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "SAP Fiori · Hero Banner Background Image",
+    "upstreamUrl": "https://github.com/SAP/ui5-webcomponents/blob/8d4ef22476fb651250b98a37741bf0753c40e091/packages/website/docs/_samples/fiori/HeroBanner/BackgroundImage/sample.html",
+    "license": "Apache-2.0",
+    "notes": "SAP UI5 官网 HTML 示例，逐模块引入 Web Components。保留交互脚本，去除网站编辑器标记，按需改用本地静态素材与语言包。"
+  },
+  "runtime": {
+    "framework": "vanilla-css",
+    "dependencies": [
+      "@ui5/webcomponents-fiori"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.js",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/banner-back4.jpg"
+    ]
+  }
+}

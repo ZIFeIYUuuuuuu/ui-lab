@@ -1,0 +1,13 @@
+import React from "react";
+import { Slider } from "@base-ui/react/slider";
+import styles from "./assets/index.module.css";
+export default function VerticalSlider() {
+  return <Slider.Root orientation="vertical" defaultValue={35}>
+      <Slider.Control className={styles.Control}>
+        <Slider.Track className={styles.Track}>
+          <Slider.Indicator className={styles.Indicator} />
+          <Slider.Thumb aria-label="Volume" className={styles.Thumb} />
+        </Slider.Track>
+      </Slider.Control>
+    </Slider.Root>;
+}

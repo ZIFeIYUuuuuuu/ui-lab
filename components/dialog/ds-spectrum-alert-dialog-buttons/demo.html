@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Alert Dialog · Buttons</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-alert-dialog
+  role="alertdialog"
+  aria-labelledby="rate-heading"
+  aria-describedby="rate-message"
+  variant="information"
+>
+  <h2 id="rate-heading" slot="heading">Rate this app</h2>
+  <p id="rate-message">
+    If you enjoy our app, would you mind taking a moment to rate it?
+  </p>
+  <sp-button
+    slot="button"
+    variant="secondary"
+    treatment="outline"
+    onclick="this.dispatchEvent(new Event('close', { bubbles: true, composed: true }));"
+  >
+    No, thanks
+  </sp-button>
+  <sp-button
+    slot="button"
+    variant="secondary"
+    treatment="outline"
+    onclick="this.dispatchEvent(new Event('close', { bubbles: true, composed: true }));"
+  >
+    Remind me later
+  </sp-button>
+  <sp-button
+    slot="button"
+    variant="primary"
+    treatment="outline"
+    onclick="this.dispatchEvent(new Event('close', { bubbles: true, composed: true }));"
+  >
+    Rate now
+  </sp-button>
+</sp-alert-dialog></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

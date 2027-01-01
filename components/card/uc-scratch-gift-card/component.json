@@ -1,0 +1,43 @@
+{
+  "id": "card/uc-scratch-gift-card",
+  "category": "card",
+  "name": "Scratch Panel",
+  "zhName": "刮银涂层卡",
+  "summary": "在银色涂层上连续擦拭，超过阈值后揭开下方内容。",
+  "scene": "micro",
+  "scenes": [
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Scratch Panel",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/scratch-gift-card/scratch-panel.tsx",
+    "license": "MIT",
+    "notes": "保留上游 ScratchPanel 与刮银引擎；预览替换为真实海岸照片和复位操作，不涉及券码。照片：https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "scratch-panel.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/inter-OFL.txt",
+      "fonts.css",
+      "foil-engine.ts",
+      "preview.tsx",
+      "assets/inter.woff2",
+      "assets/coast.jpg"
+    ]
+  }
+}

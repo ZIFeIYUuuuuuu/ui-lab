@@ -1,0 +1,36 @@
+{
+  "id": "slider/npm-scrubtime",
+  "category": "slider",
+  "name": "Daylight Scrubber",
+  "zhName": "时间拨尺",
+  "summary": "横拖小时和分钟精调时间，拉动下方标尺快速切换昼夜。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "ai-video"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "scrubtime · Daylight Scrubber",
+    "upstreamUrl": "https://github.com/falkenhawk/scrubtime/blob/8dcc46cf0b078f0ec4237df4bc8317ba8e4fb5ba/src/TimePicker.tsx",
+    "license": "MIT",
+    "notes": "0.3.2，使用上游时间输入、长按放大和原生滑杆。昼夜色调为示意，不是当地日照预报。照片：https://images.unsplash.com/photo-1500534623283-312aade485b7"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "scrubtime",
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html",
+    "files": [
+      "assets/dusk.jpg",
+      "LICENSE"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "gesture-physics/uc-drafting-ruler",
+  "category": "gesture-physics",
+  "name": "Drafting Ruler",
+  "zhName": "可旋转制图尺",
+  "summary": "拖移透明尺、拨动角度，沿尺边画线或点选已画的线擦除。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Drafting Ruler",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/drafting-ruler/drafting-ruler.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。Google Fonts 拉丁字形已本地化，附 OFL。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "drafting-ruler.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "assets/jetbrainsmono-OFL.txt",
+      "fonts.css",
+      "acrylic-ruler.tsx",
+      "pencil-mark.tsx",
+      "pencil.tsx",
+      "plate-drawing.tsx",
+      "pointer-grab.ts",
+      "preview.tsx",
+      "ruler-edge.tsx",
+      "ruler-geometry.ts",
+      "ruler-pivot.tsx",
+      "ruler-pointer.tsx",
+      "use-ruler.ts",
+      "assets/jetbrainsmono.woff2"
+    ]
+  }
+}

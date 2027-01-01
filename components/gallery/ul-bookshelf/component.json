@@ -1,0 +1,33 @@
+{
+  "id": "gallery/ul-bookshelf",
+  "category": "gallery",
+  "name": "Bookshelf",
+  "zhName": "抽书翻页书架",
+  "summary": "选中书脊抽出一本书，拉动纸页翻读，合起后放回原位。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "useLayouts · Bookshelf",
+    "upstreamUrl": "https://github.com/iurvish/uselayouts/blob/a3a4e46d03f21ce268ad0d508306c0acd5585dd4/registry/default/example/bookshelf.tsx",
+    "license": "MIT",
+    "notes": "原版组件使用 UI Lab 的 Tailwind 舞台、类名工具和 Motion 入口。适配短视口，Esc 调用归架而不是只合起封面。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "bookshelf.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE"
+    ]
+  }
+}

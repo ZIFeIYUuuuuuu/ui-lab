@@ -1,0 +1,39 @@
+{
+  "id": "select/ds-primer-select-panel-single-select-modal",
+  "category": "select",
+  "name": "Select Panel Single Select Modal",
+  "zhName": "Select Panel · Single Select Modal",
+  "summary": "查看Select Panel的Single Select Modal如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "Primer · Select Panel Single Select Modal",
+    "upstreamUrl": "https://github.com/primer/react/blob/6f0fa7894d8b91285cdf14bb4265a0aa752f4d82/packages/react/src/SelectPanel/SelectPanel.features.stories.tsx#L921",
+    "license": "MIT",
+    "notes": "来自 GitHub Primer React 的官方组件文档。提取独立渲染函数，去除 Storybook 控制面板和 TypeScript 类型；使用发布包中的具名组件、配套样式和亮色设计令牌。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@primer/octicons-react",
+      "@primer/primitives",
+      "@primer/react",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE",
+      "SelectPanel.features.stories.module.css"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+@import "../../_shared/analog-ui/stage.css";
+@source "./";
+
+.analog-stage [role="presentation"].cursor-ns-resize { height: 110px; }
+.analog-stage .well:first-child { width: 124px; }
+.analog-stage .well:last-child { width: 162px; }
+.analog-stage .well:last-child > .flex { zoom: .93; }

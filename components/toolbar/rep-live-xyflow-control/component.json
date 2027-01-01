@@ -1,0 +1,31 @@
+{
+  "id": "toolbar/rep-live-xyflow-control",
+  "category": "toolbar",
+  "name": "Editable Edges",
+  "zhName": "连线控制点编辑器",
+  "summary": "选择连线，拖动控制点插入弯折，对比曲线、阶梯和折线的变化。",
+  "scene": "ai-image",
+  "scenes": [
+    "ai-image",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "React Flow Pro · Editable Edges",
+    "upstreamUrl": "https://reactflow.dev/examples/edges/editable-edge",
+    "license": "Recreation",
+    "notes": "React Flow Pro 公开示例行为研究。自写 SVG 插值与拖点逻辑，支持删除控制点和键盘微调；不含原型的空格手绘新连线。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

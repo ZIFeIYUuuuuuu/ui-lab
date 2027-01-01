@@ -1,0 +1,48 @@
+.exclusion-tabs {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  background: #f8f8f8;
+  font-size: clamp(11px, 3.25vw, 14px);
+  white-space: nowrap;
+}
+.exclusion-tabs label {
+  position: relative;
+  line-height: 32px;
+  padding-inline: clamp(5px, calc(5.5vw - 12px), 12px);
+  border-radius: 999px;
+  color: #171717;
+  cursor: pointer;
+  transition: color 150ms;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.exclusion-tabs label:hover:not(:has(:checked)) {
+  color: #6f6f6f;
+}
+.exclusion-tabs label:has(:focus-visible) {
+  outline: 2px solid #0091ff;
+  outline-offset: 3px;
+}
+.exclusion-tabs input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.exclusion-tabs span {
+  position: absolute;
+  inset: 0;
+  background: white;
+  pointer-events: none;
+  mix-blend-mode: exclusion;
+  z-index: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .exclusion-tabs label {
+    transition: none;
+  }
+}

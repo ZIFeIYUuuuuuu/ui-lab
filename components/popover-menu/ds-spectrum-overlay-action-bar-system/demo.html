@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-system="spectrum" data-format="panel">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Adobe Spectrum / Overlay · Action bar system</title>
+
+  <link rel="stylesheet" href="../../_shared/system-stage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="system-stage"><div id="specimen"><sp-theme color="light" scale="medium" system="spectrum"><sp-popover id="overlay-demo" class="overlay-demo-popover" open>
+  <sp-action-group vertical quiet emphasized selects="single">
+    <sp-action-button id="trigger-1" hold-affordance>
+      <sp-icon-anchor-select slot="icon"></sp-icon-anchor-select>
+    </sp-action-button>
+    <sp-action-button id="trigger-2" hold-affordance>
+      <sp-icon-polygon-select slot="icon"></sp-icon-polygon-select>
+    </sp-action-button>
+    <sp-action-button id="trigger-3" hold-affordance>
+      <sp-icon-rect-select slot="icon"></sp-icon-rect-select>
+    </sp-action-button>
+  </sp-action-group>
+  <sp-overlay trigger="trigger-1@hover" type="hint">
+    <sp-tooltip>Hover</sp-tooltip>
+  </sp-overlay>
+  <sp-overlay trigger="trigger-1@longpress" type="auto" placement="right-start">
+    <sp-popover class="overlay-demo-popover" tip>
+      <sp-action-group vertical quiet>
+        <sp-action-button>
+          <sp-icon-anchor-select slot="icon"></sp-icon-anchor-select>
+        </sp-action-button>
+        <sp-action-button>
+          <sp-icon-polygon-select slot="icon"></sp-icon-polygon-select>
+        </sp-action-button>
+        <sp-action-button>
+          <sp-icon-rect-select slot="icon"></sp-icon-rect-select>
+        </sp-action-button>
+      </sp-action-group>
+    </sp-popover>
+  </sp-overlay>
+  <sp-overlay trigger="trigger-2@hover" type="hint">
+    <sp-tooltip>Hover</sp-tooltip>
+  </sp-overlay>
+  <sp-overlay trigger="trigger-2@longpress" type="auto" placement="right-start">
+    <sp-popover class="overlay-demo-popover" tip>
+      <sp-action-group vertical quiet>
+        <sp-action-button>
+          <sp-icon-anchor-select slot="icon"></sp-icon-anchor-select>
+        </sp-action-button>
+        <sp-action-button>
+          <sp-icon-polygon-select slot="icon"></sp-icon-polygon-select>
+        </sp-action-button>
+        <sp-action-button>
+          <sp-icon-rect-select slot="icon"></sp-icon-rect-select>
+        </sp-action-button>
+      </sp-action-group>
+    </sp-popover>
+  </sp-overlay>
+  <sp-overlay trigger="trigger-3@hover" type="hint">
+    <sp-tooltip>Hover</sp-tooltip>
+  </sp-overlay>
+  <sp-overlay trigger="trigger-3@longpress" type="auto" placement="right-start">
+    <sp-popover class="overlay-demo-popover" tip>
+      <sp-action-group vertical quiet>
+        <sp-action-button>
+          <sp-icon-anchor-select slot="icon"></sp-icon-anchor-select>
+        </sp-action-button>
+        <sp-action-button>
+          <sp-icon-polygon-select slot="icon"></sp-icon-polygon-select>
+        </sp-action-button>
+        <sp-action-button>
+          <sp-icon-rect-select slot="icon"></sp-icon-rect-select>
+        </sp-action-button>
+      </sp-action-group>
+    </sp-popover>
+  </sp-overlay>
+</sp-popover></sp-theme></div></main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

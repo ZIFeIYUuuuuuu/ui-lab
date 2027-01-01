@@ -1,0 +1,35 @@
+{
+  "id": "card/ds-reactaria-collections-dependencies",
+  "category": "card",
+  "name": "collections · Dependencies",
+  "zhName": "collections · Dependencies",
+  "summary": "查看collections的Dependencies，对照官方示例中的层级、对齐和组件组合。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "React Aria · collections · Dependencies",
+    "upstreamUrl": "https://github.com/adobe/react-spectrum/blob/5b5b089cd856dbf76a2b893fb75a588fb381838c/packages/dev/s2-docs/pages/react-aria/collections.mdx#L162",
+    "license": "Apache-2.0",
+    "notes": "Adobe React Aria 官方文档。将独立 JSX 示例连接到同一版本的 starters/docs 原语与样式，保留选择、键盘和状态处理。复用时一并带上 components/_shared/react-aria-starter。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

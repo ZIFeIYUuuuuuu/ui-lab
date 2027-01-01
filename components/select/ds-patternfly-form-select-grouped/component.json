@@ -1,0 +1,37 @@
+{
+  "id": "select/ds-patternfly-form-select-grouped",
+  "category": "select",
+  "name": "Form Select Grouped",
+  "zhName": "表单选择器 · 分组条目",
+  "summary": "查看表单选择器的分组条目如何组织多项内容，对照视窗变化后的排布。",
+  "scene": "micro",
+  "scenes": [
+    "micro",
+    "editorial"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "PatternFly · Form Select Grouped",
+    "upstreamUrl": "https://github.com/patternfly/patternfly-react/blob/e0fedb748b45c72799a8806150657a383f43cf0a/packages/react-core/src/components/FormSelect/examples/FormSelectGrouped.tsx",
+    "license": "MIT",
+    "notes": "取自 patternfly/patternfly-react 的官方示例。移除文档工具专用配置和类型标记，按实际使用的模块引入组件，保留原有状态及事件处理。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@patternfly/patternfly",
+      "@patternfly/react-core",
+      "react",
+      "react-dom"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "demo": "demo.html",
+    "files": [
+      "mount.jsx",
+      "LICENSE"
+    ]
+  }
+}

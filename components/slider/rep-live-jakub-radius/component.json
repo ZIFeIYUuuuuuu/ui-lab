@@ -1,0 +1,29 @@
+{
+  "id": "slider/rep-live-jakub-radius",
+  "category": "slider",
+  "name": "Concentric Corners",
+  "zhName": "同心圆角调节器",
+  "summary": "调节外圆角、内圆角和内边距，实时检查同心关系。",
+  "scene": "editorial",
+  "scenes": [
+    "editorial",
+    "micro"
+  ],
+  "source": {
+    "type": "replicated",
+    "upstreamName": "Jakub Krehel · Concentric Corners",
+    "upstreamUrl": "https://jakub.kr/writing/details-that-make-interfaces-feel-better#:~:text=Concentric%20border%20radius",
+    "license": "Recreation",
+    "notes": "实测外框与内框初始半径 20px、12px，内边距 8px。保留原型控件范围和可独立比较的圆角关系。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [],
+    "tokens": []
+  },
+  "files": {
+    "entry": "index.jsx",
+    "styles": "style.css",
+    "demo": "demo.html"
+  }
+}

@@ -1,0 +1,75 @@
+@import "../../_shared/system-foundations.css";
+.grid-guide {
+  --ink: #1677ff;
+  border-radius: 8px;
+}
+.grid-panel {
+  padding: clamp(15px, 4vw, 32px);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 16px;
+}
+.grid-panel header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.grid-panel output {
+  font-family: ui-monospace, monospace;
+  color: #0958d9;
+}
+.col-track {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  grid-template-rows: 20px minmax(0, 1fr);
+}
+.ruler {
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  gap: 2px;
+}
+.ruler i {
+  background: #bae0ff;
+  border-radius: 2px;
+}
+.ruler i[data-set="true"] {
+  background: #1677ff;
+}
+.grid-row {
+  display: grid;
+  grid-template-columns: calc(var(--left) * 100% / 24 - var(--gutter) / 2) minmax(0, 1fr);
+  gap: var(--gutter);
+}
+.grid-row > * {
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  min-width: 0;
+  border-radius: 4px;
+}
+.grid-row aside {
+  background: #1677ff;
+  color: white;
+}
+.grid-row section {
+  background: #e6f4ff;
+  color: #0958d9;
+  border: 1px solid #91caff;
+}
+.col-track button {
+  position: absolute;
+  left: calc(var(--left) * 100% / 24);
+  top: calc(50% + 14px);
+  transform: translate(-50%, -50%);
+  padding: 9px 2px;
+  min-width: 22px;
+  min-height: 40px;
+  box-shadow: 0 1px 6px #1d477733;
+  border: 1px solid #dce8ff;
+  background: white;
+  color: #1677ff;
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}

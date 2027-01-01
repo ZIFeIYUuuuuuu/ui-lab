@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+html, body, #root { width: 100vw; height: 100dvh; margin: 0; }
+body { background: #f8f8f8; }
+button:not(:disabled) { cursor: pointer; }
+
+@theme { --breakpoint-md: 400px; }
+#root {display:grid; place-items:center; overflow:clip; background:#f3f4f6;}
+[data-slot="lighting-console"] {
+  width: min(1100px, max(100vw, 916px)); height: max(100dvh, 660px);
+  zoom: min(1, tan(atan2(100vw, 916px)), tan(atan2(100dvh, 660px)));
+}
+@media (max-width:399px) {
+  [data-slot="lighting-console"] {
+    width:440px; height:806px;
+    zoom:min(tan(atan2(100vw,440px)),tan(atan2(100dvh,806px)));
+  }
+}

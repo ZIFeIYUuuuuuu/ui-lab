@@ -1,0 +1,38 @@
+{
+  "id": "popover-menu/uc-context-menu-peek",
+  "category": "popover-menu",
+  "name": "Context Menu Peek",
+  "zhName": "消息长按浮起菜单",
+  "summary": "长按消息将气泡抬起，背景失焦，松开后可选择菜单项或取消。",
+  "scene": "ai-chat",
+  "scenes": [
+    "ai-chat"
+  ],
+  "source": {
+    "type": "open-source",
+    "upstreamName": "UICapsule · Context Menu Peek",
+    "upstreamUrl": "https://github.com/kyh/uicapsule/blob/00caacdd50921fd4a9310320c2ba20a903302c16/references/context-menu-peek/context-menu-peek.tsx",
+    "license": "MIT",
+    "notes": "沿用上游组件与预览，接入 UI Lab 舞台。仅展示上下文菜单，不收发消息。"
+  },
+  "runtime": {
+    "framework": "react",
+    "dependencies": [
+      "@base-ui/react",
+      "cn",
+      "lucide-react",
+      "motion",
+      "tailwindcss"
+    ],
+    "tokens": []
+  },
+  "files": {
+    "entry": "context-menu-peek.tsx",
+    "styles": "demo.css",
+    "demo": "demo.html",
+    "files": [
+      "LICENSE",
+      "preview.tsx"
+    ]
+  }
+}

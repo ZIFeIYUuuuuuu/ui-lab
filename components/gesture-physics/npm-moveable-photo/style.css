@@ -1,0 +1,58 @@
+.transform-board {
+  --moveable-color: #3478ff;
+  position: relative;
+  width: min(400px, calc(100vw - 16px));
+  height: clamp(240px, 65vw, 280px);
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #cfd1d9 1px, transparent 1.15px) center / 15px 15px;
+  touch-action: none;
+}
+.transform-board img {
+  transform: rotate(-8deg);
+  width: 55%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  cursor: grab;
+  user-select: none;
+  box-shadow: 0 10px 18px #19243724;
+}
+.transform-board img:active {
+  cursor: grabbing;
+}
+.transform-board .moveable-control-box {
+  --moveable-color: #256dff;
+}
+.transform-board .moveable-control {
+  background: white !important;
+  border: 1.5px solid #256dff !important;
+}
+.transform-board output,
+.transform-board button {
+  position: absolute;
+  bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid #0001;
+  background: #fff;
+  color: #41495a;
+  z-index: 4000;
+  font:
+    12px ui-monospace,
+    monospace;
+  height: 30px;
+  display: grid;
+  place-items: center;
+}
+.transform-board output {
+  left: 10px;
+  min-width: 43px;
+}
+.transform-board button {
+  right: 10px;
+  width: 32px;
+}
+.transform-board button:hover {
+  background: #e5eaf2;
+}
