@@ -297,3 +297,38 @@ dialog p {
 #readonly {
   margin: 0 0 14px;
 }
+.card .access {
+  margin-top: auto;
+  font-size: 12px;
+  color: #726c63;
+}
+.card .can-design {
+  color: #166049;
+  font-weight: 550;
+}
+.card:has(.access) {
+  min-height: 144px;
+}
+#linked-next button {
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+  text-align: left;
+}
+.next-access {
+  margin-block: 20px;
+  max-width: 720px;
+  line-height: 1.7;
+  color: var(--lab-secondary);
+}
+.next-access summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--lab-ink);
+}
+.next-access code {
+  background: #eee;
+  padding: 6px 8px;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}

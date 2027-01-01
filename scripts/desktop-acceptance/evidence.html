@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>UI Lab · 桌面工作台实测</title>
+<style>
+:root{--ink:#172b23;--sub:#53665e;--brand:#125640;--paper:#f6f8f6;--line:#d7e1db;--white:#fff;--soft:#e5f1e9;--mono:ui-monospace,Menlo,monospace;font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button{cursor:pointer;color:inherit;background:none;font:inherit;border:1px solid transparent;border-radius:7px;padding:7px 13px;transition:background .12s,border-color .12s}button:hover{background:#edf2ee}button[aria-pressed=true]{font-weight:590;color:#0d503c;background:#e3f1e9;border-color:#c3dccf}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #177a56;outline-offset:3px}
+header{height:64px;background:var(--white);border-bottom:1px solid var(--line)}
+.frame{width:min(1480px,91.5vw);margin:auto}
+.flex,nav,header .frame,.tools,.tabrow,.facts,.tag{display:flex;align-items:center;gap:10px}
+header .frame{height:100%;gap:15px}
+header img{width:29px;height:29px;border-radius:6px}
+header strong{font-size:18px;letter-spacing:-.4px}
+header nav{margin-left:auto;gap:24px;font-size:13px}
+.muted,small,.sub{color:var(--sub)}.grow{flex:1}
+.title{display:flex;align-items:flex-end;padding:32px 0 25px;gap:30px}
+h1{font-size:30px;font-weight:625;letter-spacing:-1px;line-height:1.25;margin:6px 0}
+.kicker{font:550 11px/1.4 var(--mono);letter-spacing:.11em;color:#517064}
+h2{font-size:20px;letter-spacing:-.4px;font-weight:620}h3{font-size:15px;font-weight:570}
+.facts{margin-left:auto;padding:0 0 5px;gap:28px;font-size:12px;color:var(--sub)}
+.facts b{font-size:25px;color:var(--ink);font-weight:540;line-height:1.1;margin-right:4px}
+.facts div+div{border-left:1px solid var(--line);padding-left:28px}
+.tag{color:#0d5540;gap:6px;font-size:12px}
+.tag:before{content:"";display:block;width:7px;height:7px;border-radius:50%;background:#1d8b61}
+.study{border:1px solid var(--line);background:var(--white);border-radius:13px;overflow:hidden;box-shadow:0 3px 9px #23372c04}
+.tabrow{padding:11px 16px;border-bottom:1px solid var(--line)}
+.tabrow>button{min-width:122px}
+.tools{gap:3px;font-size:13px}.tools button{padding:5px 10px}
+.study-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,25vw,370px)}
+.media{min-width:0;border-right:1px solid var(--line);background:#edf1ee}
+.media-head{padding:12px 15px;font-size:12px;background:white;border-bottom:1px solid var(--line);gap:10px}
+.media-head nav{flex-wrap:wrap;gap:2px}
+.media-head button{padding:4px 10px}
+#shot{display:flex;align-items:center;justify-content:center;aspect-ratio:1.66;padding:14px;overflow:hidden}
+#shot img,#shot video{width:100%;height:100%;display:block;object-fit:contain}
+#shot a{width:100%;height:100%;cursor:zoom-in}
+#shot video{background:#13271f}
+#shot pre{align-self:stretch;width:100%;padding:16px;background:#fcfdfc;border-radius:6px;margin:0;white-space:pre-wrap;font:12px/1.6 var(--mono);overflow-wrap:anywhere;overflow:auto}
+#shot pre span{display:block}.plus{background:#dcf3e4;color:#085033}.minus{background:#fde9e4;color:#7b2817}
+.note{font-size:12px;line-height:1.6;color:var(--sub);padding:10px 18px 12px;background:white;border-top:1px solid var(--line)}
+.variants{padding:17px 18px 20px;display:flex;flex-direction:column;gap:10px}
+.variants>.flex{margin-bottom:3px}
+.card{display:block;width:100%;padding:10px;border-color:#dfe6e1;text-align:left}
+.card b{font-size:13px;font-weight:570}.card .letter{padding:2px 6px;border-radius:4px;background:#eff2f0;color:#334b40;font:600 11px/16px var(--mono)}
+.card[aria-pressed=true] .letter{background:var(--brand);color:white}
+.card small{margin-left:auto;font:11px var(--mono);color:#55675d}
+.clip{width:100%;position:relative;overflow:hidden;margin-top:8px;aspect-ratio:5.6/1;border-radius:5px;border:1px solid #142d2110;background:#fff}
+.clip img{position:absolute;display:block}
+#explainer{font-size:13px;line-height:1.65;margin-top:3px;min-height:4.8em}
+#origins{font-size:12px;display:flex;flex-wrap:wrap;gap:5px 14px}
+#originId{font:11.5px/1.6 var(--mono);overflow-wrap:anywhere;color:#52665a;user-select:all}
+.chain{border-top:1px solid var(--line);display:grid;grid-template-columns:1.2fr 1.1fr 1fr 1fr;gap:16px;padding:20px 24px}
+.chain div{min-width:0;display:grid;gap:4px}
+.chain small{font-size:12px}.chain strong{font-size:15px;font-weight:570}
+.chain a{font-size:12px;justify-self:start}.section{margin:38px 0}.section>p{margin-top:8px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;text-align:left;line-height:1.35;font:13px/1.4 var(--mono)}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{font-size:12px;font-weight:550;color:var(--sub);width:20%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+.grid>div{border:1px solid var(--line);border-radius:11px;padding:14px 16px 16px;background:white}
+details{border-block-start:1px solid var(--line);margin-top:12px;padding-top:12px}
+summary{cursor:pointer;font-weight:560}
+#actions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.action{padding:12px 15px 13px;border:1px solid var(--line);border-radius:9px;background:white}
+.action h3{margin-bottom:5px;font-size:14px}
+.action a{font-size:12px;margin-right:16px}
+a strong{font-weight:550}.links{display:flex;gap:8px 20px;flex-wrap:wrap;margin:14px 0}
+footer{border-top:1px solid var(--line);padding:17px 0 40px;color:var(--sub);font-size:12.5px}
+@media(max-height:820px){.title{padding-block:20px 16px}.card{padding:8px}.variants{gap:8px}.media-head{padding:10px}header{height:54px}.clip{aspect-ratio:6/1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="frame"><img alt="" src="mark.png"><strong>UI Lab</strong><span class="muted">/　桌面工作台实测</span><nav><a href="#compare">候选对比</a><a href="#files">写回与恢复</a><a href="#regression">动作回归</a><a href="验收.md">验收.md ↗</a></nav></div></header>
+<main class="frame">
+<section class="title" id="compare"><div><span class="kicker">2026.12.22　 /　MACOS ARM64　 /　ELECTRON 45.8.2</span><h1>从真实控件到可撤销的源码</h1><p class="sub">两个独立项目均已完成写回、重开与撤销，文件摘要与干净基线一致。</p></div>
+<div class="facts"><div><b>6</b> 个源码候选</div><div><b>17</b> 项交互</div><div><b>8</b> 次锁定拦截</div></div>
+</section>
+<section class="study">
+<div class="tabrow"><button id="moyag" data-project="moyag">外贸 OS</button><button id="fieldnotes" data-project="fieldnotes">Fieldnotes</button><small id="path"></small><span class="grow"></span><span class="tag">工作树干净</span></div>
+<div class="study-grid"><div class="media">
+<div class="media-head flex"><nav id="screens"></nav><span class="grow"></span><a id="original" target="_blank" rel="noopener">查看原件 ↗</a></div>
+<div id="shot"></div><div class="note" id="note"></div>
+</div>
+<div class="variants"><div class="flex"><h3>方案截图</h3><span class="grow"></span><div class="tools"><button data-mode="no-preference">普通</button><button data-mode="reduce">减弱动态</button></div></div>
+<div id="variants"></div>
+<p id="explainer"></p><div id="origins"></div><div id="originId"></div>
+</div></div>
+<div class="chain" id="chain"></div>
+</section>
+<section class="section" id="files"><h2>逐文件恢复记录</h2><p>两次均选择 B 版执行写回。表中摘要显示前 16 位，完整 SHA-256、实际内容和审查记录可从链接打开。</p>
+<div class="grid" id="hashes"></div></section>
+<section class="section" id="regression"><div class="flex"><h2>17 项真实动作回归</h2><span class="grow"></span><a id="quick-json">动作与中间状态 JSON ↗</a></div>
+<p>16 项快速预览分别在普通与减弱动态下执行。弹性拖选走源码迁移，两个项目的 6 个版本各检查两次。</p><div id="actions"></div>
+<div class="links" id="extra"></div></section>
+<section class="section"><h2>证据边界</h2>
+<p>页面展示本次实际采集的画面。点击缩略图切换方案，点击首图可看原件。候选截屏与运动记录分开保存。整窗实录按采集时间编码，帧率随系统截图速度变化。流畅度请结合 CDP 录屏与应用实测判断。</p>
+<p>仅验收本机的两个前端快照和列明的动作。未提交业务请求，未登录业务账户。组件库 491 个入口已查验，逐组件迁移、任意技术栈、外部会话接手与人工审美评审均未全面验证。</p>
+<div class="links"><a href="phase2/electron.json">原生视图边界</a><a href="phase4/packaged.json">打包版实测</a><a href="summary.json">汇总 JSON</a><a href="codex-runs.json">模型会话</a><a href="验收.md">完整说明</a></div></section>
+<footer>UI Lab　/　本机验收档案　·　不联网，不调用模型，不执行写回。</footer>
+</main>
+<script type="application/json" id="data">__REPORT_DATA__</script>
+<script>
+const report=JSON.parse(document.getElementById("data").textContent);
+const $=id=>document.getElementById(id);
+const link=(where,text)=>{const a=document.createElement("a");a.href=where;a.textContent=text;a.target="_blank";a.rel="noopener";return a};
+const el=(tag,text,cls)=>{const node=document.createElement(tag);if(text)node.textContent=text;if(cls)node.className=cls;return node};
+const button=(text,active,fn)=>{const b=el("button",text);b.setAttribute("aria-pressed",String(active));b.onclick=fn;return b};
+let project=report.journeys.find(item=>item.slug==="moyag"),choice=1,mode="no-preference",screen=0;
+function render(){
+ const current=project.cards[choice],dir=project.dir,key=current.key,version=dir+"/"+key;
+ const isMoyag=project.slug==="moyag";
+ const source=version+"/preflight/1440-"+mode+".png";
+ const viewNames=["松手后","原生预检","并排","拦截","写回","回滚","Diff","实录"];
+ const files=[version+"/after-drop-"+mode+".png",source,dir+"/focused.png",dir+"/blocked.png",dir+"/applied-drag.png",dir+"/restored.png",dir+"/source.diff",dir+"/workflow.mp4"];
+ const notes=[
+   isMoyag?"从密码登录拖到验证码登录。释放鼠标后立即切换，未按回车，未调用发送或登录。":"从全部拖到设计原则。释放鼠标后列表由 156 条变成 85 条，未按回车。",
+   "1440 × 900 的原生预检截屏，当前为"+(mode==="reduce"?"减弱动态":"普通动态")+"。可编辑区域已遮蔽。",
+   "左侧 C，右侧 A。窗口内并列两个 WebContentsView，分别操作，所用视口宽度相同。",
+   "B 版验收时刻意改变受保护标题的颜色。4 组复查均阻止写回，移除故障后再验收。",
+   "B 版已真实写入。重新启动宿主后再次拖动，确认切换仍然生效。",
+   "已撤销 B 版。重新打开原始宿主，Git 工作树与逐文件摘要已复核。",
+   "B 版在桌面端审查的 Unified Diff，共两个文件。原始补丁可从右上角打开。",
+   "从选择完成开始的窗口实录。保留模型等待时间，系统窗口采集采用可变帧率。"
+ ];
+ for(const node of document.querySelectorAll("[data-project]"))node.setAttribute("aria-pressed",String(node.dataset.project===project.slug));
+ for(const node of document.querySelectorAll("[data-mode]"))node.setAttribute("aria-pressed",String(node.dataset.mode===mode));
+ $("path").textContent=(isMoyag?"Next.js":"React / Vite")+"　·　"+project.route+"　·　"+project.source.group;
+ $("screens").replaceChildren(...viewNames.map((title,i)=>button(title,screen===i,()=>{screen=i;render()})));
+ $("note").textContent=notes[screen];$("original").href=files[screen];
+ const content=$("shot");content.replaceChildren();
+ if(screen===7){const video=el("video");video.controls=true;video.src=files[screen];video.preload="metadata";video.poster=dir+"/three.png";content.append(video)}
+ else if(screen===6){const pre=el("pre");for(const line of project.diff.split("\n"))pre.append(el("span",line+"\n",line.startsWith("+")?"plus":line.startsWith("-")?"minus":""));content.append(pre)}
+ else {const a=link(files[screen],"");const img=el("img");img.alt=notes[screen];img.src=files[screen];a.append(img);content.append(a)}
+ const cards=$("variants");cards.replaceChildren();cards.style.display="grid";cards.style.gap="8px";
+ project.cards.forEach((row,i)=>{
+   const b=button("",choice===i,()=>{choice=i;if(screen>1)screen=0;render()});b.className="card";
+   const text=el("span","","flex");const measurement=row.audit.find(metric=>metric.mode===mode);
+   text.append(el("span",row.key,"letter"),el("b",row.name),el("small",measurement.min.toFixed(2)+" ∶ 1"));
+   const clip=el("div","","clip");const img=el("img");
+   img.src=dir+"/"+row.key+"/preflight/1440-"+mode+".png";img.alt="选中项局部截图";
+   const width=isMoyag?420:634,centerX=isMoyag?720:606,centerY=isMoyag?322:440;
+   img.style.width=1440/width*100+"%";img.style.left=50-centerX/width*100+"%";img.style.top="50%";img.style.transform="translateY(-"+centerY/9+"%)";
+   clip.append(img);b.append(text,clip);cards.append(b);
+ });
+ $("explainer").textContent=current.summary;
+ $("origins").replaceChildren(link(version+"/manifest.json","冻结清单"),link(version+"/run.json","模型用量"),link(version+"/proposal.json","源码提案"),link(version+"/events-"+mode+"-1-2.json","指针轨迹"));
+ $("originId").textContent="Thread  "+current.thread;
+ const chain=$("chain");chain.replaceChildren();
+ for(const [label,value,url] of [["生成与比较","3 版热更新 · 键盘切卡","journey.json"],["锁定负向","4 / 4 组拦截","negative.json"],["恢复后验收","4 / 4 组通过","verdict.json"],["回滚后核对",project.files.toLocaleString()+" 个文件一致","hashes.json"]]){
+  const block=el("div");block.append(el("small",label),el("strong",value),link(dir+"/"+url,"打开记录 ↗"));chain.append(block);
+ }
+}
+for(const b of document.querySelectorAll("[data-project]"))b.onclick=()=>{project=report.journeys.find(row=>row.slug===b.dataset.project);render()};
+for(const b of document.querySelectorAll("[data-mode]"))b.onclick=()=>{mode=b.dataset.mode;if(screen>1)screen=0;render()};
+for(const item of report.journeys){
+ const box=el("div");box.append(el("h3",item.name+"　·　"+item.files.toLocaleString()+" 个文件"));
+ for(const record of item.restored){
+   const detail=el("details");detail.open=true;detail.append(el("summary",record.path));
+   const table=el("table");
+   for(const [name,hash] of [["写前",record.before],["写后",record.expected],["还原",record.actual]]){
+     const line=el("tr");line.append(el("th",name),el("td",hash==="absent"?"文件不存在":hash.slice(0,16)));table.append(line);
+   }detail.append(table);box.append(detail);
+ }
+ const links=el("div","","links");links.append(link(item.dir+"/hashes.json","完整哈希"),link(item.dir+"/source.diff","Unified Diff"),link(item.dir+"/transaction.json","事务日志"));box.append(links);$("hashes").append(box);
+}
+const quick=report.quick;$("quick-json").href=quick.dir+"/actions.json";
+for(const row of quick.rows.filter(row=>row.mode==="no-preference")){
+ const div=el("div","","action");div.append(el("h3",row.name),link(quick.dir+"/"+row.kind+"-no-preference.png","普通动态 ↗"),link(quick.dir+"/"+row.kind+"-reduce.png","减弱动态 ↗"));$("actions").append(div);
+}
+const rubber=el("div","","action");rubber.append(el("h3","弹性拖选 · 源码"),link(report.restored+"/preview.mp4","真实拖选 ↗"),link(report.restored+"/preview.mkv","无损原件 ↗"));$("actions").append(rubber);
+$("extra").append(link(report.restored+"/reopen.json","退出重开与并发保护"),link(report.third+"/actions.json","注册表外组件"),link("phase1/legacy-rollback.png","旧版拦截回退"),link("phase1/audit.json","透明度与溢出"),link("phase2/large.png","1920px 窗口"));
+render();
+</script>
+</body></html>

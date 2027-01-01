@@ -45,6 +45,11 @@
           <button id="refresh" hidden>刷新列表</button>
         </div>
         <div id="projects" class="list"></div>
+        <details class="next-access"><summary>接入本机 Next.js 页面</summary>
+          <p>在 UI Lab 目录用项目所需的 Node 版本运行下方命令。只登记可信项目，替换前端根目录、路由、空闲端口和名称。预览会执行项目自己的 Next.js 配置，实际写入需另行确认。</p>
+          <code>pnpm studio:next "/前端根目录" / 5796 "我的项目"</code>
+          <p>支持 App Router 的 app/layout.tsx 或 src/app/layout.tsx。登记后刷新项目库即可继续。</p>
+        </details>
         <p id="local-link">
           <a href="/workbench/connect/">从本地目录接入网页 →</a>
         </p>
@@ -59,6 +64,7 @@
         <h3 id="project-name"></h3>
         <label for="root">Codex 根目录</label
         ><select id="root"></select>
+        <div id="linked-next"></div>
         <p id="scope"></p>
         <div id="access-mode" hidden>
           <label for="permission">本次访问</label

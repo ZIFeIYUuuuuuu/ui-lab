@@ -1,0 +1,36 @@
+{
+  "name": "@ui-lab/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "UI Lab 本机设计工作台",
+  "main": "dist/main/index.js",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --strict --noEmit && cd .. && node scripts/desktop-acceptance/check-runtime.mjs",
+    "build": "pnpm typecheck && node build.mjs",
+    "start": "electron .",
+    "dev": "pnpm build && pnpm start",
+    "pack:mac": "pnpm build && node package-mac.mjs"
+  },
+  "dependencies": {
+    "@babel/parser": "8.1.3",
+    "lightningcss": "1.33.0",
+    "lucide-react": "1.89.0",
+    "postcss": "8.5.34",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.8.2",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3",
+    "vite": "7.2.4"
+  }
+}

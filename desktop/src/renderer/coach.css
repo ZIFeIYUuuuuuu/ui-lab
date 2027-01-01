@@ -1,0 +1,246 @@
+.coach {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.coach p {
+  margin: 6px 0;
+  user-select: text;
+}
+.coach small {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  color: var(--soft);
+}
+.coach strong {
+  flex: none;
+}
+.coach article {
+  padding: 12px 0;
+  border-top: 1px solid var(--stroke);
+}
+.coach article:last-child {
+  padding-bottom: 0;
+}
+.coach article > button {
+  background: var(--active);
+  color: var(--accent);
+  width: 100%;
+  white-space: normal;
+  height: auto;
+  padding: 7px;
+}
+.coach .advice {
+  padding: 8px 10px;
+  border-left: 2px solid #7870ea;
+  background: #f6f5ff;
+}
+.coach summary {
+  cursor: pointer;
+  font-weight: 550;
+  padding: 4px 0;
+}
+.coach summary svg {
+  vertical-align: middle;
+  margin-right: 7px;
+}
+.coach input[type="search"] {
+  border: 1px solid var(--stroke);
+  border-radius: 7px;
+  padding: 7px 9px;
+  width: 100%;
+  margin: 5px 0;
+}
+.method {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  align-items: start;
+  gap: 3px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--subtle);
+}
+.method input {
+  margin: 7px 0 0;
+  accent-color: var(--accent);
+}
+.method summary {
+  font-size: 12px;
+}
+.parameters fieldset {
+  padding: 0;
+  border: 0;
+  margin: 0;
+  min-width: 0;
+}
+.parameters label {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr) 48px;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0;
+  min-height: 26px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.parameters .colors {
+  gap: 12px;
+}
+.parameters .colors label {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  padding: 4px 8px;
+  margin: 4px 0;
+  background: white;
+  border-radius: 7px;
+  border: 1px solid var(--stroke);
+}
+.parameters label input[type="color"] {
+  border: 0;
+  background: none;
+  width: 35px;
+  padding: 0;
+}
+.parameters input[type="range"] {
+  appearance: none;
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: none;
+  padding: 0;
+  height: 22px;
+  cursor: ew-resize;
+}
+.parameters input[type="range"]::-webkit-slider-runnable-track {
+  background: linear-gradient(
+    to right,
+    var(--accent) var(--fraction),
+    #e2e4ee var(--fraction)
+  );
+  border-radius: 2px;
+  height: 4px;
+}
+.parameters input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 1px 4px #18174226,
+    0 0 0 1px #1e193833;
+  border: 2px solid var(--accent);
+}
+.parameters label output {
+  text-align: right;
+  color: var(--ink);
+}
+.parameters select {
+  grid-column: 2/-1;
+}
+.parameters select {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+}
+.coach details {
+  min-width: 0;
+}
+.coach .row button {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.coach .row button:last-child {
+  flex-shrink: 0;
+}
+
+.diagnosis > div:first-child > svg {
+  color: var(--accent);
+}
+.diagnosis .row strong {
+  font-size: 13px;
+}
+.diagnosis article {
+  padding: 15px 0 4px;
+}
+.diagnosis .row small {
+  max-width: 65%;
+  font: 11px var(--ui-font-mono);
+  margin-left: auto;
+  color: var(--dim);
+}
+.diagnosis .advice {
+  line-height: 1.65;
+}
+.diagnosis article p {
+  font-size: 12.5px;
+}
+.diagnosis article button {
+  margin-top: 10px;
+}
+.parameters input[type="range"] {
+  cursor: ew-resize;
+}
+.parameters label {
+  white-space: nowrap;
+}
+.parameters label output {
+  font: 11.5px var(--ui-font-mono);
+  padding: 4px;
+  background: var(--grey);
+  border-radius: 5px;
+}
+.parameters input[type="color"] {
+  height: 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.method input {
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+}
+.method:has(input:checked) summary {
+  color: var(--accent);
+}
+
+.parameter-actions {
+  flex: none;
+}
+.edit-footer button:not(.solid) {
+  background: white;
+  border-color: var(--stroke);
+  min-height: 38px;
+}
+.edit-footer .row {
+  gap: 12px;
+}
+.parameters .curve {
+  padding: 9px 12px 0;
+  margin: 10px 0 8px;
+  border: 1px solid #e0e0f1;
+  border-radius: 9px;
+  background: #f7f8ff;
+  font-size: 12px;
+}
+.parameters .curve svg {
+  display: block;
+  stroke-width: 1;
+  color: var(--accent);
+  width: 100%;
+  height: 92px;
+}
+
+.parameters input[type="color"][data-transparent="true"]::-webkit-color-swatch {
+  background: repeating-conic-gradient(#fff 0 25%, #d7dbe3 0 50%) 0 / 10px 10px !important;
+}
+.parameters input[type="color"]::-webkit-color-swatch {
+  border: 1px solid #181b3022;
+  border-radius: 4px;
+}

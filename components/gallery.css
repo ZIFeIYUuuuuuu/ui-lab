@@ -108,3 +108,13 @@ header strong{margin-right:8px}
   .page-switch a{padding:5px 8px;font-size:12px}
   header input{flex-basis:60%}
 }
+
+.actions select[aria-label="目标工作台项目"] {
+  max-width: min(180px, 43vw);
+  font: inherit;
+  border-radius: 6px;
+  border: 1px solid #8e8e8e55;
+  color: inherit;
+  background: transparent;
+  padding: 5px;
+}

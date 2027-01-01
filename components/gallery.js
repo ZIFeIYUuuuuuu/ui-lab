@@ -66,6 +66,33 @@ async function json(url) {
   if (!response.ok) throw new Error(url);
   return response.json();
 }
+const handoff = new URLSearchParams(location.search).get("returnTo");
+if (handoff) for (const link of document.querySelectorAll(".page-switch a")) {
+  const url=new URL(link.href);
+  url.searchParams.set("returnTo",handoff);
+  link.href=url.href;
+}
+let selectedRef;
+const destinations=element("select");
+destinations.setAttribute("aria-label","目标工作台项目");
+function setDestination(){
+  const project=destinations.value||'portrait';
+  const params=new URLSearchParams({project:/^(portrait|signal|terms|local-[a-f0-9]{16})$/.test(project)?'sheet-'+project:project,showTools:'1',ref:selectedRef});
+  $("#use-reference").href="/workbench/studio/?"+params;
+}
+if(!handoff) {
+  destinations.onchange=setDestination;
+  $("#use-reference").before(destinations);
+  destinations.add(new Option("肖像图册","portrait"));
+  json("/api/project-library/status").then(({history,existing})=>{
+    for(const p of [...history,...existing]){
+      if(p.id!=="portrait"&&!p.id.startsWith("view-")) destinations.add(new Option(p.name,p.id));
+    }
+    const recent=history.find(p=>p.id.startsWith("next-"));
+    if(recent&&!dialog.open)destinations.value=recent.id;
+    if(selectedRef)setDestination();
+  }).catch(()=>{});
+}
 const copyButton = $("#copy-id");
 let copyTimer;
 function preview(item) {
@@ -74,7 +101,23 @@ function preview(item) {
   const url = "./" + item.id + "/" + demo;
   $("#preview-title").textContent = item.zhName;
   $("#open-demo").href = url;
-  $("#use-reference").href = "/workbench/studio/?project=portrait&showTools=1&ref=" + encodeURIComponent(item.id);
+  selectedRef=item.id;setDestination();
+  const channel = new URLSearchParams(location.search).get("returnTo");
+  if(channel){
+    const link=$("#use-reference");
+    link.textContent="带回工作台";
+    link.onclick=(e)=>{
+      e.preventDefault();
+      const ch=new BroadcastChannel(channel);
+      link.textContent="正在带回…";
+      const timer=setTimeout(()=>{ch.close();link.textContent="工作台未响应，请重试"},2500);
+      ch.onmessage=({data})=>{
+        if(data?.received!==item.id)return;
+        clearTimeout(timer);ch.close();link.textContent="已带回工作台";
+      };
+      ch.postMessage({id:item.id});
+    };
+  }
   clearTimeout(copyTimer);
   copyButton.textContent = "复制 ID";
   const fallback = $("#copy-fallback");

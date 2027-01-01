@@ -127,7 +127,7 @@ function entryBlocks(source) {
   const blocks = [];
   let ast;
   try {
-    ast = parse(source, {sourceType:'module',plugins:['jsx'],attachComment:false});
+    ast = parse(source, {sourceType:'module',plugins:['jsx','typescript'],attachComment:false});
   } catch (error) {
     if (error instanceof SyntaxError) return null;
     throw error;
@@ -246,7 +246,7 @@ function sourceExcerpt(entry, manifest) {
   const directory = path.resolve(path.dirname(entry.manifest));
   const file = fs.realpathSync(path.resolve(directory, name));
   if (!directory.startsWith(path.resolve('components') + path.sep) ||
-      !file.startsWith(directory + path.sep) || !/\.jsx?$/i.test(file))
+      !file.startsWith(directory + path.sep) || !/\.(?:[jt]sx?|html?)$/i.test(file))
     throw Error('参考组件入口不在组件目录中或格式不支持');
   const source = fs.readFileSync(file, 'utf8');
   const truncated = source.length > 6144;
@@ -260,12 +260,35 @@ function sourceExcerpt(entry, manifest) {
   }
   return {file: path.relative(process.cwd(), file), code, truncated};
 }
+function supportingFiles(entry,manifest) {
+  const dir=path.resolve(path.dirname(entry.manifest));
+  const seen=new Set(),queue=[manifest.files.entry, manifest.files.styles,...(manifest.files.files||[])].filter(Boolean);
+  const output=[];
+  let budget=18000;
+  while(queue.length && budget>0 && seen.size<18) {
+    const candidate=path.resolve(dir,queue.shift());
+    if(!candidate.startsWith(dir+path.sep)) continue;
+    const file=['','.js','.jsx','.ts','.tsx','/index.tsx','/index.jsx'].map(s=>candidate+s).find(f=>/\.(?:[jt]sx?|css|html?)$/i.test(f)&&fs.statSync(f,{throwIfNoEntry:false})?.isFile());
+    if(!file||seen.has(file)||fs.realpathSync(file)!==file)continue;
+    seen.add(file);
+    const text=fs.readFileSync(file,'utf8');
+    for(const m of text.matchAll(/(?:from\s*|import\s*\(?\s*|src=["']?)(?:["']?)(\.[^"'\s]+)["']/g))
+      queue.push(path.resolve(path.dirname(file),m[1]));
+    if(file!==path.resolve(dir,manifest.files.entry)){
+      const code=text.slice(0,budget);
+      output.push({file:path.relative(dir,file),code,truncated:code.length<text.length});
+      budget-=code.length;
+    }
+  }
+  return output;
+}
 export function reference(id, {includeSource = false} = {}) {
   const entry = entries().find(row => row.id === id);
   if (!entry) throw Error('参考组件 ID 不存在，请重新选择');
   const {manifest,demo,styles,styleReference} = inspect(entry);
   return { id, zhName:manifest.zhName, category:manifest.category, demo, manifest,
-    ...(includeSource ? {entrySource:sourceExcerpt(entry,manifest)} : {}),
+    ...(includeSource ? {entrySource:sourceExcerpt(entry,manifest),supportingFiles:supportingFiles(entry,manifest)} : {}),
+    ...(includeSource ? {ruleTexts:cached('catalog/knowledge-index.json').filter(k=>[...(manifest.knowledgeRefs?.rules||[]),'interaction/css-hover-fill','principle/map-emil-you-dont-need-animations-3'].includes(k.id)).slice(0,4).map(k=>({id:k.id,review:k.reviewStatus,text:fs.readFileSync(k.rulePath,'utf8').slice(0,950)}))} : {}),
     styles, styleReference, knowledgeRefs:manifest.knowledgeRefs || {rules:[],motionTerms:[]} };
 }
 export function choicesFrom(ref, area, caption) {

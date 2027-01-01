@@ -1,0 +1,327 @@
+.kb-deck {
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.kb-deck button {
+  color: var(--accent);
+}
+.knowledge .kb-actions button.kb-primary[aria-pressed="true"]:enabled:hover {
+  background: #e0dcff;
+  color: #392eb2;
+}
+.knowledge .kb-scroll summary::before {
+  content: "›";
+  transform-origin: center;
+  display: inline-block;
+  transition: transform 0.12s ease;
+  color: var(--dim);
+  margin-right: 9px;
+  font-size: 16px;
+}
+.knowledge .kb-scroll details[open] > summary::before {
+  transform: rotate(90deg);
+}
+.knowledge .kb-scroll summary::marker {
+  content: "";
+}
+.knowledge .kb-scroll summary::-webkit-details-marker {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .knowledge .kb-scroll summary::before {
+    transition: none;
+  }
+}
+.knowledge-open[aria-pressed="true"] {
+  background: var(--active);
+  color: var(--accent);
+}
+.knowledge.inspector {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+.knowledge header,
+.knowledge footer,
+.knowledge button,
+.kb-tools label,
+.kb-count,
+.basis-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.knowledge header {
+  flex: 0 0 49px;
+  padding: 0 16px 0 20px;
+  border-bottom: 1px solid var(--subtle);
+}
+.knowledge header strong {
+  font-size: 14px;
+}
+.knowledge footer {
+  justify-content: space-between;
+  border-top: 1px solid var(--stroke);
+  padding: 13px 18px;
+}
+.knowledge footer button:last-child,
+.knowledge .text-action,
+.kb-start > button {
+  color: var(--accent);
+  font-weight: 550;
+}
+.knowledge button {
+  border-radius: 6px;
+}
+.knowledge button:enabled:hover,
+.basis-link:hover,
+.lineage:hover {
+  background: var(--hover);
+}
+.knowledge button:disabled {
+  cursor: default;
+}
+.kb-tools {
+  padding: 14px 19px 10px;
+  border-bottom: 1px solid var(--subtle);
+}
+.kb-tools label {
+  padding: 0 10px;
+  color: var(--dim);
+  border: 1px solid var(--stroke);
+  border-radius: 8px;
+}
+.kb-tools label:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--active);
+}
+.kb-tools input {
+  height: 36px;
+  border: none;
+  background: none;
+  outline: none;
+  box-shadow: none;
+  flex: 1;
+  padding: 0;
+}
+.kb-tools nav,
+.kb-actions,
+.kb-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 12px 0;
+}
+.kb-tools nav button {
+  font-size: 12px;
+  padding: 5px 7px;
+}
+.kb-tools nav button[aria-pressed="true"] {
+  background: var(--active);
+  color: var(--accent);
+  font-weight: 600;
+}
+.kb-count {
+  justify-content: space-between;
+  color: var(--dim);
+  font-size: 11.5px;
+}
+.kb-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 13px 19px 26px;
+  overflow-wrap: anywhere;
+  scrollbar-gutter: stable;
+  user-select: text;
+}
+.kb-scroll :is(h2, h3, p) {
+  margin: 0;
+}
+.kb-scroll h2 {
+  font-size: 20px;
+  margin: 8px 0;
+  line-height: 1.38;
+  letter-spacing: -0.4px;
+}
+.kb-scroll h3 {
+  font-size: 13px;
+  margin: 16px 0 6px;
+}
+.kb-scroll p,
+.kb-scroll li {
+  font-size: 13px;
+  line-height: 1.72;
+  color: var(--soft);
+  white-space: pre-wrap;
+  margin: 5px 0;
+}
+.kb-scroll ul {
+  padding-left: 18px;
+}
+.kb-scroll small,
+.kb-scroll time {
+  color: var(--dim);
+  font-size: 11.5px;
+}
+.kb-scroll details {
+  border-block: 1px solid var(--subtle);
+  padding: 9px 0;
+}
+.kb-scroll details + details {
+  border-top: 0;
+}
+.kb-scroll summary {
+  font-weight: 550;
+  padding: 4px 0;
+  cursor: pointer;
+}
+.kb-scroll pre {
+  white-space: pre-wrap;
+  font: 12px/1.6 var(--ui-font-mono);
+  background: var(--grey);
+  padding: 12px;
+}
+.kb-scroll video {
+  max-height: 235px;
+  width: 100%;
+  background: var(--grey);
+  border-radius: 7px;
+  margin-top: 8px;
+}
+.kb-scroll textarea {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--stroke);
+  padding: 8px;
+  resize: vertical;
+}
+.kb-chips button,
+.kb-actions button,
+.kb-more {
+  font-size: 12px;
+  border: 1px solid var(--stroke);
+  padding: 6px 9px;
+  line-height: 1.5;
+  text-align: left;
+}
+.kb-actions .kb-primary {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  padding: 7px 12px;
+}
+.kb-actions .kb-primary:enabled:hover {
+  background: #3e34ab;
+}
+.kb-actions .kb-primary[aria-pressed="true"] {
+  background: var(--active);
+  color: var(--accent);
+}
+.kb-start {
+  margin: 2px 0 10px;
+  padding: 4px 0 13px;
+  border-bottom: 1px solid var(--stroke);
+}
+.kb-start > button {
+  font-size: 12px;
+  padding: 4px 0;
+}
+.kb-start details {
+  margin-top: 9px;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.knowledge .kb-hit,
+.knowledge .kb-option {
+  width: 100%;
+  padding: 12px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--subtle);
+  border-radius: 3px;
+}
+.kb-hit > span {
+  font-size: 11px;
+  color: var(--dim);
+  min-width: 33px;
+  align-self: start;
+  padding-top: 1px;
+}
+.kb-hit > div {
+  flex: 1;
+  min-width: 0;
+}
+.kb-hit > svg {
+  color: var(--dim);
+}
+.kb-hit b,
+.kb-option b {
+  font-weight: 550;
+}
+.kb-hit p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 12px;
+  margin: 3px 0 0;
+}
+.knowledge .kb-option {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.kb-option span {
+  font-size: 12px;
+  color: var(--dim);
+}
+.knowledge .kb-option:disabled {
+  opacity: 1;
+  background: var(--grey);
+}
+.kb-empty {
+  padding: 38px 10px;
+}
+.kb-more {
+  margin: 14px auto;
+}
+.kb-facts,
+.kb-event,
+.kb-run {
+  padding: 10px 13px;
+  background: var(--grey);
+  border-radius: 8px;
+  margin: 10px 0;
+}
+.kb-event time {
+  display: block;
+  margin: 4px 0;
+}
+.kb-caution,
+.kb-scroll [role="alert"] {
+  background: #fff5de;
+  padding: 8px;
+  border-radius: 6px;
+}
+.basis-link {
+  width: 100%;
+  font-size: 12px;
+  text-align: left;
+  color: var(--accent);
+  padding: 8px var(--panel-pad);
+  border-bottom: 1px solid var(--subtle);
+}
+.basis-link span {
+  flex: 1;
+  font-size: 11.5px;
+  color: var(--dim);
+}
+.lineage {
+  margin: 0 0 6px calc(var(--panel-pad) + 35px);
+  font-size: 11.5px;
+  color: var(--accent);
+  padding: 3px 4px;
+}

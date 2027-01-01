@@ -1,0 +1,217 @@
+.review-tools,
+.review-tools > .row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.review-tools {
+  justify-content: space-between;
+  padding: 0 13px;
+  background: #fafaff;
+  border-bottom: 1px solid var(--stroke);
+  font-weight: 560;
+}
+.review-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.review-tools button,
+.note-head button {
+  color: var(--soft);
+}
+.toolbar .comment-on,
+button.pending-notes {
+  background: #efedff;
+  color: var(--accent);
+  font-weight: 600;
+}
+.notes .note-head {
+  padding: 0 15px;
+  border-bottom: 1px solid var(--stroke);
+  font-size: 14px;
+}
+.note-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.note-top {
+  padding: 14px 15px 10px;
+  display: grid;
+  gap: 10px;
+  border-bottom: 1px solid var(--stroke);
+  max-height: 53%;
+  overflow: auto;
+}
+.note-top .invite {
+  border-color: #d2cfef;
+  color: var(--accent);
+  font-size: 12px;
+  height: 32px;
+}
+.share-info,
+.proposal,
+.move-note {
+  padding: 10px 12px;
+  font-size: 12px;
+  color: #463fa3;
+  background: #f4f3ff;
+  border-radius: 9px;
+  line-height: 1.65;
+}
+.share-info .row {
+  margin-top: 10px;
+}
+.share-info button {
+  font-size: 12px;
+}
+.member-list {
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  color: var(--soft);
+}
+.member-list span {
+  font-weight: 570;
+}
+.filters {
+  gap: 3px;
+}
+.filters button {
+  font-size: 12px;
+  padding-inline: 8px;
+}
+.discussion-list {
+  padding: 8px 11px;
+  background: #f7f8fb;
+}
+.discussion {
+  border: 1px solid var(--stroke);
+  border-radius: 12px;
+  background: white;
+  padding: 11px 12px;
+  margin: 5px 0 10px;
+  display: grid;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.discussion[data-focus="true"] {
+  border-color: #8378ef;
+  box-shadow: 0 0 0 2px #5f50df12;
+}
+.discussion p,
+.discussion .row {
+  min-width: 0;
+  user-select: text;
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+.discussion small {
+  font-size: 11.5px;
+}
+.discussion .ordinal {
+  color: var(--accent);
+  font-weight: 650;
+}
+.discussion .status {
+  font-weight: 600;
+  color: #a35f0c;
+}
+.discussion .status[data-state="已解决"] {
+  color: #13765d;
+}
+.discussion .status[data-state="待复查"] {
+  color: var(--accent);
+}
+.discussion .at {
+  justify-content: start;
+  color: var(--soft);
+  background: var(--grey);
+  font-size: 11.5px;
+  min-width: 0;
+}
+.discussion .answer {
+  border-left: 2px solid var(--stroke);
+  padding-left: 9px;
+  font-size: 12px;
+}
+.discussion img {
+  width: 100%;
+  max-height: 158px;
+  object-fit: contain;
+  background: var(--grey);
+  border-radius: 8px;
+}
+.discussion summary {
+  font-size: 12px;
+  color: var(--dim);
+}
+.discussion form input {
+  font-size: 12px;
+  padding: 6px 9px;
+}
+.discussion .controls,
+.controls label,
+.controls button {
+  font-size: 12px;
+  gap: 3px;
+}
+.controls button {
+  padding: 3px 5px;
+}
+.controls label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.controls input {
+  width: 15px;
+  accent-color: var(--accent);
+}
+.controls .note-resolve {
+  color: var(--accent);
+}
+.nothing {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  text-align: center;
+  color: var(--soft);
+  font-size: 13px;
+  padding: 55px 18px;
+}
+.nothing svg {
+  width: 26px;
+  height: 26px;
+  color: var(--accent);
+}
+.notes .draw-footer {
+  max-height: 43%;
+  overflow: auto;
+}
+.notes .draw-footer small {
+  font-size: 11.5px;
+}
+.batch-confirm {
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.batch-confirm p {
+  margin: 6px 0;
+  color: var(--soft);
+}
+@media (max-width: 1310px) {
+  .toolbar .project-label {
+    max-width: 112px;
+  }
+  .toolbar .location {
+    max-width: 230px;
+  }
+  .toolbar button.comment-switch {
+    padding-inline: 6px;
+  }
+}

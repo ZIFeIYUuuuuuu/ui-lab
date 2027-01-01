@@ -1,0 +1,232 @@
+.scan-line,
+.scan-current,
+.scan-package,
+.scan-search,
+.scan-coverage summary,
+.scan-line button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.scan-line,
+.scan-current {
+  justify-content: space-between;
+}
+.scan-line {
+  padding-block: 5px;
+}
+.scan-line > strong,
+.scan-panel > .scan-line > b {
+  font-size: 15px;
+}
+.knowledge .scan-line button,
+.scan-current > svg {
+  font-size: 12px;
+  color: var(--accent);
+}
+.scan-line button {
+  padding: 4px 6px;
+}
+.scan-totals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin: 17px 0;
+}
+.knowledge .scan-totals button {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid var(--stroke);
+  padding: 10px 12px;
+  background: var(--paper);
+  font-size: 12px;
+  color: var(--soft);
+}
+.knowledge .scan-totals button[aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--active);
+  border-color: #d4d1ff;
+}
+.scan-totals b {
+  font-size: 21px;
+  line-height: 1.15;
+  font-weight: 580;
+  letter-spacing: -0.7px;
+}
+.knowledge .scan-current {
+  padding: 11px 14px;
+  border: 1px solid var(--stroke);
+  width: 100%;
+  font-size: 13px;
+  text-align: left;
+  margin: 15px 0;
+}
+.scan-current small,
+.scan-result small,
+.semantic-title code {
+  display: block;
+  margin-top: 3px;
+}
+.scan-search {
+  padding: 0 10px;
+  color: var(--dim);
+  border: 1px solid var(--stroke);
+  border-radius: 8px;
+  margin: 14px 0 6px;
+}
+.scan-search:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--active);
+}
+.scan-search input {
+  height: 34px;
+  border: none;
+  background: none;
+  outline: none;
+  box-shadow: none;
+  flex: 1;
+  padding: 0;
+}
+.scan-panel summary b {
+  font-weight: 550;
+}
+.scan-panel summary i {
+  display: inline-block;
+  border: 1px solid var(--stroke);
+  height: 13px;
+  width: 13px;
+  border-radius: 4px;
+  margin-right: 7px;
+  vertical-align: middle;
+}
+.scan-panel code,
+.semantic-title code {
+  font: 11.5px/1.6 var(--ui-font-mono);
+  color: var(--dim);
+  overflow-wrap: anywhere;
+}
+.scan-meta {
+  margin: 10px 0 6px;
+}
+.scan-meta > div {
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 7px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+.scan-meta dt {
+  color: var(--dim);
+}
+.scan-meta dd {
+  margin: 0;
+  white-space: pre-wrap;
+}
+.scan-package,
+.drift,
+.scan-route {
+  padding-block: 10px;
+  border-top: 1px solid var(--subtle);
+}
+.scan-package code {
+  margin-left: auto;
+}
+.scan-status {
+  font-size: 11px;
+  white-space: nowrap;
+  border-radius: 4px;
+  padding: 3px 6px;
+  color: #565966;
+  background: var(--grey);
+  font-weight: 550;
+}
+.scan-status[data-pass="通过"] {
+  background: #e4f5ed;
+  color: #18563c;
+}
+.scan-status[data-pass="不通过"] {
+  background: #ffebe8;
+  color: #983328;
+}
+.scan-status[data-pass="未知"] {
+  background: #fef2da;
+  color: #804913;
+}
+.knowledge button.scan-result {
+  width: 100%;
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--subtle);
+  align-items: flex-start;
+  gap: 11px;
+  text-align: left;
+}
+.scan-result small {
+  font-weight: 400;
+}
+.semantic-title {
+  padding: 9px 0;
+}
+.knowledge .scan-trace {
+  font-size: 11.5px;
+  color: var(--dim);
+}
+.scan-note,
+.fit-view {
+  background: var(--grey);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 12px 0;
+}
+.scan-note p:last-child {
+  margin-bottom: 0;
+}
+.fit-view .kb-chips button {
+  background: var(--paper);
+}
+.fit-view .scan-line {
+  padding: 0 0 2px;
+}
+.fit-view details {
+  margin-top: 9px;
+}
+.fit-view .scan-gate {
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  gap: 9px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-top: 1px solid var(--stroke);
+}
+.scan-gate .scan-status {
+  grid-column: 3;
+  grid-row: 1;
+  background: #fff;
+}
+.scan-gate p {
+  grid-column: 2;
+  grid-row: 1;
+}
+.scan-placeholder {
+  text-align: center;
+  padding-top: 44px;
+  color: var(--dim);
+}
+.scan-fact {
+  font-size: 11.5px;
+  margin-top: 5px;
+  line-height: 1.6;
+  color: var(--soft);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.scan-fact b {
+  color: var(--accent);
+  font-weight: 550;
+  padding-right: 8px;
+}
+.knowledge .fit-view small {
+  color: var(--soft);
+}

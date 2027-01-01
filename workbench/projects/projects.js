@@ -44,6 +44,16 @@ function recent(rows, id, empty) {
   for (const r of rows) {
     const item = node("button", "", "card");
     item.append(node("strong", r.name), node("small", r.route));
+    if (r.readonly || r.id.startsWith("view-"))
+      item.append(node("span", "只读预览", "access"));
+    else if (/^(next-|portrait$|terms$|signal$|local-)/.test(r.id))
+      item.append(
+        node(
+          "span",
+          "原位抽卡 · " + (r.id.startsWith("next-") ? "Next.js" : "网页"),
+          "access can-design",
+        ),
+      );
     if (r.opened)
       item.append(
         node(
@@ -168,6 +178,7 @@ async function pick(p) {
   selection = p;
   options = null;
   by("project-name").textContent = p.name;
+  by("linked-next").replaceChildren();
   by("root").replaceChildren();
   by("page").replaceChildren();
   by("open").disabled = true;
@@ -192,6 +203,18 @@ function updateRoot(reset = true) {
   ++modalEpoch;
   error("", "problem");
   const dir = options.roots.find((r) => r.path === by("root").value);
+  by("linked-next").replaceChildren();
+  for (const host of options.registeredNext || []) {
+    if (
+      !dir ||
+      (host.source !== dir.path && !host.source.startsWith(dir.path + "/"))
+    )
+      continue;
+    const next = node("button", "打开已登记的 " + host.name + " ↗", "primary");
+    next.type = "button";
+    next.onclick = () => open({ id: host.id });
+    by("linked-next").append(next);
+  }
   if (reset === true) by("permission").value = "read";
   by("access-mode").hidden = !(dir?.external && dir.authorized);
   const canWrite =
@@ -220,9 +243,7 @@ function updateRoot(reset = true) {
       ? "此目录可授权只读预览。点击下方按钮后读取此目录的 HTML 入口。"
       : "";
   by("page").replaceChildren();
-  for (const p of options.choices.filter(
-    (p) => p.root === dir?.path,
-  ))
+  for (const p of options.choices.filter((p) => p.root === dir?.path))
     by("page").add(new Option(p.name, p.id));
   if (!dir?.external)
     by("page").add(new Option("当前工作台服务上的其他网页", ""));

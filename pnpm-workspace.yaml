@@ -1,3 +1,7 @@
+packages:
+  - desktop
+
 allowBuilds:
   canvas: false
   esbuild: true
+  electron: true

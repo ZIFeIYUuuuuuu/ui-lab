@@ -1,3 +1,5 @@
+import {configs} from "../next/host.mjs";
+import {nextAction} from "../next/api.mjs";
 import {catalog,reference,choicesFrom,readableInk,savedSurface} from './component-catalog.mjs';
 import {cliEnvironment,cliError} from './network.mjs';
 import {checkProtected} from './protect.mjs';
@@ -304,6 +306,20 @@ export default function studio(){return {name:'local-design-studio',configureSer
         let body='';for await(const c of req){body+=c;if(body.length>32768)fail('内容过长')}b=JSON.parse(body);
       }else if(req.method!=='GET')fail('不支持的请求');
       if(action==='components'&&req.method==='GET')return res.end(JSON.stringify(catalog()));
+      const requested=b.project||url.searchParams.get('project');
+      if(typeof requested==='string'&&requested.startsWith('sheet-')){
+        const project=projects().find(p=>'sheet-'+p.id===requested&&(/^(portrait|signal|terms|local-[0-9a-f]{16})$/.test(p.id)));
+        if(!project||req.method!=='POST'&&action!=='state')fail('此网页尚未接入原位抽卡');
+        const route=new URL(project.route,url.origin);
+        if(route.origin!==url.origin)fail('请使用同源网页');
+        const sheet={...project,id:requested,kind:'sheet',origin:url.origin,dir:root,pathname:route.pathname,route:route.href};
+        return res.end(JSON.stringify(await nextAction(sheet,action,b)));
+      }
+      const next=configs().find(p=>p.id===requested);
+      if(next){
+        if(next.origin!==url.origin || (req.method!=='POST'&&action!=='state'))fail('请通过授权的工作台打开此项目');
+        return res.end(JSON.stringify(await nextAction(next,action,b)));
+      }
       const all=projects(),p=all.find(p=>p.id===(b.project||url.searchParams.get('project')||'portrait'))||fail('项目不存在');
       const s=state(p);syncHandoffs(p,s);
       let out;

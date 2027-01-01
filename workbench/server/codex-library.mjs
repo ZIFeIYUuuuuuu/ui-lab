@@ -1,3 +1,4 @@
+import { runCodexTurn } from "./codex-turn.mjs";
 import { spawn, spawnSync } from "node:child_process";
 import readline from "node:readline";
 import { cliEnvironment, cliError } from "./network.mjs";
@@ -9,6 +10,7 @@ function peer(onClose) {
     stdio: ["pipe", "pipe", "ignore"],
   });
   const pending = new Map();
+  const subscribers = new Set();
   let next = 0,
     closed = false;
   function finish(message) {
@@ -16,6 +18,8 @@ function peer(onClose) {
     closed = true;
     for (const call of pending.values()) call.reject(new Error(message));
     pending.clear();
+    for (const listener of subscribers) listener("disconnect", {});
+    subscribers.clear();
     child.kill();
     onClose(message);
   }
@@ -30,6 +34,22 @@ function peer(onClose) {
     try {
       msg = JSON.parse(line);
     } catch {
+      return;
+    }
+    if (typeof msg?.method === "string") {
+      if (msg.id != null) {
+        // A host-generated action or approval is never implicit in a design task.
+        if (!closed)
+          send({
+            id: msg.id,
+            error: {
+              code: -32601,
+              message: "Interactive tools unavailable in UI Lab",
+            },
+          });
+      } else
+        for (const listener of subscribers)
+          listener(msg.method, msg.params ?? {});
       return;
     }
     const call = pending.get(msg.id);
@@ -48,6 +68,11 @@ function peer(onClose) {
     child.stdin.write(JSON.stringify(message) + "\n");
   }
   return {
+    subscribe(listener) {
+      if (closed) throw Error("Codex 已断开");
+      subscribers.add(listener);
+      return () => subscribers.delete(listener);
+    },
     notify(method) {
       send({ method });
     },
@@ -56,7 +81,7 @@ function peer(onClose) {
         const id = ++next;
         const timer = setTimeout(
           () => finish("等待 " + method + " 超时，请重新连接。"),
-          method === "initialize" ? 30000 : 15000,
+          method === "thread/start" || method === "turn/start" ? 75000 : 35000,
         );
         pending.set(id, {
           method,
@@ -235,5 +260,37 @@ export function codexLibrary() {
     })();
     return inFlight;
   }
-  return { get: () => ({ ...state, cliVersion }), discover, disconnect };
+  async function models() {
+    if (!rpc || state.phase !== "online") await discover();
+    if (!rpc || state.phase !== "online") throw Error(state.message);
+    const page = await rpc.call("model/list", {
+      limit: 100,
+      includeHidden: false,
+    });
+    return {
+      models: page.data
+        .filter((m) => !m.hidden)
+        .map((m) => ({
+          id: m.model || m.id,
+          image: !m.inputModalities || m.inputModalities.includes("image"),
+          name: m.displayName || m.id,
+          default: !!m.isDefault,
+          effort: m.defaultReasoningEffort,
+          levels: (m.supportedReasoningEfforts || []).map(
+            (l) => l.reasoningEffort,
+          ),
+        })),
+    };
+  }
+  return {
+    get: () => ({ ...state, cliVersion }),
+    discover,
+    disconnect,
+    models,
+    async generate(request, signal, report) {
+      if (!rpc || state.phase !== "online") await discover();
+      if (!rpc || state.phase !== "online") throw Error(state.message);
+      return runCodexTurn(rpc, request, signal, report);
+    },
+  };
 }

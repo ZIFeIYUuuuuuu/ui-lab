@@ -56,6 +56,10 @@ export function connectStudio({
   inline = false,
 }) {
   const query = new URLSearchParams(location.search);
+  if(window.parent!==window&&query.get("uiCompose")==="1"&&query.get("studioProject")==="sheet-"+project&&parentOrigin===location.origin){
+    import("./composition.js").then(({composePage})=>composePage({project,appliedCSS,readySelector}));
+    return;
+  }
   let version = query.get("studioVersion");
   const preview = inline || (version && query.get("studioProject") === project);
   let toolsVisible = true,

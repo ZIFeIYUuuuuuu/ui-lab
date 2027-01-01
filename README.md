@@ -2,7 +2,11 @@
 
 在知识库查设计依据，在展厅试用交互，再到工作台对照自己的网页选择方案。
 
-## 启动
+## macOS 原生工作台
+
+从 [desktop](desktop/README.md) 打开 Electron 版本。它用原生 WebContentsView 和 CDP 预览可信的本机 React/Vite 与 Next.js 项目。本机 Codex 在 1–3 棵独立 Git 工作树内生成源码，审阅差异并通过双动效检查后才写回。已构建时可直接执行 `open "desktop/dist/UI Lab.app"`。参见 [架构](docs/desktop-architecture.md) 和 [首次验收](reports/desktop-2026-12-22/验收.md)，另见[连续抽卡与微调验收](reports/continuous-2026-12-23/验收.md)和[诊断、设计方法与实时调参验收](reports/p0-2026-12-23/验收.md)。
+
+## 浏览器版启动
 
 推荐使用常规 Node.js 22.12+ 和 pnpm，在仓库根目录运行。macOS 上 ChatGPT.app 内置的 Node 可能无法加载 Rollup 原生模块。
 
@@ -17,7 +21,9 @@ pnpm workbench
 | --- | --- | --- |
 | [设计知识库](http://127.0.0.1:5783/) | 阅读 156 条规则，比较 469 个示例入口中的推荐、反例和对照 | `demo-lab/`、`catalog/`、`knowledge/` |
 | [组件展厅](http://127.0.0.1:5783/components/) | 按 5 个板块、27 个品类和 6 个场景筛选，打开独立演示并查看来源 | `components/`、`schemas/` |
-| [桌面工作台](http://127.0.0.1:5783/workbench/) | 从[项目库](http://127.0.0.1:5783/workbench/projects/)进入网页，比较方案、批注和应用修改 | `workbench/`、`workbench/server/` |
+| [浏览器工作台](http://127.0.0.1:5783/workbench/) | 从[项目库](http://127.0.0.1:5783/workbench/projects/)进入网页，比较方案、批注和应用修改 | `workbench/`、`workbench/server/` |
+
+**原位选版**　从项目库打开已登记的网页，按 Alt+A，选部件或整页。可即时尝试本地组合、请 Codex 创作、合入另一版的部件，再按实际差异写入或撤销。见[接入与操作说明](workbench/next/README.md)及[设计决策](docs/design-briefs/page-composition.md)。
 
 工作台的项目库、抽卡和源码应用依赖本地服务。模型任务还需要本机已登录的 Codex CLI。版本与批注保存在 `workbench/.local/`，任务清单、事件与源码差异保存在 `reports/workbench-runs/<任务编号>/`。
 

@@ -1577,6 +1577,7 @@ export function Studio({ pid, nativeHost }) {
           {panel === "项目" && (
             <div className="project-menu">
               <b>{project.name}</b>
+              {/^(portrait|terms|signal|local-[a-f0-9]{16})$/.test(pid)&&<a href={"/workbench/studio/?project=sheet-"+pid}>进入原位抽卡</a>}
               <a href="/components/index.html" target="_blank" rel="noreferrer">组件库展厅{components && `（${featuredCount}）`}</a>
               {catalogFailure}
               <a href="/workbench/projects/">切换项目</a>

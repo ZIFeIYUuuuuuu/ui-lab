@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>UI Lab · 从页面诊断到真实写回</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#1b312a;font:15px/1.6 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1660px;margin:auto;padding:32px 4vw}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1{margin:2px auto 0 0;font-size:28px;letter-spacing:-.05em}small{color:#546c60}button,a{font:inherit;cursor:pointer;border:0;color:inherit;background:none;padding:8px 14px;border-radius:8px}button:hover,a:hover{background:#e2e8df}button[aria-pressed=true]{color:#fff;background:#19493e}section{display:grid;grid-template-columns:195px 1fr;gap:24px;margin:26px 0 16px}aside{display:flex;flex-direction:column;gap:6px}aside button{text-align:left}figure{margin:0;min-width:0}img,video{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 8px 25px #20342c15}figcaption{margin:14px 0;color:#486458}footer{border-top:1px solid #ccd8cf;padding-top:12px}footer a{text-decoration:underline;text-underline-offset:4px}b{display:block;font-size:13px;letter-spacing:.06em;margin-bottom:8px}
+</style>
+<main>
+<small>UI LAB　 /　 macOS　 /　 2026.12.23</small>
+<header><h1>从页面诊断到真实写回</h1><nav></nav></header>
+<section><aside></aside><figure><div id="media"></div><figcaption></figcaption></figure></section>
+<footer><a href="验收.md">验收记录</a><a href="summary.json">实测数据</a><span id="links"></span></footer>
+</main>
+<script>
+const data=/* EVIDENCE */null;
+const flow=[
+ ['页面诊断','diagnosis.png','诊断从实际测量的控件信息出发。选择建议会定位到原网页。'],
+ ['选择设计方法','methods.png','搜索并勾选可中断过渡，检查词条的用法和常见问题。'],
+ ['交互案例','example.png','在弹出的文稿翻页案例中连续选择第 2、3 页。'],
+ ['正反对照','pair.png','同一操作在推荐实现和反面实现中的差异。'],
+ ['源码候选','generated.png','采用三个动效方法，加入操作层级规则和弹性分段组件，生成真实源码。'],
+ ['弹簧与样式','preview.png','19px 圆角、270ms 过渡。弹簧刚度 310、阻尼 18、质量 1.3。'],
+ ['累计差异','diff.png','手调参数由本地编译，保留先前源码交互。'],
+ ['负向拦截','blocked.png','在隔离校验页改动锁定标题，工作台阻止写回。'],
+ ['验证通过','verified.png','1440 × 900 和 1280 × 800 分别验证普通与减弱动态。'],
+ ['写回后拖选','applied-drag.png','在真实写回页面复核缓动曲线与交互，拖动松手即切换。'],
+ ['撤销与还原','restored.png','验证跟踪文件汇总哈希并复查 Git 工作树。'],
+ ['完整录屏','workflow.mp4','窗口实拍，从诊断前到撤销后，保留生成等待时间。']
+];
+const groups=data.map(s=>[s.name,s.id,flow,s.findings+' 处诊断建议　 /　 '+s.written.length+' 个写回文件　 /　 '+s.baseline.files+' 个跟踪文件哈希复核通过']);
+const select=q=>document.querySelector(q);
+function buttons(container,items,action){
+ const node=select(container);node.replaceChildren();
+ items.forEach(([label],i)=>{const button=document.createElement('button');button.textContent=label;button.onclick=()=>{for(const peer of node.children)peer.setAttribute('aria-pressed',String(peer===button));action(items[i])};node.append(button)});
+ node.firstChild.click();
+}
+buttons('nav',groups,([name,dir,steps,caption])=>{
+ select('figcaption').textContent=caption;
+ select('#links').replaceChildren();
+ for(const file of ['diagnosis.json','selection.json','source.diff','parameters.json','verdict.json','hashes.json']){
+ const a=document.createElement('a');a.href=dir+'/'+file;a.textContent=file;select('#links').append(a)}
+ buttons('aside',steps,([label,file,text])=>{select('figcaption').textContent=text+'　'+caption;const movie=file.endsWith('mp4');const item=document.createElement(movie?'video':'img');if(movie)item.controls=true;else item.alt=name+' · '+label;item.src=dir+'/'+file;select('#media').replaceChildren(item)});
+});
+</script>
+</html>

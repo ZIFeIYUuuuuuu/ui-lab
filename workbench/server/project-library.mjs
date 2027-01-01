@@ -1,3 +1,4 @@
+import { configs, describe } from "../next/host.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { projects, read, write, root } from "./projects.mjs";
@@ -96,7 +97,11 @@ export default function projectLibrary() {
             }));
           const summary = () => {
             const live = library.get(),
-              known = [...all(), ...views.entries()],
+              known = [
+                ...configs().map(describe),
+                ...all(),
+                ...views.entries(),
+              ],
               history = recent();
             const entries = history
               .map((r) => ({ ...known.find((p) => p.id === r.id), ...r }))
@@ -104,13 +109,16 @@ export default function projectLibrary() {
             const existing = known.filter(
               (p) =>
                 !entries.some((r) => r.id === p.id) &&
-                fs.existsSync("workbench/.local/" + p.id + ".json"),
+                (p.id.startsWith("next-") ||
+                  fs.existsSync("workbench/.local/" + p.id + ".json")),
             );
             return { ...live, history: entries, existing };
           };
           let result;
           if (req.method === "GET" && url.pathname === "/status")
             result = summary();
+          else if (req.method === "POST" && url.pathname === "/models")
+            result = await library.models();
           else if (req.method === "POST" && url.pathname === "/connect") {
             await library.discover();
             result = summary();
@@ -124,7 +132,15 @@ export default function projectLibrary() {
             if (!selected)
               throw Error("当前连接中找不到这个项目，请刷新列表。");
             const choices = available(selected);
+            const registeredNext = configs()
+              .filter((p) =>
+                selected.roots.some(
+                  (r) => p.dir === r || p.dir.startsWith(r + path.sep),
+                ),
+              )
+              .map(describe);
             result = {
+              registeredNext,
               roots: selected.roots.map((rootPath) => ({
                 path: rootPath,
                 authorized: writableRoot(rootPath),
@@ -209,19 +225,25 @@ export default function projectLibrary() {
                 );
               }
             } else {
-              p = [...projects(), ...views.entries()].find(
-                (p) => p.id === data.id,
-              );
+              p = [
+                ...configs().map(describe),
+                ...projects(),
+                ...views.entries(),
+              ].find((p) => p.id === data.id);
               if (!p) throw Error("找不到已接入的本地项目。");
             }
             record(p, data.codexId);
+            const composite =
+              /^(portrait|signal|terms|local-[a-f0-9]{16})$/.test(p.id) &&
+              !data.classic;
             result = {
               id: p.id,
               route: p.route,
               workUrl:
                 (p.readonly
                   ? "/workbench/projects/preview.html?project="
-                  : "/workbench/studio/?project=") + encodeURIComponent(p.id),
+                  : "/workbench/studio/?project=") +
+                encodeURIComponent(composite ? "sheet-" + p.id : p.id),
             };
           } else throw Error("请求方法或路径无效。");
           res.end(JSON.stringify(result));

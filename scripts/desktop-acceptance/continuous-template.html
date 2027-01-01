@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>UI Lab · 连续设计验收</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#1b312a;font:15px/1.6 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1660px;margin:auto;padding:32px 4vw}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1{margin:2px auto 0 0;font-size:28px;letter-spacing:-.05em}small{color:#546c60}button,a{font:inherit;cursor:pointer;border:0;color:inherit;background:none;padding:8px 14px;border-radius:8px}button:hover,a:hover{background:#e2e8df}button[aria-pressed=true]{color:#fff;background:#19493e}section{display:grid;grid-template-columns:195px 1fr;gap:24px;margin:26px 0 16px}aside{display:flex;flex-direction:column;gap:6px}aside button{text-align:left}figure{margin:0;min-width:0}img,video{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 8px 25px #20342c15}figcaption{margin:14px 0;color:#486458}footer{border-top:1px solid #ccd8cf;padding-top:12px}footer a{text-decoration:underline;text-underline-offset:4px}b{display:block;font-size:13px;letter-spacing:.06em;margin-bottom:8px}
+</style>
+<main>
+<small>UI LAB　 /　 macOS　 /　 2026.12.23</small>
+<header><h1>连续设计验收</h1><nav></nav></header>
+<section><aside></aside><figure><div id="media"></div><figcaption></figcaption></figure></section>
+<footer><a href="验收.md">验收记录</a><a href="summary.json">实测数据</a><span id="links"></span></footer>
+</main>
+<script>
+const data=/* EVIDENCE */null;
+const flow=[['三版生成','first/three.png'],['并排比较','first/paired.png'],['连续微调','cumulative.png'],['累计差异','diff.png'],['锁定破坏拦截','blocked.png'],['验证通过','verified.png'],['写回后拖选','applied-drag.png'],['撤销恢复','restored.png'],['实机录屏','workflow.mp4']];
+const groups=data.summary.map(s=>[s.name,s.id,flow,'选中 B 后继续微调，实测字号 '+s.computed[0]+'，颜色 #18324a，字间距 '+s.computed[2]+'。一次写回 '+s.files.length+' 个文件，撤销后 '+s.baseline.files+' 个跟踪文件的汇总哈希与基线一致。']);
+groups.push(['四步叠加',data.extend,[['链接悬停','hover.png'],['累计差异','diff.png'],['验证通过','verified.png'],['写回后拖选','applied-drag.png'],['还原','restored.png']],data.chain.steps.join(' → ')],['组件试用',data.demo,[['点击前','before.png'],['点击后','after.png']],data.interactive.before+' → '+data.interactive.after+'　返回原项目后保留分段组及所选参考。']);
+const select=q=>document.querySelector(q);
+function buttons(container,items,action){
+ const node=select(container);node.replaceChildren();
+ items.forEach(([label],i)=>{const button=document.createElement('button');button.textContent=label;button.onclick=()=>{for(const peer of node.children)peer.setAttribute('aria-pressed',String(peer===button));action(items[i])};node.append(button)});
+ node.firstChild.click();
+}
+buttons('nav',groups,([name,dir,steps,caption])=>{
+ select('figcaption').textContent=caption;
+ select('#links').replaceChildren();
+ for(const file of (dir===data.demo?['result.json']:['source.diff','hashes.json','verdict.json'])){
+ const a=document.createElement('a');a.href=dir+'/'+file;a.textContent=file;select('#links').append(a)}
+ buttons('aside',steps,([label,file])=>{const movie=file.endsWith('mp4');const item=document.createElement(movie?'video':'img');if(movie)item.controls=true;else item.alt=name+' · '+label;item.src=dir+'/'+file;select('#media').replaceChildren(item)});
+});
+</script>
+</html>

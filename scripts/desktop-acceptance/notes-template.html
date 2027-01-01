@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>UI Lab · 从评论到写回</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6fa;color:#20202b;font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1600px;margin:auto;padding:26px 4vw}header,nav,footer{display:flex;align-items:center;gap:7px;flex-wrap:wrap}h1{margin:3px auto 0 0;font-size:25px;letter-spacing:-.7px}small{color:#656579;letter-spacing:.02em}button,a{font:inherit;cursor:pointer;border:0;color:inherit;background:none;padding:7px 12px;border-radius:8px}button:hover,a:hover{background:#e7e8f7}button[aria-pressed=true]{color:#fff;background:#5145d9}section{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px;margin:24px 0 16px}aside{display:grid;align-content:start;gap:3px;max-height:calc(100vh - 200px);overflow:auto}aside button{text-align:left;font-size:13px}figure{margin:0;min-width:0}img,video{display:block;max-width:100%;max-height:calc(100vh - 220px);margin:auto;object-fit:contain;border-radius:12px;box-shadow:0 2px 14px #26263511}figcaption{margin:14px 0;color:#4e5264}footer{border-top:1px solid #dddfea;padding-top:12px}footer a{font-size:13px;color:#4c40c4}
+</style></head>
+<body><main><small>UI LAB　 /　 macOS　 /　 2026.12.27</small><header><h1>从网页评论到源码写回</h1><nav></nav></header><section><aside></aside><figure><div id="media"></div><figcaption></figcaption></figure></section><footer><a href="验收.md">验收说明</a><a href="summary.json">两项目数据</a><span id="links"></span></footer></main>
+<script>
+const entries=/* REPORT */null;
+const stages=[['原位输入','inline.png'],['暂停与标注','paused.png'],['脱敏整页视口','still.png'],['局部截图','detail.jpg'],['两人在线','shared.png'],['访客评审','visitor.png'],['访客箭头标注','guest-inline.png'],['双向回复与刷新','reply.png'],['第三条重新指认','relocated.png'],['勾选两条','selected.png'],['提交前确认','brief.png'],['实际生成','generating.png'],['修改后候选','candidate.png'],['待复查入口','pending.png'],['逐条复查','check.png'],['已确认','approved.png'],['累计差异','diff.png'],['故意破坏锁定项','blocked.png'],['验证通过','verified.png'],['写回后拖选','applied-drag.png'],['撤销恢复','restored.png'],['全程录屏','workflow.mp4']];
+function buttons(parent,items,action){
+ const list=document.querySelector(parent);list.replaceChildren();
+ for(const item of items){
+ const b=document.createElement('button');b.textContent=item[0];b.onclick=()=>{for(const other of list.children)other.setAttribute('aria-pressed',String(b===other));action(item)};list.append(b)
+ }
+ list.firstChild.click()
+}
+buttons('nav',entries.map(e=>[e.name,e]),([name,entry])=>{
+ document.querySelector('#links').replaceChildren();
+ for(const [label,file] of [['导出评论','notes.md'],['批量生成','batch.json'],['真实差异','source.diff'],['写回与撤销','hashes.json']]){
+ const a=document.createElement('a');a.href=entry.id+'/'+file;a.textContent=label;document.querySelector('#links').append(a)}
+ buttons('aside',stages,([label,file])=>{
+ const movie=file.endsWith('mp4');const media=document.createElement(movie?'video':'img');
+ if(movie)media.controls=true;else media.alt=name+' · '+label;
+ media.src=entry.id+'/'+file;document.querySelector('#media').replaceChildren(media);
+ document.querySelector('figcaption').textContent=name+'　/　'+label+'　　3 条意见中提交 2 条，复查 '+entry.rechecked+' 条。验证通过后写回 '+entry.files.length+' 个文件，撤销后 '+entry.baseline.files+' 个跟踪文件的汇总哈希还原。';
+ });
+});
+</script></body></html>
