@@ -1,3 +1,14 @@
+import { setupSource } from "./gallery-code.js";
+const params = new URLSearchParams(location.search);
+const embedded=params.get("embed")==="1", desktop=embedded&&params.has("desktop")&&parent!==window;
+document.body.classList.toggle("embed",embedded);
+document.documentElement.dataset.uiTheme=params.get("theme")==="dark"?"dark":"light";
+for(const [i,a] of [...document.querySelectorAll(".page-switch a")].entries()){
+  const url=new URL(a.href);
+  for(const key of ["embed","desktop","theme","returnTo"])if(params.has(key))url.searchParams.set(key,params.get(key));
+  a.href=url.href;
+  if(i===(document.body.dataset.gallery?1:params.get("collection")==="systems"?2:0))a.setAttribute("aria-current","page");
+}
 import { flagshipLibraries, flagshipSource, isLive, orderFlagship } from "./flagship.js";
 import { isSignature, sortByCuratedOrder } from "./_shared/curation.js";
 import { componentScenes, sceneLabel, sceneLabels } from "./_shared/scenes.js";
@@ -62,15 +73,25 @@ window.addEventListener("message", event => {
   }
 });
 function syncTheme(frame) {
-  const theme = document.documentElement.dataset.uiTheme || "light";
+  const theme = frame.closest("#stage")?.dataset.theme || document.documentElement.dataset.uiTheme || "light";
   const root = frame.contentDocument?.documentElement;
   if (root) root.dataset.uiTheme = theme;
   frame.contentWindow?.postMessage({ type: "ui-lab-theme", theme }, location.origin);
 }
+function forwardPalette(event) {
+  if (event.metaKey && event.code === "KeyK" && !event.repeat && !event.isComposing && !event.altKey && !event.shiftKey && !event.ctrlKey) {
+    event.preventDefault();
+    parent.postMessage({ type: "gallery-palette" }, "*");
+  }
+}
+if (desktop) window.addEventListener("keydown", forwardPalette, true);
 function createFrame(title, url) {
   const frame = document.createElement("iframe");
   frame.title = title;
-  frame.addEventListener("load", () => syncTheme(frame));
+  frame.addEventListener("load", () => {
+    syncTheme(frame);
+    if (desktop && frame.contentDocument) frame.contentWindow.addEventListener("keydown", forwardPalette, true);
+  });
   frame.src = url;
   return frame;
 }
@@ -99,11 +120,11 @@ function setDestination(){
   const params=new URLSearchParams({project:/^(portrait|signal|terms|local-[a-f0-9]{16})$/.test(project)?'sheet-'+project:project,showTools:'1',ref:selectedRef});
   $("#use-reference").href="/workbench/studio/?"+params;
 }
-if(!handoff) {
+if(!handoff&&!embedded) {
   destinations.onchange=setDestination;
   $("#use-reference").before(destinations);
   destinations.add(new Option("肖像图册","portrait"));
-  json("/api/project-library/status").then(({history,existing})=>{
+  if(document.querySelector('script[src*="@vite/client"]'))json("/api/project-library/status").then(({history,existing})=>{
     for(const p of [...history,...existing]){
       if(p.id!=="portrait"&&!p.id.startsWith("view-")) destinations.add(new Option(p.name,p.id));
     }
@@ -114,15 +135,19 @@ if(!handoff) {
 }
 const copyButton = $("#copy-id");
 let copyTimer;
-function preview(item) {
-  const { entry, styles, demo = "demo.html", files = [] } = item.files;
-  const sourceFiles = [...new Set([entry, styles, demo, ...files].filter(Boolean))];
+function preview(item,mode="preview") {
+  setupSource(item,mode);
+  if(desktop){
+    $("#open-demo").hidden=true;
+    $("#use-reference").onclick=e=>{e.preventDefault();parent.postMessage({type:"gallery-reference",id:item.id},"*")};
+  }
+  const { demo = "demo.html" } = item.files;
   const url = "./" + item.id + "/" + demo;
   $("#preview-title").textContent = item.zhName;
   $("#open-demo").href = url;
   selectedRef=item.id;setDestination();
   const channel = new URLSearchParams(location.search).get("returnTo");
-  if(channel){
+  if(channel&&!desktop){
     const link=$("#use-reference");
     link.textContent="带回工作台";
     link.onclick=(e)=>{
@@ -159,6 +184,7 @@ function preview(item) {
   iframe.onload = () => iframe.contentWindow.addEventListener("keydown", event => {
     if (event.key === "Escape" && !event.defaultPrevented && !iframe.contentDocument.querySelector('[role="dialog"],dialog[open]')) dialog.close();
   });
+  $("#stage").dataset.theme=document.documentElement.dataset.uiTheme;
   $("#stage").replaceChildren(iframe);
   const source = element("p", [item.name, item.source.upstreamName, item.source.license].filter(Boolean).join(" · "));
   if (/^https?:\/\//i.test(item.source.upstreamUrl)) {
@@ -194,7 +220,7 @@ function preview(item) {
     $("#refs").append(evidence);
     if (item.source.notes) $("#refs").append(element("p", item.source.notes));
   }
-  for (const [label, entries] of [["知识规则",(item.knowledgeRefs?.rules || [])],["动效词条",(item.knowledgeRefs?.motionTerms || [])],["源码文件",sourceFiles]]) {
+  for (const [label, entries] of [["知识规则",(item.knowledgeRefs?.rules || [])],["动效词条",(item.knowledgeRefs?.motionTerms || [])]]) {
     $("#refs").append(element("p", label + " · " + (entries.join("、") || "暂无")));
   }
   $("details").open = false;
@@ -202,61 +228,52 @@ function preview(item) {
 }
 $("#close").onclick = () => dialog.close();
 dialog.onclose = () => $("#stage").replaceChildren();
+$("#theme").textContent=document.documentElement.dataset.uiTheme==="dark"?"展厅浅色":"展厅深色";
 $("#theme").onclick = event => {
   const dark = document.documentElement.dataset.uiTheme !== "dark";
   document.documentElement.dataset.uiTheme = dark ? "dark" : "light";
   event.currentTarget.textContent = dark ? "展厅浅色" : "展厅深色";
   document.querySelectorAll("iframe").forEach(syncTheme);
+  if(desktop)parent.postMessage({type:"gallery-theme",theme:document.documentElement.dataset.uiTheme},"*");
+  for(const a of document.querySelectorAll(".page-switch a")){
+    const url=new URL(a.href);url.searchParams.set("theme",document.documentElement.dataset.uiTheme);a.href=url.href;
+  }
 };
 async function loadCatalog() {
   try {
+    if(!document.querySelector('script[src*="@vite/client"]'))throw Error("static");
     const data = await json("/api/studio/components");
     if (Array.isArray(data?.items) && data.items.length) return data;
   } catch {}
   const [{groups,categories},registry] = await Promise.all([json("./categories.json"),json("./registry.json")]);
-  const items = await Promise.all(registry.items.map(async row => ({...(await json("/" + row.manifest)), featured: row.featured === true})));
+  const items=[];
+  for(let i=0;i<registry.items.length;i+=32)items.push(...await Promise.all(registry.items.slice(i,i+32).map(async row => ({...(await json("/" + row.manifest)), featured: row.featured === true}))));
   return { groups, categories, items };
 }
 
 async function init() {
   const params = new URLSearchParams(location.search);
   const search = $("#query");
-  search.value = params.get("q") || "";
+  search.value = params.get("q") || search.value;
   const { groups, categories, items } = await loadCatalog();
   const discovering = !flagship && params.get("collection") === "scout";
   const byId = new Map(items.map(item => [item.id, item]));
   const recent = discoveries.map(id => byId.get(id)).filter(item => item?.featured);
   const studies = recent.filter(proStudy);
-  const patterns = items.filter(item => item.featured && systemOf(item));
+  const patterns = items.filter(item => systemOf(item));
   const allItems = systems ? patterns : premium ? studies : discovering ? recent : items;
-  if (!flagship && recent.length) {
-    function collectionLink(label, collection, className) {
-      const link = element("a", label, className);
-      const url = new URL("./index.html", location.href);
-      if (collection) url.searchParams.set("collection", collection);
-      if (params.has("returnTo")) url.searchParams.set("returnTo", params.get("returnTo"));
-      link.href = url.href;
-      $(".title-row").append(link);
-    }
-    if (discovering || premium || systems) {
-      const title = systems ? "官方设计系统" : premium ? "热门库付费交互" : "本轮新收录";
-      $("h1").textContent = title;
-      document.title = title + " · UI Lab";
-      collectionLink("返回全部组件", "", "discovery-link");
-    } else {
-      collectionLink("本轮新收录 · " + recent.length, "scout", "discovery-link");
-    }
-    if (systems) {
-      collectionLink("此前新收录 · " + recent.length, "scout", "study-link");
-    } else if (premium) {
-      collectionLink("本轮新收录 · " + recent.length, "scout", "study-link");
-      $(".title-row").after(element("p", "依据官网公开演示独立复刻。打开组件详情可查看 GitHub 星标快照、付费说明和实现范围。", "study-intro"));
-    } else if (studies.length) {
-      collectionLink("热门库付费交互 · " + studies.length, "pro", "study-link");
-    }
-    if (!systems && patterns.length) collectionLink("官方设计系统 · " + patterns.length, "systems", "systems-link");
+  $("#more").value=premium?"pro":discovering?"scout":"";
+  $("#more").onchange=e=>{
+    const url=new URL($(".page-switch a").href);
+    if(e.target.value)url.searchParams.set("collection",e.target.value);
+    location.href=url.href;
+  };
+  if(premium||discovering||systems)$("h1").textContent=premium?"热门库付费交互":discovering?"本轮新收录":"官方设计系统";
+  const featured = flagship?allItems.filter(item=>item.source.type==="replicated"):allItems;
+  if(!flagship&&!systems&&!premium)for(const item of featured){
+    const key=libraryOf(item);
+    if(!libraries.has(key))libraries.set(key,originOf(item));
   }
-  const featured = allItems.filter(item => flagship ? item.source?.type === "replicated" : item.featured && (systemOf(item) || Object.hasOwn(sources, item.source?.type)));
   const pools = { signature: featured.filter(item => isSignature(item.id)), featured };
   const names = new Map(categories.map(cat => [cat.id,cat]));
   const shelves = item => [item.category,...(item.secondaryCategories || [])];
@@ -266,7 +283,15 @@ async function init() {
   let active = params.get("cat") || "";
   const requestedLib = (params.get("lib") || "").trim().toLowerCase();
   let lib = [...libraries].find(([id, label]) => id === requestedLib || label.toLowerCase() === requestedLib)?.[0] ?? "";
+  $("#categories").onclick=e=>e.target.setAttribute("aria-expanded",String(document.body.classList.toggle("nav-open")));
+  window.addEventListener("keydown",e=>{
+    if(e.key==="/"&&!dialog.open&&!e.target.closest("input,textarea,select")){e.preventDefault();search.focus();search.select()}
+
+  });
+  $("#library").onchange=e=>{lib=e.target.value;render()};
+  $("#scene").onchange=e=>{scene=e.target.value;render()};
   const libraryButtons = Array.from(libraries, ([id, label]) => {
+    const option=new Option(label,id);$("#library").add(option);
     const button = element("button", label);
     button.dataset.lib = id;
     const count = element("span", "");
@@ -277,7 +302,7 @@ async function init() {
       render();
     };
     $("#libraries").append(button);
-    return {id, button, count};
+    return {id, button, count, option, label};
   });
   const requested = params.get("tier");
   let tier = !flagship && !discovering && !premium && !systems && requested === "signature" ? "signature" : "featured";
@@ -324,12 +349,13 @@ async function init() {
   }
   const scenesById = new Map(allItems.map(item => [item.id, componentScenes(item)]));
   const sceneButtons = scenes.map(name => {
+    const option=new Option(name==="全部"?"全部场景":name,name);$("#scene").add(option);
     const button = element("button", name);
     const count = element("span", "");
     button.append(count);
     button.onclick = () => { scene = name; render(); };
     $("#scenes").append(button);
-    return {name, button, count};
+    return {name, button, count,option};
   });
   $("#libraries").setAttribute("aria-label", "来源库筛选");
   const broaden = $("#broaden");
@@ -371,7 +397,7 @@ async function init() {
     button.dataset.id = id;
     const count = element("span", "");
     button.append(count);
-    button.onclick = () => { active = id; render(); };
+    button.onclick = () => { active = id; document.body.classList.remove("nav-open");$("#categories").setAttribute("aria-expanded","false");render(); };
     $("nav").append(button);
     navButtons.set(id, { button, count });
   }
@@ -400,13 +426,13 @@ async function init() {
   }
   const cards = new Map();
   const empty = element("p", "");
-  function renderGrid(matches) {
+  function renderGrid(matches,append=false) {
     const grid = $("#grid");
     const remaining = new Set(matches);
-    for (const [item, card] of cards) {
+    if(!append)for (const [item, card] of cards) {
       const stage = card.querySelector(".mini-stage");
       if (remaining.has(item)) {
-        if (stage.firstElementChild) retainedStages.add(stage);
+        if (stage.firstElementChild && stage.getBoundingClientRect().top<innerHeight+320) retainedStages.add(stage);
         continue;
       }
       retainedStages.delete(stage);
@@ -422,7 +448,7 @@ async function init() {
     }
     empty.remove();
     // Filtering keeps curated order. Insert new cards without detaching live iframes.
-    let next = grid.firstElementChild;
+    let next = append?null:grid.firstElementChild;
     for (const item of matches) {
       if (cards.has(item)) {
         next = next.nextElementSibling;
@@ -437,12 +463,17 @@ async function init() {
       title.title = item.zhName;
       const meta = element("small", "· " + originOf(item));
       meta.title = [item.source.upstreamName, sources[item.source.type]].filter(Boolean).join(" · ");
-      const expand = element("button", "↗");
+      const expand = element("button", "预览");
       expand.setAttribute("aria-label", "放大体验与详情");
       expand.title = "放大体验与详情";
       expand.onclick = () => preview(item);
-      row.append(title, meta, expand);
-      card.append(row, stage);
+      const info=element("div","","identity");
+      meta.textContent=item.name+" · "+originOf(item);
+      info.append(title,meta);
+      const code=element("button","源码");
+      code.onclick=()=>preview(item,"code");
+      row.append(info, expand,code);
+      card.append(stage,row);
       cards.set(item, card);
       grid.insertBefore(card, next);
       observer.observe(stage);
@@ -453,6 +484,7 @@ async function init() {
     clearTimeout(searchTimer);
     syncFilters();
     renderGuide();
+    $("#library").value=lib;$("#scene").value=scene;
     const query = search.value.trim().toLowerCase();
     const matchesSearch = item => {
       if (!query) return true;
@@ -479,11 +511,13 @@ async function init() {
     }
     totals.set("", flagship ? eligible.filter(isLive).length : eligible.length);
     if (flagship) totals.set("all", eligible.length);
-    for (const {id, button, count} of libraryButtons) {
+    for (const {id, button, count, option, label} of libraryButtons) {
       const total = id === "replicated" && tier === "signature" && lib !== id
         ? featured.filter(item => libraryOf(item) === id && matchesSearch(item) && inScene(item) && (!active || shelfIds.get(item.id).has(active))).length
         : totals.get(id) || 0;
       count.textContent = total;
+      option.textContent=label+" · "+total;
+      option.disabled=!!id&&!total&&id!==lib;
       button.hidden = !!id && !total && (flagship || id !== lib);
       button.setAttribute("aria-pressed", String(id === lib));
     }
@@ -495,9 +529,10 @@ async function init() {
         counts.set(name, (counts.get(name) || 0) + 1);
       }
     }
-    for (const { name, button, count } of sceneButtons) {
+    for (const { name, button, count,option } of sceneButtons) {
       const total = name === "全部" ? candidates.length : counts.get(name) || 0;
       count.textContent = total;
+      option.disabled=!total&&name!=="全部"&&name!==scene;
       button.hidden = !total && name !== "全部" && (flagship || name !== scene);
       button.setAttribute("aria-pressed", String(scene === name));
     }
@@ -509,7 +544,14 @@ async function init() {
     broaden.hidden = !extra;
     broaden.textContent = extra ? `在全部组件中查看 ${extra} 个结果` : "";
     $("#count").textContent = `${matches.length} 个组件`;
-    renderGrid(matches);
+    window.scrollTo(0,0);
+    let limit=36;
+    renderGrid(matches.slice(0,limit));
+    window.onscroll=()=>{
+      if(limit<matches.length&&innerHeight+scrollY>document.documentElement.scrollHeight-1000){
+        renderGrid(matches.slice(limit,limit+36),true);limit+=36;
+      }
+    };
   }
   search.oninput = search.oncompositionend = event => {
     clearTimeout(searchTimer);
@@ -520,3 +562,9 @@ async function init() {
   render();
 }
 init().catch(error => { $("#count").textContent = "组件清单加载失败，请刷新重试。"; console.error(error); });
+if(desktop)window.addEventListener("message",e=>{
+  if(e.source!==parent||e.data?.type!=="workbench-theme"||!["light","dark"].includes(e.data.theme))return;
+  document.documentElement.dataset.uiTheme=e.data.theme;
+  $("#theme").textContent=e.data.theme==="dark"?"展厅浅色":"展厅深色";
+  document.querySelectorAll("iframe").forEach(syncTheme);
+});

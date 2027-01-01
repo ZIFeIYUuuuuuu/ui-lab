@@ -14,6 +14,7 @@ declare global {
   }
 }
 export type Tab =
+  | "gallery"
   | "quality"
   | "mcp"
   | "knowledge"

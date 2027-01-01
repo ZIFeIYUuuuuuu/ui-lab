@@ -9,20 +9,24 @@
 </head>
 <body>
   <header>
-    <strong>UI Lab / 组件库</strong>
+    <strong>UI Lab</strong>
+    <button id="categories" aria-expanded="false">品类</button>
+    <input type="search" id="query" aria-label="搜索组件" placeholder="搜索名称、动效或 ID      /">
     <div class="page-switch" role="navigation" aria-label="展厅切换">
-      <a href="./index.html" aria-current="page">全部组件库</a>
-      <a href="./flagship.html">旗舰复刻专页</a>
+      <a href="./index.html" aria-label="全部组件库">全部</a>
+      <a href="./flagship.html" aria-label="旗舰复刻专页">旗舰复刻</a>
+      <a href="./index.html?collection=systems">设计系统</a>
     </div>
-    <input type="search" id="query" aria-label="搜索组件" placeholder="搜索组件、品类或动效">
+    <select id="library" aria-label="来源库筛选"></select>
     <button id="theme" title="切换展厅和支持主题切换的组件">展厅深色</button>
   </header>
   <div class="layout">
     <nav aria-label="货架"></nav>
     <main>
       <div class="title-row"><h1>组件展厅</h1><span id="count" role="status">正在读取组件…</span></div>
-      <div id="scenes" role="group" aria-label="应用场景筛选"></div>
-      <div id="libraries" role="group" aria-label="开源库筛选"></div>
+      <div class="filters"><select id="scene" aria-label="应用场景筛选"></select><select id="more" aria-label="更多集合"><option value="">更多集合</option><option value="scout">本轮新收录</option><option value="pro">热门库付费交互</option></select></div>
+      <div hidden id="scenes" role="group" aria-label="应用场景筛选"></div>
+      <div hidden id="libraries" role="group" aria-label="开源库筛选"></div>
       <button id="broaden" hidden></button>
       <div id="grid"></div>
     </main>
@@ -35,11 +39,24 @@
         <button id="copy-id" aria-live="polite">复制 ID</button>
         <a id="use-reference" target="_blank" rel="noopener">用作抽卡参考</a>
       </div>
-      <button id="close" autofocus>关闭</button>
+      <button id="close">关闭</button>
       <span id="copy-fallback" role="status" hidden></span>
     </div>
-    <section id="stage"></section>
-    <details><summary>知识规则、动效与源码</summary><div id="refs"></div></details>
+    <div class="tools">
+      <button data-view="preview">实时预览</button><button data-view="code">源码</button><button data-view="split">分栏</button>
+      <select id="size" aria-label="预览宽度"><option value="100%">自适应</option><option value="1280px">桌面</option><option value="375px">窄屏</option></select>
+      <button id="canvas">画布明暗</button>
+    </div>
+    <div class="viewer">
+      <section id="stage"></section>
+      <section id="reader" aria-label="源码">
+        <div id="files" role="group" aria-label="源码文件"></div>
+        <div class="tools"><button id="numbers" aria-pressed="true">行号</button><button id="wrap" aria-pressed="false">折行</button><button id="copy-file" data-label="复制源码">复制源码</button></div>
+        <pre id="code" tabindex="0"></pre>
+      </section>
+    </div>
+    <div id="install" hidden><code id="command"></code><button id="copy-command" data-label="复制命令">复制命令</button></div>
+    <details><summary>来源、许可与知识规则</summary><div id="refs"></div></details>
   </dialog>
   <script type="module" src="./gallery.js"></script>
 </body>

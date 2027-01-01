@@ -563,7 +563,7 @@ export function Canvas({
   );
 }
 export function Footer() {
-  const { state, send, open, theme, cycleTheme } = useLab();
+  const { state, send, open } = useLab();
   const { task, notice } = state;
   const [tick, setTick] = useState(Date.now);
   useEffect(() => {
@@ -577,9 +577,6 @@ export function Footer() {
     offline: "未启动",
     error: "启动失败",
   }[state.server];
-  const themeLabel =
-    theme === "dark" ? "深色" : theme === "light" ? "浅色" : "跟随系统";
-  const ThemeIcon = theme === "dark" ? Moon : theme === "light" ? Sun : Monitor;
   return (
     <footer className="statusbar">
       <span>
@@ -658,6 +655,17 @@ export function Footer() {
           撤销写回
         </button>
       )}
+    </footer>
+  );
+}
+
+export function Preferences() {
+  const { state, send, theme, cycleTheme } = useLab();
+  const themeLabel =
+    theme === "dark" ? "深色" : theme === "light" ? "浅色" : "跟随系统";
+  const ThemeIcon = theme === "dark" ? Moon : theme === "light" ? Sun : Monitor;
+  return (
+    <>
       <button
         className="theme-toggle"
         aria-label={"切换外观，当前" + themeLabel}
@@ -679,6 +687,6 @@ export function Footer() {
         <MonitorDot />
         {state.motion === "reduce" ? "减弱动态" : "普通动态"}
       </button>
-    </footer>
+    </>
   );
 }

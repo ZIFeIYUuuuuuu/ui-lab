@@ -402,6 +402,7 @@ export type Bridge = import("./quality").QualityBridge & {
   research: import("./knowledge").ResearchBridge;
   pathOf: (file: File) => string;
   frame: (id: string, index: number) => Promise<string>;
+  gallery: () => Promise<string>;
   start: () => Promise<Bootstrap>;
   send: (command: Command) => Promise<void>;
   listen: (callback: (state: State) => void) => () => void;

@@ -104,6 +104,39 @@ export const policies: Record<string, Policy> = JSON.parse(
 export const registry: Record<string, Remote> = JSON.parse(
   checked("catalog/decision/registry.json"),
 );
+// Newly registered examples can guide a draw by behavior. Reading their code
+// in the gallery never grants the AI or MCP access to the implementation.
+const registered: { items: { id: string; manifest: string }[] } = JSON.parse(
+  checked("components/registry.json"),
+);
+for (const { id, manifest } of registered.items) {
+  if (Object.hasOwn(policies, id)) continue;
+  if (manifest !== "components/" + id + "/component.json")
+    throw Error("组件路径不匹配");
+  const bytes = localFile(manifest);
+  const item = JSON.parse(bytes.toString());
+  if (item.id !== id) throw Error("组件清单不匹配");
+  policies[id] = {
+    id,
+    manifest,
+    manifestHash: sha(bytes),
+    files: {},
+    entry: item.files.entry,
+    source: item.source,
+    title: item.zhName,
+    en: item.name,
+    summary: item.summary,
+    rules: item.knowledgeRefs?.rules ?? [],
+    terms: item.knowledgeRefs?.motionTerms ?? [],
+    dependencies: (item.runtime?.dependencies ?? []).filter((name: string) =>
+      /^(?:@[\w.-]+\/)?[\w.-]+$/.test(name),
+    ),
+    related: null,
+    match: false,
+    sameURL: false,
+    flags: ["未核准用于模型源码参考"],
+  };
+}
 export function permission(id: string) {
   const p = policies[id];
   if (!p || !Object.hasOwn(policies, id)) throw Error("组件不存在");

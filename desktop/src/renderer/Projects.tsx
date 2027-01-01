@@ -1,4 +1,7 @@
+import { Preferences } from "./Canvas";
 import {
+  Settings,
+  Blocks,
   ScanSearch,
   BookOpen,
   PanelsTopLeft,
@@ -230,6 +233,7 @@ export function Sidebar({
   discover: boolean;
 }) {
   const { state, send, open, setExplorer, tab, lookup } = useLab();
+  const [settings, setSettings] = useState(false);
   const [expanded, setExpanded] = useState(true);
   return (
     <aside className="sidebar">
@@ -237,11 +241,25 @@ export function Sidebar({
         <div className="side-primary">
           <button
             className="nav-row project-home"
-            aria-current={home && !discover ? "page" : undefined}
-            onClick={() => setExplorer("library")}
+            aria-label="项目库"
+            aria-current={
+              tab !== "gallery" && home && !discover ? "page" : undefined
+            }
+            onClick={() => {
+              open("design");
+              setExplorer(state.active && tab === "gallery" ? null : "library");
+            }}
           >
             <LayoutGrid />
-            项目库
+            项目工作台
+          </button>
+          <button
+            className="nav-row"
+            aria-pressed={tab === "gallery"}
+            onClick={() => open("gallery")}
+          >
+            <Blocks />
+            组件展厅
           </button>
           <button
             className="nav-row studio-open"
@@ -252,8 +270,11 @@ export function Sidebar({
             }}
           >
             <PanelsTopLeft />
-            设计台 <small>主题 · 动效</small>
+            设计台与知识
           </button>
+        </div>
+        <div className="section-label">学习与参考</div>
+        <div>
           <button
             className="nav-row knowledge-open"
             aria-label="知识库"
@@ -343,24 +364,48 @@ export function Sidebar({
               <ScanEye />
               视觉评审 <small>自动迭代</small>
             </button>
-            <button
-              className="nav-row quality-open"
-              aria-pressed={tab === "mcp"}
-              disabled={!!state.board}
-              aria-label="只读 MCP"
-              onClick={() => {
-                setExplorer(null);
-                open("mcp");
-              }}
-            >
-              <Plug />
-              只读 MCP
-            </button>
           </>
         )}
         {!home && <Branches key={state.active} />}
       </div>
       <div className="side-foot">
+        {settings && (
+          <section
+            className="lab-settings"
+            aria-label="设置与连接"
+            onKeyDown={(e) => {
+              if (e.key === "Escape") setSettings(false);
+            }}
+          >
+            <Preferences />
+            {state.active ? (
+              <button
+                className="nav-row quality-open"
+                aria-pressed={tab === "mcp"}
+                disabled={!!state.board}
+                aria-label="只读 MCP"
+                onClick={() => {
+                  setExplorer(null);
+                  open("mcp");
+                  setSettings(false);
+                }}
+              >
+                <Plug />
+                只读 MCP
+              </button>
+            ) : (
+              <small>挂载项目后可配置只读 MCP</small>
+            )}
+          </section>
+        )}
+        <button
+          className="nav-row"
+          aria-expanded={settings}
+          onClick={() => setSettings(!settings)}
+        >
+          <Settings />
+          设置与连接
+        </button>
         <button className="nav-row" onClick={() => open("jobs")}>
           <CodeXml />
           任务与会话

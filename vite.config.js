@@ -1,3 +1,4 @@
+import { galleryApi } from "./workbench/server/gallery.mjs";
 import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 import studio from "./workbench/server/plugin.mjs";
@@ -87,7 +88,7 @@ function knowledgeAssets() {
 }
 
 export default defineConfig({
-  plugins: [tailwindcss(), registration(), projectLibrary(), studio(), motion(), catalogSummary(), knowledgeAssets()],
+  plugins: [galleryApi(), tailwindcss(), registration(), projectLibrary(), studio(), motion(), catalogSummary(), knowledgeAssets()],
   optimizeDeps: {
     // Start from the actual page families; an unavailable optional build input
     // must not prevent discovery of imports used by the other open windows.

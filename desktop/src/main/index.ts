@@ -15,7 +15,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { commandSchema } from "../shared/contracts";
 import { Controller } from "./controller";
-import { loadLab } from "./lab";
+import { loadLab, loadModule } from "./lab";
 import { bundle, lab, mkdir, storage } from "./paths";
 process.chdir(lab);
 app.setName("UI Lab");
@@ -90,7 +90,9 @@ app
       if (!window.isDestroyed()) window.setBackgroundColor(windowBackground());
     };
     nativeTheme.on("updated", syncThemeBackground);
-    window.once("closed", () => nativeTheme.off("updated", syncThemeBackground));
+    window.once("closed", () =>
+      nativeTheme.off("updated", syncThemeBackground),
+    );
     Menu.setApplicationMenu(
       Menu.buildFromTemplate([
         { role: "appMenu" },
@@ -165,6 +167,24 @@ app
       authorize(event);
       return desktop.studio.frame(id, index);
     });
+    type Gallery = { url: string; close(): Promise<void> };
+    let gallery: Promise<Gallery> | undefined;
+    ipcMain.handle("lab:gallery", async (event) => {
+      authorize(event);
+      gallery ??= loadModule<{ startGallery: () => Promise<Gallery> }>(
+        "server/gallery.mjs",
+      )
+        .then((m) => m.startGallery())
+        .catch((error) => {
+          gallery = undefined;
+          throw error;
+        });
+      return (await gallery).url;
+    });
+    window.once(
+      "closed",
+      () => void gallery?.then((server) => server.close()).catch(() => {}),
+    );
     ipcMain.handle("lab:start", (event) => {
       authorize(event);
       return desktop.bootstrap();

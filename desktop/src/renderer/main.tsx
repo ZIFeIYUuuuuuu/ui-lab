@@ -2,6 +2,7 @@ import { createRoot } from "react-dom/client";
 import { useCallback, useEffect, useState } from "react";
 import type { Bootstrap, Command } from "../shared/contracts";
 import { Context, type Tab } from "./ui";
+import { Gallery } from "./Gallery";
 import { Sidebar, Explorer } from "./Projects";
 import { QualityPanel } from "./QualityPanel";
 import { Knowledge } from "./Knowledge";
@@ -157,7 +158,13 @@ function Studio() {
         setExplorer(null);
         return;
       }
-      if (!state.active || state.server !== "ready" || explorer) return;
+      if (
+        tab === "gallery" ||
+        !state.active ||
+        state.server !== "ready" ||
+        explorer
+      )
+        return;
       const editable = (event.target as HTMLElement)?.closest?.(
         "input,textarea,select,[contenteditable=true]",
       );
@@ -206,7 +213,9 @@ function Studio() {
     );
   if (!data || !state) return <div className="boot">正在连接 UI Lab…</div>;
   const home = !!explorer || !state.active;
+  const gallery = tab === "gallery";
   const showRight =
+    !gallery &&
     (right || !!state.board) &&
     (!home || tab === "jobs" || tab === "studio" || tab === "knowledge");
   return (
@@ -216,7 +225,10 @@ function Studio() {
         send,
         open,
         tab,
-        setExplorer,
+        setExplorer: (page) => {
+          if (page && gallery) open("design");
+          setExplorer(page);
+        },
         jump,
         lookup: (id) => {
           setJump({ id });
@@ -255,7 +267,9 @@ function Studio() {
         />
         <div className="work-area">
           {left && <Sidebar home={home} discover={explorer === "discover"} />}
-          {home && !state.demo ? (
+          {gallery ? (
+            <Gallery />
+          ) : home && !state.demo ? (
             <Explorer key={explorer} discover={explorer === "discover"} />
           ) : (
             <Canvas focused={!!restore} expand={expand} />

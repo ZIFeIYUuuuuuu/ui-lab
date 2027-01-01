@@ -7,6 +7,7 @@ const api: Bridge = {
   research: (payload) => ipcRenderer.invoke("lab:research", payload),
   pathOf: (file) => webUtils.getPathForFile(file),
   frame: (id, index) => ipcRenderer.invoke("lab:frame", id, index),
+  gallery: () => ipcRenderer.invoke("lab:gallery"),
   start: () => ipcRenderer.invoke("lab:start"),
   send: (command) => ipcRenderer.invoke("lab:command", command),
   listen: (callback) => {
